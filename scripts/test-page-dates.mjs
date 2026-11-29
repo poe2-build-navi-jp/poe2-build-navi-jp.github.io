@@ -3,7 +3,7 @@ import {readFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {JSDOM} from 'jsdom';
-import {contentHash,legacyContentHash,recordPageDate} from '../tools/page-content.mjs';
+import {contentHash,contentHashV2,legacyContentHash,recordPageDate} from '../tools/page-content.mjs';
 import {synchronizePageDate} from '../tools/page-date-signals.mjs';
 const root=resolve(import.meta.dirname,'..');
 const read=p=>readFile(resolve(root,p),'utf8');
@@ -12,7 +12,13 @@ const html='<html><head><title>Guide</title><meta name="description" content="Us
 const old={hash:legacyContentHash(html),date:'2026-01-01'};
 const migrated=recordPageDate(html,old,'2026-02-01');
 assert.equal(migrated.date,old.date,'Fingerprint migration must not freshen unchanged pages');
-assert.equal(migrated.hashVersion,2);
+assert.equal(migrated.hashVersion,3);
+// Version 2 ledgers move to version 3 without a new date, and navigation (related links) no longer moves the date.
+const v2={hash:contentHashV2(html),date:'2026-01-01',hashVersion:2};
+assert.equal(recordPageDate(html,v2,'2026-02-01').date,'2026-01-01','Hash version 3 migration must not freshen unchanged pages');
+const withRelated=html.replace('</main>','<aside class="next-box"><h2>Next</h2><div class="related-links"><a href="/a/">A</a></div></aside><!-- term-links:start --><section><a href="/t/">T</a></section><!-- term-links:end --></main>');
+assert.equal(contentHash(withRelated),contentHash(html),'Related links and term links must not create a new content date');
+assert.equal(contentHash(withRelated.replace('/a/','/b/')),contentHash(html),'Changing a related link must not create a new content date');
 assert.equal(recordPageDate(html,migrated,'2026-03-01').date,old.date,'Unchanged rebuild preserves date');
 for(const changed of [html.replace('/old/','/new/'),html.replace('/old.svg','/new.svg'),html.replace('Useful guide','Improved guide'),html.replace('Body text','Changed text')])assert.equal(recordPageDate(changed,migrated,'2026-02-01').date,'2026-02-01');
 assert.equal(legacyContentHash(html.replace('/old/','/new/')),legacyContentHash(html),'Reproduces former URL-only update blind spot');
