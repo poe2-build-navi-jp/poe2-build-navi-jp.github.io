@@ -6,6 +6,7 @@ const root=resolve(import.meta.dirname,'..');
 const read=p=>readFile(resolve(root,p),'utf8');
 const data=JSON.parse(await read('data/ascendancies.json'));
 const guides=JSON.parse(await read('data/strategy-guides.json'));
+const builds=JSON.parse(await read('data/builds.json'));
 const sitemap=await read('sitemap.xml');
 const hub=await read('ascendancies/index.html');
 const text=h=>h.replace(/<[^>]+>/g,'').replaceAll('&amp;','&');
@@ -30,7 +31,7 @@ for(const a of data.ascendancies){
  const row=table.find(r=>r[1]===a.englishName);
  assert.ok(row,`${a.slug}: in tier-list article`);
  assert.deepEqual([row[2],row[3]],[a.maxrollTier,a.pathofexileggTier],`${a.slug}: tiers agree with the tier-list article`);
- for(const id of a.siteBuildIds)assert.ok(html.includes('/builds/'),`${a.slug}: build links`);
+ for(const b of builds.filter(b=>b.status==="verified"&&[a.name,a.alias].includes(b.ascendancy)))assert.ok(html.includes(`href="/builds/${b.classSlug}/${b.slug}/"`),`${a.slug}: links its build ${b.id}`);
  assert.ok(html.includes(a.poe2db)&&html.includes('/guides/ascendancy-trials/'),`${a.slug}: source and trials link`);
 }
 assert.ok((await read('guides/build-tier-list/index.html')).includes('href="/ascendancies/"'),'tier list links the hub');

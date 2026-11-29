@@ -14,7 +14,18 @@ export function contentText(html){
 }
 const digest=value=>createHash('sha256').update(value).digest('hex').slice(0,16);
 export const legacyContentHash=html=>digest(contentText(html));
-export function contentHash(html) {
+// Cross-page navigation (related links, "read next" boxes, term/entity/ascendancy link lists, note boxes,
+// guide shortcuts) changes whenever another page is added. It is not this page's own content, so it does
+// not move this page's date (hash version 3). Version 2 hashed it; recordPageDate migrates without a new date.
+const NAVIGATION=[
+ /<!-- (term-links|entity-links|entity-reference|ascendancy-links|note-paid|strategy-link|trouble-guides):start -->[\s\S]*?<!-- \1:end -->/g,
+ /<aside class="next-box"[^>]*>[\s\S]*?<\/aside>/g,
+ /<div[^>]*class="related-links"[^>]*>[\s\S]*?<\/div>/g
+];
+export const withoutNavigation=html=>NAVIGATION.reduce((h,re)=>h.replace(re,''),html);
+export const contentHashV2=html=>hashOf(html);
+export const contentHash=html=>hashOf(withoutNavigation(html));
+function hashOf(html) {
  const clean=html.replace(/<!-- (one-link|version-notice|editorial-credit|page-updated):start -->[\s\S]*?<!-- \1:end -->/g,'');
  const main=clean.match(/<main[\s\S]*<\/main>/)?.[0]||clean.match(/<body[\s\S]*<\/body>/)?.[0]||clean;
  const links=[];const visit=n=>{const attrs=Object.fromEntries((n.attrs||[]).map(a=>[a.name,a.value]));
@@ -30,6 +41,8 @@ export function contentHash(html) {
 }
 export function recordPageDate(html,previous,today) {
  const hash=contentHash(html);
- const same=previous?.hashVersion===2?previous.hash===hash:previous?.hash===legacyContentHash(html);
- return {hash,date:same?previous.date:today,hashVersion:2};
+ const same=previous?.hashVersion===3?previous.hash===hash
+  :previous?.hashVersion===2?previous.hash===contentHashV2(html)
+  :previous?.hash===legacyContentHash(html);
+ return {hash,date:same?previous.date:today,hashVersion:3};
 }
