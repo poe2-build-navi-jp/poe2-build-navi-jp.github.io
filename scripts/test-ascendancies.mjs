@@ -21,7 +21,8 @@ for(const a of data.ascendancies){
  const title=saved?JSON.parse(decodeURIComponent(saved)).title:html.match(/<title>([^<]*)<\/title>/)[1];
  assert.ok(title.includes(`（${data.version}）`),`${a.slug}: title names the checked version, not the live game version`);
  assert.equal(text(html.match(/<h1>([\s\S]*?)<\/h1>/)[1]),title.replaceAll('&amp;','&'),`${a.slug}: h1 matches title`);
- assert.ok(title.includes(a.name)&&title.includes(a.englishName),`${a.slug}: title names`);
+ assert.ok(title.includes(a.name)&&html.includes(a.englishName),`${a.slug}: names`);
+ assert.ok([...title].length<=45,`${a.slug}: title short enough for search results`);
  assert.ok(sitemap.includes(`/ascendancies/${a.slug}/</loc>`),`${a.slug}: in sitemap`);
  assert.ok(hub.includes(`href="/ascendancies/${a.slug}/"`),`${a.slug}: linked from hub`);
  assert.ok((await read(`classes/${a.classSlug}/index.html`)).includes(`href="/ascendancies/${a.slug}/"`),`${a.slug}: linked from class page`);

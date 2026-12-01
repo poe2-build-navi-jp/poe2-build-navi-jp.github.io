@@ -61,6 +61,8 @@ function mergeBuild(ja) {
   const en = translations[ja.id];
   if (!en) return null;
   const b = { ...ja, ...pick(en, ["name", "seoTitle", "seoDescription", "className", "ascendancy", "mainSkill", "audience", "difficulty", "budget", "strengths", "weaknesses", "gearPriorities"]) };
+  // Search results cut titles at about 60 characters: drop the generic suffix when the title is longer.
+  if (b.seoTitle && b.seoTitle.length > 60) b.seoTitle = b.seoTitle.replace(/ \| Lv1 to Endgame Leveling$/, "");
   if (!b.name || !b.seoTitle || !b.seoDescription || !b.className || !b.ascendancy || !b.mainSkill || !b.audience) throw new Error(`builds-en: ${ja.id} core fields missing`);
   b.levelingStages = ja.levelingStages.map((stage, i) => mergeStage(stage, en.levelingStages?.[i], ja.id, i));
   b.sources = ja.sources.map((source, i) => ({ ...source, ...pick(en.sources?.[i], ["name", "type"]) }));
@@ -224,7 +226,7 @@ function listPage() {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PoE2 Build Guides (0.5.5) | Compare Main Skills, Operation and SSF</title>
+<title>PoE2 Build Guides (0.5.5) | Compare Main Skills and SSF</title>
 <meta name="description" content="English PoE2 0.5.5 build guides for all 8 classes: ${builds.length} builds with a Lv1-to-Endgame leveling roadmap, source-checked strengths, weaknesses and gear priorities.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="${baseUrl}/en/builds/">
@@ -234,7 +236,7 @@ function listPage() {
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="POE2 Build Navi">
-<meta property="og:title" content="PoE2 Build Guides (0.5.5) | Compare Main Skills, Operation and SSF">
+<meta property="og:title" content="PoE2 Build Guides (0.5.5) | Compare Main Skills and SSF">
 <meta property="og:description" content="English PoE2 0.5.5 build guides for all 8 classes: ${builds.length} builds with a Lv1-to-Endgame leveling roadmap, source-checked strengths, weaknesses and gear priorities.">
 <meta property="og:url" content="${baseUrl}/en/builds/">
 <meta name="twitter:card" content="summary_large_image">

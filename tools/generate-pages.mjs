@@ -118,7 +118,7 @@ for (const build of builds) {
 function classPage(classData) {
   const classBuilds = publicBuilds.filter((build) => build.classSlug === classData.slug);
   const title = `PoE2 ${classData.name}おすすめビルド・育成｜0.5.5`;
-  const description = `PoE2 ${classData.name}の特徴、初心者向けビルド、序盤Lv1〜30の育成を確認し、現在Lvから今やること3つへ進めます。対応パッチ0.5.5。`;
+  const description = `PoE2の${classData.name}は「${classData.tagline}」の職業です。特徴と初心者向けのおすすめビルド、序盤Lv1〜30の育成を確認し、現在Lvから今やること3つへ進めます。対応パッチ0.5.5。`;
   const url = `${baseUrl}/classes/${classData.slug}/`;
   const breadcrumb = JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":`${baseUrl}/`},{"@type":"ListItem","position":2,"name":classData.name,"item":url}]});
   const cards = classBuilds.map((build) => `<article class="class-build-card"><div><span class="verified">${escapeHtml(build.version)}</span><p>${escapeHtml(build.ascendancy)}</p><h2>${escapeHtml(build.name)}</h2><div class="build-tags" aria-label="特徴">${(discovery.buildTags?.[build.id] ?? []).map((tag) => `<span>${escapeHtml(tag)}</span>`).join("")}</div><p><b>主力：</b>${escapeHtml(build.mainSkill)}</p><p><b>こんな人向け：</b>${escapeHtml(build.audience)}</p><p><b>先に知る弱点：</b>${escapeHtml(build.weaknesses?.[0] || "確認中")}</p></div><a class="button" href="/builds/${build.classSlug}/${build.slug}/">このビルドで育てる</a></article>`).join("");
