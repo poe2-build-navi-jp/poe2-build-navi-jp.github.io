@@ -13,6 +13,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Apply verified site files
         run: |
+          curl -L --fail -o site-update.zip https://github.com/poe2-build-navi-jp/poe2-build-navi-jp.github.io/releases/download/site-update-2026-12-07/site-update.zip
           test -f site-update.zip
           unzip -o site-update.zip
           rm site-update.zip
