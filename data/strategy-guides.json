@@ -20462,7 +20462,10 @@
       "Forbidden Rites",
       "Runes of Aldur",
       "プライベートリーグ",
-      "チャレンジ"
+      "チャレンジ",
+      "ゲームモード",
+      "ワイプ",
+      "メンテナンス"
     ],
     "actions": [
       "キャラクター選択画面で遊びたいリーグを選んでから新しいキャラクターを作る",
@@ -20680,6 +20683,10 @@
       {
         "question": "SSFとハードコアは何が違いますか？",
         "answer": "ハードコアは死ぬとスタンダード版に移るルール、SSFは自分で拾ったものだけで進めるルールです。メカニクスとアイテムは同じです。[source:1]"
+      },
+      {
+        "question": "メンテナンスの情報はどこで見られますか？",
+        "answer": "公式フォーラムのパッチノートの欄（Early Access Patch Notes）に、「Server Maintenance」というスレッドで告知されます。例えば2026年10月21日の告知では、停止時間の目安は15〜20分でした。[source:4]"
       }
     ],
     "sources": [
@@ -20700,6 +20707,12 @@
         "url": "https://www.pathofexile.com/forum/view-thread/3999366",
         "checkedAt": "2026-11-27",
         "supports": "1.0の公開日（太平洋時間12月11日）。"
+      },
+      {
+        "name": "GGG公式：Server Maintenance（2026年10月21日）",
+        "url": "https://www.pathofexile.com/forum/view-thread/4011458",
+        "checkedAt": "2026-12-07",
+        "supports": "メンテナンスの告知が、公式フォーラムのパッチノート欄に「Server Maintenance」のスレッドとして投稿されること（この回の停止時間の目安は15〜20分）。"
       }
     ],
     "related": [
@@ -20732,6 +20745,10 @@
       {
         "date": "2026-12-07",
         "summary": "チャレンジとリーグ限定の報酬を追加。"
+      },
+      {
+        "date": "2026-12-07",
+        "summary": "メンテナンス情報の確認先をよくある質問に追加。"
       }
     ]
   },
@@ -23694,6 +23711,384 @@
       {
         "date": "2026-12-07",
         "summary": "リネージュサポートの仕組み・主な入手先・ガルカーンの決意をまとめて公開。"
+      }
+    ]
+  },
+  {
+    "category": "basics",
+    "version": "参照：2026-12-07時点の資料（0.5系）。1.0で変わる可能性があります",
+    "checkedAt": "2026-12-07",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "structuredCitations": true,
+    "slug": "lightning-spear-build",
+    "title": "雷槍（ライトニングスピア）ビルド｜アマゾンの構成と注意点",
+    "metaDescription": "PoE2の雷槍ビルド（ライトニングスピア・アマゾン）を、Maxrollのガイド（2026年12月6日更新、0.5.5）をもとに整理。雑魚処理とボス戦のスキルの使い分け、守りの構成、安く使えるユニーク、ガイドが挙げる弱点をまとめます。",
+    "summary": "雷槍（ライトニングスピア）は、ハントレスのアマゾンで使われる槍のスキルです。Maxrollのガイドをもとに、スキルの使い分け、守り、装備、弱点を確認します。",
+    "evidenceNote": "ビルドの内容は、MaxrollのLightning Spear Amazonのガイド（Crouching_Tuna、2026年12月6日更新、0.5.5）で確認しました。運営者がこのビルドを試した記録ではありません。",
+    "keywords": [
+      "雷槍",
+      "ライトニングスピア",
+      "Lightning Spear",
+      "アマゾン",
+      "ハントレス",
+      "槍",
+      "ビルド",
+      "おすすめ"
+    ],
+    "actions": [
+      "雑魚はライトニングスピア、ボスはストームランスとエクスプローシブスピアで戦う",
+      "最初は回避で守り、装備がそろったらライフ・ES・回避の混合へ移る",
+      "安く使えるユニーク（タングルタンなど）があれば使う"
+    ],
+    "quickLinks": [
+      {
+        "href": "#overview",
+        "label": "1. どんなビルド"
+      },
+      {
+        "href": "#skills",
+        "label": "2. スキルの使い分け"
+      },
+      {
+        "href": "#defence",
+        "label": "3. 守り"
+      },
+      {
+        "href": "#gear",
+        "label": "4. 装備と弱点"
+      }
+    ],
+    "scope": "MaxrollのLightning Spear Amazonのガイド（2026-12-06更新、0.5.5）と、PoE2DB日本語版のライトニングスピアの項目で確認しました（2026-12-07）。",
+    "verification": {
+      "method": "MaxrollのLightning Spear Amazonのガイドと、PoE2DB日本語版のライトニングスピアの項目を照合。",
+      "confirmed": "アセンダンシーがアマゾンであること、雑魚とボスでのスキルの使い分け、守りの構成、ガイドが挙げる安価なユニークと弱点。",
+      "unverified": "各スキルのサポートの正確なつなぎ方、ほかの攻略サイトの構成、1.0での変更点。"
+    },
+    "sections": [
+      {
+        "id": "overview",
+        "heading": "どんなビルド：アマゾンで槍を投げる",
+        "paragraphs": [
+          "雷槍（ライトニングスピア）は、PoE2DB日本語版では「ライトニングスピア」という名前のスキルです。[source:2]",
+          "MaxrollのLightning Spear Amazonは、ハントレスのアセンダンシー「アマゾン」で、ライトニングスピアを中心に戦うビルドです。アセンダンシーではPredatory Instinct、In for the Kill、Penetrateを取ります。[source:1]"
+        ],
+        "links": [
+          {
+            "href": "/ascendancies/amazon/",
+            "label": "アマゾンの特徴"
+          },
+          {
+            "href": "/classes/huntress/",
+            "label": "ハントレスの職業ページ"
+          }
+        ],
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "id": "skills",
+        "heading": "スキルの使い分け：雑魚とボスで分ける",
+        "paragraphs": [
+          "雑魚の処理はライトニングスピアで行い、ボスなど1体の敵にはストームランス（Storm Lance）とエクスプローシブスピア（Explosive Spear）を使います。ボス戦では、回避ロールとスナイパーの呪印も組み合わせます。[source:1]"
+        ],
+        "bullets": [
+          "ガイドの本文には、ライトニングアチューンメント、フロストボム、コンテージョン、ヘラルドオブサンダー、ミラージュアーチャーなどの名前が出てきます。[source:1]",
+          "リネージュサポートでは、オシーンの誓い・ガルカーンの決意・ラキアタの流れ・リグワルドの獰猛の名前が挙がっています。[source:1]",
+          "どのスキルにどのサポートをつなぐかは、ガイドの画面で確認してください。"
+        ],
+        "links": [
+          {
+            "href": "/guides/lineage-supports/",
+            "label": "リネージュサポート"
+          }
+        ],
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "id": "defence",
+        "heading": "守り：回避から、ライフ・ES・回避の混合へ",
+        "paragraphs": [
+          "最初は回避中心で守り、装備がそろったらライフ・エナジーシールド・回避の混合に移ります。[source:1]"
+        ],
+        "bullets": [
+          "ゴーストダンスとウィンドダンサーを使います。[source:1]",
+          "ディフレクションと、耐性の上限までの確保も守りに含まれます。[source:1]"
+        ],
+        "links": [
+          {
+            "href": "/guides/persistent-buffs/",
+            "label": "永続バフ（ウィンドダンサー・ゴーストダンス）"
+          }
+        ],
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "id": "gear",
+        "heading": "装備と弱点",
+        "paragraphs": [
+          "ガイドは、手に入るなら安く使えるユニークとしてタングルタン（Tangletongue）、Levinstone、Lycosidaeを挙げています。タングルタンは「たいてい本当に安い」と書かれています。[source:1]",
+          "ガイドが挙げる弱点は、Act1が厳しいこと、装備に頼ること、序盤は打たれ弱いこと、終盤はほかのビルドに追い抜かれることです。[source:1]"
+        ],
+        "bullets": [
+          "完成形の候補として、ヘッドハンターやメイジブラッドの名前も挙がっています。[source:1]"
+        ],
+        "links": [
+          {
+            "href": "/equipment/tangletongue/",
+            "label": "タングルタン"
+          },
+          {
+            "href": "/builds/",
+            "label": "当サイトのビルド一覧"
+          }
+        ],
+        "sourceRefs": [
+          1
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "雷槍ビルドのアセンダンシーは？",
+        "answer": "Maxrollのガイドでは、ハントレスのアマゾンです。[source:1]"
+      },
+      {
+        "question": "雷槍ビルドの弱点は？",
+        "answer": "ガイドは、Act1が厳しい、装備に頼る、序盤は打たれ弱い、終盤は追い抜かれる、の4点を挙げています。[source:1]"
+      }
+    ],
+    "sources": [
+      {
+        "name": "Maxroll：Lightning Spear Amazon Build Guide（2026年12月6日更新、0.5.5）",
+        "url": "https://maxroll.gg/poe2/build-guides/lightning-spear-amazon",
+        "checkedAt": "2026-12-07",
+        "supports": "アマゾンのビルドであること、取るアセンダンシー、雑魚とボスでのスキルの使い分け、守りの構成、安価なユニーク、弱点。"
+      },
+      {
+        "name": "PoE2DB日本語版：ライトニングスピア（非公式ゲームデータ）",
+        "url": "https://poe2db.tw/jp/Lightning_Spear",
+        "checkedAt": "2026-12-07",
+        "supports": "スキルの日本語名。"
+      }
+    ],
+    "related": [
+      {
+        "href": "/ascendancies/amazon/",
+        "label": "アマゾン"
+      },
+      {
+        "href": "/guides/persistent-buffs/",
+        "label": "永続バフ"
+      },
+      {
+        "href": "/builds/",
+        "label": "ビルド一覧"
+      }
+    ],
+    "revisionNotes": [
+      {
+        "date": "2026-12-07",
+        "summary": "Maxrollのガイドをもとに、雷槍（ライトニングスピア）ビルドの要点をまとめて公開。"
+      }
+    ]
+  },
+  {
+    "category": "basics",
+    "version": "参照：2026-12-07時点の資料（0.5系）。1.0で変わる可能性があります",
+    "checkedAt": "2026-12-07",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "structuredCitations": true,
+    "slug": "poison-bow-build",
+    "title": "毒弓ビルド（ポイズンバーストアロー）｜パスファインダーの構成と注意点",
+    "metaDescription": "PoE2の毒弓ビルド（ポイズンバーストアロー・パスファインダー）を、Maxrollのガイド（2026年9月8日更新）をもとに整理。毒で敵を爆発させる仕組み、装備がそろうとワンボタンで掃除できること、守りとマナの注意点をまとめます。",
+    "summary": "毒弓ビルドは、レンジャーのパスファインダーでポイズンバーストアローを使うビルドです。Maxrollのガイドをもとに、仕組み、守り、装備とマナの注意点を確認します。",
+    "evidenceNote": "ビルドの内容は、MaxrollのPoisonburst Arrow Pathfinderのガイド（Crouching_Tuna、2026年9月8日更新）で確認しました。運営者がこのビルドを試した記録ではありません。",
+    "keywords": [
+      "毒弓",
+      "ポイズンバーストアロー",
+      "Poisonburst Arrow",
+      "パスファインダー",
+      "レンジャー",
+      "毒",
+      "ワンボタン",
+      "ビルド",
+      "おすすめ"
+    ],
+    "actions": [
+      "ポイズンバーストアローで敵を毒にし、爆発させてまとめて倒す",
+      "装備がそろうまでは複数のボタンを使い、そろうとワンボタンで掃除できる",
+      "マナが足りなくなりやすいので、倒したときにマナを回復するジュエルを用意する"
+    ],
+    "quickLinks": [
+      {
+        "href": "#overview",
+        "label": "1. どんなビルド"
+      },
+      {
+        "href": "#skills",
+        "label": "2. スキル"
+      },
+      {
+        "href": "#defence",
+        "label": "3. 守り"
+      },
+      {
+        "href": "#gear",
+        "label": "4. 装備とマナ"
+      }
+    ],
+    "scope": "MaxrollのPoisonburst Arrow Pathfinderのガイド（2026-09-08更新）と、PoE2DB日本語版のポイズンバーストアローの項目で確認しました（2026-12-07）。",
+    "verification": {
+      "method": "MaxrollのPoisonburst Arrow Pathfinderのガイドと、PoE2DB日本語版のポイズンバーストアローの項目を照合。",
+      "confirmed": "アセンダンシーがパスファインダーであること、毒で敵を爆発させる仕組み、装備がそろうとワンボタンで掃除できること、守りの構成、マナの注意点、ガイドが挙げるユニーク。",
+      "unverified": "ガイドの見出しは0.5.5だが更新履歴の最新は0.5.4の記載（どちらの版の内容か）、サポートの正確なつなぎ方、1.0での変更点。"
+    },
+    "sections": [
+      {
+        "id": "overview",
+        "heading": "どんなビルド：毒で敵を爆発させる",
+        "paragraphs": [
+          "毒弓ビルドの主力は、PoE2DB日本語版で「ポイズンバーストアロー」という名前のスキルです。[source:2]",
+          "MaxrollのPoisonburst Arrow Pathfinderは、レンジャーのアセンダンシー「パスファインダー」で、触れた敵を毒にして爆発させ、マップを掃除するビルドです。装備がそろうにつれて、複数のボタンを使う形から、ワンボタンで掃除できる形に変わります。[source:1]"
+        ],
+        "bullets": [
+          "ガイドの見出しは0.5.5ですが、更新履歴の最新は「0.5.4向けに更新（大きな変更なし）」です。どちらの版の内容かは確認できていません（未確認）。[source:1]"
+        ],
+        "links": [
+          {
+            "href": "/ascendancies/pathfinder/",
+            "label": "パスファインダーの特徴"
+          },
+          {
+            "href": "/classes/ranger/",
+            "label": "レンジャーの職業ページ"
+          }
+        ],
+        "sourceRefs": [
+          1,
+          2
+        ]
+      },
+      {
+        "id": "skills",
+        "heading": "スキル：毒を広げて爆発させる",
+        "paragraphs": [
+          "アセンダンシーではOverwhelming Toxicity、Path Seeker、Relentless Pursuit、Running Assaultを取ります。[source:1]"
+        ],
+        "bullets": [
+          "ガイドの本文には、ガスアロー、Toxic Growth、Vine Arrow、ディスペア、衰弱の存在感などの名前が出てきます。[source:1]",
+          "リネージュサポートでは、ガルカーンの決意とリグワルドの獰猛の名前が挙がっています。[source:1]",
+          "どのスキルにどのサポートをつなぐかは、ガイドの画面で確認してください。"
+        ],
+        "links": [
+          {
+            "href": "/guides/ailments/",
+            "label": "状態異常（毒）"
+          },
+          {
+            "href": "/guides/lineage-supports/",
+            "label": "リネージュサポート"
+          }
+        ],
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "id": "defence",
+        "heading": "守り：回避が中心",
+        "paragraphs": [
+          "回避を主な守りにし、回避とエナジーシールドの混合のベースを使います。ゴーストダンスとウィンドダンサー、耐性75%の確保、移動速度、盲目も守りに含まれます。[source:1]"
+        ],
+        "links": [
+          {
+            "href": "/guides/persistent-buffs/",
+            "label": "永続バフ（ウィンドダンサー・ゴーストダンス）"
+          },
+          {
+            "href": "/guides/resistance/",
+            "label": "耐性の上げ方"
+          }
+        ],
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "id": "gear",
+        "heading": "装備とマナの注意点",
+        "paragraphs": [
+          "ガイドは、Slivertongueはレベル39から装備できるので、買えるなら買うことを勧めています。[source:1]",
+          "マナが問題になりやすく、最低でも「倒したときにマナを2%回復する」サファイア（ジュエル）が必要だと書かれています。[source:1]"
+        ],
+        "bullets": [
+          "ほかに、Plaguefinger、メガロマニアック、ヘッドハンターなどの名前も挙がっています。[source:1]"
+        ],
+        "links": [
+          {
+            "href": "/guides/mana-problem/",
+            "label": "マナが足りないときの対処"
+          },
+          {
+            "href": "/builds/",
+            "label": "当サイトのビルド一覧"
+          }
+        ],
+        "sourceRefs": [
+          1
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "毒弓ビルドのアセンダンシーは？",
+        "answer": "Maxrollのガイドでは、レンジャーのパスファインダーです。[source:1]"
+      },
+      {
+        "question": "毒弓ビルドはワンボタンで遊べますか？",
+        "answer": "Maxrollのガイドは、装備がそろうにつれて複数のボタンを使う形からワンボタンで掃除できる形に変わると説明しています。[source:1]"
+      }
+    ],
+    "sources": [
+      {
+        "name": "Maxroll：Poisonburst Arrow Pathfinder Build Guide（2026年9月8日更新）",
+        "url": "https://maxroll.gg/poe2/build-guides/poisonburst-arrow-pathfinder",
+        "checkedAt": "2026-12-07",
+        "supports": "パスファインダーのビルドであること、取るアセンダンシー、毒で敵を爆発させる仕組みとワンボタンへの変化、守りの構成、Slivertongueの装備レベル、マナの注意点、挙がっているユニーク。"
+      },
+      {
+        "name": "PoE2DB日本語版：ポイズンバーストアロー（非公式ゲームデータ）",
+        "url": "https://poe2db.tw/jp/Poisonburst_Arrow",
+        "checkedAt": "2026-12-07",
+        "supports": "スキルの日本語名。"
+      }
+    ],
+    "related": [
+      {
+        "href": "/ascendancies/pathfinder/",
+        "label": "パスファインダー"
+      },
+      {
+        "href": "/guides/ailments/",
+        "label": "状態異常"
+      },
+      {
+        "href": "/builds/",
+        "label": "ビルド一覧"
+      }
+    ],
+    "revisionNotes": [
+      {
+        "date": "2026-12-07",
+        "summary": "Maxrollのガイドをもとに、毒弓（ポイズンバーストアロー）ビルドの要点をまとめて公開。"
       }
     ]
   }
