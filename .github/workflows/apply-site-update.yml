@@ -11,6 +11,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Download site-update.zip from latest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download --pattern 'site-update.zip'
       - name: Apply verified site files
         run: |
           test -f site-update.zip
