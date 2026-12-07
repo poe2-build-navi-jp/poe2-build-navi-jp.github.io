@@ -18,7 +18,7 @@ export const legacyContentHash=html=>digest(contentText(html));
 // guide shortcuts) changes whenever another page is added. It is not this page's own content, so it does
 // not move this page's date (hash version 3). Version 2 hashed it; recordPageDate migrates without a new date.
 const NAVIGATION=[
- /<!-- (term-links|entity-links|entity-reference|ascendancy-links|note-paid|strategy-link|trouble-guides):start -->[\s\S]*?<!-- \1:end -->/g,
+ /<!-- (term-links|entity-links|entity-reference|ascendancy-links|articles-links|note-paid|strategy-link|trouble-guides):start -->[\s\S]*?<!-- \1:end -->/g,
  /<aside class="next-box"[^>]*>[\s\S]*?<\/aside>/g,
  /<div[^>]*class="related-links"[^>]*>[\s\S]*?<\/div>/g
 ];

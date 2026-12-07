@@ -8,6 +8,9 @@ const strategyGuides=JSON.parse(await readFile(resolve(root,"data/strategy-guide
 const enBuildIds=new Set(Object.keys(JSON.parse(await readFile(resolve(root,"data/builds-en.json"),"utf8"))));
 const coreEntities=JSON.parse(await readFile(resolve(root,'data/core-entities.json'),'utf8'));
 const ascendancies=JSON.parse(await readFile(resolve(root,"data/ascendancies.json"),"utf8")).ascendancies;
+// Free-form articles (data/articles/*.md); the list page joins the sitemap with the first article.
+const articles=await (await import("./articles.mjs")).loadArticles(root);
+const articlePaths=articles.length?["/articles/",...articles.map(a=>a.path)]:[];
 const base=site.baseUrl;
 const indexableBuilds=builds.filter(x=>x.status==="verified");
 const noindex=new Set(JSON.parse(await readFile(resolve(root,"data/noindex.json"),"utf8")).paths);
@@ -16,7 +19,7 @@ const noindex=new Set(JSON.parse(await readFile(resolve(root,"data/noindex.json"
 for(const oldPath of Object.keys(JSON.parse(await readFile(resolve(root,"data/moved.json"),"utf8")).pages))noindex.add(oldPath);
 // Utility pages (/search/ and /name-index/) stay live and reachable inside the site, but they are
 // tools rather than content pages, so they are deliberately left out of the sitemap list below.
-const urls=[...new Set(["/","/simulator/","/en/simulator/","/community/","/en/community/","/skills/","/equipment/","/ascendancies/",...ascendancies.map(a=>`/ascendancies/${a.slug}/`),...coreEntities.map(e=>`/${e.kind==='skill'?'skills':'equipment'}/${e.slug}/`),"/builds/","/classes/","/leveling/","/gear-check/","/class-check/","/beginner-guide/","/beginner-builds/","/guides/","/dictionary/","/tier-list/","/league-starter/","/best-builds/","/poe2-1-0/","/issues/","/about/","/editorial-policy/","/rating-criteria/","/privacy/","/terms/","/site-map/",...classes.map(x=>`/classes/${x.slug}/`),...indexableBuilds.map(x=>`/builds/${x.classSlug}/${x.slug}/`),"\/en\/builds\/",...indexableBuilds.filter(x=>enBuildIds.has(x.id)).map(x=>`/en/builds/${x.classSlug}/${x.slug}/`),...guides.map(x=>`/guides/${x.slug}/`),...strategyGuides.map(x=>`/guides/${x.slug}/`),...terms.map(x=>`/dictionary/${x.slug}/`),...seoPages.map(x=>x.path)])].filter(path=>!noindex.has(path));
+const urls=[...new Set(["/","/simulator/","/en/simulator/","/community/","/en/community/","/skills/","/equipment/","/ascendancies/",...ascendancies.map(a=>`/ascendancies/${a.slug}/`),...articlePaths,...coreEntities.map(e=>`/${e.kind==='skill'?'skills':'equipment'}/${e.slug}/`),"/builds/","/classes/","/leveling/","/gear-check/","/class-check/","/beginner-guide/","/beginner-builds/","/guides/","/dictionary/","/tier-list/","/league-starter/","/best-builds/","/poe2-1-0/","/issues/","/about/","/editorial-policy/","/rating-criteria/","/privacy/","/terms/","/site-map/",...classes.map(x=>`/classes/${x.slug}/`),...indexableBuilds.map(x=>`/builds/${x.classSlug}/${x.slug}/`),"\/en\/builds\/",...indexableBuilds.filter(x=>enBuildIds.has(x.id)).map(x=>`/en/builds/${x.classSlug}/${x.slug}/`),...guides.map(x=>`/guides/${x.slug}/`),...strategyGuides.map(x=>`/guides/${x.slug}/`),...terms.map(x=>`/dictionary/${x.slug}/`),...seoPages.map(x=>x.path)])].filter(path=>!noindex.has(path));
 const {ROADMAP_BUILD_IDS}=await import("./roadmap-builds.mjs");
 const priorityBuildIds=new Set(ROADMAP_BUILD_IDS);
 const imageMap=new Map([
