@@ -2094,7 +2094,7 @@
   },
   {
     "slug": "interlude-walkthrough",
-    "title": "PoE2 間幕攻略｜3地域の進め方・ボス・報酬とエンドゲーム解放",
+    "title": "間幕（幕間）攻略｜3地域の進め方・ボス・報酬とエンドゲーム解放",
     "summary": "PoE2の間幕（Interlude）をAct4クリア後から解説。オガム・ヴァスティリ・クリアールの順番、必須ルートと任意報酬、リサラ・アズマディなどのボス対策、3地域完了後のエンドゲーム移行を確認できます。",
     "category": "campaign",
     "actions": [
@@ -5743,7 +5743,7 @@
   },
   {
     "slug": "pinnacle-bosses",
-    "title": "PoE2終盤ボス攻略｜灰のアービター・ゼシュトの予兆と避け方",
+    "title": "ピナクルボス攻略｜灰のアービター・ゼシュトの予兆と避け方",
     "summary": "代表的な終盤ボス2体で、見えた予兆に対してどこへ動くかを整理。長い攻撃を欲張らず、回避後の短い反撃から練習します。",
     "category": "endgame",
     "actions": [
@@ -10700,6 +10700,10 @@
       {
         "href": "/guides/beginner-currency-farming/",
         "label": "売る素材と金策の収支を確認"
+      },
+      {
+        "href": "/guides/external-tools/",
+        "label": "便利な外部ツールまとめ"
       }
     ],
     "tocLabel": "目次を開く：検索・交換・取引前の確認"
@@ -10891,6 +10895,310 @@
       {
         "href": "/guides/waystones-tablets/",
         "label": "ウェイストーンと石板の使い方"
+      },
+      {
+        "href": "/guides/external-tools/",
+        "label": "便利な外部ツールまとめ"
+      }
+    ]
+  },
+  {
+    "slug": "external-tools",
+    "title": "便利な外部ツール・サイトまとめ｜PoB2・PoE2DB・フィルター・トレード",
+    "metaDescription": "PoE2で使われる外部ツールとサイトを、できることと料金・注意点で整理。ビルドプランナーのPath of Building 2、日本語のデータベースPoE2DB、公式トレードの非同期取引、ルートフィルターのFilterBladeとNeverSinkをまとめます。",
+    "summary": "ビルドを組むならPath of Building 2、ゲームのデータを日本語で調べるならPoE2DB、アイテムの売買は公式トレード、拾う物の見分けはルートフィルターが基本です。それぞれできることと注意点を確認します。",
+    "category": "basics",
+    "version": "参照：2026-12-07時点の各ツールの公開ページ。ツール側の更新で変わることがあります",
+    "checkedAt": "2026-12-07",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "evidenceNote": "各ツールの説明は、それぞれの公式ページ・GitHubのREADME・GGG公式FAQで確認しました。運営者が全機能を試した記録ではありません。確認できなかったツールは、その旨を書いています。",
+    "structuredCitations": true,
+    "keywords": [
+      "外部ツール",
+      "ツール",
+      "Path of Building",
+      "PoB",
+      "PoB2",
+      "ビルドプランナー",
+      "PoE2DB",
+      "db",
+      "トレード",
+      "マーチャントタブ",
+      "ルートフィルター",
+      "FilterBlade",
+      "NeverSink",
+      "wiki",
+      "ninja"
+    ],
+    "actions": [
+      "ビルドを試算するならPath of Building 2（無料）を入れ、キャラクターから読み込む",
+      "アイテムの売買は公式トレードとマーチャントタブ（非同期取引）を使う",
+      "ルートフィルターはNeverSinkの無料フィルターを、ゲーム内のフィルター一覧か FilterBlade から入れる"
+    ],
+    "quickLinks": [
+      {
+        "href": "#overview",
+        "label": "1. 一覧"
+      },
+      {
+        "href": "#pob",
+        "label": "2. Path of Building 2"
+      },
+      {
+        "href": "#poe2db",
+        "label": "3. PoE2DB"
+      },
+      {
+        "href": "#trade",
+        "label": "4. 公式トレード"
+      },
+      {
+        "href": "#filter",
+        "label": "5. ルートフィルター"
+      },
+      {
+        "href": "#others",
+        "label": "6. そのほか"
+      }
+    ],
+    "scope": "Path of Building 2とNeverSinkはGitHubのREADME、PoE2DBとFilterBladeは各サイトのトップページ、トレードはGGG公式の非同期取引FAQ（2025年8月25日）で確認しました（2026-12-07）。",
+    "verification": {
+      "method": "各ツールの公式ページ・GitHubのREADME・GGG公式FAQを照合。",
+      "confirmed": "Path of Building 2が無料・オープンソースのオフライン用ビルドプランナーで、キャラクターからの読み込みと共有コードに対応すること。PoE2DBが日本語を含む11言語のデータサイトであること。マーチャントタブの価格と、購入者がゴールドを払うこと。FilterBladeとNeverSinkのフィルターの入れ方と料金。",
+      "unverified": "poe.ninjaの内容、PoE2 Wikiの内容（取得できず）、Path of Building 2の日本語表示の有無、Maxrollのプランナーの機能、公式トレードサイトの画面（取得できず）。"
+    },
+    "sections": [
+      {
+        "id": "overview",
+        "heading": "一覧：何に使うか",
+        "paragraphs": [
+          "よく使われるツールを、目的ごとに並べました。どれもGGG（ゲームの開発元）の公式ツールではなく、公式トレードだけがGGGのサービスです。[source:1][source:2][source:3][source:4][source:5]"
+        ],
+        "table": {
+          "caption": "PoE2の主な外部ツール・サイト",
+          "headers": [
+            "ツール",
+            "できること",
+            "料金"
+          ],
+          "rows": [
+            [
+              "Path of Building 2（PoB2）",
+              "ビルドの試算。キャラクターからの読み込み、共有コード",
+              "無料（オープンソース）"
+            ],
+            [
+              "PoE2DB",
+              "アイテム・モッド・クエスト・パッシブなどのデータを日本語で調べる",
+              "トップページに記載なし（Patreonでの支援あり）"
+            ],
+            [
+              "公式トレード（非同期取引）",
+              "マーチャントタブに出品された装備の売買",
+              "マーチャントタブは有料（1枠40ポイント）"
+            ],
+            [
+              "FilterBlade",
+              "NeverSinkのフィルターをブラウザで編集し、アカウントに同期",
+              "基本は無料。自動同期は有料機能"
+            ],
+            [
+              "NeverSinkのフィルター",
+              "価値のある物を色・音・アイコンで目立たせる",
+              "無料（更新も無料）"
+            ]
+          ]
+        },
+        "links": [
+          {
+            "href": "/simulator/",
+            "label": "このサイトのビルドシミュレーター"
+          }
+        ],
+        "sourceRefs": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "pob",
+        "heading": "Path of Building 2：オフラインのビルドプランナー",
+        "paragraphs": [
+          "Path of Building 2（PoB2）は、PoE2用のオフラインのビルドプランナーです。GitHubのリリースページから、インストーラーか持ち運び用のzipを入手します。ライセンスはMITで、無料で使えます。[source:1]"
+        ],
+        "bullets": [
+          "既存のキャラクターから、パッシブツリー・アイテム・スキルを読み込めます。[source:1]",
+          "共有コードを作って、ほかの人とビルドを共有できます。[source:1]",
+          "公式サイトとPoEPlanner.comのパッシブツリーのリンクを読み込めます。ゲーム内のアイテムは、コピーして貼り付けるだけで追加できます。[source:1]",
+          "日本語で表示できるかは、READMEに書かれていません。"
+        ],
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
+        "id": "poe2db",
+        "heading": "PoE2DB：ゲームのデータを日本語で調べる",
+        "paragraphs": [
+          "PoE2DBは、PoE2のゲームデータを調べられるサイトです。日本語版があり、アイテム・モッド・クエスト・パッシブツリー・エンドゲームのコンテンツなどのメニューがあります。[source:2]",
+          "言語は日本語・英語・繁体字・簡体字・韓国語・ロシア語・フランス語・ドイツ語・タイ語・ポルトガル語・スペイン語の11種類です。このサイトの攻略記事でも、日本語名の確認にPoE2DBを使っています。[source:2]"
+        ],
+        "bullets": [
+          "GGGの公式サイトではありません。数値はゲーム内の表示で確認してください。"
+        ],
+        "sourceRefs": [
+          2
+        ]
+      },
+      {
+        "id": "trade",
+        "heading": "公式トレード：マーチャントタブで売り買いする",
+        "paragraphs": [
+          "PoE2の装備の売買には、公式の非同期取引（マーチャントタブ）が使えます。以下は公式FAQ（2025年8月25日）の内容で、その後に変わっている可能性があります。[source:3]"
+        ],
+        "bullets": [
+          "マーチャントタブは1枠40ポイント、6枠のセットは200ポイントです。[source:3]",
+          "カレンシー交換で扱えるアイテム（通貨）は、マーチャントタブでは売買できません。[source:3]",
+          "購入する人がゴールドを払います。出品と売却に、売る人のゴールドはかかりません。[source:3]",
+          "売上は、隠れ家のアンジュで「Manage Shop」から受け取ります。同じ品物は、先に取引を終えた人が手に入れます。[source:3]",
+          "家庭用ゲーム機でも使えます。[source:3]"
+        ],
+        "links": [
+          {
+            "href": "/guides/trade/",
+            "label": "トレードのやり方"
+          }
+        ],
+        "sourceRefs": [
+          3
+        ]
+      },
+      {
+        "id": "filter",
+        "heading": "ルートフィルター：拾う物を見分けやすくする",
+        "paragraphs": [
+          "ルートフィルターは、落ちたアイテムの表示を変えて、価値のある物を見つけやすくするものです。NeverSinkのフィルターは、色・音・マップのアイコン・光の柱で目立つ装備を強調します。フィルターは無料で、更新も無料です。[source:5]",
+          "FilterBladeは、NeverSinkのフィルターをもとにしたオンラインの編集サイトです。作ったフィルターは、ダウンロードするか、PoEのアカウントに同期して使います。ダウンロードしたファイルは家庭用ゲーム機では使えません。自動同期は有料機能です。[source:4]"
+        ],
+        "steps": [
+          "ゲーム内のフィルター一覧（FILTER LADDER）から購読するか、FilterBladeで作ってアカウントに同期する。[source:4][source:5]",
+          "ファイルで入れる場合は、Windowsでは「ドキュメント\\My Games\\Path of Exile 2」のフォルダに置く。[source:5]",
+          "ゲーム内で Escape → Options → Game → Filters を開き、一覧からフィルターを選ぶ。[source:5]"
+        ],
+        "links": [
+          {
+            "href": "/guides/loot-filter/",
+            "label": "ルートフィルターの使い方"
+          }
+        ],
+        "sourceRefs": [
+          4,
+          5
+        ]
+      },
+      {
+        "id": "others",
+        "heading": "そのほかのサイト（確認できた範囲）",
+        "bullets": [
+          "PathofExile.gg：攻略・ビルド・Tier表・ニュースのサイトです。メニューにアトラスツリー、ビルド、ルートフィルター、パッシブツリーのプランナーがあります。[source:6]",
+          "Maxroll：PoE2用のプランナーのページがあります。機能の説明はページから取得できなかったため、内容は未確認です。[source:7]",
+          "PoE2 Wiki：今回は取得できず、内容を確認できていません。",
+          "poe.ninja：このサイトでは内容を確認できていないため、説明は載せていません。"
+        ],
+        "sourceRefs": [
+          6,
+          7
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "PoE2のビルドプランナーはどれを使えばいい？",
+        "answer": "無料で使えて、キャラクターからの読み込みと共有コードに対応しているPath of Building 2が基本です。[source:1]"
+      },
+      {
+        "question": "PoE2DBは公式サイトですか？",
+        "answer": "公式サイトではありません。日本語を含む11言語でゲームのデータを調べられるサイトです。[source:2]"
+      },
+      {
+        "question": "マーチャントタブはいくらですか？",
+        "answer": "公式FAQ（2025年8月）では、1枠40ポイント、6枠のセットが200ポイントです。[source:3]"
+      },
+      {
+        "question": "ルートフィルターは無料ですか？",
+        "answer": "NeverSinkのフィルターは無料で、更新も無料です。FilterBladeの自動同期は有料機能です。[source:4][source:5]"
+      }
+    ],
+    "sources": [
+      {
+        "name": "GitHub：Path of Building 2（PathOfBuilding-PoE2）README",
+        "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+        "checkedAt": "2026-12-07",
+        "supports": "オフラインのビルドプランナーであること、リリースページからの入手、MITライセンス、キャラクターからの読み込み、共有コード、パッシブツリーのリンクとアイテムの貼り付け。"
+      },
+      {
+        "name": "PoE2DB日本語版トップページ（非公式ゲームデータ）",
+        "url": "https://poe2db.tw/jp/",
+        "checkedAt": "2026-12-07",
+        "supports": "日本語のデータサイトであること、主なメニュー、11言語、Patreonへのリンク。"
+      },
+      {
+        "name": "GGG公式：Asynchronous Trade FAQ（2025年8月25日）",
+        "url": "https://www.pathofexile.com/forum/view-thread/3828185",
+        "checkedAt": "2026-12-07",
+        "supports": "マーチャントタブの価格、通貨は対象外、購入者のゴールド負担、売上の受け取り、先着、家庭用ゲーム機での利用。"
+      },
+      {
+        "name": "FilterBlade",
+        "url": "https://www.filterblade.xyz/",
+        "checkedAt": "2026-12-07",
+        "supports": "NeverSinkのフィルターをもとにしたオンライン編集サイト、ダウンロードとアカウント同期、家庭用ゲーム機での制限、自動同期は有料。"
+      },
+      {
+        "name": "GitHub：NeverSink-Filter-for-PoE2 README",
+        "url": "https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2",
+        "checkedAt": "2026-12-07",
+        "supports": "色・音・アイコン・光の柱での強調、無料と更新の無料、ゲーム内のフィルター一覧での購読、Windowsのフォルダ、ゲーム内での選び方。"
+      },
+      {
+        "name": "PathofExile.gg",
+        "url": "https://pathofexile.gg/",
+        "checkedAt": "2026-12-07",
+        "supports": "サイトの内容とプランナーのメニュー。"
+      },
+      {
+        "name": "Maxroll：Path of Exile 2 Planner",
+        "url": "https://maxroll.gg/poe2/planner",
+        "checkedAt": "2026-12-07",
+        "supports": "PoE2用のプランナーのページがあること（機能は未確認）。"
+      }
+    ],
+    "related": [
+      {
+        "href": "/simulator/",
+        "label": "このサイトのビルドシミュレーター"
+      },
+      {
+        "href": "/guides/trade/",
+        "label": "トレードのやり方"
+      },
+      {
+        "href": "/guides/loot-filter/",
+        "label": "ルートフィルターの使い方"
+      },
+      {
+        "href": "/guides/currency-guide/",
+        "label": "通貨の使い道"
+      }
+    ],
+    "revisionNotes": [
+      {
+        "date": "2026-12-07",
+        "summary": "PoE2の主な外部ツール・サイトをまとめて公開。"
       }
     ]
   },
@@ -11806,7 +12114,7 @@
   },
   {
     "slug": "beginner-currency-farming",
-    "title": "初心者の金策｜低予算マップ周回・売る物・収支の確認",
+    "title": "初心者の金策・ファーム｜低予算マップ周回・売る物・収支の確認【0.5.5】",
     "summary": "キャンペーン後の装備資金づくりを、低予算で周回する手順、残す物・売る物、通貨交換、経費を引いた収支の見方で整理。30分の記録例は計算用の仮例で、運営者の収益実績ではありません。",
     "category": "crafting",
     "version": "0.5.5掲載構成",
@@ -19104,7 +19412,7 @@
     "version": "参照：2026-11-27時点の公式情報（0.5.5）。1.0で新しいリーグが始まります",
     "checkedAt": "2026-11-27",
     "publishedAt": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-07",
     "evidenceNote": "リーグの種類・期間・ハードコアの扱いはGGG公式の0.5.5パッチノートとForbidden Rites FAQで確認しました。チャレンジリーグとスタンダードの一般的な定義は、読んだ公式ページに書かれていなかったため、推測では補っていません。",
     "structuredCitations": true,
     "keywords": [
@@ -19119,7 +19427,8 @@
       "Solo Self-Found",
       "Forbidden Rites",
       "Runes of Aldur",
-      "プライベートリーグ"
+      "プライベートリーグ",
+      "チャレンジ"
     ],
     "actions": [
       "キャラクター選択画面で遊びたいリーグを選んでから新しいキャラクターを作る",
@@ -19140,8 +19449,12 @@
         "label": "3. ハードコアとSSF"
       },
       {
+        "href": "#challenges",
+        "label": "4. チャレンジ"
+      },
+      {
         "href": "#end",
-        "label": "4. 期間と1.0"
+        "label": "5. 期間と1.0"
       }
     ],
     "scope": "0.5.5のリーグの種類・期間・参加方法・ハードコアの扱い・プライベートリーグを、GGG公式の0.5.5パッチノート（2026年9月2日）とForbidden Rites FAQ（2026年8月30日）、1.0の公開告知（2026年8月25日）で確認しました（2026-11-27）。",
@@ -19253,6 +19566,44 @@
         ]
       },
       {
+        "id": "challenges",
+        "heading": "チャレンジ：リーグ限定の報酬",
+        "paragraphs": [
+          "チャレンジリーグには、そのリーグ専用のチャレンジがあります。0.5.5のForbidden Ritesでは、チャレンジを2・4・6・8個達成すると、リーグ限定の見た目の報酬がもらえます。[source:1]"
+        ],
+        "table": {
+          "caption": "Forbidden Ritesのチャレンジ報酬（0.5.5パッチノート）",
+          "headers": [
+            "達成数",
+            "報酬（英語名）"
+          ],
+          "rows": [
+            [
+              "2個",
+              "Locust Footprints"
+            ],
+            [
+              "4個",
+              "Locust Swarm Rare Finisher Effect"
+            ],
+            [
+              "6個",
+              "Wildwood Guardian Pet"
+            ],
+            [
+              "8個",
+              "Wildwood Affliction Level-up effect"
+            ]
+          ]
+        },
+        "bullets": [
+          "報酬の日本語名は未確認のため、英語名のまま載せています。"
+        ],
+        "sourceRefs": [
+          1
+        ]
+      },
+      {
         "id": "end",
         "heading": "リーグの期間と1.0",
         "paragraphs": [
@@ -19302,7 +19653,7 @@
         "name": "GGG公式：Content Update 0.5.5 - Path of Exile 2: Forbidden Rites パッチノート（2026年9月2日）",
         "url": "https://www.pathofexile.com/forum/view-thread/4000864",
         "checkedAt": "2026-11-27",
-        "supports": "スタンダード・ハードコア・SSFの版、メカニクスとアイテムが同じこと、プライベートリーグ、ハードコアで死ぬとスタンダード版に移ること、以前のキャラクターとRunes of Aldurリーグが残ること、Runes of Aldurの内容がスタンダードを含む常設になったこと。"
+        "supports": "スタンダード・ハードコア・SSFの版、メカニクスとアイテムが同じこと、プライベートリーグ、ハードコアで死ぬとスタンダード版に移ること、以前のキャラクターとRunes of Aldurリーグが残ること、Runes of Aldurの内容がスタンダードを含む常設になったこと。 チャレンジ2・4・6・8個の報酬（Locust Footprints・Locust Swarm Rare Finisher Effect・Wildwood Guardian Pet・Wildwood Affliction Level-up effect）。"
       },
       {
         "name": "GGG公式：Forbidden Rites FAQ（2026年8月30日）",
@@ -19343,6 +19694,10 @@
       {
         "date": "2026-11-27",
         "summary": "リーグの仕組み・0.5.5で遊べるリーグ・ハードコアとSSF・期間と1.0を公式情報でまとめて公開。"
+      },
+      {
+        "date": "2026-12-07",
+        "summary": "チャレンジとリーグ限定の報酬を追加。"
       }
     ]
   },

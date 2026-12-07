@@ -50,7 +50,7 @@
 .guide-reading .related-links a{font-size:1rem;line-height:1.65;min-height:48px;padding:.85rem}
 @media(min-width:900px){.guide-reading .guide-toc ol{columns:2;column-gap:2rem}.guide-reading .guide-toc li{break-inside:avoid}}
 @media(max-width:680px){
- .guide-reading .site-header{position:static}
+ .guide-reading .site-header{position:sticky}
  .guide-reading .article-page{padding:24px 18px 48px;font-size:17px}
  .guide-reading .breadcrumbs{font-size:.85rem;line-height:1.7;padding:12px 18px}
  .guide-reading .article-page :is(section,aside,li[id],h2[id],h3[id]){scroll-margin-top:20px}
