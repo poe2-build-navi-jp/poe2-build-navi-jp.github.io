@@ -20,6 +20,7 @@ const contentPaths = [
   "search/","name-index/","skills/","equipment/",
   ...JSON.parse(await read("data/core-entities.json")).map(e=>`${e.kind==='skill'?'skills':'equipment'}/${e.slug}/`),
   "ascendancies/",...JSON.parse(await read("data/ascendancies.json")).ascendancies.map((a) => `ascendancies/${a.slug}/`),
+  "articles/",...(await (await import("./articles.mjs")).loadArticles(root)).map((a) => a.path.slice(1)),
   ...JSON.parse(await read("data/dictionary.json")).map((term) => `dictionary/${term.slug}/`),
   ...JSON.parse(await read("data/guides.json")).map((guide) => `guides/${guide.slug}/`),
   ...JSON.parse(await read("data/strategy-guides.json")).map((guide) => `guides/${guide.slug}/`)
