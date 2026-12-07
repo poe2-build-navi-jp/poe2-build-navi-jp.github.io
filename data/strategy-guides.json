@@ -20462,7 +20462,10 @@
       "Forbidden Rites",
       "Runes of Aldur",
       "プライベートリーグ",
-      "チャレンジ"
+      "チャレンジ",
+      "ゲームモード",
+      "ワイプ",
+      "メンテナンス"
     ],
     "actions": [
       "キャラクター選択画面で遊びたいリーグを選んでから新しいキャラクターを作る",
@@ -20680,6 +20683,10 @@
       {
         "question": "SSFとハードコアは何が違いますか？",
         "answer": "ハードコアは死ぬとスタンダード版に移るルール、SSFは自分で拾ったものだけで進めるルールです。メカニクスとアイテムは同じです。[source:1]"
+      },
+      {
+        "question": "メンテナンスの情報はどこで見られますか？",
+        "answer": "公式フォーラムのパッチノートの欄（Early Access Patch Notes）に、「Server Maintenance」というスレッドで告知されます。例えば2026年10月21日の告知では、停止時間の目安は15〜20分でした。[source:4]"
       }
     ],
     "sources": [
@@ -20700,6 +20707,12 @@
         "url": "https://www.pathofexile.com/forum/view-thread/3999366",
         "checkedAt": "2026-11-27",
         "supports": "1.0の公開日（太平洋時間12月11日）。"
+      },
+      {
+        "name": "GGG公式：Server Maintenance（2026年10月21日）",
+        "url": "https://www.pathofexile.com/forum/view-thread/4011458",
+        "checkedAt": "2026-12-07",
+        "supports": "メンテナンスの告知が、公式フォーラムのパッチノート欄に「Server Maintenance」のスレッドとして投稿されること（この回の停止時間の目安は15〜20分）。"
       }
     ],
     "related": [
@@ -20732,6 +20745,10 @@
       {
         "date": "2026-12-07",
         "summary": "チャレンジとリーグ限定の報酬を追加。"
+      },
+      {
+        "date": "2026-12-07",
+        "summary": "メンテナンス情報の確認先をよくある質問に追加。"
       }
     ]
   },
