@@ -200,6 +200,12 @@
     ]
    },
    {
+    "heading": "1.0の新機能：死因の振り返り（デスリキャップ）",
+    "paragraphs": [
+     "GGGの2026年11月30日の公式告知によると、正式版1.0では、何に倒されたかを確認できる「Death Recap（死因の振り返り）」が追加されます。受けたダメージの種類ごとに、どれだけ軽減できたかの割合も表示されます。1.0では、まずこの画面で死因を確かめてから、下の確認順で見直すと早く原因を絞れます。"
+    ]
+   },
+   {
     "heading": "よくある失敗",
     "paragraphs": [
      "火力だけを優先して防御装備を長く更新しない、数字を確認せず一度に複数箇所を交換する、育成途中なのに完成構成だけを真似する、という失敗が起きやすいです。",
@@ -262,6 +268,11 @@
     "url": "https://poe2db.tw/us/Resistances",
     "checkedAt": "2026-10-25",
     "supports": "対応する属性の被ダメージを耐性が軽減し、装備・パッシブ等で補えるという説明。死亡原因の診断結果や固定合格値の根拠ではありません。"
+   },
+   {
+    "name": "GGG公式：Path of Exile 2 Full Release - Death Recap（2026年11月30日）",
+    "url": "https://www.pathofexile.com/forum/view-thread/4021629",
+    "checkedAt": "2026-12-07"
    }
   ],
   "evidence": {
@@ -1306,14 +1317,16 @@
     ]
    },
    {
-    "heading": "Mac版は正式リリース時に登場予定",
+    "heading": "Mac版の動作環境（12月11日〈太平洋時間〉に登場）",
     "bullets": [
-     "公式資料で確認できたチップの範囲：M2シリーズ以降、M1 Pro",
-     "Intel Macや無印M1で動くとは、この資料だけでは確認できません。"
+     "OS：macOS Ventura 13.0以降",
+     "チップ：Apple M1 Pro、M2以降",
+     "メモリ：8GB",
+     "ストレージ：170GBの空き容量",
+     "Intel Macについて、公式告知には記載がありません。"
     ],
     "paragraphs": [
-     "GGGの2026年11月のプレス資料は、Mac版が正式リリースに合わせて登場し、M2シリーズ以降とM1 Proのシステムをサポートすると案内しています。日本語の公式プレスリリースにもMacが対応先として記載されています。",
-     "以前Steamに掲載されていたIntel Mac向けの要件を、1.0の対応条件として引き継いではいません。macOSの最低バージョン、必要メモリ、機種別の動作は最終的な案内で確認してください。"
+     "GGGは2026年12月5日の公式告知で、正式リリースの12月11日（太平洋時間）から、Mac版を公式サイトの単体版とSteam版の両方でダウンロードできると案内しています。最低動作環境は次のとおりです。"
     ]
    },
    {
@@ -1443,6 +1456,11 @@
     "name": "GGG公式プレス資料：Mac版と対応チップの発表",
     "url": "https://docs.google.com/document/d/1miAVExDfT3xZArqbzOmSLiccTTtPJlLfSDYcQpIbv3U/edit?tab=t.8vjk0rdmue3f",
     "checkedAt": "2026-11-15"
+   },
+   {
+    "name": "GGG公式：Path of Exile 2: Mac Client Coming with the Full Release（2026年12月5日）",
+    "url": "https://www.pathofexile.com/forum/view-thread/4022317",
+    "checkedAt": "2026-12-07"
    }
   ]
  },
@@ -1805,9 +1823,18 @@
     ]
    },
    {
+    "heading": "1.0の新機能：入力の即時切り替えと一時停止",
+    "paragraphs": [
+     "GGGの2026年12月3日の公式告知によると、正式版1.0ではキーボード・マウスとコントローラーをすぐに切り替えられ、画面表示も使っている入力に合わせて変わります。コントローラーで遊びながら、インベントリやクラフトだけマウスで操作することもできます。",
+     "また、Escape（コントローラーでは同じ役割のボタン）で一時停止した状態のまま、アイテムやキャラクターのステータス、効いているバフ・デバフを確認できるようになります。"
+    ],
+    "bullets": [
+     "表示を1つの入力方法に固定できるかは、公式告知には書かれていません。"
+    ]
+   },
+   {
     "heading": "まだ確認できていないこと",
     "bullets": [
-     "PCでキーボード・マウスとコントローラーを切り替える具体的な手順（確認できる資料が取れなかったため未掲載）",
      "正式版1.0でのボタン配置や操作の変更",
      "Xbox用コントローラーなど、DualShock・DualSense以外の個別の対応状況"
     ],
@@ -1908,6 +1935,11 @@
     "name": "GGG日本語プレスリリース：新クラス・新リーグ・Mac版",
     "url": "https://prtimes.jp/main/html/rd/p/000000004.000188965.html",
     "checkedAt": "2026-11-15"
+   },
+   {
+    "name": "GGG公式：Path of Exile 2 Full Release - Hotswapping and Improvements to Pause（2026年12月3日）",
+    "url": "https://www.pathofexile.com/forum/view-thread/4022238",
+    "checkedAt": "2026-12-07"
    }
   ]
  },
