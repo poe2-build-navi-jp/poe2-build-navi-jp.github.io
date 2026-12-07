@@ -18478,6 +18478,300 @@
     ]
   },
   {
+    "slug": "druid-shapeshift",
+    "title": "ドルイドの変身（シェープシフト）｜熊・ウェアウルフ・ワイバーンのスキルとビルド",
+    "metaDescription": "PoE2のドルイドの変身（シェープシフト）を初心者向けに整理。熊・ウェアウルフ・ワイバーンの3形態で使えるスキル、変身のしかた、形態ごとのパッシブ、攻略サイトにある狼・熊のビルドガイドをまとめます。",
+    "summary": "ドルイドは、熊・ウェアウルフ・ワイバーンに変身して戦えます。形態ごとのスキル、変身のしかた、変身に関わるパッシブ、攻略サイトにあるビルドガイドを確認します。",
+    "category": "basics",
+    "version": "参照：2026-12-07時点の資料（0.5.5）。1.0で変わる可能性があります",
+    "checkedAt": "2026-12-07",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "evidenceNote": "形態とスキル・パッシブの日本語名はPoE2DB日本語版のシェープシフトの項目、変身の扱いとビルドはMaxrollの変身ドルイドの育成ガイド（0.5.5）・ビルドTier表とPoE Vaultのガイドで確認しました。運営者が全形態を試した記録ではありません。",
+    "structuredCitations": true,
+    "keywords": [
+      "ドルイド",
+      "変身",
+      "シェープシフト",
+      "熊",
+      "クマ",
+      "ウェアウルフ",
+      "狼",
+      "ワイバーン",
+      "ランページ",
+      "パウンス",
+      "ビルド"
+    ],
+    "actions": [
+      "変身用のスキルを使うと、その形態に変わる。ウェアウルフのスキルを使うと、別のスキルを使うまでその姿のまま",
+      "熊はスラムで殴る近接、ウェアウルフは素早い攻撃、ワイバーンは炎の攻撃と、形態ごとにスキルが分かれている",
+      "ビルドを選ぶときは、攻略サイトのガイドがある熊・狼のビルドから始めると情報を追いやすい"
+    ],
+    "quickLinks": [
+      {
+        "href": "#forms",
+        "label": "1. 3つの形態"
+      },
+      {
+        "href": "#skills",
+        "label": "2. 形態ごとのスキル"
+      },
+      {
+        "href": "#passives",
+        "label": "3. 変身のパッシブ"
+      },
+      {
+        "href": "#builds",
+        "label": "4. ビルドガイド"
+      }
+    ],
+    "scope": "形態・スキル・パッシブはPoE2DB日本語版のシェープシフトとドルイドの項目、変身の扱いとビルドはMaxrollの変身ドルイドの育成ガイド（2026年9月4日更新、0.5.5）・ビルドTier表（11月3日更新）とPoE Vaultのドルイドのガイド一覧で確認しました（2026-12-07）。",
+    "verification": {
+      "method": "PoE2DB日本語版のシェープシフト・ドルイドの項目、Maxrollの変身ドルイドの育成ガイドとビルドTier表、PoE Vaultのドルイドのガイドを照合。",
+      "confirmed": "熊・ウェアウルフ・ワイバーンの3形態と、それぞれのスキルの日本語名。パウンスでウェアウルフ、ランページで熊に変身すること。形態に関わるパッシブの効果。Maxroll・PoE Vaultにある狼・熊のビルドガイドと、MaxrollのTier表での扱い。",
+      "unverified": "各スキルの必要レベル、変身中に使えないスキルの一般的なルール、ワイバーンが主役のビルドガイド、1.0での変更点。"
+    },
+    "sections": [
+      {
+        "id": "forms",
+        "heading": "3つの形態：熊・ウェアウルフ・ワイバーン",
+        "paragraphs": [
+          "ドルイドは、熊（クマ）・ウェアウルフ・ワイバーンに変身して戦えます。PoE2DBのドルイドの説明は「熊として敵を叩き潰せ。ウェアウルフとして敵を切り裂け。ワイバーンとして敵を焼き払え。」です。[source:1]",
+          "変身は、形態のついたスキルを使うと起こります。たとえばパウンスはウェアウルフに変身して指定した場所に跳び、ランページは熊に変身して前方へ突撃します。[source:2]"
+        ],
+        "bullets": [
+          "Maxrollのガイドは、ウェアウルフのスキルを使うと、別のスキルを使うまでその姿のままだと説明しています。[source:3]",
+          "変身中に使えないスキルの一般的なルールは、資料で確認できていません。スキルごとの説明（例：変身中でも使えるトーテム）は個別に書かれています。[source:2]"
+        ],
+        "links": [
+          {
+            "href": "/classes/druid/",
+            "label": "ドルイドの特徴とビルド"
+          }
+        ],
+        "sourceRefs": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "skills",
+        "heading": "形態ごとのスキル（PoE2DB日本語版）",
+        "paragraphs": [
+          "PoE2DBのシェープシフトの項目に載っているスキルを、形態ごとに分けました。[source:2]"
+        ],
+        "table": {
+          "caption": "形態ごとの主なスキル",
+          "headers": [
+            "形態",
+            "スキル"
+          ],
+          "rows": [
+            [
+              "熊（クマ）",
+              "モール、フューリアススラム、フェロシアスロア、ランページ、フューリーオブザマウンテン、ウォーキングカラミティ、モルテンクラッシュ"
+            ],
+            [
+              "ウェアウルフ",
+              "パウンス、シュレッド、クロススラッシュ、ルナーアサルト、ルナーブレッシング、アークティックハウル"
+            ],
+            [
+              "ワイバーン",
+              "ローリングマグマ、レンド、ウィングブラスト、オイルバラージ、フレイムブレス、デバウアー"
+            ]
+          ]
+        },
+        "bullets": [
+          "スキルを手に入れる時期（必要レベル）は、資料で確認できていません。ゲーム内のジェムの表示で確認してください。"
+        ],
+        "links": [
+          {
+            "href": "/guides/skill-gems/",
+            "label": "スキルジェムの基本"
+          }
+        ],
+        "sourceRefs": [
+          2
+        ]
+      },
+      {
+        "id": "passives",
+        "heading": "変身に関わるパッシブ",
+        "paragraphs": [
+          "パッシブツリーには、変身中だけ効くノードがあります。代表的なものです。[source:2]"
+        ],
+        "table": {
+          "caption": "変身中に効くパッシブ（PoE2DB日本語版）",
+          "headers": [
+            "ノード",
+            "効果"
+          ],
+          "rows": [
+            [
+              "Spirit of the Wolf",
+              "シェープシフト状態の間、クリティカルヒット率が20%増加"
+            ],
+            [
+              "Hide of the Bear",
+              "シェープシフト状態の間、アーマーが40%増加"
+            ],
+            [
+              "Spirit of the Wyvern",
+              "シェープシフト状態の間、元素ダメージが25%増加"
+            ]
+          ]
+        },
+        "bullets": [
+          "ノードの日本語名は資料で確認できなかったため、英語名で載せています。効果の数値はPoE2DBの記載です。[source:2]"
+        ],
+        "links": [
+          {
+            "href": "/guides/passive-tree/",
+            "label": "パッシブツリーの振り方"
+          }
+        ],
+        "sourceRefs": [
+          2
+        ]
+      },
+      {
+        "id": "builds",
+        "heading": "ビルドガイド：狼と熊が中心",
+        "paragraphs": [
+          "攻略サイトにある、変身を使うドルイドのビルドガイドです。ワイバーンが主役のガイドは、今回調べた範囲では見つかりませんでした。[source:3][source:4][source:5]"
+        ],
+        "table": {
+          "caption": "変身を使う主なビルドガイド",
+          "headers": [
+            "ガイド",
+            "形態・アセンダンシー",
+            "ポイント"
+          ],
+          "rows": [
+            [
+              "Maxroll：The Shapeshift Druid Leveling Guide（0.5.5）",
+              "熊・ウェアウルフ／シャーマン",
+              "育成用。パウンス・モール・ランページなどを使う。"
+            ],
+            [
+              "Maxroll：Demon Calamity Bear Shaman",
+              "熊／シャーマン",
+              "MaxrollのリーグスタートTier表でB。"
+            ],
+            [
+              "Maxroll：Lunar Assault Werewolf Oracle（0.5.5）",
+              "ウェアウルフ／オラクル",
+              "エンドゲーム用。"
+            ],
+            [
+              "PoE Vault：Werewolf Oracle Leveling Build（0.5.5）",
+              "ウェアウルフ／オラクル",
+              "シュレッド・ルナーアサルト・パウンスなどと狼のミニオンを使う育成ガイド。"
+            ]
+          ]
+        },
+        "bullets": [
+          "MaxrollのリーグスタートTier表（11月3日更新）に載っている変身ビルドは、Demon Calamity Shaman（B）だけです。[source:4]",
+          "このサイトのドルイドの育成ガイドは、変身を使わないオラクルのビルド（植物・グリムピラー・フロストボルト＋コメット）です。"
+        ],
+        "links": [
+          {
+            "href": "/guides/build-tier-list/",
+            "label": "最強ビルドTier表"
+          },
+          {
+            "href": "/ascendancies/shaman/",
+            "label": "シャーマンの特徴"
+          },
+          {
+            "href": "/ascendancies/oracle/",
+            "label": "オラクルの特徴"
+          }
+        ],
+        "sourceRefs": [
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "ドルイドはどうやって変身しますか？",
+        "answer": "形態のついたスキルを使うと変身します。パウンスでウェアウルフ、ランページで熊に変身します。[source:2]"
+      },
+      {
+        "question": "変身した後、元に戻るには？",
+        "answer": "Maxrollのガイドは、ウェアウルフのスキルを使うと、別のスキルを使うまでその姿のままだと説明しています。[source:3]"
+      },
+      {
+        "question": "ワイバーンのおすすめビルドは？",
+        "answer": "今回調べたMaxroll・PoE Vaultでは、ワイバーンが主役のビルドガイドは見つかりませんでした。"
+      },
+      {
+        "question": "変身ドルイドは強いですか？",
+        "answer": "MaxrollのリーグスタートTier表（0.5.5）では、熊のDemon Calamity ShamanがBです。ほかの変身ビルドはTier表に載っていません。[source:4]"
+      }
+    ],
+    "sources": [
+      {
+        "name": "PoE2DB日本語版：ドルイド（非公式ゲームデータ）",
+        "url": "https://poe2db.tw/jp/Druid",
+        "checkedAt": "2026-12-07",
+        "supports": "ドルイドの変身の説明（熊・ウェアウルフ・ワイバーン）。"
+      },
+      {
+        "name": "PoE2DB日本語版：シェープシフト（非公式ゲームデータ）",
+        "url": "https://poe2db.tw/jp/Shapeshift",
+        "checkedAt": "2026-12-07",
+        "supports": "形態ごとのスキルの日本語名、パウンス・ランページでの変身、変身中に効くパッシブの効果、スキルごとの注意。"
+      },
+      {
+        "name": "Maxroll：The Shapeshift Druid Leveling Guide（ZiggyD、2026年9月4日更新、0.5.5）",
+        "url": "https://maxroll.gg/poe2/build-guides/the-shapeshift-druid-leveling-guide",
+        "checkedAt": "2026-12-07",
+        "supports": "シャーマンでの熊・ウェアウルフの育成、使うスキル、ウェアウルフのスキルを使うと別のスキルを使うまでその姿のままであること。"
+      },
+      {
+        "name": "Maxroll：League Starter Build Tier List（0.5.5、2026年11月3日更新）",
+        "url": "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list",
+        "checkedAt": "2026-12-07",
+        "supports": "Demon Calamity ShamanがB。ほかの変身ビルドは載っていないこと。"
+      },
+      {
+        "name": "PoE Vault（Icy Veins）：ドルイドのガイド一覧・Werewolf Oracle Leveling Build",
+        "url": "https://www.poe-vault.com/poe2/druid/oracle/werewolf-leveling-build",
+        "checkedAt": "2026-12-07",
+        "supports": "ウェアウルフのオラクルの育成ガイド（使うスキルと狼のミニオン）。"
+      }
+    ],
+    "related": [
+      {
+        "href": "/classes/druid/",
+        "label": "ドルイドの特徴とビルド"
+      },
+      {
+        "href": "/ascendancies/shaman/",
+        "label": "シャーマン"
+      },
+      {
+        "href": "/ascendancies/oracle/",
+        "label": "オラクル"
+      },
+      {
+        "href": "/guides/build-tier-list/",
+        "label": "最強ビルドTier表"
+      }
+    ],
+    "revisionNotes": [
+      {
+        "date": "2026-12-07",
+        "summary": "熊・ウェアウルフ・ワイバーンの形態とスキル、変身のパッシブ、ビルドガイドをまとめて公開。"
+      }
+    ]
+  },
+  {
     "slug": "ailments",
     "title": "状態異常の仕組みと対策｜感電・冷却・凍結・発火・麻痺・出血・毒とチャーム",
     "metaDescription": "PoE2の状態異常（感電・冷却・凍結・発火・麻痺・出血・毒）の効果と持続時間、付与される確率の決まり方、凍結やスタンの蓄積と閾値、解凍・接地・消火・止血・解毒・石のチャームでの対策を初心者向けにまとめます。",
