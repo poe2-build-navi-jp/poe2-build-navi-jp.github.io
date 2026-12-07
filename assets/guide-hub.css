@@ -173,7 +173,7 @@
 .guide-patch{margin-top:32px;font-size:.85rem}.guide-sources{font-size:.9rem}
 .guide-sources summary{min-height:44px}
 @media(max-width:700px){
- .guide-hub .site-header{position:static}
+ .guide-hub .site-header{position:sticky}
  .guide-hub .site-nav{gap:0 14px;justify-content:flex-start}
  .guide-hub .site-nav a{min-height:44px;display:inline-flex;align-items:center}
  .guide-hub .article-page{padding:20px 18px 48px}
@@ -212,3 +212,5 @@
 /* Layout fix 2026-11-19: the card action bar is a full-width bottom row,
    not the 18px side column of the hub card grid. */
 .guide-hub .content-card .guide-card-action{grid-column:1/-1}
+/* Operator play records: closed by default, opened by readers who want them. */
+.guide-play-records .play-records-disclosure{margin-top:12px;border:1px solid #b8b2a7;border-radius:8px;padding:0 14px;background:#fffdf7}.guide-play-records .play-records-disclosure>summary{cursor:pointer;min-height:48px;padding:12px 0;font-weight:700;line-height:1.5}.guide-play-records .play-records-disclosure[open]{padding-bottom:14px}.guide-play-records .play-records-disclosure>summary:focus-visible{outline:3px solid #b87516;outline-offset:4px}

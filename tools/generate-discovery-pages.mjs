@@ -94,7 +94,7 @@ const recordCards = hubEditorial.records.map((item) => {
   const href = `/guides/${item.slug}/`;
   return `<article class="info-card play-record-card"><p class="build-meta">${esc(item.label)}</p><h3><a href="${href}">${esc(item.title)}</a></h3><p>${esc(item.answer)}</p><a href="${href}">${esc(item.action)}</a></article>`;
 }).join("");
-const playRecords = `<!-- play-records:start --><section id="play-records" class="section" aria-labelledby="play-records-title"><div class="section-head"><p class="section-kicker">PLAY RECORDS</p><h2 id="play-records-title">運営者のプレイ記録</h2><p>運営者が実際にボスを倒したときの装備とステータスを、ゲーム画面の表示値のまま掲載しています。</p></div><div class="guide-grid">${recordCards}</div><p><a href="/guides/#play-records-title">攻略ガイドの記録一覧へ</a></p></section><!-- play-records:end -->`;
+const playRecords = `<!-- play-records:start --><section id="play-records" class="section" aria-labelledby="play-records-title"><div class="section-head"><p class="section-kicker">PLAY RECORDS</p><h2 id="play-records-title">運営者のプレイ記録</h2><p>運営者が実際にボスを倒したときの装備とステータスを、ゲーム画面の表示値のまま掲載しています。</p></div><details class="content-disclosure play-records-disclosure"><summary><span>プレイ記録を開く（${hubEditorial.records.length}件）</span><small>撃破したときの装備とステータス</small></summary><div class="guide-grid">${recordCards}</div><p><a href="/guides/#play-records-title">攻略ガイドの記録一覧へ</a></p></details></section><!-- play-records:end -->`;
 home = home.replace(/<!-- play-records:start -->[\s\S]*?<!-- play-records:end -->/g, "");
 home = home.replace('<section id="choose-class"', `${playRecords}<section id="choose-class"`);
 
