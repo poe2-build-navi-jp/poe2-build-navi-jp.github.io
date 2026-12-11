@@ -9,6 +9,10 @@
       {
         "date": "2026-11-25",
         "summary": "Created a new draft (unpublished). Checked Goratha's Maxroll guide text directly and cross-checked names against the Japanese poe2db. Note that the \"Hollow\" in the build name refers to Hollow Focus (the bells), not Hollow Palm Technique (unarmed) — the source uses a Quarterstaff throughout."
+      },
+      {
+        "date": "2026-12-12",
+        "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
       }
     ],
     "className": "Monk",
@@ -34,7 +38,7 @@
           "Set Whirling Slash to Weapon Set 1 and everything else to Weapon Set 2",
           "On bosses, follow the order: Whirling Slash ×3 → Ice-Tipped Arrows and Barrage → Twister"
         ],
-        "passivePriority": "Rush Concussive Attack as fast as possible, then hurry to Dance with Death. On the way, take attack speed for Weapon Set 1, and use Essence of the Mountain and Hail for Weapon Set 2 to supplement freeze buildup and cold damage. The first ascendancy is Way of the Mountain, which helps with stun, damage and defense while you are freezing enemies.",
+        "passivePriority": "Rush Concussive Attack as fast as possible. Keystone 'Dance with Death' was removed in 1.0, so the 'hurry to it' routing note is removed and the tree plan will be rebuilt in 1.0. There is no automatic replacement with Withering Disintegration. On the way, take attack speed for Weapon Set 1, and use Essence of the Mountain and Hail for Weapon Set 2 to supplement freeze buildup and cold damage. The first ascendancy is Way of the Mountain, which helps with stun, damage and defense while you are freezing enemies.",
         "replaceGear": "From Act 2, upgrade to a Winged Spear and prioritize using an Essence of Haste. Move armor bases from Armour / Evasion to Evasion / ES piece by piece.",
         "supports": "Gem cutting priority is set by the source: cut Frost Bomb early, and Fangs of Frost with the first Lv3 gem. The first two Lv5 gems are Barrage and Ice-Tipped Arrows. Freezing Mark with the first Lv7 gem. For supports, put Rage I and Rapid Attacks I on Whirling Slash and the rest on Twister. Link Frost Nexus to Twister to create cold ground; later, Salvo is also a candidate.",
         "transitionCondition": "Finish the campaign and reach maps."
@@ -55,7 +59,7 @@
         "transitionCondition": "You have Deflect gear on 2+ pieces, and you reach the stage where you can spend currency on lineage supports and the finished weapon."
       },
       {
-        "caution": "Do not link Rapid Attacks III to any skill (a single-target damage loss check item in the source FAQ). Elemental Weakness needs leveling at high levels, and its Intelligence requirement is heavy. The proper distance for Storm Wave's fissure overlap differs per boss hitbox, and some of it has to be learned by experience.",
+        "caution": "Do not link  to any skill (a single-target damage loss check item in the source FAQ). Elemental Weakness needs leveling at high levels, and its Intelligence requirement is heavy. The proper distance for Storm Wave's fissure overlap differs per boss hitbox, and some of it has to be learned by experience.",
         "gearPriority": "Best is a rare staff with high critical damage bonus, attack speed and critical strike chance. An upgraded Duality is also a candidate; choose the damage version for the upgrade. Aim for Deflect on 2+ pieces, eventually toward the 95% cap. The amulet wants +3 to melee skills with global defenses and Evasion %; having Spirit lets you avoid compromising Evasion on the chest. The ideal Heart of the Well turns double damage into gained damage plus Rage on melee hit. Place a Time-Lost Sapphire near Dizzying Hits.",
         "label": "Endgame (Finished) (lineage supports, Deflect cap)",
         "mainSkill": "Clear with Shattering Palm and melt bosses with Storm Wave's overlapping fissures. Bells are supplied by both Hollow Focus and Tempest Bell",
@@ -193,7 +197,8 @@
       "You need the preparation of creating a Huntress first to ready a spear and gems (source's recommended procedure).",
       "Weapon set swapping and combo management are assumed, and dodge rolling during the leveling rotation breaks the sequence.",
       "Storm Wave's single-target damage depends on positioning to overlap its fissures, and the proper distance differs per boss.",
-      "Mana problems are common, and the finished form's lineage supports include an expensive one (Garukhan's Resolve)."
+      "Mana problems are common, and the finished form's lineage supports include an expensive one (Garukhan's Resolve).",
+      "Re-checking for 1.0: keystone 'Dance with Death' was removed in 1.0, which changes the tree plan at its root. Garukhan's Resolve became a finisher that needs 12 combo. Hollow Form gained the restriction 'cannot gain Power Charges while active' (whether it hits this build's bell routines is unconfirmed). Tempest Bell's hits before destruction dropped to +5 (was +10). Fists of Stone conversion was nerfed. Twister leveling is about -26% weaker. Rapid Attacks III cannot be obtained in 1.0."
     ]
   },
   "related": [

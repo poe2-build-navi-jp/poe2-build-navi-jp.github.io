@@ -37,7 +37,8 @@
       "Shield Wall's Tier 7, gem Lv7 version requires character Lv22, 41 Strength and a shield with Armour. In the source, you switch in Act 2 at Lv22 once the gem and shield conditions are met.",
       "At high gear budgets, damage and clear do not scale as much as other setups, per the source.",
       "In 0.5, Fortifying Cry's behavior changed, and single-target damage from Act 3 onward drops by 30% in the worst case (Kami-labs).",
-      "The Act 1 Rolling Slam → Boneshatter sequence requires practicing animation cancelling. Perfect Strike at Lv14 deals no damage if you miss the timing (Kami-labs)."
+      "The Act 1 Rolling Slam → Boneshatter sequence requires practicing animation cancelling. Perfect Strike at Lv14 deals no damage if you miss the timing (Kami-labs).",
+      "Re-checking for 1.0: the attack speed penalty on all maces was removed. Smith of Kitava was buffed (Living Weapon's manifested weapons deal 50% more damage; Heat of the Forge's fire spells were reworked to grant 20–400% increased damage to socketed skills at Lv1–20). No 1.0 change to Shield Wall itself was found in the patch notes checked (to re-check in 1.0). The Interludes were removed in 1.0; the game proceeds to Acts 5–6. No 1.0 change to Fortifying Cry was found in the patch notes checked (to re-check in 1.0)."
     ],
     "levelingStages": [
       {
@@ -111,15 +112,15 @@
       {
         "label": "Lv41–Campaign End",
         "mainSkill": "Use Shield Wall as the center of both clear and single target.",
-        "supports": "Check the supports for Shield Wall and its supporting skills in the source's \"Skill Gems\" → \"Act 4\", then \"Interludes\", in that order. Stage-specific support names are unconfirmed.",
+        "supports": "Check the supports for Shield Wall and its supporting skills in the source's \"Skill Gems\" → \"Act 4\" order (the Interludes were removed in 1.0). Stage-specific support names are unconfirmed.",
         "supportSourceStage": "Act 4 → Interludes",
-        "passivePriority": "Progress from the Act 4 to the Interludes per-stage trees, connecting to Maps after the campaign.",
+        "passivePriority": "In 1.0 the Interludes were removed and the game proceeds to Acts 5–6. The route will be re-checked in 1.0.",
         "gearPriority": "High-Armour shield, Armour armour pieces, Life, elemental resistances, movement speed.",
         "replaceGear": "Prioritize resistances that are short at campaign end and a shield whose performance has stalled.",
         "caution": "Smith makes resistances easier to arrange, but do not assume unconfirmed caps or that gear is unnecessary.",
         "transitionCondition": "Campaign finished. The shield's performance and your defenses can withstand the start of low-Tier maps.",
         "nowActions": [
-          "Progress in the order Act 4 → Interludes",
+          "Progress in the order Act 4 → Acts 5–6 (the Interludes were removed in 1.0)",
           "Check the Armour of your shield and chest piece",
           "Sort out resistances before the campaign ends"
         ]
@@ -252,6 +253,10 @@
       {
         "date": "2026-11-23",
         "summary": "Re-checked the publication status, supported patch, update date, main skill and ascendancy of 4 of the 6 sources and updated the check dates. The 2 Mobalytics sources cannot be fetched automatically, so they remain unchecked (check dates left unchanged)."
+      },
+      {
+        "date": "2026-12-12",
+        "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
       }
     ],
     "ratingEvidence": {

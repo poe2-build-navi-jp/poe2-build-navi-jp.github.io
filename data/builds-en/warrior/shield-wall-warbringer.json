@@ -9,6 +9,10 @@
       {
         "date": "2026-11-25",
         "summary": "Created a new draft (unpublished). Checked cArn_'s Maxroll guide text and embedded planner directly and cross-checked names and numbers against the Japanese poe2db. A separate setup from the existing Shield Wall Smith (Smith of Kitava), with a different ascendancy."
+      },
+      {
+        "date": "2026-12-12",
+        "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
       }
     ],
     "className": "Warrior",
@@ -66,7 +70,7 @@
         ],
         "passivePriority": "With Anvil's Weight, make all damage break Armour, and with Imploding Impacts lower enemy Armour below 0. Finally, Jade Heritage grants additional physical damage reduction and a powerful guard skill.",
         "replaceGear": "Keep updating the shield and chest Armour while maintaining Life and resistances. Push gems to Lv20, 20% quality and 6 links.",
-        "supports": "Shield Wall: Rapid Attacks II + Ahn's Citadel + Kaom's Madness + Heft + Rageforged II. Fortifying Cry: Raging Cry + Heavy Swing + Brutality III + Atalui's Bloodletting + Heft. Sunder: Rapid Attacks III + Rigwald's Ferocity + Rage III + Prolonged Duration II. War Banner: Daresso's Passion + Magnified Area II + Prolonged Duration II. Scavenged Plating and Tame Beast are also included in the source planner.",
+        "supports": "Shield Wall: Rapid Attacks II + Ahn's Citadel + Kaom's Madness + Heft + Rageforged II. Fortifying Cry: Raging Cry + Heavy Swing + Brutality III + Atalui's Bloodletting + Heft. Sunder: Rigwald's Ferocity + Rage III + Prolonged Duration II. War Banner: Daresso's Passion + Magnified Area II + Prolonged Duration II. Scavenged Plating and Tame Beast are also included in the source planner.",
         "transitionCondition": "The finished form. From here, refine the shield and chest Armour and max-roll each gear piece."
       }
     ],
@@ -190,7 +194,8 @@
       "Animations are slow early on (source weakness: Slow animations early on).",
       "Scaling in the very endgame is modest (source weakness: Lower scaling in the very endgame).",
       "Single-target damage tends to fall short as-is, and for bosses you need to swap the lineage supports to Concentrated Area + Close Combat II (source FAQ).",
-      "The main skill, Shield Wall, cannot be used until Lv22, so you level with a two-handed mace early on."
+      "The main skill, Shield Wall, cannot be used until Lv22, so you level with a two-handed mace early on.",
+      "Re-checking for 1.0: the attack speed penalty on all maces was removed (e.g. Sunder at 100% attack speed, was 40%). Warbringer was buffed (Turtle Charm: 15% of damage from blocked hits, was 20%; Wooden Wall: 30% of hit damage, was 20%, taken from the nearest totem's life; block small nodes buffed to 8%, was 6%; the ancestral Turtle spirit grants an Endurance Charge every 6 seconds while in its aura). Shockwave Totem's mana cost dropped by 70%, but totem skill costs are now paid by the player each time, so the mana burden needs re-checking in 1.0. No 1.0 change to Shield Wall itself was found in the patch notes checked (to re-check in 1.0)."
     ]
   },
   "related": [

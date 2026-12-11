@@ -13,6 +13,10 @@
       {
         "date": "2026-11-25",
         "summary": "During integration, fixed the draft's misspelling \"Zarohk's Gift\" to the correct \"Zarokh's Gift\" (confirmed against the name registered on the Japanese poe2db). Aligned the top-level ssf field from null to true (matching the source's explicit SSF statement and ratingEvidence.beginner.checks.ssfConfirmed=true, following this site's convention)."
+      },
+      {
+        "date": "2026-12-12",
+        "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
       }
     ],
     "className": "Monk",
@@ -74,22 +78,22 @@
         ],
         "passivePriority": "Third ascendancy: Way of the Stonefist. Weapon Set 1 takes attack nodes; Weapon Set 2 takes parry nodes that strengthen Refutation (source).",
         "replaceGear": "Craft the talisman yourself by identifying rares and using Transmutation / Augmentation / Regal Orbs, or buy it on trade (source). Uncut Skill Gems (Lv14) and Uncut Support Gems (Lv5) drop more often in maps.",
-        "supports": "Oil Barrage: Ricochet II + Fork + Salvo + Nova Projectiles I. Rend: Heightened Charges + Prolonged Duration II + Rage III. Hollow Focus: Cooldown Recovery II + Magnified Area II + Overabundance II. Devour: Blazing Critical + Thrill of the Kill II + Charge Profusion II + Rage III. Tempest Bell: Ancestral Call II + Magnified Area II + Delayed Gratification. Whirling Assault: Practiced Combo + Rage III + Rapid Attacks III. Hand of Chayula: Freezing Mark + Elemental Weakness + Mark of Siphoning II. Refutation: Cooldown Recovery II + Mobility + Efficiency II. Wind Dancer: Magnified Area II + Stun III + Enduring Impact II. Ghost Dance: Cooldown Recovery II + Clarity. Use Charge Regulation as a persistent buff.",
+        "supports": "Oil Barrage: Ricochet II + Fork + Salvo + Nova Projectiles I. Rend: Heightened Charges + Prolonged Duration II + Rage III. Hollow Focus: Cooldown Recovery II + Magnified Area II + Overabundance II. Devour: Blazing Critical + Thrill of the Kill II + Charge Profusion II + Rage III. Tempest Bell: Ancestral Call II + Magnified Area II + Delayed Gratification. Whirling Assault: Practiced Combo + Rage III. Hand of Chayula: Freezing Mark + Elemental Weakness + Mark of Siphoning II. Refutation: Cooldown Recovery II + Mobility + Efficiency II. Wind Dancer: Magnified Area II + Stun III + Enduring Impact II. Ghost Dance: Cooldown Recovery II + Clarity. Use Charge Regulation as a persistent buff.",
         "transitionCondition": "Reach Lv77+ and be able to upgrade the talisman to 380+ elemental DPS. Anoint the amulet with Thaumaturgic Generator."
       },
       {
         "caution": "Unless you convert Fists of Stone into Runeforged Fists of Stone with a Versium Anvil, Refutation cannot be used in the Forgotten Warden's Spirit Vessel setup (source). Do not use Refutation while clearing (you would take heavy stuns).",
         "gearPriority": "A talisman with 380+ elemental DPS and +levels to melee / attack skills (10–50 Exalted, optionally 1–2 Divine). Upgrade skill gems with Uncut Skill Gems (Lv17–18). Anoint the amulet with Thaumaturgic Generator. The Forgotten Warden raises survivability substantially. Time-Lost Jewel (critical strike chance and critical damage first) (source).",
         "label": "Lv77–Late Maps (stronger talisman + defense)",
-        "mainSkill": "Oil Barrage stays the core skill. Once your critical strike chance reaches 50%+, swap Pinpoint Critical for Elemental Armament II. Put Oil Barrage into Spirit Vessel to raise single-target damage.",
+        "mainSkill": "Oil Barrage stays the core skill. Pinpoint Critical cannot be obtained in 1.0. This swap step is removed. Put Oil Barrage into Spirit Vessel to raise single-target damage.",
         "nowActions": [
           "Anoint the amulet with Thaumaturgic Generator",
-          "At 50%+ critical strike chance, swap Pinpoint Critical for Elemental Armament II",
+          "Pinpoint Critical cannot be obtained in 1.0, so this swap step is removed",
           "Raise survivability with a chest piece that summons a guardian (Forgotten Warden)"
         ],
         "passivePriority": "Fourth ascendancy: Runic Meridians. Fill in critical nodes and raise your critical strike chance. On Time-Lost Jewels prioritize critical strike chance and critical damage (1–2 mods; radius does not matter at this stage) (source).",
         "replaceGear": "Upgrade each slot to the 5–10 Exalted range. Completing the third and fourth ascendancies is a large power gain, but you may wait until you feel confident (source).",
-        "supports": "On top of the Early Maps setup: Oil Barrage takes Pinpoint Critical (while below 50%; swap to Elemental Armament II at 50%+). Rend adds Perpetual Charge. Hollow Focus adds Prolonged Duration II. Hand of Chayula adds Charged Mark. Refutation adds Prolonged Duration II. Spirit Vessel: Oil Barrage + Potent Exposure + Hulking Minions + Romira's Requital + Amanamu's Tithe.",
+        "supports": "On top of the Early Maps setup: Pinpoint Critical cannot be obtained in 1.0, so Oil Barrage does not use it (replacement will be checked in 1.0). Rend adds Perpetual Charge. Hollow Focus adds Prolonged Duration II. Hand of Chayula adds Charged Mark. Refutation adds Prolonged Duration II. Spirit Vessel: Oil Barrage + Potent Exposure + Hulking Minions + Romira's Requital + Amanamu's Tithe.",
         "transitionCondition": "Move to Endgame once the talisman reaches 490+ elemental DPS with 15%+ critical strike chance, item rarity approaches 150%, and gems are at Lv19–20 with 20% quality."
       },
       {
@@ -104,7 +108,7 @@
         ],
         "passivePriority": "Bring critical strike chance close to 100%. Balance Energy Shield with Evasion and Deflect. Fill in area-of-effect jewels (3–4 mod Time-Lost Jewels prioritizing critical strike chance and critical damage, and suffix-effect jewels) (source).",
         "replaceGear": "Whenever you replace the amulet, always re-anoint Thaumaturgic Generator (strong warning in the source).",
-        "supports": "Oil Barrage: Elemental Armament II (Pinpoint Critical removed). Hollow Focus: Living Lightning II + Culmination II + Ailith's Chimes + Charge Profusion II. Rend adds Rapid Attacks III. Hand of Chayula adds Mark for Death II. Refutation adds Rapid Casting II. Wind Dancer adds Blind II. Spirit Vessel stays as in Late Maps.",
+        "supports": "Oil Barrage: Elemental Armament II. Hollow Focus: Living Lightning II + Culmination II + Ailith's Chimes + Charge Profusion II. Rend adds . Hand of Chayula adds Mark for Death II. Refutation adds Rapid Casting II. Wind Dancer adds Blind II. Spirit Vessel stays as in Late Maps.",
         "transitionCondition": "Move to Aspirational once you are ready for long-term goals such as Lv21 gems, Rakiata's Flow and Zarokh's Gift."
       },
       {
@@ -265,7 +269,8 @@
       "There is a channeling delay (source weakness). Skill speed resolves it later on.",
       "The main skill, Oil Barrage, is not usable until Early Maps (source). The campaign is played with a different Frozen Locus + Storm Wave setup.",
       "The swap needs skill gems, passive / ascendancy respec gold, and a 300+ elemental DPS talisman (source).",
-      "Power Charges must be maintained (source). Damage falls off if you do not regularly Devour bells and corpses. Generation is unstable early while your critical strike chance is low."
+      "Power Charges must be maintained (source). Damage falls off if you do not regularly Devour bells and corpses. Generation is unstable early while your critical strike chance is low.",
+      "Re-checking for 1.0: this setup assumed 100% critical strike chance, so all critical chance targets were removed and will be re-set in 1.0. Pinpoint Critical cannot be obtained in 1.0. Rakiata's Flow now only supports empowered spells or attacks, and whether Oil Barrage qualifies is unconfirmed. Fists of Stone conversion was nerfed. Hollow Form gained the restriction 'cannot gain Power Charges while active' (whether it hits this build's bell routines is unconfirmed). Tempest Bell's hits before destruction dropped to +5 (was +10)."
     ]
   },
   "related": [

@@ -43,7 +43,8 @@
       "The Grim Pillars gem does not drop until Lv22, and Lv30–40 is normal for obtaining it. Early listings are expensive.",
       "Gem level management is detailed (Spell Totem at exactly Lv14 including gear, Entangle at Lv1, Frost Bomb and Elemental Weakness stopped at Lv18).",
       "The Life version has one-shot deaths later on, and moving to ES / Chaos Inoculation trades off about a 30% damage loss.",
-      "Whether it works in SSF is not stated in the sources. Gem acquisition depends on the league mechanic and is delayed."
+      "Whether it works in SSF is not stated in the sources. Gem acquisition depends on the league mechanic and is delayed.",
+      "Re-checking for 1.0: Grim Pillars was nerfed (Lv20 Eruption 74–111 cold damage, was 99–149; Explosion 128–191, was 159–239; cast time 1.00s, was 0.70s; 5 pillars at all levels, was 8). Totem skill costs are now paid by the player each time. 37 totem passives were added, and Oracle's Harmony Within now also grants +50% cost efficiency for skills used by totems. Oracle's Forced Outcome was nerfed. First Sting's poison chance rose to 50% (was 30%) while its poison magnitude fell to 30% increased (was 80%). Contagion's spread changed and its area is 20% more (was 50%). Impale's cap changed to 20 stacks (was 60)."
     ],
     "levelingStages": [
       {
@@ -264,6 +265,10 @@
       {
         "date": "2026-11-25",
         "summary": "Created a new draft (unpublished). Checked Palsteron's Maxroll guide via a mirror (kami-labs) and cross-checked it against Odealo's strengths and weaknesses and the names and numbers on the Japanese poe2db. The Maxroll text itself could not be checked directly due to HTTP 403, and that is stated in the sources."
+      },
+      {
+        "date": "2026-12-12",
+        "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
       }
     ]
   },

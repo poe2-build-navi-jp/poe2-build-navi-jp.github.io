@@ -25,7 +25,7 @@
       "There are per-stage setups from Lv1 to Endgame centered on Contagion and Essence Drain.",
       "Written guides explain that it easily combines clearing regular enemy packs with safe positioning.",
       "Setups are presented separately for the campaign, T1–T15, full-life and low-life versions.",
-      "Maxroll (0.5.5) lists as pros 'SSF campaign in about 5 hours, Arbiter in about 10 hours', 'very strong area clear' and 'a large ES pool'.",
+      "Maxroll (0.5.5 source; re-check needed for 1.0) lists as pros 'SSF campaign in about 5 hours, Arbiter in about 10 hours', 'very strong area clear' and 'a large ES pool'.",
       "The clear is exhilarating, and you can fight with a safe, ranged playstyle (PoE Vault)."
     ],
     "weaknesses": [
@@ -34,7 +34,8 @@
       "The low-life version has many requirements, so do not partially mix it in from the early game.",
       "It assumes a playstyle that does not get hit (Maxroll's con: 'Don't Get Hit Playstyle').",
       "Damage depends heavily on whether you can obtain or craft a decent weapon, and damage over time takes time to take effect (PoE Vault).",
-      "Single-target fights are mediocre, and scaling and burst damage are modest. Damage depends on the performance of the wand and focus (Gamerch)."
+      "Single-target fights are mediocre, and scaling and burst damage are modest. Damage depends on the performance of the wand and focus (Gamerch).",
+      "Re-checking for 1.0: new mechanic 'Decay' was added. Chaos skills such as Contagion, Essence Drain and Profane Ritual apply Decay, and Soul Extraction and others consume it. 12 Decay passives were added. Contagion now spreads poison to one enemy at a time in range (was: all enemies) and its area is 20% more (was 50%). Ravenous Swarm was buffed (+40% swarm attack speed, no longer expires, adds 3–127 armour break at Lv4–20). Wand/focus spell damage is now multiplicative (wand up to 52–57%, focus up to 20–21%). New suffixes 'of Rot / of Putrification' (raise Decay) are gear candidates. No 1.0 change to Wither was found in the patch notes checked (to re-check in 1.0)."
     ],
     "levelingStages": [
       {
@@ -216,6 +217,10 @@
       {
         "date": "2026-11-23",
         "summary": "Rechecked the publication status, supported patch, update date, main skill and ascendancy of 4 of the 5 sources, and updated the check dates. The one Mobalytics source could not be fetched automatically, so it remains unchecked (check date left as-is)."
+      },
+      {
+        "date": "2026-12-12",
+        "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
       }
     ],
     "ratingEvidence": {
@@ -235,7 +240,7 @@
             "source": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit"
           },
           "ssfConfirmed": {
-            "basis": "Maxroll (0.5.5) pros state 'SSF Campaign ~5Hours, Arbiter ~10 Hours', and the leveling guide's pros state 'SSF Fresh Start Leaguestart Viable'",
+            "basis": "Maxroll (0.5.5 source; re-check needed for 1.0) pros state 'SSF Campaign ~5Hours, Arbiter ~10 Hours', and the leveling guide's pros state 'SSF Fresh Start Leaguestart Viable'",
             "source": "https://maxroll.gg/poe2/build-guides/essence-drain-lich-build-guide"
           },
           "noDodgeRequirement": {

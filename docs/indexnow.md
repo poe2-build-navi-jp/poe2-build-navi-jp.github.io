@@ -6,6 +6,8 @@ The root text file named by `KEY_FILE` in `scripts/indexnow-content.mjs` is this
 
 ## Current selection
 
+`docs/indexnow/2026-12-12-1-0-changes.json` is the current reviewed plan: 243 canonical pages changed from `e7abfc3e` to `11f7002` for the PoE2 1.0 release (confirmed start time of 2026-12-12 04:00 JST, 26 build pages with 1.0 unconfirmed notices, 1.0 hub link box and content updates, and the new launch-checklist article). It has not been sent.
+
 `docs/indexnow/2026-11-15-site-usability-changes.json` is the current reviewed plan: the Japanese and English simulator chooser content changed from `55bd9a0e` to `3fcbf0f4`. Shared search and reading shortcuts sit outside article content, so they do not create editorial hash changes on the other pages. No IndexNow submission has been sent for this update.
 
 `docs/indexnow/2026-11-12-decision-changes.json` is the newest reviewed plan: 8 canonical pages changed from `5b29dffb` to `d1aa60d4` (candidate comparisons, mobile summary, input differences, comparison URLs and two reproducible equipment articles). It has not been sent. The generated endgame item article also synchronizes one citation number with its unchanged source data.

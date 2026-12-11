@@ -29,7 +29,8 @@
     "weaknesses": [
       "It requires assigning two weapon sets and multiple skills, and is not a complete one-button setup.",
       "You need to practice the order of Whirling Slash, Ice-Tipped Arrows and Twister.",
-      "Endgame unique candidates are optional, and base gear and resistances must be sorted out first."
+      "Endgame unique candidates are optional, and base gear and resistances must be sorted out first.",
+      "Re-checking for 1.0: Twister damage dropped to 65–171% (was 80–232%, about -26%) and the hit interval on the same target worsened to 1 second (was 0.66s). Keystone 'Dance with Death' was removed in 1.0. Almost all critical strike chance nodes were removed from the tree, so notes about scaling critical chance were removed."
     ],
     "levelingStages": [
       {
@@ -96,7 +97,7 @@
         "label": "Lv41–Campaign End",
         "mainSkill": "Whirling Slash → Ice-Tipped Arrows → Barrage → Twister. For movement and support, check the source's weapon set assignments.",
         "supports": "Match the source's Mid / Late Campaign setup and prioritize completing the links of the three main skills.",
-        "passivePriority": "The source's Mid / Late Campaign stage. Check the current route that adopts Dance with Death and the weapon set assignments.",
+        "passivePriority": "The source's Mid / Late Campaign stage. Dance with Death was removed in 1.0, so the adoption note is removed and the tree plan will be rebuilt in 1.0. Weapon set assignments will be re-checked in 1.0.",
         "gearPriority": "Physical damage on the spear, Life, resistances, Evasion, movement speed. Secure enough Spirit for the needed skills.",
         "replaceGear": "Before the campaign ends, update slots lacking elemental resistances and the old spear.",
         "caution": "Do not break the per-weapon-set skill assignments, and prioritize base defense over optional uniques.",
@@ -263,6 +264,10 @@
       {
         "date": "2026-11-23",
         "summary": "Rechecked the publication status, supported patch, update date, main skill and ascendancy of all 5 sources, and updated the check dates."
+      },
+      {
+        "date": "2026-12-12",
+        "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
       }
     ]
   },

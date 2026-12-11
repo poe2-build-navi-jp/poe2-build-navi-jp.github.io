@@ -21,16 +21,16 @@
     "leagueStarter": true,
     "ssf": null,
     "reviewedFacts": {
-      "ssfNote": "There is an SSF guide for the early game through Early Endgame. Maxroll (0.5.5) explicitly states no uniques are required. Whether the Endgame setup works in SSF is unconfirmed.",
+      "ssfNote": "There is an SSF guide for the early game through Early Endgame. Maxroll (0.5.5 source; re-check needed for 1.0) explicitly states no uniques are required. Whether the Endgame setup works in SSF is unconfirmed.",
       "source": "https://mobalytics.gg/poe-2/builds/companion-huntress-league-starter",
       "checkedAt": "2026-09-26"
     },
     "strengths": [
       "There is a clear Endgame plan built around a unique beast as the main damage dealer.",
       "The Act 1–3 leveling route and the conditions for switching to the companion setup are explained.",
-      "Simple operation: Maxroll (0.5.5) introduces it as a very simple playstyle where you can sit back and let your minions do the job.",
+      "Simple operation: Maxroll (0.5.5 source; re-check needed for 1.0) introduces it as a very simple playstyle where you can sit back and let your minions do the job.",
       "The companion draws enemy attention and soaks attacks, so you can focus on positioning and staying safe (PoE Vault).",
-      "Maxroll (0.5.5) explicitly states the build works without any unique items. However, it does not explicitly call it SSF-viable, and it notes that the method of pausing with the Marketplace hotkey to check the beast's abilities in maps cannot be used in SSF.",
+      "Maxroll (0.5.5 source; re-check needed for 1.0) explicitly states the build works without any unique items. However, it does not explicitly call it SSF-viable, and it notes that the method of pausing with the Marketplace hotkey to check the beast's abilities in maps cannot be used in SSF.",
       "Odealo (0.5.0) lists 'easy to play', 'high damage' and 'high survivability' as PROS, and explains that the Mighty Silverfist in Act 3 solves the lack of boss damage."
     ],
     "weaknesses": [
@@ -39,7 +39,8 @@
       "After the switch, clearing is slower than the early Twister playstyle (PoE Vault).",
       "The Endgame version has somewhat low durability early on, and you need to watch your positioning (PoE Vault).",
       "Finding the optimal boss companion (an individual with good mods) requires farming. However, this is only about pushing the build to its absolute limit (PoE Vault).",
-      "A boss companion is poor at clearing large packs, its attacks are slow and its aim is rough. Minion AI can also cause problems (Odealo)."
+      "A boss companion is poor at clearing large packs, its attacks are slow and its aim is rough. Minion AI can also cause problems (Odealo).",
+      "Re-checking for 1.0: high-power attack Spectres / Tame Beasts get flat added damage compensation, with Mighty Silverfist at +363% more added damage. The companion setup looks buffed, but whether the compensation applies to Tame Beasts is unconfirmed. Spectre and Tame Beast spell damage fell sharply (about -55% at gem Lv20), but this build's companion is attack-based so it is not hit directly. The Interludes were removed in 1.0; the game proceeds to Acts 5–6. Twister leveling is about -26% weaker."
     ],
     "levelingStages": [
       {
@@ -105,8 +106,8 @@
       {
         "label": "Lv41–Campaign End",
         "mainSkill": "Continue with the companion as the main damage dealer, while you guide enemies and keep a safe position.",
-        "supports": "Use the source's per-stage Act 4 and Interludes setups in order.",
-        "passivePriority": "Progress from Act 4 to the per-stage Interludes tree, connecting into the mapping setup.",
+        "supports": "Use the source's per-stage Act 4 setup. In 1.0 the Interludes were removed and the game proceeds to Acts 5–6. The route will be re-checked in 1.0.",
+        "passivePriority": "In 1.0 the Interludes were removed and the game proceeds to Acts 5–6. The route will be re-checked in 1.0.",
         "gearPriority": "Life, Evasion / Deflection, elemental resistances, companion damage, minion attack speed.",
         "replaceGear": "If you die often, prioritize your own armor and resistances over companion damage.",
         "caution": "The companion can get stuck in corridors. In narrow places, move yourself to guide it.",
@@ -114,7 +115,7 @@
         "nowActions": [
           "Sort out your own Life and resistances",
           "Guide the companion in narrow places",
-          "Check the per-stage Interludes tree"
+          "In 1.0 the Interludes were removed, so the Acts 5–6 route will be re-checked in 1.0"
         ]
       },
       {
@@ -298,6 +299,10 @@
       {
         "date": "2026-11-23",
         "summary": "Rechecked the publication status, supported patch, update date, main skill and ascendancy of 5 of the 7 sources, and updated the check dates. The two Mobalytics sources could not be fetched automatically, so they remain unchecked (check dates left as-is)."
+      },
+      {
+        "date": "2026-12-12",
+        "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
       }
     ]
   },
