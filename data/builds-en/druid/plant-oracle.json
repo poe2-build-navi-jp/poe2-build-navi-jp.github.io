@@ -32,7 +32,7 @@
       "Entangle can be kept as the main skill from Lv1 through Endgame.",
       "The basic clearing actions are easy to keep few, and plant-based rooting can also be used.",
       "A leveling guide and an Endgame guide are published by the same author.",
-      "Maxroll (0.5.5) lists \"easy map clear,\" \"auto-targeting\" and \"cheap to start at league start\" as strengths.",
+      "Maxroll (0.5.5 source; re-check needed for 1.0) lists \"easy map clear,\" \"auto-targeting\" and \"cheap to start at league start\" as strengths.",
       "High pack-clearing ability and few actions to perform (Gamerch)."
     ],
     "weaknesses": [
@@ -41,7 +41,8 @@
       "The triggered setup from the second ascendancy onward must only be switched to once the required gems and Spirit are ready.",
       "Damage is hard to land on bosses that keep moving, and burst damage is on the low side (Gamerch). Maxroll also says top-tier bosses require gear investment.",
       "The screen tends to become hard to read (Maxroll weakness: Visual Clutter).",
-      "Whether it works in SSF is not stated in the sources. Maxroll lists being cheap to start as a strength, while listing that top-tier bosses require gear investment as a weakness."
+      "Whether it works in SSF is not stated in the sources. Maxroll lists being cheap to start as a strength, while listing that top-tier bosses require gear investment as a weakness.",
+      "Re-checking for 1.0: Cast on Critical's hidden energy generation multiplier was removed and almost all critical strike chance nodes were removed from the tree, so Thunderstorm automation was removed. Thunderstorm goes back to manual use over plants. A replacement for auto-casting will be checked in 1.0. The Legacy of Lifesprig rune was reworked ('after spending 200 mana, your next plant skill becomes Overgrown'; the old '+2 to Level of all Spell Skills' was removed). No 1.0 change to Entangle / Thrashing Vines itself was found in the patch notes checked (to re-check in 1.0)."
     ],
     "levelingStages": [
       {
@@ -285,6 +286,10 @@
       {
         "date": "2026-11-23",
         "summary": "Re-checked the publication status, supported patch, update date, main skill and ascendancy of 3 of the 5 sources and updated the checked dates. The 2 Mobalytics entries could not be fetched automatically, so they remain unchecked (checked dates left as they were)."
+      },
+      {
+        "date": "2026-12-12",
+        "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
       }
     ]
   },

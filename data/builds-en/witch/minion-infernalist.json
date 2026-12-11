@@ -27,12 +27,12 @@
     "leagueStarter": true,
     "ssf": true,
     "strengths": [
-      "Per-stage sources are published for each Act, the Interludes, and Lv67–90.",
+      "Per-stage sources are published for each Act and Lv67–90 (the Interludes were removed in 1.0).",
       "Minions handle attacking, so the player can easily focus on watching the boss's movements.",
       "Gear goals — minion levels, Spirit and defense — are easy to understand.",
       "PoE Vault's leveling version introduces it as a safe, ranged playstyle that attacks almost automatically.",
       "About the Endgame Spectre version, PoE Vault introduces it as 'easy to play' with 'very high single-target damage' (a source for 0.5).",
-      "Maxroll (0.5.5) explicitly states the build works without any unique items.",
+      "Maxroll (0.5.5 source; re-check needed for 1.0) explicitly states the build works without any unique items.",
       "Defense specialized in ES can withstand large hits and recover quickly. PoE Vault says it feels 'very durable'."
     ],
     "weaknesses": [
@@ -40,12 +40,13 @@
       "You need to switch the Spectre setup in Act 3 and around Lv67.",
       "Later durability depends on gear updates across multiple areas: ES, block and resistances.",
       "Starting Spectre play requires a certain amount of Spirit (PoE Vault).",
-      "The Lineage support gems used in Endgame are expensive (PoE Vault)."
+      "The Lineage support gems used in Endgame are expensive (PoE Vault).",
+      "Re-checking for 1.0: Spectre spell damage is about -55% at gem Lv20. Infernalist was heavily reworked (Pyromantic Pact reworked; Loyal Hellhound's infernal hound is no longer a companion and gained charge/explode commands; Loyal Pack (+2 hounds) and Vassal of K'Tash (Demon Magus summon) added, plus the Infernal Covenant 3-contract multi-choice; Beidat's Gaze/Hand/Will reservation is now 33% of maximum life, was 25%; Bringer of Flame and two other nodes removed). Skeletal Sniper's Gas Arrow cooldown dropped to 4 seconds (was 6s) and Gas Arrow itself was heavily buffed. Bind Spectre's Spirit cost is reduced by up to 35% for low-life, low-damage monsters."
     ],
     "levelingStages": [
       {
         "label": "Lv1–10",
-        "mainSkill": "Skeletal Sniper + Flame Wall. Use Contagion + Unearth to help with clearing",
+        "mainSkill": "Skeletal Sniper + Flame Wall. Use Contagion + Unearth to help with clearing (in 1.0, Skeletal Sniper's Gas Arrow command cooldown dropped to 4 seconds, was 6s, and Gas Arrow itself was heavily buffed, 307–876% explosion, was 147–281%. Sniper-led leveling looks buffed, but the overall rating will be re-checked in 1.0)",
         "supports": "Skeletal Sniper: Multishot I. Flame Wall: Ignite I. Add Frost Bomb for Exposure.",
         "passivePriority": "Use the source's per-stage Lvl 5 and Lvl 10 trees in order.",
         "gearPriority": "Minion skill levels, Spirit, Life, ES, resistances. Also check the Rattling Sceptre.",
@@ -112,14 +113,14 @@
       {
         "label": "Lv41–Campaign End",
         "mainSkill": "Continue with Skeletal Sniper until the summon target and needed Spirit are in place in Utzaal, Act 3. After the switch, progress through the campaign with Vaal Guard Spectre as the main minion",
-        "supports": "Before the switch, keep the source's Act 3 - Before Spectre Swap. After the switch, progress in order from Act 3 - Vaal Guard Spectres to End of Act 4 and End of Interludes.",
-        "passivePriority": "Before the switch use Act 3 - Before Spectre Swap; after the switch use the per-stage trees from Act 3 - Vaal Guard Spectres through End of Act 4 and End of Interludes.",
+        "supports": "Before the switch, keep the source's Act 3 - Before Spectre Swap. After the switch, progress in order from Act 3 - Vaal Guard Spectres to End of Act 4 (the Interludes were removed in 1.0).",
+        "passivePriority": "Before the switch use Act 3 - Before Spectre Swap; after the switch use the per-stage trees from Act 3 - Vaal Guard Spectres through End of Act 4 (the Interludes were removed in 1.0).",
         "gearPriority": "Minion levels, Spirit, Life / ES, gear related to block, resistances.",
         "replaceGear": "If you die often, check your own armor, shield and resistances before minion damage.",
         "caution": "If minions lag behind in narrow corridors, change your own position to guide them again.",
-        "transitionCondition": "Campaign and Interludes finished. You can prepare for the next Spectre switch around Lv67.",
+        "transitionCondition": "Campaign finished. You can prepare for the next Spectre switch around Lv67 (the Interludes were removed in 1.0).",
         "nowActions": [
-          "Keep the Sniper until you secure a Vaal Guard (50 Spirit) in Utzaal, Act 3, and after switching progress Act 4 → Interludes",
+          "Keep the Sniper until you secure a Vaal Guard (50 Spirit) in Utzaal, Act 3, and after switching progress Act 4 → Acts 5–6 (the Interludes were removed in 1.0)",
           "Sort out your own defense and resistances",
           "Prepare the Lv67 Spectre switch"
         ],
@@ -246,6 +247,10 @@
       {
         "date": "2026-11-23",
         "summary": "Rechecked the publication status, supported patch, update date, main skill and ascendancy of 3 of the 5 sources, and updated the check dates. The two Mobalytics sources could not be fetched automatically, so they remain unchecked (check dates left as-is)."
+      },
+      {
+        "date": "2026-12-12",
+        "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
       }
     ],
     "ratingEvidence": {
@@ -261,7 +266,7 @@
         "score": 5,
         "verifiedChecks": {
           "earlyMainSkill": {
-            "basis": "Referenced the early setup published in the source guide: 'Skeletal Sniper + Flame Wall. Use Contagion + Unearth to help with clearing'",
+            "basis": "Referenced the early setup published in the source guide: 'Skeletal Sniper + Flame Wall. Use Contagion + Unearth to help with clearing (in 1.0, Skeletal Sniper's Gas Arrow command cooldown dropped to 4 seconds, was 6s, and Gas Arrow itself was heavily buffed, 307–876% explosion, was 147–281%. Sniper-led leveling looks buffed, but the overall rating will be re-checked in 1.0)'",
             "source": "https://mobalytics.gg/poe-2/builds/thyworm-infernalist-leveling"
           },
           "ssfConfirmed": {

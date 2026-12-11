@@ -31,7 +31,8 @@
       "Using multiple grenades tends to create many on-screen effects.",
       "The crossbow and each slot's attack performance need to be updated in stages.",
       "The Endgame version must not be partially brought into the early game; stages need to be aligned.",
-      "When aiming for a one-shot Cluster Grenade in the separate PoE Vault setup (0.5), sticking close to bosses and high Life regeneration to support Berserk are required. This is not a condition shared by all stages of the listed leveling route."
+      "When aiming for a one-shot Cluster Grenade in the separate PoE Vault setup (0.5), sticking close to bosses and high Life regeneration to support Berserk are required. This is not a condition shared by all stages of the listed leveling route.",
+      "Re-checking for 1.0: crossbows were fully reworked. Ammo skills reload in the background while another ammo is in use, and the cost is paid on use rather than on reload. Grenades consume 1 cooldown per shot and become rapid-fire barrage. The step-by-step routine changes, so it will be re-checked in 1.0; the direction is a buff. Gas Grenade was buffed (base radius 1.8m at all gem levels, was 1.4–2m; up to 6 charges at gem Lv20, was 3). Cluster Grenade's quality effect was reworked to 'gain 10% of damage as cold and 10% as lightning' (was: 40% shorter detonation time; Gemling Advanced Thaumaturgy). Trarthan Cannon Crossbow gained a grenade cooldown recovery implicit. New keystone 'Trarthan Ingenuity' was added (use grenade skills with any main-hand melee weapon, consuming 10 mana flask charges instead; adoption to be checked in 1.0)."
     ],
     "levelingStages": [
       {
@@ -97,8 +98,8 @@
       {
         "label": "Lv41–Campaign End",
         "mainSkill": "Adopt from Explosive, Flash, Gas, Oil and Cluster Grenade as the stage display shows.",
-        "supports": "Use the ACT 4 / Interludes displayed setup.",
-        "passivePriority": "Use the ACT 4 and Interludes per-stage trees.",
+        "supports": "In 1.0 the Interludes were removed and the game proceeds to Acts 5–6. The route will be re-checked in 1.0.",
+        "passivePriority": "In 1.0 the Interludes were removed and the game proceeds to Acts 5–6. The route will be re-checked in 1.0.",
         "gearPriority": "Crossbow, projectile levels, added damage, Armour, Life, all resistances.",
         "replaceGear": "At campaign end, prioritize resistance shortfalls and the old crossbow.",
         "caution": "Do not partially adopt Endgame grenades before their requirements are met.",
@@ -266,6 +267,10 @@
       {
         "date": "2026-11-23",
         "summary": "Re-checked the publication status, supported patch, update date, main skill and ascendancy of 3 of the 4 sources and updated the check dates. The 1 Mobalytics source cannot be fetched automatically, so it remains unchecked (check date left unchanged)."
+      },
+      {
+        "date": "2026-12-12",
+        "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
       }
     ],
     "reviewedFacts": {

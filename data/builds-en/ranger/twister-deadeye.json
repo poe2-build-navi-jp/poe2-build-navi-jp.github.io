@@ -9,6 +9,10 @@
       {
         "date": "2026-11-25",
         "summary": "Created a new draft (unpublished). Checked Legi's Maxroll guide text and embedded planner directly and cross-checked names and numbers against the Japanese poe2db. A separate setup, with a different ascendancy, from the existing Twister Gemling (Mercenary) and Twister Spirit Walker (Huntress). Support gems renamed in 0.3.0 were replaced with the current official names."
+      },
+      {
+        "date": "2026-12-12",
+        "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
       }
     ],
     "className": "Ranger",
@@ -26,7 +30,7 @@
     "levelingStages": [
       {
         "caution": "To level with Twister from Lv1 in a fresh league, you must first create a Huntress mule character and pass a Lv1 Whirling Slash, a spear and a buckler through the stash. Without a mule, level with Lightning Arrow + Lightning Rod and switch around Lv10, once you have 3 Lv3 gems and a decent spear. Keeping Whirling Slash at Lv1 is a strong instruction in the source; leveling it only increases mana cost. WASD movement is the source's recommendation; with mouse movement you must keep the cursor near your character, which is awkward to operate.",
-        "gearPriority": "Weapon Set 1 is a spear prioritizing attack speed (Winged Spear or Soaring Spear, with an attack speed suffix; Skysliver if you have it). Leave the off-hand empty to receive Dance with Death's benefit. Weapon Set 2 is a damage-focused spear. Armour pieces are Armour-focused in Acts 1–3 to suppress damage taken while parrying.",
+        "gearPriority": "Weapon Set 1 is a spear prioritizing attack speed (Winged Spear or Soaring Spear, with an attack speed suffix; Skysliver if you have it). Keystone 'Dance with Death' was removed in 1.0 (December 11 revision). The instruction to leave the off-hand empty is removed; off-hand equipment will be reconsidered in 1.0. Existing items with this keystone are replaced with Withering Disintegration, which is not an automatic replacement for this build ('Withered also increases damage taken from chaos hits, and you cannot deal damage over time'). Weapon Set 2 is a damage-focused spear. Armour pieces are Armour-focused in Acts 1–3 to suppress damage taken while parrying.",
         "label": "Lv1–Act 1 (start Twister leveling)",
         "mainSkill": "Stack Whirling Slash's wind vortex up to 3 layers and consume it with Twister to strengthen it. Early on, use the buckler to Parry → Fangs of Frost to create cold ground.",
         "nowActions": [
@@ -55,7 +59,7 @@
         "transitionCondition": "Reach Act 3 and cut Herald of Ice."
       },
       {
-        "caution": "Cutting Herald of Ice makes clear much easier, so do not neglect carving out the support slots. If landing criticals on the marked target with Whirling Slash is difficult, check Pinpoint Critical, Inexorable Critical II and a Rune of Consistency on the helmet.",
+        "caution": "Cutting Herald of Ice makes clear much easier, so do not neglect carving out the support slots. If landing criticals on the marked target with Whirling Slash is difficult, check Inexorable Critical II and a Rune of Consistency on the helmet (Pinpoint Critical cannot be obtained in 1.0).",
         "gearPriority": "From Act 3, Evasion becomes desirable. On armour pieces, prioritize Life and resistances while combining Armour and Evasion. Put a high-physical-damage spear on Weapon Set 2.",
         "label": "Act 3–Campaign End (Herald of Ice)",
         "mainSkill": "The basic rotation (Ice-Tipped Arrows → Whirling Slash ×3 → Barrage → Twister) gains Herald of Ice's explosions.",
@@ -96,7 +100,7 @@
         ],
         "passivePriority": "Balance critical nodes with Evasion / Deflection nodes. Deflection nodes are brought into full use with a chest of 1500+ Evasion. Balance Trinity with Heart of the Well's \"gain damage as extra Fire\". Put \"increased Energy Shield %\" on rare Sapphires.",
         "replaceGear": "Once you obtain Olroth's Conviction, remove Salvo from Twister. Combined with Uhtred's Constellation, Barrage becomes easier to use. Secure around 200 Ward so Barrage can be run with Olroth's Conviction.",
-        "supports": "Barrage: Perpetual Charge → Rapid Casting II → Heightened Charges → Cooldown Recovery II → Efficiency II. Twister: Retreat → Acceleration → Rakiata's Flow → Deliberation → Salvo. Once Olroth's Conviction is in, remove Salvo from Twister. Whirling Slash: Rapid Attacks III → Rage III → Pinpoint Critical → Inexorable Critical II → Blazing Critical. Spear Stab: Culmination II → Ailith's Chimes → Charge Profusion → Rapid Attacks III → Rage III. See the source planner for the exact slots.",
+        "supports": "Barrage: Perpetual Charge → Rapid Casting II → Heightened Charges → Cooldown Recovery II → Efficiency II. Twister: Retreat → Acceleration → Rakiata's Flow → Deliberation → Salvo. Once Olroth's Conviction is in, remove Salvo from Twister. Whirling Slash:  → Rage III →  → Inexorable Critical II → Blazing Critical. Spear Stab: Culmination II → Ailith's Chimes → Charge Profusion →  → Rage III. See the source planner for the exact slots.",
         "transitionCondition": "You reach the stage where currency can go toward expensive finished-form gear such as Mageblood and Headhunter."
       },
       {
@@ -111,7 +115,7 @@
         ],
         "passivePriority": "Take efficient flask nodes with Lavianga's Spirits. On an Evasion chest, Beastial Skin is powerful (pairs well with Slipstrike Vest and Sleek Jacket). For Controlled Metamorphosis, choose one with a small penalty to all elemental resistances (important when using Headhunter). Socket only good Time-Lost Jewels. If a Megalomaniac is a good item, take additional jewel sockets toward the Shadow / Witch side.",
         "replaceGear": "Her Declaration and Seraph's Heart are expensive lineage supports; before them, use Herbalism II and Clarity II. Jewels prioritize skill effect duration, ailment magnitude, critical strike chance and critical damage.",
-        "supports": "Twister: Retreat → Acceleration → Rakiata's Flow → Garukhan's Resolve → Deliberation. Barrage: Perpetual Charge → Heightened Charges → Olroth's Conviction → Uhtred's Constellation → Efficiency II. Whirling Slash: Rapid Attacks III → Heightened Accuracy II → Blazing Critical → Pinpoint Critical → Rigwald's Ferocity. Herald of Thunder: Elemental Armament II → Concentrated Area → Blindside → Esh's Radiance → Esh's Prowess. See the source planner for the exact slots.",
+        "supports": "Twister: Retreat → Acceleration → Rakiata's Flow → Garukhan's Resolve → Deliberation. Barrage: Perpetual Charge → Heightened Charges → Olroth's Conviction → Uhtred's Constellation → Efficiency II. Whirling Slash:  → Heightened Accuracy II → Blazing Critical →  → Rigwald's Ferocity. Herald of Thunder: Elemental Armament II → Concentrated Area → Blindside → Esh's Radiance → Esh's Prowess. See the source planner for the exact slots.",
         "transitionCondition": "The finished form. From here, progress with 3-mod jewels, max-rolling each gear piece, and strict selection of Time-Lost Jewels."
       }
     ],
@@ -244,7 +248,8 @@
       "Vulnerable during boss fights while waiting for cooldowns (source weakness: Vulnerable during boss fights while waiting for cooldowns).",
       "Weapon set usage is extremely important, and the build does not function if the assignments are wrong (per the source's gear explanation).",
       "Leveling with Twister from Lv1 in a fresh league requires the preparation of creating a Huntress mule character first (per the source's skill priority).",
-      "WASD movement is recommended, and with mouse movement Whirling Slash is hard to operate (source FAQ)."
+      "WASD movement is recommended, and with mouse movement Whirling Slash is hard to operate (source FAQ).",
+      "Re-checking for 1.0: Twister damage at Lv1–20 dropped to 65–171% (was 80–232%, about -26%) and the hit interval on the same target worsened to 1 second (was 0.66s). Keystone 'Dance with Death' was removed in 1.0. Rakiata's Flow now only supports empowered spells or attacks, and whether Twister qualifies is unconfirmed. Garukhan's Resolve became a finisher that needs 12 combo. The Taming and Headhunter were rebalanced in 1.0. Sniper's Mark was buffed to grant Frenzy Charges when the mark is consumed."
     ]
   },
   "related": [

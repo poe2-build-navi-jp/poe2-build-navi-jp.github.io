@@ -31,7 +31,7 @@
       {
         "label": "Lv21〜30",
         "mainSkill": "Use Glacial Cascade until level 22. From level 22, you can switch to the Storm Wave route.",
-        "supports": "Use the “Stormwave 22+” stage of the 0.5.5 guide for Storm Wave supports. Consult the original for slots whose names could not be verified.",
+        "supports": "Use the Storm Wave support setup from the 'Stormwave 22+' stage of the guide as of 0.5.5 (to be re-checked for 1.0). For slots whose names cannot be confirmed, check the source guide.",
         "passivePriority": "Switch to the “Stormwave 22+” staged tree. Choose Hollow Palm Technique only after understanding its equipment requirements.",
         "gearPriority": "Unequip your weapon if using Hollow Palm. Otherwise, keep using a strong quarterstaff.",
         "caution": "Hollow Palm is not automatically optimal; a good quarterstaff may deal more damage.",
@@ -69,7 +69,7 @@
         "mainSkill": "Use Whirling Assault for clearing and Falling Thunder for consuming charges and dealing single-target damage.",
         "supports": "For Whirling Assault, switch between Efficiency II and critical-strike supports according to mana sustain. Add reflection and area supports to Falling Thunder gradually.",
         "passivePriority": "Finish the Early Endgame tree before moving to Late Endgame. Avoid changing all passives at once.",
-        "gearPriority": "Melee skill levels, critical strike chance, Evasion, maximum Energy Shield, global defences and missing resistances.",
+        "gearPriority": "Melee skill level, Evasion, maximum ES ('critical chance' only from gear), overall defence, and any missing resistances.",
         "caution": "Other charge-generation methods, such as Hollow Focus, exist, but the current guide presents the Charged Staff approach as a reliable option.",
         "transitionCondition": "Stabilise charge generation and mana sustain, and identify why you need each Late Endgame equipment upgrade."
       },
@@ -85,7 +85,7 @@
     ],
     "mainSkill": "Whirling Assault",
     "path": "/builds/monk/whirling-assault/",
-    "contentRevision": "39a1364d45f54b40"
+    "contentRevision": "43a23cc9aab6d435"
   },
   {
     "id": "monk-falling-thunder",
@@ -123,7 +123,7 @@
         "passivePriority": "Continue the original's Campaign tree. Second ascendancy: Way of the Stonefist, which converts glove modifiers so attack speed becomes Onslaught chance, added damage is gained as added damage, and defences convert to Evasion/ES.",
         "gearPriority": "Keep upgrading gloves and amulet with melee skill levels. Start shifting gear toward Evasion and ES, and bring resistances close to the cap.",
         "caution": "Hollow Palm starts falling off late. You do not need weapon upgrades in this phase, so save your crafting currency instead of spending it.",
-        "transitionCondition": "Reach the Interludes and level 54, with the materials to craft a Waxing Quarterstaff ready."
+        "transitionCondition": "Reaching Acts 5-6 and Lv54 (the Interludes were removed in 1.0). Have the crafting materials for a Waxing Quarterstaff ready."
       },
       {
         "label": "Interludes (Level 54, Return to Quarterstaff)",
@@ -131,7 +131,7 @@
         "supports": "You return to a weapon, so put Falling Thunder's supports back to a weapon-based setup. Check the original planner for exact slots.",
         "passivePriority": "Remove Hollow Palm Technique and rebuild the tree around a quarterstaff.",
         "gearPriority": "Crafting a Waxing Quarterstaff with your saved currency is the top priority.",
-        "caution": "If you leave Hollow Palm's falloff unchecked you will stall in the Interludes. Return to a weapon soon after reaching level 54.",
+        "caution": "If you leave Hollow Palm's slowdown unaddressed, you may get stuck in Acts 5-6. Return to a weapon early once you reach Lv54 (the Interludes were removed in 1.0).",
         "transitionCondition": "Finish the campaign. Start stockpiling the gems for the Whirling Assault setup for maps."
       },
       {
@@ -140,22 +140,22 @@
         "supports": "Whirling Assault is for building energy; Falling Thunder carries the damage. Adding Mantra of Destruction adds chaos damage based on the combo consumed.",
         "passivePriority": "Respec into the maps tree. Switch to setting up Power Charges before bosses by clearing the Hollow Focus bell with Killing Palm.",
         "gearPriority": "First purchase candidate: Ailith's Chimes. Whirling Assault has no inherent conversion, so the original advises an elemental-damage quarterstaff.",
-        "caution": "Until you have Ailith's Chimes, the finished charge engine is not online. Use Tempest Bell for the first charge generation in some situations.",
+        "caution": "Until you have Ailith's Chimes, the finished charge engine is not online. Use Tempest Bell for the first charge generation in some situations (in 1.0, Tempest Bell's hits before it is destroyed were reduced to +5 (previously +10) (a change to the Gemling quality effect). The bell rotation will be re-checked for 1.0. Note that this quality-effect change comes from the Gemling's Advanced Thaumaturgy, and whether it applies directly to the Martial Artist is unconfirmed).",
         "transitionCondition": "Obtain Ailith's Chimes and take Martial Master."
       },
       {
         "label": "Endgame Complete (CI, Charge Engine Complete)",
         "mainSkill": "Alternate Whirling Assault and Falling Thunder. Build up to 6 Power Charges, then Falling Thunder",
-        "supports": "Whirling Assault: Culmination II plus Ailith's Chimes convert consumed combo into Power Charges. Falling Thunder: Nova Projectiles I for maps. The pinnacle-boss setup removes Nova Projectiles I and other utility. Critical stats are also supported by Charge Regulation, Blindside and Pinpoint Critical.",
+        "supports": "Whirling Assault: Culmination II plus Ailith's Chimes convert consumed combo into Power Charges. Falling Thunder: Nova Projectiles I for maps. The pinnacle-boss-only setup removes Nova Projectiles I and other utility supports. Cover critical strikes with Charge Regulation and Blindside (Pinpoint Critical is unavailable in 1.0).",
         "passivePriority": "Respec into Chaos Inoculation and rebuild ailment and stun thresholds around ES. Runic Meridians lets you socket additional runes. The original states Abasement and Shimmering Mirage are required to prevent permanent stuns and freezes. Martial Adept recovers ES when you consume combo.",
-        "gearPriority": "A Sinister Quarterstaff with high physical damage and critical chance. Gloves: Fists of Stone converted by Way of the Stonefist. Gear: Evasion/ES, 35% movement speed on boots. Raise Falling Thunder's level with Prism of Belief.",
+        "gearPriority": "A Sinister Quarterstaff with high physical damage and critical chance. Convert Fists of Stone gloves with Way of the Stonefist (in 1.0, the Fists of Stone conversion was weakened. Maximum base critical chance is +2% (previously +3%), attack area of effect is increased by up to 22% (previously 32%), and faster start of Energy Shield Recharge is up to 33% (previously 55%). The critical chance of the Fists of Stone version of Maligaro's Virtuosity is now 25-30% (previously 25-40%)). Armour: Evasion/ES; boots: 35% movement speed. Raise Falling Thunder's level with Prism of Belief.",
         "caution": "Herald of Ice explosions require Freeze. Secure cold damage through Heart of the Well or Fists of Stone's 'gain damage as cold'. If the big hit does not crit, you have to rebuild your charges from scratch.",
         "transitionCondition": "The build is complete. After this, refine jewels to three modifiers and push every gear piece to its maximum rolls."
       }
     ],
     "mainSkill": "Falling Thunder",
     "path": "/builds/monk/falling-thunder/",
-    "contentRevision": "c4c5f32568cfc940"
+    "contentRevision": "d396b1092cf48490"
   },
   {
     "id": "monk-hollow-focus-storm-wave",
@@ -172,7 +172,7 @@
         "label": "Levels 1 to Campaign End (Twister Leveling)",
         "mainSkill": "A combo setup that builds stages with Whirling Slash and releases Twister. For bosses, use War Banner or Herald of Ice",
         "supports": "Gem-engraving priorities follow the source guide: cut Frost Bomb early, and take Fangs of Frost with the first level 3 gem. The first two level 5 gems go to Barrage and Ice-Tipped Arrows. Take Freezing Mark with the first level 7 gem. Supports go to Whirling Slash (Rage I and Rapid Attacks I); the rest go to Twister. Link Frost Nexus to Twister to create cold ground; Salvo is also an option later on.",
-        "passivePriority": "Rush to Concussive Attack first, then hurry to Dance with Death. Along the way, take attack speed for weapon set 1, and Essence of the Mountain plus Hail for weapon set 2 to support freeze buildup and cold damage. The first ascendancy is Way of the Mountain, which helps with stun, damage, and defense while enemies are frozen.",
+        "passivePriority": "Rush to Concussive Attack first. The keystone 'Dance with Death' was removed in 1.0, so the wording about hurrying to it in the acquisition order is removed and the tree plan will be rebuilt for 1.0. Do not automatically substitute Withering Disintegration. Along the way, take attack speed for weapon set 1, and Essence of the Mountain plus Hail for weapon set 2 to support freeze buildup and cold damage. The first ascendancy is Way of the Mountain, which helps with stun, damage, and defense while enemies are frozen.",
         "gearPriority": "Weapon set 1 is built for Whirling Slash speed: from Act 2, look for a Winged Spear and use an Essence of Haste. No off-hand. If you have the currency, Skysliver is also an option. Weapon set 2 is built for Twister damage: stack added elemental damage; attack speed is not needed. Early on, use a buckler to Parry into Fangs of Frost; later, switch to a spirit sceptre to add spirit gems. Armour starts as Armour/Evasion and later shifts to Evasion/ES.",
         "caution": "The source guide states that Monk has the weakest early game of all classes, and Act 1 is the weakest point even for Twister leveling. During the single-target rotation, do not leave the wind cloud of Whirling Slash. Dodge rolling forces you to start over.",
         "transitionCondition": "Finish the campaign and reach maps."
@@ -181,7 +181,7 @@
         "label": "Early Mapping (Storm Wave Transition)",
         "mainSkill": "Storm Wave for single targets. Clearing uses Shattering Palm plus the ice explosions of Herald of Ice. The bells from Hollow Focus and Tempest Bell support both",
         "supports": "Link Armour Break III to Herald of Ice; the added physical damage from Way of the Stonefist triggers Armour Explosion, which is the core of the clear. Shattering Palm takes Magnified Area II and Ancestral Call II, with Rage III also an option, and it serves as a trigger for Ice Bite II. Recommended links for Hollow Focus include Magnified Area II and Cooldown Reduction II (per poe2db).",
-        "passivePriority": "The second ascendancy is Way of the Stonefist. The third is Martial Adept or Hollow Focus Technique. Early power charge generation runs through Resonance plus Combat Frenzy, feeding Charged Staff. Take Heavy Frost and Thin Ice, plus area nodes in the Dizzying Sweep cluster.",
+        "passivePriority": "The second ascendancy is Way of the Stonefist. The third is Martial Adept or Hollow Focus Technique. Early Power Charge generation runs through Resonance plus Combat Frenzy into Charged Staff (in 1.0, the Hollow Form skill gained the restriction 'cannot gain Power Charges while in use'. Whether the bell Power Charge generation rotation is affected by this restriction will be checked for 1.0). Take Heavy Frost and Thin Ice, area nodes, and the Dizzying Sweep line.",
         "gearPriority": "Stack as much Evasion as possible as the main defense (combined with Deflection and ES). For the early helmet, Vestige of Darkness is excellent; otherwise use Grip of Winter. For the weapon, look for a staff with maximum physical damage; attack speed, critical damage bonus, critical strike chance, and melee skill levels are also desirable. Note that melee skill levels make mana costs heavier. Gloves are the most important piece as the conversion target of Way of the Stonefist: physical damage to attacks enables Armour Break from Herald of Ice. At least one ring needs physical damage life/mana leech.",
         "caution": "Freeze is a prerequisite for maximum damage. Without Vestige of Darkness, use Grip of Winter to make freezing easier. Mana problems are common; physical damage mana leech is needed on at least one piece. The source guide warns of a known bug where Charged Staff loses its effect when you swap weapons.",
         "transitionCondition": "Have Deflection gear on at least two pieces and reach the point where you can spend currency on lineage supports and the final weapon."
@@ -189,16 +189,16 @@
       {
         "label": "Endgame Complete (Lineage Supports, Deflection Cap)",
         "mainSkill": "Clear with Shattering Palm and melt bosses with overlapping Storm Wave fissures. Bells are supplied by both Hollow Focus and Tempest Bell",
-        "supports": "Lineage supports for Storm Wave: Kaom's Madness adds a fissure; Garukhan's Resolve is a large critical-focused boost (expensive); Vorana's Siege covers both area and single target. Oisín's Oath addresses mana. Fragments Of The Past applies Maim and Cold Exposure but consumes a runeword. Once your gear is ready, move Rage III to Shattering Palm.",
+        "supports": "Lineage supports for Storm Wave: Kaom's Madness adds a fissure; Garukhan's Resolve became a combo finisher in 1.0, requiring 12 combo to use the affected skill (expensive). The finished support setup will be re-checked for 1.0. Vorana's Siege covers both area and single target. Mana is handled with Oisín's Oath. Fragments Of The Past applies Maim and Cold Exposure, but consumes Runewords. Move Rage III to the Shattering Palm side once your gear is ready.",
         "passivePriority": "Once Chakra of Rhythm plus Rune of Culmination lets Shattering Palm gain 2 combo from a single attack, switch Martial Adept to Hollow Focus Technique. The final ascendancy is Runic Meridians. The Hollowkeeper requires First Principle of the Hollow and First Teachings of the Keeper first. In the late game, fill out the critical nodes.",
-        "gearPriority": "The best weapon is a rare staff with high critical damage bonus, attack speed, and critical strike chance. An empowered Duality is also an option; choose the damage empowerment. Push Deflection on at least two pieces toward the 95% cap. The amulet wants +3 to melee skills, global defenses, and Evasion rating; having Spirit as well lets the chest keep Evasion without compromise. The ideal Heart of the Well converts double damage to added damage and grants Rage on melee hit. Place the Time-Lost Sapphire near Dizzying Hits.",
-        "caution": "Do not link Rapid Attacks III to any skill (a source FAQ checklist item, as it lowers single-target damage). Elemental Weakness needs leveling at high levels and has a heavy Intelligence requirement. The right distance for overlapping Storm Wave fissures differs with each boss's hitbox and has to be learned by feel.",
+        "gearPriority": "The best weapon is a rare staff with high critical damage bonus and attack speed (in 1.0, the Fists of Stone glove conversion of Way of the Stonefist was weakened. Maximum base critical chance is +2% (previously +3%), attack area of effect is increased by up to 22% (previously 32%), and faster start of Energy Shield Recharge is up to 33% (previously 55%). The critical chance of the Fists of Stone version of Maligaro's Virtuosity is now 25-30% (previously 25-40%). Glove priority will be re-checked for 1.0). An empowered Duality is also an option; choose the damage version for the empowerment. Aim for the 95% Deflection cap eventually, with 2 or more pieces. The amulet should have +3 to melee skills, overall defence and Evasion%, and Spirit helps so you do not have to compromise on Evasion on the body armour. The ideal Heart of the Well has double damage converted to added damage plus Rage on melee hit. Place the Time-Lost Sapphire near Dizzying Hits (the source guide's description as of 0.5.5). Jewel sockets were relocated in 1.0, so the socket position will be re-checked for 1.0.",
+        "caution": "Rapid Attacks III became unavailable in 1.0 (this note is removed; the attack-speed support choice will be checked for 1.0) (a single-target damage check item from the source guide's FAQ). Elemental Weakness needs levelling at higher levels and its Intelligence requirement is heavy. The right distance for Storm Wave's overlapping fissures differs for each boss's hitbox, so some of it comes down to experience.",
         "transitionCondition": "The completed form. From here, maximize jewels and each gear piece's rolls and refine critical damage."
       }
     ],
     "mainSkill": "Storm Wave",
     "path": "/builds/monk/hollow-focus-storm-wave/",
-    "contentRevision": "496eda3444cf3ae8"
+    "contentRevision": "27c4e87ab27bf324"
   },
   {
     "id": "monk-infernal-legion-chayula",
@@ -227,7 +227,7 @@
         "passivePriority": "Taking Hollow Palm Technique lets you fight without a weapon, freeing you from melee weapon upgrades. Remnant Attraction makes collecting Flames of Chayula easier. The first ascendancy point is Waking Dream (per the source guide).",
         "gearPriority": "Gloves and an amulet with +levels to melee skills are the core of your damage. Balance life and resistances. If you spot minion gear for after the switch during the campaign (a sceptre, or a helmet with +levels to all minion skills), set it aside (per the source guide).",
         "caution": "This stage is not a minion setup yet. To secure the respec cost (roughly 39,000-40,000 gold), pick up and sell rares, and do not buy expensive rares from vendors (per the source guide). Weak defences early on are a listed downside of the source guide.",
-        "transitionCondition": "Finish Act 4 and enter the Interludes. Level 56+ and 18+ weapon set points are the benchmarks for the switch."
+        "transitionCondition": "In 1.0, the Interludes were removed and you proceed to Acts 5-6. The transition guideline of Lv56 or higher and 18 or more weapon set points will be re-checked for 1.0."
       },
       {
         "label": "Around Level 56: The Switch (Capture Companions and Respec)",
@@ -235,12 +235,12 @@
         "supports": "Cut Infernal Legion II with a level 5 Uncut Support Gem. Do not use Infernal Legion I: it lacks fire resistance and radius (stated in the source guide). Put Selfless Remnants on Into the Breach to share the purple flame effect with allies in your presence. After taking Gigantic Following, swap Hulking Minions for Searing Flame II (per the source guide).",
         "passivePriority": "The respec costs about 40,000 gold. Vile Mending, Living Death, minion fire resistance and Unspoken Bond are mandatory nodes so your companion does not destroy itself with Infernal Legion (per the source guide). Long Distance Relationship and Bond of the Ape extend your companion's area of effect. Ascendancy order: Waking Dream, then Choice of Power, then Chayula's Gift (per the source guide).",
         "gearPriority": "A sceptre, helmet and amulet with +levels to all minion skills. A Shrine Sceptre is the ideal base, but the modifiers matter more than the base (per the source guide).",
-        "caution": "Capture the companions before respeccing. The Plague Harvester appears near Khari Crossing in the Interludes, and the Diretusk Boar at the Troubled Camp in the Infested Barrens (Act 3); both are fixed spawns whose modifiers can be rerolled with checkpoint respawns (source guide FAQ). Be careful not to kill the rare beasts.",
+        "caution": "Finish capturing before respeccing. The Plague Extractor's location will be re-checked for 1.0, since the Interludes were removed in 1.0 (previously: near Khari Crossing in the Interludes). The Diatask Boar always spawns at the Troubled Camp in the Infested Barrens in Act 3, and you can roll its mods by respawning at the checkpoint (per the source guide's FAQ). Take care not to kill the rare beast.",
         "transitionCondition": "Both companions are captured, the respec is done, and you can enter maps with Infernal Legion II."
       },
       {
         "label": "Early Mapping",
-        "mainSkill": "Clear maps with your companion's surrounding DoT. Enter each zone in weapon set II (the Into the Breach snapshot) and apply exposure with Frost Bomb. For bosses, let your companion apply the ignite, then weapon-swap and aggravate the ignite with Spearfield (per the source guide).",
+        "mainSkill": "Clear maps with the companion's surrounding DoT. You enter the zone in weapon set II (a Breach-entry snapshot) and apply Exposure with Frost Bomb (Exposure was strengthened to -30% in 1.0 (previously -20%)). For bosses, have the companion apply Ignite, then swap weapons and Aggravate the Ignite with Spearfield (per the source guide).",
         "supports": "With a Shrine Sceptre, spirit-reservation supports such as Upwelling II are effectively free. Put leftover spirit into Ghost Dance. Enable Withering Presence after you obtain Blackflame (per the source guide).",
         "passivePriority": "At this stage, Mind Over Matter lets you use mana as a mitigation pool (per the source guide). On jewels, prioritize increased presence area of effect, aiming for a radius of about 7 metres (per the source guide).",
         "gearPriority": "Get a +1-roll Trenchtimbre early and replace your buckler. Using Blackflame requires +92 or more additional spirit from gear. Saitha's Spear is cheap and powerful (per the source guide).",
@@ -268,7 +268,7 @@
     ],
     "mainSkill": "A companion captured with Tame Beast (Plague Harvester) wearing Infernal Legion II, constantly igniting enemies around it with an area DoT. The purple flames of Into the Breach are shared with the companion through Selfless Remnants, scaling the ignite with extra chaos damage.",
     "path": "/builds/monk/infernal-legion-chayula/",
-    "contentRevision": "07634eb3fc08cce0"
+    "contentRevision": "67e6cb2f67ce3144"
   },
   {
     "id": "warrior-shield-wall-warbringer",
@@ -287,7 +287,7 @@
         "supports": "Normal attacks: Rapid Attacks II plus Concentrated Area. Rolling Slam: Brink I. Boneshatter: Impact Shockwave plus Magnified Area I. Perfect Strike: Window of Opportunity I plus Rapid Attacks I. Infernal Cry: Tireless. Herald of Ash is used alongside. This is the source planner's Level 1-22 setup.",
         "passivePriority": "Take only as much attribute as gear and gems require, and put the rest into Strength to grow Life. The first ascendancy is Answered Call, which houses ancestral spirits in your totems for buffs.",
         "gearPriority": "A two-handed mace and armour with Life, resistances and Armour. Save gold for the switch at level 22 and for gambling a shield.",
-        "caution": "Slow animations early on are a listed downside of the source guide. Shield Wall cannot be used yet, so this stretch is carried by two-handed mace damage.",
+        "caution": "In 1.0, the attack speed penalty on all maces was removed (for example, Sunder now has 100% attack speed, previously 40%). The weakness 'slow animations early on' will be re-checked for 1.0; that is the source guide's listed drawback. Shield Wall is not yet usable, so this is a period of pushing through with two-handed mace damage.",
         "transitionCondition": "Reach level 22 and secure a level 7 Uncut Skill Gem. Gamble a shield with gold and prepare one with high Armour."
       },
       {
@@ -302,7 +302,7 @@
       {
         "label": "Endgame Complete (Branching Fissures with Lineage Supports)",
         "mainSkill": "Detonate Shield Wall fissures branched by Ahn's Citadel and Kaom's Madness with Fortifying Cry, Infernal Cry, Sunder and movement skills.",
-        "supports": "Shield Wall: Rapid Attacks II plus Ahn's Citadel plus Kaom's Madness plus Heft plus Rageforged II. Fortifying Cry: Raging Cry plus Heavy Swing plus Brutality III plus Atalui's Bloodletting plus Heft. Sunder: Rapid Attacks III plus Rigwald's Ferocity plus Rage III plus Prolonged Duration II. War Banner: Daresso's Passion plus Magnified Area II plus Prolonged Duration II. Scavenged Plating and Tame Beast are also included in the source planner.",
+        "supports": "Shield Wall: Rapid Attacks II plus Ahn's Citadel plus Kaom's Madness plus Heft plus Rageforged II. Fortifying Cry: Raging Cry plus Heavy Swing plus Brutality III plus Atalui's Bloodletting plus Heft. Sunder: Rigwald's Ferocity plus Rage III plus Prolonged Duration II. War Banner: Daresso's Passion plus Magnified Area II plus Prolonged Duration II. Scavenged Plating and Tame Beast are also included in the source guide's planner.",
         "passivePriority": "Anvil's Weight lets all of your damage break Armour, and Imploding Impacts pushes enemy Armour below zero. Finally, Jade Heritage grants additional physical damage reduction and a powerful guard skill.",
         "gearPriority": "Refine the shield's Armour. The chest wants Life plus Armour plus 'Armour also applies to Elemental Damage'. Attack speed on gloves and desecrated skill speed on jewellery. Thrillsteel is the unique candidate.",
         "caution": "If single-target damage falls short, swap Ahn's Citadel and Kaom's Madness for Concentrated Area and Close Combat II, fully break the enemy's Armour, then use Sunder — the source FAQ's solution. Scaling in the very endgame is modest, a listed downside of the source guide.",
@@ -311,7 +311,7 @@
     ],
     "mainSkill": "Shield Wall",
     "path": "/builds/warrior/shield-wall-warbringer/",
-    "contentRevision": "af2fbc0f93bd8126"
+    "contentRevision": "f1145e10defc2720"
   },
   {
     "id": "mercenary-supporting-fire-tactician",
@@ -326,7 +326,7 @@
     "stages": [
       {
         "label": "Lv1 to mid Act 2 (crossbow leveling)",
-        "mainSkill": "Packs: Permafrost Bolts. Single target: freeze first, then Fragmentation Rounds",
+        "mainSkill": "Packs: Permafrost Bolts. Single target: freeze first, then Fragmentation Rounds (crossbows were fully reworked in 1.0. The levelling rotation will be re-checked for 1.0. The Varnished Crossbow gained a new implicit, 'Loads an additional bolt', in the December 11 revision).",
         "supports": "Permafrost Bolts as the main skill, Frost Bomb to lower elemental resistances, and Herald of Ice for clear speed. On bosses, apply Freezing Mark, then use Fragmentation Rounds. See the source planner for the exact support setup.",
         "passivePriority": "Keep crossbow nodes within an efficient range to limit respec costs. Rapid Reload and Adrenaline Rush help in the early game.",
         "gearPriority": "Check vendor crossbows and sceptres every few levels, and buy an Iron Ring in Act 1. Movement speed on boots is mandatory. At Lv16, craft a Varnished Crossbow with a Lesser Essence of Ice or an Orb of Alchemy and socket a Glacial Rune (this carries the crossbow leveling to the end). Flat added damage on gloves, rings and the crossbow (cold and physical are ideal) is the top priority; the rest goes to Life and elemental resistances. Also pick up helms and sceptres with +levels to all minion skills for later use.",
@@ -353,7 +353,7 @@
       },
       {
         "label": "Red Maps",
-        "mainSkill": "Supporting Fire handles both clearing and bosses. Apply Predator's Mark and Cold Exposure with Pounce",
+        "mainSkill": "Supporting Fire handles both clearing and bosses. Apply Predator's Mark and Cold Exposure with Pounce (in 1.0, the Cold Exposure support was changed to 'grant Exposure for 8 seconds when freezing').",
         "supports": "Kurgal's Leash gives Supporting Fire Unholy Might (gain 30% of physical damage as chaos). Scale chaos damage with Withering Presence, and defend with Blasphemy + Temporal Chains, later adding Despair. Mana recovery comes from the Wolf Pack's Infernal Legion I + Essence Harvest.",
         "passivePriority": "Resurging Archon removes the Skeletal Sniper entirely, unifying both clearing and single target on Supporting Fire. Add Despair with Whispers of Doom. Necrotic Touch and Grip of Evil pair well with Malice. Licking Wounds raises Life and Mana recovery.",
         "gearPriority": "A +2 Trenchtimbre (once shield resistances are no longer needed). An Omen Sceptre is the best base, and Malice greatly raises single-target damage. Secure regeneration with Emergent Instinct and stabilize mana recovery with Lavianga's Spirits. The belt must have the minion area of effect and minion command skill damage mod classes.",
@@ -367,12 +367,12 @@
         "passivePriority": "Instilling Dominion is the top priority (it removes Archon of Undeath's recovery period, keeping it up almost permanently). Heroic Tragedy's Black Scythe Training converts Strength to ES, and combined with Chaos Inoculation you aim for over 10,000 ES. Giant's Blood lets you wield Chober Chaber in one hand.",
         "gearPriority": "Maximize ES on the helm, gloves and boots. Chober Chaber is a strict upgrade over Trenchtimbre; aim for a corrupted +4 to all minion skills roll with an 80-85 Intelligence requirement. Morior Invictus requires all elemental resistances and all attributes, with reduced critical damage taken as the optimal third line. Use a Raven-Touched Shard to put Gigantic Following on the helm, and Cadigan's Epiphany for another instillation on the gloves.",
         "caution": "Heroic Tragedy must bear the 'Vorana' inscription (the numbers do not matter). If you do not have a Megalomaniac with Growing Swarm, path to Growing Swarm the normal way.",
-        "transitionCondition": "The complete form. From here, refine jewel mods (maximum ES, ES recharge start speed, minion critical mods) and max rolls on each gear piece."
+        "transitionCondition": "Finished form. From here, refine jewel mods (maximum ES, faster start of ES Recharge) and max out the rolls on each piece of gear (minion critical mods will be re-checked for 1.0)."
       }
     ],
     "mainSkill": "Supporting Fire",
     "path": "/builds/mercenary/supporting-fire-tactician/",
-    "contentRevision": "2948f88fa3de6680"
+    "contentRevision": "150aef18bf2e5d40"
   },
   {
     "id": "ranger-glacial-lance-deadeye",
@@ -389,7 +389,7 @@
         "label": "Act 1 (Twister Leveling)",
         "mainSkill": "Twister + Whirling Slash. For bosses, use Parry → Fangs of Frost to create chilled ground, then attack.",
         "supports": "Generate chilled ground with Frost Nexus. Keep Whirling Slash at level 1 to save mana (per the source guide). Also use War Banner for single targets.",
-        "passivePriority": "Prioritise damage early. Critical strikes are hard to scale yet, so leave them for later (per the source guide). See the source guide for the per-stage tree.",
+        "passivePriority": "Prioritise damage early on. Critical strikes are being redesigned in 1.0, so leave them for later (per the source guide). See the source guide for the per-stage trees.",
         "gearPriority": "Life and resistances on most slots. Large added damage (any element) on rings, spear and gloves. Update the spear every 5–10 levels, prioritising physical and cold damage and attack speed suffixes.",
         "caution": "If you leave the Whirling Slash whirlwind and fire Twister, the whirlwind collapses and you lose the added damage. Always fire from inside the whirlwind.",
         "transitionCondition": "Act 2 begins. Barrage and Ice-Tipped Arrows become available."
@@ -423,9 +423,9 @@
       },
       {
         "label": "Endgame",
-        "mainSkill": "Glacial Lance + Barrage. The stage where you scale with critical strikes.",
+        "mainSkill": "Glacial Lance + Barrage. Being redesigned in 1.0 (previously: the stage that scaled through critical strikes).",
         "supports": "With Olroth's Conviction, Barrage can be used 3 times and is effectively always available (requires Ward). Moving from a Shrine Sceptre with Purity of Ice to Guiding Palm of the Eye lets you socket Vitality II and Cannibalism II for free.",
-        "passivePriority": "Once you have a good spear with a critical chance roll, take all the critical nodes. Take Subterfuge Mask only after you have a good Energy Shield helmet (per the source guide).",
+        "passivePriority": "Once you have a good spear with a critical chance roll, this instruction is removed, since almost all critical chance nodes on the tree were removed in 1.0. Take Subterfuge Mask once you have a good ES helmet (per the source guide).",
         "gearPriority": "Pick up an Akoyan Spear (drops in area level 78), create two good modifiers with Orbs of Transmutation and Augmentation, then use essences and a Preserved Jawbone to reach four modifiers. Sacred Flame is a big upgrade for the sceptre. Overflow mana with Uhtred's Chalice and Mana Remnants.",
         "caution": "Critical strikes depend on weapon quality. Do not lean into critical nodes until you have a good spear.",
         "transitionCondition": "The Akoyan Spear craft progresses and the critical setup stabilises."
@@ -434,15 +434,15 @@
         "label": "Endgame Complete (Aspirational)",
         "mainSkill": "Glacial Lance. High-speed clearing while firing on the move.",
         "supports": "Combining Rite of Passage with Spirit of the Wolf lets all damage break armour, spreading Herald of Ice and Armour Explosion. The Fall of the Axe grants slow immunity and Onslaught.",
-        "passivePriority": "The source guide's Aspirational tree. Hail assumes Barrage and Olroth's Conviction. Take Crimson Assault via Controlled Metamorphosis, Time-Lost Emerald and From Nothing. Remove all elemental penetration investment on the assumption of using Rakiata's Flow. Put spare attributes into Strength (life).",
-        "gearPriority": "The belt slot comes into its own with Mageblood, and Headhunter also works. Stack movement speed, attack speed and evasion heavily.",
+        "passivePriority": "The source guide's Aspirational tree. Hail requires Barrage and Olroth's Conviction. Take Crimson Assault with Controlled Metamorphosis, a Time-Lost Emerald, and From Nothing. In 1.0, Rakiata's Flow was changed to support only empowered spells or attacks. Whether the relevant skills count as 'empowered' will be checked for 1.0. Until that check is done, the instruction 'remove all investment in elemental penetration' is removed and will be re-checked for 1.0. Put leftover attributes into Strength (Life).",
+        "gearPriority": "The belt truly shines with Mageblood. Headhunter was rebalanced in 1.0 (+10-20 to Strength/Dexterity (previously +20-40)). The 'usable' assessment will be re-checked for 1.0. Stack movement speed, attack speed, and Evasion in large amounts.",
         "caution": "The Aspirational tree assumes multiple jewels and includes Controlled Metamorphosis, which lowers resistances. Do not lean into it before your gear is ready.",
         "transitionCondition": "After completion, improve bottlenecks one at a time: spear, charge generation and defences."
       }
     ],
     "mainSkill": "Glacial Lance",
     "path": "/builds/ranger/glacial-lance-deadeye/",
-    "contentRevision": "f30c845e0bb6273b"
+    "contentRevision": "f96b0f6e771b84bc"
   },
   {
     "id": "monk-lightning-minion-chayula",
@@ -495,8 +495,8 @@
         "label": "Late",
         "mainSkill": "Once minion cast speed reaches +55% or more, swap Projectile Acceleration II for Vilenta's Propulsion. Add Uhtred's Constellation to Convalescence (per the source guide).",
         "supports": "Dropping Blasphemy and self-casting Despair raises damage against pinnacle bosses and frees room for 2-3 more Spectres (per the source guide's FAQ). When you do, support Despair with Heightened Curse and similar.",
-        "passivePriority": "Keep Warlord Leader as the amulet anointment. Add minion critical stats and faster start of Energy Shield Recharge to sapphire jewels too (per the source guide).",
-        "gearPriority": "The top priority is a rare belt with the 'Surpassing chance for Minions to fire an additional Projectile' mod. Use a high-ES focus with +2 to Minion Skill Levels. Wear Cadigan's Epiphany on your gloves. A twice-corrupted Alpha's Howl (+20-30 Spirit, or an extra socket) is also worth considering (per the source guide).",
+        "passivePriority": "Keep the amulet anointment as Warlord Leader. Also add faster start of ES Recharge to Sapphire jewels (minion critical mods will be re-checked for 1.0. The source guide's description as of 0.5.5).",
+        "gearPriority": "The most important piece is the rare belt mod 'Surpassing chance for minions to fire an additional projectile'. Use a high-ES focus with +2 to minion skill levels. Put Cadigan's Epiphany on the gloves. A twice-corrupted Alpha's Howl (Spirit +20-30, or an additional socket) is also in view (per the source guide). Alpha's Howl was reworked in 1.0 (Spirit +60 (previously +100), and it grants the Werewolf Pack skill). How corrupted items are handled will be re-checked for 1.0.",
         "caution": "Switching to Vilenta's Propulsion before meeting the +55% cast speed requirement lowers your damage. Confirm the requirement first (per the source guide).",
         "transitionCondition": "You have the Min-Max gear ready, including switching the anointment to Zarokh's Gift and Sacrificial Regalia."
       },
@@ -505,14 +505,14 @@
         "mainSkill": "Replace Wolf Pack with Ghost Dance or Skeletal Sniper to optimise Spirit. Add Khatal's Rejuvenation to Into the Breach (skippable if it is too expensive). Snapshotting Remnants (entering the zone on weapon set II) adds another 20-30% damage, but the source guide treats it as a fully optional, advanced optimisation (per the source guide).",
         "supports": "Swap Feeding Frenzy II on the Powered Zealot/Chaos Zealot for Dialla's Desire, and Lightning Attunement on the Skeletal Storm Mage for Esh's Radiance. Add Atziri's Communion to Blasphemy or Convalescence (per the source guide).",
         "passivePriority": "Anoint the amulet with Zarokh's Gift. If you get a Megalomaniac with Right Hand of Darkness, respec the pathing to it (per the source guide).",
-        "gearPriority": "Sacrificial Regalia is the best body armour when it has the right mods. For Alpha's Howl, the completed form is a 2-socket one with Legacy of Greymake, either corrupted with +1 to all Minion Skill Levels or twice-corrupted with +25-30 Spirit. Mageblood is an alternative to the rare belt (per the source guide).",
+        "gearPriority": "Sacrificial Regalia is the best body armour if it has the right mods. Alpha's Howl with 2 sockets plus Legacy of Greymake, with a corrupted '+1 to all minion skill levels' item or a twice-corrupted Spirit +25-30 item as the finished form (Alpha's Howl was reworked in 1.0: Spirit +60 (previously +100), and it grants the Werewolf Pack skill. How corrupted items are handled will be re-checked for 1.0). Mageblood is also an option instead of the rare belt (per the source guide).",
         "caution": "The source guide warns that if you use the snapshot tree without snapshotting, you lose about 50% of total damage. If you will not snapshot, stay on the regular tree. The fourth Ascendancy point is 'completely useless' according to the source guide, so there is no rush to take it (per the source guide).",
         "transitionCondition": "Completed. From here on, it is about refining jewels and corruptions."
       }
     ],
     "mainSkill": "A minion army build whose main damage comes from Spectres bound with Bind Spectre. Late in the campaign a bomb-throwing Vaal Guard carries the damage; from mapping onward, Powered Zealot/Chaos Zealot Spectres casting Spark take over, while Waking Dream's violet flame is passed to the minions with Selfless Remnants to stack added chaos damage.",
     "path": "/builds/monk/lightning-minion-chayula/",
-    "contentRevision": "0826b3eeb05a6d3e"
+    "contentRevision": "74bfeb8151f056fd"
   },
   {
     "id": "ranger-twister-deadeye",
@@ -530,7 +530,7 @@
         "mainSkill": "Stack up to 3 whirlwinds with Whirling Slash, then consume them with Twister to empower it. Early on, parry with a buckler, then use Fangs of Frost to create chilled ground.",
         "supports": "Whirling Slash stays at level 1: Rapid Attacks I, then Rage I. Twister: Retreat, then Prolonged Duration I. Ice-Tipped Arrows: Elemental Armament I. War Banner: Prolonged Duration I. Also use Frost Bomb. From the source planner (Campaign).",
         "passivePriority": "Follow the source's 'Campaign' tree. Take attributes only as far as gear and gem requirements demand, and put the rest into Strength for Life. Weapon-set point allocation starts in Act 2.",
-        "gearPriority": "Weapon set 1: an attack-speed-first spear (a Winged Spear or Soaring Spear with an attack speed suffix; Skysliver if you have one). Keep the off hand empty to benefit from Dance with Death. Weapon set 2: a damage-focused spear. For armour in Acts 1-3, prioritise armour to reduce hits taken while parrying.",
+        "gearPriority": "Weapon set 1 is a spear prioritising attack speed above all (a Winged Spear or Soaring Spear with an attack speed suffix; Skysliver if available). The keystone 'Dance with Death' was removed in 1.0 (December 11 revision). The instruction to leave the off-hand empty is removed, and off-hand equipment will be reconsidered for 1.0. Existing items with the same keystone change to Withering Disintegration, but Withering Disintegration makes Withered also increase damage taken from chaos hits while you cannot deal damage over time, so it is not an automatic replacement for this build. Weapon set 2 is a damage-focused spear. For armour, prioritise Armour in Acts 1-3 to reduce damage taken while parrying.",
         "caution": "To level with Twister from level 1 in a fresh league, first make a Huntress mule character and pass a level 1 Whirling Slash, a spear and a buckler through the stash. Without a mule, level with Lightning Arrow + Lightning Rod and switch around level 10, once you have three level 3 gems and a decent spear. The source strongly insists on keeping Whirling Slash at level 1: levelling it only raises its mana cost. For movement the source recommends WASD controls; with mouse controls you must keep the cursor close to your character, which is awkward.",
         "transitionCondition": "Reach Act 2 and cut Frost Nexus with your first level 2 uncut support gem."
       },
@@ -549,40 +549,40 @@
         "supports": "Twister: keep Retreat, Frost Nexus and Elemental Armament II. Extend Herald of Ice to Elemental Armament II, Magnified Area II and Elemental Focus. Link Charge Profusion to Combat Frenzy. See the source planner for the exact sockets.",
         "passivePriority": "Take Thrilling Chase as your third ascendancy point. Once you have a body armour with 1200+ evasion rating, start taking deflection nodes such as The Wild Cat, Trained Deflection and Enhanced Reflexes. Projectile speed, skill effect duration and area of effect all multiply Twister's damage.",
         "gearPriority": "From Act 3 onward you will want evasion. On armour, prioritise Life and resistances above all, combining armour and evasion. Put a high-physical-damage spear in weapon set 2.",
-        "caution": "Cutting Herald of Ice makes clearing much easier, so do not skip cutting its support slots. If Whirling Slash struggles to crit the marked target, check Pinpoint Critical and Inexorable Critical II, and the Rune of Consistency on your helmet.",
+        "caution": "Cutting Herald of Ice makes clearing much easier, so do not skip cutting its support slots. If Whirling Slash struggles to crit the marked target, check Inexorable Critical II and the Rune of Consistency on the helmet (Pinpoint Critical is unavailable in 1.0).",
         "transitionCondition": "Finish the campaign and reach maps."
       },
       {
         "label": "Mapping start (Maps)",
-        "mainSkill": "The Twister + Barrage combo with Salvo. Called Shots automatically applies Sniper's Mark to generate frenzy charges.",
+        "mainSkill": "The Twister + Barrage Salvo combination. Called Shots automatically applies Sniper's Mark to generate Frenzy Charges (in 1.0, Sniper's Mark was strengthened to grant Frenzy Charges when the mark is consumed (1 for normal and magic enemies, 2 for rare enemies, 3 for unique enemies). The Frenzy Charge generation rotation will be re-checked for 1.0).",
         "supports": "Twister: Retreat, Frost Nexus, Elemental Armament II, Acceleration, then Deliberation. Barrage: Perpetual Charge, Rapid Casting II, then Heightened Charges. Fire Salvo only after building 4+ seals. Called Shots' Sniper's Mark: Charged Mark, Eternal Mark, Ingenuity, then Charge Profusion. See the source planner for the exact sockets.",
         "passivePriority": "Take Called Shots as your fourth ascendancy point. Swap Freezing Mark for Sniper's Mark and extend frenzy generation with Eternal Mark (only once your critical chance is high enough to spend the charges reliably). Deflection nodes become a serious investment once you have a 1500+ evasion body armour.",
         "gearPriority": "Wake of Destruction creates elemental ground so you no longer need Frost Nexus. Your top purchase is The Taming, which keeps Twister empowered even without elemental ground. Serpent's Egg is good for boosting frenzy charge generation. Cover your mana with sapphires that recover 2% mana on kill.",
-        "caution": "Do not fire Twister too often. The source instructs you to wait until the Salvo + Barrage combo is stacked, then fire. Once Called Shots applies the mark, trigger it twice with Whirling Slash to generate up to 4 frenzy charges. Against bosses, build 4-6 frenzy charges first, then unleash the Salvo + Barrage + Twister combo.",
+        "caution": "Do not fire Twister too often. The source guide's instruction is to wait for the Salvo and Barrage combination before firing it. Once Called Shots applies the mark, trigger it twice with Whirling Slash to generate Frenzy Charges (in 1.0, the sources of charge maximum on the tree were reorganised, and a notable that gave +2 now gives +1. The exact maximum is unconfirmed, so no number is stated here). On bosses, build up Frenzy Charges first, then fire the Salvo + Barrage + Twister combination.",
         "transitionCondition": "Obtain The Taming, and be in a position to obtain Olroth's Conviction."
       },
       {
         "label": "Endgame（Crit）",
         "mainSkill": "The critical Twister + Barrage setup. Generate power charges with Spear Stab + Ailith's Chimes and extend them with Charge Regulation.",
-        "supports": "Barrage: Perpetual Charge, Rapid Casting II, Heightened Charges, Cooldown Recovery II, then Efficiency II. Twister: Retreat, Acceleration, Rakiata's Flow, Deliberation, then Salvo. Once you equip Olroth's Conviction, remove Salvo from Twister. Whirling Slash: Rapid Attacks III, Rage III, Pinpoint Critical, Inexorable Critical II, then Blazing Critical. Spear Stab: Culmination II, Ailith's Chimes, Charge Profusion, Rapid Attacks III, then Rage III. See the source planner for the exact sockets.",
-        "passivePriority": "Balance critical nodes with evasion and deflection nodes. Deflection nodes become a serious investment with a 1500+ evasion body armour. Use Heart of the Well's 'gain damage as fire' to balance Trinity. Put '% increased Energy Shield' on your rare sapphires.",
-        "gearPriority": "Top priority is Olroth's Conviction, which lets you use Barrage 3 times per cooldown. Your weapon should be a high-physical-damage spear. Aim for 10%+ critical chance on The Ordained. For your sceptre, Sacred Flame gives the most damage, but mind its interaction with Rakiata's Flow. For Trinity balance, choose from Guiding Palm of the Eye, Guiding Palm of the Heart or Guiding Palm of the Mind. Uhtred's Sidereus and Runeforged Sekhema Sandals are also candidates.",
-        "caution": "If you use Sacred Flame together with Rakiata's Flow, keep the boss away from you when firing Twister (they cancel each other out). Trinity has a breakpoint at level 23 for '+1% more elemental damage', so reach it with Uhtred's Augury or Uhtred's Omen. Garukhan's Resolve is the strongest lineage support for damage.",
+        "supports": "Barrage: Perpetual Charge, then Rapid Casting II, then Heightened Charges, then Cooldown Recovery II, then Efficiency II. Twister: Retreat, then Acceleration, then Rakiata's Flow, then Deliberation, then Salvo. Once you socket Olroth's Conviction, remove Salvo from Twister. Whirling Slash: Rage III, then Inexorable Critical II, then Blazing Critical. Spear Stab: Culmination II, then Ailith's Chimes, then Charge Profusion, then Rage III. See the source guide's planner for the exact slots.",
+        "passivePriority": "In 1.0, almost all critical chance nodes on the tree were removed, so descriptions of critical nodes are removed. The balance of Evasion/Deflection nodes will be re-checked for 1.0. Deflection nodes become serious with a body armour of 1500 or more Evasion. Use Heart of the Well's 'gain damage as fire' to balance Trinity. Put '% increased Energy Shield' on rare Sapphires.",
+        "gearPriority": "The top priority is Olroth's Conviction, which lets you use Barrage 3 times per cooldown. Weapons are high-physical-damage spears. Aim for 10% or more critical chance on The Ordained. A sceptre with Sacred Flame is the maximum-damage option. In 1.0, Rakiata's Flow was changed to support only empowered spells or attacks. Whether Twister counts as 'empowered' will be checked for 1.0. Until that check is done, adopting Rakiata's Flow and the caution about using it with Sacred Flame will be re-checked for 1.0. For balancing Trinity, choose from Guiding Palm of the Eye, Guiding Palm of the Heart, or Guiding Palm of the Mind. Uhtred's Sidereus and the Runeforged Sekhema's Sandals are also candidates.",
+        "caution": "When using Sacred Flame together with Rakiata's Flow, keep the boss away from you when using Twister (they cancel each other out). Trinity has a breakpoint at Lv23 for '+1% more elemental damage', so reach it with Uhtred's Augury or Uhtred's Omen. Garukhan's Resolve became a combo finisher in 1.0, requiring 12 combo to use the affected skill. The assessment 'strongest for damage' is removed, and the rotation and assessment will be re-checked for 1.0.",
         "transitionCondition": "Reach the point where you can spend currency on expensive completed-build gear such as Mageblood or Headhunter."
       },
       {
         "label": "Completed Endgame (Crit Aspirational)",
         "mainSkill": "The completed Twister + Barrage setup. The final configuration adds Berserk and Ghost Dance.",
-        "supports": "Twister: Retreat, Acceleration, Rakiata's Flow, Garukhan's Resolve, then Deliberation. Barrage: Perpetual Charge, Heightened Charges, Olroth's Conviction, Uhtred's Constellation, then Efficiency II. Whirling Slash: Rapid Attacks III, Heightened Accuracy II, Blazing Critical, Pinpoint Critical, then Rigwald's Ferocity. Herald of Thunder: Elemental Armament II, Concentrated Area, Blindside, Esh's Radiance, then Esh's Prowess. See the source planner for the exact sockets.",
-        "passivePriority": "Take efficient flask nodes with Lavianga's Spirits. Beastial Skin is strong on an evasion body armour (it pairs well with Slipstrike Vest or Sleek Jacket). Choose a Controlled Metamorphosis with a small penalty to all elemental resistances (important when using Headhunter). Socket only good Time-Lost Jewels. If you have a good Megalomaniac, take extra jewel sockets toward the Shadow/Witch side.",
-        "gearPriority": "For Mageblood, the best is one that doubles Silver, Jade and Bismuth legacies. Headhunter is extremely strong in rare-dense content, but makes resistances and chaos resistance harder to cover. Kolr's Hunt marksman gloves are a luxury item. Uhtred's Sidereus, Runeforged Sekhema Sandals, Legacy of Wanderlust and Absent Amulet are also completed-build candidates.",
+        "supports": "Twister: Retreat, then Acceleration, then Rakiata's Flow, then Garukhan's Resolve, then Deliberation. Barrage: Perpetual Charge, then Heightened Charges, then Olroth's Conviction, then Uhtred's Constellation, then Efficiency II. Whirling Slash: Heightened Accuracy II, then Blazing Critical, then Rigwald's Ferocity. Herald of Thunder: Elemental Armament II, then Concentrated Area, then Blindside, then Esh's Radiance, then Esh's Prowess. See the source guide's planner for the exact slots.",
+        "passivePriority": "Take efficient flask nodes with Lavianga's Spirits. Beastial Skin is strong on an Evasion body armour (it pairs well with the Slipstrike Vest and Sleek Jacket). For Controlled Metamorphosis, choose one with a small all-elemental-resistance penalty (important when using Headhunter). Only socket good Time-Lost jewels. If you have a good Megalomaniac, check the new socket positions on the 1.0 tree before considering taking jewel sockets (jewel sockets were relocated in 1.0).",
+        "gearPriority": "For Mageblood, legacy Silver, Jade, and Bismuth flasks doubled are best. Headhunter was rebalanced in 1.0 (+10-20 to Strength/Dexterity (previously +20-40)). Its assessment in rare-heavy content will be re-checked for 1.0. The difficulty of securing resistances and chaos resistance is unchanged. Kolr's Hunt marksman gloves are a high-end item. Uhtred's Sidereus, the Runeforged Sekhema's Sandals, Legacy of Wanderlust, and the Absent Amulet are also finished-form candidates.",
         "caution": "If mana becomes a problem, use sapphires that recover 2% mana on kill and a mana flask; in the late game, use Lavianga's Spirits. Pure evasion or an ES/evasion hybrid is a matter of taste: the hybrid is somewhat tankier but leaves less freedom in the tree. The source warns that 'you are fragile while waiting for cooldowns in boss fights'.",
         "transitionCondition": "Completed build. From here, work on 3-mod jewels, max rolls on each piece of gear, and strict Time-Lost Jewel selection."
       }
     ],
     "mainSkill": "Twister",
     "path": "/builds/ranger/twister-deadeye/",
-    "contentRevision": "d615952c5f82ae79"
+    "contentRevision": "72f5f225fc007b63"
   },
   {
     "id": "monk-minion-chayula",
@@ -617,10 +617,10 @@
         "label": "Levels 42-59 (Skeletal Reaver: Act 4 to Interlude)",
         "mainSkill": "Spend the first Greater Jeweller's Orb on Skeletal Reaver and replace the Vaal Guard. Apply shock with a Skeletal Storm Mage and heal with a Skeletal Cleric. Give the minions Onslaught with Refutation, and block to absorb damage in dangerous moments.",
         "supports": "Give Skeletal Reaver Muster, Feeding Frenzy II, Last Gasp and Rage III. Give Raging Spirits Muster, Minion Splash II, Feeding Frenzy II and Last Gasp. Give Pain Offering Meat Shield II, Danse Macabre and Elemental Army. Give Refutation Prolonged Duration II and Cooldown Recovery II.",
-        "passivePriority": "Take Right Hand of Darkness, because Withered scales strongly with Waking Dream and Choice of Power. Take Necrotised Flesh, Crystalline Flesh and Vile Mending to raise minion survivability. Take Profane Commander to widen Spirit and your Presence radius.",
+        "passivePriority": "Take Right Hand of Darkness, since Withered scales strongly with the Awakened Dream and the power of choice (the new keystone 'Withering Disintegration' makes Withered also increase damage taken from chaos hits, in exchange for being unable to deal damage over time. How this build handles Withered will be re-checked for 1.0. Changes to Right Hand of Darkness itself are unconfirmed). Raise minion survivability with Necrotised Flesh, Crystalline Flesh, and Vile Mending. Widen Spirit and presence area with Profane Commander.",
         "gearPriority": "Keep + to all Minion Skill Levels on your sceptre, helmet and amulet. With a Shrine Sceptre, Spirit reservation supports such as Upwelling II are effectively free (per the source guide). Prioritise boots with movement speed, Life and resistances.",
         "caution": "Refutation and Wardbound Minions are skill gems from Expedition encounters. Pick them up when you find them. Do not use Wardbound Minions until the Mid setup.",
-        "transitionCondition": "Finish the Interlude and enter maps, with the Skeletal Reaver setup in place and Refutation available."
+        "transitionCondition": "Finish Acts 5-6 and enter maps (the Interludes were removed in 1.0). The Skeletal Reaver setup is ready, and you can use Refutation."
       },
       {
         "label": "Lv60〜79（Early Mapping）",
@@ -633,7 +633,7 @@
       },
       {
         "label": "Levels 80-89 (Mid: Plague Harvester)",
-        "mainSkill": "Switch to a Plague Harvester Spectre. It moves fast and jumps over obstacles, so it does not get stuck like a Skeletal Reaver. Drop Flame Wall and Raging Spirits, add Wardbound Minions (level 16 at most) and Convalescence, and turn Despair into an aura with Blasphemy.",
+        "mainSkill": "The switch to Plague Harvester will be re-checked for 1.0 (whether Plague Harvester is spell-based or attack-based greatly changes its impact in 1.0. Until that check is done, continuing with Skeletal Reaver is the default). Remove Flame Wall and Raging Spirits, and add Wardbound Minions (maximum Lv16) and Convalescence. Aura Despair with Blasphemy.",
         "supports": "Give the Plague Harvester Spectre Muster, Feeding Frenzy II, Rage III, Rapid Attacks II and Minion Mastery. Give Pain Offering Danse Macabre, Magnified Area II, Prolonged Duration II, Brutus' Brain and Efficiency II. Give Blasphemy and Despair Ritualistic Curse, Magnified Area II and Chaos Mastery. Give Wardbound Minions Efficiency II, Blind II, Rapid Casting II and Mobility. Give Convalescence Second Wind III, Cooldown Recovery II, Prolonged Duration II and Rapid Casting III.",
         "passivePriority": "Use mana as a defensive layer with Heavy Buffer and Mind Over Matter. Anoint the amulet with Warlord Leader. On sapphire jewels, prioritise maximum ES, all elemental resistances for minions, minion attack and cast speed, minion damage, and faster start of Energy Shield Recharge. Optional: specialise weapon set II in Remnant nodes and snapshot by entering the zone on set II and switching to set I, which adds about 20-30% damage (if you skip this, stay on the base tree).",
         "gearPriority": "A rare belt with 'Minions' attacks deal Melee Splash' is required. Maximise ES and evasion on body armour and gloves, with Deflection Rating on at least one piece, ideally both. For body armour, use a Rambler Jacket or a Sleek Jacket. Add Spirit with Prism Guardian. Once Spirit passes 450, socket Amanamu's Gaze into your boots for movement speed.",
@@ -644,7 +644,7 @@
         "label": "Level 90+ (Late to Min-Max Completed Build)",
         "mainSkill": "Recover ES with Convalescence, block enemy attacks with Refutation, and empower the whole army with Pain Offering. For Min-Max, take Bulwark with From Nothing, enable Warlord Berserker with Blood of Rage on a Megalomaniac, and grant the minions Rage with a Blood of the Warrior flask.",
         "supports": "Give the Plague Harvester Spectre Feeding Frenzy II, Muster, Dialla's Desire, Uul-Netol's Embrace and Minion Splash II (the guide text's instruction; the planner has Rapid Attacks II instead, noted as a discrepancy). Give Pain Offering Danse Macabre, Magnified Area II, Prolonged Duration II, Brutus' Brain and Sacrificial Offering. Give Convalescence Uhtred's Constellation. Give the Skeletal Storm Mage Esh's Radiance.",
-        "passivePriority": "Take Bulwark with From Nothing, plus Warlord Leader, Warlord Berserker and Ally Attack Damage. Use a Megalomaniac with Blood of Rage. On sapphire jewels, prioritise maximum ES, all elemental resistances for minions, minion attack and cast speed, minion damage, minion critical chance and critical damage bonus, and faster start of Energy Shield Recharge.",
+        "passivePriority": "Take Bulwark with From Nothing, then Warlord Leader, Warlord Berserker, and Ally Attack Damage. Megalomaniac with Blood Rage. Prioritise maximum ES, minion all elemental resistances, minion attack and cast speed, minion damage, and faster start of ES Recharge on Sapphire jewels (minion critical chance and critical damage bonus mods will be re-checked for 1.0).",
         "gearPriority": "Maximise ES and evasion on body armour and gloves, and add Deflection Rating. For body armour, use a Rambler Jacket or a Sleek Jacket. Socket Legacy of Greymake into a 2-socket Alpha's Howl (corrupted with +1 to Minion Skills). Use a high-ES focus (+2 to Minion Skills). If you switch the belt to Mageblood, put Minion Splash II back on the Spectre.",
         "caution": "Using the Blood of the Warrior flask while Rage is full does not trigger Warlord Berserker; use it after Rage has dropped. From 0 Rage, use it in three separate doses to bring the minions to maximum Rage (per the source guide). The source guide states that the fourth Ascendancy point is useless.",
         "transitionCondition": "After completing the build, keep improving it by refining Spectres and jewels. Against pinnacle bosses, dropping Blasphemy and self-casting Despair raises damage (per the source guide's FAQ)."
@@ -652,7 +652,7 @@
     ],
     "mainSkill": "A minion army built around Spectres bound with Bind Spectre: Vaal Guard, then Skeletal Reaver, then Plague Harvester. Into the Breach Remnants are narrowed to added chaos damage with Choice of Power and passed to the minions with Selfless Remnants to scale damage. Level with a crossbow and Explosive Grenade early on, then switch to minions late in Act 3.",
     "path": "/builds/monk/minion-chayula/",
-    "contentRevision": "40a4afe8360c1860"
+    "contentRevision": "68875f1ae9d39fbc"
   },
   {
     "id": "monk-oil-barrage",
@@ -685,8 +685,8 @@
       },
       {
         "label": "Early Maps (Switching to Oil Barrage)",
-        "mainSkill": "Switch to Oil Barrage. At the start of a map, consume a Hollow Focus bell with Devour to gain your first Power Charge, then clear with Oil Barrage. Keep consuming bells and slain enemies' corpses with Devour to maintain Power Charges. Place a Tempest Bell with Whirling Assault to add more chaining and forking origins.",
-        "supports": "Give Oil Barrage Ricochet II, Fork, Salvo and Nova Projectiles I. Give Rend Heightened Charges, Prolonged Duration II and Rage III. Give Hollow Focus Cooldown Recovery II, Magnified Area II and Overabundance II. Give Devour Blazing Critical, Thrill of the Kill II, Charge Profusion II and Rage III. Give Tempest Bell Ancestral Call II, Magnified Area II and Delayed Gratification. Give Whirling Assault Practiced Combo, Rage III and Rapid Attacks III. Give Hand of Chayula Freezing Mark, Elemental Weakness and Mark of Siphoning II. Give Refutation Cooldown Recovery II, Mobility and Efficiency II. Give Wind Dancer Magnified Area II, Stun III and Enduring Impact II. Give Ghost Dance Cooldown Recovery II and Clarity. Use Charge Regulation as a permanent buff.",
+        "mainSkill": "Switch to Oil Barrage. At the start of a map, consume the Hollow Focus bell with Devour to gain the first Power Charge, then clear with Oil Barrage. Keep Devouring bells and the corpses of slain enemies to maintain Power Charges (in 1.0, Hollow Form gained the restriction 'cannot gain Power Charges while in use'. Whether this rotation is affected by that restriction will be checked for 1.0). Place Tempest Bell with Whirling Assault to add more chain and fork origins.",
+        "supports": "Give Oil Barrage Ricochet II, Fork, Salvo and Nova Projectiles I. Give Rend Heightened Charges, Prolonged Duration II and Rage III. Give Hollow Focus Cooldown Recovery II, Magnified Area II and Overabundance II. Give Devour Blazing Critical, Thrill of the Kill II, Charge Profusion II and Rage III. Give Tempest Bell Ancestral Call II, Magnified Area II and Delayed Gratification. Give Whirling Assault Practiced Combo and Rage III. Give Hand of Chayula Freezing Mark, Elemental Weakness and Mark of Siphoning II. Give Refutation Cooldown Recovery II, Mobility and Efficiency II. Give Wind Dancer Magnified Area II, Stun III and Enduring Impact II. Give Ghost Dance Cooldown Recovery II and Clarity. Use Charge Regulation as a permanent buff.",
         "passivePriority": "Take Way of the Stonefist as the third Ascendancy. Weapon set 1 takes attack nodes; weapon set 2 takes parry nodes that strengthen Refutation (per the source guide).",
         "gearPriority": "A Spiny Talisman with 300+ elemental DPS (about 5-20 Exalted Orbs, plus 10-20 more Exalted Orbs of extra investment). Basic gear of 1-2 Exalted Orbs per slot. After taking Way of the Stonefist, choose gloves by the mod priority critical damage, then base critical chance, then attack speed, then Onslaught on hit (per the source guide).",
         "caution": "Always use Nova Projectiles I. Socketing tier II leaves no room for the other gems (a strong warning in the source guide). While critical chance is low, you can supplement Power Charge generation with a Blasphemy, Repulsion and Ailith's Chimes setup instead (at the cost of the Charge Regulation and Ghost Dance slots).",
@@ -694,19 +694,19 @@
       },
       {
         "label": "Levels 77 to Late Maps (Stronger Talisman and Better Defences)",
-        "mainSkill": "Oil Barrage stays the main skill. Once critical chance passes 50%, replace Pinpoint Critical with Elemental Armament II. Put Oil Barrage in Spirit Vessel to raise single-target damage.",
-        "supports": "In addition to the Early Maps setup, add Pinpoint Critical to Oil Barrage (while below 50% critical chance; switch to Elemental Armament II above 50%). Add Perpetual Charge to Rend. Add Prolonged Duration II to Hollow Focus. Add Charged Mark to Hand of Chayula. Add Prolonged Duration II to Refutation. Give Spirit Vessel Oil Barrage, Potent Exposure, Hulking Minions, Romira's Requital and Amanamu's Tithe.",
-        "passivePriority": "Take Runic Meridians as the fourth Ascendancy. Fill in critical nodes to raise critical chance. On Time-Lost Jewels, prioritise critical chance and critical damage (1-2 mods; the radius does not matter at this stage) (per the source guide).",
-        "gearPriority": "A talisman with 380+ elemental DPS and + to melee or attack skill levels (10-50 Exalted Orbs, optionally 1-2 Divine Orbs). Upgrade skill gems with Uncut Skill Gems (levels 17-18). Engrave the amulet with Thaumaturgic Generator. Greatly raise survivability with Forgotten Warden. Use Time-Lost Jewels, prioritising critical chance and critical damage (per the source guide).",
+        "mainSkill": "Oil Barrage stays the main skill. In 1.0, it became unavailable. This switching procedure is removed. Put Oil Barrage in Spirit Vessel to raise single-target damage.",
+        "supports": "In addition to the Early Maps setup, do not use Pinpoint Critical on Oil Barrage, since it is unavailable in 1.0 (the replacement will be checked for 1.0). Add Perpetual Charge to Rend. Add Prolonged Duration II to Hollow Focus. Add Charged Mark to Hand of Chayula. Add Prolonged Duration II to Refutation. Give Spirit Vessel Oil Barrage, Potent Exposure, Hulking Minions, Romira's Requital and Amanamu's Tithe.",
+        "passivePriority": "The fourth ascendancy is Runic Meridians. The critical chance target will be set again for 1.0 (in 1.0, almost all critical chance nodes on the tree were removed). Time-Lost jewels prioritise critical damage (critical chance mods will be re-checked for 1.0) (1-2 mods; the radius does not matter at this stage) (per the source guide).",
+        "gearPriority": "A talisman with 380+ elemental DPS and + to melee/attack skill levels (10-50 Exalted Orbs, optionally 1-2 Divine Orbs). Upgrade skill gems with Uncut Skill Gems (Lv17-18). Engrave a Thaumaturgic Generator on the amulet. Forgotten Warden greatly raises survivability. Time-Lost jewels (critical damage first (critical chance mods will be re-checked for 1.0)) (per the source guide).",
         "caution": "Without converting Fists of Stone into Runeforged Fists of Stone at the Versium Anvil, Refutation cannot be used in the Forgotten Warden Spirit Vessel setup (per the source guide). Do not use Refutation while clearing (it causes heavy stuns).",
-        "transitionCondition": "Move to Endgame once the talisman reaches 490+ elemental DPS and 15% or more critical chance, item rarity approaches 150%, and gems reach levels 19-20 with 20% quality."
+        "transitionCondition": "The talisman condition of 490+ elemental DPS and critical chance will be re-checked for 1.0 (previously: 15% or more). Once you approach 150% item rarity and have raised your gems to Lv19-20 with 20% quality, move to Endgame."
       },
       {
         "label": "Endgame (Near 100% Critical Chance, High Item Rarity)",
         "mainSkill": "Oil Barrage (level 20, 20% quality). Power Charge generation becomes increasingly automatic with Thaumaturgic Generator, Way of the Stonefist gloves (Power Charge on critical hit) and Hollow Focus's Ailith's Chimes. Against bosses, place a Tempest Bell with Whirling Assault to raise single-target damage.",
-        "supports": "Give Oil Barrage Elemental Armament II (remove Pinpoint Critical). Give Hollow Focus Living Lightning II, Culmination II, Ailith's Chimes and Charge Profusion II. Add Rapid Attacks III to Rend. Add Mark for Death II to Hand of Chayula. Add Rapid Casting II to Refutation. Add Blind II to Wind Dancer. Spirit Vessel stays the same as in Late Maps.",
-        "passivePriority": "Push critical chance toward 100%. Balance Energy Shield with evasion and Deflect. Fill in area-of-effect jewels (3-4-mod Time-Lost Jewels prioritising critical chance and critical damage, and jewels that increase suffix effects) (per the source guide).",
-        "gearPriority": "A talisman with 490+ elemental DPS, 15% or more critical chance and + to skill levels. Aim for 150% item rarity. Boots with 35% or more movement speed, evasion and Deflect. Update Forgotten Warden to a better roll. Gems at levels 19-20 with 20% quality (per the source guide).",
+        "supports": "Give Oil Barrage Elemental Armament II. Give Hollow Focus Living Lightning II, Culmination II, Ailith's Chimes and Charge Profusion II. Add Rapid Attacks III to Rend (unavailable in 1.0). Add Mark for Death II to Hand of Chayula. Add Rapid Casting II to Refutation. Add Blind II to Wind Dancer. Spirit Vessel is the same as in Late Maps. (Note: Pinpoint Critical became unavailable in 1.0. Rapid Attacks III also became unavailable, and the same line was renamed to Frantic Rapid Attacks. Replacement supports will be checked for 1.0.)",
+        "passivePriority": "The critical chance target will be set again for 1.0 (in 1.0, almost all critical chance nodes on the tree were removed). Balance Energy Shield with Evasion and Deflection. Fill in area-expanding jewels (3-4 mod Time-Lost jewels prioritising critical damage (critical chance mods will be re-checked for 1.0), and suffix-effect-increasing jewels) (per the source guide).",
+        "gearPriority": "A talisman with 490+ elemental DPS, a critical chance condition to be re-checked for 1.0 (previously: 15% or more), and + to skill levels. Aim for 150% item rarity. Boots with 35% or more movement speed, Evasion and Deflection. Update Forgotten Warden to a better roll. Gems at Lv19-20 with 20% quality (per the source guide).",
         "caution": "The channelling delay is resolved by skill speed later on (a weakness listed in the source guide). This build assumes a 'don't get hit' playstyle, and some enemies such as Abyss monsters need high damage and area (per the source guide's FAQ).",
         "transitionCondition": "Move to Aspirational once you are ready for long-term goals such as level 21 gems, Rakiata's Flow and Zarokh's Gift."
       },
@@ -714,15 +714,15 @@
         "label": "Aspirational (Level 21 Gems, Long-Term Goals)",
         "mainSkill": "Oil Barrage at level 21 and 0% quality (when using Rakiata's Flow). Remove Elemental Weakness from Hand of Chayula and remove Oil Barrage from Spirit Vessel (the source guide's instruction for the Rakiata's Flow setup). You may use Hand of Chayula instead of Pounce. For mapping, you can switch to a Blasphemy and Repulsion setup instead (in that case, drop Refutation and add +50 Spirit on the body armour).",
         "supports": "Give Oil Barrage Rakiata's Flow. Add Eternal Mark to Hand of Chayula. Add Uhtred's Exodus to Charge Regulation. For mapping, give Blasphemy Repulsion, Living Lightning II, Culmination II, Ailith's Chimes and Charge Profusion II.",
-        "passivePriority": "Fill in critical chance and critical damage with 5-mod jewels and 4-5-mod Time-Lost Jewels. Raise jewels to 20% quality (per the source guide).",
-        "gearPriority": "The highest elemental DPS (or physical DPS) talisman you can buy (15% or more critical chance, attack speed and + to skill levels). Put a Raven-Touched Shard on the helmet, and change the amulet engraving from Thaumaturgic Generator to Zarokh's Gift. Keep item rarity at 150% or higher. For Rite of Passage spirits, prioritise Spirit of the Stag (movement speed, skill speed and added lightning damage) first, then Spirit of the Cat (critical chance and evasion), Spirit of the Wolf (movement speed, skill speed and armour break), Spirit of the Owl (Energy Shield and damage), and Spirit of the Bear (maximum Life and reduced damage taken), in that order (per the source guide).",
+        "passivePriority": "Fill in critical damage with 5-mod jewels and 4-5 mod Time-Lost jewels (critical chance mods will be re-checked for 1.0). How jewel quality is handled will be re-checked for 1.0 (the source guide's description as of 0.5.5).",
+        "gearPriority": "The best talisman you can buy for elemental DPS (or physical DPS) (the critical chance condition will be re-checked for 1.0 (previously: 15% or more), attack speed, and + to skill levels). Attach a Raven-Touched Shard to the helmet, and update the amulet engraving from a Thaumaturgic Generator to Zarokh's Gift. Maintain 150% or more item rarity. For Rite of Passage spirits, prioritise Spirit of the Stag (movement speed, skill speed, and added lightning damage) first, then Spirit of the Cat (critical chance and Evasion), Spirit of the Wolf (movement speed, skill speed, and Armour Break), Spirit of the Owl (Energy Shield and damage), and Spirit of the Bear (maximum Life and damage reduction) (the source guide's priority order).",
         "caution": "Aspirational gear is a long-term goal, gathered over most of the league (per the source guide). The spirits' Japanese names are unconfirmed on poe2db, so they are shown in English (see the research report).",
         "transitionCondition": "Completed build. From here, work on multi-mod jewels, max rolls on each piece of gear, and strict Time-Lost Jewel selection."
       }
     ],
     "mainSkill": "Oil Barrage consumes Power Charges to fire chaining, forking and Nova projectiles. Generate Power Charges by consuming Hollow Focus bells and slain enemies' corpses with Devour. Level with Frozen Locus and Glacial Cascade early on, switch to Storm Wave from Act 2, and change to Oil Barrage in Early Maps.",
     "path": "/builds/monk/oil-barrage/",
-    "contentRevision": "b73618eaec317b92"
+    "contentRevision": "1155125a9eca71c9"
   },
   {
     "id": "druid-frostbolt-comet-oracle",
@@ -739,7 +739,7 @@
         "label": "Act 1 (Ice Nova + Frost Darts Leveling)",
         "mainSkill": "Clear with Ice Nova and wear down single targets with Frost Darts. Create cold Infusion Remnants with Frost Bomb and Snap to empower Ice Nova and Frost Darts. Move with Pounce; keep Arctic Armour as a permanent buff.",
         "supports": "Give Ice Nova Controlled Destruction and Magnified Area. Give Frost Darts Controlled Destruction and Rapid Casting. Give Frost Bomb Overabundance and Spell Cascade. Give Snap Magnified Area and Controlled Destruction.",
-        "passivePriority": "45 nodes by Acts 1–2. Raise the Infusion cap with Frozen Limit and Infused Limits (per the source guide's FAQ). Take efficient cold damage and Life nodes along the way.",
+        "passivePriority": "45 nodes of the old tree in Acts 1-2 (unusable in 1.0). Raise the Infusion cap with Frozen Limit and Infused Limits (per the source guide's FAQ). Along the way, take efficient cold damage and Life nodes.",
         "gearPriority": "Magic/rare gear with plenty of Life and resistances. A wand + focus with cold spell damage. Boots with movement speed (per the source guide's FAQ on defenses).",
         "caution": "Frostbolt does not work without Snakepit. Ice Nova and Frost Darts lose a lot of damage without cold Infusion, so collect Remnants with Frost Bomb and Snap (per the source guide).",
         "transitionCondition": "Enter Act 2 and add Elemental Weakness."
@@ -748,7 +748,7 @@
         "label": "Act 2 (Adding a Curse)",
         "mainSkill": "Keep leveling with Ice Nova and Frost Darts, and lower enemy resistances with Elemental Weakness. Update Frost Bomb's supports to Spell Echo.",
         "supports": "Give Ice Nova Controlled Destruction, Magnified Area and Considered Casting. Give Frost Darts Controlled Destruction and Considered Casting. Give Frost Bomb Overabundance and Spell Echo. Give Snap Magnified Area and Controlled Destruction. Give Elemental Weakness Heightened Curse and Efficiency.",
-        "passivePriority": "68 nodes by Act 3. Head toward cold damage and critical, preparing for the Frost Wall addition in Act 3 (per the source planner).",
+        "passivePriority": "Move to 68 nodes of the old tree in Act 3 (unusable in 1.0). Progress into cold damage and critical strikes, preparing for the addition of Frost Wall in Act 3 (per the source guide's planner).",
         "gearPriority": "Keep prioritizing Life and resistances. From Act 4, start switching to high-ES Intelligence gear (per the source guide's FAQ).",
         "caution": "Defenses are thin in Acts 1–3. Raise Life and resistances, and use Frost Wall defensively as well (per the source guide's FAQ).",
         "transitionCondition": "Enter Act 3 and add Frost Wall and Siphon Elements."
@@ -757,42 +757,42 @@
         "label": "Act 3 to Maps (Adding Frost Wall)",
         "mainSkill": "Create ice crystals with Frost Wall, and freeze enemies with Siphon Elements to collect cold Infusion. Give Frost Darts Elemental Focus and Cold Penetration to raise single-target damage.",
         "supports": "Give Ice Nova Considered Casting, Astral Projection and Magnified Area II. Give Frost Darts Considered Casting, Elemental Focus and Cold Penetration. Give Frost Wall Icicle, Spell Cascade and Cooldown Recovery. Give Frost Bomb Overabundance, Spell Echo and Cooldown Recovery. Give Snap Magnified Area II, Elemental Focus and Cooldown Recovery. Give Elemental Weakness Heightened Curse, Efficiency and Prolonged Duration II. Give Siphon Elements Harmonic Remnants II and Remnant Potency.",
-        "passivePriority": "76 nodes in Act 4, 112 in the Interlude. Raise cold damage, critical, Life and ES (per the source planner).",
+        "passivePriority": "The tree was fully rebuilt in 1.0, so the old tree's node counts and acquisition order are unusable. The new tree plan is being rebuilt. Scale cold damage, critical strikes, and Life plus ES (per the source guide's planner).",
         "gearPriority": "Start switching to high-ES Intelligence gear. Keep a Life + ES hybrid (per the source guide).",
         "caution": "Infusion stacks up to 3. Raise the cap with Frozen Limit and Infused Limits (per the source guide's FAQ).",
-        "transitionCondition": "Clear the campaign and enter Maps. Add Cast on Critical + Comet."
+        "transitionCondition": "Clear the campaign and enter Maps. Add Cast on Critical plus Comet. (Note: in 1.0, repeatedly triggering Comet automatically with Cast on Critical does not work. The trigger method will be reconsidered for 1.0.)"
       },
       {
         "label": "Maps (Starting Cast on Critical + Comet)",
-        "mainSkill": "Put Comet and Living Bomb in Cast on Critical so critical hits automatically drop Comets. Freeze enemies with Ice Nova and break Frost Wall crystals to build energy. For single targets, debuff with Sigil of Power and Elemental Weakness first.",
-        "supports": "Give Ice Nova Magnified Area II, Astral Projection, Supercritical and Rising Tempest. Give Frost Darts Elemental Focus, Considered Casting, Supercritical and Cold Penetration. Give Frost Wall Spell Cascade, Icicle, Cooldown Recovery II and Fortress. Give Frost Bomb Overabundance, Spell Echo, Cooldown Recovery II and Potent Exposure. Give Snap Magnified Area II, Cooldown Recovery II, Elemental Focus and Rising Tempest. Give Cast on Critical Comet, Living Bomb, Efficiency II and Supercritical. Give Elemental Weakness Heightened Curse, Efficiency II, Focused Curse and Rapid Casting II. Give Sigil of Power Prolonged Duration II, Cooldown Recovery II and Magnified Area II. Give Siphon Elements Harmonic Remnants II and Remnant Potency III.",
-        "passivePriority": "140 nodes in Maps. Take Oracle ascendancy nodes such as Entwined Realities plus many keystones (per the source guide's summary).",
-        "gearPriority": "Mana: prepare two jewels with 2% of maximum Mana recovered on kill (per the source guide's FAQ). Update the wand + focus toward cold spell levels and critical chance (per the source guide's summary).",
+        "mainSkill": "Put Comet and Living Bomb in Cast on Critical so critical strikes automatically drop Comets. Freeze enemies with Ice Nova and break Frost Wall crystals to build energy. For single targets, debuff with Sigil of Power and Elemental Weakness before striking (note: in 1.0, repeatedly triggering Comet automatically with Cast on Critical does not work. The trigger method will be reconsidered for 1.0.)",
+        "supports": "Give Ice Nova Magnified Area II, Astral Projection, Supercritical and Rising Tempest. Give Frost Darts Elemental Focus, Considered Casting, Supercritical and Cold Penetration. Give Frost Wall Spell Cascade, Icicle, Cooldown Recovery II and Fortress. Give Frost Bomb Overabundance, Spell Echo, Cooldown Recovery II and Potent Exposure. Give Snap Magnified Area II, Cooldown Recovery II, Elemental Focus and Rising Tempest. Give Cast on Critical Comet, Living Bomb, Efficiency II and Supercritical. Give Elemental Weakness Heightened Curse, Efficiency II, Focused Curse and Rapid Casting II. Give Sigil of Power Prolonged Duration II, Cooldown Recovery II and Magnified Area II. Give Siphon Elements Harmonic Remnants II and Remnant Potency III. (Note: in 1.0, repeatedly triggering Comet automatically with Cast on Critical does not work. The trigger method will be reconsidered for 1.0.)",
+        "passivePriority": "140 nodes of the old tree in Maps (unusable in 1.0). Take Oracle ascendancy nodes such as Entwined Realities and many keystones (per the source guide's summary).",
+        "gearPriority": "Mana: prepare a jewel that recovers 2% of maximum Mana on kill (the socket position will be re-checked for 1.0, since jewel sockets were relocated in 1.0) (per the source guide's FAQ). Update your wand and focus towards cold spell level and spell damage (more) (per the source guide's summary).",
         "caution": "One Comet needs 300 energy. A critical hit on a normal monster generates only 1 energy, so Comet stalls when few enemies are frozen (per the source guide's FAQ).",
         "transitionCondition": "Once you reach Lv32 and can equip Snakepit in the left ring, switch to the Frostbolt swap."
       },
       {
         "label": "Frostbolt Swap (Lv32+)",
-        "mainSkill": "Switch to Frostbolt. Snakepit turns its pierce into fork, so overlapping explosions clear packs. Break Frost Wall crystals with Frostbolt to fire Comets repeatedly through Cast on Critical. Raise Comet to Lv21. Add Convalescence as a recovery tool.",
-        "supports": "Give Frostbolt Projectile Acceleration III, Multishot II, Supercritical and Rapid Casting II. Give Cast on Critical Comet at Lv21, Living Bomb, Efficiency II and Supercritical. Give Frost Wall Spell Cascade, Fortress, Supercritical and Cooldown Recovery II. Give Frost Bomb Overabundance, Spell Echo, Potent Exposure and Cooldown Recovery II. Give Elemental Weakness Efficiency II, Prolonged Duration II, Heightened Curse and Cursed Ground. Give Convalescence Second Wind III, Prolonged Duration II and Cooldown Recovery II. Give Sigil of Power Prolonged Duration II, Cooldown Recovery II and Magnified Area II. Note: in the CI version of the planner, Frostbolt's 5th slot is Ice Bite II.",
-        "passivePriority": "145–146 nodes with CI + Frostbolt. Raise ES to prepare for the Chaos Inoculation transition (per the source planner).",
+        "mainSkill": "Switch to Frostbolt. Snakepit turns pierce into fork, so overlapping explosions clear packs. Break Frost Wall crystals with Frostbolt (in 1.0, repeatedly triggering Comet with Cast on Critical does not work). Raise Comet to Lv21. Add Convalescence as a recovery method.",
+        "supports": "Give Frostbolt Projectile Acceleration III, Multishot II, Supercritical and Rapid Casting II. Give Cast on Critical Comet at Lv21, Living Bomb, Efficiency II and Supercritical. Give Frost Wall Spell Cascade, Fortress, Supercritical and Cooldown Recovery II. Give Frost Bomb Overabundance, Spell Echo, Potent Exposure and Cooldown Recovery II. Give Elemental Weakness Efficiency II, Prolonged Duration II, Heightened Curse and Cursed Ground. Give Convalescence Second Wind III, Prolonged Duration II and Cooldown Recovery II. Give Sigil of Power Prolonged Duration II, Cooldown Recovery II and Magnified Area II. In the CI planner, Frostbolt's 5th slot is Ice Bite II. (Note: in 1.0, repeatedly triggering Comet automatically with Cast on Critical does not work. The trigger method will be reconsidered for 1.0.)",
+        "passivePriority": "145 to 146 nodes of the old tree with CI plus Frostbolt (unusable in 1.0). Build up ES in preparation for switching to Chaos Inoculation (per the source guide's planner).",
         "gearPriority": "Equip Snakepit in the left ring (the fork core). Prioritize cold spell levels and critical chance on the wand + focus (per the source guide's summary).",
         "caution": "Snakepit works only in the left ring slot. Removing the fork effect with a Vaal Cultivation Orb reverts it to pierce (per the source guide's FAQ). Forked projectiles exploding can look like pierce, but that is normal behavior (per the source guide's FAQ).",
         "transitionCondition": "Once your ES gear is ready and you can transition to Chaos Inoculation, move to Endgame."
       },
       {
         "label": "Endgame (CI + High Budget / Min Maxed)",
-        "mainSkill": "Transition to Chaos Inoculation and fight with 1 Life and an ES-focused \"blue Life\". Frostbolt stays the main skill. Add Boundless Energy II to the second Cast on Critical to speed up Comet rotation. Move with Blink, and sustain with Remnants of Kalguur and Mana Remnants. The planner also has a Spark variant as an alternative to Frostbolt.",
-        "supports": "Give Frostbolt Wildshards II, Vilenta's Propulsion, Supercritical, Rising Tempest and Efficiency II. Give Cast on Critical Comet at Lv21, Efficiency II, Elemental Focus, Concentrated Area and Boundless Energy II. Give the second Cast on Critical Comet, Living Bomb, Efficiency II, Concentrated Area and Elemental Focus (per the source guide's High Budget version). Give Blink Dialla's Desire, Cooldown Recovery II and Uhtred's Augury. Give Frost Wall Spell Cascade, Fortress, Magnified Area II, Rapid Casting II and Glaciation. Give Frost Bomb Spell Echo, Potent Exposure, Magnified Area II and Rapid Casting II. Give Sigil of Power Magnified Area II, Prolonged Duration II and Rapid Casting II. Give Remnants of Kalguur Harmonic Remnants II. Give Explosive Transmutation Magnified Area II, Arbiter's Ignition, Spell Cascade, Efficiency II and Electromagnetism. Give Siphon Elements Harmonic Remnants II and Remnant Potency. Give Mana Remnants Harmonic Remnants II, Remnant Potency and Khatal's Rejuvenation. Give Spark Pierce III, Vilenta's Propulsion, Rakiata's Flow, Efficiency II and Ice Bite II. Note: in the High Budget version of the planner, Frostbolt is Wildshards II, Vilenta's Propulsion, Efficiency II, Ice Bite II and Rakiata's Flow.",
-        "passivePriority": "159 nodes at Min Max. Use Entwined Realities and many keystones to push critical chance, critical damage and ES (per the source planner and summary).",
+        "mainSkill": "Move to Chaos Inoculation and fight with Life 1 and an ES-focused 'blue Life'. Frostbolt stays the main skill. Put Boundless Energy II in a second Cast on Critical to speed up Comet's rotation. Move with Blink, and support sustain with Remnants of Kalguur and Mana Remnants. The planner also has a Spark setup as an alternative to Frostbolt (note: in 1.0, repeatedly triggering Comet automatically with Cast on Critical does not work. The trigger method will be reconsidered for 1.0.)",
+        "supports": "Give Frostbolt Wildshards II, Vilenta's Propulsion, Supercritical, Rising Tempest and Efficiency II. Give Cast on Critical Comet at Lv21, Efficiency II, Elemental Focus, Concentrated Area and Boundless Energy II. Give the second Cast on Critical Comet, Living Bomb, Efficiency II, Concentrated Area and Elemental Focus (per the source guide's high-budget version). Give Blink Dialla's Desire, Cooldown Recovery II and Uhtred's Augury. Give Frost Wall Spell Cascade, Fortress, Magnified Area II, Rapid Casting II and Glaciation. Give Frost Bomb Spell Echo, Potent Exposure, Magnified Area II and Rapid Casting II. Give Sigil of Power Magnified Area II, Prolonged Duration II and Rapid Casting II. Give Remnants of Kalguur Harmonic Remnants II. Give Explosive Transmutation Magnified Area II, Arbiter's Ignition, Spell Cascade, Efficiency II and Electromagnetism. Give Siphon Elements Harmonic Remnants II and Remnant Potency. Give Mana Remnants Harmonic Remnants II, Remnant Potency and Khatal's Rejuvenation. Give Spark Pierce III, Vilenta's Propulsion, Rakiata's Flow, Efficiency II and Ice Bite II. In the high-budget planner, Frostbolt is Wildshards II, Vilenta's Propulsion, Efficiency II, Ice Bite II and Rakiata's Flow. (Note: in 1.0, repeatedly triggering Comet automatically with Cast on Critical does not work. The trigger method will be reconsidered for 1.0.)",
+        "passivePriority": "The tree was fully rebuilt in 1.0, so the old tree's node counts are unusable. The new tree plan is being rebuilt. Use Entwined Realities and many keystones, and fill in critical chance, critical damage, and ES (per the source guide's planner and summary).",
         "gearPriority": "Temporalis (body), Kalandra's Touch (ring), Mageblood (belt), Runeseeker's Call (weapon), Nascent Hope and Rite of Passage (charms), Time-Lost Sapphire (area + critical damage) (per the source planner's Min Maxed setup).",
         "caution": "The planner's \"Wildshards III\" does not exist in the game (only I and II). This guide uses the highest tier, Wildshards II (see the research report). Min-maxed gear is a long-term goal to collect over most of the league (per the source guide).",
         "transitionCondition": "Final form. From here, keep perfecting Time-Lost Sapphires and max-rolling each piece of gear."
       }
     ],
-    "mainSkill": "Frostbolt — Snakepit (left ring) turns pierce into fork, so overlapping explosions clear packs. Break Frost Wall crystals with Frostbolt to fire Comets repeatedly through Cast on Critical. Before getting Snakepit, level with Ice Nova (clearing) and Frost Darts (single target), and switch to Frostbolt once you can equip Snakepit at Lv32.",
+    "mainSkill": "Frostbolt — Snakepit (left ring) turns pierce into fork, so overlapping explosions clear packs. Break Frost Wall crystals with Frostbolt to fire Comets repeatedly through Cast on Critical; in 1.0, repeatedly triggering Comet with Cast on Critical does not work. Before getting Snakepit, level with Ice Nova (clearing) and Frost Darts (single target), and switch to Frostbolt once you can equip Snakepit at Lv32.",
     "path": "/builds/druid/frostbolt-comet-oracle/",
-    "contentRevision": "cfb8a822c7f40d8b"
+    "contentRevision": "618d72ccae951b69"
   },
   {
     "id": "sorceress-frostbolt-comet-varashta",
@@ -809,7 +809,7 @@
         "label": "Act 1 (Ice Nova + Frost Darts Leveling)",
         "mainSkill": "Clear with Ice Nova and wear down single targets with Frost Darts. Use Frost Bomb and Snap to create Cold Infusion Remnants that strengthen Ice Nova and Frost Darts. Move with Pounce and keep Arctic Armour up as a persistent buff. Level with Spark until the Clearfell Encampment, then engrave Ice Nova and Frost Bomb from Renly and the Clearfell Encampment's Strange Campfire (as in the source).",
         "supports": "Give Ice Nova Controlled Destruction and Ice Bite. Give Frost Darts Controlled Destruction and Rapid Casting. Give Frost Bomb Overabundance and Spell Cascade. Give Snap Magnified Area and Controlled Destruction.",
-        "passivePriority": "114 nodes in the campaign. Raise the Infusion holding cap with Frozen Limit and Infused Limits (source FAQ). Take efficient cold damage and Life nodes along the way.",
+        "passivePriority": "The tree was fully rebuilt in 1.0, so the old tree's node counts are unusable. The new tree plan is being rebuilt based on the 1.0 tree JSON. Raise the Infusion cap with Frozen Limit and Infused Limits (per the source guide's FAQ). Along the way, take efficient cold damage and Life nodes.",
         "gearPriority": "Magic/rare gear with plenty of Life and resistances. A wand + focus with cold spell damage. Boots with movement speed (per the source guide's FAQ on defenses).",
         "caution": "Frostbolt does not work without Snakepit. Ice Nova and Frost Darts lose a lot of damage without cold Infusion, so collect Remnants with Frost Bomb and Snap (per the source guide).",
         "transitionCondition": "Enter Act 2 and add Elemental Weakness."
@@ -818,7 +818,7 @@
         "label": "Act 2 (Adding a Curse)",
         "mainSkill": "Keep leveling with Ice Nova and Frost Darts, and lower enemy resistances with Elemental Weakness. Update Frost Bomb's supports to Spell Echo.",
         "supports": "Give Ice Nova Controlled Destruction, Considered Casting and Ice Bite. Give Frost Darts Controlled Destruction and Considered Casting. Give Frost Bomb Overabundance and Spell Echo. Give Snap Magnified Area and Controlled Destruction. Give Elemental Weakness Heightened Curse and Efficiency.",
-        "passivePriority": "Head toward 114 nodes in the campaign. Progress into cold damage and critical nodes, preparing to add Frost Wall in Act 3 (source planner).",
+        "passivePriority": "The tree was fully rebuilt in 1.0, so the old tree's node counts are unusable. The new tree plan is being rebuilt based on the 1.0 tree JSON. Progress into cold damage and critical strikes, preparing for the addition of Frost Wall in Act 3 (per the source guide's planner).",
         "gearPriority": "Keep prioritizing Life and resistances. From Act 4, start switching to high-ES Intelligence gear (per the source guide's FAQ).",
         "caution": "Defenses are thin in Acts 1–3. Raise Life and resistances, and use Frost Wall defensively as well (per the source guide's FAQ).",
         "transitionCondition": "Enter Act 3 and add Frost Wall and Siphon Elements."
@@ -827,7 +827,7 @@
         "label": "Act 3 to Maps (Adding Frost Wall)",
         "mainSkill": "Create ice crystals with Frost Wall, and freeze enemies with Siphon Elements to collect cold Infusion. Give Frost Darts Elemental Focus and Cold Penetration to raise single-target damage.",
         "supports": "Give Ice Nova Considered Casting, Astral Projection and Ice Bite II. Give Frost Darts Considered Casting, Elemental Focus and Cold Penetration. Give Frost Wall Icicle, Spell Cascade and Cooldown Recovery. Give Frost Bomb Overabundance, Spell Echo and Cooldown Recovery. Give Snap Magnified Area II, Elemental Focus and Cooldown Recovery. Give Elemental Weakness Heightened Curse, Efficiency and Prolonged Duration II. Give Siphon Elements Harmonic Remnants II and Remnant Potency.",
-        "passivePriority": "114 nodes in the campaign. Grow cold damage, critical and Life + ES (source planner).",
+        "passivePriority": "The tree was fully rebuilt in 1.0, so the old tree's node counts are unusable. The new tree plan is being rebuilt based on the 1.0 tree JSON. Scale cold damage, critical strikes, and Life plus ES (per the source guide's planner).",
         "gearPriority": "Start switching to high-ES Intelligence gear. Keep a Life + ES hybrid (per the source guide).",
         "caution": "Infusion stacks up to 3. Raise the cap with Frozen Limit and Infused Limits (per the source guide's FAQ).",
         "transitionCondition": "Clear the campaign and enter Maps. Add Cast on Elemental Ailment + Comet."
@@ -836,33 +836,33 @@
         "label": "Maps (Starting Cast on Elemental Ailment + Comet)",
         "mainSkill": "At Lv58, put Comet and Living Bomb in Cast on Elemental Ailment so Comets drop automatically on freeze. Comet is strengthened by Fire Remnants, and Living Bomb creates Fire Remnants automatically. Freeze enemies with Ice Nova and break Frost Wall crystals to build energy. For single targets, debuff with Sigil of Power and Elemental Weakness before attacking.",
         "supports": "Give Ice Nova Astral Projection, Magnified Area II, Ice Bite II and Rising Tempest. Give Frost Darts Elemental Focus, Considered Casting, Cold Penetration and Cold Mastery. Give Frost Wall Spell Cascade, Icicle, Fortress and Cooldown Recovery II. Give Frost Bomb Overabundance, Spell Echo, Cooldown Recovery II and Potent Exposure. Give Snap Magnified Area II, Cooldown Recovery II, Elemental Focus and Innervate. Give Cast on Elemental Ailment Comet, Living Bomb, Efficiency II and Concentrated Area. Give Elemental Weakness Heightened Curse, Efficiency II, Focused Curse and Rapid Casting II. Give Sigil of Power Prolonged Duration II, Cooldown Recovery II and Magnified Area II. Give Siphon Elements Harmonic Remnants II and Remnant Potency III.",
-        "passivePriority": "141 nodes in Early Maps. Take Careful Assassin, Controlling Magic and Critical Exploit to prepare for the switch to Cast on Critical (as in the source). The goal is a Frostbolt critical chance of 70% or higher.",
-        "gearPriority": "Mana: prepare two jewels that recover 2% of maximum Mana on kill (source FAQ). Update your staff + focus toward cold spell levels and critical chance (source summary). Secure +30 or more Spirit on your body armour or amulet (as in the source).",
+        "passivePriority": "The tree was fully rebuilt in 1.0, so the old tree's node counts are unusable. The new tree plan is being rebuilt. Take Careful Assassin, Controlling Magic, and Critical Exploit. In 1.0, switching to Cast on Critical does not work, so using Cast on Elemental Ailment will be re-checked for 1.0 (per the source guide). Since almost all critical chance nodes on the tree were removed in 1.0, no critical chance target is set.",
+        "gearPriority": "Mana: prepare a jewel that recovers 2% of maximum Mana on kill (the socket position will be re-checked for 1.0, since jewel sockets were relocated in 1.0) (per the source guide's FAQ). Update your staff and focus towards cold spell level and spell damage (more) (per the source guide's summary). Secure Spirit +30 or more on the body armour or amulet (per the source guide).",
         "caution": "One Comet needs 300 energy. A critical hit on a normal monster only generates 1 energy, so Comets stall when few enemies are frozen (source FAQ). Bosses freeze only about once every few seconds, so Cast on Elemental Ailment has low single-target damage (as in the source).",
         "transitionCondition": "Once Frostbolt's critical chance is around 70%, switch from Cast on Elemental Ailment to Cast on Critical and move to the Frostbolt Swap (as in the source). Snakepit can be equipped at Lv32."
       },
       {
         "label": "Frostbolt Swap (Lv32+)",
-        "mainSkill": "Switch to Frostbolt. Snakepit turns its pierce into fork, so overlapping explosions clear packs. Break Frost Wall crystals with Frostbolt to fire Comets repeatedly through Cast on Critical. Raise Comet to Lv21. Add Convalescence as a recovery tool.",
-        "supports": "Give Frostbolt Projectile Acceleration III, Multishot II, Pinpoint Critical and Ice Bite II. Give Cast on Critical Comet Lv21, Living Bomb Lv3, Efficiency II and Pinpoint Critical. Give Frost Wall Spell Cascade, Fortress, Cooldown Recovery II and Pinpoint Critical. Give Frost Bomb Overabundance, Spell Echo, Potent Exposure and Cooldown Recovery II. Give Elemental Weakness Efficiency II, Prolonged Duration II, Heightened Curse and Cursed Ground. Give Convalescence Second Wind III, Prolonged Duration II and Cooldown Recovery II. Give Sigil of Power Prolonged Duration II, Cooldown Recovery II and Magnified Area II.",
-        "passivePriority": "144 nodes for Frostbolt + CI. Grow ES in preparation for moving to Chaos Inoculation (source planner).",
-        "gearPriority": "Equip Snakepit on the left ring (the core of the fork). Prioritize cold spell levels and critical chance on your staff + focus (source summary). Maligaro's Virtuosity gloves avoid the Pinpoint Critical penalty if you have them (as in the source).",
+        "mainSkill": "Switch to Frostbolt. Snakepit turns pierce into fork, so overlapping explosions clear packs. Break Frost Wall crystals with Frostbolt (in 1.0, repeatedly triggering Comet with Cast on Critical does not work). Raise Comet to Lv21. Add Convalescence as a recovery method.",
+        "supports": "Give Frostbolt Projectile Acceleration III, Multishot II and Ice Bite II. Give Cast on Critical Comet at Lv21, Living Bomb at Lv3, Efficiency II and Pinpoint Critical (unavailable in 1.0). Give Frost Wall Spell Cascade, Fortress, Cooldown Recovery II and Pinpoint Critical (unavailable in 1.0). Give Frost Bomb Overabundance, Spell Echo, Potent Exposure and Cooldown Recovery II. Give Elemental Weakness Efficiency II, Prolonged Duration II, Heightened Curse and Cursed Ground. Give Convalescence Second Wind III, Prolonged Duration II and Cooldown Recovery II. Give Sigil of Power Prolonged Duration II, Cooldown Recovery II and Magnified Area II. (Note: Pinpoint Critical became unavailable in 1.0. Rapid Attacks III also became unavailable, and the same line was renamed to Frantic Rapid Attacks. Replacement supports will be checked for 1.0.) (Note: in 1.0, repeatedly triggering Comet automatically with Cast on Critical does not work. The trigger method will be reconsidered for 1.0.)",
+        "passivePriority": "144 nodes of the old tree with Frostbolt plus CI (unusable in 1.0). Build up ES in preparation for switching to Chaos Inoculation (per the source guide's planner).",
+        "gearPriority": "Equip Snakepit on the left ring (the core of the fork). Prioritise cold spell level and spell damage (more) on the staff and focus (per the source guide's summary. In 1.0, the spell damage prefix on staves and focuses changed from 'increased' to 'more' (multiplicative). Staves go up to 88-99%, focuses up to 20-21%). Pinpoint Critical became unavailable in 1.0 (the source guide's description as of 0.5.5).",
         "caution": "Snakepit works only in the left ring slot. Removing the fork effect with a Vaal Cultivation Orb reverts it to pierce (per the source guide's FAQ). Forked projectiles exploding can look like pierce, but that is normal behavior (per the source guide's FAQ).",
         "transitionCondition": "Once your ES gear is ready and ES reaches 5,000–6,000, move to Chaos Inoculation and into the Endgame (as in the source)."
       },
       {
         "label": "Endgame (CI + Min Maxed)",
-        "mainSkill": "Move to Chaos Inoculation and fight with Life 1 and an ES-focused 'blue Life'. Frostbolt stays the main skill. Once you take Baryanic Leylines, equip two Time-Lost Sapphires. Support Mana sustain with Mana Remnants.",
-        "supports": "Give Frostbolt Wildshards II, Vilenta's Propulsion, Pinpoint Critical, Efficiency II and Ice Bite II. Give Cast on Critical Comet Lv21, Living Bomb Lv3, Efficiency II, Pinpoint Critical and Concentrated Area. Give Frost Wall Spell Cascade, Fortress, Cooldown Recovery II, Rapid Casting II and Pinpoint Critical. Give Frost Bomb Overabundance, Spell Echo, Potent Exposure and Cooldown Recovery II. Give Elemental Weakness Heightened Curse, Prolonged Duration II, Efficiency II, Cursed Ground and Ritualistic Curse. Give Convalescence Prolonged Duration II, Second Wind III and Cooldown Recovery II. Give Mana Remnants Harmonic Remnants II and Remnant Potency. Give Sigil of Power Magnified Area II, Prolonged Duration II and Cooldown Recovery II.",
-        "passivePriority": "152 nodes at Min Maxed. Fill in Baryanic Leylines and many ES and critical nodes (source planner and summary). Allocate unconnected passives around keystones with From Nothing.",
-        "gearPriority": "Mageblood (belt), Rite of Passage (Spirit: Owl), From Nothing (a jewel that allocates unconnected passives around keystones), Time-Lost Sapphire (area + critical chance) (source planner, Min Maxed). Switch to CI gear (ES-focused; chaos resistance is no longer needed). Note that the body armour 'Soul Mantle' is the name of a rare item, not the unique Soul Mantle (source planner).",
+        "mainSkill": "Move to Chaos Inoculation and fight with Life 1 and an ES-focused 'blue Life'. Frostbolt stays the main skill. Once you take Baryanic Leylines, the socketing of Time-Lost Sapphires will be re-checked for 1.0 (jewel sockets were relocated in 1.0). Support Mana sustain with Mana Remnants.",
+        "supports": "Give Frostbolt Wildshards II, Vilenta's Propulsion, Pinpoint Critical (unavailable in 1.0), Efficiency II and Ice Bite II. Give Cast on Critical Comet at Lv21, Living Bomb at Lv3, Efficiency II, Pinpoint Critical (unavailable in 1.0) and Concentrated Area. Give Frost Wall Spell Cascade, Fortress, Cooldown Recovery II, Rapid Casting II and Pinpoint Critical (unavailable in 1.0). Give Frost Bomb Overabundance, Spell Echo, Potent Exposure and Cooldown Recovery II. Give Elemental Weakness Heightened Curse, Prolonged Duration II, Efficiency II, Cursed Ground and Ritualistic Curse. Give Convalescence Prolonged Duration II, Second Wind III and Cooldown Recovery II. Give Mana Remnants Harmonic Remnants II and Remnant Potency. Give Sigil of Power Magnified Area II, Prolonged Duration II and Cooldown Recovery II. (Note: Pinpoint Critical became unavailable in 1.0. Rapid Attacks III also became unavailable, and the same line was renamed to Frantic Rapid Attacks. Replacement supports will be checked for 1.0.) (Note: in 1.0, repeatedly triggering Comet automatically with Cast on Critical does not work. The trigger method will be reconsidered for 1.0.)",
+        "passivePriority": "152 nodes of the old tree at Min Max (unusable in 1.0). Fill in Baryanic Leylines and many ES nodes (in 1.0, almost all critical chance nodes on the tree were removed) (per the source guide's planner and summary). Allocate unconnected passives around keystones with From Nothing.",
+        "gearPriority": "Mageblood (belt), Rite of Passage (Spirit: Owl), From Nothing (a jewel that allocates unconnected passives around keystones), Time-Lost Sapphire (prioritise area. Critical chance mods to be re-checked for 1.0) (per the source guide's planner, Min Maxed). Switch to CI gear (ES-focused; chaos resistance is no longer needed). Note that the body armour 'Soul Mantle' is the name of a rare item, not the unique Soul Mantle (per the source guide's planner).",
         "caution": "The planner's \"Wildshards III\" does not exist in the game (only I and II). This guide uses the highest tier, Wildshards II (see the research report). Min-maxed gear is a long-term goal to collect over most of the league (per the source guide).",
         "transitionCondition": "Final form. From here, keep perfecting Time-Lost Sapphires and max-rolling each piece of gear."
       }
     ],
-    "mainSkill": "Frostbolt — Snakepit (left ring) turns pierce into fork, so overlapping explosions clear packs. Break Frost Wall crystals with Frostbolt to fire Comets repeatedly through Cast on Elemental Ailment / Cast on Critical. Before getting Snakepit, level with Ice Nova (clearing) and Frost Darts (single target), and switch to Frostbolt once you can equip Snakepit at Lv32. The Disciple of Varashta ascendancy Instruments of Power lets you use a staff and focus together, and Baryanic Leylines widens the area of Time-Lost Sapphires.",
+    "mainSkill": "Frostbolt — Snakepit (left ring) turns pierce into fork, so overlapping explosions clear packs. Break Frost Wall crystals with Frostbolt to fire Comets repeatedly through Cast on Elemental Ailment / Cast on Critical; in 1.0, repeatedly triggering Comet with Cast on Critical does not work. Before getting Snakepit, level with Ice Nova (clearing) and Frost Darts (single target), and switch to Frostbolt once you can equip Snakepit at Lv32. The Disciple of Varashta ascendancy Instruments of Power lets you use a staff and focus together, and Baryanic Leylines widens the area of Time-Lost Sapphires.",
     "path": "/builds/sorceress/frostbolt-comet-varashta/",
-    "contentRevision": "bf0dcbbaaa879f66"
+    "contentRevision": "bae8b829dd7c1fe7"
   },
   {
     "id": "mercenary-twister-gemling",
@@ -1002,8 +1002,8 @@
       {
         "label": "Level 41 to campaign completion",
         "mainSkill": "Use Shield Wall as your central skill for clearing and single-target damage.",
-        "supports": "Check Shield Wall and supporting skills under “Skill Gems” → “Act 4”, then “Interludes” in the original. Stage-specific support names have not been verified.",
-        "passivePriority": "Follow the Act 4 and Interludes staged trees, connecting to the post-campaign Maps setup.",
+        "supports": "Check the Shield Wall and supporting skill supports in the order 'Skill Gems' then 'Act 4' in the source guide (the Interludes were removed in 1.0). Stage-specific support names are unconfirmed.",
+        "passivePriority": "In 1.0, the Interludes were removed and you proceed to Acts 5-6. The progression route will be re-checked for 1.0.",
         "gearPriority": "A high-Armour shield, Armour-based gear, Life, elemental resistances and movement speed.",
         "caution": "Smith makes resistance gearing easier, but do not assume unverified caps or that equipment is unnecessary.",
         "transitionCondition": "Finish the campaign with a shield and defences suitable for starting low-tier maps."
@@ -1038,7 +1038,7 @@
     ],
     "mainSkill": "Shield Wall",
     "path": "/builds/warrior/shield-wall-smith/",
-    "contentRevision": "fe64d37c8d2b576d"
+    "contentRevision": "35d93c706efe8907"
   },
   {
     "id": "sorceress-sand-fire",
@@ -1112,7 +1112,7 @@
         "supports": "Original candidates include Bidding II, Muster and Hulking Minions for Kelari; and Bidding III, Muster, Long Fuse II, Hulking Minions and Magnified Area II for Ruzhan.",
         "passivePriority": "Progress to the Endgame minion and Energy Shield stage. Change defensive setups only after obtaining the equipment.",
         "gearPriority": "Maximum Energy Shield, Energy Shield from your Focus, minion critical strikes and damage, recharge and resistances.",
-        "caution": "The guide warns of a bug involving Ruzhan's Exposure interaction. Verify current behaviour in game.",
+        "caution": "Exposure was strengthened to -30% in 1.0 (previously -20%). How Ruzhan's Gambit interacts with Exposure will be re-checked for 1.0, along with its renaming.",
         "transitionCondition": "Stabilise Energy Shield and resistances, and understand each minion's role and Spirit allocation."
       },
       {
@@ -1127,7 +1127,7 @@
     ],
     "mainSkill": "Kelari's Deception / Ruzhan's Trap",
     "path": "/builds/sorceress/sand-and-fire/",
-    "contentRevision": "0c951cc693b4ab0b"
+    "contentRevision": "9f5f33440991f4f5"
   },
   {
     "id": "huntress-companion",
@@ -1179,8 +1179,8 @@
       {
         "label": "Level 41 to campaign completion",
         "mainSkill": "Continue using your companion as the main damage source while you guide enemies and position safely.",
-        "supports": "Follow the original Act 4 and Interludes staged setups in order.",
-        "passivePriority": "Follow the Act 4 and Interludes staged trees, connecting to the mapping setup.",
+        "supports": "Use the source guide's per-Act stage 4 setup. In 1.0, the Interludes were removed and you proceed to Acts 5-6. The progression route will be re-checked for 1.0.",
+        "passivePriority": "In 1.0, the Interludes were removed and you proceed to Acts 5-6. The progression route will be re-checked for 1.0.",
         "gearPriority": "Life, Evasion and Deflection, elemental resistances, companion damage and minion attack speed.",
         "caution": "Companions can get stuck in corridors. Reposition yourself to guide them through narrow areas.",
         "transitionCondition": "Finish the campaign with reliable companion sustain, personal defences and positioning."
@@ -1215,7 +1215,7 @@
     ],
     "mainSkill": "Tame Beast",
     "path": "/builds/huntress/companion/",
-    "contentRevision": "c42390f0352ca31f"
+    "contentRevision": "20036a83c59c68ba"
   },
   {
     "id": "huntress-minion-spirit-walker",
@@ -1280,13 +1280,13 @@
         "supports": "For companion and skeletal supports, treat the original Maxroll endgame planner setup as authoritative. The summaries do not confirm individual gems.",
         "passivePriority": "Take Chaos Inoculation. Finish defences around Energy Shield and Evasion.",
         "gearPriority": "Maximise minion skill levels and upgrade jewels as budget allows (per the U4GM summary; expensive ones can wait).",
-        "caution": "Strict attribute requirements are the biggest hurdle (a drawback in Zizaran's video summary). There is no way to recall minions, so companion positioning stays awkward (same source). Tablet modifiers that give unique monsters rare modifiers reportedly push companion critical stats close to the cap (same source).",
+        "caution": "The strict attribute requirements are the biggest difficulty (a drawback from Zizaran's video summary). There is no way to recall minions, so the companion's positioning remains awkward (same source). In 1.0, almost all critical chance nodes on the tree were removed, so the description that the companion's critical chance rises close to the cap is removed and will be re-checked for 1.0 (same source).",
         "transitionCondition": "After completion, keep improving through companion selection and jewels."
       }
     ],
     "mainSkill": "An army of a unique beast captured with Tame Beast, the Wild Protector bear, Wolf Pack and skeletal minions",
     "path": "/builds/huntress/minion-spirit-walker/",
-    "contentRevision": "b508f5c0029f9ae5"
+    "contentRevision": "e06e757d6969725e"
   },
   {
     "id": "ranger-ice-shot-deadeye",
@@ -1350,7 +1350,7 @@
         "supports": "Move to the Early setup in the Endgame guide.",
         "passivePriority": "Use the Early non-critical Life/Evasion tree.",
         "gearPriority": "All three elemental resistances, Life, Evasion, added Cold and Physical attack damage, bow and quiver.",
-        "caution": "Start maps with the original Early non-critical setup. Do not switch to critical strikes before obtaining the gear.",
+        "caution": "At the start of maps, use the source guide's Early non-critical setup (in 1.0, the switch to the critical setup does not work, so the Endgame setup is being redesigned for 1.0).",
         "transitionCondition": "Clear low-tier maps consistently with adequate elemental resistances, Life and Evasion."
       },
       {
@@ -1366,7 +1366,7 @@
         "label": "Completed endgame setup",
         "mainSkill": "Use Ice Shot as your main skill and retain Snipe for single targets until your gear is ready.",
         "supports": "Move from Crit Hybrid to Uber Endgame only when the equipment requirements are met.",
-        "passivePriority": "Use the Crit Hybrid staged tree as a baseline. Adopt the Uber version only after checking the original equipment requirements.",
+        "passivePriority": "In 1.0, the switch to the critical (Crit Hybrid) setup does not work, so the Endgame setup is being redesigned for 1.0. Adopt the Uber version after checking the source guide's gear requirements.",
         "gearPriority": "A strong bow and quiver, added damage, critical strikes, defences, resistances and required attributes.",
         "caution": "With sufficient gear, removing Snipe is an option, but do not assume fixed DPS or one-shot thresholds.",
         "transitionCondition": "After completing the setup, improve bow, single-target damage and defence bottlenecks one at a time."
@@ -1374,7 +1374,7 @@
     ],
     "mainSkill": "Ice Shot",
     "path": "/builds/ranger/ice-shot-deadeye/",
-    "contentRevision": "1d91d980e7495f57"
+    "contentRevision": "74eb16e2214b1fd0"
   },
   {
     "id": "witch-minion-infernalist",
@@ -1389,7 +1389,7 @@
     "stages": [
       {
         "label": "Lv1〜10",
-        "mainSkill": "Skeletal Sniper + Flame Wall. Use Contagion + Unearth to help with clearing.",
+        "mainSkill": "Skeletal Sniper + Flame Wall (in 1.0, the Skeletal Sniper command 'Gas Arrow' had its cooldown shortened to 4 seconds (previously 6 seconds), and Gas Arrow itself was greatly strengthened (explosion 307-876%, previously 147-281%). Levelling centred on Snipers is moving in a favourable direction, but the overall assessment will be re-checked for 1.0). Use Contagion + Unearth to help with clearing.",
         "supports": "Skeletal Sniper: Multishot I. Flame Wall: Ignite I. Add Frost Bomb for Exposure.",
         "passivePriority": "Follow the source guide's Lvl 5 and Lvl 10 passive trees in order.",
         "gearPriority": "Minion skill levels, Spirit, Life, Energy Shield and resistances. Also check Rattling Sceptre.",
@@ -1398,7 +1398,7 @@
       },
       {
         "label": "Lv11〜20",
-        "mainSkill": "Continue using Skeletal Sniper + Flame Wall as your core setup.",
+        "mainSkill": "Continue centred on Skeletal Sniper + Flame Wall (in 1.0, the Skeletal Sniper command 'Gas Arrow' had its cooldown shortened to 4 seconds (previously 6 seconds), and Gas Arrow itself was greatly strengthened (explosion 307-876%, previously 147-281%). Levelling centred on Snipers is moving in a favourable direction, but the overall assessment will be re-checked for 1.0).",
         "supports": "Move to the source guide's End of Act 1 setup, keeping Frost Bomb for Exposure.",
         "passivePriority": "Use the End of Act 1 passive tree.",
         "gearPriority": "Minion levels, Spirit, Life, Energy Shield and elemental resistances.",
@@ -1426,11 +1426,11 @@
       {
         "label": "Level 41 to campaign completion",
         "mainSkill": "Continue with Skeletal Sniper until the summon target and required Spirit are ready in Utzaal in Act 3. After switching, progress through the campaign with Vaal Guard Spectre as your main minion.",
-        "supports": "Before switching, keep the source guide's Act 3 - Before Spectre Swap setup. Afterwards, follow Act 3 - Vaal Guard Spectres, End of Act 4 and End of Interludes in order.",
-        "passivePriority": "Before switching, use Act 3 - Before Spectre Swap. Afterwards, follow the Act 3 - Vaal Guard Spectres, End of Act 4 and End of Interludes passive trees in order.",
+        "supports": "Before switching, keep the source guide's Act 3 - Before Spectre Swap setup. After switching, follow Act 3 - Vaal Guard Spectres through to End of Act 4 in order (the Interludes were removed in 1.0).",
+        "passivePriority": "Before switching, use the Act 3 - Before Spectre Swap tree; after switching, use the passive trees from Act 3 - Vaal Guard Spectres through End of Act 4 (the Interludes were removed in 1.0).",
         "gearPriority": "Minion levels, Spirit, Life and Energy Shield, block-related equipment and resistances.",
         "caution": "If your minions fall behind in narrow passages, reposition your character to redirect them.",
-        "transitionCondition": "Finish the campaign and Interludes, and prepare for the next Spectre transition around level 67."
+        "transitionCondition": "The campaign ends. You can prepare for the next Spectre switch around Lv67 (the Interludes were removed in 1.0)."
       },
       {
         "label": "Starting maps",
@@ -1462,7 +1462,7 @@
     ],
     "mainSkill": "Skeletal Sniper / Spectre",
     "path": "/builds/witch/minion-infernalist/",
-    "contentRevision": "0f2e2c54950e6476"
+    "contentRevision": "9dddf836d5076bf3"
   },
   {
     "id": "druid-plant-oracle",
@@ -1604,7 +1604,7 @@
         "label": "Starting maps",
         "mainSkill": "Make Spell Totem + Grim Pillars your mapping mainstay. Use Mana Tempest after placing totems",
         "supports": "Grim Pillars with Urgent Totems III, Efficiency II and Magnified Area II. Mana Tempest with Advancing Storm, Efficiency II and Lightning Mastery.",
-        "passivePriority": "Ascendancy order: The Unseen Path → The Lesser Harm → Forced Outcome → Unnamed Heartwood. After the third ascendancy, move critical chance to 30–40% (more is inefficient).",
+        "passivePriority": "The ascendancy acquisition order is The Unseen Path → The Lesser Harm → Forced Outcome → Unnamed Heartwood. After acquiring the third ascendancy, in 1.0 the Oracle's Forced Outcome was weakened so that the critical damage bonus reduction on guaranteed criticals is 50% less per miss (previously 30% less). The instruction 'move critical chance to 30-40%' is removed, since almost all critical chance nodes on the tree were removed, and it is being redesigned for 1.0.",
         "gearPriority": "Spirit (6 totems, about 400, is the final goal), +Cold spell levels, resistances, life/ES.",
         "caution": "Do not use Mana Tempest before placing totems. Its effect lingers for 4 seconds after the cloud disappears, and totems benefit from it passively.",
         "transitionCondition": "Totems stay up and detonations are stable in low-tier maps, and you can judge Spirit and mana shortages."
@@ -1620,7 +1620,7 @@
       },
       {
         "label": "Completed endgame setup (ES / Chaos Inoculation)",
-        "mainSkill": "Spell Totem + Grim Pillars. Use Chaos Inoculation to set life to 1 and nullify chaos damage and bleeding",
+        "mainSkill": "Spell Totem + Grim Pillars. Use Chaos Inoculation to set Life to 1, making chaos damage and bleeding ineffective (in 1.0, bleeding became 30%/s of pre-mitigation physical damage from hits (previously 15%), and poison's base duration became 4 seconds (previously 2 seconds). The immunity from CI itself remains).",
         "supports": "In Endgame+++, add Compressed Duration II and Fire Mastery to Elemental Conflux. If you use the final piece, Rakiata's Flow, remove Frost Bomb and Elemental Weakness (lowering enemy resistances would cancel out its benefit).",
         "passivePriority": "Take Chaos Inoculation. Move some damage nodes to shield nodes (in exchange for roughly 30% less damage).",
         "gearPriority": "ES: the body armour is the hardest piece, needing 650+ ES while keeping Spirit. The helmet matters too because of a tree node. Gloves and boots around 200–250 ES; movement speed on boots is mandatory. Jewels: increased maximum shield % and recharge start speed. Final charms: The Fall of the Axe and Rite of Passage.",
@@ -1630,7 +1630,7 @@
     ],
     "mainSkill": "Cast Grim Pillars with Spell Totem",
     "path": "/builds/druid/grim-pillars-oracle/",
-    "contentRevision": "f4b00c98e10dea40"
+    "contentRevision": "65e0cfbc098bcb1c"
   },
   {
     "id": "witch-ed-contagion-lich",
@@ -1738,7 +1738,7 @@
         "supports": "Explosive Grenade: Multishot + Elemental Armament. Flash Grenade: Multishot.",
         "passivePriority": "Use the ACT 1 passive tree. The written source identifies Demolitionist and Grenadier as priority nodes.",
         "gearPriority": "Crossbow physical/elemental damage and projectile levels. Movement speed on boots and added damage on gloves and rings.",
-        "caution": "Use Explosive Grenade as your main skill and Frost Bomb for Exposure.",
+        "caution": "Make Explosive Grenade your main skill, and use Frost Bomb for Exposure (Exposure was strengthened to -30% in 1.0 (previously -20%)).",
         "transitionCondition": "Reach level 11 and use Explosive Grenade and supplementary skills for their respective roles."
       },
       {
@@ -1771,8 +1771,8 @@
       {
         "label": "Level 41 to campaign completion",
         "mainSkill": "Choose from Explosive, Flash, Gas, Oil and Cluster Grenades according to the displayed stage.",
-        "supports": "Use the displayed ACT 4/Interludes setup.",
-        "passivePriority": "Use the ACT 4 and Interludes passive trees.",
+        "supports": "In 1.0, the Interludes were removed and you proceed to Acts 5-6. The progression route will be re-checked for 1.0.",
+        "passivePriority": "In 1.0, the Interludes were removed and you proceed to Acts 5-6. The progression route will be re-checked for 1.0.",
         "gearPriority": "Crossbow, projectile levels, added damage, Armour, Life and resistances.",
         "caution": "Do not partially add endgame grenades before meeting their requirements.",
         "transitionCondition": "Finish the campaign and be ready to move to the Early Endgame setup."
@@ -1807,7 +1807,7 @@
     ],
     "mainSkill": "Explosive Grenade",
     "path": "/builds/mercenary/grenade-gemling/",
-    "contentRevision": "1983cfefcbd0cfb7"
+    "contentRevision": "81ca3b593c2a7cf5"
   },
   {
     "id": "huntress-twister-spirit-walker",
@@ -1860,7 +1860,7 @@
         "label": "Level 41 to campaign completion",
         "mainSkill": "Whirling Slash → Ice-Tipped Arrows → Barrage → Twister. Check the source's weapon-set assignments for movement and support skills.",
         "supports": "Follow the source's Mid/Late Campaign setup, prioritising completed links for the three main skills.",
-        "passivePriority": "Use the source's Mid/Late Campaign stage. Check the current route using Dance with Death and the weapon-set assignments.",
+        "passivePriority": "The source guide's Mid/Late Campaign stage. Dance with Death was removed in 1.0, so descriptions of adopting it are removed and the tree plan will be rebuilt for 1.0. Weapon set assignments will be re-checked for 1.0.",
         "gearPriority": "Spear physical damage, Life, resistances, Evasion and movement speed. Secure enough Spirit for the skills you need.",
         "caution": "Preserve skill assignments for each weapon set and prioritise basic defences over optional uniques.",
         "transitionCondition": "Finish the campaign, balance your resistances and handle normal enemies and bosses with the basic combination."
@@ -1869,7 +1869,7 @@
         "label": "Starting maps",
         "mainSkill": "Use Whirling Slash at least 3 times, then Ice-Tipped Arrows and Barrage before following with Twister.",
         "supports": "Prioritise links for your main skills and maintain support skills without a Spirit shortfall.",
-        "passivePriority": "Move to the source's Early Endgame stage. Check attack speed, cold damage, critical strikes and Evasion-based defences.",
+        "passivePriority": "Move to the source guide's Early Endgame stage. Check attack speed, cold, and Evasion-based defences.",
         "gearPriority": "Elemental resistances, Life, Evasion, spear physical and added damage, and movement speed.",
         "caution": "Do not assume endgame uniques are required as soon as you start maps. First use rare gear to establish resistances and defences.",
         "transitionCondition": "Execute the combination reliably in low-tier maps while maintaining resistances and defences."
@@ -1878,7 +1878,7 @@
         "label": "Early Endgame",
         "mainSkill": "Use Twister as your main skill, supported by Barrage and Ice-Tipped Arrows for single-target damage.",
         "supports": "Complete your main links and secure the Spirit needed to maintain support effects.",
-        "passivePriority": "Use the source's Endgame stage. Increase critical strikes, cold damage and attack speed while balancing Evasion and Energy Shield.",
+        "passivePriority": "The source guide's Endgame stage. Scale cold and attack speed, and check the balance with Evasion and Energy Shield.",
         "gearPriority": "High physical and added damage on the spear, Spirit, Life or Energy Shield, Evasion and resistances.",
         "caution": "The source's endgame equipment is a target example; the exact same items are not necessarily mandatory.",
         "transitionCondition": "Maintain the endgame setup's skills and Spirit while balancing defences and damage."
@@ -1895,7 +1895,7 @@
     ],
     "mainSkill": "Twister",
     "path": "/builds/huntress/twister-spirit-walker/",
-    "contentRevision": "0563b6fdd7d6bfa5"
+    "contentRevision": "951ab4db9f5741bb"
   },
   {
     "id": "sorceress-spark-stormweaver",
@@ -1965,16 +1965,16 @@
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "With at least 121 Spirit, add Cast on Critical + Comet. Spark's critical strikes automatically trigger Comet, so your controls stay the same.",
-        "supports": "Add Pinpoint Critical to Spark, Cast on Critical and Orb of Storms to increase critical strike chance.",
+        "mainSkill": "Add Cast on Critical + Comet once you have 121 or more Spirit. Spark's critical strikes automatically trigger Comet, and the playstyle stays the same. (Note: in 1.0, repeatedly triggering Comet automatically with Cast on Critical does not work. The trigger method will be reconsidered for 1.0.)",
+        "supports": "In 1.0, it became unavailable, and automatically triggering Comet with Cast on Critical no longer works either. Replacement supports and the trigger method will be checked for 1.0. (Note: in 1.0, repeatedly triggering Comet automatically with Cast on Critical does not work. The trigger method will be reconsidered for 1.0.)",
         "passivePriority": "Taking Elemental Equilibrium makes Orb of Storms generate Cold Infusions and Frost Bomb generate Fire Infusions, strengthening Comet.",
         "gearPriority": "Spirit from staff, amulet and robe prefixes, helmet corruption and side quests, plus critical strike chance.",
-        "caution": "Pinpoint Critical reduces critical damage, so the source assumes it is used with Maligaro's Virtuosity, which fixes the critical multiplier.",
+        "caution": "Pinpoint Critical became unavailable in 1.0. This note is removed.",
         "transitionCondition": "Comet should trigger automatically, with enough Spirit left for emergency Convalescence as well."
       },
       {
         "label": "Completed endgame setup",
-        "mainSkill": "An option to rebuild into a separate high-budget mana-stacking setup. Use Spark for clearing and Frost Bomb → Spark against bosses. Cast on Critical automatically triggers Comet.",
+        "mainSkill": "An option to rebuild into a different high-budget Mana-stacking setup. Clear with Spark; for bosses, use Frost Bomb, then Spark. Comet triggers automatically with Cast on Critical. (Note: in 1.0, repeatedly triggering Comet automatically with Cast on Critical does not work. The trigger method will be reconsidered for 1.0.)",
         "supports": "Keep Spark's critical strike chance at 90% or higher. Upgrade supports in the source gem table's priority order and improve each skill's quality.",
         "passivePriority": "Ascendancy choices: Constant Gale, Force of Will, Tempest Caller and Multiplying Squalls. Prioritise critical strike chance, critical damage and spell damage on jewels.",
         "gearPriority": "Maximum mana, with 5,000 or more as a guideline, critical strike chance and Spirit. If you do not have an Absent Amulet with Cast on Critical, supplement Spirit with a sceptre.",
@@ -1984,6 +1984,6 @@
     ],
     "mainSkill": "Spark + Comet",
     "path": "/builds/sorceress/spark-stormweaver/",
-    "contentRevision": "3df471ddc75a6fd8"
+    "contentRevision": "35ba6566ccab6cc1"
   }
 ]

@@ -334,7 +334,7 @@ for (const path of [...sitemap.matchAll(/<loc>https:\/\/poe2-build-navi-jp\.gith
   }
 }
 for (const page of seoPages.filter((item) => item.path.startsWith("/poe2-1-0/") && item.path !== "/poe2-1-0/duelist/")) assert(page.faq?.length >= 2, `${page.path}: 1.0 page needs at least 2 FAQ items`);
-assert(oneHub.includes("one-announcements") && oneHub.includes("/poe2-1-0/shadow/") && oneHub.includes("1.0を待たず、今から始めてもいい？") && oneHub.includes("1.0までに覚えておきたいこと") && oneHub.includes("現在選べる初心者向けビルド"), "1.0 beginner hub sections missing");
+assert(oneHub.includes("one-announcements") && oneHub.includes("/poe2-1-0/shadow/") && oneHub.includes("1.0から始めるには？") && oneHub.includes("1.0で覚えておきたいこと") && oneHub.includes("現在選べる初心者向けビルド"), "1.0 beginner hub sections missing");
 assert(oneHub.includes("1.0から始める人が今やること") && oneHub.includes("初心者向けビルドを見る") && oneHub.includes("今使えるおすすめビルドを見る") && oneHub.includes("リーグスターターを見る"), "1.0 next-action section missing");
 const noteMap = await read("NOTE_CONTENT_MAP.md");
 assert(noteMap.includes("/best-builds/") && noteMap.includes("utm_source=note") && noteMap.includes("/builds/huntress/twister-spirit-walker/"), "note purpose mapping missing");

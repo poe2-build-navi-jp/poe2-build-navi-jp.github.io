@@ -9,6 +9,10 @@
       {
         "date": "2026-11-25",
         "summary": "Created a new draft (unpublished). Checked Milkybk_'s Maxroll guide text directly and cross-checked names and numbers against the Japanese poe2db. Confirmed this is a different setup from the builds of the same name (Everseen's HCSSF-oriented build and Kevlar Peterson's Flicker Strike type)."
+      },
+      {
+        "date": "2026-12-12",
+        "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
       }
     ],
     "className": "Monk",
@@ -67,10 +71,10 @@
         "passivePriority": "Continue the source's \"Campaign\" tree. The second ascendancy is Way of the Stonefist: glove mods are converted and scale — attack speed → chance for Onslaught, added damage → gained as added damage, defenses → Evasion / ES.",
         "replaceGear": "Update gloves with added damage and +levels to melee skills as the top priority.",
         "supports": "Continue the campaign setup. Maintain the Thrill of the Kill buff with Devour / Killing Palm finishers, and do not let Rend's lightning buff drop in boss fights. For exact support slots, see the source planner.",
-        "transitionCondition": "Reach the Interludes and Lv54, with the crafting materials for a Waxing Quarterstaff ready."
+        "transitionCondition": "Reach Acts 5–6 and Lv54, with the crafting materials for a Waxing Quarterstaff ready (the Interludes were removed in 1.0)."
       },
       {
-        "caution": "If you leave Hollow Palm's falloff unaddressed, you will stall in the Interludes. Once you hit Lv54, return to a weapon promptly.",
+        "caution": "If you leave Hollow Palm's falloff unaddressed, you may stall in Acts 5–6. Once you hit Lv54, return to a weapon promptly (the Interludes were removed in 1.0).",
         "gearPriority": "Crafting a Waxing Quarterstaff with your saved currency is the top priority.",
         "label": "Interludes (Lv54, return to Quarterstaff)",
         "mainSkill": "Waxing Quarterstaff + Falling Thunder",
@@ -111,7 +115,7 @@
         ],
         "passivePriority": "Respec into Chaos Inoculation and rebuild ailment and stun thresholds around ES. Add more runes with Runic Meridians. The source states that Abasement and Shimmering Mirage are required to prevent permanent stun / permanent freeze. Martial Adept recovers ES when you consume combo.",
         "replaceGear": "Replace all Life mods with Evasion / ES. On the amulet, aim for max rolls of defensive mods and +levels to melee skills. Push gems to Lv20, 20% quality and 6 links.",
-        "supports": "Whirling Assault: Culmination II + Ailith's Chimes converts consumed combo into Power Charges. Falling Thunder: Nova Projectiles I for mapping. In the pinnacle-boss-only setup, remove Nova Projectiles I and other utility. Critical is also supplemented by Charge Regulation, Blindside and Pinpoint Critical.",
+        "supports": "Whirling Assault: Culmination II + Ailith's Chimes converts consumed combo into Power Charges. Falling Thunder: Nova Projectiles I for mapping. In the pinnacle-boss-only setup, remove Nova Projectiles I and other utility. Critical is also supplemented by Charge Regulation and Blindside (Pinpoint Critical cannot be obtained in 1.0).",
         "transitionCondition": "The finished form. From here, progress with 3-mod jewels and max-rolling each gear piece."
       }
     ],
@@ -238,7 +242,8 @@
       "Combo and Power Charge management are assumed; there are many buttons and operation is complex (source weakness: Combo Based).",
       "There are two respecs during the campaign, at Lv10 and Lv16, and the Lv16 one transitions you to Hollow Palm Technique.",
       "The finished form requires Ailith's Chimes; without it, the charge engine does not turn.",
-      "If the big hit does not crit, you have to rebuild your Power Charges from scratch (source gear explanation)."
+      "If the big hit does not crit, you have to rebuild your Power Charges from scratch (source gear explanation).",
+      "Re-checking for 1.0: this setup assumed near-100% critical strike chance, so the 'near-100% critical chance design' strength was removed and the critical chance target will be re-set in 1.0. The single-target routine, including rebuilding charges after a non-critical hit, will be redesigned in 1.0. Fists of Stone conversion was nerfed. Tempest Bell's hits before destruction dropped to +5 (was +10). The Interludes were removed in 1.0; the game proceeds to Acts 5–6. No 1.0 change to Ailith's Chimes itself was found in the patch notes checked (the 'mandatory' note stays, to re-check in 1.0)."
     ]
   },
   "related": [

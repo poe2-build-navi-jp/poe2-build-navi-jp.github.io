@@ -25,13 +25,14 @@
       "Whirling Assault lets you attack while moving, so maps flow smoothly.",
       "Combined with Falling Thunder, you can convert charges into single-target damage or wide-area attacks.",
       "A leveling route from Lv1 to Lv41 is provided.",
-      "Maxroll (0.5.5) lists \"SSF Campaign ~4 hours, Arbiter ~8 hours\" among its strengths."
+      "Maxroll (0.5.5 source; re-check needed for 1.0) lists \"SSF Campaign ~4 hours, Arbiter ~8 hours\" among its strengths."
     ],
     "weaknesses": [
       "Whirling Assault cannot be used until Lv41, so you have to switch skills partway through the campaign.",
       "The early Glacial Cascade route is described as having low durability, so keeping gear updated and dodging matter.",
       "In Endgame you need to generate the first Power Charge and keep Charged Staff up, so it is not a complete one-button setup.",
-      "The main skill, Whirling Assault, is a Tier 11 gem usable only from Lv41 (poe2db). Until then you progress with other skills."
+      "The main skill, Whirling Assault, is a Tier 11 gem usable only from Lv41 (poe2db). Until then you progress with other skills.",
+      "Re-checking for 1.0: no 1.0 change to Whirling Assault itself was found in the patch notes checked (not treated as unchanged; to re-check in 1.0). Almost all critical strike chance nodes were removed from the tree, so 'critical' in the gear list now means equipment-sourced only. The 1.0 tree JSON confirms Hollow Palm Technique grants '+0.1% critical strike chance for unarmed attacks per 10 ES'. How critical chance works with Hollow Palm will be re-checked in 1.0. No 1.0 change to Glacial Cascade / Storm Wave was found apart from Gemling quality effects (to re-check in 1.0)."
     ],
     "levelingStages": [
       {
@@ -268,6 +269,10 @@
       {
         "date": "2026-11-23",
         "summary": "Re-checked 3 of the 5 sources for publication status, supported patch, update date, main skill and ascendancy, and updated the check dates. The 2 Mobalytics sources cannot be fetched automatically, so they remain unchecked (check dates unchanged)."
+      },
+      {
+        "date": "2026-12-12",
+        "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
       }
     ]
   },

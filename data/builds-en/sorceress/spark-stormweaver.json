@@ -29,7 +29,8 @@
     "weaknesses": [
       "Damage depends heavily on the staff's performance, according to the leveling guide's weakness column.",
       "Boss fights require a multi-button rotation using Frost Bomb, Orb of Storms, Flame Wall and more in sequence.",
-      "In the overseas guide setup that adds CoC Comet, 121+ Spirit is the guideline. The separate mana-stacking finished form requires 90%+ critical strike chance, 5,000+ maximum mana and a rebuild of gear and tree, making it hard to assemble on a low budget."
+      "In the overseas guide setup that adds CoC Comet, 121+ Spirit is the guideline. The separate mana-stacking finished form requires 90%+ critical strike chance, 5,000+ maximum mana and a rebuild of gear and tree, making it hard to assemble on a low budget.",
+      "Re-checking for 1.0: Spark's hit interval on the same target worsened to 1 second (was 0.66s) and additional projectiles dropped to +3 (was +4). Cast on Critical no longer auto-fires Comet. No critical strike chance target is set. Pinpoint Critical cannot be obtained in 1.0. Tempest Caller's Elemental Storm was buffed to 20% more damage at all levels."
     ],
     "levelingStages": [
       {
@@ -98,7 +99,7 @@
         "supports": "From Act 4, Lv4 Uncut Support Gems appear. Add Considered Casting and Projectile Acceleration II to Spark.",
         "passivePriority": "The second ascendancy is Constant Gale (permanent Arcane Surge). Advance the leveling tree until the campaign ends.",
         "gearPriority": "A Voltaic Staff (item level 36+ gives +3–4 levels to lightning spell skills) has the most room to grow. Maintain resistances and Energy Shield as well.",
-        "replaceGear": "With 100 Spirit (the final reward from defeating Lythara in the Interlude), add Siphon Elements and Clarity I.",
+        "replaceGear": "With 100 Spirit (the final reward from defeating Lythara; the Interludes were removed in 1.0, so the route to this reward needs re-checking in 1.0), add Siphon Elements and Clarity I.",
         "caution": "The Greater Jeweller's Orb rarely drops, so do not count on it. If one drops, use it on Spark, then on Orb of Storms.",
         "transitionCondition": "Campaign complete. Resistances are sorted out, and you can defeat regular enemies and bosses centered on Spark.",
         "nowActions": [
@@ -124,22 +125,22 @@
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "With 121+ Spirit, add Cast on Critical + Comet. Spark's critical strikes automatically trigger Comet, and the controls stay the same as before.",
-        "supports": "Add Pinpoint Critical to Spark, Cast on Critical and Orb of Storms to raise the critical strike chance.",
+        "mainSkill": "With 121+ Spirit, add Cast on Critical + Comet. Spark's critical strikes automatically trigger Comet, and the controls stay the same as before. (Note: in 1.0, Cast on Critical no longer fires Comet in rapid succession or automatically. The trigger method will be re-examined in 1.0.)",
+        "supports": "In 1.0, Pinpoint Critical cannot be obtained, and Cast on Critical no longer auto-fires Comet. Replacement supports and trigger methods will be checked in 1.0.",
         "passivePriority": "Taking Elemental Equilibrium makes Orb of Storms produce Cold Infusions and Frost Bomb produce Fire Infusions, strengthening Comet.",
         "gearPriority": "Spirit (staff and amulet, the robe prefix, a helmet corruption, side quests) and critical strike chance.",
         "replaceGear": "The source states the Maligaro's Virtuosity gloves are the key to its damage. After equipping Call of the Brotherhood, prioritize added cold damage over added lightning damage.",
-        "caution": "Pinpoint Critical lowers critical damage, so the source assumes it is used together with Maligaro's Virtuosity (which fixes the critical multiplier).",
+        "caution": "Pinpoint Critical cannot be obtained in 1.0. This note is removed.",
         "transitionCondition": "Comet triggers automatically, and you have enough Spirit including Convalescence for emergencies.",
         "nowActions": [
           "Raise Spirit to 121 or more",
-          "Add Cast on Critical and Comet",
-          "Raise the critical strike chance with Pinpoint Critical"
+          "Add Cast on Critical and Comet (Note: in 1.0, Cast on Critical no longer fires Comet in rapid succession or automatically. The trigger method will be re-examined in 1.0.)",
+          "Pinpoint Critical cannot be obtained in 1.0, so this step is removed"
         ]
       },
       {
         "label": "Endgame (finished form)",
-        "mainSkill": "The option of rebuilding into a separate high-budget mana-stacking setup. Farming is Spark; bosses are Frost Bomb → Spark. Comet triggers automatically through Cast on Critical.",
+        "mainSkill": "The option of rebuilding into a separate high-budget mana-stacking setup. Farming is Spark; bosses are Frost Bomb → Spark. Comet triggers automatically through Cast on Critical. (Note: in 1.0, Cast on Critical no longer fires Comet in rapid succession or automatically. The trigger method will be re-examined in 1.0.)",
         "supports": "Keep Spark's critical strike chance at 90% or more. Strengthen supports in the priority order of the source's gem table, and also raise each skill's quality.",
         "passivePriority": "The ascendancy is Constant Gale, Force of Will, Tempest Caller and Multiplying Squalls. Jewels prioritize critical strike chance, critical damage and spell damage.",
         "gearPriority": "Maximum mana (5,000+ is the guideline), critical strike chance, Spirit. If you do not have an Absent Amulet (with Cast on Critical), supplement Spirit with a sceptre.",
@@ -257,6 +258,10 @@
       {
         "date": "2026-11-23",
         "summary": "Re-checked the publication status, supported patch, update date, main skill and ascendancy of all 3 sources and updated the checked dates. PoE Vault's Endgame guide had its skill gems, passive tree and gear sections updated on October 9, 2026 for 0.5.5. The specific content of the update is not described, so this page's setup was not changed."
+      },
+      {
+        "date": "2026-12-12",
+        "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
       }
     ]
   },

@@ -21,6 +21,10 @@
       {
         "date": "2026-11-25",
         "summary": "During integration, changed the source quote in weaknesses[0] from \"Can't use Frostbolt early\" to \"Can't use it early\" (the page's automatic Japanese annotation reacts to the registered skill name \"Frostbolt\" and failed the fact-grid consistency test. The meaning is identical)."
+      },
+      {
+        "date": "2026-12-12",
+        "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
       }
     ],
     "className": "Druid",
@@ -30,11 +34,11 @@
     "difficulty": "Medium (level through the campaign with a separate Ice Nova + Frost Darts setup, switch to Frostbolt after equipping Snakepit at Lv32; requires managing Infusion Remnants and shattering Frost Wall crystals)",
     "gearPriorities": [
       "Snakepit (left ring): the core unique. It turns Frostbolt's piercing into forking so the explosions overlap and clear. Equippable at Lv32 (source).",
-      "Wand + Focus: scale cold spell levels and critical strike chance (source summary). Aim for 100% critical strike chance (source).",
+      "Wand + Focus: scale cold spell levels and critical strike chance (source summary). In 1.0, almost all critical strike chance nodes were removed from the tree, so no critical strike chance target is set (source text is from 0.5.5).",
       "Defense: a Life + ES hybrid early, later moving to Chaos Inoculation. Move to high-ES Intelligence gear (source).",
       "Time-Lost Sapphire: prioritize area-of-effect and critical damage mods (source summary).",
-      "Mana: sustain it with two jewels with 2% of maximum mana recovered on kill and Mana Remnants (source FAQ).",
-      "Spirit: secure Spirit skills such as Cast on Critical + Comet and Siphon Elements (source planner)."
+      "Mana: sustain it with jewels with 2% of maximum mana recovered on kill (in 1.0, jewel sockets were relocated, so socket positions will be re-checked in 1.0) and Mana Remnants (source FAQ).",
+      "Spirit: secure Spirit skills such as Cast on Critical + Comet and Siphon Elements (source planner). (Note: in 1.0, Cast on Critical no longer fires Comet in rapid succession or automatically. The trigger method will be re-examined in 1.0.)"
     ],
     "id": "druid-frostbolt-comet-oracle",
     "leagueStarter": true,
@@ -49,7 +53,7 @@
           "Chip down single targets with Frost Darts",
           "Create Cold Infusions with Frost Bomb and Snap"
         ],
-        "passivePriority": "45 nodes in Acts 1–2. Raise the Infusion holding cap with Frozen Limit and Infused Limits (source FAQ). On the way, take efficient cold damage and Life nodes.",
+        "passivePriority": "old-tree 45 nodes (no longer usable in 1.0) in Acts 1–2. Raise the Infusion holding cap with Frozen Limit and Infused Limits (source FAQ). On the way, take efficient cold damage and Life nodes.",
         "replaceGear": "Frostbolt cannot be used without Snakepit, so do not equip it yet (source FAQ). Update gear with Life + resistances first.",
         "supports": "Ice Nova: Controlled Destruction + Magnified Area. Frost Darts: Controlled Destruction + Rapid Casting. Frost Bomb: Overabundance + Spell Cascade. Snap: Magnified Area + Controlled Destruction.",
         "transitionCondition": "Enter Act 2 and add Elemental Weakness."
@@ -64,7 +68,7 @@
           "Strengthen Ice Nova with Considered Casting",
           "Keep creating Cold Infusions with Frost Bomb"
         ],
-        "passivePriority": "To 68 nodes in Act 3. Advance toward cold damage and critical strikes, preparing for Frost Wall being added in Act 3 (source planner).",
+        "passivePriority": "To old-tree 68 nodes (no longer usable in 1.0) in Act 3. Advance toward cold damage and critical strikes, preparing for Frost Wall being added in Act 3 (source planner).",
         "replaceGear": "Update gear with Life + resistances first. ES gear comes from Act 4 (source FAQ).",
         "supports": "Ice Nova: Controlled Destruction + Magnified Area + Considered Casting. Frost Darts: Controlled Destruction + Considered Casting. Frost Bomb: Overabundance + Spell Echo. Snap: Magnified Area + Controlled Destruction. Elemental Weakness: Heightened Curse + Efficiency.",
         "transitionCondition": "Enter Act 3 and add Frost Wall and Siphon Elements."
@@ -79,58 +83,58 @@
           "Collect Infusions with Siphon Elements",
           "Add Cold Penetration to Frost Darts"
         ],
-        "passivePriority": "76 nodes in Act 4, to 112 nodes in the Interlude. Scale cold damage, critical strikes and Life + ES (source planner).",
+        "passivePriority": "the 1.0 tree was fully rebuilt, so the old tree's node counts and acquisition order no longer apply. The new tree plan is being rebuilt. Scale cold damage, critical strikes and Life + ES (source planner).",
         "replaceGear": "Gradually update to Life + ES hybrid gear (source).",
         "supports": "Ice Nova: Considered Casting + Astral Projection + Magnified Area II. Frost Darts: Considered Casting + Elemental Focus + Cold Penetration. Frost Wall: Icicle + Spell Cascade + Cooldown Recovery. Frost Bomb: Overabundance + Spell Echo + Cooldown Recovery. Snap: Magnified Area II + Elemental Focus + Cooldown Recovery. Elemental Weakness: Heightened Curse + Efficiency + Prolonged Duration II. Siphon Elements: Harmonic Remnants II + Remnant Potency.",
-        "transitionCondition": "Clear the campaign and enter Maps. Add Cast on Critical + Comet."
+        "transitionCondition": "Clear the campaign and enter Maps. Add Cast on Critical + Comet. (Note: in 1.0, Cast on Critical no longer fires Comet in rapid succession or automatically. The trigger method will be re-examined in 1.0.)"
       },
       {
         "caution": "Each Comet needs 300 energy. A regular monster's critical strike only generates 1 energy, so Comets will not cycle if there are too few frozen enemies (source FAQ).",
-        "gearPriority": "Mana: prepare two jewels with 2% of maximum mana recovered on kill (source FAQ). Update the wand + focus to prioritize cold spell levels + critical strike chance (source summary).",
+        "gearPriority": "Mana: prepare jewels with 2% of maximum mana recovered on kill (in 1.0, jewel sockets were relocated, so socket positions will be re-checked in 1.0) (source FAQ). Update the wand + focus to prioritize cold spell levels + critical strike chance (source summary).",
         "label": "Maps (starting Cast on Critical + Comet)",
-        "mainSkill": "Put Comet and Living Bomb into Cast on Critical so Comets fall automatically on critical strikes. Freeze enemies with Ice Nova and shatter Frost Wall crystals to build energy. For single target, debuff with Sigil of Power and Elemental Weakness before attacking.",
+        "mainSkill": "Put Comet and Living Bomb into Cast on Critical so Comets fall automatically on critical strikes. Freeze enemies with Ice Nova and shatter Frost Wall crystals to build energy. For single target, debuff with Sigil of Power and Elemental Weakness before attacking. (Note: in 1.0, Cast on Critical no longer fires Comet in rapid succession or automatically. The trigger method will be re-examined in 1.0.)",
         "nowActions": [
-          "Drop Comets with Cast on Critical",
+          "Drop Comets with Cast on Critical (Note: in 1.0, Cast on Critical no longer fires Comet in rapid succession or automatically. The trigger method will be re-examined in 1.0.)",
           "Freeze enemies to build Comet energy",
           "Add extra damage with Living Bomb"
         ],
-        "passivePriority": "140 nodes in Maps. Take Oracle ascendancy nodes such as Entwined Realities and many keystones (source summary).",
-        "replaceGear": "Insert the two mana recovery jewels. Update the wand + focus to prioritize cold spell levels + critical strike chance (source).",
-        "supports": "Ice Nova: Magnified Area II + Astral Projection + Supercritical + Rising Tempest. Frost Darts: Elemental Focus + Considered Casting + Supercritical + Cold Penetration. Frost Wall: Spell Cascade + Icicle + Cooldown Recovery II + Fortress. Frost Bomb: Overabundance + Spell Echo + Cooldown Recovery II + Potent Exposure. Snap: Magnified Area II + Cooldown Recovery II + Elemental Focus + Rising Tempest. Cast on Critical: Comet + Living Bomb + Efficiency II + Supercritical. Elemental Weakness: Heightened Curse + Efficiency II + Focused Curse + Rapid Casting II. Sigil of Power: Prolonged Duration II + Cooldown Recovery II + Magnified Area II. Siphon Elements: Harmonic Remnants II + Remnant Potency III.",
+        "passivePriority": "old-tree 140 nodes (no longer usable in 1.0) in Maps. Take Oracle ascendancy nodes such as Entwined Realities and many keystones (source summary).",
+        "replaceGear": "Insert the mana recovery jewels (in 1.0, jewel sockets were relocated, so socket positions will be re-checked in 1.0). Update the wand + focus to prioritize cold spell levels + critical strike chance (source).",
+        "supports": "Ice Nova: Magnified Area II + Astral Projection + Supercritical + Rising Tempest. Frost Darts: Elemental Focus + Considered Casting + Supercritical + Cold Penetration. Frost Wall: Spell Cascade + Icicle + Cooldown Recovery II + Fortress. Frost Bomb: Overabundance + Spell Echo + Cooldown Recovery II + Potent Exposure. Snap: Magnified Area II + Cooldown Recovery II + Elemental Focus + Rising Tempest. Cast on Critical: Comet + Living Bomb + Efficiency II + Supercritical. Elemental Weakness: Heightened Curse + Efficiency II + Focused Curse + Rapid Casting II. Sigil of Power: Prolonged Duration II + Cooldown Recovery II + Magnified Area II. Siphon Elements: Harmonic Remnants II + Remnant Potency III. (Note: in 1.0, Cast on Critical no longer fires Comet in rapid succession or automatically. The trigger method will be re-examined in 1.0.)",
         "transitionCondition": "Once you are Lv32 or higher and can equip Snakepit in the left ring, switch to the Frostbolt swap."
       },
       {
         "caution": "Snakepit is limited to the left ring slot. If a Vaal Cultivation Orb removes the forking effect, it reverts to piercing (source FAQ). Forked projectiles exploding can look like piercing, but that is normal behavior (source FAQ).",
         "gearPriority": "Equip Snakepit in the left ring (the forking core). For the wand + focus, prioritize cold spell levels and critical strike chance (source summary).",
         "label": "Frostbolt Swap (Lv32+)",
-        "mainSkill": "Switch to Frostbolt. Snakepit turns piercing into forking, and the overlapping explosions clear the screen. Shatter Frost Wall's ice crystals with Frostbolt and fire Comets in rapid succession through Cast on Critical. Raise Comet to Lv21. Add Convalescence as a recovery tool.",
+        "mainSkill": "Switch to Frostbolt. Snakepit turns piercing into forking, and the overlapping explosions clear the screen. Shatter Frost Wall's ice crystals with Frostbolt and fire Comets in rapid succession through Cast on Critical. Raise Comet to Lv21. Add Convalescence as a recovery tool. (Note: in 1.0, Cast on Critical no longer fires Comet in rapid succession or automatically. The trigger method will be re-examined in 1.0.)",
         "nowActions": [
           "Equip the forking ring in the left ring and switch to Frostbolt",
           "Shatter Frost Wall's ice crystals with Frostbolt",
           "Add a recovery tool with Convalescence"
         ],
-        "passivePriority": "145–146 nodes with CI + Frostbolt. Scale ES in preparation for the move to Chaos Inoculation (source planner).",
+        "passivePriority": "145–old-tree 146 nodes (no longer usable in 1.0) with CI + Frostbolt. Scale ES in preparation for the move to Chaos Inoculation (source planner).",
         "replaceGear": "Replace the left ring with Snakepit (the core). Maintain a Life + ES hybrid until the CI transition (source).",
-        "supports": "Frostbolt: Projectile Acceleration III + Multishot II + Supercritical + Rapid Casting II. Cast on Critical: Comet Lv21 + Living Bomb + Efficiency II + Supercritical. Frost Wall: Spell Cascade + Fortress + Supercritical + Cooldown Recovery II. Frost Bomb: Overabundance + Spell Echo + Potent Exposure + Cooldown Recovery II. Elemental Weakness: Efficiency II + Prolonged Duration II + Heightened Curse + Cursed Ground. Convalescence: Second Wind III + Prolonged Duration II + Cooldown Recovery II. Sigil of Power: Prolonged Duration II + Cooldown Recovery II + Magnified Area II. Note: in the CI planner, Frostbolt's fifth slot is Ice Bite II.",
+        "supports": "Frostbolt: Projectile Acceleration III + Multishot II + Supercritical + Rapid Casting II. Cast on Critical: Comet Lv21 + Living Bomb + Efficiency II + Supercritical. Frost Wall: Spell Cascade + Fortress + Supercritical + Cooldown Recovery II. Frost Bomb: Overabundance + Spell Echo + Potent Exposure + Cooldown Recovery II. Elemental Weakness: Efficiency II + Prolonged Duration II + Heightened Curse + Cursed Ground. Convalescence: Second Wind III + Prolonged Duration II + Cooldown Recovery II. Sigil of Power: Prolonged Duration II + Cooldown Recovery II + Magnified Area II. Note: in the CI planner, Frostbolt's fifth slot is Ice Bite II. (Note: in 1.0, Cast on Critical no longer fires Comet in rapid succession or automatically. The trigger method will be re-examined in 1.0.)",
         "transitionCondition": "Once your ES gear is ready and you can move to Chaos Inoculation, proceed to Endgame."
       },
       {
         "caution": "The planner's \"Wildshards III\" does not exist in the game (only I and II). This draft uses Wildshards II, the highest tier (see the research report). Min-maxed gear is a long-term goal collected over most of a league (per the source guide).",
         "gearPriority": "Temporalis (chest), Kalandra's Touch (ring), Mageblood (belt), Runeseeker's Call (weapon), Nascent Hope and Rite of Passage (charms), Time-Lost Sapphire (area + critical damage) (source planner, Min Maxed).",
         "label": "Endgame (CI + high budget / min-maxed)",
-        "mainSkill": "Move to Chaos Inoculation and fight with Life 1 and ES specialization — the \"blue Life\" style. Frostbolt remains the core. Put Boundless Energy II into a second Cast on Critical to raise Comet uptime. Move with Blink, and supplement sustain with Remnants of Kalguur and Mana Remnants. The planner also has a Spark setup as a Frostbolt alternative.",
+        "mainSkill": "Move to Chaos Inoculation and fight with Life 1 and ES specialization — the \"blue Life\" style. Frostbolt remains the core. Put Boundless Energy II into a second Cast on Critical to raise Comet uptime. Move with Blink, and supplement sustain with Remnants of Kalguur and Mana Remnants. The planner also has a Spark setup as a Frostbolt alternative. (Note: in 1.0, Cast on Critical no longer fires Comet in rapid succession or automatically. The trigger method will be re-examined in 1.0.)",
         "nowActions": [
           "Move to Chaos Inoculation",
           "Add Frostbolt projectiles with Wildshards II",
           "Strengthen Blink as your movement skill"
         ],
-        "passivePriority": "159 nodes when min-maxed. Make use of Entwined Realities and many keystones, and fill in critical strike chance, critical damage and ES (source planner and summary).",
+        "passivePriority": "the 1.0 tree was fully rebuilt, so the old tree's node counts no longer apply. The new tree plan is being rebuilt. Make use of Entwined Realities and many keystones, and fill in critical strike chance, critical damage and ES (source planner and summary).",
         "replaceGear": "Move to the CI swap gear (ES specialization; chaos resistance is no longer needed). Note that the chest's \"Soul Mantle\" is the name of a rare item, not the Soul Mantle unique (source planner). Min-maxed gear is a long-term goal (source).",
-        "supports": "Frostbolt: Wildshards II + Vilenta's Propulsion + Supercritical + Rising Tempest + Efficiency II. Cast on Critical: Comet Lv21 + Efficiency II + Elemental Focus + Concentrated Area + Boundless Energy II. Second Cast on Critical: Comet + Living Bomb + Efficiency II + Concentrated Area + Elemental Focus (source high-budget version). Blink: Dialla's Desire + Cooldown Recovery II + Uhtred's Augury. Frost Wall: Spell Cascade + Fortress + Magnified Area II + Rapid Casting II + Glaciation. Frost Bomb: Spell Echo + Potent Exposure + Magnified Area II + Rapid Casting II. Sigil of Power: Magnified Area II + Prolonged Duration II + Rapid Casting II. Remnants of Kalguur: Harmonic Remnants II. Explosive Transmutation: Magnified Area II + Arbiter's Ignition + Spell Cascade + Efficiency II + Electromagnetism. Siphon Elements: Harmonic Remnants II + Remnant Potency. Mana Remnants: Harmonic Remnants II + Remnant Potency + Khatal's Rejuvenation. Spark: Pierce III + Vilenta's Propulsion + Rakiata's Flow + Efficiency II + Ice Bite II. Note: in the high-budget planner, Frostbolt is Wildshards II + Vilenta's Propulsion + Efficiency II + Ice Bite II + Rakiata's Flow.",
+        "supports": "Frostbolt: Wildshards II + Vilenta's Propulsion + Supercritical + Rising Tempest + Efficiency II. Cast on Critical: Comet Lv21 + Efficiency II + Elemental Focus + Concentrated Area + Boundless Energy II. Second Cast on Critical: Comet + Living Bomb + Efficiency II + Concentrated Area + Elemental Focus (source high-budget version). Blink: Dialla's Desire + Cooldown Recovery II + Uhtred's Augury. Frost Wall: Spell Cascade + Fortress + Magnified Area II + Rapid Casting II + Glaciation. Frost Bomb: Spell Echo + Potent Exposure + Magnified Area II + Rapid Casting II. Sigil of Power: Magnified Area II + Prolonged Duration II + Rapid Casting II. Remnants of Kalguur: Harmonic Remnants II. Explosive Transmutation: Magnified Area II + Arbiter's Ignition + Spell Cascade + Efficiency II + Electromagnetism. Siphon Elements: Harmonic Remnants II + Remnant Potency. Mana Remnants: Harmonic Remnants II + Remnant Potency + Khatal's Rejuvenation. Spark: Pierce III + Vilenta's Propulsion + Rakiata's Flow + Efficiency II + Ice Bite II. Note: in the high-budget planner, Frostbolt is Wildshards II + Vilenta's Propulsion + Efficiency II + Ice Bite II + Rakiata's Flow. (Note: in 1.0, Cast on Critical no longer fires Comet in rapid succession or automatically. The trigger method will be re-examined in 1.0.)",
         "transitionCondition": "The finished form. From here, progress by refining the Time-Lost Sapphire and max-rolling each gear piece."
       }
     ],
-    "mainSkill": "Frostbolt — Snakepit (left ring) turns its piercing into forking, and the overlapping explosions clear the screen. Shatter Frost Wall's ice crystals with Frostbolt to fire Comets in rapid succession through Cast on Critical. Before you have Snakepit, level with Ice Nova (clear) and Frost Darts (single target), and switch to Frostbolt once you can equip Snakepit at Lv32.",
+    "mainSkill": "Frostbolt — Snakepit (left ring) turns its piercing into forking, and the overlapping explosions clear the screen. Shatter Frost Wall's ice crystals with Frostbolt to fire Comets in rapid succession through Cast on Critical. Before you have Snakepit, level with Ice Nova (clear) and Frost Darts (single target), and switch to Frostbolt once you can equip Snakepit at Lv32. (Note: in 1.0, Cast on Critical no longer fires Comet in rapid succession or automatically. The trigger method will be re-examined in 1.0.)",
     "mainSkillTiming": {
       "available": "Frostbolt comes into its own once you can equip Snakepit at Lv32 (source FAQ). Until then, level with Ice Nova + Frost Darts.",
       "checkedAt": "2026-11-25",
@@ -160,7 +164,7 @@
       "boss": {
         "basis": "Strength",
         "checkedAt": "2026-11-25",
-        "note": "The introduction states \"amazing single target damage,\" and the mechanism of shattering Frost Wall's ice crystals with Frostbolt to fire Comets in rapid succession through Cast on Critical is the source of its single-target damage. At 100% critical strike chance it generates a large amount of energy.",
+        "note": "The introduction states \"amazing single target damage,\" and the mechanism of shattering Frost Wall's ice crystals with Frostbolt to fire Comets in rapid succession through Cast on Critical is the source of its single-target damage. In 1.0, Cast on Critical's hidden energy generation multiplier was removed and almost all critical strike chance nodes were removed from the tree, so this mechanism no longer works. (Note: in 1.0, Cast on Critical no longer fires Comet in rapid succession or automatically. The trigger method will be re-examined in 1.0.)",
         "quote": "High single target damage",
         "score": 5,
         "source": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-oracle",
@@ -266,7 +270,7 @@
     "status": "verified",
     "strengths": [
       "You can stop enemies almost completely with Freeze (source strength: Freezes everything). You control the screen with Frostbolt explosions and Comets.",
-      "High single-target damage (source strength: High single target damage). Shatter Frost Wall's ice crystals with Frostbolt and fire Comets in rapid succession through Cast on Critical.",
+      "High single-target damage (source strength: High single target damage). Shatter Frost Wall's ice crystals with Frostbolt and fire Comets in rapid succession through Cast on Critical. (Note: in 1.0, Cast on Critical no longer fires Comet in rapid succession or automatically. The trigger method will be re-examined in 1.0.)",
       "Easy to play once you start using Frostbolt (source strength: Easy to play once using Frostbolt).",
       "Defense can move from a Life + ES hybrid to Chaos Inoculation, making gear easy to assemble (source). It nullifies chaos damage and bleeding, and you no longer need chaos resistance."
     ],
@@ -277,7 +281,8 @@
       "Relies on Infusion Remnants during the campaign (source weakness: Relies on Infusion Remnants during the Campaign). Ice Nova and Frost Darts deal little damage without a Cold Infusion.",
       "Each Comet needs 300 energy, and a regular monster only generates 1 energy per critical strike (source FAQ). Comets will not cycle if there are too few frozen enemies.",
       "Mana is always tight in boss fights (source FAQ). You need investment in mana regeneration rate, maximum mana, flask recovery and cost reduction.",
-      "There are few defensive tools in Acts 1–3 (source FAQ). The focus is on raising Life and resistances, switching to ES gear from Act 4."
+      "There are few defensive tools in Acts 1–3 (source FAQ). The focus is on raising Life and resistances, switching to ES gear from Act 4.",
+      "Re-checking for 1.0: Cast on Critical no longer fires Comet in rapid succession (its hidden energy generation multiplier was removed, and almost all critical strike chance nodes were removed from the tree). Switching to Cast on Elemental Ailment or redesigning around direct Frostbolt hits is needed. No critical strike chance target is set. Caster weapon spell damage is now multiplicative (wand up to 52–57%, focus up to 20–21%). The Frost Wall / Ice Nova quality-effect nerfs come from the Gemling's Advanced Thaumaturgy, and whether they apply to Oracle is unconfirmed."
     ]
   },
   "related": [

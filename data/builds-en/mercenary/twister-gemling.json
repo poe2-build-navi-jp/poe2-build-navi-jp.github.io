@@ -36,7 +36,8 @@
       "Whirling Slash is recommended to be kept at Lv1 to hold down mana consumption, so you need to be careful not to level it by mistake.",
       "You need to learn the per-weapon-set skill assignments and the rotation.",
       "Whether the build works in SSF is not stated in the sources. Maxroll's guide also presents an optimization route that assumes uniques, so substitute gear may need consideration in SSF.",
-      "If it feels squishy, you need to reduce damage passives and take Evasion / Evasion-ES passives (Maxroll FAQ)."
+      "If it feels squishy, you need to reduce damage passives and take Evasion / Evasion-ES passives (Maxroll FAQ).",
+      "Re-checking for 1.0: Twister damage dropped to 65–171% (was 80–232%, about -26%) and the hit interval on the same target worsened to 1 second (was 0.66s). The Taming was rebalanced in 1.0 (each of the three ground boosts now applies at 25–50% chance, was guaranteed). The Gemling's Advanced Thaumaturgy quality effects were fully rewritten (Twister: '20% more duration'; Barrage: '10% chance to not consume a charge'). Pinpoint Critical and Rapid Attacks III cannot be obtained in 1.0."
     ],
     "levelingStages": [
       {
@@ -117,7 +118,7 @@
       {
         "label": "Early Maps",
         "mainSkill": "The listed Early Atlas setup uses a Lv1 Whirling Slash gem on Weapon Set 1 and a Lv16 Twister gem on Set 2. Barrage, Ice-Tipped Arrows, Sniper's Mark, Combat Frenzy, Charge Regulation, Wind Dancer, Ghost Dance and Parry are also listed.",
-        "supports": "Whirling Slash: Rage III, Rapid Attacks III, Knockback, Blazing Critical. Twister: Prolonged Duration II, Projectile Acceleration III, Salvo, Pinpoint Critical. This is the source's listed setup and does not guarantee availability at map start. Adopt it after meeting slots, owned gems and attribute requirements.",
+        "supports": "Whirling Slash: Rage III, Knockback, Blazing Critical. Twister: Prolonged Duration II, Projectile Acceleration III, Salvo. This is the source's listed setup and does not guarantee availability at map start. Adopt it after meeting slots, owned gems and attribute requirements.",
         "passivePriority": "Move to the Early Atlas per-stage tree. Do not bulk-change the campaign tree by guessing.",
         "gearPriority": "Compare Life and resistances on armour pieces, boot movement speed, and added damage on the attack spear. Keep the speed / attack weapon sets separate and check where movement and attacks fall short.",
         "replaceGear": "If you get killed in maps, update slots with missing resistances or Life before damage gear.",
@@ -270,6 +271,10 @@
       {
         "date": "2026-11-23",
         "summary": "Re-checked the publication status, supported patch, update date, main skill and ascendancy of 2 of the 3 sources and updated the check dates. The 1 Mobalytics source cannot be fetched automatically, so it remains unchecked (check date left unchanged). Maxroll's guide for the same setup was updated on November 4, 2026, adding an alternative candidate for players Salvo does not suit, and a defense-leaning body armour option. There is no change to the main skill or ascendancy."
+      },
+      {
+        "date": "2026-12-12",
+        "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
       }
     ]
   },

@@ -10,7 +10,7 @@
     "ascendancy": "Disciple of Varashta",
     "version": "0.5.5",
     "updatedAt": "2026-09-07",
-    "mainSkill": "Kelari's Deception / Ruzhan's Trap",
+    "mainSkill": "Kelari's Deception / Ruzhan's Gambit",
     "beginnerRating": 3,
     "damageRating": 5,
     "defenseRating": 5,
@@ -23,7 +23,7 @@
     "strengths": [
       "Stage-by-stage guides from Lv1 through the campaign to Endgame are published.",
       "After taking the first ascendancy, you can move to Kelari's command skills (PoE Vault recommends taking it at Lv21–22).",
-      "Maxroll (0.5.5) lists \"very tanky\" and \"very high damage\" as strengths.",
+      "Maxroll (0.5.5 source; re-check needed for 1.0) lists \"very tanky\" and \"very high damage\" as strengths.",
       "Djinn are not killed, so you do not need to invest in minion survivability. The command skills' mana costs are also very low (PoE Vault).",
       "The passive Archon of Undeath can greatly shorten the command skills' cooldowns, making bosses easy to beat by spamming (Gamerch)."
     ],
@@ -31,7 +31,8 @@
       "Until you take the first ascendancy, the build is not in its intended form.",
       "You must manage command skill cooldowns and multiple actions. PoE Vault calls it \"high APM (actions per minute), with a feel unlike a typical summoning build,\" and Maxroll also says it \"can be button intensive.\"",
       "Djinn attacks do not have a wide area, so scattered enemies take effort to handle (PoE Vault).",
-      "Maxroll lists minion-related issues and visual clarity as weaknesses."
+      "Maxroll lists minion-related issues and visual clarity as weaknesses.",
+      "Re-checking for 1.0: Ruzhan's Trap was renamed to 'Ruzhan's Gambit'. Effect changes are unconfirmed. Kelari's Malediction changed so beetle spawn frequency no longer slows with increased skill duration and instead scales with cooldown recovery speed. Leveling with Essence Drain + Contagion is affected by Contagion's spread change (one enemy at a time, area 20% more, was 50%) and the new Decay application. Mapping Spectres take about -55% spell damage at gem Lv20, so adoption needs re-checking in 1.0. Exposure is now -30% (was -20%)."
     ],
     "levelingStages": [
       {
@@ -81,13 +82,13 @@
       },
       {
         "label": "Lv31–40",
-        "mainSkill": "Kelari's Deception + Kelari's Brutality. From Lv40, add Ruzhan's Trap.",
+        "mainSkill": "Kelari's Deception + Kelari's Brutality. From Lv40, add Ruzhan's Gambit.",
         "supports": "At Lv36, Muster is an addition candidate. Check Ruzhan's supports in the source at switch time.",
         "passivePriority": "Continue the source's Act 3 to Act 4 stage-by-stage tree.",
         "gearPriority": "Armour, Life, resistances, required attributes.",
         "replaceGear": "Update pieces that do not meet the conditions needed to add Ruzhan.",
-        "caution": "Ruzhan's Trap comes at Lv40 onward. Do not remove your existing clear tools first.",
-        "transitionCondition": "Reach Lv40. Ruzhan's Trap can be used at the start of combat.",
+        "caution": "Ruzhan's Gambit comes at Lv40 onward. Do not remove your existing clear tools first.",
+        "transitionCondition": "Reach Lv40. Ruzhan's Gambit can be used at the start of combat.",
         "nowActions": [
           "Check Muster at Lv36",
           "Prepare Ruzhan for Lv40",
@@ -96,22 +97,22 @@
       },
       {
         "label": "Lv41–Campaign End",
-        "mainSkill": "Place Ruzhan's Trap at the start, and give Kelari's Deception and Brutality commands in between.",
-        "supports": "Move Ruzhan's Trap to the source's Act 4+ setup. Check the Kelari supports at the same stage.",
+        "mainSkill": "Place Ruzhan's Gambit at the start, and give Kelari's Deception and Brutality commands in between.",
+        "supports": "Move Ruzhan's Gambit to the source's Act 4+ setup. Check the Kelari supports at the same stage.",
         "passivePriority": "Use the Act 4+ minion stage-by-stage tree and connect to the post-campaign defensive version.",
         "gearPriority": "Armour, Life, elemental resistances, effective minion attributes.",
         "replaceGear": "Prioritize armor pieces with insufficient defense, and update minion gear after confirming its actual effect.",
         "caution": "The command order differs between regular enemies and bosses. Against regular enemies, prioritize the trap; against strong enemies, layer Deception over Brutality.",
         "transitionCondition": "Campaign complete. Ruzhan's and Kelari's commands can be used on every cooldown.",
         "nowActions": [
-          "Use Ruzhan's Trap at the start of combat",
+          "Use Ruzhan's Gambit at the start of combat",
           "Insert Kelari's commands in between",
           "Sort out resistances before the campaign ends"
         ]
       },
       {
         "label": "Early Maps",
-        "mainSkill": "Ruzhan's Trap + Kelari's commands. Add a mapping Spectre only if the conditions are met.",
+        "mainSkill": "Ruzhan's Gambit + Kelari's commands. Add a mapping Spectre only if the conditions are met.",
         "supports": "Kelari: built around Bidding II, Muster and Hulking Minions, with the rest checked against the source's current setup. Move Ruzhan to the source's Mapping setup as well.",
         "passivePriority": "Move to the minion and defense tree for the start of mapping. Do not change everything to the finished form before your gear is ready.",
         "gearPriority": "First resistances and defense. Next, minion gem levels, damage and attack speed.",
@@ -126,7 +127,7 @@
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "Center on Ruzhan's Trap, layer Kelari's commands, and run Bind Spectre as a farming support.",
+        "mainSkill": "Center on Ruzhan's Gambit, layer Kelari's commands, and run Bind Spectre as a farming support.",
         "supports": "Kelari takes Bidding II, Muster and Hulking Minions, among others; Ruzhan's source candidates are Bidding III, Muster, Long Fuse II, Hulking Minions and Magnified Area II.",
         "passivePriority": "Advance to the Endgame minion and ES stages. Make the defense switch only after your gear is ready.",
         "gearPriority": "Maximum ES, ES from the focus, minion critical strikes and damage, recharge, resistances.",
@@ -141,7 +142,7 @@
       },
       {
         "label": "Endgame (finished form)",
-        "mainSkill": "Center on Ruzhan's Trap and Kelari's commands, combined with Spectres whose purpose you have confirmed.",
+        "mainSkill": "Center on Ruzhan's Gambit and Kelari's commands, combined with Spectres whose purpose you have confirmed.",
         "supports": "Align Kelari's and Ruzhan's finished candidates with the source, adjusted to your gear and Spirit allocation.",
         "passivePriority": "Base it on the current Endgame stage-by-stage tree, adjusted to ES, minion and resistance shortfalls.",
         "gearPriority": "Minion gem levels, maximum ES, ES from the focus, minion damage, recharge, resistances.",
@@ -232,6 +233,10 @@
       {
         "date": "2026-11-23",
         "summary": "Re-checked the publication status, supported patch, update date, main skill and ascendancy of 5 of the 8 sources and updated the checked dates. The 3 Mobalytics entries could not be fetched automatically, so they remain unchecked (checked dates left as they were). The Maxroll minion guide had been updated on November 8, 2026, but since there was no description of the changes, this page's setup was not changed. The main skills (Kelari's Deception, Ruzhan's Trap) and the ascendancy were the same."
+      },
+      {
+        "date": "2026-12-12",
+        "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
       }
     ],
     "ratingEvidence": {
@@ -247,7 +252,7 @@
         "score": 3,
         "verifiedChecks": {
           "earlyMainSkill": {
-            "basis": "PhazePlays' leveling guide (updated September 1, 2026, 0.5.5 FR tag / text 0.5) explains that you move to Kelari and Kelari's Deception at the first ascendancy from Lv22 onward. Ruzhan and Ruzhan's Trap are at Lv40 onward, the second ascendancy stage, and it does not mean both are usable from the start.",
+            "basis": "PhazePlays' leveling guide (updated September 1, 2026, 0.5.5 FR tag / text 0.5) explains that you move to Kelari and Kelari's Deception at the first ascendancy from Lv22 onward. Ruzhan and Ruzhan's Gambit are at Lv40 onward, the second ascendancy stage, and it does not mean both are usable from the start.",
             "source": "https://mobalytics.gg/poe-2/profile/phazeplays/builds/0-4-phazeplays-sandscorcher-campaign-guide"
           },
           "ssfConfirmed": {

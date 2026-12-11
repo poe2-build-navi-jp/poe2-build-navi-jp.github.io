@@ -9,6 +9,10 @@
       {
         "date": "2026-11-25",
         "summary": "Created a new draft (unpublished). Checked Helm Breaker's Maxroll guide text and embedded planner directly and cross-checked names and mechanics against the Japanese poe2db. No mirror or summary sites were used. The planner's old support gem names were replaced with the current names from GGG's official 0.3.0 rename list (e.g. Scattershot → Multishot, Primal Armament → Elemental Armament, Figurehead → Selfless Remnants). leagueStarter is true based on the A Tier placement in the Maxroll League Starter Tier List (the site's Tier list was checked on 2026-11-24). The requested name \"Minion Disciple of Chayula\" was corrected to the guide's actual name, \"Minion Army Acolyte of Chayula\"."
+      },
+      {
+        "date": "2026-12-12",
+        "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
       }
     ],
     "className": "Monk",
@@ -70,7 +74,7 @@
         "passivePriority": "Take Right Hand of Darkness, because Withered scales greatly with Waking Dream and Choice of Power. Raise minion survivability with Necrotised Flesh, Crystalline Flesh and Vile Mending. Widen Spirit and Presence area with Profane Commander.",
         "replaceGear": "At Lv36, Soul Mantle becomes a defensive option. If you have Enfolding Dawn, runeforging it is best (source).",
         "supports": "Skeletal Reaver: Muster + Feeding Frenzy II + Last Gasp + Rage III. Raging Spirits: Muster + Minion Splash II + Feeding Frenzy II + Last Gasp. Pain Offering: Meat Shield II + Danse Macabre + Elemental Army. Refutation: Prolonged Duration II + Cooldown Recovery II.",
-        "transitionCondition": "Finish the Interludes and enter maps. The Skeletal Reaver setup is in place and you can use Refutation."
+        "transitionCondition": "Finish Acts 5–6 and enter maps (the Interludes were removed in 1.0). The Skeletal Reaver setup is in place and you can use Refutation."
       },
       {
         "caution": "First cap your resistances and meet attribute requirements. Until elemental resistances are capped, adjust with Flux runes. Without about 100 Ward you cannot maintain Wardbound Minions, so transition to the Mid setup only after securing Ward.",
@@ -261,7 +265,8 @@
       "Can be squishy until the Mid setup (source weakness: Can be squishy until Mid setup).",
       "Vaal Guard Spectres can cause performance problems (source note). If your PC cannot handle it or you find it unpleasant, you can substitute a Skeletal Reaver.",
       "The Remnant snapshot (optional) requires weapon set management, and if you take it but do not execute it, damage drops by about 50% (source). You can also ignore it and proceed on the base tree.",
-      "Whether the build works in SSF is not stated in the source."
+      "Whether the build works in SSF is not stated in the source.",
+      "Re-checking for 1.0: Spectre spell damage is about -55% at gem Lv20 (-25% at Lv10, -70% at Lv30). Whether the Plague Harvester is spell- or attack-based changes the 1.0 impact greatly, so the switch recommendation is on hold until confirmed. Acolyte of Chayula changed substantially (Order of the Keepers and Herald of the Dreamer added; The Unravelling became a 4-way multi-choice; Chayula's Gift adds taking 20% of physical damage as chaos; Inner Turmoil removed). Alpha's Howl was reworked in 1.0 (+60 Spirit, was +100; grants Werewolf Pack)."
     ]
   },
   "related": [
