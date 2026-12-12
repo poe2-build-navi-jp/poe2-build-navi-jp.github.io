@@ -219,7 +219,7 @@
    "The early Glacial Cascade route is described as having low durability, so keeping gear updated and dodging matter.",
    "In Endgame you need to generate the first Power Charge and keep Charged Staff up, so it is not a complete one-button setup.",
    "The main skill, Whirling Assault, is a Tier 11 gem usable only from Lv41 (poe2db). Until then you progress with other skills.",
-   "Re-checking for 1.0: no 1.0 change to Whirling Assault itself was found in the patch notes checked (not treated as unchanged; to re-check in 1.0). Almost all critical strike chance nodes were removed from the tree, so 'critical' in the gear list now means equipment-sourced only. The 1.0 tree JSON confirms Hollow Palm Technique grants '+0.1% critical strike chance for unarmed attacks per 10 ES'. How critical chance works with Hollow Palm will be re-checked in 1.0. No 1.0 change to Glacial Cascade / Storm Wave was found apart from Gemling quality effects (to re-check in 1.0)."
+   "Re-checking for 1.0: Whirling Assault changed in 1.0. Its attack time grew from 1 second to 1.5 seconds, its quality effect changed from increased attack speed to Stun Buildup (30% more Stun Buildup), and the per-level area increase was removed (official patch notes). How the attack tempo and area feel will be re-checked in 1.0. Almost all critical strike chance nodes were removed from the tree, so 'critical' in the gear list now means equipment-sourced only. The 1.0 tree JSON confirms Hollow Palm Technique grants '+0.1% critical strike chance for unarmed attacks per 10 ES'. How critical chance works with Hollow Palm will be re-checked in 1.0. Glacial Cascade and Storm Wave had their area buffed by 20% more in 1.0 (Glacial Cascade was 20% more attack speed, Storm Wave was +4m radius). Glacial Cascade's final explosion now deals 250% at Lv1 and 345% at Lv20 when consuming Freeze (was 250% against non-unique / 425% against unique) (official patch notes). Tempest Bell's hits before destruction dropped to +5 (was +10). The impact on the boss rotation will be re-checked in 1.0."
   ]
  },
  "monk-falling-thunder": {
@@ -290,7 +290,7 @@
    {
     "caution": "If you leave Hollow Palm's falloff unaddressed, you may stall in Acts 5–6. Once you hit Lv54, return to a weapon promptly (the Interludes were removed in 1.0).",
     "gearPriority": "Crafting a Waxing Quarterstaff with your saved currency is the top priority.",
-    "label": "Interludes (Lv54, return to Quarterstaff)",
+    "label": "Acts 5–6 (Lv54, return to Quarterstaff)",
     "mainSkill": "Waxing Quarterstaff + Falling Thunder",
     "nowActions": [
      "Craft a Waxing Quarterstaff at Lv54",
@@ -412,7 +412,7 @@
    "There are two respecs during the campaign, at Lv10 and Lv16, and the Lv16 one transitions you to Hollow Palm Technique.",
    "The finished form requires Ailith's Chimes; without it, the charge engine does not turn.",
    "If the big hit does not crit, you have to rebuild your Power Charges from scratch (source gear explanation).",
-   "Re-checking for 1.0: this setup assumed near-100% critical strike chance, so the 'near-100% critical chance design' strength was removed and the critical chance target will be re-set in 1.0. The single-target routine, including rebuilding charges after a non-critical hit, will be redesigned in 1.0. Fists of Stone conversion was nerfed. Tempest Bell's hits before destruction dropped to +5 (was +10). The Interludes were removed in 1.0; the game proceeds to Acts 5–6. No 1.0 change to Ailith's Chimes itself was found in the patch notes checked (the 'mandatory' note stays, to re-check in 1.0)."
+   "Re-checking for 1.0: this setup assumed near-100% critical strike chance, so the 'near-100% critical chance design' strength was removed and no critical chance target is set. The single-target routine, including rebuilding charges after a non-critical hit, will be redesigned in 1.0. Fists of Stone conversion was nerfed. Tempest Bell's hits before destruction dropped to +5 (was +10). The Interludes were removed in 1.0; the game proceeds to Acts 5–6. No 1.0 change to Ailith's Chimes itself was found in the patch notes checked (the 'mandatory' note stays, to re-check in 1.0)."
   ]
  },
  "monk-hollow-focus-storm-wave": {
@@ -626,7 +626,7 @@
      "Tame a Diretusk Boar (all damage can Shock)",
      "Respec your passives for about 40,000 gold"
     ],
-    "passivePriority": "The respec costs about 40,000 gold. Vile Mending, Living Death, minion fire resistance and Unspoken Bond are required nodes so your companions do not kill themselves with Infernal Legion (source). Long Distance Relationship and Bond of the Ape extend the companion's area of effect. The ascendancy order is Waking Dream → Choice of Power → Chayula's Gift (source).",
+    "passivePriority": "The respec costs about 40,000 gold. Vile Mending, Living Death, minion fire resistance and Unspoken Bond are required nodes so your companions do not kill themselves with Infernal Legion (source). Long Distance Relationship and Bond of the Ape extend the companion's area of effect. The ascendancy order is Waking Dream → Chayula's Gift (source). (Choice of Power was removed in 1.0. The ascendancy order in 1.0 will be rebuilt from the tree JSON.)",
     "replaceGear": "Prepare Saitha's Spear in Weapon Set II (to Aggravate boss Ignites). Set both companions to Weapon Set I only, so a weapon swap can instantly heal and recall them (source).",
     "supports": "Cut Infernal Legion II with a Lv5 Uncut Support Gem. Do not use Infernal Legion I — its fire resistance and area are insufficient (stated in the source). Put Selfless Remnants on Into the Breach to transfer the purple flame's effect to allies in your Presence. After taking Gigantic Following, replace Hulking Minions with Searing Flame II (source).",
     "transitionCondition": "Both companions are tamed, the respec is done, and you can enter maps with Infernal Legion II."
@@ -903,7 +903,7 @@
    "Scaling in the very endgame is modest (source weakness: Lower scaling in the very endgame).",
    "Single-target damage tends to fall short as-is, and for bosses you need to swap the lineage supports to Concentrated Area + Close Combat II (source FAQ).",
    "The main skill, Shield Wall, cannot be used until Lv22, so you level with a two-handed mace early on.",
-   "Re-checking for 1.0: the attack speed penalty on all maces was removed (e.g. Sunder at 100% attack speed, was 40%). Warbringer was buffed (Turtle Charm: 15% of damage from blocked hits, was 20%; Wooden Wall: 30% of hit damage, was 20%, taken from the nearest totem's life; block small nodes buffed to 8%, was 6%; the ancestral Turtle spirit grants an Endurance Charge every 6 seconds while in its aura). Shockwave Totem's mana cost dropped by 70%, but totem skill costs are now paid by the player each time, so the mana burden needs re-checking in 1.0. No 1.0 change to Shield Wall itself was found in the patch notes checked (to re-check in 1.0)."
+   "Re-checking for 1.0: the attack speed penalty on all maces was removed (e.g. Sunder at 100% attack speed, was 40%). Warbringer was buffed (Turtle Charm: 15% of damage from blocked hits, was 20%; Wooden Wall: 30% of hit damage, was 20%, taken from the nearest totem's life; block small nodes buffed to 8%, was 6%; the ancestral Turtle spirit grants an Endurance Charge every 6 seconds while in its aura). Shockwave Totem's mana cost dropped by 70%, but totem skill costs are now paid by the player each time, so the mana burden needs re-checking in 1.0. Shield Wall's base attack time was shortened from 1.25 seconds to 1 second in 1.0 (official patch notes). A change in the direction of faster placement and detonation tempo."
   ]
  },
  "mercenary-supporting-fire-tactician": {
@@ -1271,7 +1271,7 @@
    "Deep Endgame needs gear (source weakness: Needs Some Gear for Deep Endgame). The Idol of Eramir and Thaumaturgic Generator instillations tend to be expensive.",
    "The signature Glacial Lance is a Tier 7 gem, from Lv22. You level with Twister until the first trial in Act 2.",
    "Running Barrage with Olroth's Conviction requires Ward on gear, and it stalls if you do not meet the guideline of 1.5–2× the cost (source FAQ).",
-   "Re-checking for 1.0: Rakiata's Flow now only supports empowered spells or attacks, and whether Glacial Lance qualifies is unconfirmed. Headhunter was rebalanced in 1.0 (+10–20 Strength/Dexterity, was +20–40). The movement speed penalty while using spear skills eased to 50% (was 70%). Mirage Archer may have been renamed to Projected Mirage in 1.0 (needs confirmation against the official text). Almost all critical strike chance nodes were removed from the tree, so the 'take all the critical nodes' instruction was removed. Twister leveling is about -26% weaker."
+   "Re-checking for 1.0: Rakiata's Flow now only supports empowered spells or attacks, and whether Glacial Lance qualifies is unconfirmed. Headhunter was rebalanced in 1.0 (+10–20 Strength/Dexterity, was +20–40). The movement speed penalty while using spear skills eased to 50% (was 70%). Mirage Archer was renamed to Projected Mirage in 1.0. Reservation Efficiency dropped from 40% to 20%. Almost all critical strike chance nodes were removed from the tree, so the 'take all the critical nodes' instruction was removed. Twister leveling is about -26% weaker."
   ]
  },
  "monk-lightning-minion-chayula": {
@@ -1314,7 +1314,7 @@
    },
    {
     "caution": "There are three different variants of Vaal Guard under the same name (melee type = 50 Spirit, ranged type = 60 Spirit, bomb type = 50 Spirit). Bind the type that throws bombs. The source also warns this Spectre can cause performance problems. Right after the respec there is a stretch where damage is lower than grenade leveling (source).",
-    "gearPriority": "+levels to all minion skills is the top priority (sceptre, helmet, amulet). The sceptre mod \"allies in your Presence gain added damage to attacks\" scales multiplicatively with Choice of Power and Waking Dream, so its growth is large. Increase summon counts with additional Spirit on the chest and amulet (source).",
+    "gearPriority": "+levels to all minion skills is the top priority (sceptre, helmet, amulet). The sceptre mod \"allies in your Presence gain added damage to attacks\" scales multiplicatively with Waking Dream, so its growth is large. (Choice of Power was removed in 1.0. How the added chaos damage scales will be checked in 1.0.) Increase summon counts with additional Spirit on the chest and amulet (source).",
     "label": "Around Lv41–43, Late Act 3–Campaign End (minion transition)",
     "mainSkill": "Bind the bomb-type Vaal Guard with Bind Spectre and transition to the minion setup. Spam Flame Wall to bring out Raging Spirits, and protect them with Wolf Pack and Loyalty. Spend leftover Spirit on a Skeletal Storm Mage or Skeletal Sniper to supplement the Muster effect and Shock application (source)",
     "nowActions": [
@@ -1322,7 +1322,7 @@
      "Respec your passives for about 35,000 gold",
      "Maintain Raging Spirits with Flame Wall"
     ],
-    "passivePriority": "Respec into minion specialization for about 35,000 gold. The core is Relentless Fallen, Lord of Horrors, Remnant Attraction and Empowering Remnants, Right Hand of Darkness, Necrotised Flesh and Crystalline Flesh, Vile Mending, and Profane Commander. The ascendancy order is Waking Dream → Choice of Power (source).",
+    "passivePriority": "Respec into minion specialization for about 35,000 gold. The core is Relentless Fallen, Lord of Horrors, Remnant Attraction and Empowering Remnants, Right Hand of Darkness, Necrotised Flesh and Crystalline Flesh, Vile Mending, and Profane Commander. Take the ascendancy from Waking Dream (source). (Choice of Power was removed in 1.0. How the added chaos damage scales will be checked in 1.0.)",
     "replaceGear": "If you obtain Enfolding Dawn and Bones of Ullr, use them. The Lv36 Soul Mantle is also a defensive option, but runeforging Enfolding Dawn is considered best. A Trenchtimbre with +2 minion skills is also a candidate as hand-me-down leveling gear (source).",
     "supports": "Cut Loyalty, Minion Splash I, Last Gasp, Arcane Surge and Selfless Remnants with leftover Uncut Support Gems. Use Flame Wall at a low level (Lv5) to keep its Mana cost down. If you obtain a Greater Jeweller's Orb, there is also the option of replacing the Vaal Guard with a Skeletal Reaver (source).",
     "transitionCondition": "Finish the campaign, enter mapping, and become able to switch to Powered Zealot / Chaos Zealot Spectres."
@@ -1414,7 +1414,7 @@
    },
    "damage": {
     "basis": "Strength (emphasized)",
-    "note": "The first of the source's strengths. On top of the Spark-firing Spectre army, the added chaos damage from Waking Dream and Choice of Power rides along and is transferred to the minions with Selfless Remnants.",
+    "note": "The first of the source's strengths. On top of the Spark-firing Spectre army, the added chaos damage from Waking Dream rides along and is transferred to the minions with Selfless Remnants. (Choice of Power was removed in 1.0. How the added chaos damage scales will be checked in 1.0.)",
     "sourceName": "Maxroll: Lightning Minion Acolyte of Chayula Build Guide (Helm Breaker)"
    },
    "defense": {
@@ -1459,7 +1459,7 @@
    }
   ],
   "strengths": [
-   "Very high damage (source strength: Very high damage). On top of the Spark-firing Spectre army, the added chaos damage from Waking Dream and Choice of Power rides along.",
+   "Very high damage (source strength: Very high damage). On top of the Spark-firing Spectre army, the added chaos damage from Waking Dream rides along. (Choice of Power was removed in 1.0. How the added chaos damage scales will be checked in 1.0.)",
    "Tanky from the Mid setup onward (source strength: Tanky (In the Mid setup)). Stacking ES and Evasion, plus damage reduction from Loyalty and Wolf Pack and Refutation's block.",
    "Few buttons from the Mid setup onward (source strength: Few buttons in the Mid setup). The minions do the processing, and you mainly maintain Pain Offering and Despair.",
    "No unique is mandatory for the campaign to function (source). It grows with common uniques such as Enfolding Dawn and Bones of Ullr."
@@ -1667,7 +1667,7 @@
    "Weapon set usage is extremely important, and the build does not function if the assignments are wrong (per the source's gear explanation).",
    "Leveling with Twister from Lv1 in a fresh league requires the preparation of creating a Huntress mule character first (per the source's skill priority).",
    "WASD movement is recommended, and with mouse movement Whirling Slash is hard to operate (source FAQ).",
-   "Re-checking for 1.0: Twister damage at Lv1–20 dropped to 65–171% (was 80–232%, about -26%) and the hit interval on the same target worsened to 1 second (was 0.66s). Keystone 'Dance with Death' was removed in 1.0. Rakiata's Flow now only supports empowered spells or attacks, and whether Twister qualifies is unconfirmed. Garukhan's Resolve became a finisher that needs 12 combo. The Taming and Headhunter were rebalanced in 1.0. Sniper's Mark was buffed to grant Frenzy Charges when the mark is consumed."
+   "Re-checking for 1.0: Twister damage at Lv1–20 dropped to 65–171% (was 80–232%, about -26%) and the hit interval on the same target worsened to 1 second (was 0.66s). Keystone 'Dance with Death' was removed in 1.0. Rakiata's Flow now only supports empowered spells or attacks, and whether Twister qualifies is unconfirmed. Garukhan's Resolve became a finisher that needs 12 combo. The Taming and Headhunter were rebalanced in 1.0. Sniper's Mark was buffed to grant Frenzy Charges when the mark is consumed. Instead, duration changed to 20% more (was 20% more projectile speed), and the movement speed penalty while using spear skills eased to 50% (was 70%)."
   ]
  },
  "monk-minion-chayula": {
@@ -1687,7 +1687,7 @@
   "gearPriorities": [
    "+levels to all minion skills: secure it on the sceptre, helmet and amulet. The top-priority stat, growing both minion damage and durability (source).",
    "Spirit: increase the number of minions you can summon with additional Spirit from gear. Alpha's Howl is the top priority for its large Spirit increase + doubled Presence radius. A Prism Guardian is also used to add Spirit (source).",
-   "Added damage to allies in your Presence: a high roll of this sceptre mod grows damage greatly, because Choice of Power and Waking Dream multiply it (source).",
+   "Added damage to allies in your Presence: a high roll of this sceptre mod grows damage greatly, because Choice of Power and Waking Dream multiply it (source). (Choice of Power does not exist in the 1.0 tree, so this step will be re-checked in 1.0. Until the check is done, operating with Waking Dream only is the default.)",
    "A melee splash belt: a requirement for the Mid setup. A rare belt with \"minion attacks have melee splash\" frees one support slot on the Spectre (source).",
    "Defense: stack ES and Evasion, and reduce damage taken with Loyalty and Wolf Pack. In the Mid setup, ES + Evasion + about 100 Ward is the foundation (source).",
    "Jewels: on Sapphire jewels, prioritize maximum ES, minions' all elemental resistances, minion attack / cast speed, and minion damage. From Mid onward, faster ES recharge start; in Min-Max, minion critical as well (source)."
@@ -1703,14 +1703,14 @@
      "Proceed with Explosive Grenade and Flash Grenade",
      "Prioritize maximum Life and resistances on gear"
     ],
-    "passivePriority": "Raise grenade damage with Concussive Attack, Dizzying Sweep, Killer Instinct, Blinding Strike and Kite Runner. The first ascendancy order is Waking Dream → Choice of Power (source).",
+    "passivePriority": "Raise grenade damage with Concussive Attack, Dizzying Sweep, Killer Instinct, Blinding Strike and Kite Runner. The first ascendancy order is Waking Dream → Choice of Power (source). (Choice of Power does not exist in the 1.0 tree, so this step will be re-checked in 1.0. Until the check is done, operating with Waking Dream only is the default.)",
     "replaceGear": "Update flasks to the newest ones every 10–15 levels (source).",
     "supports": "Explosive Grenade: Multishot II and Elemental Armament I. Flash Grenade: Multishot II and Lightning Attunement. Frost Bomb: Rapid Casting I. Into the Breach unlocks after taking the first ascendancy (Remnant Potency II + Harmonic Remnants II).",
     "transitionCondition": "Reach Utzaal late in Act 3 and become able to bind a Vaal Guard Spectre (around Lv38)."
    },
    {
     "caution": "There are three monsters named Vaal Guard (melee / 50 Spirit, ranged / 60 Spirit, bomb type / 50 Spirit). Bind the type that throws bombs. Bomb-type Spectres can cause performance problems (source note). If your PC cannot handle it or you find it unpleasant, you can substitute a Skeletal Reaver. Right after the switch, damage is lower than grenade leveling (stated in the source).",
-    "gearPriority": "A sceptre, helmet and amulet with +levels to all minion skills. A Rattling Sceptre is the best base, but mod content matters more than the base (source). A high roll of added damage to allies in your Presence (fire / cold / lightning / physical) grows damage greatly, because Choice of Power and Waking Dream multiply it.",
+    "gearPriority": "A sceptre, helmet and amulet with +levels to all minion skills. A Rattling Sceptre is the best base, but mod content matters more than the base (source). A high roll of added damage to allies in your Presence (fire / cold / lightning / physical) grows damage greatly, because Choice of Power and Waking Dream multiply it. (Choice of Power does not exist in the 1.0 tree, so this step will be re-checked in 1.0. Until the check is done, operating with Waking Dream only is the default.)",
     "label": "Lv38–41 (switch to minions: Vaal Guard Spectre)",
     "mainSkill": "Bind a bomb-throwing Vaal Guard with Bind Spectre, and bring out Raging Spirits with Flame Wall. Strengthen the minions with Wolf Pack + Pain Offering + Despair",
     "nowActions": [
@@ -1718,7 +1718,7 @@
      "Bring out Raging Spirits with Flame Wall",
      "Respec your passives for about 35,000 gold"
     ],
-    "passivePriority": "Respec for about 35,000 gold around Lv41–43. Relentless Fallen for minion mobility and damage; Lord of Horrors and The Soul Meridian to reduce Spirit reservation; Remnant Attraction and Empowering Remnants to strengthen Waking Dream and Choice of Power.",
+    "passivePriority": "Respec for about 35,000 gold around Lv41–43. Relentless Fallen for minion mobility and damage; Lord of Horrors and The Soul Meridian to reduce Spirit reservation; Remnant Attraction and Empowering Remnants to strengthen Waking Dream and Choice of Power. (Choice of Power does not exist in the 1.0 tree, so this step will be re-checked in 1.0. Until the check is done, operating with Waking Dream only is the default.)",
     "replaceGear": "Replace helmet, amulet and sceptre with +1–2 minion skill versions. If you have leftover Spirit, add one Skeletal Storm Mage.",
     "supports": "Vaal Guard Spectre: Multishot II + Feeding Frenzy I + Muster. Raging Spirits: Last Gasp + Minion Splash I + Feeding Frenzy. Pain Offering: Meat Shield II + Danse Macabre. Into the Breach: Remnant Potency II + Harmonic Remnants II + Selfless Remnants.",
     "transitionCondition": "The Vaal Guard Spectre is bound, the passive respec (about 35,000 gold) is done, and you can enter Act 4 on the minion setup."
@@ -1726,14 +1726,14 @@
    {
     "caution": "Refutation and Wardbound Minions are skill gems from Expedition encounters. If you find them, keep them. Wardbound Minions is not used until the Mid setup.",
     "gearPriority": "Maintain +levels to all minion skills on the sceptre, helmet and amulet. With a Shrine Sceptre, you can use Spirit-reservation supports such as Upwelling II effectively for free (source). Prioritize boots with movement speed, Life and resistances.",
-    "label": "Lv42–59 (Skeletal Reaver: Act 4–Interludes)",
+    "label": "Lv42–59 (Skeletal Reaver: Act 4–Acts 5–6)",
     "mainSkill": "Use the first Greater Jeweller's Orb on a Skeletal Reaver and replace the Vaal Guard. Apply Shock with a Skeletal Storm Mage and heal with a Skeletal Cleric. Put Onslaught on minions with Refutation, and block with it in dangerous moments",
     "nowActions": [
      "Use the Greater Jeweller's Orb on a Skeletal Reaver",
      "Use the defensive skills found in Expedition",
      "Supplement healing with a Skeletal Cleric"
     ],
-    "passivePriority": "Take Right Hand of Darkness, because Withered scales greatly with Waking Dream and Choice of Power. Raise minion survivability with Necrotised Flesh, Crystalline Flesh and Vile Mending. Widen Spirit and Presence area with Profane Commander.",
+    "passivePriority": "Take Right Hand of Darkness, because Withered scales greatly with Waking Dream and Choice of Power. (Choice of Power does not exist in the 1.0 tree, so this step will be re-checked in 1.0. Until the check is done, operating with Waking Dream only is the default.) (In 1.0, Withered was reworked: it increases damage taken from damage over time by 5% per stack, up to 10 stacks. The keystone Withering Disintegration makes Withered also increase damage taken from chaos hits, but you cannot deal damage over time.) Raise minion survivability with Necrotised Flesh, Crystalline Flesh and Vile Mending. Widen Spirit and Presence area with Profane Commander.",
     "replaceGear": "At Lv36, Soul Mantle becomes a defensive option. If you have Enfolding Dawn, runeforging it is best (source).",
     "supports": "Skeletal Reaver: Muster + Feeding Frenzy II + Last Gasp + Rage III. Raging Spirits: Muster + Minion Splash II + Feeding Frenzy II + Last Gasp. Pain Offering: Meat Shield II + Danse Macabre + Elemental Army. Refutation: Prolonged Duration II + Cooldown Recovery II.",
     "transitionCondition": "Finish Acts 5–6 and enter maps (the Interludes were removed in 1.0). The Skeletal Reaver setup is in place and you can use Refutation."
@@ -1784,7 +1784,7 @@
     "transitionCondition": "After finishing, progress by rerolling the Spectre and updating jewels. For pinnacle bosses, removing Blasphemy and self-casting Despair raises damage (source FAQ)."
    }
   ],
-  "mainSkill": "A minion army centered on the Vaal Guards, Skeletal Reavers and Plague Harvesters bound with Bind Spectre. Into the Breach's Remnants are narrowed to added chaos damage by Choice of Power and transferred to the minions with Selfless Remnants to grow damage. Early on you level with a crossbow + Explosive Grenade and switch to minions late in Act 3",
+  "mainSkill": "A minion army centered on the Vaal Guards, Skeletal Reavers and Plague Harvesters bound with Bind Spectre. Into the Breach's Remnants are narrowed to added chaos damage by Choice of Power and transferred to the minions with Selfless Remnants to grow damage. (Choice of Power does not exist in the 1.0 tree, so this step will be re-checked in 1.0. Until the check is done, operating with Waking Dream only is the default.) Early on you level with a crossbow + Explosive Grenade and switch to minions late in Act 3",
   "mainSkillTiming": {
    "available": "The main minion army starts late in Act 3 (around Lv41–43), once you bind a Vaal Guard Spectre. Until then you progress on the crossbow + Explosive Grenade leveling setup",
    "guide": "https://maxroll.gg/poe2/build-guides/minion-army-acolyte-of-chayula-build-guide",
@@ -1807,7 +1807,7 @@
    },
    "damage": {
     "basis": "Strength (emphasized)",
-    "note": "The first of the source's strengths. Added damage to allies in your Presence is multiplied by Choice of Power and Waking Dream, and grows a further 20–30% with the Remnant snapshot (optional).",
+    "note": "The first of the source's strengths. Added damage to allies in your Presence is multiplied by Choice of Power and Waking Dream, and grows a further 20–30% with the Remnant snapshot (optional). (Choice of Power does not exist in the 1.0 tree, so this basis is being re-checked in 1.0. Until the check is done, operating with Waking Dream only is the default.)",
     "sourceName": "Maxroll: Minion Army Acolyte of Chayula Build Guide (Helm Breaker)"
    },
    "defense": {
@@ -1864,7 +1864,7 @@
    }
   ],
   "strengths": [
-   "Very high damage (source strength: Very high damage). Added damage to allies in your Presence grows multiplicatively through Choice of Power and Waking Dream.",
+   "Very high damage (source strength: Very high damage). Added damage to allies in your Presence grows multiplicatively through Choice of Power and Waking Dream. (Choice of Power does not exist in the 1.0 tree, so the basis for this strength is being re-checked in 1.0. Until the check is done, operating with Waking Dream only is the default.)",
    "Tanky defense in the Mid setup (source strength: Tanky (In the Mid setup)). On top of ES + Evasion, damage reduction from Loyalty and Wolf Pack and Refutation's block stack up.",
    "Few buttons in the Mid setup (source strength: Few buttons in the Mid setup). Maintaining Pain Offering and Wardbound Minions is the core, and you can focus on curses and debuffs yourself.",
    "No unique is mandatory during the campaign. It can be grown with cheap options such as Enfolding Dawn and Bones of Ullr (source).",
@@ -2090,12 +2090,12 @@
    "The main skill, Oil Barrage, is not usable until Early Maps (source). The campaign is played with a different Frozen Locus + Storm Wave setup.",
    "The swap needs skill gems, passive / ascendancy respec gold, and a 300+ elemental DPS talisman (source).",
    "Power Charges must be maintained (source). Damage falls off if you do not regularly Devour bells and corpses. Generation is unstable early while your critical strike chance is low.",
-   "Re-checking for 1.0: this setup assumed 100% critical strike chance, so all critical chance targets were removed and will be re-set in 1.0. Pinpoint Critical cannot be obtained in 1.0. Rakiata's Flow now only supports empowered spells or attacks, and whether Oil Barrage qualifies is unconfirmed. Fists of Stone conversion was nerfed. Hollow Form gained the restriction 'cannot gain Power Charges while active' (whether it hits this build's bell routines is unconfirmed). Tempest Bell's hits before destruction dropped to +5 (was +10)."
+   "Re-checking for 1.0: this setup assumed 100% critical strike chance, so all critical chance targets were removed and no critical chance target is set in 1.0. Pinpoint Critical cannot be obtained in 1.0. Rakiata's Flow now only supports empowered spells or attacks, and whether Oil Barrage qualifies is unconfirmed. Fists of Stone conversion was nerfed. Hollow Form gained the restriction 'cannot gain Power Charges while active' (whether it hits this build's bell routines is unconfirmed). Tempest Bell's hits before destruction dropped to +5 (was +10)."
   ]
  },
  "druid-frostbolt-comet-oracle": {
   "ascendancy": "Oracle",
-  "audience": "Players who like freezing enemies in place while controlling the screen with Frostbolt explosions and automatically falling Comets. For players who like an Oracle build that makes use of many keystones through Entwined Realities.",
+  "audience": "Players who like freezing enemies in place while controlling the screen with Frostbolt explosions and falling Comets. For players who like an Oracle build that makes use of many keystones through Entwined Realities.",
   "budget": "No fixed price (the core Snakepit is mandatory)",
   "changeHistory": [
    {
@@ -2216,7 +2216,7 @@
     "transitionCondition": "The finished form. From here, progress by refining the Time-Lost Sapphire and max-rolling each gear piece."
    }
   ],
-  "mainSkill": "Frostbolt — Snakepit (left ring) turns its piercing into forking, and the overlapping explosions clear the screen. Shatter Frost Wall's ice crystals with Frostbolt to fire Comets in rapid succession through Cast on Critical. Before you have Snakepit, level with Ice Nova (clear) and Frost Darts (single target), and switch to Frostbolt once you can equip Snakepit at Lv32. (Note: in 1.0, Cast on Critical no longer fires Comet in rapid succession or automatically. The trigger method will be re-examined in 1.0.)",
+  "mainSkill": "Frostbolt — Snakepit (left ring) turns its piercing into forking, and the overlapping explosions clear the screen. Shatter Frost Wall's ice crystals with Frostbolt to fire Comets through Cast on Critical (0.5.5 setup). Before you have Snakepit, level with Ice Nova (clear) and Frost Darts (single target), and switch to Frostbolt once you can equip Snakepit at Lv32. (Note: in 1.0, Cast on Critical no longer fires Comet in rapid succession or automatically. The trigger method will be re-examined in 1.0.)",
   "mainSkillTiming": {
    "available": "Frostbolt comes into its own once you can equip Snakepit at Lv32 (source FAQ). Until then, level with Ice Nova + Frost Darts.",
    "guide": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-oracle",
@@ -2316,11 +2316,11 @@
  },
  "sorceress-frostbolt-comet-varashta": {
   "ascendancy": "Disciple of Varashta",
-  "audience": "Players who like freezing enemies in place while controlling the screen with Frostbolt explosions and automatically falling Comets. For players who like a Disciple of Varashta build that uses a staff + focus through Instruments of Power and makes use of Time-Lost Sapphires.",
+  "audience": "Players who like freezing enemies in place while controlling the screen with Frostbolt explosions and falling Comets. For players who like a Disciple of Varashta build that uses a staff + focus through Instruments of Power and makes use of Time-Lost Sapphires.",
   "budget": "No fixed price (the core Snakepit is mandatory)",
   "changeHistory": [
    {
-    "summary": "Created a new draft (unpublished). Checked zen_m's Maxroll guide text and embedded planner (ga1h3c0e) directly and cross-checked names and mechanics against the Japanese poe2db. No mirror or summary sites were used. Old support gem names in the planner were replaced with the current names from GGG's official 0.3.0 rename list and poe2db (e.g. Arcane Tempo → Rapid Casting, Magnified Effect → Magnified Area, Ingenuity → Cooldown Recovery, Cold Snap → Snap, Strip Away → Potent Exposure, Interlude → Remnant Potency, Dissipate → Harmonic Remnant). leagueStarter is true based on the A Tier placement in the Maxroll League Starter Tier List (checked directly on 2026-11-25). A separate setup from the Oracle version of the same Frostbolt + Comet build and from the Grim Pillars Oracle: this one is Sorceress → Disciple of Varashta. Its ascendancy is Instruments of Power, The Fourth Teaching, Sacred Rituals and Baryanic Leylines, not a setup using the Oracle's Entwined Realities and many keystones. The source FAQ's \"Druid\" wording is a transcription error from the Oracle version; the guide introduction, the planner (Sorceress3) and poe2db all confirm Sorceress, so this draft uses Sorceress."
+    "summary": "Created a new draft (unpublished). Checked zen_m's Maxroll guide text and embedded planner (ga1h3c0e) directly and cross-checked names and mechanics against the Japanese poe2db. No mirror or summary sites were used. Old support gem names in the planner were replaced with the current names from GGG's official 0.3.0 rename list and poe2db (e.g. Arcane Tempo → Rapid Casting, Magnified Effect → Magnified Area, Ingenuity → Cooldown Recovery, Cold Snap → Snap, Strip Away → Potent Exposure, Interlude → Remnant Potency, Dissipate → Harmonic Remnant). 'Interlude' here is the old support gem name from GGG's 0.3.0 rename list, not the campaign Interludes, which were removed in 1.0. leagueStarter is true based on the A Tier placement in the Maxroll League Starter Tier List (checked directly on 2026-11-25). A separate setup from the Oracle version of the same Frostbolt + Comet build and from the Grim Pillars Oracle: this one is Sorceress → Disciple of Varashta. Its ascendancy is Instruments of Power, The Fourth Teaching, Sacred Rituals and Baryanic Leylines, not a setup using the Oracle's Entwined Realities and many keystones. The source FAQ's \"Druid\" wording is a transcription error from the Oracle version; the guide introduction, the planner (Sorceress3) and poe2db all confirm Sorceress, so this draft uses Sorceress."
    },
    {
     "summary": "Re-checked two planner names against the game data and reflected them in the draft. (1) The planner's \"Wildshards III\" does not exist in the 0.5.5f game data (only I and II; confirmed in metabot's 616-entry list, poe2db and the wiki; the Oracle version's planner had the same error), so the highest tier, Wildshards II, is used and noted in the research report. (2) The planner's diamond jewel \"FourUniqueJewel6\" was confirmed on poe2db as From Nothing, and is described as a jewel that lets you allocate unconnected passives around a keystone. The guide text itself is from 0.5.4 (updated 2026-09-03), so version was set to 0.5.4, with names re-confirmed against the 0.5.5 game data. How to handle the version notation during integration requires the same judgment as the Oracle version."
@@ -2444,7 +2444,7 @@
     "transitionCondition": "The finished form. From here, progress by refining the Time-Lost Sapphires and max-rolling each gear piece."
    }
   ],
-  "mainSkill": "Frostbolt — Snakepit (left ring) turns its piercing into forking, and the overlapping explosions clear the screen. Shatter Frost Wall's ice crystals with Frostbolt to fire Comets in rapid succession through Cast on Elemental Ailment / Cast on Critical. Before you have Snakepit, level with Ice Nova (clear) and Frost Darts (single target), and switch to Frostbolt once you can equip Snakepit at Lv32. The Disciple of Varashta ascendancy Instruments of Power lets you use a staff and focus together, and Baryanic Leylines widens the radius of Time-Lost Sapphires. (Note: in 1.0, Cast on Critical no longer fires Comet in rapid succession or automatically. The trigger method will be re-examined in 1.0.)",
+  "mainSkill": "Frostbolt — Snakepit (left ring) turns its piercing into forking, and the overlapping explosions clear the screen. Shatter Frost Wall's ice crystals with Frostbolt to fire Comets through Cast on Elemental Ailment / Cast on Critical (0.5.5 setup). Before you have Snakepit, level with Ice Nova (clear) and Frost Darts (single target), and switch to Frostbolt once you can equip Snakepit at Lv32. The Disciple of Varashta ascendancy Instruments of Power lets you use a staff and focus together, and Baryanic Leylines widens the radius of Time-Lost Sapphires. (Note: in 1.0, Cast on Critical no longer fires Comet in rapid succession or automatically. The trigger method will be re-examined in 1.0.)",
   "mainSkillTiming": {
    "available": "Frostbolt comes into its own once you can equip Snakepit at Lv32 (source FAQ). Until then, level with Ice Nova + Frost Darts.",
    "guide": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-disciple-of-varashta-build-guide",
@@ -2886,7 +2886,7 @@
     ],
     "passivePriority": "In 1.0 the Interludes were removed and the game proceeds to Acts 5–6. The route will be re-checked in 1.0.",
     "replaceGear": "Prioritize resistances that are short at campaign end and a shield whose performance has stalled.",
-    "supportSourceStage": "Act 4 → Interludes",
+    "supportSourceStage": "Act 4 → Acts 5–6 (the Interludes were removed in 1.0)",
     "supports": "Check the supports for Shield Wall and its supporting skills in the source's \"Skill Gems\" → \"Act 4\" order (the Interludes were removed in 1.0). Stage-specific support names are unconfirmed.",
     "transitionCondition": "Campaign finished. The shield's performance and your defenses can withstand the start of low-Tier maps."
    },
@@ -3039,7 +3039,7 @@
    "At high gear budgets, damage and clear do not scale as much as other setups, per the source.",
    "In 0.5, Fortifying Cry's behavior changed, and single-target damage from Act 3 onward drops by 30% in the worst case (Kami-labs).",
    "The Act 1 Rolling Slam → Boneshatter sequence requires practicing animation cancelling. Perfect Strike at Lv14 deals no damage if you miss the timing (Kami-labs).",
-   "Re-checking for 1.0: the attack speed penalty on all maces was removed. Smith of Kitava was buffed (Living Weapon's manifested weapons deal 50% more damage; Heat of the Forge's fire spells were reworked to grant 20–400% increased damage to socketed skills at Lv1–20). No 1.0 change to Shield Wall itself was found in the patch notes checked (to re-check in 1.0). The Interludes were removed in 1.0; the game proceeds to Acts 5–6. No 1.0 change to Fortifying Cry was found in the patch notes checked (to re-check in 1.0)."
+   "Re-checking for 1.0: the attack speed penalty on all maces was removed. Smith of Kitava was buffed (Living Weapon's manifested weapons deal 50% more damage; Heat of the Forge's fire spells were reworked to grant 20–400% increased damage to socketed skills at Lv1–20). Shield Wall's base attack time was shortened from 1.25 seconds to 1 second in 1.0 (official patch notes). A change in the direction of faster placement and detonation tempo. The Interludes were removed in 1.0; the game proceeds to Acts 5–6. No 1.0 change to Fortifying Cry was found in the patch notes checked (to re-check in 1.0)."
   ]
  },
  "sorceress-sand-fire": {
@@ -3317,7 +3317,7 @@
    "Shield, chest, gloves, boots: maximum Life and resistances. PoE Vault's Endgame version is Evasion-based, and aims for 'gain Deflection equal to a portion of your Evasion' on gloves and boots.",
    "Boots: movement speed.",
    "At the start of mapping: secure 75% elemental resistances (chaos resistance is good to have). When you change gear, do not drop below the resistance caps or required attributes (Maxroll / PoE Vault).",
-   "Endgame main hand: with the ascendancy The Catha's Balance, the main-hand weapon's damage is added to the companion, so use the unique Tyranny's Grip (or Trenchtimbre for a more durable option) upgraded with a Verisium Anvil. The build also works without uniques (Maxroll 0.5.5).",
+   "Endgame main hand: with the ascendancy The Mórrigan's Balance, the main-hand weapon's damage is added to the companion, so use the unique Tyranny's Grip (or Trenchtimbre for a more durable option) upgraded with a Verisium Anvil. The build also works without uniques (Maxroll 0.5.5).",
    "Rings and belt: Breach-crafted minion mods are also effective, but meet required attributes and resistances first (PoE Vault)."
   ],
   "levelingStages": [
@@ -3598,7 +3598,7 @@
     "label": "Act 3–Campaign End (forming the army)",
     "mainSkill": "With The Natural Order, Tame Beast can capture unique beasts. Build the army around the Mighty Silverfist as the main candidate, with Wolf Pack and Skeletal minions. You support with Pain Offering, Mark for Death and Charged Mark",
     "supports": "Skeletal minions also serve as targets for Pain Offering (U4GM summary). Companion supports continue the plan from the transition stage.",
-    "passivePriority": "The second ascendancy point is The Natural Order. The third is The Catha's Balance, where 60% of the main-hand weapon's damage is added to companions (Switchblade Gaming's order).",
+    "passivePriority": "The second ascendancy point is The Natural Order. The third is The Mórrigan's Balance, where 60% of the main-hand weapon's damage is added to companions (Switchblade Gaming's order).",
     "gearPriority": "Balance + minion skill levels (helmet / sceptre), Spirit, Life and resistances.",
     "replaceGear": "If Spirit is short, prioritize updating the sceptre and Spirit sources.",
     "caution": "You can take at most 1 Tamed Beast (unique beast) at a time (The Natural Order, poe2db). Obtaining a targeted companion (the Mighty Silverfist or one with a Haste aura) requires farming (a weakness in Zizaran's video summary).",
@@ -3762,7 +3762,7 @@
    }
   ],
   "className": "Ranger",
-  "difficulty": "Switch the main skill at Lv31",
+  "difficulty": "Switch the main skill at Lv14 (on entering Act 2)",
   "gearPriorities": [
    "Bow and quiver: added attack damage and actual attack performance",
    "Armour pieces: Life, Evasion, elemental resistances",
@@ -3788,39 +3788,39 @@
     "caution": "In the source, the policy is not to use up expensive currency on early bows, but to save it for the next bow upgrade.",
     "gearPriority": "Bow upgrade at Lv11, bows and sockets from Lv16, skill levels and added damage on the quiver.",
     "label": "Lv11–20",
-    "mainSkill": "Lightning Arrow + Lightning Rod",
+    "mainSkill": "Lightning Arrow + Lightning Rod until Lv14. Switch to Ice Shot on entering Act 2 (Lv14).",
     "nowActions": [
-     "Compare bows around Lv11",
+     "Compare bows around Lv11 and switch to Ice Shot at Lv14 (on entering Act 2)",
      "Save materials for bow upgrades from Lv16 onward",
      "Update Life and mana flasks"
     ],
     "passivePriority": "Progress from the lvl 1-14 to the lvl 15-23 per-stage tree.",
     "replaceGear": "Check the bow around Lv11, and do not use up the upgrade materials for Lv16 onward.",
     "supports": "Continue the early supports and progress to the source's lvl 15-23 setup.",
-    "transitionCondition": "Reach Lv21. Upgrade materials for the bow are saved, and damage and resistances are maintained."
+    "transitionCondition": "Reach Lv21. The switch to Ice Shot is done, upgrade materials for the bow are saved, and damage and resistances are maintained."
    },
    {
-    "caution": "Until the switch gems and requirements at Lv24 are in place, keep the currently working main skills. This is the source's gem preparation plan, and should be checked separately from the Lv31 Ice Shot switch.",
+    "caution": "Until the switch gems and requirements at Lv24 are in place, keep the currently working main skills. This is the source's gem preparation plan, and should be checked separately from the Lv14 Ice Shot switch.",
     "gearPriority": "Bow, quiver, Life, resistances, movement speed. Also check the required Intelligence.",
     "label": "Lv21–30",
-    "mainSkill": "Lightning Arrow + Lightning Rod until Lv23. In the source's lvl 24-30, Lightning Arrow continues, and Freezing Mark, Freezing Salvo, Ice-Tipped Arrows and others are added.",
+    "mainSkill": "Progress with Ice Shot as the main skill. In the source's lvl 24-30, Freezing Mark, Freezing Salvo, Ice-Tipped Arrows and others are added.",
     "nowActions": [
      "Save 1 Lv7 skill gem and 2 Lv5 or 6 gems for the switch",
      "Prioritize Freezing Mark, and add Snipe with the next Lv7",
-     "Prepare the conditions for Ice Shot and Herald of Ice for Lv31"
+     "Check the conditions for Ice Shot and Herald of Ice"
     ],
-    "passivePriority": "Use the lvl 24-30 per-stage tree, connecting to the Lv31 switch point.",
-    "replaceGear": "Prioritize armour pieces that remain usable after the Lv31 switch, and do not over-invest in short-lived gear.",
+    "passivePriority": "Use the lvl 24-30 per-stage tree. The switch to Ice Shot was already done at Lv14 (on entering Act 2).",
+    "replaceGear": "Prioritize armour pieces that remain usable after the switch, and do not over-invest in short-lived gear.",
     "supports": "The source guides you to prepare 1 Lv7 skill gem, 2 Lv5 or 6 gems, and 4–5 supports for the switch. Use the Lv7 for Freezing Mark first, and add Snipe with the next Lv7. Snipe: Concentrated Area, Window of Opportunity I, Elemental Armament II.",
-    "transitionCondition": "Reach Lv31. Ice Shot and the post-switch supports can be prepared."
+    "transitionCondition": "Reach Lv31. Ice Shot and the post-switch supports are in place."
    },
    {
     "caution": "In the source, Freezing Mark is assigned to Weapon Set 2 and everything else to Set 1. If you want fewer operations, Freezing Salvo can be omitted. The Japanese play record's suggestion to wait until Lv36 is a record from the 0.4 environment; check current acquisition conditions in the current guide and in-game.",
     "gearPriority": "Added cold or physical attack damage, bow DPS, quiver, Life, resistances.",
     "label": "Lv31–40",
-    "mainSkill": "Switch to Ice Shot. Use Snipe for single target.",
+    "mainSkill": "Progress with Ice Shot as the main skill. Use Snipe for single target.",
     "nowActions": [
-     "Decide on the switch to Ice Shot at Lv31",
+     "Check whether the gear and supports for Ice Shot are in place",
      "Set up Snipe for single target",
      "Check the added damage on bow and quiver"
     ],
@@ -3892,17 +3892,17 @@
   ],
   "mainSkill": "Ice Shot",
   "mainSkillTiming": {
-   "available": "Lv31 (the required character level of a level 9 skill gem)",
+   "available": "Lv14 (the required character level of a Tier 5 skill gem)",
    "guide": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide",
-   "recommendedSwitch": "From Lv31 onward, after preparing the gems, required Spirit and gear."
+   "recommendedSwitch": "From Lv14 onward (on entering Act 2), after preparing the gems, required Spirit and gear."
   },
   "name": "Ice Shot Deadeye",
   "practicalGuide": {
    "heading": "When you're unsure about the Ice Shot switch or early damage",
    "questions": [
     {
-     "answer": "Lv31 is the guideline for starting to use it. Check reaching the level separately from having the required gems, Spirit and gear in place. If something is missing, keep the pre-switch Lightning Arrow + Lightning Rod setup.",
-     "question": "Must I always switch to Ice Shot at Lv31?"
+     "answer": "Lv14 (on entering Act 2) is the guideline for starting to use it. Check reaching the level separately from having the required gems, Spirit and gear in place. If something is missing, keep the pre-switch Lightning Arrow + Lightning Rod setup. The switch timing is based on Fubgun's 1.0 guide, which was written before playing 1.0, so the final check in actual play after 1.0 launched is still to come.",
+     "question": "Must I always switch to Ice Shot at Lv14?"
     },
     {
      "answer": "The source emphasizes added attack damage on early bows, quivers and the like. First compare your current weapon, and if supports are lacking, check moving them to the boss-oriented Lightning Rod side. Do not use early DPS judgments as proof of the finished form's optimal gear.",
@@ -3917,7 +3917,7 @@
   },
   "ratingEvidence": {
    "beginner": {
-    "note": "Only the counted conditions are tied to the source. The main skill Ice Shot is from Lv31 (poe2db), so the early condition is not counted as a confirmed condition. Maxroll lists \"Snipe can be tricky\" as a con and Gamerch lists \"you need to get used to Snipe's timing\" as a weakness, so ease of operation is not counted either. SSF is mentioned by the source guide only up to early-mapping gear, so it is not counted.",
+    "note": "Only the counted conditions are tied to the source. The main skill Ice Shot is from Lv14 (Tier 5 gem), so the early condition is not counted as a confirmed condition. Maxroll lists \"Snipe can be tricky\" as a con and Gamerch lists \"you need to get used to Snipe's timing\" as a weakness, so ease of operation is not counted either. SSF is mentioned by the source guide only up to early-mapping gear, so it is not counted.",
     "verifiedChecks": {
      "noDodgeRequirement": {
       "basis": "Maxroll (0.5.5, updated September 4, 2026) states \"Avoids most damage\" in its pros."
@@ -3948,7 +3948,7 @@
   "reviewedFacts": {
    "ssfNote": "The source explains that early-mapping gear is obtainable in SSF (the finished form is unconfirmed)."
   },
-  "seoDescription": "PoE2 0.5.5: Ice Shot Deadeye — early skills, the Lv31 switch, supports, gear and passives from Lv1 to Endgame. Enter your current level to see the three things to do now.",
+  "seoDescription": "PoE2 0.5.5: Ice Shot Deadeye — early skills, the Lv14 switch, supports, gear and passives from Lv1 to Endgame. Enter your current level to see the three things to do now.",
   "seoTitle": "PoE2 Ice Shot Deadeye Build Guide 0.5.5 | Lv1 to Endgame Leveling",
   "sources": [
    {
@@ -3973,16 +3973,16 @@
    }
   ],
   "strengths": [
-   "The Lv1–30 leveling setup and the Lv31-onward Ice Shot setup are published per stage.",
+   "The Lv1–13 Lightning Arrow setup and the Lv14-onward Ice Shot setup are published per stage.",
    "Clear-oriented Ice Shot and single-target Snipe can be given separate roles.",
    "Endgame can start from a non-crit form and transition later to match your gear."
   ],
   "weaknesses": [
-   "Ice Shot is not unlocked until Lv31, so early on you use Lightning Arrow and Lightning Rod.",
+   "Ice Shot is usable from Lv14 (on entering Act 2), so you clear Act 1 with Lightning Arrow and Lightning Rod.",
    "Later defense and the crit transition depend on gear, and switching to the finished form too early tends to make it unstable.",
    "Single-target fights require Snipe's charge and mana management.",
    "Boss-oriented Snipe requires getting used to the release timing (Maxroll: \"Snipe can be tricky\"; Gamerch).",
-   "Re-checking for 1.0: Ice Shot became a Tier 5 skill gem and Shards are now fixed at 7 per cast at all levels (was 8–11 at gem Lv9–20). The Lv31 switch timing needs re-checking in 1.0. Snipe's Icy Blast explosion dropped to 484–2337% (was 764–3067%) and its 33–50% more damage against unique enemies was removed. Moving to a critical (Crit Hybrid) Endgame setup no longer works. Lightning Arrow's attack speed was buffed to 100% (was 90%)."
+   "Re-checking for 1.0: Ice Shot became a Tier 5 skill gem, usable from Lv14 (on entering Act 2), and Shards are now fixed at 7 per cast at all levels (was 8–11 at gem Lv9–20). Snipe's Icy Blast explosion dropped to 484–2337% (was 764–3067%) and its 33–50% more damage against unique enemies was removed. In return, its base mana cost is 50% lower, it does not break stealth until released, and it can consume freezes on rare and unique enemies multiple times. Moving to a critical (Crit Hybrid) Endgame setup no longer works. Lightning Arrow's attack speed was buffed to 100% (was 90%)."
   ]
  },
  "witch-minion-infernalist": {
@@ -4153,7 +4153,7 @@
   ],
   "ratingEvidence": {
    "beginner": {
-    "note": "Only the conditions that were counted are tied to the sources and per-stage steps. All four conditions could be confirmed in the sources, so it is 5/5.",
+    "note": "Only the conditions that were counted are tied to the sources and per-stage steps. All four conditions could be confirmed in the sources. (0.5.5 evaluation; re-checking for 1.0.)",
     "verifiedChecks": {
      "earlyMainSkill": {
       "basis": "Referenced the early setup published in the source guide: 'Skeletal Sniper + Flame Wall. Use Contagion + Unearth to help with clearing (in 1.0, Skeletal Sniper's Gas Arrow command cooldown dropped to 4 seconds, was 6s, and Gas Arrow itself was heavily buffed, 307–876% explosion, was 147–281%. Sniper-led leveling looks buffed, but the overall rating will be re-checked in 1.0)'"
@@ -4740,7 +4740,7 @@
    "It assumes a playstyle that does not get hit (Maxroll's con: 'Don't Get Hit Playstyle').",
    "Damage depends heavily on whether you can obtain or craft a decent weapon, and damage over time takes time to take effect (PoE Vault).",
    "Single-target fights are mediocre, and scaling and burst damage are modest. Damage depends on the performance of the wand and focus (Gamerch).",
-   "Re-checking for 1.0: new mechanic 'Decay' was added. Chaos skills such as Contagion, Essence Drain and Profane Ritual apply Decay, and Soul Extraction and others consume it. 12 Decay passives were added. Contagion now spreads poison to one enemy at a time in range (was: all enemies) and its area is 20% more (was 50%). Ravenous Swarm was buffed (+40% swarm attack speed, no longer expires, adds 3–127 armour break at Lv4–20). Wand/focus spell damage is now multiplicative (wand up to 52–57%, focus up to 20–21%). New suffixes 'of Rot / of Putrification' (raise Decay) are gear candidates. No 1.0 change to Wither was found in the patch notes checked (to re-check in 1.0)."
+   "Re-checking for 1.0: new mechanic 'Decay' was added. Chaos skills such as Contagion, Essence Drain and Profane Ritual apply Decay, and Soul Extraction and others consume it. 12 Decay passives were added. Contagion now spreads poison to one enemy at a time in range (was: all enemies) and its area is 20% more (was 50%). Ravenous Swarm was buffed (+40% swarm attack speed, no longer expires, adds 3–127 armour break at Lv4–20). Wand/focus spell damage is now multiplicative (wand up to 52–57%, focus up to 20–21%). New suffixes 'of Rot / of Putrification' (raise Decay) are gear candidates. The Withered debuff changed in 1.0 to '5% increased damage taken from damage over time (up to 10 stacks)' (was: 5% increased chaos damage taken). This is a favourable direction for boss fights that use Wither, but how it affects the rotation will be checked in 1.0."
   ],
   "gearPriorities": [
    "Campaign: + chaos / spell / projectile skill levels on wand, focus and amulet. Gear with Life, ES and resistances, and boots with 20–30% movement speed (Maxroll).",
@@ -4789,7 +4789,7 @@
     "passivePriority": "Use the written guide's ACT 2 to ACT 3 stage tree.",
     "gearPriority": "Chaos spell levels, spell damage, cast speed, Life, resistances.",
     "replaceGear": "Update the old wand and resistance-lacking armor one piece at a time.",
-    "caution": "For bosses, a procedure is shown to supplement Wither with Chaos Bolt from a Withered Wand.",
+    "caution": "For bosses, a procedure is shown to supplement Wither with Chaos Bolt from a Withered Wand (a 0.5.5 procedure; whether it still applies in 1.0 is unconfirmed).",
     "transitionCondition": "Reach Lv31. You can use boss debuffs and Bonestorm.",
     "nowActions": [
      "Check your boss Wither method",
@@ -4875,7 +4875,7 @@
   ],
   "ratingEvidence": {
    "beginner": {
-    "note": "The route's source guide DEADRABB1T (0.5.5, updated September 27, 2026) lists simplicity of operation as a strength. Together with the condition of using the main skills from the early game, this is based on the range that could be confirmed. The Maxroll statements about SSF are from the previous confirmation record, and the original text could not be re-obtained in this audit.",
+    "note": "The route's source guide DEADRABB1T (0.5.5, updated September 27, 2026) lists simplicity of operation as a strength. Together with the condition of using the main skills from the early game, this is based on the range that could be confirmed. The Maxroll statements about SSF are from the previous confirmation record, and the original text could not be re-obtained in this audit. (0.5.5 evaluation; re-checking for 1.0.)",
     "verifiedChecks": {
      "earlyMainSkill": {
       "basis": "Referenced the early setup published in the source guide: 'Contagion. For single target, transition from Volcano to Essence Drain'"
@@ -5197,7 +5197,7 @@
    "It requires assigning two weapon sets and multiple skills, and is not a complete one-button setup.",
    "You need to practice the order of Whirling Slash, Ice-Tipped Arrows and Twister.",
    "Endgame unique candidates are optional, and base gear and resistances must be sorted out first.",
-   "Re-checking for 1.0: Twister damage dropped to 65–171% (was 80–232%, about -26%) and the hit interval on the same target worsened to 1 second (was 0.66s). Keystone 'Dance with Death' was removed in 1.0. Almost all critical strike chance nodes were removed from the tree, so notes about scaling critical chance were removed."
+   "Re-checking for 1.0: Twister damage dropped to 65–171% (was 80–232%, about -26%) and the hit interval on the same target worsened to 1 second (was 0.66s). Keystone 'Dance with Death' was removed in 1.0. Almost all critical strike chance nodes were removed from the tree, so critical chance is not scaled in 1.0. Instead, duration changed to 20% more (was 20% more projectile speed), and the movement speed penalty while using spear skills eased to 50% (was 70%)."
   ],
   "gearPriorities": [
    "Spear: physical damage, added damage, attack speed",

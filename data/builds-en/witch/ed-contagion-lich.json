@@ -35,7 +35,7 @@
       "It assumes a playstyle that does not get hit (Maxroll's con: 'Don't Get Hit Playstyle').",
       "Damage depends heavily on whether you can obtain or craft a decent weapon, and damage over time takes time to take effect (PoE Vault).",
       "Single-target fights are mediocre, and scaling and burst damage are modest. Damage depends on the performance of the wand and focus (Gamerch).",
-      "Re-checking for 1.0: new mechanic 'Decay' was added. Chaos skills such as Contagion, Essence Drain and Profane Ritual apply Decay, and Soul Extraction and others consume it. 12 Decay passives were added. Contagion now spreads poison to one enemy at a time in range (was: all enemies) and its area is 20% more (was 50%). Ravenous Swarm was buffed (+40% swarm attack speed, no longer expires, adds 3–127 armour break at Lv4–20). Wand/focus spell damage is now multiplicative (wand up to 52–57%, focus up to 20–21%). New suffixes 'of Rot / of Putrification' (raise Decay) are gear candidates. No 1.0 change to Wither was found in the patch notes checked (to re-check in 1.0)."
+      "Re-checking for 1.0: new mechanic 'Decay' was added. Chaos skills such as Contagion, Essence Drain and Profane Ritual apply Decay, and Soul Extraction and others consume it. 12 Decay passives were added. Contagion now spreads poison to one enemy at a time in range (was: all enemies) and its area is 20% more (was 50%). Ravenous Swarm was buffed (+40% swarm attack speed, no longer expires, adds 3–127 armour break at Lv4–20). Wand/focus spell damage is now multiplicative (wand up to 52–57%, focus up to 20–21%). New suffixes 'of Rot / of Putrification' (raise Decay) are gear candidates. The Withered debuff changed in 1.0 to '5% increased damage taken from damage over time (up to 10 stacks)' (was: 5% increased chaos damage taken). This is a favourable direction for boss fights that use Wither, but how it affects the rotation will be checked in 1.0."
     ],
     "levelingStages": [
       {
@@ -75,7 +75,7 @@
         "passivePriority": "Use the written guide's ACT 2 to ACT 3 stage tree.",
         "gearPriority": "Chaos spell levels, spell damage, cast speed, Life, resistances.",
         "replaceGear": "Update the old wand and resistance-lacking armor one piece at a time.",
-        "caution": "For bosses, a procedure is shown to supplement Wither with Chaos Bolt from a Withered Wand.",
+        "caution": "For bosses, a procedure is shown to supplement Wither with Chaos Bolt from a Withered Wand (a 0.5.5 procedure; whether it still applies in 1.0 is unconfirmed).",
         "transitionCondition": "Reach Lv31. You can use boss debuffs and Bonestorm.",
         "nowActions": [
           "Check your boss Wither method",
@@ -233,7 +233,7 @@
           "noDodgeRequirement": true
         },
         "underReview": true,
-        "note": "The route's source guide DEADRABB1T (0.5.5, updated September 27, 2026) lists simplicity of operation as a strength. Together with the condition of using the main skills from the early game, this is based on the range that could be confirmed. The Maxroll statements about SSF are from the previous confirmation record, and the original text could not be re-obtained in this audit.",
+        "note": "The route's source guide DEADRABB1T (0.5.5, updated September 27, 2026) lists simplicity of operation as a strength. Together with the condition of using the main skills from the early game, this is based on the range that could be confirmed. The Maxroll statements about SSF are from the previous confirmation record, and the original text could not be re-obtained in this audit. (0.5.5 evaluation; re-checking for 1.0.)",
         "score": 5,
         "verifiedChecks": {
           "earlyMainSkill": {

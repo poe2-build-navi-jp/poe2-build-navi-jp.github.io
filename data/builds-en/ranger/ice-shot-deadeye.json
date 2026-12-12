@@ -5,7 +5,7 @@
     "classSlug": "ranger",
     "name": "Ice Shot Deadeye",
     "seoTitle": "PoE2 Ice Shot Deadeye Build Guide 0.5.5",
-    "seoDescription": "PoE2 0.5.5: Ice Shot Deadeye — early skills, the Lv31 switch, supports, gear and passives from Lv1 to Endgame. Enter your current level to see the three things to do now.",
+    "seoDescription": "PoE2 0.5.5: Ice Shot Deadeye — early skills, the Lv14 switch, supports, gear and passives from Lv1 to Endgame. Enter your current level to see the three things to do now.",
     "className": "Ranger",
     "ascendancy": "Deadeye",
     "version": "0.5.5",
@@ -17,7 +17,7 @@
     "defenseRating": 3,
     "mappingRating": 5,
     "bossRating": 4,
-    "difficulty": "Switch the main skill at Lv31",
+    "difficulty": "Switch the main skill at Lv14 (on entering Act 2)",
     "budget": "No fixed price",
     "leagueStarter": true,
     "ssf": null,
@@ -27,16 +27,16 @@
       "checkedAt": "2026-09-27"
     },
     "strengths": [
-      "The Lv1–30 leveling setup and the Lv31-onward Ice Shot setup are published per stage.",
+      "The Lv1–13 Lightning Arrow setup and the Lv14-onward Ice Shot setup are published per stage.",
       "Clear-oriented Ice Shot and single-target Snipe can be given separate roles.",
       "Endgame can start from a non-crit form and transition later to match your gear."
     ],
     "weaknesses": [
-      "Ice Shot is not unlocked until Lv31, so early on you use Lightning Arrow and Lightning Rod.",
+      "Ice Shot is usable from Lv14 (on entering Act 2), so you clear Act 1 with Lightning Arrow and Lightning Rod.",
       "Later defense and the crit transition depend on gear, and switching to the finished form too early tends to make it unstable.",
       "Single-target fights require Snipe's charge and mana management.",
       "Boss-oriented Snipe requires getting used to the release timing (Maxroll: \"Snipe can be tricky\"; Gamerch).",
-      "Re-checking for 1.0: Ice Shot became a Tier 5 skill gem and Shards are now fixed at 7 per cast at all levels (was 8–11 at gem Lv9–20). The Lv31 switch timing needs re-checking in 1.0. Snipe's Icy Blast explosion dropped to 484–2337% (was 764–3067%) and its 33–50% more damage against unique enemies was removed. Moving to a critical (Crit Hybrid) Endgame setup no longer works. Lightning Arrow's attack speed was buffed to 100% (was 90%)."
+      "Re-checking for 1.0: Ice Shot became a Tier 5 skill gem, usable from Lv14 (on entering Act 2), and Shards are now fixed at 7 per cast at all levels (was 8–11 at gem Lv9–20). Snipe's Icy Blast explosion dropped to 484–2337% (was 764–3067%) and its 33–50% more damage against unique enemies was removed. In return, its base mana cost is 50% lower, it does not break stealth until released, and it can consume freezes on rare and unique enemies multiple times. Moving to a critical (Crit Hybrid) Endgame setup no longer works. Lightning Arrow's attack speed was buffed to 100% (was 90%)."
     ],
     "levelingStages": [
       {
@@ -56,37 +56,37 @@
       },
       {
         "label": "Lv11–20",
-        "mainSkill": "Lightning Arrow + Lightning Rod",
+        "mainSkill": "Lightning Arrow + Lightning Rod until Lv14. Switch to Ice Shot on entering Act 2 (Lv14).",
         "supports": "Continue the early supports and progress to the source's lvl 15-23 setup.",
         "passivePriority": "Progress from the lvl 1-14 to the lvl 15-23 per-stage tree.",
         "gearPriority": "Bow upgrade at Lv11, bows and sockets from Lv16, skill levels and added damage on the quiver.",
         "replaceGear": "Check the bow around Lv11, and do not use up the upgrade materials for Lv16 onward.",
         "caution": "In the source, the policy is not to use up expensive currency on early bows, but to save it for the next bow upgrade.",
-        "transitionCondition": "Reach Lv21. Upgrade materials for the bow are saved, and damage and resistances are maintained.",
+        "transitionCondition": "Reach Lv21. The switch to Ice Shot is done, upgrade materials for the bow are saved, and damage and resistances are maintained.",
         "nowActions": [
-          "Compare bows around Lv11",
+          "Compare bows around Lv11 and switch to Ice Shot at Lv14 (on entering Act 2)",
           "Save materials for bow upgrades from Lv16 onward",
           "Update Life and mana flasks"
         ]
       },
       {
         "label": "Lv21–30",
-        "mainSkill": "Lightning Arrow + Lightning Rod until Lv23. In the source's lvl 24-30, Lightning Arrow continues, and Freezing Mark, Freezing Salvo, Ice-Tipped Arrows and others are added.",
+        "mainSkill": "Progress with Ice Shot as the main skill. In the source's lvl 24-30, Freezing Mark, Freezing Salvo, Ice-Tipped Arrows and others are added.",
         "supports": "The source guides you to prepare 1 Lv7 skill gem, 2 Lv5 or 6 gems, and 4–5 supports for the switch. Use the Lv7 for Freezing Mark first, and add Snipe with the next Lv7. Snipe: Concentrated Area, Window of Opportunity I, Elemental Armament II.",
-        "passivePriority": "Use the lvl 24-30 per-stage tree, connecting to the Lv31 switch point.",
+        "passivePriority": "Use the lvl 24-30 per-stage tree. The switch to Ice Shot was already done at Lv14 (on entering Act 2).",
         "gearPriority": "Bow, quiver, Life, resistances, movement speed. Also check the required Intelligence.",
-        "replaceGear": "Prioritize armour pieces that remain usable after the Lv31 switch, and do not over-invest in short-lived gear.",
-        "caution": "Until the switch gems and requirements at Lv24 are in place, keep the currently working main skills. This is the source's gem preparation plan, and should be checked separately from the Lv31 Ice Shot switch.",
-        "transitionCondition": "Reach Lv31. Ice Shot and the post-switch supports can be prepared.",
+        "replaceGear": "Prioritize armour pieces that remain usable after the switch, and do not over-invest in short-lived gear.",
+        "caution": "Until the switch gems and requirements at Lv24 are in place, keep the currently working main skills. This is the source's gem preparation plan, and should be checked separately from the Lv14 Ice Shot switch.",
+        "transitionCondition": "Reach Lv31. Ice Shot and the post-switch supports are in place.",
         "nowActions": [
           "Save 1 Lv7 skill gem and 2 Lv5 or 6 gems for the switch",
           "Prioritize Freezing Mark, and add Snipe with the next Lv7",
-          "Prepare the conditions for Ice Shot and Herald of Ice for Lv31"
+          "Check the conditions for Ice Shot and Herald of Ice"
         ]
       },
       {
         "label": "Lv31–40",
-        "mainSkill": "Switch to Ice Shot. Use Snipe for single target.",
+        "mainSkill": "Progress with Ice Shot as the main skill. Use Snipe for single target.",
         "supports": "In the source's lvl 31-41, Ice Shot is listed with Rapid Attacks I, Elemental Armament II and Ice Bite I. Swap Herald of Thunder to Herald of Ice. Check owned gems, Spirit and attributes before transitioning.",
         "passivePriority": "Move to the lvl 31-41 per-stage tree. Do not bulk-change to the finished tree.",
         "gearPriority": "Added cold or physical attack damage, bow DPS, quiver, Life, resistances.",
@@ -94,7 +94,7 @@
         "caution": "In the source, Freezing Mark is assigned to Weapon Set 2 and everything else to Set 1. If you want fewer operations, Freezing Salvo can be omitted. The Japanese play record's suggestion to wait until Lv36 is a record from the 0.4 environment; check current acquisition conditions in the current guide and in-game.",
         "transitionCondition": "Reach Lv41. You can clear with Ice Shot and use Snipe for single target.",
         "nowActions": [
-          "Decide on the switch to Ice Shot at Lv31",
+          "Check whether the gear and supports for Ice Shot are in place",
           "Set up Snipe for single target",
           "Check the added damage on bow and quiver"
         ]
@@ -219,7 +219,7 @@
           "ssfConfirmed": false,
           "noDodgeRequirement": true
         },
-        "note": "Only the counted conditions are tied to the source. The main skill Ice Shot is from Lv31 (poe2db), so the early condition is not counted as a confirmed condition. Maxroll lists \"Snipe can be tricky\" as a con and Gamerch lists \"you need to get used to Snipe's timing\" as a weakness, so ease of operation is not counted either. SSF is mentioned by the source guide only up to early-mapping gear, so it is not counted.",
+        "note": "Only the counted conditions are tied to the source. The main skill Ice Shot is from Lv14 (Tier 5 gem), so the early condition is not counted as a confirmed condition. Maxroll lists \"Snipe can be tricky\" as a con and Gamerch lists \"you need to get used to Snipe's timing\" as a weakness, so ease of operation is not counted either. SSF is mentioned by the source guide only up to early-mapping gear, so it is not counted.",
         "score": 2,
         "verifiedChecks": {
           "noDodgeRequirement": {
@@ -266,8 +266,8 @@
       }
     },
     "mainSkillTiming": {
-      "available": "Lv31 (the required character level of a level 9 skill gem)",
-      "recommendedSwitch": "From Lv31 onward, after preparing the gems, required Spirit and gear.",
+      "available": "Lv14 (the required character level of a Tier 5 skill gem)",
+      "recommendedSwitch": "From Lv14 onward (on entering Act 2), after preparing the gems, required Spirit and gear.",
       "source": "https://poexile.com/news/what-1-0-changes/skills/ice-shot/",
       "guide": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide",
       "checkedAt": "2026-12-12"
@@ -308,8 +308,8 @@
       "scope": "Fubgun's leveling guide text (title 0.5, tags 0.5.5 FR). The full dynamic support setups and actual in-game behavior have not been re-verified.",
       "questions": [
         {
-          "answer": "Lv31 is the guideline for starting to use it. Check reaching the level separately from having the required gems, Spirit and gear in place. If something is missing, keep the pre-switch Lightning Arrow + Lightning Rod setup.",
-          "question": "Must I always switch to Ice Shot at Lv31?"
+          "answer": "Lv14 (on entering Act 2) is the guideline for starting to use it. Check reaching the level separately from having the required gems, Spirit and gear in place. If something is missing, keep the pre-switch Lightning Arrow + Lightning Rod setup. The switch timing is based on Fubgun's 1.0 guide, which was written before playing 1.0, so the final check in actual play after 1.0 launched is still to come.",
+          "question": "Must I always switch to Ice Shot at Lv14?"
         },
         {
           "answer": "The source emphasizes added attack damage on early bows, quivers and the like. First compare your current weapon, and if supports are lacking, check moving them to the boss-oriented Lightning Rod side. Do not use early DPS judgments as proof of the finished form's optimal gear.",
