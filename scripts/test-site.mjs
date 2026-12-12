@@ -443,8 +443,12 @@ for (const build of builds) {
   const page = await read(`builds/${build.classSlug}/${build.slug}/index.html`);
   const outdated = build.version !== site.gameVersion;
   assert(page.includes('class="version-notice"') === outdated, `${build.id}: version notice must appear only when build version ${build.version} != game ${site.gameVersion} (run node tools/enhance-version-notice.mjs)`);
+  const enPage = await read(`en/builds/${build.classSlug}/${build.slug}/index.html`);
+  assert(enPage.includes('class="version-notice"') === outdated, `${build.id}: English version notice must appear only when build version ${build.version} != game ${site.gameVersion} (run node tools/generate-build-pages-english.mjs)`);
 }
 assert(index.includes('class="version-banner"') === builds.some((build) => build.version !== site.gameVersion), "homepage version banner out of sync with site.gameVersion");
+const enIndex = await read("en/builds/index.html");
+assert(enIndex.includes('class="version-banner"') === builds.some((build) => build.version !== site.gameVersion), "English builds list version banner out of sync with site.gameVersion");
 for (const name of ["combat", "priority", "control", "theme"]) assert(classCheck.includes(`<legend id="q-${name}">`) && classCheck.includes(`<select name="${name}" required aria-labelledby="q-${name}">`), `class-check: ${name} select needs an accessible name`);
 // Per-build data files must match data/builds.json (tools/generate-build-data.mjs).
 for (const build of builds.filter((item) => item.status !== "draft")) {

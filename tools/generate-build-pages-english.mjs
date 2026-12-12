@@ -109,6 +109,10 @@ const passiveSource = (build) => build.sources?.find((source) => /leveling|build
 
 function evidenceLabelEn(axisKey, e) {
   if (axisKey === "beginner") {
+    // Mirrors tools/build-ratings.mjs evidenceLabel: builds whose beginner
+    // evidence is under review for 1.0 show that instead of a count, so a
+    // 4/4 from the 0.5.5 source is not misread as verified for 1.0.
+    if (e.underReview) return "Re-checking for 1.0";
     const count = BEGINNER_CHECKS_EN.filter(([key]) => e.checks[key] === true).length;
     return count ? `Confirmed conditions ${count}/4` : "No conditions confirmed yet";
   }
@@ -152,6 +156,16 @@ const headerHtml = `<header class="site-header"><a class="brand" href="/" aria-l
 function detailPage(build, related) {
   const jaPath = `/builds/${build.classSlug}/${build.slug}/`;
   const enPath = `/en${jaPath}`;
+  // Mirrors tools/enhance-version-notice.mjs for Japanese pages: when the
+  // build's material version differs from the live game version, show the
+  // "not yet confirmed" notice at the top. The English generator runs after
+  // that enhancer and the enhancer only covers Japanese pages, so without
+  // this the notice never appeared on English pages even though the
+  // changeHistory note assumed it would.
+  const game = site.gameVersion;
+  const versionNotice = build.version !== game
+    ? `<!-- version-notice:start --><p class="version-notice" role="note"><b>Not yet confirmed for PoE2 ${esc(game)}:</b> This page is a leveling guide written from ${esc(build.version)} materials. Skill names, unlock levels and gear requirements may have changed in ${esc(game)}. It is being updated from what could be confirmed in the official patch notes and ${esc(game)}-compatible source guides. <a href="/poe2-1-0/">Confirmed information for ${esc(game)}</a></p><!-- version-notice:end -->`
+    : "";
   const relatedStatic = related.map((item) => `<a href="/en/builds/${item.classSlug}/${item.slug}/">${esc(item.name)}</a>`).join("");
   const switchNote = build.mainSkillTiming?.recommendedSwitch || "See the stage-by-stage leveling steps below.";
   const history = (build.changeHistory || []).map((record) => `<li><time datetime="${esc(record.date)}">${esc(record.date)}</time> ${esc(record.summary)}</li>`).join("");
@@ -194,6 +208,7 @@ ${headerHtml}
 <div><p class="eyebrow">POE2 BUILD GUIDE</p><h1 id="build-name">PoE2 ${esc(build.name)} Build | ${esc(build.version)} Leveling Guide</h1><p id="build-class" class="build-class">${esc(build.className)} / ${esc(build.ascendancy)}</p><p id="build-skill" class="build-skill">Main skill: ${esc(build.mainSkill)}</p></div>
 <div class="detail-status"><span class="status-badge">${esc(STATUS_LABELS_EN[build.status] || build.status)}</span><p><strong>Sources checked</strong><br>${esc(build.updatedAt)}</p><p><strong>Applicable patch</strong><br>PoE2 ${esc(build.version)}</p><p><strong>Language</strong><br><a href="${jaPath}">Japanese version</a></p></div>
 </section>
+${versionNotice}
 <section class="level-card" aria-labelledby="level-card-title"><div><p class="section-kicker">YOUR LEVEL</p><h2 id="level-card-title">What is your current level?</h2><p>Enter your level and the matching stage, its three priority actions and a progress checklist appear automatically. If you are unsure which stage to check, the stage's label shows the level range.</p><p id="level-input-help" class="disclaimer">Enter a number from 1 to 100. You can also use the slider or the minus / plus buttons.</p></div><div class="level-controls"><button id="level-minus" type="button" aria-label="Decrease level">−</button><label>Level<input id="level-input" type="number" min="1" max="100" value="1" inputmode="numeric" aria-describedby="level-input-help"></label><button id="level-plus" type="button" aria-label="Increase level">＋</button><input id="level-range" type="range" min="1" max="100" value="1" aria-label="Level"><output id="level-output" for="level-input level-range">Lv1</output></div></section>
 <section id="now" class="now-panel" aria-labelledby="now-title"><div class="now-head"><div><p class="section-kicker">WHAT TO DO NOW</p><h2 id="now-title">What to do now: <span id="now-stage">Lv1–10</span></h2><p id="now-source-label" class="disclaimer">Priority actions organized from the published sources</p></div><p id="now-next" class="next-goal">Next goal: Lv11</p></div><ol class="now-actions"><li data-now-action></li><li data-now-action></li><li data-now-action></li></ol><p id="now-action-guidance" class="now-action-guidance" hidden></p><div class="now-links"><a class="button" href="#roadmap">Open the roadmap</a><a id="now-stage-detail" class="button-secondary" href="#roadmap-stage-0">View this stage in the roadmap</a><a class="button-secondary" data-simulator-level="${esc(build.id)}" href="/en/simulator/?build=${encodeURIComponent(build.id)}&level=1&from=guide">Open this build in the simulator</a></div></section>
 <section class="progress-card" aria-labelledby="progress-title"><div class="progress-head"><div><p class="section-kicker">PROGRESS CHECK</p><h2 id="progress-title">Stage progress</h2></div><strong id="progress-percent">0%</strong></div><div class="progress-track"><span id="progress-bar"></span></div><div id="progress-checks" class="progress-checks"></div><p id="progress-next" class="disclaimer"></p></section>
@@ -216,6 +231,12 @@ ${FOOTER_EN}
 }
 
 function listPage() {
+  // Same hub banner as the Japanese builds list (enhance-version-notice.mjs):
+  // while any guide is still on pre-1.0 material, say so at the top.
+  const outdated = builds.filter((build) => build.version !== site.gameVersion);
+  const banner = outdated.length
+    ? `<!-- version-notice:start --><aside class="version-banner" role="note"><p><b>PoE2 ${esc(site.gameVersion)} is out.</b> All ${builds.length} guides are based on ${esc([...new Set(outdated.map((build) => build.version))].join(" / "))} material and have not yet been confirmed for PoE2 ${esc(site.gameVersion)}. Each build page shows its confirmation status.</p><a href="/poe2-1-0/">See confirmed information for ${esc(site.gameVersion)}</a></aside><!-- version-notice:end -->`
+    : "";
   const sections = classes.map((klass) => {
     const classBuilds = builds.filter((build) => build.classSlug === klass.slug);
     if (!classBuilds.length) return "";
@@ -247,6 +268,7 @@ function listPage() {
 <a class="skip-link" href="#main">Skip to main content</a>
 ${headerHtml}
 <main id="main">
+${banner}
 <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Build guides</span></nav>
 <section class="page-hero"><p class="eyebrow">BUILD GUIDES</p><h1>PoE2 0.5.5 Build Guides by Class</h1><p>All ${builds.length} guides are checked against published sources. Each page gives you a stage-by-stage roadmap from Lv1 to Endgame: enter your current level and see the three things to do now, plus source-checked strengths, weaknesses and gear priorities.</p><p><a href="/builds/">日本語版のビルド一覧はこちら</a></p></section>
 ${sections}
