@@ -52,7 +52,7 @@ function assertInlineGuidance(document, build, stageIndex, actionIndex) {
   const shieldGuidance = assertInlineGuidance(shield.document, shield.build, 3, 1);
   assert.equal(shield.build.levelingStages[3].actionGuidance.url, shield.build.sources[0].url);
   assert(shieldGuidance.textContent.includes(shield.build.levelingStages[3].supportSourceStage));
-  assert.equal(shield.document.querySelectorAll('[data-now-action]')[1].textContent, 'Act 3段階別ツリーを確認する');
+  assert.equal(shield.document.querySelectorAll('[data-now-action]')[1].textContent, 'Act 3段階別ツリーを確認する（1.0では使えません。新しいツリー計画は1.0で作り直します）');
   setLevel(shield.page, 70);
   assert.equal(shieldGuidance.hidden, true);
   assert.equal(shieldGuidance.childElementCount, 0, 'Changing stages must remove stale links');

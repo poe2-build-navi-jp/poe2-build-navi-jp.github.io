@@ -10,14 +10,14 @@ const clone = value => structuredClone(value);
 const libraryEvent=(type,detail=null)=>window.dispatchEvent(new window.CustomEvent('poe2:'+type,{detail}));
 const [presets,exampleData] = await loadCatalogs();
 let localization={names:{}},equipmentCatalog,routeCatalog,passiveIcons,editorCatalogPromise;
-async function loadCatalogs(){for(;;){try{return await Promise.all(['/data/simulator-presets-en.json?v=bb4f2260df','/data/simulator-examples-en.json?v=99f975e949'].map(async url => {
+async function loadCatalogs(){for(;;){try{return await Promise.all(['/data/simulator-presets-en.json?v=0cbc3016e1','/data/simulator-examples-en.json?v=99f975e949'].map(async url => {
  const r=await fetch(url);if(!r.ok)throw Error('The build list could not be loaded. Please retry.');return r.json();
 }));}catch(error){$('sim-catalog-error').hidden=false;$('sim-catalog-message').textContent=error.message;await new Promise(resolve=>{$('sim-catalog-retry').onclick=resolve;});$('sim-catalog-error').hidden=true;}}}
 const trackSim=(name,extra={})=>{if(typeof window.gtag==='function')window.gtag('event',name,{page_path:location.pathname,...(selectedPreset?{build_id:selectedPreset.id}:{}),...extra});};
 let sharedReadOnly=false,incomingLevel=null,stageBackup=null,auditSequence=0,readyGeneration=0,entrySource='chooser';
 let names=localization.names;
 function loadEditorCatalogs(){
- return editorCatalogPromise ||= Promise.all([Promise.all(['/data/simulator-localization.json?v=09aeaef6af','/data/simulator-equipment-en.json?v=24cf66f333','/data/simulator-routes-en.json?v=74a6831c43'].map(async url=>{const response=await fetch(url);if(!response.ok)throw Error('Editor data could not be loaded. Please retry.');return response.json();})),fetch('/data/passive-icons.json?v=e00312e664').then(response=>response.ok?response.json():null).catch(()=>null)]).then(([values,icons])=>{[localization,equipmentCatalog,routeCatalog]=values;passiveIcons=icons;names=localization.names;}).catch(error=>{editorCatalogPromise=null;throw error;});
+ return editorCatalogPromise ||= Promise.all([Promise.all(['/data/simulator-localization.json?v=e3367dfb52','/data/simulator-equipment-en.json?v=24cf66f333','/data/simulator-routes-en.json?v=74a6831c43'].map(async url=>{const response=await fetch(url);if(!response.ok)throw Error('Editor data could not be loaded. Please retry.');return response.json();})),fetch('/data/passive-icons.json?v=e00312e664').then(response=>response.ok?response.json():null).catch(()=>null)]).then(([values,icons])=>{[localization,equipmentCatalog,routeCatalog]=values;passiveIcons=icons;names=localization.names;}).catch(error=>{editorCatalogPromise=null;throw error;});
 }
 const label=name=>name==='Soul Crystal: {0}'?'Soul Crystal (choose a summon)':name==='Companion: {0}'?'Companion (select a minion)':name==='Spectre: {0}'?'Spectre (select a minion)':name;
 const nodeStats=node=>passiveDescriptions(node,localization,plan?.request.attribute_choices || {},false);
