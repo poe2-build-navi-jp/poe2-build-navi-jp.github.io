@@ -50,7 +50,7 @@
         "label": "Level 41 to campaign completion",
         "mainSkill": "Use Whirling Assault as your main skill, alongside Staggering Palm, Tempest Bell and Mantra of Destruction.",
         "supports": "The original levelling tab lists Magnified Area II, Rage II, Heavy Swing and Pursuit II. Adding Pursuit II is recommended as a priority use of a Greater Jeweller’s Orb. Add it only when you have the slots, gem and required attributes.",
-        "passivePriority": "The 'Leveling Whirling 41+' tree is from the guide as of 0.5.5. The stage-by-stage tree needs to be rebuilt for the 1.0 tree.",
+        "passivePriority": "The 'Leveling Whirling 41+' tree is from the guide as of 0.5.5. Because it is a 0.5.5 tree, it cannot be used as-is in 1.0. The stage-by-stage tree needs to be rebuilt for the 1.0 tree.",
         "gearPriority": "Quarterstaff: added damage, increased damage, melee/attack skill levels, critical strikes and attack speed. Armour: resistances, Life and Evasion.",
         "caution": "For mana sustain, the levelling tab suggests Conservative Casting, Mana Leech, or Pounce with Mark of Siphoning. Choose according to your available gems and attribute requirements.",
         "transitionCondition": "Finish the campaign, clear with Whirling Assault and use Staggering Palm, Tempest Bell and Mantra of Destruction appropriately."
@@ -85,7 +85,7 @@
     ],
     "mainSkill": "Whirling Assault",
     "path": "/builds/monk/whirling-assault/",
-    "contentRevision": "ec751681636b8585"
+    "contentRevision": "f85878ee75010a7c"
   },
   {
     "id": "monk-falling-thunder",
@@ -566,7 +566,7 @@
         "mainSkill": "The critical Twister + Barrage setup. Generate power charges with Spear Stab + Ailith's Chimes and extend them with Charge Regulation.",
         "supports": "Barrage: Perpetual Charge, then Rapid Casting II, then Heightened Charges, then Cooldown Recovery II, then Efficiency II. Twister: Retreat, then Acceleration, then Rakiata's Flow, then Deliberation, then Salvo. Once you socket Olroth's Conviction, remove Salvo from Twister. Whirling Slash: Rage III, then Blazing Critical. (Inexorable Critical II is unavailable in 1.0, so it is removed. An alternative will be checked for 1.0.) Spear Stab: Culmination II, then Ailith's Chimes, then Charge Profusion, then Rage III. See the source guide's planner for the exact slots.",
         "passivePriority": "The balance of Evasion/Deflection nodes will be re-checked for 1.0. Deflection nodes become serious with a body armour of 1500 or more Evasion. There is no node called 'Heart of the Well' in the 1.0 tree, so how to balance Trinity will be checked for 1.0. Put '% increased Energy Shield' on rare Sapphires.",
-        "gearPriority": "The top priority is Olroth's Conviction, which lets you use Barrage 3 times per cooldown. (In 1.0, the cost changed from additional Runic Ward equal to 100% of your life and mana costs to +500 Runic Ward.) Weapons are high-physical-damage spears. Aim for 10% or more critical chance on The Ordained (the basis for the '10% or more critical chance' guideline is unconfirmed; it will be checked for 1.0). A sceptre with Sacred Flame is the maximum-damage option. In 1.0, Rakiata's Flow was changed to support only empowered spells or attacks. Whether Twister counts as 'empowered' will be checked for 1.0. Until that check is done, adopting Rakiata's Flow and the caution about using it with Sacred Flame will be re-checked for 1.0. For balancing Trinity, choose from Guiding Palm of the Eye, Guiding Palm of the Heart, or Guiding Palm of the Mind. Uhtred's Sidereus and the Runeforged Sekhema's Sandals are also candidates.",
+        "gearPriority": "The top priority is Olroth's Conviction, which lets you use Barrage 3 times per cooldown. (In 1.0, the cost changed from additional Runic Ward equal to 100% of your life and mana costs to +500 Runic Ward.) Weapons are high-physical-damage spears. Aim for 10% or more critical chance on The Ordained (the basis for the '10% or more critical chance' guideline is unconfirmed; it will be checked for 1.0. Note that The Ordained was reworked in 1.0: base critical chance is +3-7% (was +5-8%) and physical damage is 100-150% increased (was 150-250% increased)). A sceptre with Sacred Flame is the maximum-damage option. In 1.0, Rakiata's Flow was changed to support only empowered spells or attacks. Whether Twister counts as 'empowered' will be checked for 1.0. Until that check is done, adopting Rakiata's Flow and the caution about using it with Sacred Flame will be re-checked for 1.0. For balancing Trinity, choose from Guiding Palm of the Eye, Guiding Palm of the Heart, or Guiding Palm of the Mind. Uhtred's Sidereus and the Runeforged Sekhema's Sandals are also candidates.",
         "caution": "When using Sacred Flame together with Rakiata's Flow, keep the boss away from you when using Twister (they cancel each other out). Trinity has a breakpoint at Lv23 for '+1% more elemental damage', so reach it with Uhtred's Augury or Uhtred's Omen. Garukhan's Resolve became a combo finisher in 1.0, requiring 12 combo to use the affected skill. The assessment 'strongest for damage' is removed, and the rotation and assessment will be re-checked for 1.0.",
         "transitionCondition": "Reach the point where you can spend currency on expensive completed-build gear such as Mageblood or Headhunter."
       },
@@ -582,7 +582,7 @@
     ],
     "mainSkill": "Twister",
     "path": "/builds/ranger/twister-deadeye/",
-    "contentRevision": "1c89ab88d59855d3"
+    "contentRevision": "1284f68a8de2dd56"
   },
   {
     "id": "monk-minion-chayula",
@@ -1668,7 +1668,7 @@
         "supports": "Use Corrosion with Ravenous Swarm, or Prolonged Duration I with Withering Presence.",
         "passivePriority": "Use the written guide's ACT 2–ACT 3 passive tree.",
         "gearPriority": "Chaos spell levels, spell damage, cast speed, Life and resistances.",
-        "caution": "For bosses, the guide describes supplementing Wither with Chaos Bolt from a Withered Wand.",
+        "caution": "For bosses, the guide describes supplementing Wither with Chaos Bolt from a Withered Wand. (This is a 0.5.5-era procedure; whether it still works in 1.0 is unverified.)",
         "transitionCondition": "Reach level 31 and be able to use boss debuffs and Bonestorm."
       },
       {
@@ -1719,7 +1719,7 @@
     ],
     "mainSkill": "Essence Drain + Contagion",
     "path": "/builds/witch/ed-contagion-lich/",
-    "contentRevision": "7f9e3ccb1089fa68"
+    "contentRevision": "4af15244553a25b2"
   },
   {
     "id": "mercenary-grenade-gemling",
@@ -1889,13 +1889,13 @@
         "supports": "Match supports to the endgame stage you are using, upgrading gradually as you obtain them.",
         "passivePriority": "The source's endgame tree no longer works in 1.0. Scale cold damage and attack speed, and rebuild the setup around Evasion-based defences for 1.0. The critical strike chance target will be set again for 1.0.",
         "gearPriority": "A strong spear, required Spirit, resistances, Evasion and Life or Energy Shield. Consider optional uniques after completing your basic equipment.",
-        "caution": "Unverified in 1.0. Recheck patch notes and stage-by-stage sources after the full release.",
+        "caution": "The 1.0 changes to Twister itself (20% more duration, 50% spear movement speed penalty, 65-171% damage, 1-second hit interval) have been confirmed in the patch notes. The stage-by-stage setup still needs to be re-checked separately for 1.0.",
         "transitionCondition": "Have the chosen 0.5.5 stage in place and be able to compare changes in game."
       }
     ],
     "mainSkill": "Twister",
     "path": "/builds/huntress/twister-spirit-walker/",
-    "contentRevision": "3e8764f262f07b34"
+    "contentRevision": "acb933e57719566f"
   },
   {
     "id": "sorceress-spark-stormweaver",

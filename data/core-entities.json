@@ -194,7 +194,8 @@
     "summary": "地面を不規則に進む雷の投射物を放つスペル。掲載ストームウィーバーの育成主力。",
     "effect": [
       "複数の雷の投射物を放ち、敵への命中や持続時間の終了まで地面を移動させる。[source:1]",
-      "冷気の注入（Cold Infusion）があれば消費し、円状に多数の投射物を放つ強化形になる。[source:1]"
+      "冷気の注入（Cold Infusion）があれば消費し、円状に多数の投射物を放つ強化形になる。[source:1]",
+      "1.0で投射物は+3になった（旧+4）。同じタイミングで放たれた投射物が同じ対象にヒットできるのは1秒に1回までになった（旧0.66秒）。[source:5]"
     ],
     "requirements": [
       "ジェムに表示された知性が必要。選択ティアは1。スキル自体に特定武器の要求は掲載されていない。[source:1]"
@@ -233,6 +234,12 @@
         "url": "https://www.poe-vault.com/poe2/sorceress/stormweaver/spark-leveling-build",
         "checkedAt": "2026-10-10",
         "supports": "掲載育成ビルドでの採用、Cold Infusionの利用、武器依存とボス操作の注意。本文Patch 0.5の資料。"
+      },
+      {
+        "name": "GGG公式：Path of Exile 2 1.0.0 パッチノート",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-12",
+        "supports": "スパークの投射物数と同一対象へのヒット間隔の1.0での変更。"
       }
     ]
   },
@@ -421,7 +428,8 @@
     "summary": "遠距離から攻撃する復活型のスケルトンを召喚するSpiritジェム。掲載インファーナリストの育成主力。",
     "effect": [
       "有効にすると、遠距離攻撃を行い倒れても復活するスケルトンスナイパーを召喚する。[source:1]",
-      "コマンドで上空から矢を降らせ、可燃性の毒ガスの雲を作る。雲は起爆スキルの命中か、発火した敵が触れると爆発する。[source:1]"
+      "コマンドで上空から矢を降らせ、可燃性の毒ガスの雲を作る。雲は起爆スキルの命中か、発火した敵が触れると爆発する。[source:1]",
+      "1.0でスケルトンスナイパーの付与効果は25%の貫通確率になった（旧：投射物速度15%増加）。[source:5]"
     ],
     "requirements": [
       "Spiritを予約して使う。予約量はジェムレベルで変わる（表示ではLv1で90、Lv20で30）。[source:1]",
@@ -461,6 +469,12 @@
         "url": "https://www.poe-vault.com/poe2/witch/infernalist/minion-leveling-build",
         "checkedAt": "2026-10-16",
         "supports": "Strengths/Weaknesses欄のミニオンAIの注意。"
+      },
+      {
+        "name": "GGG公式：Path of Exile 2 1.0.0 パッチノート",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-12",
+        "supports": "スケルトンスナイパーの付与効果の1.0での変更（25%貫通）。"
       }
     ]
   },
@@ -588,7 +602,10 @@
     "summary": "敵に混沌の継続ダメージを与え、倒れると周囲へ広がるスペル。掲載リッチでエッセンスドレインと組み合わせる。",
     "effect": [
       "1体の敵に混沌の継続ダメージを与えるデバフを付ける。対象が倒れると、呪いや他の混沌の継続ダメージデバフとともに近くの敵へ広がり、効果時間を更新する。[source:1]",
-      "広がるたびにデバフのダメージが増える（表示では1回ごとに100%、最大300%）。[source:1]"
+      "広がるたびにデバフのダメージが増える（表示では1回ごとに100%、最大300%）。[source:1]",
+      "1.0で範囲効果が20% moreへ縮小された（旧50% more）。[source:5]",
+      "1.0で毒の拡散が変わり、対象が倒れたとき各毒は近くの敵1体へ広がる（旧：全ての敵へ広がる）。各毒は可能なら別々の敵へ広がる。混沌の継続ダメージデバフの拡散は変更なし。[source:5]",
+      "1.0でDecayが追加され、ジェムLv1〜20で1〜47のDecay/秒を付与する。[source:5]"
     ],
     "requirements": [
       "ジェムに表示された知性が必要。原石からの選択ティアは1。[source:1][source:3]"
@@ -627,6 +644,12 @@
         "url": "https://www.poe-vault.com/poe2/witch/lich/chaos-leveling-build",
         "checkedAt": "2026-10-16",
         "supports": "掲載育成ビルドでのコンテージョンの使い方と単体戦の操作。"
+      },
+      {
+        "name": "GGG公式：Path of Exile 2 1.0.0 パッチノート",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-12",
+        "supports": "コンテージョンの範囲効果・毒の拡散・Decayの1.0での変更。"
       }
     ]
   },
@@ -639,7 +662,8 @@
     "summary": "跳ねるグレネードを放ち、導火線が尽きると炎の爆発を起こすクロスボウ用アタック。掲載グレネード・ジェムリングの主力。",
     "effect": [
       "跳ねるグレネードを放ち、起爆時間（表示では3秒）の後に炎の爆発を起こす。[source:1]",
-      "物理ダメージの80%を火ダメージに変換する。クールダウンがあり、表示では3回分まで使える。[source:1]"
+      "物理ダメージの80%を火ダメージに変換する。クールダウンがあり、表示では3回分まで使える。[source:1]",
+      "1.0でヒート消費は5になった（旧15）。[source:5]"
     ],
     "requirements": [
       "クロスボウが必要。ジェムに表示された筋力と器用さが必要。原石からの選択ティアは1。[source:1][source:3]"
@@ -678,6 +702,12 @@
         "url": "https://maxroll.gg/poe2/build-guides/explosive-grenade-gas-grenade-mercenary-leveling-build-guide",
         "checkedAt": "2026-10-16",
         "supports": "掲載育成ビルドでのグレネードの使い分け。"
+      },
+      {
+        "name": "GGG公式：Path of Exile 2 1.0.0 パッチノート",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-12",
+        "supports": "エクスプローシブグレネードのヒート消費の1.0での変更（5へ）。"
       }
     ]
   },
@@ -1102,7 +1132,7 @@
     "aliases": [],
     "summary": "グレネードを使うたびに爆発のリズム（Explosive Rhythm）を得る、弾薬を撃てないユニーククロスボウ。",
     "effect": [
-      "グレネードスキルを2〜3回使うたびにExplosive Rhythmを1得る。10に達すると全て消費して、10秒間Explosive Fervourを得る。[source:1]",
+      "グレネードスキルを1〜2回使うたびにExplosive Rhythmを1得る（1.0で1〜2回へ変更。旧2〜3回）。10に達すると全て消費して、10秒間Explosive Fervourを得る。[source:1][source:4]",
       "弾薬の装填・発射ができない。この武器の命中には会心ダメージボーナスがない。[source:1]"
     ],
     "requirements": [
@@ -1136,6 +1166,12 @@
         "url": "https://poe2-build-navi-jp.github.io/guides/unique-gear/",
         "checkedAt": "2026-10-16",
         "supports": "ビルド別ユニーク装備ガイド（このサイト）での照合内容。グレネード・ジェムリング（DEADRABB1T版）のMid Endgameでの採用。"
+      },
+      {
+        "name": "GGG公式：Path of Exile 2 1.0.0 パッチノート",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-12",
+        "supports": "贖罪の爆発のリズムの獲得間隔の1.0での変更（1〜2回へ）。"
       }
     ]
   },
@@ -1148,7 +1184,8 @@
     "summary": "会心が二股に分かれる（Bifurcate）ユニーク槍。ツイスター・ジェムリングの会心移行で採用。",
     "effect": [
       "会心を二股に分ける（Bifurcates Critical Hits）。[source:1]",
-      "物理ダメージの追加と会心率・知性が付く。スキルのマナコストの10%をライフコストに変換する。[source:1]"
+      "物理ダメージの追加と会心率・知性が付く。スキルのマナコストの10%をライフコストに変換する。[source:1]",
+      "1.0で会心率は+4〜6%になった（旧+5〜8%）。[source:4]"
     ],
     "requirements": [
       "双頭の槍（Forked Spear）をベースとする。表示上の必要レベルは26、筋力17、器用さ38。[source:1][source:2]"
@@ -1181,6 +1218,12 @@
         "url": "https://poe2-build-navi-jp.github.io/guides/unique-gear/",
         "checkedAt": "2026-10-16",
         "supports": "ビルド別ユニーク装備ガイド（このサイト）での照合内容。ツイスター・ジェムリングのAtlas Progression〜Early Endgameでのアジスの標との組合せ。"
+      },
+      {
+        "name": "GGG公式：Path of Exile 2 1.0.0 パッチノート",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-12",
+        "supports": "タングルタンの会心率の1.0での変更（+4〜6%へ）。"
       }
     ],
     "slot": "槍"
@@ -1541,9 +1584,9 @@
     "englishName": "Guiding Palm of the Eye",
     "aliases": [],
     "slot": "セプター",
-    "summary": "スピリット100と冷気ダメージの上乗せを持つユニークセプター。ピュリティオブアイスを付与し、存在下の味方にも冷気のアタックダメージを与えます。",
+    "summary": "スピリット50（1.0で50%減。旧100。既存品は100のまま）と冷気ダメージの上乗せを持つユニークセプター。ピュリティオブアイスを付与します。",
     "effect": [
-      "スピリット100を持ち、スキル「ピュリティオブアイス」を付与する。[source:1][source:2]",
+      "スピリット50を持ち（1.0で50% reduced Spirit。旧100。既存品は100のまま）、スキル「ピュリティオブアイス」を付与する。[source:1][source:2][source:4]",
       "ダメージの25%を追加冷気ダメージとして獲得する。[source:1][source:2]",
       "存在下の味方に、15〜23から28〜35の追加アタック冷気ダメージを与える。[source:1][source:2]",
       "基礎ライフ自動回復の50%を存在下の味方に付与する。知性+20〜30、光半径25%増加、導きの凍結のシュラインの効果も持つ。[source:1][source:2]"
@@ -1592,6 +1635,12 @@
         "url": "https://poe2db.tw/jp/The_Arbiter_of_Ash",
         "checkedAt": "2026-11-03",
         "supports": "灰のアービターの冷気耐性-15%。"
+      },
+      {
+        "name": "GGG公式：Path of Exile 2 1.0.0 パッチノート",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-12",
+        "supports": "目の導きの掌のスピリットの1.0での変更（50% reduced Spirit）。"
       }
     ]
   },
