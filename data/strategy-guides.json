@@ -451,7 +451,7 @@
         "heading": "まずリーグ名を確認する",
         "paragraphs": [
           "Expeditionの解放やアイテムの案内を読む前に、現在のキャラクターがどのリーグにいるかを確認します。旧リーグの序盤攻略を、そのまま別リーグの手順として使うと迷う原因になります。",
-          "ここでは0.5.5系のStandard・Forbidden Rites・Runes of Aldurの違いを扱います。ボスごとの戦闘パターンや最適な稼ぎ方のランキングは含めません。"
+          "ここでは現行リーグ（Conquerors of Wraeclast）とスタンダードの違いを扱います。Forbidden RitesとRunes of Aldurは終了したリーグです。ボスごとの戦闘パターンや最適な稼ぎ方のランキングは含めません。"
         ],
         "bullets": []
       },
@@ -468,8 +468,8 @@
         "id": "anvil",
         "heading": "Verisium Anvilの解放条件",
         "paragraphs": [
-          "Runes of Aldur以外では、Act 4のThe Runeseekerを完了するとVerisium Anvilが解放されます。[source:1]",
-          "設備を使えない時は、クエストの完了状況と現在のリーグを照合してください。Runes of Aldurの序盤向け手順を、すべてのリーグに共通する解放方法として扱わないようにしましょう。"
+          "Act 4のThe Runeseekerを完了するとVerisium Anvilが解放されます。0.5.5ではRunes of Aldurだけ解放条件が異なっていましたが、このリーグは終了しました。[source:1]",
+          "設備を使えない時は、クエストの完了状況と現在のリーグを照合してください。終了したリーグの序盤向け手順を、現行リーグの解放方法として扱わないようにしましょう。"
         ],
         "bullets": []
       },
@@ -477,7 +477,7 @@
         "id": "tablets",
         "heading": "Expedition Tabletを探す前に",
         "paragraphs": [
-          "Expedition TabletはStandardとForbidden Ritesで入手でき、Runes of Aldurでは入手できません。[source:1]",
+          "Expedition Tabletは0.5.5時点ではStandardとForbidden Ritesで入手でき、Runes of Aldurでは入手できませんでした。Forbidden RitesとRunes of Aldurは終了したリーグです。1.0での入手先は、現行リーグでの確認が必要です。[source:1]",
           "Tabletが出ない場合、まず対象リーグか確認します。その上で通常のMapに適用する手順はWaystone・Tabletガイドを参照してください。ドロップする可能性があることと、次の周回で必ず得られることは別です。"
         ],
         "bullets": []
@@ -2117,7 +2117,7 @@
   },
   {
     "slug": "interlude-walkthrough",
-    "title": "間幕（幕間）攻略｜3地域の進め方・ボス・報酬とエンドゲーム解放",
+    "title": "間幕（幕間）攻略【0.5.5までの記録】｜3地域の進め方・ボス・報酬とエンドゲーム解放",
     "summary": "【正式版1.0で削除】PoE2の間幕（Interlude）をAct4クリア後から解説。オガム・ヴァスティリ・クリアールの順番、必須ルートと任意報酬、リサラ・アズマディなどのボス対策、3地域完了後のエンドゲーム移行を確認できます。",
     "category": "campaign",
     "actions": [
@@ -2711,7 +2711,7 @@
         "heading": "Expedition：爆破する順番を決め、海域を探索する",
         "paragraphs": [
           "Expedition（エクスペディション／探検）は、埋まった敵や宝箱を爆薬で掘り起こします。Remnantの効果は同じ爆薬とそれ以降の爆薬で出現する敵・宝箱へ及ぶため、爆破順が重要です。報酬を増やす効果だけでなく、敵へ追加される条件も上から読みましょう。[source:20]",
-          "0.5.5以降はStandardやForbidden Ritesでもコアコンテンツとして遊べます。Runes of AldurとはTabletやAnvilの解放条件に違いがあるため、リーグ別の入口は既存Expedition記事を確認してください。[source:7]"
+          "0.5.5以降はStandardやForbidden Ritesでもコアコンテンツとして遊べるようになりました。Forbidden RitesとRunes of Aldurは終了したリーグです。現行リーグはConquerors of Wraeclastです。リーグ別の入口は既存Expedition記事を確認してください。[source:7]"
         ],
         "bullets": [],
         "steps": [
@@ -2738,9 +2738,9 @@
       },
       {
         "id": "wildwood",
-        "heading": "Forbidden Rites限定：Sacred BloomからViridian Wildwoodへ",
+        "heading": "【終了したリーグの記録】Forbidden Rites限定：Sacred BloomからViridian Wildwoodへ",
         "paragraphs": [
-          "Forbidden RitesリーグではRitual報酬にSacred Bloomが現れます。AtlasのMapへ使うと、そのMapと接続しているMapにViridian Wildwoodを追加します。Standardを含む全リーグ共通の追加要素ではありません。[source:7][source:25]",
+          "この節は、終了した0.5.5のイベントリーグ「Forbidden Rites」の記録です。Forbidden RitesリーグではRitual報酬にSacred Bloomが現れました。AtlasのMapへ使うと、そのMapと接続しているMapにViridian Wildwoodを追加します。Standardを含む全リーグ共通の追加要素ではありませんでした。Sacred Bloomの1.0での存続は未確認です。[source:7][source:25]",
           "Wildwood内で光の道をたどり、Wispを集めてから元のMapへ戻ると、敵と報酬が強化されます。初めては低めの難度で変化を確認するのがおすすめです。旧Viridian Wildwood Unique Mapは無効化されているので、古い固有Mapの入手方法と混同しないでください。[source:7]"
         ],
         "bullets": [],
@@ -3192,7 +3192,7 @@
           "使う場所はMap DeviceのMap選択後の枠です。Waystoneを鑑定し、使用可能なTablet枠へ置いて起動します。同種のTabletを複数置けますが、追加コンテンツ不可のMapには使えません。起動前に表示される残り使用回数を確認しましょう。詳しい画面操作はWaystone・Tablet記事へ。[source:1][source:11]"
         ],
         "bullets": [
-          "Expedition Tabletは0.5.5時点ではStandardとForbidden Rites向けです。Runes of Aldurで同じ入手条件を想定しないでください。[source:12]",
+          "エクスペディションの石板（Expedition Tablet）は0.5.5時点ではStandardとForbidden Rites向けでした。Forbidden RitesとRunes of Aldurは終了したリーグです。1.0での入手先は、現行リーグでの確認が必要です。[12]",
           "使えない枠はグレー表示され、残り回数の表示も赤くなります。無理に別の枠へ入れるより、MapとTabletの条件を読み直しましょう。[source:11]"
         ],
         "steps": []
@@ -3337,7 +3337,7 @@
           "Sagaは「次に使うLogbook」に効果を付けるアイテムです。Medved、Vorana、Uhtred、OlrothのSagaは、公開する海域に対応ボスを保証します。インベントリで有効化してからLogbookを使う順番なので、次の1冊を決めてから準備しましょう。[source:28]"
         ],
         "bullets": [
-          "Aldur’s Sagaは0.5.5時点でRunes of Aldur以外では入手できません。Standard・Forbidden RitesのGrand Expeditionでは、そのModが自然出現する形です。[source:12]",
+          "Aldur’s Sagaは0.5.5時点でRunes of Aldur以外では入手できませんでした。Runes of Aldurは終了したリーグで、1.0での入手可否は未確認です。0.5.5ではStandard・Forbidden RitesのGrand Expeditionで、そのModが自然出現する形でした。[source:12]",
           "Grand Expedition内のBuried StrongboxにはCryptic Keyを使えません。0.5.5dで明確化された対象制限です。[source:11]"
         ],
         "steps": [
@@ -3367,7 +3367,7 @@
         ],
         "bullets": [
           "CrestはMedved’s Crest of the Circle、Vorana’s Crest of the Scythe、Uhtred’s Crest of the Chalice、Olroth’s Crest of the Sunの4系統。対応するレシピをAnvilで確認する。[source:29]",
-          "Runes of Aldur以外ではAct4のThe RuneseekerからAnvilを解放します。古いリーグ攻略の「Act1へ行く」をそのまま適用しないでください。[source:12]",
+          "Act4のルーンシーカー（The Runeseeker）からAnvilを解放します。0.5.5ではRunes of Aldurだけ解放条件が異なっていましたが、このリーグは終了しました。古いリーグ攻略の「Act1へ行く」をそのまま適用しないでください。[12]",
           "加工前に出力側の防御値とRunic Wardを比較し、今の装備より本当に使いやすくなるか確認するのがおすすめです。[source:29]"
         ],
         "steps": []
@@ -3434,9 +3434,9 @@
       },
       {
         "id": "sacred-bloom",
-        "heading": "Sacred Bloom：Forbidden RitesのAtlasへ使う",
+        "heading": "Sacred Bloom：【終了したリーグの記録】Forbidden RitesのAtlasへ使う",
         "paragraphs": [
-          "Sacred BloomはForbidden RitesリーグのRitual報酬に追加されたアイテムです。AtlasのMapへ使うと、そのMapと接続しているMapにViridian Wildwoodを追加します。StandardやRunes of Aldurでも同じように拾える共通素材ではありません。[source:12][source:34]"
+          "聖なる花（Sacred Bloom）は、終了した0.5.5のイベントリーグ「Forbidden Rites」のRitual報酬に追加されたアイテムです。AtlasのMapへ使うと、そのMapと接続しているMapにViridian Wildwoodを追加します。StandardやRunes of Aldurでも同じように拾える共通素材ではありませんでした。Sacred Bloomの1.0での存続は未確認です。[source:12][source:34]"
         ],
         "bullets": [],
         "steps": [
@@ -5297,7 +5297,7 @@
     "scope": "キャンペーン・試練のボスはサイト内の名前索引と各Act攻略の記事、エンドゲームのボスは各メカニクスの記事の出典を引き継いでいます（2026-11-28にまとめ）。",
     "verification": {
       "method": "サイト内の名前索引（data/name-index.json）と各攻略記事の出典を照合。",
-      "confirmed": "キャンペーン・試練のボス38体と、エンドゲームの主なボス7体の名前・英語名・場所。",
+      "confirmed": "キャンペーン・試練のボス39体と、エンドゲームの主なボス7体の名前・英語名・場所。",
       "unverified": "Act 5・6の最終ボス以外のボスの名前と戦い方。マップボスの全一覧は掲載していません。"
     },
     "sections": [
@@ -5496,7 +5496,7 @@
       },
       {
         "id": "act4",
-        "heading": "Act4のボス（4体）",
+        "heading": "Act4のボス（6体）",
         "paragraphs": [
           "Act4攻略の記事で扱っているボスです。任意ボスには、恒久的な強化がもらえるものがあります。[source:4]"
         ],
@@ -5518,6 +5518,14 @@
             [
               "キンの領主、クルトォグ（Krutog, Lord of Kin）",
               "キンの島から火山地帯へ進む手順。"
+            ],
+            [
+              "トーヴィアン（Torvian, Hand of the Saviour）",
+              "アラスタスのボス。武器部品を集めた後に戦い、倒すと発掘現場へ進める。"
+            ],
+            [
+              "ベネディクタス（Benedictus, First Herald of Utopia）",
+              "発掘現場のボス。倒した後に武器のイベントへ進む。"
             ],
             [
               "族長、タヴァカイ（Tavakai, the Chieftain）",
@@ -12370,7 +12378,7 @@
           ],
           "rows": [
             [
-              "キャンペーン・間幕が未完了",
+              "キャンペーン（Act 1〜6）が未完了",
               "必要な進行と恒久報酬を優先。高価な終盤素材を買って金策へ急がない。"
             ],
             [
@@ -20515,15 +20523,15 @@
   },
   {
     "slug": "leagues",
-    "title": "リーグとは｜ハードコア・SSFの違いと今遊べるリーグ（0.5.5）",
-    "metaDescription": "PoE2のリーグの仕組みを初心者向けに整理。0.5.5のチャレンジリーグ「Forbidden Rites」とスタンダード・ハードコア・SSFの違い、ハードコアで死んだ時の扱い、リーグの期間、1.0でのキャラクターの扱いを公式情報でまとめます。",
-    "summary": "リーグは、キャラクターとアイテムの経済が分かれた遊び場です。0.5.5で遊べるリーグ、ハードコアとSSFの違い、リーグの期間と1.0でのキャラクターの扱いを公式情報で確認します。",
+    "title": "リーグとは｜ハードコア・SSFの違いと今遊べるリーグ（1.0）",
+    "metaDescription": "PoE2のリーグの仕組みを初心者向けに整理。1.0のチャレンジリーグ「Conquerors of Wraeclast」とスタンダード・ハードコア・SSFの違い、ハードコアで死んだ時の扱い、リーグの期間と終了したForbidden Ritesの記録を公式情報でまとめます。",
+    "summary": "リーグは、キャラクターとアイテムの経済が分かれた遊び場です。1.0で遊べるリーグ、ハードコアとSSFの違い、リーグの期間と終了したForbidden Ritesの記録を公式情報で確認します。",
     "category": "basics",
-    "version": "参照：2026-11-27時点の公式情報（0.5.5）。1.0で新しいリーグが始まります",
-    "checkedAt": "2026-11-27",
+    "version": "1.0.0（2026-12-12確認）",
+    "checkedAt": "2026-12-12",
     "publishedAt": "2026-11-27",
-    "updatedAt": "2026-12-07",
-    "evidenceNote": "リーグの種類・期間・ハードコアの扱いはGGG公式の0.5.5パッチノートとForbidden Rites FAQで確認しました。チャレンジリーグとスタンダードの一般的な定義は、読んだ公式ページに書かれていなかったため、推測では補っていません。",
+    "updatedAt": "2026-12-12",
+    "evidenceNote": "リーグの種類・期間・ハードコアの扱いはGGG公式の1.0パッチノートとConquerors of Wraeclastの公式発表で確認しました。チャレンジリーグとスタンダードの一般的な定義は、読んだ公式ページに書かれていなかったため、推測では補っていません。Forbidden Ritesのチャレンジ報酬は0.5.5パッチノートに基づく過去の記録です。",
     "structuredCitations": true,
     "keywords": [
       "リーグ",
@@ -20535,6 +20543,7 @@
       "Hardcore",
       "SSF",
       "Solo Self-Found",
+      "Conquerors of Wraeclast",
       "Forbidden Rites",
       "Runes of Aldur",
       "プライベートリーグ",
@@ -20546,7 +20555,7 @@
     "actions": [
       "キャラクター選択画面で遊びたいリーグを選んでから新しいキャラクターを作る",
       "ハードコアで死んでも、同じリーグのスタンダード版で続けられる",
-      "1.0では新しいキャラクターで始める前提で、今のキャラクターの扱いを確認しておく"
+      "開催中のリーグと期間は、リーグごとの公式告知で確認する"
     ],
     "quickLinks": [
       {
@@ -20567,21 +20576,21 @@
       },
       {
         "href": "#end",
-        "label": "5. 期間と1.0"
+        "label": "5. 期間と過去のリーグ"
       }
     ],
-    "scope": "0.5.5のリーグの種類・期間・参加方法・ハードコアの扱い・プライベートリーグを、GGG公式の0.5.5パッチノート（2026年9月2日）とForbidden Rites FAQ（2026年8月30日）、1.0の公開告知（2026年8月25日）で確認しました（2026-11-27）。",
+    "scope": "1.0のリーグの種類・参加方法・ハードコアの扱い・プライベートリーグを、GGG公式の1.0パッチノート（2026年12月12日確認）とConquerors of Wraeclastの公式発表で確認しました（2026-12-12）。Forbidden Ritesのチャレンジ報酬は0.5.5パッチノートに基づく過去の記録です。",
     "verification": {
-      "method": "GGG公式の0.5.5パッチノート、Forbidden Rites FAQ、1.0の公開告知を照合。",
-      "confirmed": "Forbidden Ritesが新しい経済と専用チャレンジを持つ新リーグであること。スタンダード・ハードコア・SSFの版があること。ハードコア版で死ぬとスタンダード版で続けられること。プライベートリーグを作れること。1.0の公開まで続き、Runes of Aldurと一緒に終わること。以前のキャラクターが残っていること。1.0の公開日。",
-      "unverified": "リーグ終了時にキャラクターがどこへ移るか（読んだ公式ページに記載なし）、1.0公開時のリーグの構成の詳細。"
+      "method": "GGG公式の1.0パッチノート、Conquerors of Wraeclastの公式発表、0.5.5パッチノート（過去の記録の部分）を照合。",
+      "confirmed": "Conquerors of Wraeclastが1.0の新チャレンジリーグで、軍勢・城・指揮官の仕組みがあること。スタンダード・ハードコア・SSFの版があること。ハードコア版で死ぬとスタンダード版で続けられること。プライベートリーグを作れること。Forbidden Ritesが1.0の公開とともに終了したこと。Forbidden Ritesのチャレンジ2・4・6・8個の報酬（Locust Footprints・Locust Swarm Rare Finisher Effect・Wildwood Guardian Pet・Wildwood Affliction Level-up effect）。Conquerors of Wraeclastのチャレンジ2・4・6・8個の報酬（Lordsworn Armour Set）。",
+      "unverified": "リーグ終了時にキャラクターがどこへ移るか（読んだ公式ページに記載なし）、Conquerors of Wraeclastの終了時期。"
     },
     "sections": [
       {
         "id": "what",
         "heading": "リーグとは：経済が分かれた遊び場",
         "paragraphs": [
-          "PoE2のキャラクターは、どれかのリーグに属します。新しいリーグは新しい経済で始まり、そのリーグ専用のチャレンジと報酬があります。公式FAQは、0.5.5のForbidden Ritesについて「すべての新リーグと同じく、新しい経済と専用報酬付きのチャレンジがある」と説明しています。[source:2]",
+          "PoE2のキャラクターは、どれかのリーグに属します。新しいリーグは新しい経済で始まり、そのリーグ専用のチャレンジと報酬があります。公式パッチノートは、1.0のConquerors of Wraeclastについて「新しいチャレンジリーグで、新しいチャレンジがあり、チャレンジを2・4・6・8個達成するとLordsworn Armour Setの部位がもらえる」と説明しています。[source:1]",
           "リーグはキャラクター選択画面で選びます。遊ぶには、そのリーグで新しいキャラクターを作ります。[source:2]"
         ],
         "bullets": [
@@ -20599,38 +20608,40 @@
           }
         ],
         "sourceRefs": [
+          1,
           2
         ]
       },
       {
         "id": "now",
-        "heading": "0.5.5で遊べるリーグ",
+        "heading": "1.0で遊べるリーグ",
         "paragraphs": [
-          "0.5.5では、チャレンジリーグ「Forbidden Rites」が2026年9月4日に始まりました。以前のアーリーアクセス開始時やRunes of Aldurリーグのキャラクターも残っていて、Runes of Aldurリーグも引き続き遊べます。[source:1][source:2]"
+          "1.0では、チャレンジリーグ「Conquerors of Wraeclast」が2026年12月12日（日本時間）に始まりました。Varric（ヴァリック：仮訳）と傭兵たちに協力し、兵を集めて軍勢を作り、3つの勢力に分かれて100を超える城の支配を争います。70を超える新しい探索地点で兵の募集やミッションに挑戦できます。[source:1][source:2]"
         ],
         "table": {
-          "caption": "0.5.5のリーグ（公式情報）",
+          "caption": "1.0のリーグ（公式情報）",
           "headers": [
             "リーグ",
             "内容"
           ],
           "rows": [
             [
-              "Forbidden Rites",
-              "0.5.5のチャレンジリーグ。新しい経済と専用チャレンジ。スタンダード・ハードコア・SSFの版がある"
+              "Conquerors of Wraeclast",
+              "1.0のチャレンジリーグ。新しい経済と専用チャレンジ。軍勢・城・指揮官の仕組み。スタンダード・ハードコア・SSFの版がある"
             ],
             [
-              "Runes of Aldur",
-              "0.5のリーグ。1.0の公開まで続く"
+              "スタンダード",
+              "チャレンジリーグの仕組みがない、常設のリーグ"
             ],
             [
               "プライベートリーグ",
-              "Forbidden Ritesのプライベート版を作れる"
+              "Conquerors of Wraeclastのプライベート版を作れる"
             ]
           ]
         },
         "bullets": [
-          "0.5.5で、Runes of Aldurの内容（エクスペディション）はスタンダードを含む常設の要素になりました。[source:1]"
+          "Forbidden RitesとRunes of Aldurは終了したリーグです。1.0の公開とともに終わりました。[source:1]",
+          "開催中のリーグと期間は、リーグごとの公式告知で確認してください。"
         ],
         "sourceRefs": [
           1,
@@ -20641,8 +20652,8 @@
         "id": "variants",
         "heading": "ハードコアとSSF：ルールが違う版",
         "paragraphs": [
-          "Forbidden Ritesには、スタンダード・ハードコア・SSF（Solo Self-Found）の版があります。メカニクスとアイテムは同じです。[source:1]",
-          "ハードコア版は、同じリーグのスタンダード版につながっています。ハードコアで死ぬと、そのキャラクターはスタンダード版のForbidden Ritesで続けられます。[source:1]"
+          "Conquerors of Wraeclastには、スタンダード・ハードコア・SSF（Solo Self-Found）の版があります。メカニクスとアイテムは同じです。[source:1]",
+          "ハードコア版は、同じリーグのスタンダード版につながっています。ハードコアで死ぬと、そのキャラクターはスタンダード版のConquerors of Wraeclastで続けられます。[source:1]"
         ],
         "table": {
           "caption": "版の違い",
@@ -20680,12 +20691,13 @@
       },
       {
         "id": "challenges",
-        "heading": "チャレンジ：リーグ限定の報酬",
+        "heading": "チャレンジ：リーグ限定の報酬（Forbidden Ritesの記録）",
         "paragraphs": [
-          "チャレンジリーグには、そのリーグ専用のチャレンジがあります。0.5.5のForbidden Ritesでは、チャレンジを2・4・6・8個達成すると、リーグ限定の見た目の報酬がもらえます。[source:1]"
+          "チャレンジリーグには、そのリーグ専用のチャレンジがあります。1.0のConquerors of Wraeclastでは、チャレンジを2・4・6・8個達成するとLordsworn Armour Setの部位がもらえます。[source:1]",
+          "下の表は、終了した0.5.5のForbidden Ritesのチャレンジ報酬の記録です。現行リーグの報酬ではありません。[source:3]"
         ],
         "table": {
-          "caption": "Forbidden Ritesのチャレンジ報酬（0.5.5パッチノート）",
+          "caption": "Forbidden Ritesのチャレンジ報酬（0.5.5パッチノート・過去の記録）",
           "headers": [
             "達成数",
             "報酬（英語名）"
@@ -20710,17 +20722,19 @@
           ]
         },
         "bullets": [
-          "報酬の日本語名は未確認のため、英語名のまま載せています。"
+          "報酬の日本語名は未確認のため、英語名のまま載せています。",
+          "この表は過去の記録です。現行リーグの報酬は上の段落を確認してください。"
         ],
         "sourceRefs": [
-          1
+          1,
+          3
         ]
       },
       {
         "id": "end",
-        "heading": "リーグの期間と1.0",
+        "heading": "リーグの期間と過去のリーグ",
         "paragraphs": [
-          "Forbidden Ritesは1か月のイベントではなく、1.0の正式公開まで続き、Runes of Aldurと一緒に終わります。1.0は太平洋時間の12月11日（日本時間12月12日）に公開されます。[source:2][source:3]",
+          "Forbidden Ritesは1か月のイベントではなく、1.0の正式公開まで続き、Runes of Aldurと一緒に終わりました。1.0は太平洋時間の12月11日（日本時間12月12日）に公開されました。[source:4][source:5]",
           "リーグが終わったときにキャラクターがどこへ移るかは、今回読んだ公式ページには書かれていませんでした。アーリーアクセスのキャラクターの扱いは、公式Early Access FAQをもとに別のページでまとめています。"
         ],
         "links": [
@@ -20738,8 +20752,8 @@
           }
         ],
         "sourceRefs": [
-          2,
-          3
+          4,
+          5
         ]
       }
     ],
@@ -20749,12 +20763,16 @@
         "answer": "キャラクター選択画面でリーグを選び、そのリーグで新しいキャラクターを作ります。[source:2]"
       },
       {
+        "question": "今遊べるリーグは何ですか？",
+        "answer": "1.0のチャレンジリーグ「Conquerors of Wraeclast」です。Varricと傭兵たちに協力し、兵を集めて軍勢を作り、3つの勢力で100を超える城の支配を争います。[source:1][source:2]"
+      },
+      {
         "question": "ハードコアで死ぬとキャラクターは消えますか？",
         "answer": "消えません。同じリーグのスタンダード版に移り、そこで続けられます。[source:1]"
       },
       {
-        "question": "Forbidden Ritesはいつまでですか？",
-        "answer": "1.0の正式公開まで続き、Runes of Aldurと一緒に終わります。[source:2]"
+        "question": "Forbidden Ritesは今も遊べますか？",
+        "answer": "遊べません。1.0の正式公開（日本時間2026年12月12日）とともに終了しました。現行リーグはConquerors of Wraeclastです。[source:1]"
       },
       {
         "question": "SSFとハードコアは何が違いますか？",
@@ -20762,21 +20780,33 @@
       },
       {
         "question": "メンテナンスの情報はどこで見られますか？",
-        "answer": "公式フォーラムのパッチノートの欄（Early Access Patch Notes）に、「Server Maintenance」というスレッドで告知されます。例えば2026年10月21日の告知では、停止時間の目安は15〜20分でした。[source:4]"
+        "answer": "公式フォーラムのパッチノートの欄（Early Access Patch Notes）に、「Server Maintenance」というスレッドで告知されます。例えば2026年10月21日の告知では、停止時間の目安は15〜20分でした。[source:6]"
       }
     ],
     "sources": [
       {
+        "name": "GGG公式：Content Update 1.0.0 - Path of Exile 2: Full Release パッチノート（2026年12月12日確認）",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-12",
+        "supports": "Conquerors of Wraeclastが1.0の新チャレンジリーグであること。軍勢・城・指揮官の仕組み、3勢力、100を超える城、70を超える探索地点。スタンダード・ハードコア・SSFの版、メカニクスとアイテムが同じこと、プライベートリーグ、ハードコアで死ぬとスタンダード版に移ること。チャレンジ2・4・6・8個の報酬（Lordsworn Armour Set）。Forbidden RitesとRunes of Aldurの終了。"
+      },
+      {
+        "name": "GGG公式：ExileCon 2026 Announcements（2026年11月6日発表）",
+        "url": "https://www.pathofexile.com/forum/view-thread/4012710",
+        "checkedAt": "2026-12-12",
+        "supports": "Conquerors of Wraeclastの発表。Varricと傭兵、軍勢・城・指揮官の仕組み。"
+      },
+      {
         "name": "GGG公式：Content Update 0.5.5 - Path of Exile 2: Forbidden Rites パッチノート（2026年9月2日）",
         "url": "https://www.pathofexile.com/forum/view-thread/4000864",
         "checkedAt": "2026-11-27",
-        "supports": "スタンダード・ハードコア・SSFの版、メカニクスとアイテムが同じこと、プライベートリーグ、ハードコアで死ぬとスタンダード版に移ること、以前のキャラクターとRunes of Aldurリーグが残ること、Runes of Aldurの内容がスタンダードを含む常設になったこと。 チャレンジ2・4・6・8個の報酬（Locust Footprints・Locust Swarm Rare Finisher Effect・Wildwood Guardian Pet・Wildwood Affliction Level-up effect）。"
+        "supports": "チャレンジ2・4・6・8個の報酬（Locust Footprints・Locust Swarm Rare Finisher Effect・Wildwood Guardian Pet・Wildwood Affliction Level-up effect）。（過去の記録）"
       },
       {
         "name": "GGG公式：Forbidden Rites FAQ（2026年8月30日）",
         "url": "https://www.pathofexile.com/forum/view-thread/4000430",
         "checkedAt": "2026-11-27",
-        "supports": "新リーグは新しい経済と専用チャレンジを持つこと、キャラクター選択画面での参加方法、開始日時（9月4日）、1.0公開まで続きRunes of Aldurと一緒に終わること、プライベートリーグ。"
+        "supports": "新リーグは新しい経済と専用チャレンジを持つこと、キャラクター選択画面での参加方法、開始日時（9月4日）、1.0公開まで続きRunes of Aldurと一緒に終わること、プライベートリーグ。（過去の記録）"
       },
       {
         "name": "GGG公式：Path of Exile 2 Fully Releases on December 11!（2026年8月25日）",
@@ -20792,6 +20822,10 @@
       }
     ],
     "related": [
+      {
+        "href": "/poe2-1-0/conquerors-of-wraeclast/",
+        "label": "新リーグConquerors of Wraeclastの仕組み"
+      },
       {
         "href": "/poe2-1-0/carry-over/",
         "label": "1.0でキャラは引き継げる？"
@@ -20825,6 +20859,10 @@
       {
         "date": "2026-12-07",
         "summary": "メンテナンス情報の確認先をよくある質問に追加。"
+      },
+      {
+        "date": "2026-12-12",
+        "summary": "現行リーグをConquerors of Wraeclastへ全面書き換え。Forbidden Ritesのチャレンジ報酬は過去の記録として残す。"
       }
     ]
   },
@@ -22239,7 +22277,7 @@
         "paragraphs": [
           "神殿は、寺院の制御盤を開いて「部屋のカード」を配置し、神殿そのものを組み立ててから中を進む形式です。今回の制御盤の画面では、配置の表示が6/60、メダリオンは6/6と表示されていました。",
           "部屋を1つ完了すると進行し、メダリオンで次の部屋を追加できます。今回の画面では、部屋の完了時に「ウロモティのメダリオン」が現れ、「以下の部屋を追加：宝物庫」「クリックしてアルヴァを呼ぶ」と表示されました。",
-          "入場の流れも公開データで確認できます。各地にある「古代のビーコン」のエンカウントを終えると「エネルギーを与えられたクリスタル」が得られ、6個集めるとヴァールの遺跡にある寺院の制御盤を起動して神殿を開けます。キャンペーンではAct 3で現在の神殿（失われた神殿）が、幕間（Interludes）のビーコンで過去の神殿（アッツィリの神殿）が解放され、エンドゲームではマップでビーコンを探してクリスタルを集める流れです。[source:3][source:6]",
+          "入場の流れも公開データで確認できます。各地にある「古代のビーコン」のエンカウントを終えると「エネルギーを与えられたクリスタル」が得られ、6個集めるとヴァールの遺跡にある寺院の制御盤を起動して神殿を開けます。キャンペーンではAct 3で現在の神殿（失われた神殿）が解放されます。0.5.5では幕間（Interludes）のビーコンで過去の神殿（アッツィリの神殿）が解放されましたが、間幕は1.0で削除されたため、1.0での過去の神殿の解放方法は未確認です。エンドゲームではマップでビーコンを探してクリスタルを集める流れです。[source:3][source:6]",
           "神殿のレベルは、クリスタルを集めたエリアのレベルで決まります（公式アナウンス）。また0.5.0以降、クリスタルの所持上限は全プレイヤー60個、メダリオンの上限は6個が初期値になりました。今回の制御盤の表示（配置6/60、メダリオン6/6）は、この上限と一致します。[source:6]"
         ],
         "screenshots": [
