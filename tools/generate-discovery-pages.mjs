@@ -226,7 +226,7 @@ const noteRows = [
   ["PoE2 初心者おすすめ", "/beginner-guide/", "beginner_build"],
   ["PoE2 リーグスターター", "/league-starter/", "league_starter"],
   ["PoE2 1.0", "/poe2-1-0/", "poe2_1_0"],
-  ["PoE2 0.5.5ビルド", "/guides/poe2-0-5-5-builds/", "poe2_0_5_5"],
+  ["PoE2 1.0ビルド", "/guides/poe2-0-5-5-builds/", "poe2_0_5_5"],
   ["PoE2 Forbidden Rites初心者", "/guides/forbidden-rites-beginner/", "forbidden_rites_beginner"],
   ["PoE2 火力が出ない", "/guides/increase-damage/", "low_damage"],
   ["PoE2 すぐ死ぬ", "/guides/why-i-die/", "dying_too_much"],
