@@ -13,7 +13,7 @@ assert(guide.sources.length>=5,'Explicit sources');assert(guide.faq.length>=3);
 assert.equal(article.querySelectorAll('.content-action li').length,3);
 assert(article.querySelector('.guide-toc details')||article.querySelector('details.guide-toc'));
 assert(article.querySelector('a[href="/guides/act-4-walkthrough/"]'),'間幕 to Act4');
-assert(act4.querySelector('a[href="/guides/interlude-walkthrough/"]'),'Act4 to 間幕');
+assert(!act4.querySelector('a[href="/guides/interlude-walkthrough/"]'),'Act4 no longer links to the removed Interlude (1.0)');assert(act4.querySelector('a[href="/guides/act-3-walkthrough/"]'),'Act4 to Act3');
 assert(hub.querySelector('.guide-featured a[href="/guides/interlude-walkthrough/"]'),'Compact featured route');
 assert(hub.querySelector('#campaign a[data-guide-card][href="/guides/interlude-walkthrough/"]'),'Campaign card');
 assert(article.querySelector('a[href="/guides/"]'),'Return to hub');
@@ -21,5 +21,5 @@ assert.equal(article.querySelector('link[rel=canonical]').href,'https://poe2-bui
 assert(read('sitemap.xml').includes('/guides/interlude-walkthrough/</loc>'));
 assert(!read('sitemap.xml').includes('/tests/'));
 const qa=new JSDOM(read('tests/mobile.html')).window.document;assert.equal(qa.querySelector('meta[name=robots]').content,'noindex,nofollow');
-const endgame=new JSDOM(read('guides/after-campaign/index.html')).window.document;assert(endgame.querySelector('a[href="/guides/interlude-walkthrough/"]'));assert(article.querySelector('a[href="/guides/after-campaign/"]'));
-console.log('PASS: 間幕 content depth, distinct search intent, Act4↔間幕 and hub navigation, canonical, sitemap and QA noindex');
+const endgame=new JSDOM(read('guides/after-campaign/index.html')).window.document;assert(!endgame.querySelector('a[href="/guides/interlude-walkthrough/"]'),'after-campaign no longer links to the removed Interlude (1.0)');assert(endgame.querySelector('a[href="/guides/act-4-walkthrough/"]'),'after-campaign to Act4');assert(article.querySelector('a[href="/guides/after-campaign/"]'));
+console.log('PASS: 間幕 content depth, distinct search intent, Act4/after-campaign no longer link to the removed Interlude, hub navigation, canonical, sitemap and QA noindex');
