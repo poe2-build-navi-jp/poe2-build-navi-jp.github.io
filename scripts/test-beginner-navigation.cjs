@@ -41,7 +41,7 @@ assert(homeSections.indexOf(cta) < homeSections.indexOf(home.getElementById('qui
   'resume controls must follow the beginner CTA');
 assert(homeSections.indexOf(home.getElementById('quick-start')) < homeSections.indexOf(home.getElementById('recent-changes')),
   'recent changes must remain after resume controls');
-assert.equal(home.querySelectorAll('[data-class-slug]').length, 8, 'all class choices stay on home');
+assert.equal(home.querySelectorAll('[data-class-slug]').length, 10, 'all class choices stay on home');
 
 const quickSection = only(beginner, 'section#purpose-picks');
 const featuredSection = only(beginner, 'section#featured-builds');

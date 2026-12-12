@@ -76,7 +76,7 @@ assert(!/class="(?:purpose-card|discovery-card)"/.test(index), "homepage must no
 assert((beginnerLanding.match(/class="purpose-card"/g) || []).length === 5, "beginner page must retain five quick choices");
 assert((beginnerLanding.match(/class="discovery-card"/g) || []).length === 6, "beginner page must retain six featured choices");
 assert(beginnerLanding.indexOf('id="purpose-picks"') < beginnerLanding.indexOf('id="featured-builds"'), "beginner page must show quick choices before detailed comparison");
-assert(index.includes("PoE2攻略・おすすめビルド（0.5.5）｜職業別・初心者向け") && index.includes("現在Lvを入力して"), "homepage search intent/action message missing");
+assert(index.includes("PoE2攻略・おすすめビルド（1.0.0対応確認中）｜職業別・初心者向け") && index.includes("現在Lvを入力して"), "homepage search intent/action message missing");
 assert(index.includes(shownTitle055("PoE2攻略・おすすめビルド（0.5.5）｜職業別比較・Lv別育成ガイド")), "homepage CTR-focused title missing");
 assert(index.includes("PoE2の日本語ビルドガイド。召喚・弓・近接など、好きな戦い方で初心者向けビルドを比較。"), "homepage Japanese build-site description missing");
 const homeRoutes = index.match(/<p id="home-build-routes">([\s\S]*?)<\/p>/)?.[1] || "";
@@ -94,8 +94,8 @@ assert((beginnerLanding.match(/class="build-tags"/g) || []).length === 6, "begin
 assert((index.match(/現在Lvから今やることを見る/g) || []).length <= 2, "homepage primary CTA must not be repeated excessively");
 assert(index.indexOf('id="quick-class"') < index.indexOf('id="quick-build"') && index.indexOf('id="quick-build"') < index.indexOf('id="quick-level"'), "homepage flow must be class -> build -> level");
 assert(buildList.includes('id="class-choices"'), "build catalog class-first choices missing");
-assert(buildList.includes("<h1>PoE2 0.5.5 職業別ビルド一覧</h1>"), "build catalog search-focused H1 missing");
-assert(buildList.includes(shownTitle055("PoE2職業別ビルド一覧（0.5.5）｜主力スキル・操作・SSFで比較")), "build catalog count-free title missing");
+assert(buildList.includes("<h1>PoE2職業別ビルド一覧（1.0.0対応確認中）</h1>"), "build catalog search-focused H1 missing");
+assert(buildList.includes("<title>PoE2職業別ビルド一覧（1.0.0対応確認中）｜主力スキル・操作・SSFで比較</title>"), "build catalog count-free title missing");
 assert(!/ビルド\d+(?:選|本)/.test(buildList), "build catalog must not hardcode build count in SEO copy");
 assert(detailJs.includes('byId("gear-check-link")') && detailJs.includes("history.replaceState"), "level changes must update the gear-check link and shareable URL");
 assert(styles.includes("align-items:start") && styles.includes(".level-card{align-self:start"), "build hero must not stretch the level card");
@@ -160,7 +160,7 @@ for (const classData of classes) {
     const page = await read(pagePath);
     assert(page.includes(`<link rel="canonical" href="https://poe2-build-navi-jp.github.io/classes/${classData.slug}/">`), `${pagePath}: canonical mismatch`);
     assert(page.includes("このビルドで育てる"), `${pagePath}: build CTA missing`);
-    assert(page.includes(`<h1>PoE2 ${classData.name}おすすめビルド・育成｜0.5.5</h1>`), `${pagePath}: search-focused class H1 missing`);
+    assert(page.includes(`<h1>PoE2 ${classData.name}おすすめビルド・育成｜1.0.0対応確認中</h1>`), `${pagePath}: search-focused class H1 missing`);
     assert(page.includes(`${classData.name}の序盤Lv1〜30の育て方`), `${pagePath}: early leveling guide missing`);
     assert(page.includes("/leveling/"), `${pagePath}: leveling hub link missing`);
     assert(page.includes("パッチ確認"), `${pagePath}: patch-only check status missing`);
@@ -202,10 +202,10 @@ for (const page of ["builds/", "classes/", "leveling/", "gear-check/", "class-ch
   try { await access(resolve(root, page, "index.html")); } catch { failures.push(`missing: ${page}index.html`); }
 }
 for (const page of [
-  ["tier-list/", "PoE2 0.5.5初心者向けビルドTier"],
+  ["tier-list/", "PoE2初心者向けビルドTier（1.0.0対応確認中）"],
   ["league-starter/", "PoE2リーグスターター・序盤おすすめビルド"],
   ["leveling/", "PoE2レベリングガイド｜現在Lvから次にやること"],
-  ["best-builds/", "PoE2 最強ビルド｜0.5.5の目的別おすすめ比較"],
+  ["best-builds/", "PoE2 最強ビルド｜1.0.0対応確認中の目的別おすすめ比較"],
   ["poe2-1-0/", "PoE2 1.0はいつ？正式リリース・無料化の確定情報"]
 ]) {
   const html = await read(`${page[0]}index.html`);

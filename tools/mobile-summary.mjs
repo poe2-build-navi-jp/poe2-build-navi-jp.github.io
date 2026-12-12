@@ -50,7 +50,7 @@ export function applyMobileSummary(html, beginner) {
     const cta = d.querySelector('#purpose-picks');
     if (cta) cta.classList.add('compact-entry');
     const classSection = d.querySelector('#choose-class');
-    disclose(classSection, [classSection?.querySelector('.class-helper'), classSection?.querySelector('#class-grid')], '8職業の特徴とビルドを見る');
+    disclose(classSection, [classSection?.querySelector('.class-helper'), classSection?.querySelector('#class-grid')], '10職業の特徴とビルドを見る');
     const recent = d.querySelector('#recent-changes');
     disclose(recent, [...recent.children].filter(n => n.tagName !== 'H2'), '変更内容と資料確認日を開く');
     const quality = d.querySelector('[aria-labelledby="quality-title"]');

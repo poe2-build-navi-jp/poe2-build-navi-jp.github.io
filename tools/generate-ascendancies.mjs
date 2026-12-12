@@ -85,7 +85,7 @@ for(const c of classes){
  const file=resolve(root,`classes/${c.slug}/index.html`);let html;try{html=await readFile(file,'utf8');}catch{continue;}
  const own=list.filter(a=>a.classSlug===c.slug);if(!own.length)continue;
  html=html.replace(/<!-- ascendancy-links:start -->[\s\S]*?<!-- ascendancy-links:end -->/g,'');
- const block=`<!-- ascendancy-links:start --><section class="content-section" id="ascendancies"><h2>${esc(c.name)}のアセンダンシー</h2><ul>${own.map(a=>`<li><a href="${path(a)}">${esc(label(a))}</a>：${esc(a.theme)}</li>`).join('')}</ul><p><a href="/ascendancies/">全22アセンダンシーの一覧とTier評価</a></p></section><!-- ascendancy-links:end -->`;
+ const block=`<!-- ascendancy-links:start --><section class="content-section" id="ascendancies"><h2>${esc(c.name)}のアセンダンシー</h2><ul>${own.map(a=>`<li><a href="${path(a)}">${esc(label(a))}</a>：${esc(a.theme)}</li>`).join('')}</ul><p><a href="/ascendancies/">全31アセンダンシーの一覧とTier評価</a></p></section><!-- ascendancy-links:end -->`;
  html=html.replace('</main>',block+'</main>');await writeFile(file,html);
 }
 console.log(`Generated ${list.length} ascendancy pages and the hub.`);

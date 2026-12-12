@@ -49,12 +49,12 @@ const schema=[{'@context':'https://schema.org','@type':'CollectionPage',name:tit
 const header='<header class="site-header"><a class="brand" href="/" aria-label="POE2ビルドナビ ホーム"><span class="brand-mark" aria-hidden="true">P2</span><span>POE2<br>ビルドナビ</span></a><nav class="site-nav page-nav" aria-label="メインメニュー"><a href="/guides/" aria-current="page">攻略ガイド</a><a href="/beginner-builds/">初心者おすすめ</a><a href="/builds/">ビルド</a><a href="/leveling/">レベリング</a><a href="/beginner-guide/">初心者ガイド</a></nav></header>';
 const route=slug=>seen.has(slug)?entry(slug).path:'/beginner-guide/';
 const roadmap=[['01','始める','職業とビルドを決める','/beginner-guide/'],['02','育てる','キャンペーンを進める',route(seen.has('act-1-walkthrough')?'act-1-walkthrough':seen.has('campaign-progression')?'campaign-progression':'campaign-route')],['03','整える','試練・装備を確認する',route(seen.has('ascendancy-trials')?'ascendancy-trials':'trial-of-chaos')],['04','広げる','エンドゲームへ進む','/guides/after-campaign/']];
-const actLinks=[['act-1-walkthrough','Act1'],['act-2-walkthrough','Act2'],['act-3-walkthrough','Act3'],['act-4-walkthrough','Act4'],['interlude-walkthrough','間幕']].filter(([slug])=>seen.has(slug));
+const actLinks=[['act-1-walkthrough','Act1'],['act-2-walkthrough','Act2'],['act-3-walkthrough','Act3'],['act-4-walkthrough','Act4']].filter(([slug])=>seen.has(slug));
 const featured=actLinks.length?`<div class="guide-featured"><span>CAMPAIGN</span><div>${actLinks.map(([slug,label])=>`<a href="/guides/${slug}/">${label}攻略 →</a>`).join('')}</div></div>`:'';
 // Purpose-based entrances only point to existing sections or published routes.
 const entrances=[
  ['#beginner','01','はじめての方へ','職業選びから育成の流れまで'],
- ['#campaign','02','Act別に進める','Act1〜4・間幕・恒久報酬'],
+ ['#campaign','02','Act別に進める','Act1〜6・恒久報酬'],
  ['#problems','03','困りごとを解決','死亡・火力・マナ・ボス対策'],
  ['#basics','04','装備・ビルドを整える','ジェム・耐性・装備選び'],
  ['#trials','05','試練・転職に挑む','アセンダンシーと混沌の試練'],

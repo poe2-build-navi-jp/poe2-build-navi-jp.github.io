@@ -92,7 +92,7 @@ function openRuntime(entry, hash = '') {
     '#real-example > details[data-mobile-summary]'
   ]) disclosure(home, selector);
   assert.equal(home.querySelectorAll('#build-answers .info-card > details[data-mobile-summary]').length, 3);
-  assert.equal(home.querySelectorAll('#class-grid [data-class-slug]').length, 8);
+  assert.equal(home.querySelectorAll('#class-grid [data-class-slug]').length, 10);
   assert(home.querySelector('#class-grid').closest('details[data-mobile-summary]'));
   assert(home.querySelector('#quick-start').compareDocumentPosition(home.querySelector('#recent-changes')) & 4, 'Collapsed changes follow the primary resume flow');
   assert(home.querySelector('#recent-changes').compareDocumentPosition(home.querySelector('#choose-class')) & 4, 'Recent-change markers retain their original generator position');

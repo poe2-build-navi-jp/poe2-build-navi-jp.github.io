@@ -85,6 +85,6 @@ const uniqueIds = [...new Set(comparison.candidates.map(candidate => candidate.i
 assert.equal(collection.mainEntity.numberOfItems, uniqueIds.length);
 assert.equal(collection.mainEntity.itemListElement.length, uniqueIds.length);
 assert(!schema.some(item => ['FAQPage','AggregateRating','Review'].includes(item['@type'])), 'No rich-result or rating claims are manufactured');
-assert.match(read('tier-list/index.html'), /PoE2 0.5.5初心者向けビルドTier/);
+assert.match(read('tier-list/index.html'), /PoE2初心者向けビルドTier（1.0.0対応確認中）/);
 console.log('PASS: visible build-search answers, scoped candidates and dates, budget/SSF separation, source links, native disclosure, intent ownership and unranked schema');
 })().catch(error => { console.error(error); process.exit(1); });

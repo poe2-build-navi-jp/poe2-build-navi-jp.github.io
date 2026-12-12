@@ -24,7 +24,7 @@ const TROUBLE=[['すぐ死ぬ','/guides/why-i-die/'],['火力が出ない','/gui
 const BASICS=[['スキルジェム','/guides/skill-gems/'],['サポートジェム','/guides/support-gems/'],['装備の見方','/guides/equipment-basics/'],['キャンペーン終了後','/guides/after-campaign/']];
 const ACTS=[['Act 1','/guides/act-1-walkthrough/'],['Act 2','/guides/act-2-walkthrough/'],['Act 3','/guides/act-3-walkthrough/'],['Act 4','/guides/act-4-walkthrough/']];
 const ACT_LINKS=ACTS.map(([label,url])=>[`${label}攻略`,url]);
-const HUB_LINKS=[['Forbidden Rites初心者ガイド','/guides/forbidden-rites-beginner/'],['1.0のビルド対応状況','/poe2-1-0/build-status/']];
+const HUB_LINKS=[['1.0の始め方','/poe2-1-0/how-to-start/'],['1.0のビルド対応状況','/poe2-1-0/build-status/']];
 const ACT_HUB_LINKS=ACTS.slice(0,4).map(([label,url])=>[`${label}攻略`,url]);
 const HUBS={'league-starter/index.html':HUB_LINKS,'tier-list/index.html':HUB_LINKS,'best-builds/index.html':HUB_LINKS,'leveling/index.html':[['キャンペーン終了後にすること','/guides/after-campaign/'],...HUB_LINKS,...ACT_HUB_LINKS],'guides/campaign-progression/index.html':ACT_HUB_LINKS};
 const strip=html=>html.replace(/<!-- term-links:start -->[\s\S]*?<!-- term-links:end -->/g,'').replace(/<!-- trouble-guides:start -->[\s\S]*?<!-- trouble-guides:end -->/g,'');

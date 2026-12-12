@@ -14,7 +14,7 @@ assert.equal(article.querySelectorAll('.content-action li').length,3);
 assert(article.querySelector('.guide-toc details')||article.querySelector('details.guide-toc'));
 assert(article.querySelector('a[href="/guides/act-4-walkthrough/"]'),'間幕 to Act4');
 assert(!act4.querySelector('a[href="/guides/interlude-walkthrough/"]'),'Act4 no longer links to the removed Interlude (1.0)');assert(act4.querySelector('a[href="/guides/act-3-walkthrough/"]'),'Act4 to Act3');
-assert(hub.querySelector('.guide-featured a[href="/guides/interlude-walkthrough/"]'),'Compact featured route');
+assert(!hub.querySelector('.guide-featured a[href="/guides/interlude-walkthrough/"]'),'Compact featured route no longer links to the removed Interlude (1.0)');
 assert(hub.querySelector('#campaign a[data-guide-card][href="/guides/interlude-walkthrough/"]'),'Campaign card');
 assert(article.querySelector('a[href="/guides/"]'),'Return to hub');
 assert.equal(article.querySelector('link[rel=canonical]').href,'https://poe2-build-navi-jp.github.io/guides/interlude-walkthrough/');
