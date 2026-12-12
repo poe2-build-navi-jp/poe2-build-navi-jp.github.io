@@ -34,7 +34,7 @@ for(const file of await pages(root)){
  if(!/<meta name="robots" content="index/.test(html))continue;
  if(!html.includes(`<link rel="canonical" href="${site.baseUrl}${path}">`))continue;
  const title=unesc(html.match(/<title>([^<]*)<\/title>/)?.[1]??path).replace(/｜POE2ビルドナビ$/,'');
- entries.push({path,title});
+ entries.push({path,title:path==='/guides/interlude-walkthrough/'?`${title}（0.5.5までの記録）`:title});
 }
 entries.sort((a,b)=>a.path.localeCompare(b.path));
 const used=new Set();
