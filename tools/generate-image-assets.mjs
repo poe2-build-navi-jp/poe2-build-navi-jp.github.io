@@ -63,7 +63,7 @@ await mkdir(resolve(out, "builds"), { recursive: true });
 await mkdir(resolve(out, "og"), { recursive: true });
 
 await guideVisual("PoE2 初心者おすすめビルド", "遊び方から最初の1体を選ぶ早見図", [
-  {label:"遠距離",title:byId("ranger-ice-shot-deadeye").name,detail:"Lv31で主力へ切替",color:"#79b7dd"},
+  {label:"遠距離",title:byId("ranger-ice-shot-deadeye").name,detail:"Lv14で主力へ切替",color:"#79b7dd"},
   {label:"耐久",title:byId("warrior-shield-wall-smith").name,detail:"盾を軸に育成",color:"#9fb6c8"},
   {label:"ミニオン",title:byId("witch-minion-infernalist").name,detail:"位置取りへ集中",color:"#b28adb"},
   {label:"継続ダメージ",title:byId("witch-ed-contagion-lich").name,detail:"序盤から段階別に育成",color:"#85c7a3"}

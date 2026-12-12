@@ -64,7 +64,7 @@ const featured = discovery.featuredBuildIds.map(byId);
 const featuredHtml = `<section id="featured-builds" class="section featured-builds" aria-labelledby="featured-title"><div class="section-head"><p class="section-kicker">BEGINNER PICKS / 詳細比較</p><h2 id="featured-title">初心者におすすめのビルド</h2><p><b>詳細比較用：</b>おすすめ理由・弱点・操作・SSFを見比べてから選べます。</p></div><div class="discovery-grid">${featured.map((build) => compactBuildCard(build, undefined, discovery.featuredBuildTags?.[build.id] ?? [])).join("")}</div><div class="section-cta"><a class="button" href="/builds/">全${builds.length}ビルドを見る</a><a class="button-secondary" href="/tier-list/">目的別Tierを見る</a><a class="button-secondary" href="/league-starter/">リーグスターターを見る</a></div></section>`;
 const topChoices = `<section id="purpose-picks" class="section section-soft" aria-labelledby="purpose-picks-title"><div class="section-head"><p class="section-kicker">QUICK ANSWER / 即決</p><h2 id="purpose-picks-title">PoE2おすすめビルド5選｜迷ったら戦い方で選ぶ</h2><p>初めてなら召喚、弓、近接、魔法、継続ダメージから選びます。各候補の向いている人・弱点・主力への切替時期を確認してから、現在Lvの育成手順へ進んでください。</p></div><div class="purpose-grid">${[
   choiceCard("初心者・安全重視", "witch-minion-infernalist", "ミニオンに攻撃を任せやすく、自分は回避と位置取りへ集中できます。"),
-  choiceCard("弓で遊びたい", "ranger-ice-shot-deadeye", "Lv31からアイスショットへ切り替える時期と、序盤の育成手順が明確です。"),
+  choiceCard("弓で遊びたい", "ranger-ice-shot-deadeye", "Lv14からアイスショットへ切り替える時期と、序盤の育成手順が明確です。"),
   choiceCard("近接で遊びたい", "monk-whirling-assault", "移動しながら攻撃でき、Lv41の主力切替まで段階別に確認できます。"),
   choiceCard("魔法で遊びたい", "sorceress-spark-stormweaver", "Lv1から同じSparkを撃ち続けられ、操作の簡単さも原典に明記されています。Endgameの自動発動コメットにはSpirit 121以上が必要です。"),
   choiceCard("継続ダメージ", "witch-ed-contagion-lich", "継続ダメージを広げる構成。SSFでの完成形は未確認です。")
@@ -139,7 +139,7 @@ const tierSections = ["S", "A", "B", "C"].map((tier) => {
 }).join("");
 
 const tierChoices = `<section class="content-action choice-summary"><h2>結論だけ知りたい人向け</h2><div class="purpose-grid">${[
-  choiceCard("初心者・弓", "ranger-ice-shot-deadeye", "序盤からLv31のアイスショット切替まで手順が明確です。"),
+  choiceCard("初心者・弓", "ranger-ice-shot-deadeye", "序盤からLv14のアイスショット切替まで手順が明確です。"),
   choiceCard("安全性重視", "warrior-shield-wall-smith", "盾を軸に育成でき、主力へ移るLv22も確認できます。"),
   choiceCard("召喚で安全に", "witch-minion-infernalist", "攻撃をミニオンへ任せ、回避と位置取りへ集中しやすい構成です。"),
   choiceCard("近接・機動力", "monk-whirling-assault", "移動攻撃を使い、近接でテンポよく進めたい人向けです。")
@@ -151,7 +151,7 @@ await writeFile(resolve(root, "tier-list/index.html"), shell({ title: "PoE2 0.5.
 const starterCards = builds.filter((build) => build.leagueStarter).map((build) => `<article class="starter-card"><div><p class="build-meta">${esc(build.className)} / ${esc(build.ascendancy)}</p><h2>${esc(build.name)}</h2><p>${esc(build.audience)}</p><ul><li>主力：${esc(build.mainSkill)}</li><li>操作：${esc(build.difficulty)}</li><li>SSF：${esc(build.reviewedFacts?.ssfNote || (build.ssf === true ? "確認済み" : "未確認"))}</li></ul><p><b>序盤の使いやすさ：</b>${esc(build.levelingStages[0].label)}は${esc(build.levelingStages[0].mainSkill)}で進めます。</p><p><b>先に知る弱点：</b>${esc(build.weaknesses[0])}</p></div><a class="button" href="${buildUrl(build)}?level=1#roadmap">${esc(build.levelingStages[0].label)}の育成を見る</a></article>`).join("");
 const starterChoices = `<section class="content-action choice-summary"><h2>迷ったらこの候補</h2><div class="purpose-grid">${[
   choiceCard("初心者", "witch-minion-infernalist", "ミニオンへ攻撃を任せやすく、回避へ集中できます。"),
-  choiceCard("弓", "ranger-ice-shot-deadeye", "序盤構成とLv31の主力切替が明確です。"),
+  choiceCard("弓", "ranger-ice-shot-deadeye", "序盤構成とLv14の主力切替が明確です。"),
   choiceCard("近接・耐久", "warrior-shield-wall-smith", "盾を使い、耐久を意識して進めたい人向けです。"),
   choiceCard("SSF", "witch-minion-infernalist", "原典がSSF向けの序盤からEndgameまでの育成を案内しています。")
 ].join("")}</div></section>`;
