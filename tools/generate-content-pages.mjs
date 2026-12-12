@@ -46,10 +46,14 @@ const usageInBuilds = (term) => {
   }
   return out.length ? `<h2>掲載ビルドの手順での使われ方</h2><p>掲載ビルドの育成手順から、「${esc(term.term)}」に触れている記述を抜き出しました。定義だけでなく、実際の育成のどの場面で関係するかを確認できます。</p><ul>${out.map(([build, items]) => `<li><a href="/builds/${build.classSlug}/${build.slug}/">${esc(build.name)}</a><ul>${items.map(([label, s]) => `<li>${esc(label)}：${esc(s)}</li>`).join("")}</ul></li>`).join("")}</ul>` : "";
 };
+// 1.0で廃止された間幕（Interlude）の攻略ガイドは、辞典ページの「この用語を扱うガイド」には出さない。
+// （間幕自体は0.5.5の記録としてページは残るが、現行の用語解説の参照先にはならない）
+const EXCLUDED_GUIDE_SLUGS=new Set(['interlude-walkthrough']);
 const usageInGuides = (term) => {
   const keys = termKeys(term);
   const out = [];
   for (const g of stratGuides) {
+    if (EXCLUDED_GUIDE_SLUGS.has(g.slug)) continue;
     const texts = [g.summary || "", ...(g.sections || []).flatMap((s) => [...(s.paragraphs || []), ...(s.bullets || [])])];
     const hit = texts.flatMap(sentencesOf).find((s) => keys.some((k) => s.includes(k)));
     if (hit) out.push([g, hit]);

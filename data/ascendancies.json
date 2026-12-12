@@ -221,11 +221,6 @@
       "theme": "ジェムの品質・レベル・能力値要求を強化し、サポートジェムの色でボーナスを得るノードが中心です。",
       "nodes": [
         {
-          "en": "Bolstering / Motoric / Neurological Implants",
-          "ja": "強化用・運動強化・神経インプラント",
-          "effect": "筋力・器用さ・知性の装備要求を持つ全てのスキルのレベル+2（それぞれ）"
-        },
-        {
           "en": "Essence of Virtue",
           "ja": "美徳のエッセンス",
           "effect": "ヴァーチュアスバリアを付与する"
@@ -249,6 +244,16 @@
           "en": "Thaumaturgical Infusion",
           "ja": "ソーマタージの注入",
           "effect": "ソケットしたサポートジェム3個ごとに対応する耐性の最大値+1%"
+        },
+        {
+          "en": "Enhanced Effectiveness",
+          "ja": "エンハンスト・エフェクティブネス",
+          "effect": "能力値が20%減少する代わりに、能力値から得られる固有ボーナスが2倍になる"
+        },
+        {
+          "en": "Gem Studded",
+          "ja": "ジェム・スタッデッド",
+          "effect": "ソケットしたサポートジェムで最も多い色ごとに効果を得る。赤：受けるヒットにクリティカルダメージボーナスが付かない。青：スキルのコストが30%減少する。緑：移動しながらのスキル使用時の移動速度ペナルティが40%減少する"
         }
       ],
       "maxrollTier": "S",
@@ -374,11 +379,6 @@
       "theme": "混沌ダメージ、ダークネス、チャユラの炎（レムナント）を扱うノードが中心です。",
       "nodes": [
         {
-          "en": "Embrace the Darkness",
-          "ja": "闇を抱擁せよ",
-          "effect": "スピリットが0になり、受けたダメージはライフやESの前にダークネスをリザーブする"
-        },
-        {
           "en": "Chayula's Gift",
           "ja": "チャユラの贈り物",
           "effect": "混沌耐性の最大値+10%、混沌耐性が二倍になる"
@@ -399,9 +399,14 @@
           "effect": "ブリーチ侵入を付与する"
         },
         {
-          "en": "Choice of Power / Mana / Life",
-          "ja": "選択の力・マナ・ライフ",
-          "effect": "プレイヤーが生成したレムナントの効果が50%増加し、チャユラの炎の色が変わる"
+          "en": "Herald of the Dreamer",
+          "ja": "ヘラルド・オブ・ザ・ドリーマー",
+          "effect": "チャユラのヘラルド（Herald of Chayula）を付与する"
+        },
+        {
+          "en": "Order of the Keepers",
+          "ja": "オーダー・オブ・ザ・キーパーズ",
+          "effect": "炎の番人（Keeper of the Flame）を付与する"
         }
       ],
       "maxrollTier": "B",
@@ -516,11 +521,6 @@
           "effect": "スキルは追加の投射物を1個放つ"
         },
         {
-          "en": "Far Shot",
-          "ja": "ファーショット",
-          "effect": "投射物は遠くへ飛ぶほどヒットダメージが上昇し、7m以降は20%"
-        },
-        {
           "en": "Gathering Winds",
           "ja": "風集め",
           "effect": "スキル使用時に追い風を獲得し、ヒットを受けると全て失う"
@@ -539,6 +539,11 @@
           "en": "Bullseye",
           "ja": "ブルズアイ",
           "effect": "呪印を消費した時にその敵にクリティカルウィークネスを10スタック付与する"
+        },
+        {
+          "en": "Mirage Deadeye",
+          "ja": "ミラージュデッドアイ",
+          "effect": "ミラージュデッドアイ（Mirage Deadeye）を付与する"
         }
       ],
       "maxrollTier": "S",
@@ -987,11 +992,6 @@
           "effect": "スペルダメージの20%をライフとしてリーチする"
         },
         {
-          "en": "Gore Spike",
-          "ja": "血塗れの棘",
-          "effect": "現在のライフ50ごとにクリティカルダメージボーナスが1%増加する"
-        },
-        {
           "en": "Crimson Power",
           "ja": "深紅の力",
           "effect": "装備中の鎧のアイテムESの100%と同量の追加最大ライフを獲得する"
@@ -1000,6 +1000,11 @@
           "en": "Blood Barbs",
           "ja": "血の茨",
           "effect": "元素ダメージが出血の強度にも寄与し、呪い状態の対象への出血は悪化する"
+        },
+        {
+          "en": "Dominion of Blood",
+          "ja": "ドミニオン・オブ・ブラッド",
+          "effect": "ドミネート（Dominate）を付与する"
         }
       ],
       "maxrollTier": "B",
@@ -1032,19 +1037,19 @@
           "effect": "インファーナルハウンド召喚を付与する"
         },
         {
-          "en": "Bringer of Flame",
-          "ja": "炎をもたらすもの",
-          "effect": "プレイヤーと存在下の味方の全てのダメージが可燃性と発火の強度に寄与する"
-        },
-        {
           "en": "Beidat's Gaze / Hand / Will",
           "ja": "ベイダットの凝視・手・意思",
           "effect": "ライフの25%をリザーブして最大マナ・ES・スピリットを得る"
         },
         {
-          "en": "Grinning Immolation",
-          "ja": "笑みを浮かべた焼身",
-          "effect": "クリティカルダメージボーナスが50%上昇し、クリティカル時に自分が発火する"
+          "en": "Loyal Pack",
+          "ja": "ロイヤル・パック",
+          "effect": "インファーナルハウンドを2体追加で召喚する"
+        },
+        {
+          "en": "Vassal of K'Tash",
+          "ja": "ヴァッサル・オブ・ケイタッシュ",
+          "effect": "デーモン・マグス（Demon Magus）を付与する"
         }
       ],
       "maxrollTier": "B",
@@ -1255,6 +1260,249 @@
         }
       ],
       "poe2db": "https://poe2db.tw/jp/Shaman"
+    },
+    {
+      "slug": "master-at-arms",
+      "name": "武具マスター",
+      "englishName": "Master at Arms",
+      "classSlug": "duelist",
+      "className": "デュエリスト",
+      "classTagline": "剣と構え（スタンス）を使い分ける近接タイプ",
+      "classDescription": "剣と構え（スタンス）を使い分け、武器マスタリーで戦い方を変える職業です。1.0で追加された新クラスで、アセンダンシーはナイトと武具マスターです。",
+      "classPage": "/poe2-1-0/duelist/",
+      "theme": "武器の構え（スタンス）と武器マスタリー、文化や戦団から学んだ技を組み合わせるノードが中心です。",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-12",
+      "maxrollTier": null,
+      "pathofexileggTier": null,
+      "maxrollBuilds": [],
+      "poe2db": "https://poe2db.tw/jp/Master_at_Arms",
+      "nodes": [
+        {
+          "en": "Manifold Master",
+          "ja": "マニフォールド・マスター",
+          "effect": "武器セットを1つ追加で得られ、武器セットごとに無料の武器マスタリーを1つ選択できる。武術武器の能力値要求が20%減少し、パッシブポイント6点が武器セット用ポイントになる"
+        },
+        {
+          "en": "Traditions of Combat",
+          "ja": "トラディションズ・オブ・コンバット",
+          "effect": "文化を1つ選択し、その文化から学んだパッシブ効果を解放する"
+        },
+        {
+          "en": "Lessons in War",
+          "ja": "レッスンズ・イン・ウォー",
+          "effect": "戦団での経験から学んだスキルを1つ選択し、関連するパッシブ群を有効化する"
+        },
+        {
+          "en": "Formative Years",
+          "ja": "フォーマティブ・イヤーズ",
+          "effect": "若い頃に学んだ巧妙な技を1つ選択する"
+        },
+        {
+          "en": "Karui Artefacts",
+          "ja": "カルイ・アーティファクツ",
+          "effect": "最大ライフ+200。攻撃にライフコストの15%分の物理ダメージを追加する。マナフラスクを使うと回復量の100%分のガードを4秒間得る"
+        },
+        {
+          "en": "Weapon Mastery: Ruin",
+          "ja": "ウェポン・マスタリー：ルイン",
+          "effect": "ストライクがスプラッシュダメージを与え、敵を倒すとグローリー1を生成する。ウォークライが追加で1回の攻撃を強化する"
+        }
+      ]
+    },
+    {
+      "slug": "knight",
+      "name": "ナイト",
+      "englishName": "Knight",
+      "classSlug": "duelist",
+      "className": "デュエリスト",
+      "classTagline": "剣と構え（スタンス）を使い分ける近接タイプ",
+      "classDescription": "剣と構え（スタンス）を使い分け、武器マスタリーで戦い方を変える職業です。1.0で追加された新クラスで、アセンダンシーはナイトと武具マスターです。",
+      "classPage": "/poe2-1-0/duelist/",
+      "theme": "名誉（ヴァラー）と栄光（グローリー）、従士や戦車を率いる騎士のノードが中心です。",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-12",
+      "maxrollTier": null,
+      "pathofexileggTier": null,
+      "maxrollBuilds": [],
+      "poe2db": "https://poe2db.tw/jp/Knight",
+      "nodes": [
+        {
+          "en": "Honourbound",
+          "ja": "オナーバウンド",
+          "effect": "レア・ユニークがプレゼンス内にいる間、2秒ごとに名誉（ヴァラー）4を獲得する。グローリー10消費ごとに名誉4を獲得する。オナーバウンド・ブレードを付与する"
+        },
+        {
+          "en": "Lead the Crusade",
+          "ja": "リード・ザ・クルセイド",
+          "effect": "グローリーを必要とするスキルが2秒ごとにグローリー3を生成する"
+        },
+        {
+          "en": "Esteemed Mentor",
+          "ja": "エスティームド・メンター",
+          "effect": "従士召喚（Summon Squire）を付与する"
+        },
+        {
+          "en": "Glorious Entrance",
+          "ja": "グロリアス・エントランス",
+          "effect": "解放者の戦車（Liberator's Chariot）を付与する"
+        },
+        {
+          "en": "Bannerlord",
+          "ja": "バナーロード",
+          "effect": "5つの帝国の軍旗（マラケス・カルイ・ヴァール・エゾマイト・カルグール）から1つを選択して付与する"
+        },
+        {
+          "en": "Oathsworn",
+          "ja": "オーススウォーン",
+          "effect": "オナーバウンドになった時、ランダムな非ダメージ系の神殿バフを20秒間得る"
+        }
+      ]
+    },
+    {
+      "slug": "assassin",
+      "name": "アサシン",
+      "englishName": "Assassin",
+      "classSlug": "shadow",
+      "className": "シャドウ",
+      "classTagline": "短剣と罠、ステルスで接近するタイプ",
+      "classDescription": "短剣とトラップを使い、ステルスで接近して攻撃する職業です。1.0で追加された新クラスで、アセンダンシーはアサシンとインフィルトレーターです。",
+      "classPage": "/poe2-1-0/shadow/",
+      "theme": "魂の契約とキルストリーク、暗殺者の印や毒を扱うノードが中心です。",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-12",
+      "maxrollTier": null,
+      "pathofexileggTier": null,
+      "maxrollBuilds": [],
+      "poe2db": "https://poe2db.tw/jp/Assassin",
+      "nodes": [
+        {
+          "en": "Prospero's Blade",
+          "ja": "プロスペロズ・ブレイド",
+          "effect": "魂の契約（ソウルコントラクト）を解放する。ユニークボスが倒された時にプロスペロのコインを落とし、最大2枚まで装備できる"
+        },
+        {
+          "en": "Reaper's Touch",
+          "ja": "リーパーズ・タッチ",
+          "effect": "レア・ユニークを倒したパワーごとにリーパーズ・タッチを1獲得する。レア・ユニークへのダメージが15% moreになる"
+        },
+        {
+          "en": "Soul Collector",
+          "ja": "ソウル・コレクター",
+          "effect": "敵を倒したパワーごとにキルストリークを1獲得する"
+        },
+        {
+          "en": "Marked for Death",
+          "ja": "マークド・フォー・デス",
+          "effect": "アサシンズ・マークを付与する"
+        },
+        {
+          "en": "First Blood",
+          "ja": "ファースト・ブラッド",
+          "effect": "ブラッドストーカーを付与する"
+        },
+        {
+          "en": "Lethal Venom",
+          "ja": "リーサル・ヴェノム",
+          "effect": "毒のダメージ速度が30%速くなる。非ネクロティックの毒は、期限切れ後に50%の確率でネクロティックポイズンとして再付与される（持続時間16秒、変更不可）"
+        }
+      ]
+    },
+    {
+      "slug": "infiltrator",
+      "name": "インフィルトレーター",
+      "englishName": "Infiltrator",
+      "classSlug": "shadow",
+      "className": "シャドウ",
+      "classTagline": "短剣と罠、ステルスで接近するタイプ",
+      "classDescription": "短剣とトラップを使い、ステルスで接近して攻撃する職業です。1.0で追加された新クラスで、アセンダンシーはアサシンとインフィルトレーターです。",
+      "classPage": "/poe2-1-0/shadow/",
+      "theme": "罠と仕掛け、潜入先で盗んだ技術（ルーンフォージングなど）を扱うノードが中心です。",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-12",
+      "maxrollTier": null,
+      "pathofexileggTier": null,
+      "maxrollBuilds": [],
+      "poe2db": "https://poe2db.tw/jp/Infiltrator",
+      "nodes": [
+        {
+          "en": "Expert Planning",
+          "ja": "エキスパート・プランニング",
+          "effect": "クールダウンのある非インスタントスキルは使用回数+1。クールダウン回復速度が30%増加する"
+        },
+        {
+          "en": "Leave No Trace",
+          "ja": "リーブ・ノー・トレース",
+          "effect": "非永続の範囲火スキルが起爆装置（デトネーター）になる。起爆装置で起爆したスキルのダメージが20% moreになる"
+        },
+        {
+          "en": "Perfect Crime",
+          "ja": "パーフェクト・クライム",
+          "effect": "受けたヒットダメージの20%を、最も近いシェイドのライフから先に受ける。スケープゴートを付与する"
+        },
+        {
+          "en": "Target: Cadigan's Forge",
+          "ja": "ターゲット：カディガンズ・フォージ",
+          "effect": "カルグールの鍛冶場からルーンフォージの秘密を持ち帰る。装備中の鎧のアーマー・回避力5ごとに最大ルーンワード+1、エナジーシールド5ごとに+2。選択したスキルのルーンワードコスト効率が100%増加し、リザーブがなくなる"
+        },
+        {
+          "en": "Target: Maligaro's Workshop",
+          "ja": "ターゲット：マリガロズ・ワークショップ",
+          "effect": "マリガロの工房から黒い毒を盗む。付与した串刺しがスペクトラルになり、串刺しを抽出した時のカオス範囲ダメージがニューロトキシンを付与する"
+        },
+        {
+          "en": "Target: The Lord's Labyrinth",
+          "ja": "ターゲット：ザ・ロードズ・ラビリンス",
+          "effect": "領主の迷宮から防御を奪う。ハザードが起爆した時にダートトラップを発動する。ダートトラップを付与する"
+        }
+      ]
+    },
+    {
+      "slug": "abyssal-lich",
+      "name": "アビサルリッチ",
+      "englishName": "Abyssal Lich",
+      "classSlug": "witch",
+      "className": "ウィッチ",
+      "theme": "深淵（アビス）に関わるウィッチのアセンダンシーで、呪い・エナジーシールド・パワーチャージを扱うノードが中心です。",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-12",
+      "maxrollTier": null,
+      "pathofexileggTier": null,
+      "maxrollBuilds": [],
+      "poe2db": "https://poe2db.tw/jp/Abyssal_Lich",
+      "selectabilityNote": "1.0のゲームデータにはノードが登録されていますが、1.0開始時点で選択できるかどうかは未確認です。二次情報では1.0のプレイ可能アセンダンシーを26種としており、アビサルリッチは含まれていません。",
+      "nodes": [
+        {
+          "en": "Crystalline Phylactery",
+          "ja": "クリスタリン・フィラクテリー",
+          "effect": "フィラクテリーに非ユニークの基本ジュエルを1個ソケットできる。ソケットしたジュエルから得られるボーナスの効果が100%増加する。エナジーシールドが0の時、スキルのマナコストが50%増加する"
+        },
+        {
+          "en": "Eldritch Empowerment",
+          "ja": "エルドリッチ・エンパワーメント",
+          "effect": "エナジーシールドを捧げてもリチャージが妨害されない。スペルをキャストした時に最大エナジーシールドの5%を捧げ、生贄が完全に行われたスペルはダメージが30%上昇する"
+        },
+        {
+          "en": "Rupture the Soul",
+          "ja": "ラプチャー・ザ・ソウル",
+          "effect": "呪い状態の敵を倒すと33%の確率で爆発し、最大ライフの4分の1をカオスダメージとして与える"
+        },
+        {
+          "en": "Incessant Cacophony",
+          "ja": "インセサント・カコフォニー",
+          "effect": "付与した呪いの持続時間が無限になる。呪いを追加で1個付与できる"
+        },
+        {
+          "en": "Necromantic Conduit",
+          "ja": "ネクロマンティック・コンジット",
+          "effect": "低マナでない間、自分とプレゼンス内の味方にアンホーリーマイトを付与する。毎秒最大マナの5%を失う"
+        },
+        {
+          "en": "Price of Power",
+          "ja": "プライス・オブ・パワー",
+          "effect": "パワーチャージを消費しないスペルは、可能ならパワーチャージを1個消費してダメージが40%上昇する"
+        }
+      ]
     }
   ]
 }

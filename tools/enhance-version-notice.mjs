@@ -32,6 +32,16 @@ for(const b of builds){
 }
 
 const hubs=['index.html','beginner-builds/index.html','builds/index.html','tier-list/index.html','best-builds/index.html','league-starter/index.html','leveling/index.html','classes/index.html','guides/poe2-0-5-5-builds/index.html',...[...new Set(builds.map(b=>b.classSlug))].map(c=>`classes/${c}/index.html`)];
+
+// Ascendancy pages carry their checked version in the title like build pages do.
+// Only the 0.5.5 entries get the "checking" rewrite; the 1.0.0 entries keep their title (no banner: the hub's own caution section states the tier status).
+const asc=JSON.parse(await read('data/ascendancies.json'));
+for(const a of asc.ascendancies){
+ const path=`ascendancies/${a.slug}/index.html`;
+ let html=await read(path);
+ html=applyVersionTitle(html,(a.version||asc.version)!==game?(a.version||asc.version):null,game);
+ await save(path,html);
+}
 for(const path of hubs){
  let html=strip(await read(path));
  html=applyVersionTitle(html,outdated.length?outdated[0].version:null,game);
