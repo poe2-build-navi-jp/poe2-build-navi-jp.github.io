@@ -72,8 +72,8 @@
           "Secure about 100 Ward and run Wardbound Minions"
         ],
         "passivePriority": "Grow ES and Evasion with Enhanced Barrier, Mindful Awareness and Spectral Ward, and reduce minions' Spirit reservation with The Soul Meridian. The amulet instill is Essence Infusion (source).",
-        "replaceGear": "A Rattling Sceptre is the best sceptre, but with a Shrine Sceptre you can use Upwelling II, Strong Hearted, Cool Headed and Vitality II at no additional Spirit cost. Maximize ES on gloves. For resistance adjustments, use Blazing Flux, Chilling Flux, Crackling Flux and Void Flux (source).",
-        "supports": "As a prerequisite for the switch, cut Wildshards II and Pierce III first. Use the first Perfect Jeweller's Orb on Bind Spectre. Replace the Skeletal Storm Mage with Wardbound Minions and combine it with Warding Rune of Bodyguards to grant minions Onslaught. Also secure Refutation (source).",
+        "replaceGear": "A Rattling Sceptre is the best sceptre. With a Shrine Sceptre, the Spirit-reservation support used in the 0.5.5 setup, Upwelling II, cannot be obtained in 1.0. Maximize ES on gloves. For resistance adjustments, use Blazing Flux, Chilling Flux, Crackling Flux and Void Flux (source).",
+        "supports": "As a prerequisite for the switch, cut Wildshards II and Pierce III first. Use the first Perfect Jeweller's Orb on Bind Spectre. Replace the Skeletal Storm Mage with Wardbound Minions and combine it with Warding Rune of Bodyguards to grant minions Onslaught. Refutation cannot be obtained in 1.0. The steps for granting Onslaught to minions and blocking will be checked in 1.0.",
         "transitionCondition": "Graduate from Flame Wall and Raging Spirits, and transition to the Mid setup (Skeletal Storm Mage + Convalescence)."
       },
       {
@@ -88,7 +88,7 @@
         ],
         "passivePriority": "Use Heavy Buffer and Mind Over Matter to use Mana as a defensive layer. Inner Faith and The Hollowkeeper reduce curse effect on you by 75%. Swap the campaign flask rewards to Mana flask upgrades. The amulet instill is Warlord Leader (source).",
         "replaceGear": "Choose chest and gloves bases with high ES and Evasion; having Deflect on both is strongly recommended. Put Warding Rune of Bodyguards in the sceptre, a Primate Idol in the second socket, and a Talisman of Ralakesh in the helmet (source).",
-        "supports": "Swap Pain Offering's support from Meat Shield II to Brutus' Brain. Put Romira's Requital and Tecrod's Revenge on Wolf Pack (source).",
+        "supports": "Pain Offering's support setup cannot be used as-is from the 0.5.5 setup, because Brutus' Brain cannot be obtained in 1.0. Put Romira's Requital and Tecrod's Revenge on Wolf Pack (source).",
         "transitionCondition": "Secure +55% or more minion cast speed and advance to the Late setup (the switch to Vilenta's Propulsion)."
       },
       {
@@ -144,11 +144,11 @@
         "score": 3,
         "verifiedChecks": {
           "moderateOperation": {
-            "basis": "The source's strengths state \"Few buttons in the Mid setup\". From the Mid setup onward, you mainly maintain Pain Offering, Despair and Refutation, while the minion army does the processing.",
+            "basis": "The source's strengths state \"Few buttons in the Mid setup\". From the Mid setup onward, you mainly maintain Pain Offering and Despair, while the minion army does the processing. (Refutation cannot be obtained in 1.0, so it is not used.)",
             "source": "https://maxroll.gg/poe2/build-guides/lightning-minion-acolyte-of-chayula-build-guide"
           },
           "noDodgeRequirement": {
-            "basis": "Defense is built from stacking ES and Evasion, damage reduction from Loyalty and Wolf Pack, and Refutation's block; the source has no statement assuming dodge rolls. The minions hold the front line and you support from behind.",
+            "basis": "Defense is built from stacking ES and Evasion, damage reduction from Loyalty and Wolf Pack; the source has no statement assuming dodge rolls. The minions hold the front line and you support from behind. (Refutation cannot be obtained in 1.0, so it is not used.)",
             "source": "https://maxroll.gg/poe2/build-guides/lightning-minion-acolyte-of-chayula-build-guide"
           }
         }
@@ -156,7 +156,7 @@
       "boss": {
         "basis": "Strength",
         "checkedAt": "2026-11-25",
-        "note": "In boss fights you support with Pain Offering, Despair and Refutation, and the FAQ even has an optimization for pinnacle bosses: remove Blasphemy and self-cast Despair. However, there is no statement making single-target damage the calling card, so this stays at 4.",
+        "note": "In boss fights you support with Pain Offering and Despair, and the FAQ even has an optimization for pinnacle bosses: remove Blasphemy and self-cast Despair. However, there is no statement making single-target damage the calling card, so this stays at 4. (Refutation cannot be obtained in 1.0, so it is not used.)",
         "quote": "Very high damage",
         "score": 4,
         "source": "https://maxroll.gg/poe2/build-guides/lightning-minion-acolyte-of-chayula-build-guide",
@@ -175,7 +175,7 @@
       "defense": {
         "basis": "Both a strength and a weakness",
         "checkedAt": "2026-11-25",
-        "note": "From the Mid setup onward it is tanky through stacking ES / Evasion, damage reduction from Loyalty and Wolf Pack, and Refutation's block (source strength). On the other hand, the weaknesses include \"Can be squishy until Mid setup\" and \"Not recommended for HC\", so it is fragile until finished.",
+        "note": "From the Mid setup onward it is tanky through stacking ES / Evasion, damage reduction from Loyalty and Wolf Pack (source strength). On the other hand, the weaknesses include \"Can be squishy until Mid setup\" and \"Not recommended for HC\", so it is fragile until finished. (Refutation cannot be obtained in 1.0, so it is not used.)",
         "quote": "Tanky (In the Mid setup)",
         "score": 4,
         "source": "https://maxroll.gg/poe2/build-guides/lightning-minion-acolyte-of-chayula-build-guide",
@@ -195,7 +195,7 @@
       "checkedAt": "2026-11-25",
       "difficulty": "Medium to High (crossbow leveling → respec late in Act 3, and identifying the right Spectre variant is required)",
       "gearDependence": "Centered on +levels to all minion skills (sceptre, helmet, amulet) and securing Spirit. No unique is mandatory for the campaign to function, but the source says you \"really need\" Alpha's Howl at the start of mapping",
-      "operation": "Low (few buttons from the Mid setup onward. You mainly maintain Pain Offering, Despair and Refutation)",
+      "operation": "Low (few buttons from the Mid setup onward. You mainly maintain Pain Offering and Despair. Refutation cannot be obtained in 1.0, so it is not used)",
       "source": "https://maxroll.gg/poe2/build-guides/lightning-minion-acolyte-of-chayula-build-guide",
       "ssfNote": "Whether the build works in SSF is not stated in the source. The source says no unique is mandatory for the campaign to function, but from mapping onward much of it assumes specified uniques"
     },
@@ -238,7 +238,7 @@
     "status": "verified",
     "strengths": [
       "Very high damage (source strength: Very high damage). On top of the Spark-firing Spectre army, the added chaos damage from Waking Dream rides along. (Choice of Power was removed in 1.0. How the added chaos damage scales will be checked in 1.0.)",
-      "Tanky from the Mid setup onward (source strength: Tanky (In the Mid setup)). Stacking ES and Evasion, plus damage reduction from Loyalty and Wolf Pack and Refutation's block.",
+      "Tanky from the Mid setup onward (source strength: Tanky (In the Mid setup)). Stacking ES and Evasion, plus damage reduction from Loyalty and Wolf Pack. (Refutation cannot be obtained in 1.0, so it is not used.)",
       "Few buttons from the Mid setup onward (source strength: Few buttons in the Mid setup). The minions do the processing, and you mainly maintain Pain Offering and Despair.",
       "No unique is mandatory for the campaign to function (source). It grows with common uniques such as Enfolding Dawn and Bones of Ullr."
     ],

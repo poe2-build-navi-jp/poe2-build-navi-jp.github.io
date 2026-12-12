@@ -78,7 +78,7 @@
       {
         "label": "Lv21–30",
         "mainSkill": "Entangle + manual Thunderstorm. On strong enemies, layer Thunderstorm over the plants, and prepare a single-target support tool as well.",
-        "supports": "The source's leveling Skill Gems list Entangle with Zenith II, Explosive Growth II, Branching Fissures II and Considered Casting. However, this is a Lv20 gem setup example and does not mean all slots unlock at character Lv21.",
+        "supports": "The source's leveling Skill Gems list Entangle with Zenith II, Explosive Growth II and Considered Casting. (Branching Fissures II cannot be obtained in 1.0, so it is removed. A replacement will be re-examined in 1.0.) However, this is a Lv20 gem setup example and does not mean all slots unlock at character Lv21.",
         "passivePriority": "Advance to the mid-game stage-by-stage tree and connect to the route after taking the ascendancy.",
         "gearPriority": "Spell levels, physical spell power, added lightning damage, cast speed, Life, resistances.",
         "replaceGear": "If damage is lacking, update the weapon; if you die often, update armor one piece at a time.",
@@ -93,7 +93,7 @@
       {
         "label": "Lv31–40",
         "mainSkill": "Entangle as the clearing main skill, adding Thrashing Vines for strong enemies. Until automation, manually layer Thunderstorm over the plants.",
-        "supports": "The source's leveling setup lists Entangle with Zenith II, Explosive Growth II, Branching Fissures II and Considered Casting, and Thrashing Vines with Concentrated Area, Explosive Growth II and Rapid Casting II. Adopt them according to availability and slot count.",
+        "supports": "The source's leveling setup lists Entangle with Zenith II, Explosive Growth II and Considered Casting, and Thrashing Vines with Concentrated Area, Explosive Growth II and Rapid Casting II. (Branching Fissures II cannot be obtained in 1.0, so it is removed. A replacement will be re-examined in 1.0.) Adopt them according to availability and slot count.",
         "passivePriority": "Use the mid-game Oracle stage-by-stage tree.",
         "gearPriority": "Spell levels, cast speed, Life, ES / Armour, resistances, movement speed.",
         "replaceGear": "First adjust any pieces where required attributes fall short after adding Thrashing Vines.",
@@ -107,12 +107,12 @@
       },
       {
         "label": "Lv41–Campaign End",
-        "mainSkill": "Entangle + Thrashing Vines + manual Thunderstorm. At the end of the campaign, once the conditions for Cast on Critical are met, automate Thunderstorm.",
+        "mainSkill": "Entangle + Thrashing Vines + manual Thunderstorm. Thunderstorm goes back to manual use over plants. A replacement for auto-casting will be checked in 1.0.",
         "supports": "Use the setup from the second half of the leveling guide and prepare the triggered setup after the second ascendancy.",
         "passivePriority": "Use the late-campaign stage-by-stage tree.",
         "gearPriority": "Spell levels, cast speed, Life, ES / Armour, all three elemental resistances, movement speed.",
         "replaceGear": "Prioritize the resistances that fall short at the end of the campaign and any weapon whose damage has stalled.",
-        "caution": "Use Thunderstorm manually even before automation. The source explains that it moves to Cast on Critical at the very end of the campaign. Until the second ascendancy, the required gems and Spirit are all in place, layer it over the plants manually.",
+        "caution": "Thunderstorm goes back to manual use over plants. A replacement for auto-casting will be checked in 1.0.",
         "transitionCondition": "Campaign complete. The second ascendancy and the triggered setup can be prepared.",
         "nowActions": [
           "Check the late-campaign tree",
@@ -122,23 +122,23 @@
       },
       {
         "label": "Early Maps",
-        "mainSkill": "Entangle + Thrashing Vines. After meeting the conditions, add Cast on Critical + Thunderstorm.",
-        "supports": "After obtaining Forced Outcome, set Thunderstorm into Cast on Critical. The source's leveling setup also lists Shock and Magnified Area II. If the ascendancy is not yet taken, do not treat it as already automated.",
+        "mainSkill": "Entangle + Thrashing Vines. Thunderstorm goes back to manual use over plants. A replacement for auto-casting will be checked in 1.0.",
+        "supports": "Even after obtaining Forced Outcome, Thunderstorm goes back to manual use over plants. A replacement for auto-casting will be checked in 1.0. The source's leveling setup also lists Shock and Magnified Area II.",
         "passivePriority": "Move to the Oracle stage-by-stage tree for the start of maps.",
         "gearPriority": "Resistances, Life / ES, chaos resistance, spell levels, Spirit, cast speed.",
         "replaceGear": "If you die in maps, check armor and resistances before the weapon; if the trigger does not fire, check Spirit and the gem conditions.",
         "caution": "Do not treat the triggered setup as complete before meeting the second ascendancy and the required conditions.",
-        "transitionCondition": "In low-tier maps, Entangle, Thrashing Vines and the automated Thunderstorm each work as intended.",
+        "transitionCondition": "In low-tier maps, Entangle, Thrashing Vines and the manually layered Thunderstorm each work as intended.",
         "nowActions": [
           "Check whether you have obtained Forced Outcome",
-          "Connect Cast on Critical and Thunderstorm",
+          "Check the manual use of Thunderstorm",
           "Check resistances, ES and chaos resistance"
         ]
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "Entangle as the clearing main skill, Thrashing Vines for single target, Thunderstorm triggered automatically.",
-        "supports": "In the source's Cheap version, Entangle has Zenith II, Explosive Growth II, Branching Fissures II, Heft and Physical Mastery, and Thrashing Vines has Rapid Casting II, Physical Mastery, Considered Casting, Concentrated Area and Heft. Check slot counts and attributes.",
+        "mainSkill": "Entangle as the clearing main skill, Thrashing Vines for single target, Thunderstorm layered manually over plants.",
+        "supports": "In the source's Cheap version, Entangle has Zenith II, Explosive Growth II, Heft and Physical Mastery, and Thrashing Vines has Rapid Casting II, Physical Mastery, Considered Casting, Concentrated Area and Heft. (Branching Fissures II cannot be obtained in 1.0, so it is removed. A replacement will be re-examined in 1.0.) Check slot counts and attributes.",
         "passivePriority": "Use the Cheap-stage Endgame tree, and do not move to the expensive version before your gear is ready.",
         "gearPriority": "ES, chaos resistance, spell levels, critical strikes, cast speed, Spirit, mana sustain.",
         "replaceGear": "If mana runs out in long fights, check mana sustain and defense shortfalls before damage gear.",
@@ -152,12 +152,12 @@
       },
       {
         "label": "Endgame (finished form)",
-        "mainSkill": "Entangle + Thrashing Vines + automated Thunderstorm",
-        "supports": "In the source's Cheap version, Entangle has Zenith II, Explosive Growth II, Branching Fissures II, Heft and Physical Mastery. Cast on Critical has Thunderstorm, Shock, Efficiency II, Boundless Energy II and Zenith II. Do not mix with the high-investment version.",
+        "mainSkill": "Entangle + Thrashing Vines + manual Thunderstorm",
+        "supports": "In the source's Cheap version, Entangle has Zenith II, Explosive Growth II, Heft and Physical Mastery. (Branching Fissures II cannot be obtained in 1.0, so it is removed. A replacement will be re-examined in 1.0.) Thunderstorm goes back to manual use over plants. A replacement for auto-casting will be checked in 1.0. Do not mix with the high-investment version.",
         "passivePriority": "Choose one stage from the Endgame guide to adopt, and align gear and tree to the same stage.",
         "gearPriority": "ES, chaos resistance, spell levels, critical strikes, cast speed, Spirit, mana sustain.",
         "replaceGear": "Rather than a fixed price, compare against listings under the same conditions for gear that addresses your current shortfall.",
-        "caution": "The source has an explanation about adjusting Thunderstorm inside Cast on Critical to Lv18 including gear +skills to reduce the mana burden. Do not mix it with the Expensive / Mirror Tier versions, and check mana and chaos resistance in long fights.",
+        "caution": "Thunderstorm goes back to manual use over plants. A replacement for auto-casting will be checked in 1.0. Do not mix it with the Expensive / Mirror Tier versions, and check mana and chaos resistance in long fights.",
         "transitionCondition": "Once complete, improve the bottlenecks — single-target damage, ES / chaos resistance, mana — one item at a time.",
         "nowActions": [
           "Decide which Endgame stage to adopt",
