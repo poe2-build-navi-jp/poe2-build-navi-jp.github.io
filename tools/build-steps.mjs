@@ -30,7 +30,8 @@ export const BUILD_STEPS=[
  'enhance-page-schema',      // reads those dates
  'enhance-editorial-trust',  // visible editor, matching identity and source citations
  'generate-og-images','inject-analytics',
- 'sync-asset-versions'       // always last
+ 'sync-asset-versions',      // always last for page assets
+ 'generate-smartformat'      // SmartNews SmartFormat feed from the final HTML; keeps updating with the site
 ];
 // Everything after generate-pages: the enhancers and late generators that finish each page.
 export const FINISHING_STEPS=BUILD_STEPS.slice(BUILD_STEPS.indexOf('generate-pages')+1);
