@@ -182,7 +182,7 @@
         "mainSkill": "単体はストームウェーブ（Storm Wave）。殲滅はシャタリングパーム（Shattering Palm）＋ヘラルドオブアイス（Herald of Ice）の氷爆発。ホロウフォーカス（Hollow Focus）の鐘とテンペストベル（Tempest Bell）が両方を底上げする",
         "supports": "ヘラルドオブアイス（Herald of Ice）のアーマー破壊まわりは1.0で構成を見直します。アーマー破壊 III（Armour Break III）は1.0で入手不可になりました（既存ジェムはBreak Endurance相当の効果になります）。アーマー爆発（Armour Explosion）を使った殲滅の手順は1.0で再確認します。シャタリングパーム（Shattering Palm）には効果範囲拡大 II（Magnified Area II）とアンセストラルコール II（Ancestral Call II）、憤怒 III（Rage III）も候補で、アイスバイト II（Ice Bite II）の発動源にもなる。ホロウフォーカス（Hollow Focus）の推奨枠は効果範囲拡大 II・クールダウン解消 IIなど（poe2db）。",
         "passivePriority": "2つ目のアセンダンシーは石拳の道（Way of the Stonefist）。3つ目は武術の熟達者（Martial Adept）かホロウフォーカス技法（Hollow Focus Technique）。序盤のパワーチャージ生成はレゾナンス（Resonance）＋コンバットフレンジー（Combat Frenzy）でチャージドスタッフ（Charged Staff）に回す（1.0でホロウフォーム（Hollow Form）スキルは「使用中はパワーチャージを得られない」という制限が追加されました。鐘まわりのパワーチャージ生成手順がこの制限に当たるかどうかは1.0で確認します）。激しい霜（Heavy Frost）と厚い氷（Thin Ice）、範囲ノードの眩暈の薙ぎ払い（Dizzying Sweep）系を取る。",
-        "gearPriority": "回避を可能な限り盛るのが主防御（受け流し・ESと併用）。序盤の頭は闇の痕跡（Vestige of Darkness）が優秀で、なければ冬の掌握（Grip of Winter）。武器は物理ダメージ最大のスタッフを探し、攻撃速度・クリティカルダメージボーナス・クリティカル率・近接スキルレベルも好条件。ただし近接スキルレベルはマナを重くする点に注意。グローブは石拳の道（Way of the Stonefist）の変換先として最重要で、攻撃への物理ダメージがヘラルドオブアイス（Herald of Ice）のアーマー破壊を可能にする。指輪には物理ダメージのライフ／マナリーチを最低1部位。",
+        "gearPriority": "回避を可能な限り盛るのが主防御（受け流し・ESと併用）。序盤の頭は闇の痕跡（Vestige of Darkness）が優秀で、なければ冬の掌握（Grip of Winter）。武器は物理ダメージ最大のスタッフを探し、攻撃速度・クリティカルダメージボーナス・クリティカル率・近接スキルレベルも好条件。ただし近接スキルレベルはマナを重くする点に注意。グローブは石拳の道（Way of the Stonefist）の変換先として最重要で、攻撃への物理ダメージがヘラルドオブアイス（Herald of Ice）のアーマー破壊を可能にする。（1.0でアーマー破壊 III（Armour Break III）は入手不可になりました。ヘラルドオブアイスでのアーマー破壊→アーマー爆発の連携が1.0でどう成立するかは再確認します）指輪には物理ダメージのライフ／マナリーチを最低1部位。",
         "caution": "凍結が最大ダメージの前提。闇の痕跡（Vestige of Darkness）がなければ冬の掌握（Grip of Winter）で凍結しやすくする。マナ問題が出やすく、物理ダメージのマナリーチは最低限どこか1部位に必要。チャージドスタッフ（Charged Staff）は武器交換で効果が消える既知の不具合があると原典が注意している。",
         "transitionCondition": "受け流し（Deflection）付き装備が2部位以上揃い、リネージサポートと完成形の武器に通貨を回せる段階に入ること。"
       },
@@ -198,7 +198,7 @@
     ],
     "mainSkill": "ストームウェーブ",
     "path": "/builds/monk/hollow-focus-storm-wave/",
-    "contentRevision": "6d3aa1b5fa73ef58"
+    "contentRevision": "40d7fbb7ca4cbc65"
   },
   {
     "id": "monk-infernal-legion-chayula",
@@ -233,7 +233,7 @@
         "label": "Lv56前後〜移行（相棒捕獲とリスペック）",
         "mainSkill": "相棒2体を先に捕獲してからパッシブを振り直し、インファーナルリージョン II（Infernal Legion II）構成へ移行する。主力の相棒は疫病の摘出者（Plague Harvester）で「全ダメージが発火」のMod付き、支援の相棒はダイアタスク・ボア（Diretusk Boar）で「全ダメージが感電」のMod付き（原典）",
         "supports": "インファーナルリージョン IIはLv5のアンカットサポートジェムで切る。インファーナルリージョン Iは火耐性と範囲が足りないため使わない（原典明記）。ブリーチ侵入（Into the Breach）に献身のレムナント（Selfless Remnants）を付け、紫の炎の効果をプレゼンス内の味方へ移す。巨大な一団（Gigantic Following）を取った後は、ミニオン巨大化（Hulking Minions）を灼熱の炎 II（Searing Flame II）に替える（原典）。",
-        "passivePriority": "リスペック費用は約40,000ゴールド。邪悪な修復（Vile Mending）、生ける死（Living Death）、ミニオン火耐性、語らぬ絆（Unspoken Bond）は、インファーナルリージョンで相棒が自滅しないための必須ノード（原典）。遠距離の絆（Long Distance Relationship）とサルの絆（Bond of the Ape）で相棒の効果範囲を伸ばす。アセンダンシーは目覚めた夢（Waking Dream）→選択の力（Choice of Power）→チャユラの贈り物（Chayula's Gift）の順（原典）。",
+        "passivePriority": "リスペック費用は約40,000ゴールド。邪悪な修復（Vile Mending）、生ける死（Living Death）、ミニオン火耐性、語らぬ絆（Unspoken Bond）は、インファーナルリージョンで相棒が自滅しないための必須ノード（原典）。遠距離の絆（Long Distance Relationship）とサルの絆（Bond of the Ape）で相棒の効果範囲を伸ばす。アセンダンシーは目覚めた夢（Waking Dream）→チャユラの贈り物（Chayula's Gift）の順（原典）。（選択の力は1.0で削除されました。1.0でのアセンダンシーの取得順はツリーJSONをもとに作り直します）",
         "gearPriority": "全ミニオンスキルレベル付きのセプター・兜・アミュレット。神殿のセプター（Shrine Sceptre）が最適ベースだが、Modの内容の方がベースより重要（原典）。",
         "caution": "捕獲はリスペックの前に済ませる。疫病の摘出者は1.0でInterludesが削除されたため、出現場所を1.0で再確認します（旧：幕間のカーリ・クロッシング（Khari Crossing）付近）、ダイアタスク・ボアはAct 3・害虫の荒れ地（Infested Barrens）のTroubled Campに固定出現し、チェックポイントのリスポーンでModを厳選できる（原典FAQ）。レア獣を倒してしまわないよう注意する。",
         "transitionCondition": "相棒2体の捕獲とリスペックが終わり、インファーナルリージョン IIでマップに入れる。"
@@ -268,7 +268,7 @@
     ],
     "mainSkill": "テイムビーストで捕獲した相棒（疫病の摘出者）にインファーナルリージョン IIを付け、周囲の敵を常時発火させる範囲DoT構成。ブリーチ侵入の紫の炎を献身のレムナントで相棒に移し、追加カオスダメージで発火を伸ばす",
     "path": "/builds/monk/infernal-legion-chayula/",
-    "contentRevision": "eb0ed8b1929ef7b0"
+    "contentRevision": "59707408f274e784"
   },
   {
     "id": "warrior-shield-wall-warbringer",
@@ -408,7 +408,7 @@
         "mainSkill": "グレイシャルランス（Glacial Lance）。攻撃でミラージュデッドアイ（Mirage Deadeye）、回避ロールでProjected Mirage（旧ミラージュアーチャー）を召喚する",
         "supports": "Projected Mirage（旧ミラージュアーチャー）にはティア8のSpiritジェムが必要（poe2db。原典はTier 7+と表記）。ボス戦はウォーバナー（War Banner）を置き、パウンス（Pounce）で凍結の呪印を付与し、凍結準備が整ったらアークティックハウル（Arctic Howl）で凍結させて憤怒のクライ（Raging Cry）を発動する。コンバットフレンジー（Combat Frenzy）のフレンジーチャージでバラージを撃つ。",
         "passivePriority": "アセンダンシーはミラージュデッドアイ→風集め（Gathering Winds）→コールショット（Called Shots）→熱望（Avidity）の順（原典）。ツリーはダメージ優先を継続。",
-        "gearPriority": "セプターは神殿のセプター（耐性）かお告げのセプター（ボス用クリティカル率）。武器セット2のタリスマンに攻撃速度とダメージを付けるとパウンスとアークティックハウルが伸びる（優先度は低め）。ルーンで能力値と耐性の不足を埋める。",
+        "gearPriority": "セプターは神殿のセプター（耐性）かお告げのセプター（ボス用クリティカル率（1.0での根拠は未確認です））。武器セット2のタリスマンに攻撃速度とダメージを付けるとパウンスとアークティックハウルが伸びる（優先度は低め）。ルーンで能力値と耐性の不足を埋める。",
         "caution": "パウンスには武器セット2のオフハンドにタリスマンが必要。ミラージュ2種はクールダウンごとに使うこと。",
         "transitionCondition": "キャンペーン終了。グレイシャルランスとミラージュ2種の運用が安定している。"
       },
@@ -427,8 +427,8 @@
         "supports": "バラージにオルロスの信念（Olroth's Conviction）を付けると3回使用でき、実質常時使える（ウォード前提）。ピュリティオブアイス（Purity of Ice）付きの神殿のセプターから目の導きの掌（Guiding Palm of the Eye）へ移行すると、バイタリティー II（Vitality II）やカニバリズム II（Cannibalism II）を無料で差せる。",
         "passivePriority": "偽装の仮面（Subterfuge Mask）は良いES兜ができてから取る（原典）。",
         "gearPriority": "エリアLv78で落ちるアコヤのスピア（Akoyan Spear）を拾い、変換・増強のオーブで良いモッドを2つ作り、エッセンスと保存された顎骨（Preserved Jawbone）で4モッド化する。セプターは聖なる炎（Sacred Flame）が大きな伸び。ウートレドの杯（Uhtred's Chalice）とマナレムナントでマナを溢れさせる。",
-        "caution": "クリティカルは武器の質が前提。良いスピアがないうちはクリティカルノードへ寄せない。",
-        "transitionCondition": "アコヤのスピアのクラフトが進み、クリティカル構成が安定する。"
+        "caution": "1.0ではツリーのクリティカル率ノードがほぼ全削除されたため、クリティカルを伸ばす手段は武器・手袋等の装備に限られます。ツリー依存のクリティカル構成は成立しません",
+        "transitionCondition": "アコヤのスピアのクラフトが進み、物理ダメージ・攻撃速度が整う。"
       },
       {
         "label": "Endgame完成（Aspirational）",
@@ -442,7 +442,7 @@
     ],
     "mainSkill": "グレイシャルランス",
     "path": "/builds/ranger/glacial-lance-deadeye/",
-    "contentRevision": "9e292c2f0f7a8217"
+    "contentRevision": "8557cacca2184f81"
   },
   {
     "id": "monk-lightning-minion-chayula",
@@ -468,8 +468,8 @@
         "label": "Lv41〜43前後・Act 3終盤〜キャンペーン終了（ミニオン移行）",
         "mainSkill": "バインドスペクター（Bind Spectre）でヴァールガード（Vaal Guard）の爆弾型を縛り、ミニオン構成へ移行する。フレイムウォール（Flame Wall）を連打してレイジングスピリット（Raging Spirits）を出し、ウルフパック（Wolf Pack）と忠誠（Loyalty）で守る。余ったスピリットにはスケルトンストームメイジ（Skeletal Storm Mage）かスケルトンスナイパー（Skeletal Sniper）を出し、招集（Muster）の効果と感電付与を補う（原典）",
         "supports": "忠誠（Loyalty）、ミニオンスプラッシュ I（Minion Splash I）、死に際（Last Gasp）、アーケインサージ（Arcane Surge）、献身のレムナント（Selfless Remnants）は余ったアンカットサポートジェムで切る。フレイムウォールはマナ消費を抑えるため低レベル（Lv5）で使う。宝飾職人のオーブ (上級)（Greater Jeweller's Orb）が手に入ったら、ヴァールガードをスケルトンリーバー（Skeletal Reaver）に替える選択肢もある（原典）。",
-        "passivePriority": "約35,000ゴールドでミニオン特化に振り直す。容赦ない堕落者（Relentless Fallen）、恐怖の君主（Lord of Horrors）、レムナント吸引（Remnant Attraction）と強化のレムナント（Empowering Remnants）、闇の右腕（Right Hand of Darkness）、壊死した肉（Necrotised Flesh）と結晶化した肉（Crystalline Flesh）、邪悪な修復（Vile Mending）、冒涜的な司令官（Profane Commander）が軸。アセンダンシーは目覚めた夢（Waking Dream）→選択の力（Choice of Power）の順（原典）。",
-        "gearPriority": "全ミニオンスキルレベルが最優先（セプター・兜・アミュレット）。セプターの「プレゼンス内の味方の攻撃にダメージ追加」Modは、選択の力と目覚めた夢で乗算されるため伸びが大きい。胴やアミュレットの追加スピリットで召喚数を増やす（原典）。",
+        "passivePriority": "約35,000ゴールドでミニオン特化に振り直す。容赦ない堕落者（Relentless Fallen）、恐怖の君主（Lord of Horrors）、レムナント吸引（Remnant Attraction）と強化のレムナント（Empowering Remnants）、闇の右腕（Right Hand of Darkness）、壊死した肉（Necrotised Flesh）と結晶化した肉（Crystalline Flesh）、邪悪な修復（Vile Mending）、冒涜的な司令官（Profane Commander）が軸。アセンダンシーは目覚めた夢（Waking Dream）から取得する（原典）。（選択の力は1.0で削除されました。追加カオスダメージの乗り方は1.0で確認します）",
+        "gearPriority": "全ミニオンスキルレベルが最優先（セプター・兜・アミュレット）。セプターの「プレゼンス内の味方の攻撃にダメージ追加」Modは、目覚めた夢で乗算されるため伸びが大きい。（選択の力は1.0で削除されました。追加カオスダメージの乗り方は1.0で確認します）胴やアミュレットの追加スピリットで召喚数を増やす（原典）。",
         "caution": "ヴァールガードには同名の別型が3種いる（近接型＝スピリット50、遠隔型＝スピリット60、爆弾型＝スピリット50）。縛るのは爆弾を放つ型。原典はこのスペクターがパフォーマンス問題を起こしうるとも注意する。リスペック直後はグレネード育成より火力が落ちる区間がある（原典）。",
         "transitionCondition": "キャンペーンを終えてマッピングに入り、電気の狂信者／カオスゼロットのスペクターに替えられる。"
       },
@@ -512,7 +512,7 @@
     ],
     "mainSkill": "バインドスペクターで縛ったスペクターを主力にするミニオン軍団構成。キャンペーン終盤はヴァールガード（爆弾型）、マッピングからはスパークを放つ電気の狂信者／カオスゼロットのスペクターが火力を担い、目覚めた夢の紫の炎を献身のレムナントでミニオンへ移して追加カオスダメージを重ねる",
     "path": "/builds/monk/lightning-minion-chayula/",
-    "contentRevision": "5707614f96184faa"
+    "contentRevision": "fe549864f4396add"
   },
   {
     "id": "ranger-twister-deadeye",
@@ -556,7 +556,7 @@
         "label": "Mapping開始（Maps）",
         "mainSkill": "ツイスター（Twister）＋バラージ（Barrage）のサルヴォ（Salvo）連携。コールショット（Called Shots）でスナイパーの呪印（Sniper's Mark）を自動付与してフレンジーチャージを生成する（1.0でスナイパーの呪印（Sniper's Mark）は、呪印の消費時にフレンジーチャージを付与するよう強化されました（通常・マジックの敵で1、レアで2、ユニークで3）。フレンジーチャージ生成の回し方は1.0で再確認します）",
         "supports": "ツイスター（Twister）：後退（Retreat）→フロストネクサス（Frost Nexus）→元素武装 II（Elemental Armament II）→加速（Acceleration）→歩行狙撃（Deliberation）。バラージ（Barrage）：チャージ温存（Perpetual Charge）→キャストスピード増加 II（Rapid Casting II）→チャージブースト（Heightened Charges）。サルヴォ（Salvo）は4シール以上貯めてから放つ。コールショット（Called Shots）のスナイパーの呪印（Sniper's Mark）：電荷の呪印（Charged Mark）→呪印永続化（Eternal Mark）→創造力（Ingenuity）→チャージ追加付与（Charge Profusion）。正確な枠は原典プランナー参照。",
-        "passivePriority": "4つ目のアセンダンシーはコールショット（Called Shots）。凍結の呪印（Freezing Mark）をスナイパーの呪印（Sniper's Mark）に替え、呪印永続化（Eternal Mark）でフレンジー生成を伸ばす（クリティカル率が足りて安定して消費できる場合のみ）。受け流しノードは回避1500以上の胴で本格化させる。",
+        "passivePriority": "4つ目のアセンダンシーはコールショット（Called Shots）。凍結の呪印（Freezing Mark）をスナイパーの呪印（Sniper's Mark）に替え、呪印永続化（Eternal Mark）でフレンジー生成を伸ばす。スナイパーの呪印の消費時にフレンジーチャージを得る（通常・マジック1、レア2、ユニーク3）。クリティカル率の条件は1.0では不要です。受け流しノードは回避1500以上の胴で本格化させる。",
         "gearPriority": "破滅の軌跡（Wake of Destruction）で元素の地面を作り、フロストネクサス（Frost Nexus）を使わなくて済むようにする。最優先の買い物はテイミング（The Taming）で、元素の地面がなくても常にツイスター（Twister）を強化できる。蛇の卵（Serpent's Egg）はフレンジーチャージ生成の強化に良い。ジュエリーはキル時にマナ2%回復のサファイアでマナを賄う。",
         "caution": "ツイスター（Twister）を撃ちすぎないこと。サルヴォ（Salvo）とバラージ（Barrage）を重ねた連携を待ってから放つのが原典の指示。コールショット（Called Shots）が呪印を付けたら、ワーリングスラッシュ（Whirling Slash）で2回発動させてフレンジーチャージを生成する（1.0ではツリーのチャージ上限の付与源が整理され、+2だったNotableは+1に変更されました。具体的な上限数は未確認のため数値を断定しません）。ボスではフレンジーチャージを貯めてから、サルヴォ＋バラージ＋ツイスターの連携を放つ。",
         "transitionCondition": "テイミング（The Taming）の入手と、オルロスの信念（Olroth's Conviction）の入手見込み。"
@@ -565,8 +565,8 @@
         "label": "Endgame（Crit）",
         "mainSkill": "ツイスター（Twister）＋バラージ（Barrage）のクリティカル構成。スピアスタブ（Spear Stab）＋エイリスの鐘（Ailith's Chimes）でパワーチャージを生成し、チャージレギュレーション（Charge Regulation）で伸ばす",
         "supports": "バラージ（Barrage）：チャージ温存（Perpetual Charge）→キャストスピード増加 II（Rapid Casting II）→チャージブースト（Heightened Charges）→クールダウン解消 II（Cooldown Recovery II）→効率 II（Efficiency II）。ツイスター（Twister）：後退（Retreat）→加速（Acceleration）→ラキアタの流れ（Rakiata's Flow）→歩行狙撃（Deliberation）→サルヴォ（Salvo）。オルロスの信念（Olroth's Conviction）を入れたらツイスターからサルヴォ（Salvo）を外す。ワーリングスラッシュ（Whirling Slash）：憤怒 III（Rage III）→灼熱のクリティカル（Blazing Critical）。（クリティカル蓄積 II（Inexorable Critical II）は1.0で入手不可のため外します。代替は1.0で確認します。）スピアスタブ（Spear Stab）：究極の一撃 II（Culmination II）→エイリスの鐘（Ailith's Chimes）→チャージ追加付与（Charge Profusion）→憤怒 III（Rage III）。正確な枠は原典プランナー参照。",
-        "passivePriority": "回避／受け流しノードのバランスは1.0で再確認します。受け流しノードは回避1500以上の胴で本格化。井戸の心臓（Heart of the Well）の「ダメージを火として追加」でトリニティ（Trinity）のバランスを整える。レアサファイアには「エネルギーシールド増加%」を付ける。",
-        "gearPriority": "最優先はオルロスの信念（Olroth's Conviction）で、バラージ（Barrage）をクールダウンごとに3回使えるようになる。（1.0でコストが、ライフとマナのコストの100%に等しい追加ルーンワードから+500ルーンワードに変更されました）武器は物理ダメージの高いスピア。選ばれし者（The Ordained）はクリティカル率10%以上を目安にする。セプターは聖なる炎（Sacred Flame）が最大ダメージの選択肢です。1.0でラキアタの流れ（Rakiata's Flow）は、強化された（empowered）スペルまたはアタックだけをサポートするよう変更されました。ツイスターが「強化された」に当たるかどうかは1.0で確認します。確認が済むまで、ラキアタの流れの採用と聖なる炎との併用注意は1.0で再確認します。トリニティ（Trinity）のバランスには目の導きの掌（Guiding Palm of the Eye）／心の導きの掌（Guiding Palm of the Heart）／精神の導きの掌（Guiding Palm of the Mind）から選ぶ。ウートレドの星読み（Uhtred's Sidereus）とルーンフォージのセケマのサンダルも候補。",
+        "passivePriority": "回避／受け流しノードのバランスは1.0で再確認します。受け流しノードは回避1500以上の胴で本格化。1.0ツリーに「Heart of the Well」というノードは存在しないため、トリニティのバランス調整は1.0で確認します。レアサファイアには「エネルギーシールド増加%」を付ける。",
+        "gearPriority": "最優先はオルロスの信念（Olroth's Conviction）で、バラージ（Barrage）をクールダウンごとに3回使えるようになる。（1.0でコストが、ライフとマナのコストの100%に等しい追加ルーンワードから+500ルーンワードに変更されました）武器は物理ダメージの高いスピア。選ばれし者（The Ordained）はクリティカル率10%以上を目安にする（「クリティカル率10%以上」という目安の根拠は未確認です。1.0で確認します）。セプターは聖なる炎（Sacred Flame）が最大ダメージの選択肢です。1.0でラキアタの流れ（Rakiata's Flow）は、強化された（empowered）スペルまたはアタックだけをサポートするよう変更されました。ツイスターが「強化された」に当たるかどうかは1.0で確認します。確認が済むまで、ラキアタの流れの採用と聖なる炎との併用注意は1.0で再確認します。トリニティ（Trinity）のバランスには目の導きの掌（Guiding Palm of the Eye）／心の導きの掌（Guiding Palm of the Heart）／精神の導きの掌（Guiding Palm of the Mind）から選ぶ。ウートレドの星読み（Uhtred's Sidereus）とルーンフォージのセケマのサンダルも候補。",
         "caution": "聖なる炎（Sacred Flame）とラキアタの流れ（Rakiata's Flow）を併用する場合、ツイスター（Twister）を使うときはボスが自分の近くにいないようにする（互いに打ち消し合う）。トリニティ（Trinity）はLv23で「元素ダメージ+1% more」の節目があるため、ウートレドの予兆（Uhtred's Augury）かウートレドの前兆（Uhtred's Omen）で到達させる。ガルカーンの決意（Garukhan's Resolve）は1.0でコンボフィニッシャー化され、対象スキルを使うには12コンボが必要になりました。「ダメージ面で最強」という評価は削除し、回し方と評価は1.0で再確認します。",
         "transitionCondition": "メイジブラッド（Mageblood）やヘッドハンター（Headhunter）など完成形の高価な装備へ通貨を回せる段階に入ること。"
       },
@@ -582,7 +582,7 @@
     ],
     "mainSkill": "ツイスター",
     "path": "/builds/ranger/twister-deadeye/",
-    "contentRevision": "02bc1b92b0ba201a"
+    "contentRevision": "1c89ab88d59855d3"
   },
   {
     "id": "monk-minion-chayula",
@@ -757,13 +757,13 @@
         "label": "Act 3〜マップ（フロストウォール追加）",
         "mainSkill": "フロストウォール（Frost Wall）で氷の結晶を作り、サイフォンエレメント（Siphon Elements）で敵を凍結させて冷気インフュージョンを回収する。フロストダーツに元素ダメージ集中と元素耐性貫通（Elemental Penetration）を付けて単体火力を上げる",
         "supports": "アイスノヴァに熟考詠唱＋アストラルプロジェクション（Astral Projection）＋効果範囲拡大 II（Magnified Area II）。フロストダーツに熟考詠唱＋元素ダメージ集中（Elemental Focus）＋元素耐性貫通（Elemental Penetration）。フロストウォールに氷柱（Icicle）＋スペルカスケード＋クールダウン解消（Cooldown Recovery）。フロストボムに上限超過＋スペルエコー＋クールダウン解消。スナップに効果範囲拡大 II＋元素ダメージ集中＋クールダウン解消。エレメンタルウィークネスに呪いブースト＋コスト軽減＋持続時間延長 II（Prolonged Duration II）。サイフォンエレメントに共鳴のレムナント II（Harmonic Remnants II）＋レムナントブースト（Remnant Potency）。",
-        "passivePriority": "1.0でツリーが全面再構築されたため、旧ツリーのノード数・取得順は使えません。新しいツリー計画は作り直し中です。冷気ダメージ・クリティカル・ライフ＋ESを伸ばす（原典プランナー）。",
+        "passivePriority": "1.0でツリーが全面再構築されたため、旧ツリーのノード数・取得順は使えません。新しいツリー計画は作り直し中です。冷気ダメージ・スペルダメージ（more）・ライフ＋ESを伸ばす（原典プランナー）。（クリティカル率の目標値は1.0で再設定します）",
         "gearPriority": "ES値の高い知性装備へ切り替え始める。ライフ＋ESハイブリッドを維持する（原典）。",
         "caution": "インフュージョンは最大3スタックまで。凍結の上限とインフューズの限界で上限を上げられる（原典FAQ）。",
         "transitionCondition": "キャンペーンをクリアし、Mapsに入る。コメットの発動手段は1.0で再検討中です。決まるまで、コメットは手動で撃つか、フロストボルト直撃型で進めてください。"
       },
       {
-        "label": "Maps（クリティカル時キャスト＋コメット始動）",
+        "label": "Maps（コメット始動）",
         "mainSkill": "コメットの発動手段は1.0で再検討中です。決まるまで、コメットは手動で撃つか、フロストボルト直撃型で進めてください。アイスノヴァで敵を凍結させ、フロストウォールの結晶を破壊してエネルギーをためる。単体はシギルオブパワー（Sigil of Power）とエレメンタルウィークネスでデバフしてから叩く（注：1.0ではクリティカル時キャストによるコメットの連発・自動発動は成立しません。発動手段は1.0で再検討します。）",
         "supports": "アイスノヴァに効果範囲拡大 II＋アストラルプロジェクション＋スーパークリティカル（Supercritical）＋嵐の連鎖（Rising Tempest）。フロストダーツに元素ダメージ集中＋熟考詠唱＋スーパークリティカル＋元素耐性貫通（Elemental Penetration）。フロストウォールにスペルカスケード＋氷柱＋クールダウン解消 II（Cooldown Recovery II）＋要塞（Fortress）。フロストボムに上限超過＋スペルエコー＋クールダウン解消 II＋曝露ブースト（Potent Exposure）。スナップに効果範囲拡大 II＋クールダウン解消 II＋元素ダメージ集中＋嵐の連鎖。コメットの発動手段は1.0で再検討中です。エレメンタルウィークネスに呪いブースト＋コスト軽減 II＋迅速な呪い（Focused Curse）＋キャストスピード増加 II（Rapid Casting II）。シギルオブパワーに持続時間延長 II＋クールダウン解消 II＋効果範囲拡大 II。サイフォンエレメントに共鳴のレムナント II＋レムナントブースト II（Remnant Potency II）。（レムナントブースト IIの効果・入手方法は1.0で未確認です。）（注：1.0ではクリティカル時キャストによるコメットの連発・自動発動は成立しません。発動手段は1.0で再検討します。）",
         "passivePriority": "Mapsで旧ツリーの140ノード（1.0では使えません）。交錯する現実（Entwined Realities）などオラクルのアセンダンシーノードと多数のキーストーンを取る（原典サマリー）。",
@@ -776,23 +776,23 @@
         "mainSkill": "フロストボルト（Frostbolt）に切り替える。スネークピットで貫通が分岐に変わり、爆発が重なってクリアする。フロストウォールの氷の結晶をフロストボルトで破壊する（1.0ではクリティカル時キャストによるコメットの連発は成立しません）。コメットはLv21へ上げる。回復手段としてコンヴァレッセンス（Convalescence）を追加する",
         "supports": "フロストボルトにマルチショット II（Multishot II）＋スーパークリティカル＋キャストスピード増加 II。（投射物加速 III（Projectile Acceleration III）は1.0で入手不可のため外します。代替は1.0で再検討します。）コメットの発動手段は1.0で再検討中です。フロストウォールにスペルカスケード＋要塞＋スーパークリティカル＋クールダウン解消 II。フロストボムに上限超過＋スペルエコー＋曝露ブースト＋クールダウン解消 II。エレメンタルウィークネスにコスト軽減 II＋持続時間延長 II＋呪いブースト＋呪い領域（Cursed Ground）。コンヴァレッセンスにセカンドウィンド III（Second Wind III）＋持続時間延長 II＋クールダウン解消 II。シギルオブパワーに持続時間延長 II＋クールダウン解消 II＋効果範囲拡大 II。※CI版プランナーではフロストボルトの5枠目がアイスバイト II（Ice Bite II）になっている。（注：1.0ではクリティカル時キャストによるコメットの連発・自動発動は成立しません。発動手段は1.0で再検討します。）",
         "passivePriority": "CI＋フロストボルトで145〜旧ツリーの146ノード（1.0では使えません）。カオスイノキュレーションへの移行準備としてESを伸ばす（原典プランナー）。",
-        "gearPriority": "左リングにスネークピット（分岐の中核）を装備する。ワンド＋フォーカスは冷気スペルレベルとクリティカル率優先（原典サマリー）。",
+        "gearPriority": "左リングにスネークピット（分岐の中核）を装備する。ワンド＋フォーカスは冷気スペルレベルとスペルダメージ（more）、ESを詰める（クリティカル率の目標値は1.0で再設定します）。",
         "caution": "スネークピットは左リングスロット限定。ヴァール培養のオーブで分岐の効果を消すと貫通に戻ってしまう（原典FAQ）。分岐した投射物が爆発する様子は貫通に見えることがあるが正常な挙動（原典FAQ）。",
         "transitionCondition": "ES装備が揃い、カオスイノキュレーションへ移行できるようになったらEndgameへ。"
       },
       {
         "label": "Endgame（CI＋ハイバジェット／ミニマックス）",
         "mainSkill": "カオスイノキュレーション（Chaos Inoculation）へ移行し、ライフ1・ES特化の「青いライフ」で戦う。フロストボルトが主軸のまま。コメットの発動手段は1.0で再検討中です。ブリンク（Blink）で移動し、カルグールのレムナント（Remnants of Kalguur）とマナレムナント（Mana Remnants）で持続力を補う。フロストボルトの代替としてスパーク（Spark）の構成もプランナーにある（注：1.0ではクリティカル時キャストによるコメットの連発・自動発動は成立しません。発動手段は1.0で再検討します。）",
-        "supports": "フロストボルトにワイルドシャード II（Wildshards II）＋ヴィレンタの推進力（Vilenta's Propulsion）＋スーパークリティカル＋嵐の連鎖＋コスト軽減 II。コメットの発動手段は1.0で再検討中です（クリティカル時キャストによる自動発動は1.0では成立しません）。ブリンクにディアーラの欲望（Dialla's Desire）＋クールダウン解消 II＋ウートレドの予兆（Uhtred's Augury）。フロストウォールにスペルカスケード＋要塞＋効果範囲拡大 II＋キャストスピード増加 II＋氷結（Glaciation）。フロストボムにスペルエコー＋曝露ブースト＋効果範囲拡大 II＋キャストスピード増加 II。シギルオブパワーに効果範囲拡大 II＋持続時間延長 II＋キャストスピード増加 II。カルグールのレムナントに共鳴のレムナント II。エクスプローシブトランスミューテーション（Explosive Transmutation）に効果範囲拡大 II＋アービターの着火（Arbiter's Ignition）＋スペルカスケード＋コスト軽減 II＋エレクトロマグネティズム（Electromagnetism）。サイフォンエレメントに共鳴のレムナント II＋レムナントブースト。マナレムナントに共鳴のレムナント II＋レムナントブースト＋カタルの活力（Khatal's Rejuvenation）。スパークに貫通 III（Pierce III）＋ヴィレンタの推進力＋ラキアタの流れ（Rakiata's Flow）＋コスト軽減 II＋アイスバイト II。※ハイバジェット版プランナーではフロストボルトがワイルドシャード II＋ヴィレンタの推進力＋コスト軽減 II＋アイスバイト II＋ラキアタの流れ。（注：1.0ではクリティカル時キャストによるコメットの連発・自動発動は成立しません。発動手段は1.0で再検討します。）",
-        "passivePriority": "1.0でツリーが全面再構築されたため、旧ツリーのノード数は使えません。新しいツリー計画は作り直し中です。交錯する現実と多数のキーストーンを活かし、クリティカル率とクリティカルダメージ、ESを詰める（原典プランナー・サマリー）。",
+        "supports": "フロストボルトにワイルドシャード II（Wildshards II）＋ヴィレンタの推進力（Vilenta's Propulsion）＋スーパークリティカル＋嵐の連鎖＋コスト軽減 II。コメットの発動手段は1.0で再検討中です（クリティカル時キャストによる自動発動は1.0では成立しません）。ブリンクにディアーラの欲望（Dialla's Desire）＋クールダウン解消 II＋ウートレドの予兆（Uhtred's Augury）。フロストウォールにスペルカスケード＋要塞＋効果範囲拡大 II＋キャストスピード増加 II＋氷結（Glaciation）。フロストボムにスペルエコー＋曝露ブースト＋効果範囲拡大 II＋キャストスピード増加 II。シギルオブパワーに効果範囲拡大 II＋持続時間延長 II＋キャストスピード増加 II。カルグールのレムナントに共鳴のレムナント II。エクスプローシブトランスミューテーション（Explosive Transmutation）に効果範囲拡大 II＋アービターの着火（Arbiter's Ignition）＋スペルカスケード＋コスト軽減 II＋エレクトロマグネティズム（Electromagnetism）。サイフォンエレメントに共鳴のレムナント II＋レムナントブースト。マナレムナントに共鳴のレムナント II＋レムナントブースト＋カタルの活力（Khatal's Rejuvenation）。スパークに貫通 III（Pierce III）＋ヴィレンタの推進力＋ラキアタの流れ（Rakiata's Flow）＋コスト軽減 II＋アイスバイト II。（1.0でラキアタの流れは強化されたスペル／アタックだけをサポートするよう変更されました。スパークが対象になるかは1.0で確認します）※ハイバジェット版プランナーではフロストボルトがワイルドシャード II＋ヴィレンタの推進力＋コスト軽減 II＋アイスバイト II＋ラキアタの流れ。（注：1.0ではクリティカル時キャストによるコメットの連発・自動発動は成立しません。発動手段は1.0で再検討します。）",
+        "passivePriority": "1.0でツリーが全面再構築されたため、旧ツリーのノード数は使えません。新しいツリー計画は作り直し中です。交錯する現実と多数のキーストーンを活かし、冷気スペルレベルとスペルダメージ（more）、ESを詰める（クリティカル率の目標値は1.0で再設定します）。",
         "gearPriority": "テンポラリス（胴）、カランドラの接触（リング）、メイジブラッド（ベルト）、ルーンシーカーの呼び声（武器）、希望の芽吹き・通過儀礼（チャーム）、タイムロストサファイア（範囲＋クリティカルダメージ）（原典プランナー Min Maxed）。",
         "caution": "プランナーの「ワイルドシャード III」はゲーム内に存在しない（I・IIのみ）。下書きでは最高ティアのワイルドシャード IIを使用している（調査報告を参照）。ミニマックス装備は長期目標で、リーグの大半をかけて集めるもの（原典の位置づけ）。",
         "transitionCondition": "完成形。以後はタイムロストサファイアの厳選と各装備の最大ロール化を進める。"
       }
     ],
-    "mainSkill": "フロストボルト— スネークピット（左リング）で貫通が分岐に変わり、爆発が重なってクリアする。フロストウォールの氷の結晶をフロストボルトで破壊して1.0ではクリティカル時キャストによるコメットの連発は成立しません。スネークピット入手前はアイスノヴァ（クリア）とフロストダーツ（単体）で育成し、Lv32でスネークピットを装備できたらフロストボルトへ切り替える",
+    "mainSkill": "フロストボルト— スネークピット（左リング）で貫通が分岐に変わり、爆発が重なってクリアする。フロストウォールの氷の結晶をフロストボルトで破壊する。スネークピット入手前はアイスノヴァ（クリア）とフロストダーツ（単体）で育成し、Lv32でスネークピットを装備できたらフロストボルトへ切り替える。（1.0ではクリティカル時キャストによるコメットの連発は成立しません。コメットは手動で撃つ運用です。）",
     "path": "/builds/druid/frostbolt-comet-oracle/",
-    "contentRevision": "ffc43f1de28f2f48"
+    "contentRevision": "8f057f5f988d6938"
   },
   {
     "id": "sorceress-frostbolt-comet-varashta",
@@ -1111,7 +1111,7 @@
         "mainSkill": "ルザンの罠（Ruzhan's Gambit）を軸にケラリの指示を重ね、バインドスペクター（Bind Spectre）を周回補助として運用。",
         "supports": "ケラリは命令 II（Bidding II）、招集（Muster）、ミニオン巨大化（Hulking Minions）など、ルザンは命令 III（Bidding III）、招集（Muster）、遅延起爆 II（Long Fuse II）、ミニオン巨大化（Hulking Minions）、効果範囲拡大 II（Magnified Area II）が原典候補。",
         "passivePriority": "Endgameのミニオン・ES段階へ進む。防御切替は装備が揃ってから行う。",
-        "gearPriority": "最大ES、Focus由来ES、ミニオンのクリティカル・ダメージ、リチャージ、耐性。",
+        "gearPriority": "最大ES、Focus由来ES、ミニオンのクリティカル・ダメージ（1.0でジュエルにクリティカル率は付かなくなり、特定の武器・スキル種のクリティカルダメージボーナスもジュエルに付かなくなりました。ミニオンのクリティカル・ダメージの入手先は1.0で確認します）、リチャージ、耐性。",
         "caution": "1.0でExposureは-30%（旧-20%）に強化されました。ルザンの罠（Ruzhan's Gambit）とExposureの相互作用は、改名と合わせて1.0で再確認します。",
         "transitionCondition": "ESと耐性が安定し、各ミニオンの役割とSpirit配分を説明できる。"
       },
@@ -1127,7 +1127,7 @@
     ],
     "mainSkill": "ケラリの幻惑 / Ruzhan's Gambit",
     "path": "/builds/sorceress/sand-and-fire/",
-    "contentRevision": "bb2f24b8625c92e9"
+    "contentRevision": "0c09d977fd571870"
   },
   {
     "id": "huntress-companion",
@@ -1566,7 +1566,7 @@
     "stages": [
       {
         "label": "Lv1〜13（植物・序盤）",
-        "mainSkill": "ボルケーノ（Volcano）をチャージして撃ち、フロストボム（Frost Bomb）で敵を弱らせる。エンタングル（Entangle）とコンテージョン（Contagion）で進み、Lv6でボーンケージ（Bone Cage）を追加する",
+        "mainSkill": "ボルケーノ（Volcano）をチャージして撃ち、フロストボム（Frost Bomb）で敵を弱らせる。エンタングル（Entangle）とコンテージョン（Contagion）で進み、Lv6でボーンケージ（Bone Cage）を追加する（1.0でコンテージョンの拡散仕様が変わりました。育成の回し方は1.0で再確認します）",
         "supports": "エンタングル（Entangle）に隆起 I（Upheaval I）・破壊制御（Controlled Destruction）。ボルケーノ（Volcano）は破壊制御（Controlled Destruction）併用。ボーンケージ（Bone Cage）にスペルカスケード（Spell Cascade）（接近できれば単体火力が強い）。ラヴェナススウォーム（Ravenous Swarm）に腐食（Corrosion）。ガイドのジェム構成は段階別の例で、キャラクターLvでの全解禁を意味しない。",
         "passivePriority": "原典のPlants Leveling段階ツリーを使用。第1アセンダンシー「目に見えぬ道（The Unseen Path）」が絶対優先（通常は届かないトーテム系パッシブ等が開き、育成も楽になる）。正確なノード名はリンク先で確認。",
         "gearPriority": "+冷気/全スペルレベル、スペル威力、ライフ、耐性、移動速度。スピリット付きセプターは後半用に確保する。",
@@ -1596,7 +1596,7 @@
         "mainSkill": "スペルトーテム（Spell Totem）＋グリムピラー（Grim Pillars）。柱の起爆はLv1エンタングル（Entangle）＋バイティングフロスト I（Biting Frost I）が担う（凍結を消費するスキルは柱を即座に起爆する）",
         "supports": "トーテム側エンタングル（Entangle）にバイティングフロスト I（Biting Frost I）・リビングライトニング（Living Lightning）。（枝分かれする亀裂 I（Branching Fissures I）は1.0で入手不可のため外します。代替は1.0で再検討します。）",
         "passivePriority": "アンセストラルボンド（Ancestral Bond）取得（トーテム上限2倍・チャージ消費なし、代わりに1体75スピリットをリザーブ）。武器セットパッシブはキャンペーン後に本格運用：セット1（赤）＝トーテム系ノード全振り、セット2（緑）＝キャスト速度・効果範囲・クリティカル・アーケインサージ（Arcane Surge）。",
-        "gearPriority": "スピリット確保が最優先（トーテム1体75、効率的な刻印（Efficient Inscriptions）で63）。トーテム設置速度は300%を目標にする。",
+        "gearPriority": "スピリット確保が最優先（トーテム1体75、効率的な刻印（Efficient Inscriptions）で63）。トーテム設置速度は300%を目標にする（0.5.5時点の目標値で、1.0での妥当性は未確認です）。",
         "caution": "スペルトーテム（Spell Totem）は装備の+レベル込みで「ちょうどLv14」に合わせる（Lv14で上限が2体になる境目。poe2dbのレベル表で確認済み）。それ以上はトーテム耐性しか伸びず、アセンダンシーで無意味になる。両武器は両セットに固定しないと、切り替えでスピリットが変動してトーテムが消える。グリムピラー（Grim Pillars）はカルグール系ジェムで、ジェムレベルは通貨ソーマタージ・フラックス（Thaumaturgic Flux）で上げる／戻す。",
         "transitionCondition": "トーテムが常駐し、エンタングル（Entangle）の起爆で柱を処理できる。"
       },
@@ -1621,7 +1621,7 @@
       {
         "label": "Endgame完成（ES／カオスイノキュレーション）",
         "mainSkill": "スペルトーテム（Spell Totem）＋グリムピラー（Grim Pillars）。カオスイノキュレーション（Chaos Inoculation）でライフを1にし、混沌ダメージと出血を無効化する（1.0で出血はヒットの被軽減前物理ダメージの30%/秒（旧15%）、毒の基礎持続時間は4秒（旧2秒）になりました。CIによる無効化そのものは残ります）",
-        "supports": "Endgame+++ではエレメンタルコンフラックス（Elemental Conflux）に持続時間圧縮 II（Compressed Duration II）・火マスタリー（Fire Mastery）を追加する。最終ピースのラキアタの流れ（Rakiata's Flow）を使う場合は、フロストボム（Frost Bomb）とエレメンタルウィークネス（Elemental Weakness）を外す（敵耐性を下げる行為が利益を打ち消すため）。",
+        "supports": "Endgame+++ではエレメンタルコンフラックス（Elemental Conflux）に持続時間圧縮 II（Compressed Duration II）・火マスタリー（Fire Mastery）を追加する。最終ピースのラキアタの流れ（Rakiata's Flow）を使う場合は、フロストボム（Frost Bomb）とエレメンタルウィークネス（Elemental Weakness）を外す（敵耐性を下げる行為が利益を打ち消すため）。（1.0でラキアタの流れは強化されたスペル／アタックだけをサポートするよう変更されました。グリムピラーが対象になるかは1.0で確認します。確認が済むまで採用は見送ってください）",
         "passivePriority": "カオスイノキュレーション（Chaos Inoculation）取得。ダメージノードの一部をシールドノードへ振り替える（火力約30%低下と引き換え）。",
         "gearPriority": "ES：胴はスピリットを保ったままES650以上が最難関の1枚。兜もツリーのノードで重要。手袋・靴はES200〜250級、ブーツの移動速度は必須。ジュエルは最大シールド%増とリチャージ開始速度。チャーム完成形は斧の一振り（The Fall of the Axe）と通過儀礼（Rite of Passage）。",
         "caution": "ES移行は火力に余裕がある時だけ行う。移行直後はダメージノードをシールドへ振り替えた分だけ弱くなる。",
@@ -1630,7 +1630,7 @@
     ],
     "mainSkill": "グリムピラーをスペルトーテムで詠唱",
     "path": "/builds/druid/grim-pillars-oracle/",
-    "contentRevision": "69ed2de9abf15794"
+    "contentRevision": "6bca67510a2dc871"
   },
   {
     "id": "witch-ed-contagion-lich",
