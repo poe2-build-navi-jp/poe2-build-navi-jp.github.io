@@ -50,6 +50,7 @@ assert(!result.passives.rows.some(row => row.id === 1), 'class starts do not cou
 target.request.tree_version = 'different_tree';
 assert.equal(compareGoal(current, makeGoal(candidate(target), target.preset), options).passives.available, false);
 delete target.request.tree_version;
+delete current.request.tree_version;
 target.request.allocated_nodes = [1, 2, 5];
 target.request.weapon_swap = {active: 1, exclusive_nodes: [[5], [6]]};
 current.request.allocated_nodes = [1, 2, 6];

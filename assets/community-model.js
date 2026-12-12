@@ -1,4 +1,4 @@
-import {parseSave, weaponSetState, ENGINE_VERSION} from './simulator-model.js?v=fdda84f09b';
+import {parseSave, weaponSetState, ENGINE_VERSION} from './simulator-model.js?v=3701785ddd';
 export const PUBLIC_LIMIT = 64000;
 export const PUBLIC_PURPOSES = ['leveling', 'mapping', 'boss', 'all'];
 export const PUBLIC_CURRENCIES = ['exalted', 'divine', 'chaos'];
@@ -27,7 +27,7 @@ export function publicSnapshot(value, catalog) {
   const saved = parseSave(JSON.stringify(value)), request = saved.request;
   const preset = catalog.presets.find(preset => preset.id === saved.preset);
   if (!preset || request.character.class_name !== preset.class) throw Error('PUBLIC_PRESET');
-  const treeVersion = request.tree_version || '0_5';
+  const treeVersion = request.tree_version || '1_0';
   if (treeVersion !== catalog.treeVersion) throw Error('PUBLIC_TREE');
   const ascendancy = request.character.ascendancy_name || '';
   if (ascendancy && !catalog.classes.find(entry => entry.name === preset.class)?.ascendancies.some(entry => entry.name === ascendancy)) throw Error('PUBLIC_PRESET');

@@ -1,4 +1,4 @@
-import {newPlan, parseSave, makeSave, statValue, treeEdges, localizeItemText, restoreItemText, rareBasesForSlot, buildRareItem, passiveDescriptions, applyTreeAllocation, modifierJapanese, localizeModifiers, parseJapaneseModifiers, passiveComparison, weaponSetState, selectWeaponSet, drawableTreeEdges, acquiredTreeState, previewPassiveBatch, encodePlanLink, decodePlanLink, levelingStage, stageSkillCandidates, itemRequirements, resistanceGaps, namedPlanKey, parseNamedPlans, putNamedPlan, upgradeAdvice, createEditHistory, appendEditHistory, moveEditHistory, PRICE_CURRENCIES, priceBookKey, priceAmount, parsePriceBook, budgetVerdict, drawComparisonCard, comparisonChanges, validateComparison, encodeComparisonLink, decodeComparisonLink, simulatorBackup, parseSimulatorBackup, restoreSimulatorBackup, isolatedChanges, candidateOrder} from './simulator-model.js?v=fdda84f09b';
+import {newPlan, parseSave, makeSave, statValue, treeEdges, localizeItemText, restoreItemText, rareBasesForSlot, buildRareItem, passiveDescriptions, applyTreeAllocation, modifierJapanese, localizeModifiers, parseJapaneseModifiers, passiveComparison, weaponSetState, selectWeaponSet, drawableTreeEdges, acquiredTreeState, previewPassiveBatch, encodePlanLink, decodePlanLink, levelingStage, stageSkillCandidates, itemRequirements, resistanceGaps, namedPlanKey, parseNamedPlans, putNamedPlan, upgradeAdvice, createEditHistory, appendEditHistory, moveEditHistory, PRICE_CURRENCIES, priceBookKey, priceAmount, parsePriceBook, budgetVerdict, drawComparisonCard, comparisonChanges, validateComparison, encodeComparisonLink, decodeComparisonLink, simulatorBackup, parseSimulatorBackup, restoreSimulatorBackup, isolatedChanges, candidateOrder} from './simulator-model.js?v=3701785ddd';
 const $ = id => document.getElementById(id);
 let itemPhotoEpoch=0;
 const phoneLayout=window.matchMedia?.('(max-width: 720px)');
@@ -9,17 +9,17 @@ const clone = value => structuredClone(value);
 const libraryEvent=(type,detail=null)=>window.dispatchEvent(new window.CustomEvent('poe2:'+type,{detail}));
 const [presets,exampleData] = await loadCatalogs();
 let localization={names:{}},equipmentCatalog,routeCatalog,passiveIcons,editorCatalogPromise;
-async function loadCatalogs(){for(;;){try{return await Promise.all(['/data/simulator-presets.json?v=6cf38c1f1b','/data/simulator-examples.json?v=a77518bdd6'].map(async url => {
+async function loadCatalogs(){for(;;){try{return await Promise.all(['/data/simulator-presets.json?v=6cf38c1f1b','/data/simulator-examples.json?v=4d39594736'].map(async url => {
  const r=await fetch(url);if(!r.ok)throw Error('ビルド一覧を読み込めません。再試行してください。');return r.json();
 }));}catch(error){$('sim-catalog-error').hidden=false;$('sim-catalog-message').textContent=error.message;await new Promise(resolve=>{$('sim-catalog-retry').onclick=resolve;});$('sim-catalog-error').hidden=true;}}}
 const trackSim=(name,extra={})=>{if(typeof window.gtag==='function')window.gtag('event',name,{page_path:location.pathname,...(selectedPreset?{build_id:selectedPreset.id}:{}),...extra});};
 let sharedReadOnly=false,incomingLevel=null,stageBackup=null,auditSequence=0,readyGeneration=0,entrySource='chooser';
 let names=localization.names;
 function loadEditorCatalogs(){
- return editorCatalogPromise ||= Promise.all([Promise.all(['/data/simulator-localization.json?v=3f5c9b399b','/data/simulator-equipment.json?v=846e3f9450','/data/simulator-routes.json?v=856fb198d8'].map(async url=>{const response=await fetch(url);if(!response.ok)throw Error('編集用データを読み込めません。「再試行」を押してください。');return response.json();})),fetch('/data/passive-icons.json?v=df7e09cce9').then(response=>response.ok?response.json():null).catch(()=>null)]).then(([values,icons])=>{[localization,equipmentCatalog,routeCatalog]=values;passiveIcons=icons;names=localization.names;}).catch(error=>{editorCatalogPromise=null;throw error;});
+ return editorCatalogPromise ||= Promise.all([Promise.all(['/data/simulator-localization.json?v=09aeaef6af','/data/simulator-equipment.json?v=846e3f9450','/data/simulator-routes.json?v=856fb198d8'].map(async url=>{const response=await fetch(url);if(!response.ok)throw Error('編集用データを読み込めません。「再試行」を押してください。');return response.json();})),fetch('/data/passive-icons.json?v=e00312e664').then(response=>response.ok?response.json():null).catch(()=>null)]).then(([values,icons])=>{[localization,equipmentCatalog,routeCatalog]=values;passiveIcons=icons;names=localization.names;}).catch(error=>{editorCatalogPromise=null;throw error;});
 }
 const label=name=>name==='Soul Crystal: {0}'?'ソウルクリスタル（召喚対象を設定）':name==='Companion: {0}'?'コンパニオン（召喚対象を設定）':name==='Spectre: {0}'?'スペクター（召喚対象を設定）':names[name] || name;
-const nodeStats=node=>passiveDescriptions(node,localization,plan?.request.attribute_choices || {},!plan?.request.tree_version||plan.request.tree_version==='0_5');
+const nodeStats=node=>passiveDescriptions(node,localization,plan?.request.attribute_choices || {},!plan?.request.tree_version||plan.request.tree_version==='1_0');
 const examples=exampleData.examples;
 let namedPlans=[],namedStorageSnapshot=null,deletedPlan=null,deletePlanId=null,workspaceBackup=null,examplePreview=null,workspaceSequence=0;
 let editHistory=null,historyBusy=false,priceBook=null,priceStorageSnapshot=null,priceDirty=false,comparisonSnapshot=null,cardUrl=null,cardSequence=0,breakdownSequence=0;
@@ -83,7 +83,7 @@ function engine() {
  promise=(async()=>{
   for(let attempt=0;attempt<4;attempt++){
    let booting=true;
-   const current=new Worker(new URL('./simulator-worker.js?v=099f6969b6',import.meta.url),{type:'module'});worker=current;
+   const current=new Worker(new URL('./simulator-worker.js?v=2c40ac3c11',import.meta.url),{type:'module'});worker=current;
    const fail=()=>{if(worker!==current)return;current.terminate?.();worker=null;catalog=null;if(!booting)bootPromise=null;for(const task of pending.values())task.reject(Error('読み込み・計算に失敗しました。「再試行」で構成を残したまま再開できます。'));pending.clear();};
    current.onmessage=({data})=>{if(worker!==current)return;if(data.progress){$('sim-status').textContent=data.progress;return;}const task=pending.get(data.id);if(!task)return;pending.delete(data.id);if(data.error){const error=Error(data.error);error.code=data.errorCode;task.reject(error);}else task.resolve(data.result);};
    // Worker failures are handled below. Suppress stale module-load errors from
@@ -181,7 +181,7 @@ async function selectPreset(id,{fromHistory=false,shared=null}={}){
   try{const saved=!shared&&localStorage.getItem(`poe2-simulator:v1:${id}`);if(saved){const data=parseSave(saved);plan={request:data.request,questPoints:data.questPoints || 0,notes:data.notes || '',equipmentDrafts:data.equipmentDrafts || {},weaponSets:data.weaponSets || null,origin:data.origin || null};}}
   catch(error){recoveryError=Error('前回の保存を読み込めませんでした。新しい試作を表示しています。以前の保存ファイルがあれば「保存を読み込む」で復元できます。');}
   plan ||= {request:newPlan(preset,catalog.gems),questPoints:0,notes:''};
-  const nodes=!plan.request.tree_version||plan.request.tree_version==='0_5'?catalog.tree:await rpc('tree',plan.request.tree_version);if(version!==generation)return;setCurrentTree(nodes);loadTemplate();
+  const nodes=!plan.request.tree_version||plan.request.tree_version==='1_0'?catalog.tree:await rpc('tree',plan.request.tree_version);if(version!==generation)return;setCurrentTree(nodes);loadTemplate();
   for(const element of $('sim-workbench').querySelectorAll('button,input,select,textarea'))element.disabled=false;
   rememberEdit(true);renderInputs();renderStageHandoff();renderWorkspace();renderExampleOptions();entrySource=shared?'shared':incomingLevel?'guide':new URLSearchParams(location.search).get('from')==='record'?'record':'chooser';await recalculate();if(version!==generation)return;renderTree();
   if(recoveryError)showError(recoveryError);else if(result)save();
@@ -361,7 +361,7 @@ function drawTreeViewport(){
  for(const edge of treeConnections){
   if(Math.max(edge.x1,edge.x2)<left||Math.min(edge.x1,edge.x2)>right||Math.max(edge.y1,edge.y2)<top||Math.min(edge.y1,edge.y2)>bottom)continue;
   const key=`${edge.from}:${edge.to}`;edges.add(key);if(renderedEdges.has(key))continue;
-  const arc=(!plan.request.tree_version||plan.request.tree_version==='0_5')?routeCatalog.geometry?.arcs?.[[edge.from,edge.to].sort((a,b)=>a-b).join(':')]:null;const line=document.createElementNS(elementNS,arc?'path':'line');if(arc)line.setAttribute('d',arc);for(const [name,value]of Object.entries({x1:edge.x1,y1:edge.y1,x2:edge.x2,y2:edge.y2,'data-from':edge.from,'data-to':edge.to}))line.setAttribute(name,value);
+  const arc=(plan.request.tree_version==='0_5')?routeCatalog.geometry?.arcs?.[[edge.from,edge.to].sort((a,b)=>a-b).join(':')]:null;const line=document.createElementNS(elementNS,arc?'path':'line');if(arc)line.setAttribute('d',arc);for(const [name,value]of Object.entries({x1:edge.x1,y1:edge.y1,x2:edge.x2,y2:edge.y2,'data-from':edge.from,'data-to':edge.to}))line.setAttribute(name,value);
   if(isOwnedEdge(edge.from,edge.to))line.classList.add('allocated');if(templateVisible&&templateEdges.has([edge.from,edge.to].sort((a,b)=>a-b).join(':')))line.classList.add('template');renderedEdges.set(key,line);edgeFragment.append(line);
  }
  for(const [id,element]of renderedNodes)if(!visible.has(id)){element.remove();renderedNodes.delete(id);}
@@ -386,7 +386,7 @@ function renderTreeState(){
 }
 function loadTemplate(){
  ++templateImportSequence;templateImport=null;$('sim-template-import-preview').replaceChildren();
- const reference=routeCatalog.source==='poe.ninja'?routeCatalog.templates[selectedPreset.id]:null;const verified=reference?.source?.verifiedAt&&/^https:\/\/poe\.ninja\/(?:ja\/)?poe2\/builds\//.test(reference?.source?.url || '');templateRoute=verified&&(!plan.request.tree_version||plan.request.tree_version==='0_5')?reference:null;templateStep=0;templateVisible=true;
+ const reference=routeCatalog.source==='poe.ninja'?routeCatalog.templates[selectedPreset.id]:null;const verified=reference?.source?.verifiedAt&&/^https:\/\/poe\.ninja\/(?:ja\/)?poe2\/builds\//.test(reference?.source?.url || '');templateRoute=verified?reference:null;templateStep=0;templateVisible=true;
  try{const saved=JSON.parse(localStorage.getItem(`poe2-template:v1:${selectedPreset.id}`));if(saved){templateStep=Math.max(0,Math.min((templateRoute?.steps.length || 1)-1,Number(saved.step)||0));templateVisible=saved.visible!==false;}}catch{}
  $('sim-template-stage').innerHTML=(templateRoute?.steps || []).map((step,i)=>`<option value="${i}">${esc(step.label)}</option>`).join('');
  if(templateRoute){$('sim-template-source').href=templateRoute.source.url;}$('sim-template-stage').value=String(templateStep);$('sim-template-visible').checked=templateVisible;$('sim-template-controls').hidden=!templateRoute;$('sim-template-unavailable').hidden=!!templateRoute;updateTemplate();
@@ -417,7 +417,7 @@ async function previewTemplateImport(){
  const normal=step.nodes.filter(id=>!treeNodes.get(id)?.ascendancy_id).length,level=templateRoute.source.level,points=Math.max(plan.questPoints,normal-(level-1));
  templateImport=null;
  if(points>24){$('sim-template-import-preview').innerHTML='<p>この参考ツリーは通常ポイント上限を超えています。ジュエルなどによる特殊な取得条件を再現できないため、一括反映はできません。参考表示を見ながら個別に選んでください。</p>';return;}
- request.character.level=level;request.allocated_nodes=[...step.nodes];request.attribute_choices=Object.fromEntries(Object.entries(templateRoute.attributeChoices || {}).filter(([id])=>step.nodes.includes(+id)));
+ request.character.level=level;request.allocated_nodes=[...step.nodes];request.tree_version='0_5';request.attribute_choices=Object.fromEntries(Object.entries(templateRoute.attributeChoices || {}).filter(([id])=>step.nodes.includes(+id)));
  // Copy only the displayed tree. Equipment and skills remain the user's configuration.
  if(request.weapon_swap)request.weapon_swap.exclusive_nodes=[[],[]];
  const next=await rpc('calculate',request);if(version!==generation||edited!==editSequence||token!==templateImportSequence)return;
@@ -810,7 +810,7 @@ document.addEventListener('click',async event=>{
   if(target.hasAttribute('data-find-gem')){
    const group=target.closest('[data-group]').dataset.group,index=target.dataset.findGem;
    const current=catalog.gems.find(gem=>gem.skill_id===plan.request.socket_groups[group].gems[index].skill_id);
-   const {openSkillPicker}=await import('./simulator-skill-picker.js?v=469a3ad843');
+   const {openSkillPicker}=await import('./simulator-skill-picker.js?v=f17bd8edc2');
    openSkillPicker({document,gems:catalog.gems,label,support:current?.is_support||false,selected:current?.skill_id,returnFocus:target,onSelect:skillId=>{
     const select=document.querySelector(`[data-group="${group}"] [data-gem="${index}"] select[data-gem-field="skill_id"]`);
     if(!select)return;expandGemOptions(select);select.value=skillId;select.dispatchEvent(new Event('change',{bubbles:true}));

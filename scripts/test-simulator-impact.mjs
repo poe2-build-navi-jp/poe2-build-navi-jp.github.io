@@ -19,6 +19,7 @@ assert(report.parts.some(part => part.kind === 'equipment' && part.itemClass ===
 assert(!report.parts.some(part => part.id === 'TwisterPlayer'), 'an unrelated active skill is not highlighted');
 assert.equal(report.basis, 'review', 'an announcement review is not presented as a confirmed stat change');
 const infernalist = Object.entries(index.nodes).find(([, node]) => node.ascendancy === 'Witch1' && node.kind !== 'ascendancy_start');
+saved.request.tree_version = index.treeVersion;
 saved.request.allocated_nodes = [Number(infernalist[0]), 4];
 const infernal = catalog.notices.find(notice => notice.id === 'one-zero-infernalist-review');
 assert.deepEqual(noticeParts(infernal, saved, index).parts.map(part => part.id), [Number(infernalist[0])]);

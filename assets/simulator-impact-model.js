@@ -1,4 +1,4 @@
-import {parseNamedPlans, namedPlanKey, ENGINE_VERSION, weaponSetState} from './simulator-model.js?v=fdda84f09b';
+import {parseNamedPlans, namedPlanKey, ENGINE_VERSION, weaponSetState} from './simulator-model.js?v=3701785ddd';
 
 export function reviewPlans(storage, presets) {
   const plans = [], unreadable = [];
@@ -25,7 +25,7 @@ export function reviewPlans(storage, presets) {
 
 export function buildParts(saved, index) {
   const request = saved.request, parts = [];
-  const currentTree = (request.tree_version || '0_5') === index.treeVersion;
+  const currentTree = (request.tree_version || '1_0') === index.treeVersion;
   for (const [groupId, group] of (request.socket_groups || []).entries()) {
     for (const [position, gem] of (group.gems || []).entries()) {
       const info = index.gems[gem.skill_id];

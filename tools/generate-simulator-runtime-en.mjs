@@ -12,7 +12,7 @@ const read=p=>fs.readFileSync(path.join(root,p),'utf8');
 // deriving English files, so a new catalog policy cannot reuse an older worker.
 for(const file of ['simulator-worker.js','simulator.js']) {
  let body=read('assets/'+file);
- if(file==='simulator-worker.js')body=body.replace(/get\('runtime\.json(?:\?v=[^']*)?'\)/g,"get('runtime.json?v="+createHash('sha256').update(read('assets/simulator-engine/v0.0.46/runtime.json')).digest('hex').slice(0,10)+"')");
+ if(file==='simulator-worker.js')body=body.replace(/get\('runtime\.json(?:\?v=[^']*)?'\)/g,"get('runtime.json?v="+createHash('sha256').update(read('assets/simulator-engine/v0.1.0/runtime.json')).digest('hex').slice(0,10)+"')");
  body=body.replace(/(\.\/simulator-(?:model|worker|engine-loader)\.js)(?:\?v=[a-f0-9]+)?/g,(_,reference)=>{
   const hash=createHash('sha256').update(read('assets/'+reference.slice(2))).digest('hex').slice(0,10);
   return reference+'?v='+hash;
@@ -42,7 +42,7 @@ for(const kind of ['', '-model','-worker']){
  if(!kind){
   output=output.replace(/simulator-presets\.json(?:\?[^'"`]+)?/g,'simulator-presets-en.json').replace(/simulator-examples\.json(?:\?[^'"`]+)?/g,'simulator-examples-en.json').replace(/simulator-equipment\.json(?:\?[^'"`]+)?/g,'simulator-equipment-en.json').replace(/simulator-routes\.json(?:\?[^'"`]+)?/g,'simulator-routes-en.json');
   output=output.replace("const label=name=>","const label=name=>").replace(":names[name] || name;",":name;");
-  output=output.replace('const nodeStats=node=>passiveDescriptions(node,localization,plan?.request.attribute_choices || {},!plan?.request.tree_version||plan.request.tree_version===\'0_5\');','const nodeStats=node=>passiveDescriptions(node,localization,plan?.request.attribute_choices || {},false);');
+  output=output.replace('const nodeStats=node=>passiveDescriptions(node,localization,plan?.request.attribute_choices || {},!plan?.request.tree_version||plan.request.tree_version===\'1_0\');','const nodeStats=node=>passiveDescriptions(node,localization,plan?.request.attribute_choices || {},false);');
  }
  if(kind==='-model'){
   output="import {restoreItemText as restoreOriginalItemText, parseJapaneseModifiers as parseOriginalModifiers} from './simulator-model.js';\nimport {translateRuntimeError} from './simulator-i18n-en.js';\n"+output;

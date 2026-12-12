@@ -3,7 +3,7 @@ import {readFile, writeFile} from 'node:fs/promises';
 import {gunzipSync} from 'node:zlib';
 import {Worker} from 'node:worker_threads';
 const root = new URL('../', import.meta.url);
-const base = new URL('assets/simulator-engine/v0.0.46/', root);
+const base = new URL('assets/simulator-engine/v0.1.0/', root);
 const runtime = JSON.parse(await readFile(new URL('runtime.json', base)));
 const packed = Buffer.concat(await Promise.all(runtime.data.parts.map(part => readFile(new URL(part.file, base)))));
 const data = JSON.parse(gunzipSync(packed));
@@ -34,7 +34,7 @@ for (const gem of boot.gems.filter(gem => !gem.ui_hidden)) {
   };
 }
 const index = {
-  version: 1, dataVersion: data.version, treeVersion: '0_5',
+  version: 1, dataVersion: data.version, treeVersion: '1_0',
   source: {
     dataSha256: runtime.data.sha256,
     format: 'https://www.pathofexile.com/developer/docs/game#build-planner',

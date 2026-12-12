@@ -37,15 +37,18 @@ try{
  }
  // Input-complete reference configurations are separate from the six-slot operation samples.
  // Only the passive route is sourced from a character; equipment/gems are explicit calculation inputs.
- const byId=new Map(catalog.tree.map(n=>[n.skill,n]));
- const adjacency=new Map(catalog.tree.map(n=>[n.skill,new Set(n.connections||[])]));
- for(const node of catalog.tree)for(const next of node.connections||[])adjacency.get(next)?.add(node.skill);
+ // The routes are 0.5.5 poe.ninja routes, so the connectivity checks use the 0_5 tree and the
+ // saved request carries tree_version '0_5'; the simulator loads the 0_5 tree for such saves.
+ const tree05=await rpc('tree','0_5');
+ const byId=new Map(tree05.map(n=>[n.skill,n]));
+ const adjacency=new Map(tree05.map(n=>[n.skill,new Set(n.connections||[])]));
+ for(const node of tree05)for(const next of node.connections||[])adjacency.get(next)?.add(node.skill);
  for(const [presetId,weaponClass,offhandClass,supportNames] of [
-  ['mercenary-twister-gemling','Spear',null,['Elemental Armament I','Retreat I','Projectile Acceleration I']],
-  ['ranger-ice-shot-deadeye','Bow','Quiver',['Elemental Armament I','Rapid Attacks I','Projectile Acceleration I']]
+  ['mercenary-twister-gemling','Spear',null,['Elemental Armament I','Retreat I','Projectile Acceleration']],
+  ['ranger-ice-shot-deadeye','Bow','Quiver',['Elemental Armament I','Rapid Attacks I','Projectile Acceleration']]
  ]){
   const preset=presets.find(p=>p.id===presetId),route=routes.templates[presetId],source=route.steps[0];
-  const request=newPlan(preset,catalog.gems);request.character.level=route.source.level;request.enemy_tier='none';
+  const request=newPlan(preset,catalog.gems);request.tree_version='0_5';request.character.level=route.source.level;request.enemy_tier='none';
   request.socket_groups=request.socket_groups.slice(0,1);request.socket_groups[0].gems[0].level=20;
   const main=catalog.gems.find(g=>g.skill_id===request.socket_groups[0].gems[0].skill_id);
   for(const name of supportNames){const gem=catalog.gems.find(g=>g.name===name&&g.is_support);if(!gem||!gem.tags.some(tag=>main.tags.includes(tag)))throw Error('Support tag mismatch: '+name);request.socket_groups[0].gems.push({skill_id:gem.skill_id,level:1,quality:0});}
@@ -90,6 +93,7 @@ try{
     'パッシブ経路だけを公開キャラクターから参照し、通常ポイント上限に合わせて末端を調整しています。原典のユニーク装備・ジュエル・補助スキルは再現していません。',
     '付与スキルなど一部のパッシブ効果は計算未対応です。取り込み後の「計算の確認事項」で確認してください。',
     '正式版1.0の構成ではありません。メインスキルの参考計算であり、実戦の総ダメージ・耐久・強さを保証しません。',
+    'サポートの「Projectile Acceleration I」は1.0でティアなしの「Projectile Acceleration」に統合されたため、1.0の同名サポートで計算しています。',
     ...(offhandClass?[]:['槍の見本はオフハンドを空けています。未入力の装備エラーではありません。'])],
    saved:cleanSave(presetId,request,null,questPoints),verification:{inputComplete:true,gameplayVerified:false,engine:catalog.runtime.release,data:catalog.runtime.dataVersion,
     checkedAt:'2026-11-16',life:statValue(result,'Life'),dps:statValue(result,'CombinedDPS'),allocated:request.allocated_nodes.length,normalPoints:normal.length,questPoints,removedForBudget,
