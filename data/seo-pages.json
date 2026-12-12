@@ -1996,13 +1996,33 @@
     ]
    },
    {
+    "heading": "容量とMac版の注意（12月12日時点）",
+    "paragraphs": [
+     "Steamストアの動作環境の表記は100GBのままですが、GGGの公式FAQではゲーム全体の容量は約150GBと案内され、実際のインストールは約143.7GBでした。空き容量は150GB程度を見ておくと安心です。",
+     "Mac版は正式版1.0から配信されています（公式サイトの単体版とSteam版）。ただし、Steam版Macで「Missing game executable」の報告があり、スタンドアロン版はコントローラー非対応です。"
+    ],
+    "links": [
+     {
+      "label": "必要スペック・推奨スペック｜PC・Mac動作環境",
+      "url": "/poe2-1-0/system-requirements/"
+     }
+    ]
+   },
+   {
     "heading": "まだ確認できていないこと",
     "bullets": [
      "現在の達成状況を本サイトではリアルタイム表示していません。",
      "コードのメール配布が完了する具体的な日"
     ],
     "paragraphs": [
-     "公式の発表を確認できたものから追記します。"
+     "公式の発表を確認できたものから追記します。",
+     "事前登録コードの配布開始のアナウンスは、12月12日午前時点でまだありません。配布が始まったら公式Xで告知されます。引き換えは https://www.pathofexile.com/shop/redeem-key で行います。"
+    ],
+    "links": [
+     {
+      "label": "コードの引き換え（Path of Exile公式）",
+      "url": "https://www.pathofexile.com/shop/redeem-key"
+     }
     ]
    }
   ],
@@ -2061,7 +2081,7 @@
    {
     "name": "Path of Exile 2公式：事前登録ページ",
     "url": "https://pathofexile2.com/register",
-    "checkedAt": "2026-09-28"
+    "checkedAt": "2026-12-12"
    },
    {
     "name": "GGG公式：正式リリースの日本語告知（名称・仕様・日本時間の日付）",
@@ -2102,6 +2122,13 @@
    {
     "heading": "ビルドごとの1.0対応状況",
     "buildStatus": true
+   },
+   {
+    "heading": "Orb of Storms の不具合報告を調査中（12月12日）",
+    "paragraphs": [
+     "Orb of Storms について GGG が不具合報告を調査中です（12月12日06:48 JST発表）。調査結果が出るまで、同スキルを使う手順は変わる可能性があります。",
+     "掲載ビルドのうち Orb of Storms を主力に使うのは、Spark Stormweaver（ソーサレス）1本です。"
+    ]
    },
    {
     "heading": "ExileCon発表で再確認が必要になった箇所",
@@ -2199,6 +2226,11 @@
     "name": "GGG日本語プレスリリース：新クラス・新リーグ・Mac版",
     "url": "https://prtimes.jp/main/html/rd/p/000000004.000188965.html",
     "checkedAt": "2026-11-15"
+   },
+   {
+    "name": "PoE Vault：1.0.0 Hotfix Tracker（GGG公式Live Updates投稿の転載）",
+    "url": "https://www.poe-vault.com/poe2/news/path-of-exile-2-1-0-hotfix-tracker",
+    "checkedAt": "2026-12-12"
    }
   ]
  },
@@ -3402,9 +3434,9 @@
   "publishedAt": "2026-11-15",
   "kicker": "POE2 1.0／公式発表情報",
   "title": "PoE2 1.0の新リーグ｜軍勢・城・指揮官の仕組み",
-  "description": "Conquerors of Wraeclast（軍勢・攻城戦がテーマの新リーグ）はPoE2 1.0で導入された新チャレンジリーグです。ヴァレク（Varek）と傭兵たちに協力し、兵を集め、城を攻略する仕組みが発表されています。",
+  "description": "Conquerors of Wraeclast（軍勢・攻城戦がテーマの新リーグ）はPoE2 1.0で導入された新チャレンジリーグです。Varric（ヴァリック：仮訳）と傭兵たちに協力し、兵を集め、城を攻略する仕組みが発表されています。",
   "h1": "新リーグの軍勢・城・指揮官",
-  "answer": "Conquerors of Wraeclast（軍勢・攻城戦がテーマの新リーグ）はPoE2 1.0で導入された新チャレンジリーグです。ヴァレク（Varek）と傭兵たちに協力し、兵を集め、城を攻略する仕組みが発表されています。",
+  "answer": "Conquerors of Wraeclast（軍勢・攻城戦がテーマの新リーグ）はPoE2 1.0で導入された新チャレンジリーグです。Varric（ヴァリック：仮訳）と傭兵たちに協力し、兵を集め、城を攻略する仕組みが発表されています。",
   "quickActions": [
    "公式発表済みの内容を確認する",
    "現在の0.5.5ガイドとの違いを確認する",
@@ -3536,6 +3568,11 @@
     "name": "GGG日本語プレスリリース：新クラス・新リーグ・Mac版",
     "url": "https://prtimes.jp/main/html/rd/p/000000004.000188965.html",
     "checkedAt": "2026-11-15"
+   },
+   {
+    "name": "GGG公式：Path of Exile 2 1.0パッチノート",
+    "url": "https://pathofexile2.com/community/post/683",
+    "checkedAt": "2026-12-12"
    }
   ],
   "faq": [
