@@ -31,7 +31,7 @@
       {
         "label": "Lv21〜30",
         "mainSkill": "Use Glacial Cascade until level 22. From level 22, you can switch to the Storm Wave route.",
-        "supports": "Use the Storm Wave support setup from the 'Stormwave 22+' stage of the guide as of 0.5.5 (to be re-checked for 1.0). For slots whose names cannot be confirmed, check the source guide.",
+        "supports": "Use the Storm Wave support setup from the 'Stormwave 22+' stage of the source guide. Remove supports that are unobtainable in 1.0 and replace them with obtainable ones. For slots whose names cannot be confirmed, check the source guide.",
         "passivePriority": "Switch to the “Stormwave 22+” staged tree. Choose Hollow Palm Technique only after understanding its equipment requirements.",
         "gearPriority": "Unequip your weapon if using Hollow Palm. Otherwise, keep using a strong quarterstaff.",
         "caution": "Hollow Palm is not automatically optimal; a good quarterstaff may deal more damage.",
@@ -85,7 +85,7 @@
     ],
     "mainSkill": "Whirling Assault",
     "path": "/builds/monk/whirling-assault/",
-    "contentRevision": "43a23cc9aab6d435"
+    "contentRevision": "1b74310e70d837d4"
   },
   {
     "id": "monk-falling-thunder",
@@ -241,7 +241,7 @@
       {
         "label": "Early Mapping",
         "mainSkill": "Clear maps with the companion's surrounding DoT. You enter the zone in weapon set II (a Breach-entry snapshot) and apply Exposure with Frost Bomb (Exposure was strengthened to -30% in 1.0 (previously -20%)). For bosses, have the companion apply Ignite, then swap weapons and Aggravate the Ignite with Spearfield (per the source guide).",
-        "supports": "The spirit-reservation support setup around the Shrine Sceptre will be rebuilt for 1.0. Upwelling II is unavailable in 1.0. Put leftover spirit into Ghost Dance. Enable Withering Presence after you obtain Blackflame (per the source guide).",
+        "supports": "For the Shrine Sceptre's spirit-reservation supports, Upwelling II used in the 0.5.5 setup is unavailable in 1.0. Put leftover spirit into Ghost Dance. Enable Withering Presence after you obtain Blackflame (per the source guide).",
         "passivePriority": "At this stage, Mind Over Matter lets you use mana as a mitigation pool (per the source guide). On jewels, prioritize increased presence area of effect, aiming for a radius of about 7 metres (per the source guide).",
         "gearPriority": "Get a +1-roll Trenchtimbre early and replace your buckler. Using Blackflame requires +92 or more additional spirit from gear. Saitha's Spear is cheap and powerful (per the source guide).",
         "caution": "If your companion leaves your presence, your maximum Energy Shield visibly drops. If it happens often, add more presence area of effect jewels (per the source guide).",
@@ -249,7 +249,7 @@
       },
       {
         "label": "Red Maps (Switching to the Wasp Setup)",
-        "mainSkill": "Switch to the wasp setup built around Xoph's Pyre. The main companions are a Plague Harvester with Shroud Walker and a Gargantuan Wasp, teleporting to enemies while spreading area ignites. The Catha's Brilliance that was socketed on the other companion is unavailable in 1.0. A replacement support will be checked for 1.0.",
+        "mainSkill": "Switch to the wasp setup, assuming Xoph's Pyre. The main damage comes from Plague Harvester with Shroud Walker and Gargantuan Wasp, teleporting to enemies and spreading area ignite. Catha's Brilliance, used on the other companion, is unavailable in 1.0.",
         "supports": "Scouring Flame is a strict upgrade over Searing Flame II. Skeletal Cleric helps your companions survive. Charged Mark and Sniper's Mark create shocked ground (per the source guide). Convalescence is insurance that starts Energy Shield recharge immediately when you take damage.",
         "passivePriority": "The top jewel priority is 'Minions have increased area of effect' (it only rolls on ruby and diamond jewels). Next are presence area of effect and minion maximum life (per the source guide).",
         "gearPriority": "Upgrade Trenchtimbre to a +2 roll. Move your belt and rings to Genesis Tree minion pieces; minion area of effect on the belt matters most. Replace Blackflame with minion rings over time (per the source guide).",
@@ -268,7 +268,7 @@
     ],
     "mainSkill": "A companion captured with Tame Beast (Plague Harvester) wearing Infernal Legion II, constantly igniting enemies around it with an area DoT. The purple flames of Into the Breach are shared with the companion through Selfless Remnants, scaling the ignite with extra chaos damage.",
     "path": "/builds/monk/infernal-legion-chayula/",
-    "contentRevision": "6d9be322e8d252a6"
+    "contentRevision": "4cc1ebd7680f6f11"
   },
   {
     "id": "warrior-shield-wall-warbringer",
@@ -485,7 +485,7 @@
       {
         "label": "Mid (Army Complete)",
         "mainSkill": "Replace Flame Wall and Raging Spirits with Skeletal Storm Mage and Convalescence. Put Despair on Blasphemy to turn the curse into an aura, and empower the army with Pain Offering. This is the polished stretch the source guide describes as 'Tanky (In the Mid setup)' and 'Few buttons in the Mid setup' (per the source guide).",
-        "supports": "The Pain Offering support setup will be rebuilt for 1.0. Brutus' Brain is unavailable in 1.0. Give Wolf Pack Romira's Requital and Tecrod's Revenge (per the source guide).",
+        "supports": "The Pain Offering support setup cannot be used as-is from 0.5.5, because Brutus' Brain is unavailable in 1.0. Give the wolf pack Romira's Requital and Tecrod's Revenge (per the source guide).",
         "passivePriority": "Use mana as a defensive layer with Heavy Buffer and Mind Over Matter. Reduce curse effect by 75% with Inner Faith and The Hollowkeeper. Swap the campaign flask reward for a mana flask upgrade. Anoint the amulet with Warlord Leader (per the source guide).",
         "gearPriority": "Raise Spirit with Prism Guardian. Upgrade Alpha's Howl to a corrupted one with +1 to all Minion Skill Levels. Once Spirit passes 450, socket Amanamu's Gaze into Bones of Ullr for movement speed. Also prepare a Lavianga's Spirits mana flask (per the source guide).",
         "caution": "You get tanky from this stage on, but as the source guide's downside states, this build is not recommended for Hardcore. Keeping Wardbound Minions up needs about 100 Ward, secured by runeforging Bones of Ullr and your gloves (Prism Guardian too, if that is not enough) (per the source guide).",
@@ -512,7 +512,7 @@
     ],
     "mainSkill": "A minion army build whose main damage comes from Spectres bound with Bind Spectre. Late in the campaign a bomb-throwing Vaal Guard carries the damage; from mapping onward, Powered Zealot/Chaos Zealot Spectres casting Spark take over, while Waking Dream's violet flame is passed to the minions with Selfless Remnants to stack added chaos damage.",
     "path": "/builds/monk/lightning-minion-chayula/",
-    "contentRevision": "179dab5c5afd90f0"
+    "contentRevision": "df52d7f6ebf82775"
   },
   {
     "id": "ranger-twister-deadeye",
@@ -617,8 +617,8 @@
         "label": "Levels 42-59 (Skeletal Reaver: Act 4 to Act 5-6)",
         "mainSkill": "Spend the first Greater Jeweller's Orb on Skeletal Reaver and replace the Vaal Guard. Apply shock with a Skeletal Storm Mage and heal with a Skeletal Cleric. Refutation is unavailable in 1.0. The procedure for giving minions Onslaught and blocking will be checked for 1.0.",
         "supports": "Give Skeletal Reaver Muster, Feeding Frenzy II, Last Gasp and Rage III. Give Raging Spirits Muster, Minion Splash II, Feeding Frenzy II and Last Gasp. Give Pain Offering Meat Shield II, Danse Macabre and Elemental Army.",
-        "passivePriority": "Take Right Hand of Darkness, since Withered scales strongly with the Awakened Dream and the power of choice (the new keystone 'Withering Disintegration' makes Withered also increase damage taken from chaos hits, in exchange for being unable to deal damage over time. How this build handles Withered will be re-checked for 1.0. Changes to Right Hand of Darkness itself are unconfirmed). Raise minion survivability with Necrotised Flesh, Crystalline Flesh, and Vile Mending. Widen Spirit and presence area with Profane Commander.",
-        "gearPriority": "Keep + to all Minion Skill Levels on your sceptre, helmet and amulet. The spirit-reservation support setup around the Shrine Sceptre will be rebuilt for 1.0. Upwelling II is unavailable in 1.0. Prioritise boots with movement speed, Life and resistances.",
+        "passivePriority": "Take Right Hand of Darkness, because Withered grows greatly with Waking Dream and Choice of Power (in 1.0 Withered was reworked to increase damage over time taken by 5% per stack, up to 10 stacks; the keystone Withering Disintegration makes Withered also increase chaos hit damage taken, at the cost of dealing no damage over time yourself). Raise minion survivability with Necrotised Flesh, Crystalline Flesh and Vile Mending. Widen spirit and presence range with Profane Commander.",
+        "gearPriority": "Keep all-minion skill levels on sceptre, helmet and amulet. For the Shrine Sceptre's spirit-reservation supports, Upwelling II used in the 0.5.5 setup is unavailable in 1.0. Prioritise boots with movement speed, life and resistances.",
         "caution": "Wardbound Minions are skill gems from Expedition encounters. (Refutation is unavailable in 1.0, so we won't use it.) Pick them up when you find them. Do not use Wardbound Minions until the Mid setup.",
         "transitionCondition": "Finish Acts 5-6 and enter maps (the Interludes were removed in 1.0). The Skeletal Reaver setup is ready."
       },
@@ -652,7 +652,7 @@
     ],
     "mainSkill": "A minion army built around Spectres bound with Bind Spectre: Vaal Guard, then Skeletal Reaver, then Plague Harvester. Into the Breach Remnants are narrowed to added chaos damage with Choice of Power and passed to the minions with Selfless Remnants to scale damage. Level with a crossbow and Explosive Grenade early on, then switch to minions late in Act 3.",
     "path": "/builds/monk/minion-chayula/",
-    "contentRevision": "fec7b75dc5db281e"
+    "contentRevision": "0c813d89794c449e"
   },
   {
     "id": "monk-oil-barrage",
@@ -699,14 +699,14 @@
         "passivePriority": "The fourth ascendancy is Runic Meridians. No critical chance target is set for 1.0 (almost all critical chance nodes on the tree were removed, and reaching 100% is intentionally difficult). Time-Lost jewels prioritise critical damage (critical chance mods no longer appear on jewels in 1.0) (1-2 mods; the radius does not matter at this stage) (per the source guide).",
         "gearPriority": "A talisman with 380+ elemental DPS and + to melee/attack skill levels (10-50 Exalted Orbs, optionally 1-2 Divine Orbs). Upgrade skill gems with Uncut Skill Gems (Lv17-18). Engrave a Thaumaturgic Generator on the amulet. Forgotten Warden greatly raises survivability. Time-Lost jewels (critical damage first (critical chance mods no longer appear on jewels in 1.0)) (per the source guide).",
         "caution": "Refutation is unavailable in 1.0, so we won't use it. The Forgotten Warden Spirit Vessel setup will be rebuilt for 1.0.",
-        "transitionCondition": "The talisman condition of 490+ elemental DPS and critical chance will be re-checked for 1.0 (previously: 15% or more). Once you approach 150% item rarity and have raised your gems to Lv19-20 with 20% quality, move to Endgame."
+        "transitionCondition": "Move to Endgame once your talisman reaches 490+ elemental DPS, item rarity approaches 150%, and your gems reach level 19-20 with 20% quality."
       },
       {
         "label": "Endgame (High Item Rarity)",
         "mainSkill": "Oil Barrage (level 20, 20% quality). Power Charge generation becomes increasingly automatic with Thaumaturgic Generator, Way of the Stonefist gloves (Power Charge on critical hit) and Hollow Focus's Ailith's Chimes. Against bosses, place a Tempest Bell with Whirling Assault to raise single-target damage.",
         "supports": "Give Oil Barrage Elemental Armament II. Give Hollow Focus Living Lightning II, Culmination II, Ailith's Chimes and Charge Profusion II. Rapid Attacks III is unavailable in 1.0, so we won't use it on Rend. A replacement attack-speed support will be checked for 1.0. Add Mark for Death II to Hand of Chayula. Refutation is unavailable in 1.0, so we won't use it. The parry procedure will be checked for 1.0. Add Blind II to Wind Dancer. Spirit Vessel is the same as in Late Maps. (Note: Pinpoint Critical became unavailable in 1.0. Rapid Attacks III also became unavailable, and the same line was renamed to Frantic Rapid Attacks. Replacement supports will be checked for 1.0.)",
         "passivePriority": "No critical chance target is set for 1.0 (almost all critical chance nodes on the tree were removed, and reaching 100% is intentionally difficult). Balance Energy Shield with Evasion and Deflection. Fill in area-expanding jewels (3-4 mod Time-Lost jewels prioritising critical damage (critical chance mods no longer appear on jewels in 1.0), and suffix-effect-increasing jewels) (per the source guide).",
-        "gearPriority": "A talisman with 490+ elemental DPS, a critical chance condition to be re-checked for 1.0 (previously: 15% or more), and + to skill levels. Aim for 150% item rarity. Boots with 35% or more movement speed, Evasion and Deflection. Update Forgotten Warden to a better roll. Gems at Lv19-20 with 20% quality (per the source guide).",
+        "gearPriority": "A talisman with 490+ elemental DPS and +skill levels. Aim for 150% item rarity. Boots with 35%+ movement speed, evasion and deflection. Upgrade Forgotten Warden to a better roll. Gems at level 19-20 with 20% quality (per the source guide).",
         "caution": "The channelling delay is resolved by skill speed later on (a weakness listed in the source guide). This build assumes a 'don't get hit' playstyle, and some enemies such as Abyss monsters need high damage and area (per the source guide's FAQ).",
         "transitionCondition": "Move to Aspirational once you are ready for long-term goals such as level 21 gems, Rakiata's Flow and Zarokh's Gift."
       },
@@ -715,14 +715,14 @@
         "mainSkill": "Oil Barrage at level 21 and 0% quality (when using Rakiata's Flow). Remove Elemental Weakness from Hand of Chayula and remove Oil Barrage from Spirit Vessel (the source guide's instruction for the Rakiata's Flow setup). You may use Hand of Chayula instead of Pounce. For mapping, you can switch to a Blasphemy and Repulsion setup instead (in that case, add +50 Spirit on the body armour).",
         "supports": "Give Oil Barrage Rakiata's Flow. Add Eternal Mark to Hand of Chayula. Add Uhtred's Exodus to Charge Regulation. For mapping, give Blasphemy Repulsion, Living Lightning II, Culmination II, Ailith's Chimes and Charge Profusion II.",
         "passivePriority": "Fill in critical damage with 5-mod jewels and 4-5 mod Time-Lost jewels (critical chance mods no longer appear on jewels in 1.0). How jewel quality is handled will be re-checked for 1.0 (the source guide's description as of 0.5.5).",
-        "gearPriority": "The best talisman you can buy for elemental DPS (or physical DPS) (the critical chance condition will be re-checked for 1.0 (previously: 15% or more), attack speed, and + to skill levels). Attach a Raven-Touched Shard to the helmet, and update the amulet engraving from a Thaumaturgic Generator to Zarokh's Gift. Maintain 150% or more item rarity. For Rite of Passage spirits, prioritise Spirit of the Stag (movement speed, skill speed, and added lightning damage) first, then Spirit of the Cat (critical chance and Evasion), Spirit of the Wolf (movement speed, skill speed, and Armour Break), Spirit of the Owl (Energy Shield and damage), and Spirit of the Bear (maximum Life and damage reduction) (the source guide's priority order).",
+        "gearPriority": "The best elemental DPS (or physical DPS) talisman you can buy (attack speed, +skill levels). Put a Raven-Touched Shard on your helmet, and change your amulet's engraving from the Thaumaturgy device to Zarokh's Gift. Keep item rarity at 150% or more. For Rite of Passage spirits, prioritise Spirit of the Stag (movement speed, skill speed, added lightning damage) first, then Spirit of the Cat (critical chance, evasion), Spirit of the Wolf (movement speed, skill speed, armour break), Spirit of the Owl (energy shield, damage) and Spirit of the Bear (maximum life, damage reduction) in that order (per the source guide's priority).",
         "caution": "Aspirational gear is a long-term goal, gathered over most of the league (per the source guide). The spirits' Japanese names are unconfirmed on poe2db, so they are shown in English (see the research report).",
         "transitionCondition": "Completed build. From here, work on multi-mod jewels, max rolls on each piece of gear, and strict Time-Lost Jewel selection."
       }
     ],
     "mainSkill": "Oil Barrage consumes Power Charges to fire chaining, forking and Nova projectiles. Generate Power Charges by consuming Hollow Focus bells and slain enemies' corpses with Devour. Level with Frozen Locus and Glacial Cascade early on, switch to Storm Wave from Act 2, and change to Oil Barrage in Early Maps.",
     "path": "/builds/monk/oil-barrage/",
-    "contentRevision": "c6877402d07efdbe"
+    "contentRevision": "d0346529be542749"
   },
   {
     "id": "druid-frostbolt-comet-oracle",
@@ -1125,9 +1125,9 @@
         "transitionCondition": "After completing the setup, improve minion damage, Energy Shield and defensive execution one shortcoming at a time."
       }
     ],
-    "mainSkill": "Kelari's Deception / Ruzhan's Trap",
+    "mainSkill": "Kelari's Deception / Ruzhan's Gambit",
     "path": "/builds/sorceress/sand-and-fire/",
-    "contentRevision": "7c7bce4ab35b2dac"
+    "contentRevision": "bb2f24b8625c92e9"
   },
   {
     "id": "huntress-companion",

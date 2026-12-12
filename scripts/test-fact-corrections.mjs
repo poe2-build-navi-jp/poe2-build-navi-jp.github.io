@@ -51,7 +51,7 @@ assert.match(dps.sections[0].bullets[1],/別の評価項目/);
 assert.doesNotMatch(dps.sections[1].paragraphs[0],/採点/);
 assert.match(dps.buildExamples[2].text,/Lundburgerr.*Endgame.*見積も/);
 assert.doesNotMatch(JSON.stringify(league),/およそ4か月ごと|Early Access Standardという別|新しいキャラクターは作れません/);
-assert.match(league.sections[0].bullets[2],/Runes of Aldur.*並行/);
+assert.match(league.sections[0].bullets[2],/Forbidden Rites.*終了.*Conquerors of Wraeclast/);
 for(const slug of ['league-starter','ssf']) {
  const example=dictionary.find(x=>x.slug===slug).buildExamples.find(x=>x.id==='mercenary-grenade-gemling');
  assert.match(example.text,/未確認/);

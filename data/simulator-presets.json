@@ -31,7 +31,7 @@
       {
         "label": "Lv21〜30",
         "mainSkill": "Lv22まではグレイシャルカスケード（Glacial Cascade）。Lv22以降はストームウェーブ（Storm Wave）ルートへ移行可能。",
-        "supports": "ストームウェーブ（Storm Wave）のサポート構成は0.5.5時点のガイド（1.0での再確認が必要です）の「Stormwave 22+」段階を使用。名称を確認できない枠は原典参照。",
+        "supports": "ストームウェーブ（Storm Wave）のサポート構成は、原典の「Stormwave 22+」段階を使用します。1.0で入手不可になったサポートは外して、入手可能なもので置き換えてください。名称を確認できない枠は原典参照。",
         "passivePriority": "「Stormwave 22+」段階別ツリーへ切り替える。ホロウパームテクニック（Hollow Palm Technique）は装備条件を理解した場合のみ選択。",
         "gearPriority": "Hollow Palm採用時は武器を外す。採用しない場合は高性能クォータースタッフを継続。",
         "caution": "Hollow Palmは自動的に最適になるわけではなく、良いクォータースタッフの方が高火力になる場合がある。",
@@ -85,7 +85,7 @@
     ],
     "mainSkill": "ワーリングアサルト",
     "path": "/builds/monk/whirling-assault/",
-    "contentRevision": "43a23cc9aab6d435"
+    "contentRevision": "1b74310e70d837d4"
   },
   {
     "id": "monk-falling-thunder",
@@ -241,7 +241,7 @@
       {
         "label": "Early Mapping",
         "mainSkill": "相棒の周囲DoTでマップを処理する。本人はゾーン入場時に武器セットII（ブリーチ侵入のスナップショット）で入り、フロストボム（Frost Bomb）で露出（Exposure）を入れる（1.0でExposureは-30%（旧-20%）に強化されました）。ボスは相棒に発火を付けさせてから武器スワップし、スピアフィールド（Spearfield）で発火を重度化（Aggravate）する（原典）",
-        "supports": "神殿のセプター（Shrine Sceptre）のスピリット予約サポートまわりの記述は1.0で見直します。溢れる魔力の加護 II（Upwelling II）は1.0で入手不可になりました。余ったスピリットにはゴーストダンス（Ghost Dance）。衰弱の存在感（Withering Presence）はブラックフレイム（Blackflame）を入手してから有効化する（原典）。",
+        "supports": "神殿のセプター（Shrine Sceptre）のスピリット予約サポートは、0.5.5の構成で使っていた溢れる魔力の加護 II（Upwelling II）が1.0で入手不可になりました。余ったスピリットにはゴーストダンス（Ghost Dance）を使います。衰弱の存在感（Withering Presence）はブラックフレイム（Blackflame）を入手してから有効化する（原典）。",
         "passivePriority": "マインドオーバーマター（Mind Over Matter）でマナを軽減プールとして使う段階（原典）。ジュエルではプレゼンス範囲拡大を優先し、半径約7mを目安にする（原典）。",
         "gearPriority": "トレンチティンバー（Trenchtimbre）の+1ロールを早めに入手してバックラーを替える。ブラックフレイム（Blackflame）の使用には装備からの追加スピリット+92以上が条件。サイザの槍（Saitha's Spear）は安価で強力（原典）。",
         "caution": "相棒がプレゼンスの外に出ると最大ESが目に見えて下がる。頻発するならプレゼンス範囲拡大のジュエルを増やす（原典）。",
@@ -249,7 +249,7 @@
       },
       {
         "label": "Red Maps（ワスプ構成への移行）",
-        "mainSkill": "ゾフの火葬（Xoph's Pyre）を前提にワスプ構成へ移行する。主力はシュラウドウォーカー（Shroud Walker）付きの疫病の摘出者（Plague Harvester）とガルガンチュアワスプ（Gargantuan Wasp）で、敵へ瞬間移動しながら範囲発火を撒く。もう1体の相棒に付けていたキャサの輝き（Catha's Brilliance）は1.0で入手不可になりました。代替のサポートは1.0で確認します。",
+        "mainSkill": "ゾフの火葬（Xoph's Pyre）を前提にワスプ構成へ移行する。主力はシュラウドウォーカー（Shroud Walker）付きの疫病の摘出者（Plague Harvester）とガルガンチュアワスプ（Gargantuan Wasp）で、敵へ瞬間移動しながら範囲発火を撒く。もう1体の相棒に付けていたキャサの輝き（Catha's Brilliance）は1.0で入手不可になりました。",
         "supports": "スカリングフレイム（Scouring Flame）は灼熱の炎 II（Searing Flame II）の上位互換。スケルトンクレリック（Skeletal Cleric）で相棒の生存を補助する。電荷の呪印（Charged Mark）とスナイパーの呪印（Sniper's Mark）で感電の地面を作る（原典）。コンヴァレッセンス（Convalescence）は被ダメージ時にESリチャージを即時開始する保険。",
         "passivePriority": "ジュエルの最優先は「ミニオンの効果範囲拡大」（ルビーとダイヤモンドにのみ付く）。次にプレゼンス範囲拡大、ミニオン最大ライフ（原典）。",
         "gearPriority": "トレンチティンバー（Trenchtimbre）を+2ロールへ更新する。ベルトと指輪はジェネシスツリー産のミニオン物へ替え、ベルトの「ミニオン範囲拡大」が最重要。ブラックフレイム（Blackflame）はミニオン指輪へ順次置き換える（原典）。",
@@ -268,7 +268,7 @@
     ],
     "mainSkill": "テイムビーストで捕獲した相棒（疫病の摘出者）にインファーナルリージョン IIを付け、周囲の敵を常時発火させる範囲DoT構成。ブリーチ侵入の紫の炎を献身のレムナントで相棒に移し、追加カオスダメージで発火を伸ばす",
     "path": "/builds/monk/infernal-legion-chayula/",
-    "contentRevision": "6d9be322e8d252a6"
+    "contentRevision": "4cc1ebd7680f6f11"
   },
   {
     "id": "warrior-shield-wall-warbringer",
@@ -485,7 +485,7 @@
       {
         "label": "Mid（軍団完成）",
         "mainSkill": "フレイムウォール（Flame Wall）とレイジングスピリット（Raging Spirits）を、スケルトンストームメイジ（Skeletal Storm Mage）とコンヴァレッセンス（Convalescence）に替える。ブラスファミー（Blasphemy）にディスペア（Despair）を載せて呪いオーラ化し、ペインオファリング（Pain Offering）で軍団を強化する。原典の長所に「Tanky (In the Mid setup)」「Few buttons in the Mid setup」とある完成度の区間（原典）",
-        "supports": "ペインオファリングのサポート構成は1.0で見直します。ブルータスの脳（Brutus' Brain）は1.0で入手不可になりました。ウルフパックにはロミラの報い（Romira's Requital）とテクロッドの復讐（Tecrod's Revenge）を付ける（原典）。",
+        "supports": "ペインオファリングのサポート構成は、ブルータスの脳（Brutus' Brain）が1.0で入手不可になったため、0.5.5の構成のままでは使えません。ウルフパックにはロミラの報い（Romira's Requital）とテクロッドの復讐（Tecrod's Revenge）を付ける（原典）。",
         "passivePriority": "強力な緩衝材（Heavy Buffer）とマインドオーバーマター（Mind Over Matter）でマナを防御層として使う。内なる信仰（Inner Faith）とホロウキーパー（The Hollowkeeper）で呪いの効果を75%軽減する。キャンペーンのフラスコ報酬はマナフラスコ強化に替える。アミュレットへの注入はウォーロードのリーダー（Warlord Leader）（原典）。",
         "gearPriority": "プリズム・ガーディアン（Prism Guardian）でスピリットを伸ばす。アルファの遠吠えは「全ミニオンスキルレベル+1」のコラプト品に更新する。スピリット450以上になったらウルルの骨にアマナムの凝視（Amanamu's Gaze）を入れて移動速度を伸ばす。ラヴィアンガの心（Lavianga's Spirits）のマナフラスコも用意する（原典）。",
         "caution": "この段階から硬くなるが、原典の短所どおりHCには推奨されない。ワードバウンドミニオンの維持には、ウルルの骨と手袋（足りなければプリズム・ガーディアン）のルーンフォージで約100のワードを確保する必要がある（原典）。",
@@ -512,7 +512,7 @@
     ],
     "mainSkill": "バインドスペクターで縛ったスペクターを主力にするミニオン軍団構成。キャンペーン終盤はヴァールガード（爆弾型）、マッピングからはスパークを放つ電気の狂信者／カオスゼロットのスペクターが火力を担い、目覚めた夢の紫の炎を献身のレムナントでミニオンへ移して追加カオスダメージを重ねる",
     "path": "/builds/monk/lightning-minion-chayula/",
-    "contentRevision": "179dab5c5afd90f0"
+    "contentRevision": "df52d7f6ebf82775"
   },
   {
     "id": "ranger-twister-deadeye",
@@ -617,8 +617,8 @@
         "label": "Lv42〜59（スケルトンリーバー：Act 4〜Act 5・6）",
         "mainSkill": "最初のグレータージュエラーオーブをスケルトンリーバーに使い、ヴァールガードと置き換える。スケルトンストームメイジで感電を入れ、スケルトンクレリックで回復する。リフュテーション（Refutation）は1.0で入手不可になりました。ミニオンへのオンスロート付与とブロックの手順は1.0で確認します。",
         "supports": "スケルトンリーバーに招集（Muster）＋狂乱の餌付け II（Feeding Frenzy II）＋死に際（Last Gasp）＋憤怒 III（Rage III）。レイジングスピリットに招集＋ミニオンスプラッシュ II（Minion Splash II）＋狂乱の餌付け II＋死に際。ペインオファリングにミートシールド II＋死の舞踏＋元素の軍勢（Elemental Army）。",
-        "passivePriority": "闇の右腕（Right Hand of Darkness）は衰弱（Withered）が目覚めた夢と選択の力で大きく伸びるため取る（新キーストーン「Withering Disintegration」は、Witheredがカオスヒットの被ダメージも増加させる代わりに自分は継続ダメージを与えられなくなります。このビルドのWitheredの扱いは1.0で再確認します。闇の右腕そのものの変更は未確認です）。壊死した肉（Necrotised Flesh）、結晶化した肉（Crystalline Flesh）、邪悪な修復（Vile Mending）でミニオンの生存力を上げる。冒涜的な司令官（Profane Commander）でスピリットとプレゼンス範囲を広げる。",
-        "gearPriority": "セプター・兜・アミュレットの全ミニオンスキルレベルを維持する。神殿のセプター（Shrine Sceptre）のスピリット予約サポートまわりは1.0で見直します。溢れる魔力の加護 II（Upwelling II）は1.0で入手不可になりました。移動速度付きブーツ、ライフと耐性を優先する。",
+        "passivePriority": "闇の右腕（Right Hand of Darkness）は衰弱（Withered）が目覚めた夢と選択の力で大きく伸びるため取る（1.0で衰弱（Withered）はリワークされ、継続ダメージの被ダメージを5%増加させる効果（最大10スタック）になりました。キーストーン「Withering Disintegration」は、衰弱がカオスヒットの被ダメージも増加させる代わりに、自分は継続ダメージを与えられなくなります）。壊死した肉（Necrotised Flesh）、結晶化した肉（Crystalline Flesh）、邪悪な修復（Vile Mending）でミニオンの生存力を上げる。冒涜的な司令官（Profane Commander）でスピリットとプレゼンス範囲を広げる。",
+        "gearPriority": "セプター・兜・アミュレットの全ミニオンスキルレベルを維持する。神殿のセプター（Shrine Sceptre）のスピリット予約サポートは、0.5.5の構成で使っていた溢れる魔力の加護 II（Upwelling II）が1.0で入手不可になりました。移動速度付きブーツ、ライフと耐性を優先する。",
         "caution": "ワードバウンドミニオンは遠征エンカウンター産のスキルジェム。見つけたら取っておくこと。ワードバウンドミニオンはMid構成まで使わない。（リフュテーション（Refutation）は1.0で入手不可のため使いません。）",
         "transitionCondition": "Act 5・6を終えてマップに入る（1.0ではInterludesが削除されました）。スケルトンリーバーの構成が整う。"
       },
@@ -652,7 +652,7 @@
     ],
     "mainSkill": "バインドスペクターで束縛したヴァールガード、スケルトンリーバー、プレイグハーヴェスターを中心とするミニオンアーミー。ブリーチ侵入のレムナントを選択の力でカオス追加ダメージに絞り、献身のレムナントでミニオンへ移して火力を伸ばす。序盤はクロスボウ＋エクスプローシブグレネードで育成し、Act 3終盤でミニオンへ切り替える",
     "path": "/builds/monk/minion-chayula/",
-    "contentRevision": "fec7b75dc5db281e"
+    "contentRevision": "0c813d89794c449e"
   },
   {
     "id": "monk-oil-barrage",
@@ -699,14 +699,14 @@
         "passivePriority": "4つ目のアセンダンシーはルーンの経絡（Runic Meridians）。クリティカル率の目標値は1.0では設定しません（ツリーのクリティカル率ノードがほぼ全削除され、100%到達は意図的に困難になりました）。タイムロストジュエルはクリティカルダメージ優先（クリティカル率のModは1.0でジュエルに付かなくなりました）（1〜2Mod、半径はこの段階では不問）（原典）。",
         "gearPriority": "380+元素DPSで近接／攻撃スキルレベル＋付きのタリスマン（10〜50エグザルト、任意で1〜2ディヴァイン）。スキルジェムをアンカットスキルジェム（Lv17〜18）で更新。アミュレットにソーマタージー発生装置を刻印。忘れられし看守（Forgotten Warden）で生存力を大きく上げる。タイムロストジュエル（クリティカルダメージ優先（クリティカル率のModは1.0でジュエルに付かなくなりました））（原典）。",
         "caution": "リフュテーション（Refutation）は1.0で入手不可のため使いません。忘れられし看守のスピリットヴェセル構成は1.0で見直します。",
-        "transitionCondition": "タリスマン490+元素DPS・クリティカル率の条件は1.0で再確認します（旧：15%以上）、アイテムレアリティ150%に近づき、ジェムLv19〜20・品質20%まで育ったらEndgameへ。"
+        "transitionCondition": "タリスマン490+元素DPS、アイテムレアリティ150%に近づき、ジェムLv19〜20・品質20%まで育ったらEndgameへ。"
       },
       {
         "label": "Endgame（高IIR）",
         "mainSkill": "オイルバラージ（Lv20・品質20%）。パワーチャージ生成はソーマタージー発生装置＋石拳の道のグローブ（クリティカル時パワーチャージ）＋ホロウフォーカスのエイリスの鐘で自動化が進む。ボスではワーリングアサルトでテンペストベルを置いて単体火力を上げる",
         "supports": "オイルバラージに元素武装 II。ホロウフォーカスにリビングライトニング II（Living Lightning II）＋究極の一撃 II（Culmination II）＋エイリスの鐘＋チャージ追加付与 II。レンドにアタックスピード増加 III（Rapid Attacks III）は1.0で入手不可のため使いません。代替の攻撃速度サポートは1.0で確認します。チャユラの手に死の呪印 II（Mark for Death II）を追加。リフュテーション（Refutation）は1.0で入手不可のため使いません。パリィまわりの手順は1.0で確認します。ウィンドダンサーに盲目 II（Blind II）を追加。スピリットヴェセルはLate Mapsと同じ。（注：クリティカル集中（Pinpoint Critical）は1.0で入手不可になりました。アタックスピード増加 III（Rapid Attacks III）も入手不可となり、同系はFrantic Rapid Attacksへ改名されました。代替のサポートは1.0で確認します。）",
         "passivePriority": "クリティカル率の目標値は1.0では設定しません（ツリーのクリティカル率ノードがほぼ全削除され、100%到達は意図的に困難になりました）。エネルギーシールドと回避・受け流しのバランスを取る。効果範囲を広げるジュエル（クリティカルダメージ優先（クリティカル率のModは1.0でジュエルに付かなくなりました）の3〜4Modタイムロストジュエル、サフィックス効果増加ジュエル）を詰める（原典）。",
-        "gearPriority": "490+元素DPS・クリティカル率の条件は1.0で再確認します（旧：15%以上）・スキルレベル＋付きのタリスマン。アイテムレアリティ150%を目指す。移動速度35%以上の回避・受け流し付きブーツ。忘れられし看守はより良いロールへ更新。ジェムLv19〜20・品質20%（原典）。",
+        "gearPriority": "490+元素DPS・スキルレベル＋付きのタリスマン。アイテムレアリティ150%を目指す。移動速度35%以上の回避・受け流し付きブーツ。忘れられし看守はより良いロールへ更新。ジェムLv19〜20・品質20%（原典）。",
         "caution": "チャネリングの遅延はスキル速度で後半解消される（原典の短所）。「当たらない立ち回り」が前提のビルドで、深淵モンスターなど一部の敵には高火力と範囲が要る（原典FAQ）。",
         "transitionCondition": "Lv21ジェム・ラキアタの流れ・ザロークの贈り物など長期目標に進む準備ができたらAspirationalへ。"
       },
@@ -715,14 +715,14 @@
         "mainSkill": "オイルバラージ Lv21・品質0%（ラキアタの流れ使用時）。チャユラの手からエレメンタルウィークネスを外し、スピリットヴェセルからオイルバラージを外す（ラキアタの流れ構成の原典指示）。パウンスに替えてチャユラの手を使ってもよい。マッピング用にはブラスファミー＋リパルジョン編成へ組み替える選択肢がある（その場合は胴にスピリット＋50が必要）",
         "supports": "オイルバラージにラキアタの流れ（Rakiata's Flow）。チャユラの手に呪印永続化（Eternal Mark）を追加。チャージレギュレーションにウートレドの大移動（Uhtred's Exodus）を追加。マッピング用はブラスファミーにリパルジョン＋リビングライトニング II＋究極の一撃 II＋エイリスの鐘＋チャージ追加付与 II。",
         "passivePriority": "5Modジュエルと4〜5Modタイムロストジュエルでクリティカルダメージを詰める（クリティカル率のModは1.0でジュエルに付かなくなりました）。ジュエルの品質の扱いは1.0で再確認します（原典の0.5.5時点の記述）。",
-        "gearPriority": "購入可能な最高元素DPS（または物理DPS）のタリスマン（クリティカル率の条件は1.0で再確認します（旧：15%以上）・攻撃速度・スキルレベル＋）。兜にレイヴンタッチシャード（Raven-Touched Shard）を付け、アミュレットの刻印はソーマタージー発生装置からザロークの贈り物（Zarokh's Gift）へ更新する。アイテムレアリティ150%以上を維持。通過儀礼（Rite of Passage）の精霊は移動速度・スキル速度・追加雷ダメージのSpirit of the Stagを最優先、次にクリティカル率と回避のSpirit of the Cat、移動速度・スキル速度・アーマーブレイクのSpirit of the Wolf、エネルギーシールドとダメージのSpirit of the Owl、最大ライフと被ダメージ軽減のSpirit of the Bear（原典の優先順）。",
+        "gearPriority": "購入可能な最高元素DPS（または物理DPS）のタリスマン（攻撃速度・スキルレベル＋）。兜にレイヴンタッチシャード（Raven-Touched Shard）を付け、アミュレットの刻印はソーマタージー発生装置からザロークの贈り物（Zarokh's Gift）へ更新する。アイテムレアリティ150%以上を維持。通過儀礼（Rite of Passage）の精霊は移動速度・スキル速度・追加雷ダメージのSpirit of the Stagを最優先、次にクリティカル率と回避のSpirit of the Cat、移動速度・スキル速度・アーマーブレイクのSpirit of the Wolf、エネルギーシールドとダメージのSpirit of the Owl、最大ライフと被ダメージ軽減のSpirit of the Bear（原典の優先順）。",
         "caution": "Aspirational装備は長期目標で、リーグ中の大半の期間をかけて集めるもの（原典）。精霊の日本語名はpoe2dbで未確認のため英語表記（調査報告を参照）。",
         "transitionCondition": "完成形。以後はジュエルの多Mod化と各装備の最大ロール化、タイムロストジュエルの厳選を進める。"
       }
     ],
     "mainSkill": "オイルバラージ— パワーチャージを消費して連鎖・分岐・ノヴァの投射物を放つ。ホロウフォーカスの鐘や倒した敵の死体をデバウアーで消費してパワーチャージを生成する。序盤はフローズンローカス＋グレイシャルカスケード、Act 2からストームウェーブで育成し、Early Mapsでオイルバラージへ切り替える",
     "path": "/builds/monk/oil-barrage/",
-    "contentRevision": "c6877402d07efdbe"
+    "contentRevision": "d0346529be542749"
   },
   {
     "id": "druid-frostbolt-comet-oracle",
@@ -1125,9 +1125,9 @@
         "transitionCondition": "完成後はミニオン火力、ES、防御操作の不足を1項目ずつ改善する。"
       }
     ],
-    "mainSkill": "ケラリの幻惑 / ルザンの罠",
+    "mainSkill": "ケラリの幻惑 / Ruzhan's Gambit",
     "path": "/builds/sorceress/sand-and-fire/",
-    "contentRevision": "7c7bce4ab35b2dac"
+    "contentRevision": "bb2f24b8625c92e9"
   },
   {
     "id": "huntress-companion",
