@@ -243,7 +243,7 @@
         "mainSkill": "Clear maps with the companion's surrounding DoT. You enter the zone in weapon set II (a Breach-entry snapshot) and apply Exposure with Frost Bomb (Exposure was strengthened to -30% in 1.0 (previously -20%)). For bosses, have the companion apply Ignite, then swap weapons and Aggravate the Ignite with Spearfield (per the source guide).",
         "supports": "For the Shrine Sceptre's spirit-reservation supports, Upwelling II used in the 0.5.5 setup is unavailable in 1.0. Put leftover spirit into Ghost Dance. Enable Withering Presence after you obtain Blackflame (per the source guide).",
         "passivePriority": "At this stage, Mind Over Matter lets you use mana as a mitigation pool (per the source guide). On jewels, prioritize increased presence area of effect, aiming for a radius of about 7 metres (per the source guide).",
-        "gearPriority": "Get a +1-roll Trenchtimbre early and replace your buckler. Using Blackflame requires +92 or more additional spirit from gear. Saitha's Spear is cheap and powerful (per the source guide).",
+        "gearPriority": "Get Trenchtimbre's +1 roll early and swap the buckler. Using Blackflame required +92 or more added Spirit from gear in 0.5.5; whether the same condition applies in 1.0 is unconfirmed. Saitha's Spear is cheap and strong (source).",
         "caution": "If your companion leaves your presence, your maximum Energy Shield visibly drops. If it happens often, add more presence area of effect jewels (per the source guide).",
         "transitionCondition": "You reach the red-map tier and can aim for a +2-roll Trenchtimbre and Genesis Tree minion gear."
       },
@@ -268,7 +268,7 @@
     ],
     "mainSkill": "A companion captured with Tame Beast (Plague Harvester) wearing Infernal Legion II, constantly igniting enemies around it with an area DoT. The purple flames of Into the Breach are shared with the companion through Selfless Remnants, scaling the ignite with extra chaos damage.",
     "path": "/builds/monk/infernal-legion-chayula/",
-    "contentRevision": "4cc1ebd7680f6f11"
+    "contentRevision": "eb0ed8b1929ef7b0"
   },
   {
     "id": "warrior-shield-wall-warbringer",
@@ -435,14 +435,14 @@
         "mainSkill": "Glacial Lance. High-speed clearing while firing on the move.",
         "supports": "Combining Rite of Passage with Spirit of the Wolf lets all damage break armour, spreading Herald of Ice and Armour Explosion. The Fall of the Axe grants slow immunity and Onslaught.",
         "passivePriority": "The source guide's Aspirational tree. Hail requires Barrage and Olroth's Conviction. Take Crimson Assault with Controlled Metamorphosis, a Time-Lost Emerald, and From Nothing. In 1.0, Rakiata's Flow was changed to support only empowered spells or attacks. Whether the relevant skills count as 'empowered' will be checked for 1.0. Put leftover attributes into Strength (Life).",
-        "gearPriority": "The belt truly shines with Mageblood. Headhunter was rebalanced in 1.0 (+10-20 to Strength/Dexterity (previously +20-40)). The 'usable' assessment will be re-checked for 1.0. Stack movement speed, attack speed, and Evasion in large amounts.",
+        "gearPriority": "The Mageblood belt truly shines here. Headhunter was rebalanced in 1.0 (Strength/Dexterity +10-20, was +20-40). The \"usable\" assessment needs review, since it was reduced to Strength/Dexterity +10-20 in 1.0 (was +20-40). Stack movement speed, attack speed, and evasion.",
         "caution": "The Aspirational tree assumes multiple jewels and includes Controlled Metamorphosis, which lowers resistances. Do not lean into it before your gear is ready.",
         "transitionCondition": "After completion, improve bottlenecks one at a time: spear, charge generation and defences."
       }
     ],
     "mainSkill": "Glacial Lance",
     "path": "/builds/ranger/glacial-lance-deadeye/",
-    "contentRevision": "be52f06d3a44ffa3"
+    "contentRevision": "9e292c2f0f7a8217"
   },
   {
     "id": "monk-lightning-minion-chayula",
@@ -478,7 +478,7 @@
         "mainSkill": "Replace the Vaal Guard with a Powered Zealot or Chaos Zealot Spectre that casts Spark. Powered Zealots can be found inside maps, Chaos Zealots sometimes in the Trial of Chaos. You support the army with Pain Offering and Despair (per the source guide). Powered Zealots and Chaos Zealots cast Spark, so they are spell-based; the 1.0 Spectre spell damage reduction of about 55% (at gem level 20) hits them directly. Whether to switch will be checked for 1.0.",
         "supports": "Before switching, cut Wildshards II and Pierce III first. Spend the first Perfect Jeweller's Orb on Bind Spectre. Replace the Skeletal Storm Mage with Wardbound Minions and combine it with Warding Rune of Bodyguards to give your minions Onslaught. Refutation is unavailable in 1.0. The procedure for giving minions Onslaught and blocking will be checked for 1.0.",
         "passivePriority": "Take Enhanced Barrier, Mindful Awareness and Spectral Ward to raise ES and evasion, and The Soul Meridian to reduce minion Spirit reservation. Anoint the amulet with Essence Infusion (per the source guide).",
-        "gearPriority": "Get Alpha's Howl. It greatly increases Spirit and doubles your Presence radius while using Selfless Remnants and Waking Dream. A +2 to Minion Skills helmet can substitute if it is better. Prioritise reservation efficiency and movement speed on Bones of Ullr. Runeforge Enfolding Dawn (per the source guide).",
+        "gearPriority": "Get Alpha's Howl. It was reworked in 1.0: +60 Spirit (was +100), and it grants the Werewolf Pack skill. The 0.5.5-era \"presence radius doubled while using Selfless Remnants + Awakened Dreams\" is not mentioned in the rework notes, so whether it remains in 1.0 is unconfirmed. If it is expensive, use a +2 minion skill helmet instead. For Bones of Ullr, prioritize reservation efficiency and movement speed. Runeforge Enfolding Dawn (source).",
         "caution": "Powered Zealots and Chaos Zealots also have same-named variants. Check that the one you bind costs 55 Spirit and fires large blue lightning orbs (Spark) by letting it attack a few times first. Keeping Wardbound Minions up takes about 100 Ward, and the gem should be level 16 at most — lower is better (per the source guide).",
         "transitionCondition": "You can retire Flame Wall and Raging Spirits and move to the Mid setup (Skeletal Storm Mage + Convalescence)."
       },
@@ -512,7 +512,7 @@
     ],
     "mainSkill": "A minion army build whose main damage comes from Spectres bound with Bind Spectre. Late in the campaign a bomb-throwing Vaal Guard carries the damage; from mapping onward, Powered Zealot/Chaos Zealot Spectres casting Spark take over, while Waking Dream's violet flame is passed to the minions with Selfless Remnants to stack added chaos damage.",
     "path": "/builds/monk/lightning-minion-chayula/",
-    "contentRevision": "df52d7f6ebf82775"
+    "contentRevision": "5707614f96184faa"
   },
   {
     "id": "ranger-twister-deadeye",
@@ -627,7 +627,7 @@
         "mainSkill": "Keep Skeletal Reaver as the main damage dealer and keep summoning Raging Spirits with Flame Wall. Empower the whole army with Pain Offering, and weaken bosses and tough rares with Despair. Refutation is unavailable in 1.0. The procedure for giving minions Onslaught will be checked for 1.0.",
         "supports": "Give Skeletal Reaver Muster, Feeding Frenzy II, Last Gasp, Rage III and Minion Splash II. Give Pain Offering Meat Shield II, Danse Macabre, Magnified Area II and Prolonged Duration II. Give Despair Heightened Curse, Cursed Ground, Efficiency II and Prolonged Duration II.",
         "passivePriority": "Take Enhanced Barrier, Mindful Awareness and Spectral Ward to raise ES and evasion. Take Heavy Buffer to greatly raise ES and combine it with Mind Over Matter to use mana as a defensive layer. Take Inner Faith and The Hollowkeeper to reduce curse effect by 75%. Take Chayula's Gift as the third Ascendancy.",
-        "gearPriority": "Alpha's Howl is the top priority (greatly increased Spirit and doubled Presence radius). Runeforge Enfolding Dawn and use Bones of Ullr to raise the minion count. Prioritise ES on gloves. Anoint the amulet with Essence Infusion.",
+        "gearPriority": "Alpha's Howl is the top priority. It was reworked in 1.0: +60 Spirit (was +100), and it grants the Werewolf Pack skill. The 0.5.5-era \"presence radius doubled\" is not mentioned in the rework notes, so whether it remains in 1.0 is unconfirmed. Runeforge Enfolding Dawn, use Bones of Ullr to raise minion count. Gloves: ES first. Engrave Essence Infusion on the amulet.",
         "caution": "Cap your resistances and meet attribute requirements first, adjusting with Flux runes until elemental resistances are capped. Keeping Wardbound Minions up takes about 100 Ward, so only move to the Mid setup after securing that Ward.",
         "transitionCondition": "Get a rare belt with 'Minions' attacks deal Melee Splash' and reach 450 or more Spirit."
       },
@@ -652,7 +652,7 @@
     ],
     "mainSkill": "A minion army built around Spectres bound with Bind Spectre: Vaal Guard, then Skeletal Reaver, then Plague Harvester. Into the Breach Remnants are narrowed to added chaos damage with Choice of Power and passed to the minions with Selfless Remnants to scale damage. Level with a crossbow and Explosive Grenade early on, then switch to minions late in Act 3.",
     "path": "/builds/monk/minion-chayula/",
-    "contentRevision": "0c813d89794c449e"
+    "contentRevision": "a266f07b93f5cb12"
   },
   {
     "id": "monk-oil-barrage",
