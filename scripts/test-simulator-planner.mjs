@@ -4,6 +4,8 @@ import {plannerExport, validatePlanner, plannerSourceKey} from '../assets/simula
 const index = JSON.parse(await readFile(new URL('../data/simulator-index.json', import.meta.url)));
 const examples = JSON.parse(await readFile(new URL('../data/simulator-examples.json', import.meta.url)));
 const saved = structuredClone(examples.examples.find(example => example.id === 'complete-mercenary-twister-gemling').saved);
+saved.request.tree_version = index.treeVersion;
+saved.request.allocated_nodes = (saved.request.allocated_nodes || []).filter(id => Object.hasOwn(index.nodes, String(id)));
 saved.notes = 'PRIVATE NOTE NEVER EXPORT';
 const before = JSON.stringify(saved);
 const result = plannerExport(saved, index, {name: '自分の目標', from: 80, to: 100});

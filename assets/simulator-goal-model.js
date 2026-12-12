@@ -1,9 +1,9 @@
-import {parseSave, weaponSetState} from './simulator-model.js?v=fdda84f09b';
+import {parseSave, weaponSetState} from './simulator-model.js?v=3701785ddd';
 
 export const goalKey = preset => 'poe2-simulator-goal:v1:' + preset;
 const slots = new Set(['weapon1', 'weapon2', 'helmet', 'body', 'gloves', 'boots', 'belt', 'amulet', 'ring1', 'ring2', 'Flask 1', 'Flask 2', 'Charm 1', 'Charm 2', 'Charm 3']);
 const choices = new Set(['str', 'dex', 'int']);
-const treeVersion = request => request.tree_version || '0_5';
+const treeVersion = request => request.tree_version || '1_0';
 
 function checkedSave(value, preset) {
   const saved = parseSave(JSON.stringify(value));

@@ -1,5 +1,5 @@
-import {parseSave, parseNamedPlans, namedPlanKey, ENGINE_VERSION} from './simulator-model.js?v=fdda84f09b';
-import {parseGoal, compareGoal, goalKey} from './simulator-goal-model.js?v=cdd99600d0';
+import {parseSave, parseNamedPlans, namedPlanKey, ENGINE_VERSION} from './simulator-model.js?v=3701785ddd';
+import {parseGoal, compareGoal, goalKey} from './simulator-goal-model.js?v=b85a5ecaf1';
 
 export const HOME_KEY='poe2:my-build-home:v1';
 export const SEEN_KEY='poe2-simulator:updates-seen:v1';
@@ -62,7 +62,7 @@ export function readHomeGoal(storage,record){
 
 export function summarizeHomeGoal(record,goal,index){
  if(index?.version!==1||!index.gems||!index.nodes)throw Error('HOME_INDEX');
- const sameTree=(record.saved.request.tree_version||'0_5')===index.treeVersion&&(goal.saved.request.tree_version||'0_5')===index.treeVersion;
+ const sameTree=(record.saved.request.tree_version||'1_0')===index.treeVersion&&(goal.saved.request.tree_version||'1_0')===index.treeVersion;
  const report=compareGoal(record.saved,goal,{
   gemInfo:id=>index.gems[id]||null,
   nodeInfo:id=>sameTree&&index.nodes[id]?{...index.nodes[id],attribute:index.nodes[id].name==='Attribute'}:null,

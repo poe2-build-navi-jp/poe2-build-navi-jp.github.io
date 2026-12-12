@@ -4,16 +4,16 @@ import {createHash} from 'node:crypto';
 import {gunzipSync} from 'node:zlib';
 const read=path=>readFile(new URL('../'+path,import.meta.url));
 const catalog=JSON.parse(await read('data/passive-icons.json'));
-const runtime=JSON.parse(await read('assets/simulator-engine/v0.0.46/runtime.json'));
-const files=JSON.parse(gunzipSync(Buffer.concat(await Promise.all(runtime.data.parts.map(part=>read('assets/simulator-engine/v0.0.46/'+part.file)))))).files;
+const runtime=JSON.parse(await read('assets/simulator-engine/v0.1.0/runtime.json'));
+const files=JSON.parse(gunzipSync(Buffer.concat(await Promise.all(runtime.data.parts.map(part=>read('assets/simulator-engine/v0.1.0/'+part.file)))))).files;
 const nodes=JSON.parse(files['base/passive_tree.json']);
-assert.equal(catalog.treeVersion,'0_5');assert.equal(catalog.dataVersion,runtime.dataVersion);
+assert.equal(catalog.treeVersion,'1_0');assert.equal(catalog.dataVersion,runtime.dataVersion);
 assert.equal(Object.keys(catalog.nodes).length,nodes.length);
 for(const node of nodes){
  const record=catalog.nodes[node.skill];assert.ok(record,`Missing node ${node.skill}`);
  assert.equal(record.name,node.name);assert.equal(record.kind,node.kind);assert.equal(record.sourceId,node.id);
  const icon=catalog.icons[record.icon];assert.ok(icon,`Missing art for ${node.skill}`);
- assert.ok(catalog.source.files[icon.sourceFile]);assert.ok(icon.sourceLayer>=1);
+ assert.ok(catalog.source.files[icon.sourceFile]);assert.ok(Array.isArray(icon.sourceCrop)&&icon.sourceCrop.length===4&&icon.sourceCrop.every(value=>Number.isInteger(value)&&value>=0)&&icon.sourceCrop[2]>0&&icon.sourceCrop[3]>0);
  assert.ok(icon.x>=0&&icon.y>=0&&icon.x+catalog.sheet.tile<=catalog.sheet.width&&icon.y+catalog.sheet.tile<=catalog.sheet.height);
 }
 assert.match(catalog.sheet.url,/^\/images\/poe2\/passives\/passive-icons-[a-f0-9]+\.webp$/);

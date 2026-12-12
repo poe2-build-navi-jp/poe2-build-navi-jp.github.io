@@ -1,4 +1,4 @@
-import {GROWTH_PREFIX,GROWTH_LIMIT,GROWTH_STATS,growthKey,parseGrowth,makeGrowth,appendGrowth,growthDifference,saveGrowth} from './my-build-growth-model.js?v=7929237694';
+import {GROWTH_PREFIX,GROWTH_LIMIT,GROWTH_STATS,growthKey,parseGrowth,makeGrowth,appendGrowth,growthDifference,saveGrowth} from './my-build-growth-model.js?v=ba1d6cec66';
 
 export function installGrowthHistory(section){
  if(!section)return {update(){}};

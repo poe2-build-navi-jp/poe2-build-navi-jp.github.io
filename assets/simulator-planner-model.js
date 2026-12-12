@@ -1,4 +1,4 @@
-import {parseSave, weaponSetState} from './simulator-model.js?v=fdda84f09b';
+import {parseSave, weaponSetState} from './simulator-model.js?v=3701785ddd';
 const plain = (value, limit) => String(value || '').replace(/[\u0000-\u001f<>]/g, ' ').trim().slice(0, limit);
 
 export function plannerExport(value, index, options = {}) {
@@ -21,7 +21,7 @@ export function plannerExport(value, index, options = {}) {
     const allSpecific = new Set(specific.flat());
     const scopes = [(request.allocated_nodes || []).filter(id => !allSpecific.has(id)), ...specific];
     build.passives = [];
-    const currentTree = (request.tree_version || '0_5') === index.treeVersion;
+    const currentTree = (request.tree_version || '1_0') === index.treeVersion;
     scopes.forEach((ids, scope) => {
       for (const id of new Set(ids)) {
         const node = currentTree ? index.nodes[id] : null;

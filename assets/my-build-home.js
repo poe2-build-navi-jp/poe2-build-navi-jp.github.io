@@ -1,6 +1,6 @@
-import {HOME_KEY,SEEN_KEY,readHomeRecords,selectHomeRecord,resumeHref,checkedPresets,readHomeGoal,summarizeHomeGoal,readSeen,homeNotices} from './my-build-home-model.js?v=52fafd6df3';
-import {installBuildActions} from './my-build-actions.js?v=e77759f767';
-import {installGrowthHistory} from './my-build-growth.js?v=d75d03e102';
+import {HOME_KEY,SEEN_KEY,readHomeRecords,selectHomeRecord,resumeHref,checkedPresets,readHomeGoal,summarizeHomeGoal,readSeen,homeNotices} from './my-build-home-model.js?v=67c4eca906';
+import {installBuildActions} from './my-build-actions.js?v=a0bd0b726e';
+import {installGrowthHistory} from './my-build-growth.js?v=006a5f7fb0';
 
 export function installMyBuildHome(document){
  const section=document.getElementById('my-build-home'),embedded=document.getElementById('my-build-presets');
@@ -21,7 +21,7 @@ export function installMyBuildHome(document){
   const controller=new window.AbortController(),timeout=window.setTimeout(()=>controller.abort(),12000);
   try{const response=await window.fetch(url,{cache:'no-cache',credentials:'omit',signal:controller.signal});if(!response.ok)throw Error('HOME_FETCH');return await response.json();}finally{window.clearTimeout(timeout);}
  };
- const index=()=>indexPromise||=(loadJSON('/data/simulator-index.json?v=081a4b68e0'));
+ const index=()=>indexPromise||=(loadJSON('/data/simulator-index.json?v=f1a65ead8c'));
  const notices=()=>noticePromise||=(loadJSON('/data/saved-build-updates.json'));
  const retry=find('[data-my-build-retry]'),seenButton=find('[data-my-build-seen]');
  // Home page: a small square tile opens and closes the full panel. The choice is a per-browser convenience.

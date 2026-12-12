@@ -1,5 +1,5 @@
-import {parseNamedPlans, namedPlanKey} from './simulator-model.js?v=fdda84f09b';
-import {goalKey, makeGoal, parseGoal, compareGoal} from './simulator-goal-model.js?v=cdd99600d0';
+import {parseNamedPlans, namedPlanKey} from './simulator-model.js?v=3701785ddd';
+import {goalKey, makeGoal, parseGoal, compareGoal} from './simulator-goal-model.js?v=b85a5ecaf1';
 
 const en = document.documentElement.lang === 'en';
 const t = (ja, english) => en ? english : ja;

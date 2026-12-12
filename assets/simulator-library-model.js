@@ -1,4 +1,4 @@
-import {parseNamedPlans, namedPlanKey, validateComparison, ENGINE_VERSION} from './simulator-model.js?v=fdda84f09b';
+import {parseNamedPlans, namedPlanKey, validateComparison, ENGINE_VERSION} from './simulator-model.js?v=3701785ddd';
 import {digest} from './simulator-sync-crypto.js?v=6d43b0469b';
 
 export const JOURNAL_KEY = 'poe2-simulator:comparison-journal:v1';
@@ -12,7 +12,7 @@ export function canonical(value, depth = 0) {
 export function comparisonConditions(source) {
   const condition = saved => ({level:saved.request.character.level, questPoints:saved.questPoints,
     className:saved.request.character.class_name, ascendancy:saved.request.character.ascendancy_name || '',
-    enemy:source.enemy, configuration:saved.request.config_inputs || {}, tree:saved.request.tree_version || '0_5',
+    enemy:source.enemy, configuration:saved.request.config_inputs || {}, tree:saved.request.tree_version || '1_0',
     weaponSet:saved.weaponSets?.active || 1,
     mainSkill:saved.request.socket_groups?.[saved.request.main_socket_group || 0]?.gems?.[0]?.skill_id || ''});
   const a = condition(source.a), b = condition(source.b);

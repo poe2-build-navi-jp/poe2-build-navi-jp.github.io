@@ -1,8 +1,8 @@
-import * as engine from './simulator-engine/v0.0.46/pobr_wasm.js';
-import {validRequest} from './simulator-model.js?v=fdda84f09b';
+import * as engine from './simulator-engine/v0.1.0/pobr_wasm.js';
+import {validRequest} from './simulator-model.js?v=3701785ddd';
 import {stageVerifiedData} from './simulator-engine-loader.js?v=f85f6c4910';
 
-const base = new URL('./simulator-engine/v0.0.46/', import.meta.url);
+const base = new URL('./simulator-engine/v0.1.0/', import.meta.url);
 let ready, dataFiles, runtime, gems, uniques, minions;
 let loadedBytes=0,totalBytes=0;
 // These engine rows are placeholders, not usable skills. Retain them for existing saves.
@@ -34,13 +34,13 @@ async function unpack(bundle) {
   return new Response(new Blob([compressed]).stream().pipeThrough(new DecompressionStream('gzip')));
 }
 async function boot() {
-  postMessage({progress:'計算エンジンとゲームデータを読み込んでいます（初回約9.3MB）…'});
-  runtime = await (await get('runtime.json?v=2ec49b4ef3')).json();
+  postMessage({progress:'計算エンジンとゲームデータを読み込んでいます（初回約9.9MB）…'});
+  runtime = await (await get('runtime.json?v=7b35525fb9')).json();
   totalBytes=runtime.wasm.bytes+runtime.data.bytes;progress();
   const [wasm,dataResponse] = await Promise.all([unpack(runtime.wasm),unpack(runtime.data)]);
   postMessage({progress:'計算エンジンを起動しています…'});
   await engine.default({module_or_path:await wasm.arrayBuffer()});
-  if (engine.schemaVersion() !== 19 || runtime.schema !== 19) throw new Error('計算エンジンの版が一致しません。');
+  if (engine.schemaVersion() !== 26 || runtime.schema !== 26) throw new Error('計算エンジンの版が一致しません。');
   postMessage({progress:'ゲームデータを展開しています…'});
   const data = await dataResponse.json();
   if (data.version !== runtime.dataVersion) throw new Error('ゲームデータの版が一致しません。');
@@ -59,7 +59,7 @@ async function boot() {
 }
 const treeCache=new Map();
 function tree(version) {
-  const path = version && version !== '0_5' ? `base/passive_trees/${version}.json` : 'base/passive_tree.json';
+  const path = version && version !== '1_0' ? `base/passive_trees/${version}.json` : 'base/passive_tree.json';
   if (!dataFiles[path]) throw new Error(`このパッシブツリーの版には対応していません：${version}`);
   if(treeCache.has(path))return treeCache.get(path);
   const nodes=JSON.parse(dataFiles[path]).map(n => ({skill:n.skill,name:n.name || n.id,kind:n.kind,x:n.x,y:n.y,connections:n.connections || [],stats:n.stats || [],ascendancy_id:n.ascendancy_id}));

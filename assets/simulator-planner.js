@@ -1,5 +1,5 @@
-import {parseNamedPlans, namedPlanKey} from './simulator-model.js?v=fdda84f09b';
-import {plannerExport, plannerSourceKey} from './simulator-planner-model.js?v=b450df8005';
+import {parseNamedPlans, namedPlanKey} from './simulator-model.js?v=3701785ddd';
+import {plannerExport, plannerSourceKey} from './simulator-planner-model.js?v=48db26c228';
 const en = document.documentElement.lang === 'en';
 const t = (ja, english) => en ? english : ja;
 const $ = id => document.getElementById(id);
@@ -107,7 +107,7 @@ document.addEventListener('click', event => {
 for (const event of ['poe2:library-ready', 'poe2:workspace', 'poe2:goal-state', 'poe2:saved-builds']) window.addEventListener(event, refresh);
 window.addEventListener('storage', event => { if (event.key === namedPlanKey(preset) || event.key === null) refresh(); });
 try {
-  const response = await fetch('/data/simulator-index.json?v=081a4b68e0');
+  const response = await fetch('/data/simulator-index.json?v=f1a65ead8c');
   if (!response.ok) throw Error('PLANNER_INDEX');
   index = await response.json(); refresh();
 } catch {

@@ -15,7 +15,7 @@ const workerHash=createHash('sha256').update(await read('assets/simulator-worker
 assert(simulatorSource.includes('./simulator-worker.js?v='+workerHash),'The browser must request the verified worker version');
 assert.equal(matcher.matches('ツイスター（Twister）').length,1);
 for(const pair of ['ツイスター(Twister)','ツイスター ( Twister )','Twister（ツイスター）','Twister (ツイスター)','憤怒(Rage)'])assert.equal(matcher.matches(pair).length,1,pair);
-for(const name of ["Ahn's Citadel", "Kelari's Judgment", "Navira's Well"])assert(matcher.lookup(name),name);
+for(const name of ["Ahn's Citadel", "Kelari's Judgement", "Navira's Well"])assert(matcher.lookup(name),name);
 for(const name of ['Companion: {0}','Soul Crystal: {0}',"Kelari's Brutality"])assert(matcher.lookup(name),name);
 assert.equal(matcher.matches('Coming Soon / Removed Skill / Playtest Attack').length,0);
 const worker=new Worker(new URL('./fixtures/simulator-worker-node.mjs',import.meta.url),{execArgv:[]});
@@ -24,7 +24,7 @@ try {
  for(const gem of engineCatalog.gems)assert(matcher.lookup(gem.name),`Missing engine skill image: ${gem.skill_id} / ${gem.name}`);
  const hidden=engineCatalog.gems.filter(gem=>gem.ui_hidden);assert.equal(hidden.length,5);
  for(const gem of hidden)assert.equal(matcher.lookup(gem.name).availability,'internal');
- assert.equal(engineCatalog.gems.filter(gem=>!gem.ui_hidden).length,1068);
+ assert.equal(engineCatalog.gems.filter(gem=>!gem.ui_hidden).length,1343);
 } finally {await worker.terminate();}
 assert.equal(matcher.matches('Whirling Assault / Spark').length,2);
 assert.equal(matcher.matches('ツイスターリング https://test.example/Twister Twister.webp').length,0);

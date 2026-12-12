@@ -1,13 +1,13 @@
 {
   "checkedAt": "2026-12-12",
   "engine": {
-    "release": "0.0.46",
-    "dataVersion": "0.5.5.5"
+    "release": "0.1.0",
+    "dataVersion": "1.0.0.1"
   },
-  "catalogSha256": "ee702a4a486e412272f895473b47ab5a587583a7ec1377cf3f3f789eefdd62db",
-  "totalEngineEntries": 1073,
-  "selectable": 1068,
-  "selectableWithImages": 1068,
+  "catalogSha256": "546b5484db07231959b830648f16f5efb4bbe7491357e869e75346d4d82faf56",
+  "totalEngineEntries": 1348,
+  "selectable": 1343,
+  "selectableWithImages": 1343,
   "internalEntries": 5,
   "unidentified": 0,
   "selectableCoverage": 1,
@@ -126,6 +126,20 @@
       "image": "/images/poe2/skills/icons-00.svg#icon-0"
     },
     {
+      "skillId": "SupportAdditionalRemnantPlayer",
+      "name": "Abundant Remnants I",
+      "selectable": true,
+      "imageId": "Abundant_Remnants_I",
+      "image": "/images/poe2/skills/icons-69.svg#icon-0"
+    },
+    {
+      "skillId": "SupportAdditionalRemnantTwoPlayer",
+      "name": "Abundant Remnants II",
+      "selectable": true,
+      "imageId": "Abundant_Remnants_II",
+      "image": "/images/poe2/skills/icons-69.svg#icon-1"
+    },
+    {
       "skillId": "TriggeredAbyssalApparitionPlayer",
       "name": "Abyssal Apparition",
       "selectable": true,
@@ -144,21 +158,21 @@
       "name": "Accelerated Growth",
       "selectable": true,
       "imageId": "Accelerated_Growth",
-      "image": "/images/poe2/skills/icons-00.svg#icon-2"
+      "image": "/images/poe2/skills/icons-69.svg#icon-2"
     },
     {
-      "skillId": "SupportExplosiveGrowthPlayerTwo",
-      "name": "Accelerated Growth II",
+      "skillId": "TriggeredAcceleratedGrowthOnDrenchPlayer",
+      "name": "Accelerated Growth",
       "selectable": true,
-      "imageId": "Accelerated_Growth_II",
-      "image": "/images/poe2/skills/icons-00.svg#icon-3"
+      "imageId": "Accelerated_Growth",
+      "image": "/images/poe2/skills/icons-69.svg#icon-2"
     },
     {
       "skillId": "AcidicConcoctionPlayer",
       "name": "Acidic Concoction",
       "selectable": true,
       "imageId": "Acidic_Concoction",
-      "image": "/images/poe2/skills/icons-00.svg#icon-4"
+      "image": "/images/poe2/skills/icons-86.svg#icon-0"
     },
     {
       "skillId": "SupportAcrimonyPlayer",
@@ -166,6 +180,13 @@
       "selectable": true,
       "imageId": "Acrimony",
       "image": "/images/poe2/skills/icons-00.svg#icon-5"
+    },
+    {
+      "skillId": "SupportSwiftAfflictionPlayerThree",
+      "name": "Acute Affliction",
+      "selectable": true,
+      "imageId": "Acute_Affliction",
+      "image": "/images/poe2/skills/icons-69.svg#icon-3"
     },
     {
       "skillId": "SupportAdhesiveGrenadesPlayer",
@@ -231,6 +252,13 @@
       "image": "/images/poe2/skills/icons-59.svg#icon-0"
     },
     {
+      "skillId": "SupportAncestralCallPlayerThree",
+      "name": "Ahuana's Aid",
+      "selectable": true,
+      "imageId": "Ahuanas_Aid",
+      "image": "/images/poe2/skills/icons-69.svg#icon-4"
+    },
+    {
       "skillId": "SupportAilithLineagePlayer",
       "name": "Ailith's Chimes",
       "selectable": true,
@@ -281,10 +309,10 @@
     },
     {
       "skillId": "SupportAmbrosiaPlayer",
-      "name": "Ambrosia",
+      "name": "Ambrosia I",
       "selectable": true,
-      "imageId": "Ambrosia",
-      "image": "/images/poe2/skills/icons-01.svg#icon-3"
+      "imageId": "Ambrosia_I",
+      "image": "/images/poe2/skills/icons-69.svg#icon-5"
     },
     {
       "skillId": "SupportAmbrosiaPlayerTwo",
@@ -292,13 +320,6 @@
       "selectable": true,
       "imageId": "Ambrosia_II",
       "image": "/images/poe2/skills/icons-01.svg#icon-4"
-    },
-    {
-      "skillId": "SupportAmbushPlayer",
-      "name": "Ambush",
-      "selectable": true,
-      "imageId": "Ambush",
-      "image": "/images/poe2/skills/icons-01.svg#icon-5"
     },
     {
       "skillId": "SupportAmmoConservationPlayer",
@@ -315,11 +336,18 @@
       "image": "/images/poe2/skills/icons-01.svg#icon-7"
     },
     {
-      "skillId": "SupportAmmoConservationPlayerThree",
-      "name": "Ammo Conservation III",
+      "skillId": "SupportOverchargeTwoPlayer",
+      "name": "Amplification",
       "selectable": true,
-      "imageId": "Ammo_Conservation_III",
-      "image": "/images/poe2/skills/icons-01.svg#icon-8"
+      "imageId": "Amplification",
+      "image": "/images/poe2/skills/icons-69.svg#icon-6"
+    },
+    {
+      "skillId": "SupportAncestralAdvantagePlayer",
+      "name": "Ancestral Advantage",
+      "selectable": true,
+      "imageId": "Ancestral_Advantage",
+      "image": "/images/poe2/skills/icons-69.svg#icon-7"
     },
     {
       "skillId": "SupportAncestralAidPlayer",
@@ -343,11 +371,11 @@
       "image": "/images/poe2/skills/icons-01.svg#icon-11"
     },
     {
-      "skillId": "SupportAncestralCallPlayerThree",
-      "name": "Ancestral Call III",
+      "skillId": "SupportCrescendoPlayerThree",
+      "name": "Ancestral Crescendo",
       "selectable": true,
-      "imageId": "Ancestral_Call_III",
-      "image": "/images/poe2/skills/icons-01.svg#icon-12"
+      "imageId": "Ancestral_Crescendo",
+      "image": "/images/poe2/skills/icons-69.svg#icon-8"
     },
     {
       "skillId": "AncestralCryPlayer",
@@ -355,6 +383,13 @@
       "selectable": true,
       "imageId": "Ancestral_Cry",
       "image": "/images/poe2/skills/icons-01.svg#icon-13"
+    },
+    {
+      "skillId": "SupportAncestralInfernoPlayer",
+      "name": "Ancestral Inferno",
+      "selectable": true,
+      "imageId": "Ancestral_Inferno",
+      "image": "/images/poe2/skills/icons-69.svg#icon-9"
     },
     {
       "skillId": "AncestralSpiritsPlayer",
@@ -369,6 +404,13 @@
       "selectable": true,
       "imageId": "Ancestral_Warrior_Totem",
       "image": "/images/poe2/skills/icons-01.svg#icon-15"
+    },
+    {
+      "skillId": "AnchorDropPlayer",
+      "name": "Anchor Drop",
+      "selectable": true,
+      "imageId": "Anchor_Drop",
+      "image": "/images/poe2/skills/icons-86.svg#icon-1"
     },
     {
       "skillId": "AnimusExchangePlayer",
@@ -420,6 +462,13 @@
       "image": "/images/poe2/skills/icons-02.svg#icon-3"
     },
     {
+      "skillId": "ArcaneParryPlayer",
+      "name": "Arcane Parry",
+      "selectable": true,
+      "imageId": "Arcane_Parry",
+      "image": "/images/poe2/skills/icons-69.svg#icon-10"
+    },
+    {
       "skillId": "SupportArcaneSurgePlayer",
       "name": "Arcane Surge",
       "selectable": true,
@@ -448,11 +497,25 @@
       "image": "/images/poe2/skills/icons-02.svg#icon-7"
     },
     {
+      "skillId": "ArcticCyclonePlayer",
+      "name": "Arctic Cyclone",
+      "selectable": true,
+      "imageId": "Arctic_Cyclone",
+      "image": "/images/poe2/skills/icons-86.svg#icon-2"
+    },
+    {
       "skillId": "WolfArcticHowlPlayer",
       "name": "Arctic Howl",
       "selectable": true,
       "imageId": "Arctic_Howl",
       "image": "/images/poe2/skills/icons-02.svg#icon-8"
+    },
+    {
+      "skillId": "ArcticTombPlayer",
+      "name": "Arctic Tomb",
+      "selectable": true,
+      "imageId": "Arctic_Tomb",
+      "image": "/images/poe2/skills/icons-86.svg#icon-3"
     },
     {
       "skillId": "SupportAmmoConservationPlayerFour",
@@ -463,10 +526,10 @@
     },
     {
       "skillId": "SupportArmourBreakPlayer",
-      "name": "Armour Break I",
+      "name": "Armour Break",
       "selectable": true,
-      "imageId": "Armour_Break_I",
-      "image": "/images/poe2/skills/icons-02.svg#icon-9"
+      "imageId": "Armour_Break",
+      "image": "/images/poe2/skills/icons-69.svg#icon-11"
     },
     {
       "skillId": "SupportArmourBreakPlayerTwo",
@@ -511,6 +574,13 @@
       "image": "/images/poe2/skills/icons-02.svg#icon-15"
     },
     {
+      "skillId": "SupportArmourImplosionPlayer",
+      "name": "Armour Implosion",
+      "selectable": true,
+      "imageId": "Armour_Implosion",
+      "image": "/images/poe2/skills/icons-69.svg#icon-12"
+    },
+    {
       "skillId": "ArmourPiercingBoltsAmmoPlayer",
       "name": "Armour Piercing Rounds",
       "selectable": true,
@@ -525,11 +595,25 @@
       "image": "/images/poe2/skills/icons-03.svg#icon-1"
     },
     {
+      "skillId": "ArohonguiBloodMoonPlayer",
+      "name": "Arohongui's Bloodmoon",
+      "selectable": true,
+      "imageId": "Arohonguis_Bloodmoon",
+      "image": "/images/poe2/skills/icons-86.svg#icon-4"
+    },
+    {
       "skillId": "ArtilleryBallistaPlayer",
       "name": "Artillery Ballista",
       "selectable": true,
       "imageId": "Artillery_Ballista",
       "image": "/images/poe2/skills/icons-03.svg#icon-2"
+    },
+    {
+      "skillId": "AssassinsMarkPlayer",
+      "name": "Assassin's Mark",
+      "selectable": true,
+      "imageId": "Assassins_Mark",
+      "image": "/images/poe2/skills/icons-69.svg#icon-13"
     },
     {
       "skillId": "SupportAstralProjectionPlayer",
@@ -544,6 +628,13 @@
       "selectable": true,
       "imageId": "Ataluis_Bloodletting",
       "image": "/images/poe2/skills/icons-59.svg#icon-7"
+    },
+    {
+      "skillId": "SupportAtmosphericManaPlayer",
+      "name": "Atmospheric Mana",
+      "selectable": true,
+      "imageId": "Atmospheric_Mana",
+      "image": "/images/poe2/skills/icons-69.svg#icon-14"
     },
     {
       "skillId": "AttritionPlayer",
@@ -588,6 +679,13 @@
       "image": "/images/poe2/skills/icons-03.svg#icon-6"
     },
     {
+      "skillId": "SupportInevitableCriticalsPlayerTwo",
+      "name": "Avowed Inexorable Critical",
+      "selectable": true,
+      "imageId": "Avowed_Inexorable_Critical",
+      "image": "/images/poe2/skills/icons-69.svg#icon-15"
+    },
+    {
       "skillId": "Melee1HAxePlayer",
       "name": "Axe Slash",
       "selectable": true,
@@ -628,6 +726,13 @@
       "selectable": true,
       "imageId": "Ball_Lightning",
       "image": "/images/poe2/skills/icons-03.svg#icon-10"
+    },
+    {
+      "skillId": "SupportProjectileAccelerationPlayerThree",
+      "name": "Ballistics",
+      "selectable": true,
+      "imageId": "Ballistics",
+      "image": "/images/poe2/skills/icons-70.svg#icon-0"
     },
     {
       "skillId": "SupportBarbsPlayer",
@@ -672,11 +777,39 @@
       "image": "/images/poe2/skills/icons-04.svg#icon-0"
     },
     {
+      "skillId": "BastionOfLightPlayer",
+      "name": "Bastion of Light",
+      "selectable": true,
+      "imageId": "Bastion_of_Light",
+      "image": "/images/poe2/skills/icons-86.svg#icon-5"
+    },
+    {
       "skillId": "SupportBattershoutPlayer",
       "name": "Battershout",
       "selectable": true,
       "imageId": "Battershout",
       "image": "/images/poe2/skills/icons-04.svg#icon-1"
+    },
+    {
+      "skillId": "BatwingBrumePlayer",
+      "name": "Batwing Brume",
+      "selectable": true,
+      "imageId": "Batwing_Brume",
+      "image": "/images/poe2/skills/icons-86.svg#icon-6"
+    },
+    {
+      "skillId": "BeetleSwarmPlayer",
+      "name": "Beetle Swarm",
+      "selectable": true,
+      "imageId": "Beetle_Swarm",
+      "image": "/images/poe2/skills/icons-86.svg#icon-7"
+    },
+    {
+      "skillId": "SupportBeguilingShadesPlayer",
+      "name": "Beguiling Shades",
+      "selectable": true,
+      "imageId": "Beguiling_Shades",
+      "image": "/images/poe2/skills/icons-70.svg#icon-1"
     },
     {
       "skillId": "SupportBeheadPlayer",
@@ -721,13 +854,6 @@
       "image": "/images/poe2/skills/icons-04.svg#icon-6"
     },
     {
-      "skillId": "SupportBiddingPlayerThree",
-      "name": "Bidding III",
-      "selectable": true,
-      "imageId": "Bidding_III",
-      "image": "/images/poe2/skills/icons-04.svg#icon-7"
-    },
-    {
       "skillId": "BindSpectrePlayer",
       "name": "Bind Spectre",
       "selectable": true,
@@ -763,6 +889,48 @@
       "image": "/images/poe2/skills/icons-04.svg#icon-12"
     },
     {
+      "skillId": "BladeConduitPlayer",
+      "name": "Blade Conduit",
+      "selectable": true,
+      "imageId": "Blade_Conduit",
+      "image": "/images/poe2/skills/icons-70.svg#icon-2"
+    },
+    {
+      "skillId": "SupportBladeEruptionPlayer",
+      "name": "Blade Eruption",
+      "selectable": true,
+      "imageId": "Blade_Eruption",
+      "image": "/images/poe2/skills/icons-70.svg#icon-3"
+    },
+    {
+      "skillId": "BladePlungePlayer",
+      "name": "Blade Plunge",
+      "selectable": true,
+      "imageId": "Blade_Plunge",
+      "image": "/images/poe2/skills/icons-70.svg#icon-5"
+    },
+    {
+      "skillId": "BladeVortexPlayer",
+      "name": "Blade Vortex",
+      "selectable": true,
+      "imageId": "Blade_Vortex",
+      "image": "/images/poe2/skills/icons-70.svg#icon-6"
+    },
+    {
+      "skillId": "BladeOfNightPlayer",
+      "name": "Blade of Night",
+      "selectable": true,
+      "imageId": "Blade_of_Night",
+      "image": "/images/poe2/skills/icons-70.svg#icon-4"
+    },
+    {
+      "skillId": "WeaponmasterTriggeredBladePillarPlayer",
+      "name": "Blades of the Blackguard",
+      "selectable": true,
+      "imageId": "Blades_of_the_Blackguard",
+      "image": "/images/poe2/skills/icons-86.svg#icon-8"
+    },
+    {
       "skillId": "BlasphemyPlayer",
       "name": "Blasphemy",
       "selectable": true,
@@ -775,6 +943,20 @@
       "selectable": true,
       "imageId": "Blazing_Critical",
       "image": "/images/poe2/skills/icons-04.svg#icon-14"
+    },
+    {
+      "skillId": "BlazingGlarePlayer",
+      "name": "Blazing Glare",
+      "selectable": true,
+      "imageId": "Blazing_Glare",
+      "image": "/images/poe2/skills/icons-86.svg#icon-9"
+    },
+    {
+      "skillId": "BlazingVortexPlayer",
+      "name": "Blazing Vortex",
+      "selectable": true,
+      "imageId": "Blazing_Vortex",
+      "image": "/images/poe2/skills/icons-86.svg#icon-10"
     },
     {
       "skillId": "SupportBleedPlayer",
@@ -812,18 +994,18 @@
       "image": "/images/poe2/skills/icons-05.svg#icon-3"
     },
     {
-      "skillId": "SupportBlindPlayer",
-      "name": "Blind I",
+      "skillId": "BlessingOfLunarisPlayer",
+      "name": "Blessing of Lunaris",
       "selectable": true,
-      "imageId": "Blind_I",
-      "image": "/images/poe2/skills/icons-05.svg#icon-4"
+      "imageId": "Blessing_of_Lunaris",
+      "image": "/images/poe2/skills/icons-86.svg#icon-11"
     },
     {
       "skillId": "SupportBlindPlayerTwo",
-      "name": "Blind II",
+      "name": "Blinding Potency",
       "selectable": true,
-      "imageId": "Blind_II",
-      "image": "/images/poe2/skills/icons-05.svg#icon-5"
+      "imageId": "Blinding_Potency",
+      "image": "/images/poe2/skills/icons-70.svg#icon-7"
     },
     {
       "skillId": "SupportBlindsidePlayer",
@@ -834,13 +1016,6 @@
     },
     {
       "skillId": "BlinkReservationPlayer",
-      "name": "Blink",
-      "selectable": true,
-      "imageId": "Blink",
-      "image": "/images/poe2/skills/icons-05.svg#icon-7"
-    },
-    {
-      "skillId": "BlinkSandPlayer",
       "name": "Blink",
       "selectable": true,
       "imageId": "Blink",
@@ -861,6 +1036,55 @@
       "image": "/images/poe2/skills/icons-05.svg#icon-9"
     },
     {
+      "skillId": "TriggeredBloodNovaFromLifeFlaskPlayer",
+      "name": "Blood Nova",
+      "selectable": true,
+      "imageId": "Blood_Nova",
+      "image": "/images/poe2/skills/icons-86.svg#icon-12"
+    },
+    {
+      "skillId": "TriggeredSandDiskBloodGroundPlayer",
+      "name": "Blood Pool",
+      "selectable": true,
+      "imageId": "Blood_Pool",
+      "image": "/images/poe2/skills/icons-86.svg#icon-14"
+    },
+    {
+      "skillId": "BloodRagePlayer",
+      "name": "Blood Rage",
+      "selectable": true,
+      "imageId": "Blood_Rage",
+      "image": "/images/poe2/skills/icons-70.svg#icon-8"
+    },
+    {
+      "skillId": "SupportBloodCoatingPlayer",
+      "name": "Blood Reave",
+      "selectable": true,
+      "imageId": "Blood_Reave",
+      "image": "/images/poe2/skills/icons-70.svg#icon-9"
+    },
+    {
+      "skillId": "LeechBearerPlayer",
+      "name": "Blood Reservoir",
+      "selectable": true,
+      "imageId": "Blood_Reservoir",
+      "image": "/images/poe2/skills/icons-70.svg#icon-10"
+    },
+    {
+      "skillId": "BloodSacrificePlayer",
+      "name": "Blood Sacrifice",
+      "selectable": true,
+      "imageId": "Blood_Sacrifice",
+      "image": "/images/poe2/skills/icons-86.svg#icon-15"
+    },
+    {
+      "skillId": "WeaponmasterBloodLossReservationPlayer",
+      "name": "Blood of the Arena",
+      "selectable": true,
+      "imageId": "Blood_of_the_Arena",
+      "image": "/images/poe2/skills/icons-86.svg#icon-13"
+    },
+    {
       "skillId": "BloodhoundsMarkPlayer",
       "name": "Bloodhound's Mark",
       "selectable": true,
@@ -868,11 +1092,46 @@
       "image": "/images/poe2/skills/icons-05.svg#icon-10"
     },
     {
+      "skillId": "ChannelledBloodiedBladePlayer",
+      "name": "Bloodied Blade",
+      "selectable": true,
+      "imageId": "Bloodied_Blade",
+      "image": "/images/poe2/skills/icons-70.svg#icon-11"
+    },
+    {
       "skillId": "SupportBloodlustPlayer",
       "name": "Bloodlust",
       "selectable": true,
       "imageId": "Bloodlust",
       "image": "/images/poe2/skills/icons-05.svg#icon-11"
+    },
+    {
+      "skillId": "TriggeredBloodMoonCrystalPlayer",
+      "name": "Bloodmoon Crystals",
+      "selectable": true,
+      "imageId": "Bloodmoon_Crystals",
+      "image": "/images/poe2/skills/icons-87.svg#icon-0"
+    },
+    {
+      "skillId": "BloodstalkerPlayer",
+      "name": "Bloodstalker",
+      "selectable": true,
+      "imageId": "Bloodstalker",
+      "image": "/images/poe2/skills/icons-70.svg#icon-12"
+    },
+    {
+      "skillId": "SupportBloodRagePlayer",
+      "name": "Bloodthirst",
+      "selectable": true,
+      "imageId": "Bloodthirst",
+      "image": "/images/poe2/skills/icons-70.svg#icon-13"
+    },
+    {
+      "skillId": "CommandSquireShieldWallPlayer",
+      "name": "Bolstered Bulwark",
+      "selectable": true,
+      "imageId": "Bolstered_Bulwark",
+      "image": "/images/poe2/skills/icons-92.svg#icon-0"
     },
     {
       "skillId": "BoneBlastPlayer",
@@ -900,7 +1159,14 @@
       "name": "Bone Shrapnel",
       "selectable": true,
       "imageId": "Bone_Shrapnel",
-      "image": "/images/poe2/skills/icons-05.svg#icon-15"
+      "image": "/images/poe2/skills/icons-70.svg#icon-14"
+    },
+    {
+      "skillId": "TriggeredBoneShrapnelOnPinPlayer",
+      "name": "Bone Shrapnel",
+      "selectable": true,
+      "imageId": "Bone_Shrapnel",
+      "image": "/images/poe2/skills/icons-70.svg#icon-14"
     },
     {
       "skillId": "BoneshatterPlayer",
@@ -908,6 +1174,13 @@
       "selectable": true,
       "imageId": "Boneshatter",
       "image": "/images/poe2/skills/icons-06.svg#icon-0"
+    },
+    {
+      "skillId": "BonespearFieldPlayer",
+      "name": "Bonespear Field",
+      "selectable": true,
+      "imageId": "Bonespear_Field",
+      "image": "/images/poe2/skills/icons-87.svg#icon-2"
     },
     {
       "skillId": "BonestormPlayer",
@@ -932,10 +1205,10 @@
     },
     {
       "skillId": "SupportBountyPlayer",
-      "name": "Bounty I",
+      "name": "Bounty",
       "selectable": true,
-      "imageId": "Bounty_I",
-      "image": "/images/poe2/skills/icons-06.svg#icon-4"
+      "imageId": "Bounty",
+      "image": "/images/poe2/skills/icons-70.svg#icon-15"
     },
     {
       "skillId": "SupportBountyPlayerTwo",
@@ -1001,6 +1274,13 @@
       "image": "/images/poe2/skills/icons-06.svg#icon-11"
     },
     {
+      "skillId": "SupportBreakingPinPlayer",
+      "name": "Breaking Pin",
+      "selectable": true,
+      "imageId": "Breaking_Pin",
+      "image": "/images/poe2/skills/icons-71.svg#icon-0"
+    },
+    {
       "skillId": "BriarpatchPlayer",
       "name": "Briarpatch",
       "selectable": true,
@@ -1043,18 +1323,18 @@
       "image": "/images/poe2/skills/icons-07.svg#icon-1"
     },
     {
-      "skillId": "SupportBrutalityPlayerThree",
-      "name": "Brutality III",
-      "selectable": true,
-      "imageId": "Brutality_III",
-      "image": "/images/poe2/skills/icons-07.svg#icon-2"
-    },
-    {
       "skillId": "SupportBrutusBrainPlayer",
       "name": "Brutus' Brain",
       "selectable": true,
       "imageId": "Brutus_Brain",
       "image": "/images/poe2/skills/icons-59.svg#icon-14"
+    },
+    {
+      "skillId": "BunkerbusterPlayer",
+      "name": "Bunkerbuster",
+      "selectable": true,
+      "imageId": "Bunkerbuster",
+      "image": "/images/poe2/skills/icons-87.svg#icon-3"
     },
     {
       "skillId": "SupportBurgeonPlayer",
@@ -1071,11 +1351,32 @@
       "image": "/images/poe2/skills/icons-07.svg#icon-4"
     },
     {
+      "skillId": "TriggeredBuriedBladeFromFrenzyChargePlayer",
+      "name": "Buried Blade",
+      "selectable": true,
+      "imageId": "Buried_Blade",
+      "image": "/images/poe2/skills/icons-87.svg#icon-4"
+    },
+    {
+      "skillId": "FlameEffigyPlayer",
+      "name": "Burning Effigy",
+      "selectable": true,
+      "imageId": "Burning_Effigy",
+      "image": "/images/poe2/skills/icons-71.svg#icon-1"
+    },
+    {
       "skillId": "SupportBurningRunesPlayer",
       "name": "Burning Inscription",
       "selectable": true,
       "imageId": "Burning_Inscription",
       "image": "/images/poe2/skills/icons-07.svg#icon-5"
+    },
+    {
+      "skillId": "SupportNovaProjectilesTwoPlayer",
+      "name": "Burst Nova",
+      "selectable": true,
+      "imageId": "Burst_Nova",
+      "image": "/images/poe2/skills/icons-71.svg#icon-2"
     },
     {
       "skillId": "ExplodingPoisonToadPlayer",
@@ -1106,6 +1407,20 @@
       "image": "/images/poe2/skills/icons-07.svg#icon-9"
     },
     {
+      "skillId": "CadigansMasterworkPlayer",
+      "name": "Cadigan's Masterwork",
+      "selectable": true,
+      "imageId": "Cadigans_Masterwork",
+      "image": "/images/poe2/skills/icons-87.svg#icon-5"
+    },
+    {
+      "skillId": "SupportCalculatedTrapsPlayer",
+      "name": "Calculated Traps",
+      "selectable": true,
+      "imageId": "Calculated_Traps",
+      "image": "/images/poe2/skills/icons-71.svg#icon-3"
+    },
+    {
       "skillId": "MetaDeadeyeMarksPlayer",
       "name": "Called Shots",
       "selectable": true,
@@ -1118,6 +1433,13 @@
       "selectable": true,
       "imageId": "Caltrops",
       "image": "/images/poe2/skills/icons-07.svg#icon-11"
+    },
+    {
+      "skillId": "CandlemakersIncineratePlayer",
+      "name": "Candlemaker's Incinerate",
+      "selectable": true,
+      "imageId": "Candlemakers_Incinerate",
+      "image": "/images/poe2/skills/icons-87.svg#icon-6"
     },
     {
       "skillId": "SupportCannibalismPlayer",
@@ -1281,6 +1603,13 @@
       "image": "/images/poe2/skills/icons-08.svg#icon-8"
     },
     {
+      "skillId": "SupportChainReactionPlayer",
+      "name": "Chain Reaction",
+      "selectable": true,
+      "imageId": "Chain_Reaction",
+      "image": "/images/poe2/skills/icons-71.svg#icon-4"
+    },
+    {
       "skillId": "SupportChanceToFreezePlayer",
       "name": "Chance to Freeze",
       "selectable": true,
@@ -1321,6 +1650,13 @@
       "selectable": true,
       "imageId": "Chaotic_Surge",
       "image": "/images/poe2/skills/icons-08.svg#icon-13"
+    },
+    {
+      "skillId": "SupportChargeInhibitionPlayer",
+      "name": "Charge Inhibitor",
+      "selectable": true,
+      "imageId": "Charge_Inhibitor",
+      "image": "/images/poe2/skills/icons-71.svg#icon-5"
     },
     {
       "skillId": "SupportChargeProfusionPlayer",
@@ -1365,6 +1701,20 @@
       "image": "/images/poe2/skills/icons-09.svg#icon-3"
     },
     {
+      "skillId": "ChargedSlashPlayer",
+      "name": "Charged Slash",
+      "selectable": true,
+      "imageId": "Charged_Slash",
+      "image": "/images/poe2/skills/icons-71.svg#icon-6"
+    },
+    {
+      "skillId": "SupportEmpoweredSparksPlayer",
+      "name": "Charged Sparks",
+      "selectable": true,
+      "imageId": "Charged_Sparks",
+      "image": "/images/poe2/skills/icons-71.svg#icon-7"
+    },
+    {
       "skillId": "ChargedStaffPlayer",
       "name": "Charged Staff",
       "selectable": true,
@@ -1372,11 +1722,25 @@
       "image": "/images/poe2/skills/icons-09.svg#icon-4"
     },
     {
+      "skillId": "ChargedflameReservationPlayer",
+      "name": "Chargedflame",
+      "selectable": true,
+      "imageId": "Chargedflame",
+      "image": "/images/poe2/skills/icons-87.svg#icon-7"
+    },
+    {
       "skillId": "SupportCharmBountyPlayer",
       "name": "Charm Bounty",
       "selectable": true,
       "imageId": "Charm_Bounty",
       "image": "/images/poe2/skills/icons-09.svg#icon-5"
+    },
+    {
+      "skillId": "ChayulasGraspPlayer",
+      "name": "Chayula's Grasp",
+      "selectable": true,
+      "imageId": "Chayulas_Grasp",
+      "image": "/images/poe2/skills/icons-87.svg#icon-8"
     },
     {
       "skillId": "SupportCirelsCultivationPlayer",
@@ -1421,6 +1785,20 @@
       "image": "/images/poe2/skills/icons-09.svg#icon-9"
     },
     {
+      "skillId": "SupportWideStancePlayer",
+      "name": "Cleaving Stance",
+      "selectable": true,
+      "imageId": "Cleaving_Stance",
+      "image": "/images/poe2/skills/icons-71.svg#icon-8"
+    },
+    {
+      "skillId": "CloakOfDarknessPlayer",
+      "name": "Cloak of Darkness",
+      "selectable": true,
+      "imageId": "Cloak_of_Darkness",
+      "image": "/images/poe2/skills/icons-71.svg#icon-9"
+    },
+    {
       "skillId": "SupportCloseCombatPlayer",
       "name": "Close Combat I",
       "selectable": true,
@@ -1435,11 +1813,32 @@
       "image": "/images/poe2/skills/icons-09.svg#icon-11"
     },
     {
+      "skillId": "SupportCloudOfVipersPlayer",
+      "name": "Cloud Of Vipers",
+      "selectable": true,
+      "imageId": "Cloud_Of_Vipers",
+      "image": "/images/poe2/skills/icons-71.svg#icon-10"
+    },
+    {
       "skillId": "ClusterGrenadePlayer",
       "name": "Cluster Grenade",
       "selectable": true,
       "imageId": "Cluster_Grenade",
       "image": "/images/poe2/skills/icons-09.svg#icon-12"
+    },
+    {
+      "skillId": "ClusterTrapThrowPlayer",
+      "name": "Cluster Trap",
+      "selectable": true,
+      "imageId": "Cluster_Trap",
+      "image": "/images/poe2/skills/icons-71.svg#icon-11"
+    },
+    {
+      "skillId": "CobraLashPlayer",
+      "name": "Cobra Lash",
+      "selectable": true,
+      "imageId": "Cobra_Lash",
+      "image": "/images/poe2/skills/icons-71.svg#icon-12"
     },
     {
       "skillId": "CoilingBoltsPlayer",
@@ -1463,18 +1862,18 @@
       "image": "/images/poe2/skills/icons-09.svg#icon-15"
     },
     {
+      "skillId": "SupportColdInhibitionPlayer",
+      "name": "Cold Inhibitor",
+      "selectable": true,
+      "imageId": "Cold_Inhibitor",
+      "image": "/images/poe2/skills/icons-71.svg#icon-13"
+    },
+    {
       "skillId": "SupportColdMasteryPlayer",
       "name": "Cold Mastery",
       "selectable": true,
       "imageId": "Cold_Mastery",
       "image": "/images/poe2/skills/icons-10.svg#icon-0"
-    },
-    {
-      "skillId": "SupportColdPenetrationPlayer",
-      "name": "Cold Penetration",
-      "selectable": true,
-      "imageId": "Cold_Penetration",
-      "image": "/images/poe2/skills/icons-10.svg#icon-1"
     },
     {
       "skillId": "CombatFrenzyPlayer",
@@ -1496,6 +1895,13 @@
       "selectable": true,
       "imageId": "Combo_Finisher_II",
       "image": "/images/poe2/skills/icons-10.svg#icon-4"
+    },
+    {
+      "skillId": "SupportCombustionPlayer",
+      "name": "Combustion",
+      "selectable": true,
+      "imageId": "Combustion",
+      "image": "/images/poe2/skills/icons-71.svg#icon-14"
     },
     {
       "skillId": "CometPlayer",
@@ -1533,6 +1939,13 @@
       "image": "/images/poe2/skills/icons-65.svg#icon-12"
     },
     {
+      "skillId": "SupportRupturePlayer",
+      "name": "Compound Fracture",
+      "selectable": true,
+      "imageId": "Compound_Fracture",
+      "image": "/images/poe2/skills/icons-71.svg#icon-15"
+    },
+    {
       "skillId": "CompressedDurationSupportPlayer",
       "name": "Compressed Duration I",
       "selectable": true,
@@ -1545,6 +1958,13 @@
       "selectable": true,
       "imageId": "Compressed_Duration_II",
       "image": "/images/poe2/skills/icons-10.svg#icon-9"
+    },
+    {
+      "skillId": "SupportConcealPlayer",
+      "name": "Conceal",
+      "selectable": true,
+      "imageId": "Conceal",
+      "image": "/images/poe2/skills/icons-72.svg#icon-0"
     },
     {
       "skillId": "SupportConcentratedAreaPlayer",
@@ -1582,6 +2002,20 @@
       "image": "/images/poe2/skills/icons-10.svg#icon-14"
     },
     {
+      "skillId": "ConcussiveTrapThrowPlayer",
+      "name": "Concussive Trap",
+      "selectable": true,
+      "imageId": "Concussive_Trap",
+      "image": "/images/poe2/skills/icons-72.svg#icon-1"
+    },
+    {
+      "skillId": "AscendancyConductiveRunesPlayer",
+      "name": "Conductive Runes",
+      "selectable": true,
+      "imageId": "Conductive_Runes",
+      "image": "/images/poe2/skills/icons-11.svg#icon-0"
+    },
+    {
       "skillId": "ConductiveRunesPlayer",
       "name": "Conductive Runes",
       "selectable": true,
@@ -1594,6 +2028,20 @@
       "selectable": true,
       "imageId": "Conductivity",
       "image": "/images/poe2/skills/icons-65.svg#icon-13"
+    },
+    {
+      "skillId": "TrapConduitBeamPlayer",
+      "name": "Conduit",
+      "selectable": true,
+      "imageId": "Conduit",
+      "image": "/images/poe2/skills/icons-72.svg#icon-2"
+    },
+    {
+      "skillId": "BrinerotConduitPlayer",
+      "name": "Conduit of the Stormy Seas",
+      "selectable": true,
+      "imageId": "Conduit_of_the_Stormy_Seas",
+      "image": "/images/poe2/skills/icons-87.svg#icon-9"
     },
     {
       "skillId": "StaffConsecratePlayer",
@@ -1615,6 +2063,13 @@
       "selectable": true,
       "imageId": "Contagion",
       "image": "/images/poe2/skills/icons-11.svg#icon-2"
+    },
+    {
+      "skillId": "ContingencyPlanPlayer",
+      "name": "Contingency Plan",
+      "selectable": true,
+      "imageId": "Contingency_Plan",
+      "image": "/images/poe2/skills/icons-72.svg#icon-3"
     },
     {
       "skillId": "SupportControlledDestructionPlayer",
@@ -1694,6 +2149,27 @@
       "image": "/images/poe2/skills/icons-11.svg#icon-13"
     },
     {
+      "skillId": "CovenantOfBeidatPlayer",
+      "name": "Covenant of Beidat",
+      "selectable": true,
+      "imageId": "Covenant_of_Beidat",
+      "image": "/images/poe2/skills/icons-87.svg#icon-10"
+    },
+    {
+      "skillId": "CovenantOfGhorrPlayer",
+      "name": "Covenant of Ghorr",
+      "selectable": true,
+      "imageId": "Covenant_of_Ghorr",
+      "image": "/images/poe2/skills/icons-87.svg#icon-11"
+    },
+    {
+      "skillId": "CovenantOfKtashPlayer",
+      "name": "Covenant of K'Tash",
+      "selectable": true,
+      "imageId": "Covenant_of_KTash",
+      "image": "/images/poe2/skills/icons-87.svg#icon-12"
+    },
+    {
       "skillId": "SupportCracklingBarrierPlayer",
       "name": "Crackling Barrier",
       "selectable": true,
@@ -1712,7 +2188,14 @@
       "name": "Crater",
       "selectable": true,
       "imageId": "Crater",
-      "image": "/images/poe2/skills/icons-12.svg#icon-0"
+      "image": "/images/poe2/skills/icons-72.svg#icon-4"
+    },
+    {
+      "skillId": "TriggeredCraterFromEnduranceChargePlayer",
+      "name": "Crater",
+      "selectable": true,
+      "imageId": "Crater",
+      "image": "/images/poe2/skills/icons-72.svg#icon-4"
     },
     {
       "skillId": "SupportCrazedMinionsPlayer",
@@ -1743,13 +2226,6 @@
       "image": "/images/poe2/skills/icons-12.svg#icon-4"
     },
     {
-      "skillId": "SupportCrescendoPlayerThree",
-      "name": "Crescendo III",
-      "selectable": true,
-      "imageId": "Crescendo_III",
-      "image": "/images/poe2/skills/icons-12.svg#icon-5"
-    },
-    {
       "skillId": "WolfCrossSlashPlayer",
       "name": "Cross Slash",
       "selectable": true,
@@ -1762,6 +2238,13 @@
       "selectable": true,
       "imageId": "Crossbow_Shot",
       "image": "/images/poe2/skills/icons-12.svg#icon-7"
+    },
+    {
+      "skillId": "CrushingEarthPlayer",
+      "name": "Crushing Earth",
+      "selectable": true,
+      "imageId": "Crushing_Earth",
+      "image": "/images/poe2/skills/icons-72.svg#icon-5"
     },
     {
       "skillId": "CrushingFearPlayer",
@@ -1827,6 +2310,20 @@
       "image": "/images/poe2/skills/icons-13.svg#icon-1"
     },
     {
+      "skillId": "CurtainCallPlayer",
+      "name": "Curtain Call",
+      "selectable": true,
+      "imageId": "Curtain_Call",
+      "image": "/images/poe2/skills/icons-87.svg#icon-13"
+    },
+    {
+      "skillId": "CyclonePlayer",
+      "name": "Cyclone",
+      "selectable": true,
+      "imageId": "Cyclone",
+      "image": "/images/poe2/skills/icons-72.svg#icon-6"
+    },
+    {
       "skillId": "MeleeDaggerDaggerPlayer",
       "name": "Dagger Stab",
       "selectable": true,
@@ -1839,6 +2336,13 @@
       "selectable": true,
       "imageId": "Dagger_Stab",
       "image": "/images/poe2/skills/icons-13.svg#icon-3"
+    },
+    {
+      "skillId": "DancingMiragesPlayer",
+      "name": "Dancing Mirages",
+      "selectable": true,
+      "imageId": "Dancing_Mirages",
+      "image": "/images/poe2/skills/icons-87.svg#icon-14"
     },
     {
       "skillId": "SupportDanseMacabrePlayer",
@@ -1869,6 +2373,27 @@
       "image": "/images/poe2/skills/icons-13.svg#icon-6"
     },
     {
+      "skillId": "SupportDarkTorturePlayer",
+      "name": "Dark Torture",
+      "selectable": true,
+      "imageId": "Dark_Torture",
+      "image": "/images/poe2/skills/icons-72.svg#icon-7"
+    },
+    {
+      "skillId": "SupportBoneSpirePlayer",
+      "name": "Darktongue's Reproach",
+      "selectable": true,
+      "imageId": "Darktongues_Reproach",
+      "image": "/images/poe2/skills/icons-72.svg#icon-8"
+    },
+    {
+      "skillId": "ReleaseDartsPlayer",
+      "name": "Dart Traps",
+      "selectable": true,
+      "imageId": "Dart_Traps",
+      "image": "/images/poe2/skills/icons-72.svg#icon-9"
+    },
+    {
       "skillId": "SupportDauntlessPlayer",
       "name": "Dauntless",
       "selectable": true,
@@ -1895,6 +2420,13 @@
       "selectable": true,
       "imageId": "Dazzle",
       "image": "/images/poe2/skills/icons-13.svg#icon-10"
+    },
+    {
+      "skillId": "DeadRingerPlayer",
+      "name": "Dead Ringer",
+      "selectable": true,
+      "imageId": "Dead_Ringer",
+      "image": "/images/poe2/skills/icons-87.svg#icon-15"
     },
     {
       "skillId": "SupportDeadlyHeraldsPlayer",
@@ -1925,11 +2457,25 @@
       "image": "/images/poe2/skills/icons-13.svg#icon-14"
     },
     {
+      "skillId": "SupportDeatheaterPlayer",
+      "name": "Deatheater",
+      "selectable": true,
+      "imageId": "Deatheater",
+      "image": "/images/poe2/skills/icons-72.svg#icon-10"
+    },
+    {
       "skillId": "SupportDeathmarchPlayer",
       "name": "Deathmarch",
       "selectable": true,
       "imageId": "Deathmarch",
       "image": "/images/poe2/skills/icons-13.svg#icon-15"
+    },
+    {
+      "skillId": "SupportDecayPlayer",
+      "name": "Decay",
+      "selectable": true,
+      "imageId": "Decay",
+      "image": "/images/poe2/skills/icons-72.svg#icon-11"
     },
     {
       "skillId": "SupportDecayingHexPlayer",
@@ -1972,6 +2518,13 @@
       "selectable": true,
       "imageId": "Deep_Freeze",
       "image": "/images/poe2/skills/icons-14.svg#icon-4"
+    },
+    {
+      "skillId": "SupportDefensiveStancePlayer",
+      "name": "Defensive Stance",
+      "selectable": true,
+      "imageId": "Defensive_Stance",
+      "image": "/images/poe2/skills/icons-72.svg#icon-12"
     },
     {
       "skillId": "DefianceBannerReservationPlayer",
@@ -2051,6 +2604,13 @@
       "image": "/images/poe2/skills/icons-14.svg#icon-14"
     },
     {
+      "skillId": "DetonatePlayer",
+      "name": "Detonate",
+      "selectable": true,
+      "imageId": "Detonate",
+      "image": "/images/poe2/skills/icons-72.svg#icon-13"
+    },
+    {
       "skillId": "DetonateDeadPlayer",
       "name": "Detonate Dead",
       "selectable": true,
@@ -2128,11 +2688,32 @@
       "image": "/images/poe2/skills/icons-15.svg#icon-7"
     },
     {
+      "skillId": "SupportDismemberPlayer",
+      "name": "Dismember I",
+      "selectable": true,
+      "imageId": "Dismember_I",
+      "image": "/images/poe2/skills/icons-72.svg#icon-14"
+    },
+    {
+      "skillId": "SupportDismemberPlayerTwo",
+      "name": "Dismember II",
+      "selectable": true,
+      "imageId": "Dismember_II",
+      "image": "/images/poe2/skills/icons-72.svg#icon-15"
+    },
+    {
       "skillId": "SupportDoedresUndoingPlayer",
       "name": "Doedre's Undoing",
       "selectable": true,
       "imageId": "Doedres_Undoing",
       "image": "/images/poe2/skills/icons-60.svg#icon-3"
+    },
+    {
+      "skillId": "DominatePlayer",
+      "name": "Dominate",
+      "selectable": true,
+      "imageId": "Dominate",
+      "image": "/images/poe2/skills/icons-74.svg#icon-4"
     },
     {
       "skillId": "SupportPietysMercyPlayer",
@@ -2184,11 +2765,32 @@
       "image": "/images/poe2/skills/icons-60.svg#icon-5"
     },
     {
-      "skillId": "SupportDurabilityPlayer",
-      "name": "Durability",
+      "skillId": "ChayulaCloneBodySwapPlayer",
+      "name": "Dreamer's Path",
       "selectable": true,
-      "imageId": "Durability",
-      "image": "/images/poe2/skills/icons-15.svg#icon-13"
+      "imageId": "Dreamers_Path",
+      "image": "/images/poe2/skills/icons-74.svg#icon-5"
+    },
+    {
+      "skillId": "DuplicityPlayer",
+      "name": "Duplicity",
+      "selectable": true,
+      "imageId": "Duplicity",
+      "image": "/images/poe2/skills/icons-74.svg#icon-6"
+    },
+    {
+      "skillId": "SupportDurabilityPlayer",
+      "name": "Durability I",
+      "selectable": true,
+      "imageId": "Durability_I",
+      "image": "/images/poe2/skills/icons-74.svg#icon-7"
+    },
+    {
+      "skillId": "SupportDurabilityTwoPlayer",
+      "name": "Durability II",
+      "selectable": true,
+      "imageId": "Durability_II",
+      "image": "/images/poe2/skills/icons-74.svg#icon-8"
     },
     {
       "skillId": "EarthquakePlayer",
@@ -2196,6 +2798,13 @@
       "selectable": true,
       "imageId": "Earthquake",
       "image": "/images/poe2/skills/icons-15.svg#icon-14"
+    },
+    {
+      "skillId": "EarthrendPlayer",
+      "name": "Earthrend",
+      "selectable": true,
+      "imageId": "Earthrend",
+      "image": "/images/poe2/skills/icons-74.svg#icon-9"
     },
     {
       "skillId": "EarthshatterPlayer",
@@ -2210,6 +2819,20 @@
       "selectable": true,
       "imageId": "Echoing_Cry",
       "image": "/images/poe2/skills/icons-16.svg#icon-0"
+    },
+    {
+      "skillId": "EchoingStrikesPlayer",
+      "name": "Echoing Strikes",
+      "selectable": true,
+      "imageId": "Echoing_Strikes",
+      "image": "/images/poe2/skills/icons-74.svg#icon-10"
+    },
+    {
+      "skillId": "EclipsePlayer",
+      "name": "Eclipse",
+      "selectable": true,
+      "imageId": "Eclipse",
+      "image": "/images/poe2/skills/icons-74.svg#icon-11"
     },
     {
       "skillId": "SupportEfficiencyPlayer",
@@ -2247,6 +2870,13 @@
       "image": "/images/poe2/skills/icons-16.svg#icon-4"
     },
     {
+      "skillId": "ElectrocutionTrapThrowPlayer",
+      "name": "Electrocution Trap",
+      "selectable": true,
+      "imageId": "Electrocution_Trap",
+      "image": "/images/poe2/skills/icons-74.svg#icon-12"
+    },
+    {
       "skillId": "SupportShockingRiftPlayer",
       "name": "Electromagnetism",
       "selectable": true,
@@ -2268,18 +2898,18 @@
       "image": "/images/poe2/skills/icons-16.svg#icon-7"
     },
     {
-      "skillId": "SupportElementalArmamentPlayerThree",
-      "name": "Elemental Armament III",
-      "selectable": true,
-      "imageId": "Elemental_Armament_III",
-      "image": "/images/poe2/skills/icons-16.svg#icon-8"
-    },
-    {
       "skillId": "SupportElementalArmyPlayer",
       "name": "Elemental Army",
       "selectable": true,
       "imageId": "Elemental_Army",
       "image": "/images/poe2/skills/icons-16.svg#icon-9"
+    },
+    {
+      "skillId": "SupportElementalArmamentPlayerThree",
+      "name": "Elemental Confluence",
+      "selectable": true,
+      "imageId": "Elemental_Confluence",
+      "image": "/images/poe2/skills/icons-74.svg#icon-13"
     },
     {
       "skillId": "ElementalConfluxPlayer",
@@ -2293,7 +2923,14 @@
       "name": "Elemental Discharge",
       "selectable": true,
       "imageId": "Elemental_Discharge",
-      "image": "/images/poe2/skills/icons-16.svg#icon-11"
+      "image": "/images/poe2/skills/icons-74.svg#icon-14"
+    },
+    {
+      "skillId": "TriggeredElementalDischargeOnConsumeIgnitePlayer",
+      "name": "Elemental Discharge",
+      "selectable": true,
+      "imageId": "Elemental_Discharge",
+      "image": "/images/poe2/skills/icons-74.svg#icon-14"
     },
     {
       "skillId": "ElementalExpressionTriggeredPlayer",
@@ -2315,6 +2952,13 @@
       "selectable": true,
       "imageId": "Elemental_Invocation",
       "image": "/images/poe2/skills/icons-16.svg#icon-14"
+    },
+    {
+      "skillId": "SupportElementalPenetrationPlayer",
+      "name": "Elemental Penetration",
+      "selectable": true,
+      "imageId": "Elemental_Penetration",
+      "image": "/images/poe2/skills/icons-74.svg#icon-15"
     },
     {
       "skillId": "ElementalSiphonPlayer",
@@ -2380,11 +3024,11 @@
       "image": "/images/poe2/skills/icons-17.svg#icon-5"
     },
     {
-      "skillId": "SupportEmpoweredSparksPlayer",
-      "name": "Empowered Sparks I",
+      "skillId": "EmpoweredMedallionPlayer",
+      "name": "Empower Medallion",
       "selectable": true,
-      "imageId": "Empowered_Sparks_I",
-      "image": "/images/poe2/skills/icons-17.svg#icon-6"
+      "imageId": "Empower_Medallion",
+      "image": "/images/poe2/skills/icons-88.svg#icon-0"
     },
     {
       "skillId": "EncaseInJadePlayer",
@@ -2413,6 +3057,13 @@
       "selectable": true,
       "imageId": "Enduring_Impact_II",
       "image": "/images/poe2/skills/icons-17.svg#icon-11"
+    },
+    {
+      "skillId": "EnduringLegacyReservationPlayer",
+      "name": "Enduring Legacy",
+      "selectable": true,
+      "imageId": "Enduring_Legacy",
+      "image": "/images/poe2/skills/icons-88.svg#icon-1"
     },
     {
       "skillId": "SupportEnergyBarrierPlayer",
@@ -2457,6 +3108,20 @@
       "image": "/images/poe2/skills/icons-18.svg#icon-0"
     },
     {
+      "skillId": "EngagePlayer",
+      "name": "Engage",
+      "selectable": true,
+      "imageId": "Engage",
+      "image": "/images/poe2/skills/icons-75.svg#icon-0"
+    },
+    {
+      "skillId": "EngulfedInDarknessFromHitWithChaosSkillsPlayer",
+      "name": "Engulf in Darkness",
+      "selectable": true,
+      "imageId": "Engulf_in_Darkness",
+      "image": "/images/poe2/skills/icons-88.svg#icon-2"
+    },
+    {
       "skillId": "SupportEnragedWarcryPlayer",
       "name": "Enraged Warcry I",
       "selectable": true,
@@ -2485,11 +3150,25 @@
       "image": "/images/poe2/skills/icons-60.svg#icon-7"
     },
     {
+      "skillId": "SupportErodingSandsPlayer",
+      "name": "Eroding Sands",
+      "selectable": true,
+      "imageId": "Eroding_Sands",
+      "image": "/images/poe2/skills/icons-75.svg#icon-1"
+    },
+    {
       "skillId": "SupportEscalatingPoisonPlayer",
       "name": "Escalating Poison",
       "selectable": true,
       "imageId": "Escalating_Poison",
       "image": "/images/poe2/skills/icons-18.svg#icon-4"
+    },
+    {
+      "skillId": "SupportEscalatingTotemsPlayer",
+      "name": "Escalating Totems",
+      "selectable": true,
+      "imageId": "Escalating_Totems",
+      "image": "/images/poe2/skills/icons-75.svg#icon-2"
     },
     {
       "skillId": "EscapeShotPlayer",
@@ -2541,13 +3220,6 @@
       "image": "/images/poe2/skills/icons-18.svg#icon-9"
     },
     {
-      "skillId": "SupportIgniteDurationPlayerThree",
-      "name": "Eternal Flame III",
-      "selectable": true,
-      "imageId": "Eternal_Flame_III",
-      "image": "/images/poe2/skills/icons-18.svg#icon-10"
-    },
-    {
       "skillId": "EternalMarchPlayer",
       "name": "Eternal March",
       "selectable": true,
@@ -2569,11 +3241,39 @@
       "image": "/images/poe2/skills/icons-18.svg#icon-13"
     },
     {
+      "skillId": "EternalScreamsPlayer",
+      "name": "Eternal Screams",
+      "selectable": true,
+      "imageId": "Eternal_Screams",
+      "image": "/images/poe2/skills/icons-88.svg#icon-3"
+    },
+    {
+      "skillId": "EtherealKnivesPlayer",
+      "name": "Ethereal Knives",
+      "selectable": true,
+      "imageId": "Ethereal_Knives",
+      "image": "/images/poe2/skills/icons-75.svg#icon-3"
+    },
+    {
+      "skillId": "EvisceratePlayer",
+      "name": "Eviscerate",
+      "selectable": true,
+      "imageId": "Eviscerate",
+      "image": "/images/poe2/skills/icons-75.svg#icon-4"
+    },
+    {
       "skillId": "SupportExcisePlayer",
       "name": "Excise",
       "selectable": true,
       "imageId": "Excise",
       "image": "/images/poe2/skills/icons-18.svg#icon-14"
+    },
+    {
+      "skillId": "SupportExcisionPlayer",
+      "name": "Excision",
+      "selectable": true,
+      "imageId": "Excision",
+      "image": "/images/poe2/skills/icons-75.svg#icon-5"
     },
     {
       "skillId": "SupportExcoriatePlayer",
@@ -2646,6 +3346,13 @@
       "image": "/images/poe2/skills/icons-19.svg#icon-8"
     },
     {
+      "skillId": "SupportExplosiveRetreatPlayer",
+      "name": "Explosive Retreat",
+      "selectable": true,
+      "imageId": "Explosive_Retreat",
+      "image": "/images/poe2/skills/icons-75.svg#icon-6"
+    },
+    {
       "skillId": "ExplosiveShotAmmoPlayer",
       "name": "Explosive Shot",
       "selectable": true,
@@ -2695,6 +3402,13 @@
       "image": "/images/poe2/skills/icons-19.svg#icon-15"
     },
     {
+      "skillId": "CulturalBannerEzomytePlayer",
+      "name": "Ezomyte Standard",
+      "selectable": true,
+      "imageId": "Ezomyte_Standard",
+      "image": "/images/poe2/skills/icons-88.svg#icon-4"
+    },
+    {
       "skillId": "FallingThunderPlayer",
       "name": "Falling Thunder",
       "selectable": true,
@@ -2703,10 +3417,10 @@
     },
     {
       "skillId": "SupportFanTheFlamesPlayer",
-      "name": "Fan The Flames",
+      "name": "Fan The Flames I",
       "selectable": true,
-      "imageId": "Fan_The_Flames",
-      "image": "/images/poe2/skills/icons-20.svg#icon-1"
+      "imageId": "Fan_The_Flames_I",
+      "image": "/images/poe2/skills/icons-75.svg#icon-7"
     },
     {
       "skillId": "SupportFanTheFlamesPlayerTwo",
@@ -2714,6 +3428,13 @@
       "selectable": true,
       "imageId": "Fan_The_Flames_II",
       "image": "/images/poe2/skills/icons-20.svg#icon-2"
+    },
+    {
+      "skillId": "FangsOfAgnarDividePlayer",
+      "name": "Fangs of Agnar",
+      "selectable": true,
+      "imageId": "Fangs_of_Agnar",
+      "image": "/images/poe2/skills/icons-88.svg#icon-5"
     },
     {
       "skillId": "FangsOfFrostPlayer",
@@ -2728,6 +3449,13 @@
       "selectable": true,
       "imageId": "Feast_of_Flesh",
       "image": "/images/poe2/skills/icons-20.svg#icon-4"
+    },
+    {
+      "skillId": "BloodHarvestReservationPlayer",
+      "name": "Feasting Blade",
+      "selectable": true,
+      "imageId": "Feasting_Blade",
+      "image": "/images/poe2/skills/icons-88.svg#icon-6"
     },
     {
       "skillId": "SupportFeedingFrenzyPlayer",
@@ -2765,11 +3493,25 @@
       "image": "/images/poe2/skills/icons-20.svg#icon-9"
     },
     {
+      "skillId": "CommandSquireWarcryPlayer",
+      "name": "Fervent Cry",
+      "selectable": true,
+      "imageId": "Fervent_Cry",
+      "image": "/images/poe2/skills/icons-92.svg#icon-1"
+    },
+    {
       "skillId": "SupportFieryDeathPlayer",
       "name": "Fiery Death",
       "selectable": true,
       "imageId": "Fiery_Death",
       "image": "/images/poe2/skills/icons-20.svg#icon-10"
+    },
+    {
+      "skillId": "SupportAmbushPlayer",
+      "name": "Find Weakness",
+      "selectable": true,
+      "imageId": "Find_Weakness",
+      "image": "/images/poe2/skills/icons-75.svg#icon-8"
     },
     {
       "skillId": "SupportAddedFireDamagePlayer",
@@ -2786,18 +3528,18 @@
       "image": "/images/poe2/skills/icons-20.svg#icon-12"
     },
     {
+      "skillId": "SupportFireInhibitionPlayer",
+      "name": "Fire Inhibitor",
+      "selectable": true,
+      "imageId": "Fire_Inhibitor",
+      "image": "/images/poe2/skills/icons-75.svg#icon-9"
+    },
+    {
       "skillId": "SupportFireMasteryPlayer",
       "name": "Fire Mastery",
       "selectable": true,
       "imageId": "Fire_Mastery",
       "image": "/images/poe2/skills/icons-20.svg#icon-13"
-    },
-    {
-      "skillId": "SupportFirePenetrationPlayer",
-      "name": "Fire Penetration I",
-      "selectable": true,
-      "imageId": "Fire_Penetration_I",
-      "image": "/images/poe2/skills/icons-20.svg#icon-14"
     },
     {
       "skillId": "SupportFirePenetrationPlayerTwo",
@@ -2812,6 +3554,13 @@
       "selectable": true,
       "imageId": "Fire_Spell_on_Hit",
       "image": "/images/poe2/skills/icons-21.svg#icon-0"
+    },
+    {
+      "skillId": "FireTrapThrowPlayer",
+      "name": "Fire Trap",
+      "selectable": true,
+      "imageId": "Fire_Trap",
+      "image": "/images/poe2/skills/icons-75.svg#icon-10"
     },
     {
       "skillId": "FireballPlayer",
@@ -2905,11 +3654,11 @@
       "image": "/images/poe2/skills/icons-21.svg#icon-13"
     },
     {
-      "skillId": "SupportFlamepiercePlayer",
-      "name": "Flamepierce",
+      "skillId": "FlamewalkerPlayer",
+      "name": "Flamewalker",
       "selectable": true,
-      "imageId": "Flamepierce",
-      "image": "/images/poe2/skills/icons-21.svg#icon-14"
+      "imageId": "Flamewalker",
+      "image": "/images/poe2/skills/icons-88.svg#icon-8"
     },
     {
       "skillId": "FlammabilityPlayer",
@@ -2924,6 +3673,13 @@
       "selectable": true,
       "imageId": "Flash_Grenade",
       "image": "/images/poe2/skills/icons-21.svg#icon-15"
+    },
+    {
+      "skillId": "TriggeredFleshChunksOnKillPlayer",
+      "name": "Flesh Chunks",
+      "selectable": true,
+      "imageId": "Flesh_Chunks",
+      "image": "/images/poe2/skills/icons-88.svg#icon-9"
     },
     {
       "skillId": "FlickerStrikePlayer",
@@ -2954,6 +3710,13 @@
       "image": "/images/poe2/skills/icons-22.svg#icon-3"
     },
     {
+      "skillId": "SupportFontofAngerPlayer",
+      "name": "Font of Anger",
+      "selectable": true,
+      "imageId": "Font_of_Anger",
+      "image": "/images/poe2/skills/icons-75.svg#icon-11"
+    },
+    {
       "skillId": "SupportBloodFountainPlayer",
       "name": "Font of Blood",
       "selectable": true,
@@ -2980,6 +3743,13 @@
       "selectable": true,
       "imageId": "Forge_Hammer",
       "image": "/images/poe2/skills/icons-22.svg#icon-7"
+    },
+    {
+      "skillId": "RedbladeForgePlayer",
+      "name": "Forge of the Molten One",
+      "selectable": true,
+      "imageId": "Forge_of_the_Molten_One",
+      "image": "/images/poe2/skills/icons-88.svg#icon-10"
     },
     {
       "skillId": "SupportForkPlayer",
@@ -3017,6 +3787,13 @@
       "image": "/images/poe2/skills/icons-22.svg#icon-12"
     },
     {
+      "skillId": "AscendancyFragmentsOfThePastPlayer",
+      "name": "Fragments Of The Past",
+      "selectable": true,
+      "imageId": "Fragments_Of_The_Past",
+      "image": "/images/poe2/skills/icons-22.svg#icon-13"
+    },
+    {
       "skillId": "FragmentsOfThePastPlayer",
       "name": "Fragments Of The Past",
       "selectable": true,
@@ -3024,18 +3801,18 @@
       "image": "/images/poe2/skills/icons-22.svg#icon-13"
     },
     {
+      "skillId": "SupportRapidAttacksPlayerThree",
+      "name": "Frantic Rapid Attacks",
+      "selectable": true,
+      "imageId": "Frantic_Rapid_Attacks",
+      "image": "/images/poe2/skills/icons-75.svg#icon-12"
+    },
+    {
       "skillId": "SupportFreezePlayer",
       "name": "Freeze",
       "selectable": true,
       "imageId": "Freeze",
       "image": "/images/poe2/skills/icons-22.svg#icon-14"
-    },
-    {
-      "skillId": "SupportFreezeforkPlayer",
-      "name": "Freezefork",
-      "selectable": true,
-      "imageId": "Freezefork",
-      "image": "/images/poe2/skills/icons-22.svg#icon-15"
     },
     {
       "skillId": "FreezingMarkPlayer",
@@ -3059,6 +3836,13 @@
       "image": "/images/poe2/skills/icons-23.svg#icon-2"
     },
     {
+      "skillId": "FreezingTrapThrowPlayer",
+      "name": "Freezing Trap",
+      "selectable": true,
+      "imageId": "Freezing_Trap",
+      "image": "/images/poe2/skills/icons-75.svg#icon-13"
+    },
+    {
       "skillId": "SupportFrenziedRipostePlayer",
       "name": "Frenzied Riposte",
       "selectable": true,
@@ -3066,18 +3850,25 @@
       "image": "/images/poe2/skills/icons-23.svg#icon-3"
     },
     {
-      "skillId": "SupportFreshClipPlayer",
-      "name": "Fresh Clip I",
+      "skillId": "SupportFrenzyOnDismemberPlayer",
+      "name": "Frenzied Slicing",
       "selectable": true,
-      "imageId": "Fresh_Clip_I",
-      "image": "/images/poe2/skills/icons-23.svg#icon-4"
+      "imageId": "Frenzied_Slicing",
+      "image": "/images/poe2/skills/icons-75.svg#icon-14"
     },
     {
-      "skillId": "SupportFreshClipPlayerTwo",
-      "name": "Fresh Clip II",
+      "skillId": "SupportFreshClipPlayer",
+      "name": "Fresh Clip",
       "selectable": true,
-      "imageId": "Fresh_Clip_II",
-      "image": "/images/poe2/skills/icons-23.svg#icon-5"
+      "imageId": "Fresh_Clip",
+      "image": "/images/poe2/skills/icons-75.svg#icon-15"
+    },
+    {
+      "skillId": "SupportCrazedMinionsTwoPlayer",
+      "name": "From the Icy Brink",
+      "selectable": true,
+      "imageId": "From_the_Icy_Brink",
+      "image": "/images/poe2/skills/icons-76.svg#icon-0"
     },
     {
       "skillId": "FrostBombPlayer",
@@ -3122,6 +3913,13 @@
       "image": "/images/poe2/skills/icons-23.svg#icon-11"
     },
     {
+      "skillId": "FrostflameReservationPlayer",
+      "name": "Frostflame",
+      "selectable": true,
+      "imageId": "Frostflame",
+      "image": "/images/poe2/skills/icons-88.svg#icon-11"
+    },
+    {
       "skillId": "FrostflameNovaPlayer",
       "name": "Frostflame Nova",
       "selectable": true,
@@ -3164,6 +3962,13 @@
       "image": "/images/poe2/skills/icons-24.svg#icon-1"
     },
     {
+      "skillId": "FungalTerrainPlayer",
+      "name": "Fungal Terrain",
+      "selectable": true,
+      "imageId": "Fungal_Terrain",
+      "image": "/images/poe2/skills/icons-88.svg#icon-12"
+    },
+    {
       "skillId": "FuriousSlamPlayer",
       "name": "Furious Slam",
       "selectable": true,
@@ -3199,11 +4004,25 @@
       "image": "/images/poe2/skills/icons-24.svg#icon-5"
     },
     {
-      "skillId": "GalvanicShardsAmmoPlayer",
-      "name": "Galvanic Shards",
+      "skillId": "GalvanicRoundsAmmoPlayer",
+      "name": "Galvanic Rounds",
       "selectable": true,
-      "imageId": "Galvanic_Shards",
-      "image": "/images/poe2/skills/icons-24.svg#icon-6"
+      "imageId": "Galvanic_Rounds",
+      "image": "/images/poe2/skills/icons-76.svg#icon-1"
+    },
+    {
+      "skillId": "SupportGalvanisingBladesPlayer",
+      "name": "Galvanising Blades I",
+      "selectable": true,
+      "imageId": "Galvanising_Blades_I",
+      "image": "/images/poe2/skills/icons-76.svg#icon-2"
+    },
+    {
+      "skillId": "SupportGalvanisingBladesPlayerTwo",
+      "name": "Galvanising Blades II",
+      "selectable": true,
+      "imageId": "Galvanising_Blades_II",
+      "image": "/images/poe2/skills/icons-76.svg#icon-3"
     },
     {
       "skillId": "SupportGambleshotPlayer",
@@ -3255,6 +4074,13 @@
       "image": "/images/poe2/skills/icons-24.svg#icon-12"
     },
     {
+      "skillId": "GeyserPlayer",
+      "name": "Geyser",
+      "selectable": true,
+      "imageId": "Geyser",
+      "image": "/images/poe2/skills/icons-88.svg#icon-13"
+    },
+    {
       "skillId": "GhostDancePlayer",
       "name": "Ghost Dance",
       "selectable": true,
@@ -3290,11 +4116,46 @@
       "image": "/images/poe2/skills/icons-25.svg#icon-1"
     },
     {
+      "skillId": "GladiatorsProwessPlayer",
+      "name": "Gladiator's Prowess",
+      "selectable": true,
+      "imageId": "Gladiators_Prowess",
+      "image": "/images/poe2/skills/icons-76.svg#icon-4"
+    },
+    {
+      "skillId": "SupportGloryOnKillPlayer",
+      "name": "Glorious Carnage",
+      "selectable": true,
+      "imageId": "Glorious_Carnage",
+      "image": "/images/poe2/skills/icons-76.svg#icon-5"
+    },
+    {
       "skillId": "SupportGorgePlayer",
       "name": "Gorge",
       "selectable": true,
       "imageId": "Gorge",
       "image": "/images/poe2/skills/icons-25.svg#icon-2"
+    },
+    {
+      "skillId": "SupportGougePlayer",
+      "name": "Gouge",
+      "selectable": true,
+      "imageId": "Gouge",
+      "image": "/images/poe2/skills/icons-76.svg#icon-6"
+    },
+    {
+      "skillId": "GravenStakesAmmoPlayer",
+      "name": "Graven Stakes",
+      "selectable": true,
+      "imageId": "Graven_Stakes",
+      "image": "/images/poe2/skills/icons-88.svg#icon-14"
+    },
+    {
+      "skillId": "SupportSevirasWrathPlayer",
+      "name": "Greatwolf's Bane",
+      "selectable": true,
+      "imageId": "Greatwolfs_Bane",
+      "image": "/images/poe2/skills/icons-76.svg#icon-7"
     },
     {
       "skillId": "SupportGreatwoodPlayerTwo",
@@ -3311,6 +4172,13 @@
       "image": "/images/poe2/skills/icons-66.svg#icon-8"
     },
     {
+      "skillId": "GrimBargainPlayer",
+      "name": "Grim Bargain",
+      "selectable": true,
+      "imageId": "Grim_Bargain",
+      "image": "/images/poe2/skills/icons-76.svg#icon-8"
+    },
+    {
       "skillId": "GrimFeastPlayer",
       "name": "Grim Feast",
       "selectable": true,
@@ -3325,6 +4193,20 @@
       "image": "/images/poe2/skills/icons-25.svg#icon-4"
     },
     {
+      "skillId": "SupportGroundingRodPlayer",
+      "name": "Grounding Rod",
+      "selectable": true,
+      "imageId": "Grounding_Rod",
+      "image": "/images/poe2/skills/icons-76.svg#icon-9"
+    },
+    {
+      "skillId": "SupportGrowingStormsPlayer",
+      "name": "Growing Storm",
+      "selectable": true,
+      "imageId": "Growing_Storm",
+      "image": "/images/poe2/skills/icons-76.svg#icon-10"
+    },
+    {
       "skillId": "SupportGuatelitzisAblationPlayer",
       "name": "Guatelitzi's Ablation",
       "selectable": true,
@@ -3332,11 +4214,25 @@
       "image": "/images/poe2/skills/icons-60.svg#icon-11"
     },
     {
+      "skillId": "GuillotineDropPlayer",
+      "name": "Guillotine",
+      "selectable": true,
+      "imageId": "Guillotine",
+      "image": "/images/poe2/skills/icons-88.svg#icon-15"
+    },
+    {
       "skillId": "SupportHaemocrystalsPlayer",
       "name": "Haemocrystals",
       "selectable": true,
       "imageId": "Haemocrystals",
       "image": "/images/poe2/skills/icons-25.svg#icon-5"
+    },
+    {
+      "skillId": "HaemorrhagePlayer",
+      "name": "Haemorrhage",
+      "selectable": true,
+      "imageId": "Haemorrhage",
+      "image": "/images/poe2/skills/icons-76.svg#icon-11"
     },
     {
       "skillId": "HailstormRoundsAmmoPlayer",
@@ -3413,7 +4309,21 @@
       "name": "Heart of Ice",
       "selectable": true,
       "imageId": "Heart_of_Ice",
-      "image": "/images/poe2/skills/icons-25.svg#icon-15"
+      "image": "/images/poe2/skills/icons-76.svg#icon-12"
+    },
+    {
+      "skillId": "SupportProjectileDecelerationPlayer",
+      "name": "Heavy Projectiles I",
+      "selectable": true,
+      "imageId": "Heavy_Projectiles_I",
+      "image": "/images/poe2/skills/icons-76.svg#icon-13"
+    },
+    {
+      "skillId": "SupportProjectileDecelerationPlayerTwo",
+      "name": "Heavy Projectiles II",
+      "selectable": true,
+      "imageId": "Heavy_Projectiles_II",
+      "image": "/images/poe2/skills/icons-76.svg#icon-14"
     },
     {
       "skillId": "SupportMeleePhysicalDamagePlayer",
@@ -3491,6 +4401,13 @@
       "selectable": true,
       "imageId": "Herald_of_Blood",
       "image": "/images/poe2/skills/icons-26.svg#icon-7"
+    },
+    {
+      "skillId": "HeraldOfChayulaPlayer",
+      "name": "Herald of Chayula",
+      "selectable": true,
+      "imageId": "Herald_of_Chayula",
+      "image": "/images/poe2/skills/icons-76.svg#icon-15"
     },
     {
       "skillId": "HeraldOfIcePlayer",
@@ -3675,6 +4592,20 @@
       "image": "/images/poe2/skills/icons-27.svg#icon-9"
     },
     {
+      "skillId": "HolyflameLinkPlayer",
+      "name": "Holyflame Link",
+      "selectable": true,
+      "imageId": "Holyflame_Link",
+      "image": "/images/poe2/skills/icons-89.svg#icon-0"
+    },
+    {
+      "skillId": "HonourboundBladeEmpowermentPlayer",
+      "name": "Honourbound Blade",
+      "selectable": true,
+      "imageId": "Honourbound_Blade",
+      "image": "/images/poe2/skills/icons-77.svg#icon-0"
+    },
+    {
       "skillId": "SupportHourglassPlayer",
       "name": "Hourglass",
       "selectable": true,
@@ -3703,6 +4634,13 @@
       "image": "/images/poe2/skills/icons-67.svg#icon-0"
     },
     {
+      "skillId": "SupportHyrrisDrawPlayer",
+      "name": "Hyrri's Draw",
+      "selectable": true,
+      "imageId": "Hyrris_Draw",
+      "image": "/images/poe2/skills/icons-77.svg#icon-1"
+    },
+    {
       "skillId": "SupportIceBitePlayer",
       "name": "Ice Bite I",
       "selectable": true,
@@ -3718,6 +4656,13 @@
     },
     {
       "skillId": "IceFragmentsPlayer",
+      "name": "Ice Fragments",
+      "selectable": true,
+      "imageId": "Ice_Fragments",
+      "image": "/images/poe2/skills/icons-67.svg#icon-1"
+    },
+    {
+      "skillId": "TriggeredIceFragmentsOnHitPlayer",
       "name": "Ice Fragments",
       "selectable": true,
       "imageId": "Ice_Fragments",
@@ -3773,6 +4718,13 @@
       "image": "/images/poe2/skills/icons-28.svg#icon-4"
     },
     {
+      "skillId": "IdleHandsPlayer",
+      "name": "Idle Hands",
+      "selectable": true,
+      "imageId": "Idle_Hands",
+      "image": "/images/poe2/skills/icons-89.svg#icon-1"
+    },
+    {
       "skillId": "SupportIgnitePlayer",
       "name": "Ignite I",
       "selectable": true,
@@ -3794,6 +4746,13 @@
       "image": "/images/poe2/skills/icons-28.svg#icon-7"
     },
     {
+      "skillId": "SupportImpendingDoomTwoPlayer",
+      "name": "Imminent Doom",
+      "selectable": true,
+      "imageId": "Imminent_Doom",
+      "image": "/images/poe2/skills/icons-77.svg#icon-2"
+    },
+    {
       "skillId": "SupportImmolatePlayer",
       "name": "Immolate",
       "selectable": true,
@@ -3813,6 +4772,34 @@
       "selectable": true,
       "imageId": "Impale",
       "image": "/images/poe2/skills/icons-28.svg#icon-10"
+    },
+    {
+      "skillId": "TriggeredImpalingBladeOnStunPlayer",
+      "name": "Impaling Blade",
+      "selectable": true,
+      "imageId": "Impaling_Blade_I",
+      "image": "/images/poe2/skills/icons-77.svg#icon-3"
+    },
+    {
+      "skillId": "SupportImpalingBladePlayer",
+      "name": "Impaling Blade I",
+      "selectable": true,
+      "imageId": "Impaling_Blade_I",
+      "image": "/images/poe2/skills/icons-77.svg#icon-3"
+    },
+    {
+      "skillId": "SupportImpalingBladePlayerTwo",
+      "name": "Impaling Blade II",
+      "selectable": true,
+      "imageId": "Impaling_Blade_II",
+      "image": "/images/poe2/skills/icons-77.svg#icon-4"
+    },
+    {
+      "skillId": "SupportImpalingBladePlayerThree",
+      "name": "Impaling Blade III",
+      "selectable": true,
+      "imageId": "Impaling_Blade_III",
+      "image": "/images/poe2/skills/icons-77.svg#icon-5"
     },
     {
       "skillId": "ViciousHexSupportPlayer",
@@ -3858,17 +4845,10 @@
     },
     {
       "skillId": "SupportInevitableCriticalsPlayer",
-      "name": "Inexorable Critical I",
+      "name": "Inexorable Critical",
       "selectable": true,
-      "imageId": "Inexorable_Critical_I",
-      "image": "/images/poe2/skills/icons-29.svg#icon-1"
-    },
-    {
-      "skillId": "SupportInevitableCriticalsPlayerTwo",
-      "name": "Inexorable Critical II",
-      "selectable": true,
-      "imageId": "Inexorable_Critical_II",
-      "image": "/images/poe2/skills/icons-29.svg#icon-2"
+      "imageId": "Inexorable_Critical",
+      "image": "/images/poe2/skills/icons-77.svg#icon-6"
     },
     {
       "skillId": "InfernalCryPlayer",
@@ -3876,6 +4856,13 @@
       "selectable": true,
       "imageId": "Infernal_Cry",
       "image": "/images/poe2/skills/icons-29.svg#icon-3"
+    },
+    {
+      "skillId": "SupportInfernalEmpowermentPlayer",
+      "name": "Infernal Empowerment",
+      "selectable": true,
+      "imageId": "Infernal_Empowerment",
+      "image": "/images/poe2/skills/icons-77.svg#icon-7"
     },
     {
       "skillId": "SupportInfernalLegionPlayer",
@@ -3899,6 +4886,20 @@
       "image": "/images/poe2/skills/icons-29.svg#icon-6"
     },
     {
+      "skillId": "InfernalStepPlayer",
+      "name": "Infernal Step",
+      "selectable": true,
+      "imageId": "Infernal_Step",
+      "image": "/images/poe2/skills/icons-89.svg#icon-2"
+    },
+    {
+      "skillId": "SupportIgniteDurationPlayerThree",
+      "name": "Inferno",
+      "selectable": true,
+      "imageId": "Inferno",
+      "image": "/images/poe2/skills/icons-77.svg#icon-8"
+    },
+    {
       "skillId": "SupportBuffedHeraldPlayer",
       "name": "Infusion",
       "selectable": true,
@@ -3906,11 +4907,18 @@
       "image": "/images/poe2/skills/icons-67.svg#icon-2"
     },
     {
-      "skillId": "SupportChargeInhibitionPlayer",
-      "name": "Inhibitor",
+      "skillId": "SupportInfusionInhibitionPlayer",
+      "name": "Infusion Inhibitor",
       "selectable": true,
-      "imageId": "Inhibitor",
-      "image": "/images/poe2/skills/icons-29.svg#icon-7"
+      "imageId": "Infusion_Inhibitor",
+      "image": "/images/poe2/skills/icons-77.svg#icon-9"
+    },
+    {
+      "skillId": "SupportDeathsFuryPlayer",
+      "name": "Inner Rage",
+      "selectable": true,
+      "imageId": "Inner_Rage",
+      "image": "/images/poe2/skills/icons-77.svg#icon-10"
     },
     {
       "skillId": "SupportInnervatePlayer",
@@ -3920,11 +4928,32 @@
       "image": "/images/poe2/skills/icons-29.svg#icon-8"
     },
     {
+      "skillId": "SupportFlamepiercePlayer",
+      "name": "Innocence's Ambition",
+      "selectable": true,
+      "imageId": "Innocences_Ambition",
+      "image": "/images/poe2/skills/icons-77.svg#icon-11"
+    },
+    {
       "skillId": "SupportIntenseAgonyPlayer",
       "name": "Intense Agony",
       "selectable": true,
       "imageId": "Intense_Agony",
       "image": "/images/poe2/skills/icons-29.svg#icon-10"
+    },
+    {
+      "skillId": "IntimidatePlayer",
+      "name": "Intimidate",
+      "selectable": true,
+      "imageId": "Intimidate",
+      "image": "/images/poe2/skills/icons-77.svg#icon-12"
+    },
+    {
+      "skillId": "IntoTheShadowsPlayer",
+      "name": "Into The Shadows",
+      "selectable": true,
+      "imageId": "Into_The_Shadows",
+      "image": "/images/poe2/skills/icons-77.svg#icon-13"
     },
     {
       "skillId": "IntoTheBreachPlayer",
@@ -3955,18 +4984,32 @@
       "image": "/images/poe2/skills/icons-60.svg#icon-15"
     },
     {
-      "skillId": "SupportJaggedGroundPlayer",
-      "name": "Jagged Ground I",
+      "skillId": "IzarosPrototypePlayer",
+      "name": "Izaro's Prototype",
       "selectable": true,
-      "imageId": "Jagged_Ground_I",
-      "image": "/images/poe2/skills/icons-29.svg#icon-13"
+      "imageId": "Izaros_Prototype",
+      "image": "/images/poe2/skills/icons-89.svg#icon-3"
     },
     {
-      "skillId": "SupportJaggedGroundPlayerTwo",
-      "name": "Jagged Ground II",
+      "skillId": "JaggedEdgePlayer",
+      "name": "Jagged Edge",
       "selectable": true,
-      "imageId": "Jagged_Ground_II",
-      "image": "/images/poe2/skills/icons-29.svg#icon-14"
+      "imageId": "Jagged_Edge",
+      "image": "/images/poe2/skills/icons-77.svg#icon-14"
+    },
+    {
+      "skillId": "SupportJaggedGroundPlayer",
+      "name": "Jagged Ground",
+      "selectable": true,
+      "imageId": "Jagged_Ground",
+      "image": "/images/poe2/skills/icons-77.svg#icon-15"
+    },
+    {
+      "skillId": "CulturalBannerKalguurPlayer",
+      "name": "Kalguuran Standard",
+      "selectable": true,
+      "imageId": "Kalguuran_Standard",
+      "image": "/images/poe2/skills/icons-89.svg#icon-4"
     },
     {
       "skillId": "SupportKalisasCrescendoPlayer",
@@ -3983,6 +5026,20 @@
       "image": "/images/poe2/skills/icons-61.svg#icon-1"
     },
     {
+      "skillId": "CulturalBannerKaruiPlayer",
+      "name": "Karui Standard",
+      "selectable": true,
+      "imageId": "Karui_Standard",
+      "image": "/images/poe2/skills/icons-89.svg#icon-5"
+    },
+    {
+      "skillId": "ChayulaClonePlayer",
+      "name": "Keeper of the Flame",
+      "selectable": true,
+      "imageId": "Keeper_of_the_Flame",
+      "image": "/images/poe2/skills/icons-78.svg#icon-0"
+    },
+    {
       "skillId": "CommandSandDjinnExplosiveTeleportPlayer",
       "name": "Kelari's Deception",
       "selectable": true,
@@ -3991,10 +5048,10 @@
     },
     {
       "skillId": "CommandSandDjinnHandSlamPlayer",
-      "name": "Kelari's Judgment",
+      "name": "Kelari's Judgement",
       "selectable": true,
-      "imageId": "Kelaris_Judgment",
-      "image": "/images/poe2/skills/icons-64.svg#icon-0"
+      "imageId": "Kelaris_Judgement",
+      "image": "/images/poe2/skills/icons-78.svg#icon-1"
     },
     {
       "skillId": "CorpseBeetlesPlayer",
@@ -4025,11 +5082,11 @@
       "image": "/images/poe2/skills/icons-30.svg#icon-2"
     },
     {
-      "skillId": "HazardousHoldoutPlayer",
-      "name": "Kinetic Bash",
+      "skillId": "KineticOverloadPlayer",
+      "name": "Kinetic Overload",
       "selectable": true,
-      "imageId": "Kinetic_Bash",
-      "image": "/images/poe2/skills/icons-67.svg#icon-5"
+      "imageId": "Kinetic_Overload",
+      "image": "/images/poe2/skills/icons-89.svg#icon-6"
     },
     {
       "skillId": "SupportKnockbackPlayer",
@@ -4088,11 +5145,25 @@
       "image": "/images/poe2/skills/icons-30.svg#icon-8"
     },
     {
+      "skillId": "AscendancyLeylinesPlayer",
+      "name": "Leylines",
+      "selectable": true,
+      "imageId": "Leylines",
+      "image": "/images/poe2/skills/icons-30.svg#icon-9"
+    },
+    {
       "skillId": "LeylinesPlayer",
       "name": "Leylines",
       "selectable": true,
       "imageId": "Leylines",
       "image": "/images/poe2/skills/icons-30.svg#icon-9"
+    },
+    {
+      "skillId": "MountedChargePlayer",
+      "name": "Liberator's Chariot",
+      "selectable": true,
+      "imageId": "Liberators_Chariot",
+      "image": "/images/poe2/skills/icons-78.svg#icon-2"
     },
     {
       "skillId": "SupportLifeFlaskPlayer",
@@ -4144,6 +5215,13 @@
       "image": "/images/poe2/skills/icons-31.svg#icon-0"
     },
     {
+      "skillId": "LightlessStalkerPlayer",
+      "name": "Lightless Stalker",
+      "selectable": true,
+      "imageId": "Lightless_Stalker",
+      "image": "/images/poe2/skills/icons-89.svg#icon-7"
+    },
+    {
       "skillId": "LightningArrowPlayer",
       "name": "Lightning Arrow",
       "selectable": true,
@@ -4186,18 +5264,18 @@
       "image": "/images/poe2/skills/icons-31.svg#icon-5"
     },
     {
+      "skillId": "SupportLightningInhibitionPlayer",
+      "name": "Lightning Inhibitor",
+      "selectable": true,
+      "imageId": "Lightning_Inhibitor",
+      "image": "/images/poe2/skills/icons-78.svg#icon-3"
+    },
+    {
       "skillId": "SupportLightningMasteryPlayer",
       "name": "Lightning Mastery",
       "selectable": true,
       "imageId": "Lightning_Mastery",
       "image": "/images/poe2/skills/icons-31.svg#icon-6"
-    },
-    {
-      "skillId": "SupportLightningPenetrationPlayer",
-      "name": "Lightning Penetration",
-      "selectable": true,
-      "imageId": "Lightning_Penetration",
-      "image": "/images/poe2/skills/icons-31.svg#icon-7"
     },
     {
       "skillId": "LightningRodPlayer",
@@ -4236,10 +5314,10 @@
     },
     {
       "skillId": "SupportLivingLightningPlayer",
-      "name": "Living Lightning",
+      "name": "Living Lightning I",
       "selectable": true,
-      "imageId": "Living_Lightning",
-      "image": "/images/poe2/skills/icons-31.svg#icon-13"
+      "imageId": "Living_Lightning_I",
+      "image": "/images/poe2/skills/icons-78.svg#icon-4"
     },
     {
       "skillId": "SupportLivingLightningPlayerTwo",
@@ -4303,6 +5381,20 @@
       "selectable": true,
       "imageId": "Lunar_Blessing",
       "image": "/images/poe2/skills/icons-32.svg#icon-6"
+    },
+    {
+      "skillId": "SupportLunarBombardmentPlayer",
+      "name": "Lunar Bombardment",
+      "selectable": true,
+      "imageId": "Lunar_Bombardment",
+      "image": "/images/poe2/skills/icons-78.svg#icon-5"
+    },
+    {
+      "skillId": "SupportLundarasGalePlayer",
+      "name": "Lundara's Gale",
+      "selectable": true,
+      "imageId": "Lundaras_Gale",
+      "image": "/images/poe2/skills/icons-78.svg#icon-6"
     },
     {
       "skillId": "Melee1HMacePlayer",
@@ -4382,11 +5474,39 @@
       "image": "/images/poe2/skills/icons-32.svg#icon-15"
     },
     {
+      "skillId": "MaligarosPerfectionPlayer",
+      "name": "Maligaro's Extraction",
+      "selectable": true,
+      "imageId": "Maligaros_Extraction",
+      "image": "/images/poe2/skills/icons-78.svg#icon-7"
+    },
+    {
+      "skillId": "SupportExplosiveGrowthPlayerTwo",
+      "name": "Malignant Growth",
+      "selectable": true,
+      "imageId": "Malignant_Growth",
+      "image": "/images/poe2/skills/icons-78.svg#icon-8"
+    },
+    {
+      "skillId": "EternalManaTempestPlayer",
+      "name": "Mana Battery",
+      "selectable": true,
+      "imageId": "Mana_Battery",
+      "image": "/images/poe2/skills/icons-89.svg#icon-8"
+    },
+    {
       "skillId": "SupportManaFlaskPlayer",
       "name": "Mana Bounty",
       "selectable": true,
       "imageId": "Mana_Bounty",
       "image": "/images/poe2/skills/icons-33.svg#icon-0"
+    },
+    {
+      "skillId": "SupportManaFlareTwoPlayer",
+      "name": "Mana Burst",
+      "selectable": true,
+      "imageId": "Mana_Burst",
+      "image": "/images/poe2/skills/icons-78.svg#icon-9"
     },
     {
       "skillId": "ManaDrainPlayer",
@@ -4438,11 +5558,18 @@
       "image": "/images/poe2/skills/icons-33.svg#icon-7"
     },
     {
-      "skillId": "SupportMarkForDeathPlayer",
-      "name": "Mark for Death",
+      "skillId": "CulturalBannerMarakethPlayer",
+      "name": "Maraketh Standard",
       "selectable": true,
-      "imageId": "Mark_for_Death",
-      "image": "/images/poe2/skills/icons-33.svg#icon-8"
+      "imageId": "Maraketh_Standard",
+      "image": "/images/poe2/skills/icons-89.svg#icon-9"
+    },
+    {
+      "skillId": "SupportMarkForDeathPlayer",
+      "name": "Mark for Death I",
+      "selectable": true,
+      "imageId": "Mark_for_Death_I",
+      "image": "/images/poe2/skills/icons-78.svg#icon-10"
     },
     {
       "skillId": "SupportMarkForDeathPlayerTwo",
@@ -4453,10 +5580,10 @@
     },
     {
       "skillId": "SupportMarkOfSiphoningPlayer",
-      "name": "Mark of Siphoning",
+      "name": "Mark of Siphoning I",
       "selectable": true,
-      "imageId": "Mark_of_Siphoning",
-      "image": "/images/poe2/skills/icons-33.svg#icon-10"
+      "imageId": "Mark_of_Siphoning_I",
+      "image": "/images/poe2/skills/icons-78.svg#icon-11"
     },
     {
       "skillId": "SupportMarkOfSiphoningPlayerTwo",
@@ -4466,11 +5593,25 @@
       "image": "/images/poe2/skills/icons-33.svg#icon-11"
     },
     {
+      "skillId": "SupportBiddingPlayerThree",
+      "name": "Master's Will",
+      "selectable": true,
+      "imageId": "Masters_Will",
+      "image": "/images/poe2/skills/icons-78.svg#icon-12"
+    },
+    {
       "skillId": "BearMaulPlayer",
       "name": "Maul",
       "selectable": true,
       "imageId": "Maul",
       "image": "/images/poe2/skills/icons-33.svg#icon-12"
+    },
+    {
+      "skillId": "SupportAmmoConservationPlayerThree",
+      "name": "Measured Ammo Conservation",
+      "selectable": true,
+      "imageId": "Measured_Ammo_Conservation",
+      "image": "/images/poe2/skills/icons-78.svg#icon-13"
     },
     {
       "skillId": "SupportMeatShieldPlayer",
@@ -4499,6 +5640,13 @@
       "selectable": true,
       "imageId": "Medveds_Felling",
       "image": "/images/poe2/skills/icons-61.svg#icon-6"
+    },
+    {
+      "skillId": "SupportMeginordsPridePlayer",
+      "name": "Meginord's Pride",
+      "selectable": true,
+      "imageId": "Meginords_Pride",
+      "image": "/images/poe2/skills/icons-78.svg#icon-14"
     },
     {
       "skillId": "MidnightStarPlayer",
@@ -4550,13 +5698,6 @@
       "image": "/images/poe2/skills/icons-34.svg#icon-6"
     },
     {
-      "skillId": "MetaMirageArcherPlayer",
-      "name": "Mirage Archer",
-      "selectable": true,
-      "imageId": "Mirage_Archer",
-      "image": "/images/poe2/skills/icons-34.svg#icon-7"
-    },
-    {
       "skillId": "MetaMirageDeadeyePlayer",
       "name": "Mirage Deadeye",
       "selectable": true,
@@ -4599,6 +5740,13 @@
       "image": "/images/poe2/skills/icons-34.svg#icon-13"
     },
     {
+      "skillId": "MoltenForgeFallPlayer",
+      "name": "Molten Forge",
+      "selectable": true,
+      "imageId": "Molten_Forge",
+      "image": "/images/poe2/skills/icons-78.svg#icon-15"
+    },
+    {
       "skillId": "TriggeredMoltenShowerPlayer",
       "name": "Molten Shower",
       "selectable": true,
@@ -4620,6 +5768,13 @@
       "image": "/images/poe2/skills/icons-35.svg#icon-0"
     },
     {
+      "skillId": "TriggeredMoonbeamFromPowerChargePlayer",
+      "name": "Moonbeams",
+      "selectable": true,
+      "imageId": "Moonbeams",
+      "image": "/images/poe2/skills/icons-89.svg#icon-10"
+    },
+    {
       "skillId": "SupportMorganasTempestPlayer",
       "name": "Morgana's Tempest",
       "selectable": true,
@@ -4634,6 +5789,13 @@
       "image": "/images/poe2/skills/icons-35.svg#icon-1"
     },
     {
+      "skillId": "TriggeredMountainsWakePlayer",
+      "name": "Mountain's Wake",
+      "selectable": true,
+      "imageId": "Mountains_Wake",
+      "image": "/images/poe2/skills/icons-89.svg#icon-11"
+    },
+    {
       "skillId": "SupportMultishotPlayer",
       "name": "Multishot I",
       "selectable": true,
@@ -4646,6 +5808,13 @@
       "selectable": true,
       "imageId": "Multishot_II",
       "image": "/images/poe2/skills/icons-35.svg#icon-3"
+    },
+    {
+      "skillId": "SupportMultiTrapPlayer",
+      "name": "Multitrap",
+      "selectable": true,
+      "imageId": "Multitrap",
+      "image": "/images/poe2/skills/icons-79.svg#icon-0"
     },
     {
       "skillId": "SupportEmpoweredCullPlayer",
@@ -4725,6 +5894,20 @@
       "image": "/images/poe2/skills/icons-35.svg#icon-9"
     },
     {
+      "skillId": "SupportNgamahusFirePlayer",
+      "name": "Ngamahu's Fire",
+      "selectable": true,
+      "imageId": "Ngamahus_Fire",
+      "image": "/images/poe2/skills/icons-79.svg#icon-1"
+    },
+    {
+      "skillId": "NightmarePlayer",
+      "name": "Nightmare",
+      "selectable": true,
+      "imageId": "Nightmare",
+      "image": "/images/poe2/skills/icons-79.svg#icon-2"
+    },
+    {
       "skillId": "SupportNimbleReloadPlayer",
       "name": "Nimble Reload",
       "selectable": true,
@@ -4733,17 +5916,24 @@
     },
     {
       "skillId": "SupportNovaProjectilesPlayer",
-      "name": "Nova Projectiles I",
+      "name": "Nova Projectiles",
       "selectable": true,
-      "imageId": "Nova_Projectiles_I",
-      "image": "/images/poe2/skills/icons-35.svg#icon-11"
+      "imageId": "Nova_Projectiles",
+      "image": "/images/poe2/skills/icons-79.svg#icon-3"
     },
     {
-      "skillId": "SupportNovaProjectilesTwoPlayer",
-      "name": "Nova Projectiles II",
+      "skillId": "NullTrapThrowPlayer",
+      "name": "Null Trap",
       "selectable": true,
-      "imageId": "Nova_Projectiles_II",
-      "image": "/images/poe2/skills/icons-35.svg#icon-12"
+      "imageId": "Null_Trap",
+      "image": "/images/poe2/skills/icons-79.svg#icon-4"
+    },
+    {
+      "skillId": "OakswornFlamePlayer",
+      "name": "Oaksworn Flame",
+      "selectable": true,
+      "imageId": "Oaksworn_Flame",
+      "image": "/images/poe2/skills/icons-89.svg#icon-12"
     },
     {
       "skillId": "OilBarragePlayer",
@@ -4779,6 +5969,20 @@
       "selectable": true,
       "imageId": "Olroths_Hubris",
       "image": "/images/poe2/skills/icons-61.svg#icon-10"
+    },
+    {
+      "skillId": "SupportOpenWoundPlayer",
+      "name": "Open Wound",
+      "selectable": true,
+      "imageId": "Open_Wound",
+      "image": "/images/poe2/skills/icons-79.svg#icon-5"
+    },
+    {
+      "skillId": "SupportOpenWoundPlayerTwo",
+      "name": "Open Wound II",
+      "selectable": true,
+      "imageId": "Open_Wound_II",
+      "image": "/images/poe2/skills/icons-79.svg#icon-6"
     },
     {
       "skillId": "SupportOpeningMovePlayer",
@@ -4824,10 +6028,17 @@
     },
     {
       "skillId": "SupportOverchargePlayer",
-      "name": "Overcharge",
+      "name": "Overamplification",
       "selectable": true,
-      "imageId": "Overcharge",
-      "image": "/images/poe2/skills/icons-36.svg#icon-5"
+      "imageId": "Overamplification",
+      "image": "/images/poe2/skills/icons-79.svg#icon-7"
+    },
+    {
+      "skillId": "SupportOverchannelPlayer",
+      "name": "Overchannel",
+      "selectable": true,
+      "imageId": "Overchannel",
+      "image": "/images/poe2/skills/icons-79.svg#icon-8"
     },
     {
       "skillId": "SupportOverextendPlayer",
@@ -4835,6 +6046,13 @@
       "selectable": true,
       "imageId": "Overextend",
       "image": "/images/poe2/skills/icons-36.svg#icon-6"
+    },
+    {
+      "skillId": "SupportOverpoweringFuryPlayer",
+      "name": "Overpowering Fury",
+      "selectable": true,
+      "imageId": "Overpowering_Fury",
+      "image": "/images/poe2/skills/icons-79.svg#icon-9"
     },
     {
       "skillId": "SupportOverreachPlayer",
@@ -4865,7 +6083,35 @@
       "image": "/images/poe2/skills/icons-61.svg#icon-11"
     },
     {
+      "skillId": "ParryDaggerPlayer",
+      "name": "Parry",
+      "selectable": true,
+      "imageId": "Parry",
+      "image": "/images/poe2/skills/icons-36.svg#icon-10"
+    },
+    {
       "skillId": "ParryPlayer",
+      "name": "Parry",
+      "selectable": true,
+      "imageId": "Parry",
+      "image": "/images/poe2/skills/icons-36.svg#icon-10"
+    },
+    {
+      "skillId": "ParryQuarterstaffPlayer",
+      "name": "Parry",
+      "selectable": true,
+      "imageId": "Parry",
+      "image": "/images/poe2/skills/icons-36.svg#icon-10"
+    },
+    {
+      "skillId": "ParrySwordPlayer",
+      "name": "Parry",
+      "selectable": true,
+      "imageId": "Parry",
+      "image": "/images/poe2/skills/icons-36.svg#icon-10"
+    },
+    {
+      "skillId": "ParrySwordTwoHandPlayer",
       "name": "Parry",
       "selectable": true,
       "imageId": "Parry",
@@ -4877,6 +6123,20 @@
       "selectable": true,
       "imageId": "Payload",
       "image": "/images/poe2/skills/icons-36.svg#icon-11"
+    },
+    {
+      "skillId": "PerfectDrawPlayer",
+      "name": "Perfect Draw",
+      "selectable": true,
+      "imageId": "Perfect_Draw",
+      "image": "/images/poe2/skills/icons-89.svg#icon-13"
+    },
+    {
+      "skillId": "PerfectSquallPlayer",
+      "name": "Perfect Squall",
+      "selectable": true,
+      "imageId": "Perfect_Squall",
+      "image": "/images/poe2/skills/icons-89.svg#icon-14"
     },
     {
       "skillId": "PerfectStrikePlayer",
@@ -4898,6 +6158,13 @@
       "selectable": true,
       "imageId": "Perfection",
       "image": "/images/poe2/skills/icons-36.svg#icon-14"
+    },
+    {
+      "skillId": "PerforatePlayer",
+      "name": "Perforate",
+      "selectable": true,
+      "imageId": "Perforate",
+      "image": "/images/poe2/skills/icons-79.svg#icon-10"
     },
     {
       "skillId": "PermafrostBoltsAmmoPlayer",
@@ -4935,11 +6202,32 @@
       "image": "/images/poe2/skills/icons-37.svg#icon-3"
     },
     {
+      "skillId": "SupportProfanityPlayerTwo",
+      "name": "Pervasive Profanity",
+      "selectable": true,
+      "imageId": "Pervasive_Profanity",
+      "image": "/images/poe2/skills/icons-79.svg#icon-11"
+    },
+    {
+      "skillId": "PestilentVolleyPlayer",
+      "name": "Pestilent Volley",
+      "selectable": true,
+      "imageId": "Pestilent_Volley",
+      "image": "/images/poe2/skills/icons-79.svg#icon-12"
+    },
+    {
       "skillId": "PhantasmalArrowPlayer",
       "name": "Phantasmal Arrow",
       "selectable": true,
       "imageId": "Phantasmal_Arrow",
       "image": "/images/poe2/skills/icons-37.svg#icon-4"
+    },
+    {
+      "skillId": "SupportProjectileAccelerationPlayerTwo",
+      "name": "Phasing",
+      "selectable": true,
+      "imageId": "Phasing",
+      "image": "/images/poe2/skills/icons-79.svg#icon-13"
     },
     {
       "skillId": "SupportPhysicalMasteryPlayer",
@@ -4971,10 +6259,10 @@
     },
     {
       "skillId": "SupportPinPlayer",
-      "name": "Pin I",
+      "name": "Pin",
       "selectable": true,
-      "imageId": "Pin_I",
-      "image": "/images/poe2/skills/icons-37.svg#icon-9"
+      "imageId": "Pin",
+      "image": "/images/poe2/skills/icons-79.svg#icon-14"
     },
     {
       "skillId": "SupportPinPlayerTwo",
@@ -4998,6 +6286,13 @@
       "image": "/images/poe2/skills/icons-37.svg#icon-12"
     },
     {
+      "skillId": "SupportPinnedPlayer",
+      "name": "Pinned",
+      "selectable": true,
+      "imageId": "Pinned",
+      "image": "/images/poe2/skills/icons-79.svg#icon-15"
+    },
+    {
       "skillId": "SupportPinpointCriticalPlayer",
       "name": "Pinpoint Critical",
       "selectable": true,
@@ -5010,6 +6305,13 @@
       "selectable": true,
       "imageId": "Plague_Bearer",
       "image": "/images/poe2/skills/icons-37.svg#icon-14"
+    },
+    {
+      "skillId": "SupportPlannedFusePlayer",
+      "name": "Planned Fuse",
+      "selectable": true,
+      "imageId": "Planned_Fuse",
+      "image": "/images/poe2/skills/icons-80.svg#icon-0"
     },
     {
       "skillId": "PlasmaBlastAmmoPlayer",
@@ -5061,11 +6363,18 @@
       "image": "/images/poe2/skills/icons-38.svg#icon-2"
     },
     {
-      "skillId": "SupportPoisonSpores",
+      "skillId": "SupportPoisonSporesPlayer",
       "name": "Poison Spores",
       "selectable": true,
       "imageId": "Poison_Spores",
       "image": "/images/poe2/skills/icons-38.svg#icon-3"
+    },
+    {
+      "skillId": "PoisonTrapThrowPlayer",
+      "name": "Poison Trap",
+      "selectable": true,
+      "imageId": "Poison_Trap",
+      "image": "/images/poe2/skills/icons-80.svg#icon-1"
     },
     {
       "skillId": "PoisonBurstArrowPlayer",
@@ -5073,6 +6382,13 @@
       "selectable": true,
       "imageId": "Poisonburst_Arrow",
       "image": "/images/poe2/skills/icons-38.svg#icon-4"
+    },
+    {
+      "skillId": "SupportEmpoweredSparksPlayerTwo",
+      "name": "Polar Sparks",
+      "selectable": true,
+      "imageId": "Polar_Sparks",
+      "image": "/images/poe2/skills/icons-80.svg#icon-2"
     },
     {
       "skillId": "SupportPotentExposurePlayer",
@@ -5096,6 +6412,13 @@
       "image": "/images/poe2/skills/icons-38.svg#icon-7"
     },
     {
+      "skillId": "PowerLeylinesPlayer",
+      "name": "Power Leylines",
+      "selectable": true,
+      "imageId": "Power_Leylines",
+      "image": "/images/poe2/skills/icons-89.svg#icon-15"
+    },
+    {
       "skillId": "PowerSiphonPlayer",
       "name": "Power Siphon",
       "selectable": true,
@@ -5111,10 +6434,10 @@
     },
     {
       "skillId": "SupportPracticalMagicPlayer",
-      "name": "Practical Magic I",
+      "name": "Practical Magic",
       "selectable": true,
-      "imageId": "Practical_Magic_I",
-      "image": "/images/poe2/skills/icons-38.svg#icon-10"
+      "imageId": "Practical_Magic",
+      "image": "/images/poe2/skills/icons-80.svg#icon-3"
     },
     {
       "skillId": "SupportPracticalMagicPlayerTwo",
@@ -5181,52 +6504,24 @@
     },
     {
       "skillId": "SupportProfanityPlayer",
-      "name": "Profanity I",
+      "name": "Profanity",
       "selectable": true,
-      "imageId": "Profanity_I",
-      "image": "/images/poe2/skills/icons-39.svg#icon-3"
+      "imageId": "Profanity",
+      "image": "/images/poe2/skills/icons-80.svg#icon-4"
     },
     {
-      "skillId": "SupportProfanityPlayerTwo",
-      "name": "Profanity II",
+      "skillId": "MetaMirageArcherPlayer",
+      "name": "Projected Mirage",
       "selectable": true,
-      "imageId": "Profanity_II",
-      "image": "/images/poe2/skills/icons-39.svg#icon-4"
+      "imageId": "Projected_Mirage",
+      "image": "/images/poe2/skills/icons-80.svg#icon-5"
     },
     {
       "skillId": "SupportProjectileAccelerationPlayer",
-      "name": "Projectile Acceleration I",
+      "name": "Projectile Acceleration",
       "selectable": true,
-      "imageId": "Projectile_Acceleration_I",
-      "image": "/images/poe2/skills/icons-39.svg#icon-5"
-    },
-    {
-      "skillId": "SupportProjectileAccelerationPlayerTwo",
-      "name": "Projectile Acceleration II",
-      "selectable": true,
-      "imageId": "Projectile_Acceleration_II",
-      "image": "/images/poe2/skills/icons-39.svg#icon-6"
-    },
-    {
-      "skillId": "SupportProjectileAccelerationPlayerThree",
-      "name": "Projectile Acceleration III",
-      "selectable": true,
-      "imageId": "Projectile_Acceleration_III",
-      "image": "/images/poe2/skills/icons-39.svg#icon-7"
-    },
-    {
-      "skillId": "SupportProjectileDecelerationPlayer",
-      "name": "Projectile Deceleration I",
-      "selectable": true,
-      "imageId": "Projectile_Deceleration_I",
-      "image": "/images/poe2/skills/icons-39.svg#icon-8"
-    },
-    {
-      "skillId": "SupportProjectileDecelerationPlayerTwo",
-      "name": "Projectile Deceleration II",
-      "selectable": true,
-      "imageId": "Projectile_Deceleration_II",
-      "image": "/images/poe2/skills/icons-39.svg#icon-9"
+      "imageId": "Projectile_Acceleration",
+      "image": "/images/poe2/skills/icons-80.svg#icon-6"
     },
     {
       "skillId": "ProlongedDurationSupportPlayer",
@@ -5250,6 +6545,13 @@
       "image": "/images/poe2/skills/icons-39.svg#icon-12"
     },
     {
+      "skillId": "SupportProlongedElectrocutionPlayer",
+      "name": "Prolonged Electrocution",
+      "selectable": true,
+      "imageId": "Prolonged_Electrocution",
+      "image": "/images/poe2/skills/icons-80.svg#icon-7"
+    },
+    {
       "skillId": "SupportPrototypeSeventeenPlayer",
       "name": "Prototype Seventeen",
       "selectable": true,
@@ -5269,6 +6571,27 @@
       "selectable": true,
       "imageId": "Punch_Through",
       "image": "/images/poe2/skills/icons-39.svg#icon-14"
+    },
+    {
+      "skillId": "SupportPuppetMasterPlayer",
+      "name": "Puppet Master I",
+      "selectable": true,
+      "imageId": "Puppet_Master_I",
+      "image": "/images/poe2/skills/icons-80.svg#icon-8"
+    },
+    {
+      "skillId": "SupportPuppetMasterTwoPlayer",
+      "name": "Puppet Master II",
+      "selectable": true,
+      "imageId": "Puppet_Master_II",
+      "image": "/images/poe2/skills/icons-80.svg#icon-9"
+    },
+    {
+      "skillId": "SupportBrutalityPlayerThree",
+      "name": "Pure Brutality",
+      "selectable": true,
+      "imageId": "Pure_Brutality",
+      "image": "/images/poe2/skills/icons-80.svg#icon-10"
     },
     {
       "skillId": "PurityOfFirePlayer",
@@ -5313,6 +6636,13 @@
       "image": "/images/poe2/skills/icons-40.svg#icon-4"
     },
     {
+      "skillId": "PyromanticPactPlayer",
+      "name": "Pyromantic Pact",
+      "selectable": true,
+      "imageId": "Pyromantic_Pact",
+      "image": "/images/poe2/skills/icons-80.svg#icon-11"
+    },
+    {
       "skillId": "MeleeQuarterstaffPlayer",
       "name": "Quarterstaff Strike",
       "selectable": true,
@@ -5327,11 +6657,25 @@
       "image": "/images/poe2/skills/icons-40.svg#icon-6"
     },
     {
+      "skillId": "SupportQuenchPlayer",
+      "name": "Quench",
+      "selectable": true,
+      "imageId": "Quench",
+      "image": "/images/poe2/skills/icons-80.svg#icon-12"
+    },
+    {
       "skillId": "SupportQuillburstPlayer",
       "name": "Quill Burst",
       "selectable": true,
       "imageId": "Quill_Burst",
       "image": "/images/poe2/skills/icons-40.svg#icon-7"
+    },
+    {
+      "skillId": "RadiancePlayer",
+      "name": "Radiance",
+      "selectable": true,
+      "imageId": "Radiance",
+      "image": "/images/poe2/skills/icons-90.svg#icon-0"
     },
     {
       "skillId": "SupportRagePlayer",
@@ -5397,6 +6741,20 @@
       "image": "/images/poe2/skills/icons-41.svg#icon-0"
     },
     {
+      "skillId": "RainOfSteelPlayer",
+      "name": "Rain of Steel",
+      "selectable": true,
+      "imageId": "Rain_of_Steel",
+      "image": "/images/poe2/skills/icons-80.svg#icon-13"
+    },
+    {
+      "skillId": "RaiseHuskPlayer",
+      "name": "Raise Husk",
+      "selectable": true,
+      "imageId": "Raise_Husk",
+      "image": "/images/poe2/skills/icons-90.svg#icon-1"
+    },
+    {
       "skillId": "ShieldBlockPlayer",
       "name": "Raise Shield",
       "selectable": true,
@@ -5460,13 +6818,6 @@
       "image": "/images/poe2/skills/icons-41.svg#icon-8"
     },
     {
-      "skillId": "SupportRapidAttacksPlayerThree",
-      "name": "Rapid Attacks III",
-      "selectable": true,
-      "imageId": "Rapid_Attacks_III",
-      "image": "/images/poe2/skills/icons-41.svg#icon-9"
-    },
-    {
       "skillId": "SupportRapidCastingPlayer",
       "name": "Rapid Casting I",
       "selectable": true,
@@ -5481,11 +6832,18 @@
       "image": "/images/poe2/skills/icons-41.svg#icon-11"
     },
     {
-      "skillId": "SupportRapidCastingPlayerThree",
-      "name": "Rapid Casting III",
+      "skillId": "SupportFreshClipPlayerTwo",
+      "name": "Rapid Clip",
       "selectable": true,
-      "imageId": "Rapid_Casting_III",
-      "image": "/images/poe2/skills/icons-41.svg#icon-12"
+      "imageId": "Rapid_Clip",
+      "image": "/images/poe2/skills/icons-80.svg#icon-14"
+    },
+    {
+      "skillId": "CommandSquireLeapSlamPlayer",
+      "name": "Rapid Reposition",
+      "selectable": true,
+      "imageId": "Rapid_Reposition",
+      "image": "/images/poe2/skills/icons-92.svg#icon-2"
     },
     {
       "skillId": "RapidShotAmmoPlayer",
@@ -5537,6 +6895,20 @@
       "image": "/images/poe2/skills/icons-42.svg#icon-2"
     },
     {
+      "skillId": "RedirectionPlayer",
+      "name": "Redirection",
+      "selectable": true,
+      "imageId": "Redirection",
+      "image": "/images/poe2/skills/icons-90.svg#icon-3"
+    },
+    {
+      "skillId": "ReflectionPlayer",
+      "name": "Reflection",
+      "selectable": true,
+      "imageId": "Reflection",
+      "image": "/images/poe2/skills/icons-90.svg#icon-4"
+    },
+    {
       "skillId": "SupportRefractionPlayer",
       "name": "Refraction I",
       "selectable": true,
@@ -5549,13 +6921,6 @@
       "selectable": true,
       "imageId": "Refraction_II",
       "image": "/images/poe2/skills/icons-42.svg#icon-4"
-    },
-    {
-      "skillId": "SupportRefractionPlayerThree",
-      "name": "Refraction III",
-      "selectable": true,
-      "imageId": "Refraction_III",
-      "image": "/images/poe2/skills/icons-42.svg#icon-5"
     },
     {
       "skillId": "RefutationPlayer",
@@ -5579,6 +6944,13 @@
       "image": "/images/poe2/skills/icons-42.svg#icon-8"
     },
     {
+      "skillId": "ReleaseToxinsPlayer",
+      "name": "Release Toxins",
+      "selectable": true,
+      "imageId": "Release_Toxins",
+      "image": "/images/poe2/skills/icons-80.svg#icon-15"
+    },
+    {
       "skillId": "SupportRelentlessRagePlayer",
       "name": "Relentless Rage",
       "selectable": true,
@@ -5586,18 +6958,18 @@
       "image": "/images/poe2/skills/icons-42.svg#icon-9"
     },
     {
-      "skillId": "SupportInterludePlayer",
-      "name": "Remnant Potency I",
+      "skillId": "SupportStunPlayerThree",
+      "name": "Relentless Stun",
       "selectable": true,
-      "imageId": "Remnant_Potency_I",
-      "image": "/images/poe2/skills/icons-42.svg#icon-10"
+      "imageId": "Relentless_Stun",
+      "image": "/images/poe2/skills/icons-81.svg#icon-0"
     },
     {
-      "skillId": "SupportInterludePlayerTwo",
-      "name": "Remnant Potency II",
+      "skillId": "SupportInterludePlayer",
+      "name": "Remnant Potency",
       "selectable": true,
-      "imageId": "Remnant_Potency_II",
-      "image": "/images/poe2/skills/icons-42.svg#icon-11"
+      "imageId": "Remnant_Potency",
+      "image": "/images/poe2/skills/icons-81.svg#icon-1"
     },
     {
       "skillId": "SupportInterludePlayerThree",
@@ -5605,6 +6977,20 @@
       "selectable": true,
       "imageId": "Remnant_Potency_III",
       "image": "/images/poe2/skills/icons-42.svg#icon-12"
+    },
+    {
+      "skillId": "SupportInterludePlayerTwo",
+      "name": "Remnant Resonance",
+      "selectable": true,
+      "imageId": "Remnant_Resonance",
+      "image": "/images/poe2/skills/icons-81.svg#icon-2"
+    },
+    {
+      "skillId": "AscendancyMetaRemnantsOfKalguurPlayer",
+      "name": "Remnants of Kalguur",
+      "selectable": true,
+      "imageId": "Remnants_of_Kalguur",
+      "image": "/images/poe2/skills/icons-42.svg#icon-13"
     },
     {
       "skillId": "MetaRemnantsOfKalguurPlayer",
@@ -5635,6 +7021,27 @@
       "image": "/images/poe2/skills/icons-42.svg#icon-15"
     },
     {
+      "skillId": "RendingDashPlayer",
+      "name": "Rending Dash",
+      "selectable": true,
+      "imageId": "Rending_Dash",
+      "image": "/images/poe2/skills/icons-81.svg#icon-3"
+    },
+    {
+      "skillId": "UniqueRendingDashPlayer",
+      "name": "Rending Dash",
+      "selectable": true,
+      "imageId": "Rending_Dash",
+      "image": "/images/poe2/skills/icons-81.svg#icon-3"
+    },
+    {
+      "skillId": "SupportReprievePlayer",
+      "name": "Reprieve",
+      "selectable": true,
+      "imageId": "Reprieve",
+      "image": "/images/poe2/skills/icons-81.svg#icon-4"
+    },
+    {
       "skillId": "CurseOfRepulsionPlayer",
       "name": "Repulsion",
       "selectable": true,
@@ -5647,6 +7054,20 @@
       "selectable": true,
       "imageId": "Requiem",
       "image": "/images/poe2/skills/icons-43.svg#icon-1"
+    },
+    {
+      "skillId": "SupportResilientShadesPlayer",
+      "name": "Resilient Shades I",
+      "selectable": true,
+      "imageId": "Resilient_Shades_I",
+      "image": "/images/poe2/skills/icons-81.svg#icon-5"
+    },
+    {
+      "skillId": "SupportResilientShadesPlayerTwo",
+      "name": "Resilient Shades II",
+      "selectable": true,
+      "imageId": "Resilient_Shades_II",
+      "image": "/images/poe2/skills/icons-81.svg#icon-6"
     },
     {
       "skillId": "ResonatingShieldPlayer",
@@ -5838,13 +7259,6 @@
       "image": "/images/poe2/skills/icons-44.svg#icon-10"
     },
     {
-      "skillId": "SupportRupturePlayer",
-      "name": "Rupture",
-      "selectable": true,
-      "imageId": "Rupture",
-      "image": "/images/poe2/skills/icons-44.svg#icon-11"
-    },
-    {
       "skillId": "SupportRustedSpikesPlayer",
       "name": "Rusted Spikes",
       "selectable": true,
@@ -5866,18 +7280,18 @@
       "image": "/images/poe2/skills/icons-64.svg#icon-4"
     },
     {
+      "skillId": "CommandFireDjinnFireRunesPlayer",
+      "name": "Ruzhan's Gambit",
+      "selectable": true,
+      "imageId": "Ruzhans_Gambit",
+      "image": "/images/poe2/skills/icons-81.svg#icon-7"
+    },
+    {
       "skillId": "CommandFireDjinnMeteorPlayer",
       "name": "Ruzhan's Reckoning",
       "selectable": true,
       "imageId": "Ruzhans_Reckoning",
       "image": "/images/poe2/skills/icons-64.svg#icon-5"
-    },
-    {
-      "skillId": "CommandFireDjinnFireRunesPlayer",
-      "name": "Ruzhan's Trap",
-      "selectable": true,
-      "imageId": "Ruzhans_Trap",
-      "image": "/images/poe2/skills/icons-44.svg#icon-15"
     },
     {
       "skillId": "SummonFireDjinnPlayer",
@@ -5922,6 +7336,48 @@
       "image": "/images/poe2/skills/icons-45.svg#icon-4"
     },
     {
+      "skillId": "BlinkSandPlayer",
+      "name": "Sand Blink",
+      "selectable": true,
+      "imageId": "Sand_Blink",
+      "image": "/images/poe2/skills/icons-81.svg#icon-9"
+    },
+    {
+      "skillId": "ChannelledSandScourPlayer",
+      "name": "Sand Scour",
+      "selectable": true,
+      "imageId": "Sand_Scour",
+      "image": "/images/poe2/skills/icons-81.svg#icon-10"
+    },
+    {
+      "skillId": "SupportSandCoatedPlayer",
+      "name": "Sand and Death",
+      "selectable": true,
+      "imageId": "Sand_and_Death",
+      "image": "/images/poe2/skills/icons-81.svg#icon-8"
+    },
+    {
+      "skillId": "SandDiskPlayer",
+      "name": "Sand of the Dunes",
+      "selectable": true,
+      "imageId": "Sand_of_the_Dunes",
+      "image": "/images/poe2/skills/icons-90.svg#icon-5"
+    },
+    {
+      "skillId": "SandblastPlayer",
+      "name": "Sandblast",
+      "selectable": true,
+      "imageId": "Sandblast",
+      "image": "/images/poe2/skills/icons-81.svg#icon-11"
+    },
+    {
+      "skillId": "SupportSandstormPlayer",
+      "name": "Sandstorm",
+      "selectable": true,
+      "imageId": "Sandstorm",
+      "image": "/images/poe2/skills/icons-81.svg#icon-12"
+    },
+    {
       "skillId": "SanguineRevelryPlayer",
       "name": "Sanguine Revelry",
       "selectable": true,
@@ -5934,6 +7390,13 @@
       "selectable": true,
       "imageId": "Savage_Fury",
       "image": "/images/poe2/skills/icons-45.svg#icon-6"
+    },
+    {
+      "skillId": "ScapegoatPlayer",
+      "name": "Scapegoat",
+      "selectable": true,
+      "imageId": "Scapegoat",
+      "image": "/images/poe2/skills/icons-81.svg#icon-13"
     },
     {
       "skillId": "ScavengedPlatingPlayer",
@@ -5950,6 +7413,13 @@
       "image": "/images/poe2/skills/icons-45.svg#icon-8"
     },
     {
+      "skillId": "ScrapCollectorPlayer",
+      "name": "Scrap Collector",
+      "selectable": true,
+      "imageId": "Scrap_Collector",
+      "image": "/images/poe2/skills/icons-81.svg#icon-14"
+    },
+    {
       "skillId": "SupportDeadlyIgnitesPlayer",
       "name": "Searing Flame I",
       "selectable": true,
@@ -5962,6 +7432,13 @@
       "selectable": true,
       "imageId": "Searing_Flame_II",
       "image": "/images/poe2/skills/icons-45.svg#icon-10"
+    },
+    {
+      "skillId": "SupportDeadlyIgnitesPlayerThree",
+      "name": "Searing Flame III",
+      "selectable": true,
+      "imageId": "Searing_Flame_III",
+      "image": "/images/poe2/skills/icons-81.svg#icon-15"
     },
     {
       "skillId": "SupportSecondWindPlayer",
@@ -5992,11 +7469,32 @@
       "image": "/images/poe2/skills/icons-45.svg#icon-14"
     },
     {
+      "skillId": "SeethingMetalReservationPlayer",
+      "name": "Seething Metal",
+      "selectable": true,
+      "imageId": "Seething_Metal",
+      "image": "/images/poe2/skills/icons-82.svg#icon-0"
+    },
+    {
       "skillId": "SeismicCryPlayer",
       "name": "Seismic Cry",
       "selectable": true,
       "imageId": "Seismic_Cry",
       "image": "/images/poe2/skills/icons-45.svg#icon-15"
+    },
+    {
+      "skillId": "SupportUpheavalPlayerTwo",
+      "name": "Seismic Upheaval",
+      "selectable": true,
+      "imageId": "Seismic_Upheaval",
+      "image": "/images/poe2/skills/icons-82.svg#icon-1"
+    },
+    {
+      "skillId": "SelfSacrificePlayer",
+      "name": "Self Sacrifice",
+      "selectable": true,
+      "imageId": "Self_Sacrifice",
+      "image": "/images/poe2/skills/icons-90.svg#icon-6"
     },
     {
       "skillId": "SupportSelflessRemnantsPlayer",
@@ -6013,11 +7511,74 @@
       "image": "/images/poe2/skills/icons-62.svg#icon-1"
     },
     {
+      "skillId": "SerpentBearerPlayer",
+      "name": "Serpent Bearer",
+      "selectable": true,
+      "imageId": "Serpent_Bearer",
+      "image": "/images/poe2/skills/icons-90.svg#icon-7"
+    },
+    {
+      "skillId": "SupportBloodNovaPlayer",
+      "name": "Sevira's Devotion",
+      "selectable": true,
+      "imageId": "Seviras_Devotion",
+      "image": "/images/poe2/skills/icons-82.svg#icon-2"
+    },
+    {
+      "skillId": "SupportSevirasMalicePlayer",
+      "name": "Sevira's Malice",
+      "selectable": true,
+      "imageId": "Seviras_Malice",
+      "image": "/images/poe2/skills/icons-82.svg#icon-3"
+    },
+    {
+      "skillId": "ShadowAssaultPlayer",
+      "name": "Shadow Assault",
+      "selectable": true,
+      "imageId": "Shadow_Assault",
+      "image": "/images/poe2/skills/icons-82.svg#icon-4"
+    },
+    {
+      "skillId": "ShadowExtractionPlayer",
+      "name": "Shadow Extraction",
+      "selectable": true,
+      "imageId": "Shadow_Extraction",
+      "image": "/images/poe2/skills/icons-82.svg#icon-5"
+    },
+    {
+      "skillId": "ShadowIllusionPlayer",
+      "name": "Shadow Illusion",
+      "selectable": true,
+      "imageId": "Shadow_Illusion",
+      "image": "/images/poe2/skills/icons-90.svg#icon-8"
+    },
+    {
+      "skillId": "ShadowstepPlayer",
+      "name": "Shadowstep",
+      "selectable": true,
+      "imageId": "Shadowstep",
+      "image": "/images/poe2/skills/icons-90.svg#icon-9"
+    },
+    {
       "skillId": "ShardScavengerPlayer",
       "name": "Shard Scavenger",
       "selectable": true,
       "imageId": "Shard_Scavenger",
       "image": "/images/poe2/skills/icons-46.svg#icon-1"
+    },
+    {
+      "skillId": "ShardOfWinterPlayer",
+      "name": "Shard of Winter",
+      "selectable": true,
+      "imageId": "Shard_of_Winter",
+      "image": "/images/poe2/skills/icons-82.svg#icon-6"
+    },
+    {
+      "skillId": "SupportSharpenedBladesPlayer",
+      "name": "Sharpened Blades",
+      "selectable": true,
+      "imageId": "Sharpened_Blades",
+      "image": "/images/poe2/skills/icons-82.svg#icon-7"
     },
     {
       "skillId": "ShatteringConcoctionPlayer",
@@ -6034,6 +7595,13 @@
       "image": "/images/poe2/skills/icons-46.svg#icon-3"
     },
     {
+      "skillId": "SupportParryArmourBreakPlayer",
+      "name": "Shattering Parry",
+      "selectable": true,
+      "imageId": "Shattering_Parry",
+      "image": "/images/poe2/skills/icons-82.svg#icon-8"
+    },
+    {
       "skillId": "ShatteringSpitePlayer",
       "name": "Shattering Spite",
       "selectable": true,
@@ -6048,11 +7616,25 @@
       "image": "/images/poe2/skills/icons-46.svg#icon-5"
     },
     {
+      "skillId": "ShieldThrowPlayer",
+      "name": "Shield Throw",
+      "selectable": true,
+      "imageId": "Shield_Throw",
+      "image": "/images/poe2/skills/icons-90.svg#icon-10"
+    },
+    {
       "skillId": "ShieldWallPlayer",
       "name": "Shield Wall",
       "selectable": true,
       "imageId": "Shield_Wall",
       "image": "/images/poe2/skills/icons-46.svg#icon-6"
+    },
+    {
+      "skillId": "SupportRapidCastingPlayerThree",
+      "name": "Shifting Rapid Casting",
+      "selectable": true,
+      "imageId": "Shifting_Rapid_Casting",
+      "image": "/images/poe2/skills/icons-82.svg#icon-9"
     },
     {
       "skillId": "SupportShockPlayer",
@@ -6063,10 +7645,10 @@
     },
     {
       "skillId": "SupportShockConductionPlayer",
-      "name": "Shock Conduction",
+      "name": "Shock Conduction I",
       "selectable": true,
-      "imageId": "Shock_Conduction",
-      "image": "/images/poe2/skills/icons-46.svg#icon-8"
+      "imageId": "Shock_Conduction_I",
+      "image": "/images/poe2/skills/icons-82.svg#icon-11"
     },
     {
       "skillId": "SupportShockConductionPlayerTwo",
@@ -6083,11 +7665,18 @@
       "image": "/images/poe2/skills/icons-46.svg#icon-10"
     },
     {
-      "skillId": "ShockburstRoundsAmmoPlayer",
-      "name": "Shockburst Rounds",
+      "skillId": "ShockAndAwePlayer",
+      "name": "Shock and Awe",
       "selectable": true,
-      "imageId": "Shockburst_Rounds",
-      "image": "/images/poe2/skills/icons-46.svg#icon-11"
+      "imageId": "Shock_and_Awe",
+      "image": "/images/poe2/skills/icons-82.svg#icon-10"
+    },
+    {
+      "skillId": "ShockburstShardsAmmoPlayer",
+      "name": "Shockburst Shards",
+      "selectable": true,
+      "imageId": "Shockburst_Shards",
+      "image": "/images/poe2/skills/icons-82.svg#icon-12"
     },
     {
       "skillId": "ShockchainArrowPlayer",
@@ -6125,6 +7714,13 @@
       "image": "/images/poe2/skills/icons-47.svg#icon-0"
     },
     {
+      "skillId": "ShrapnelTrapThrowPlayer",
+      "name": "Shrapnel Trap",
+      "selectable": true,
+      "imageId": "Shrapnel_Trap",
+      "image": "/images/poe2/skills/icons-82.svg#icon-13"
+    },
+    {
       "skillId": "WolfShredPlayer",
       "name": "Shred",
       "selectable": true,
@@ -6153,11 +7749,39 @@
       "image": "/images/poe2/skills/icons-47.svg#icon-3"
     },
     {
+      "skillId": "SiegeOfSandsPlayer",
+      "name": "Siege of Sands",
+      "selectable": true,
+      "imageId": "Siege_of_Sands",
+      "image": "/images/poe2/skills/icons-90.svg#icon-11"
+    },
+    {
+      "skillId": "SiegeOfTimePlayer",
+      "name": "Siege of Time",
+      "selectable": true,
+      "imageId": "Siege_of_Time",
+      "image": "/images/poe2/skills/icons-90.svg#icon-12"
+    },
+    {
       "skillId": "SigilOfPowerPlayer",
       "name": "Sigil of Power",
       "selectable": true,
       "imageId": "Sigil_of_Power",
       "image": "/images/poe2/skills/icons-47.svg#icon-4"
+    },
+    {
+      "skillId": "SupportSevirasHungerPlayer",
+      "name": "Silas' Hunger",
+      "selectable": true,
+      "imageId": "Silas_Hunger",
+      "image": "/images/poe2/skills/icons-82.svg#icon-14"
+    },
+    {
+      "skillId": "SupportFreezeforkPlayer",
+      "name": "Sin's Lament",
+      "selectable": true,
+      "imageId": "Sins_Lament",
+      "image": "/images/poe2/skills/icons-82.svg#icon-15"
     },
     {
       "skillId": "SupportWildshardsPlayerThree",
@@ -6179,6 +7803,20 @@
       "selectable": true,
       "imageId": "Siphoning_Strike",
       "image": "/images/poe2/skills/icons-47.svg#icon-6"
+    },
+    {
+      "skillId": "SirensScalesPlayer",
+      "name": "Siren's Scales",
+      "selectable": true,
+      "imageId": "Sirens_Scales",
+      "image": "/images/poe2/skills/icons-90.svg#icon-13"
+    },
+    {
+      "skillId": "SupportSittingDuckPlayer",
+      "name": "Sitting Duck",
+      "selectable": true,
+      "imageId": "Sitting_Duck",
+      "image": "/images/poe2/skills/icons-83.svg#icon-0"
     },
     {
       "skillId": "SummonSkeletalArsonistsPlayer",
@@ -6220,7 +7858,7 @@
       "name": "Skeletal Sniper",
       "selectable": true,
       "imageId": "Skeletal_Sniper",
-      "image": "/images/poe2/skills/icons-47.svg#icon-12"
+      "image": "/images/poe2/skills/icons-83.svg#icon-1"
     },
     {
       "skillId": "SummonSkeletalStormMagesPlayer",
@@ -6235,6 +7873,27 @@
       "selectable": true,
       "imageId": "Skeletal_Warrior",
       "image": "/images/poe2/skills/icons-47.svg#icon-14"
+    },
+    {
+      "skillId": "SkewerPlayer",
+      "name": "Skewer",
+      "selectable": true,
+      "imageId": "Skewer",
+      "image": "/images/poe2/skills/icons-83.svg#icon-2"
+    },
+    {
+      "skillId": "SupportSkitterbotsPlayer",
+      "name": "Skitterbots",
+      "selectable": true,
+      "imageId": "Skitterbots",
+      "image": "/images/poe2/skills/icons-83.svg#icon-3"
+    },
+    {
+      "skillId": "TriggeredSkitteringStoneOnSlamPlayer",
+      "name": "Skittering Stone",
+      "selectable": true,
+      "imageId": "Skittering_Stone_I",
+      "image": "/images/poe2/skills/icons-47.svg#icon-15"
     },
     {
       "skillId": "SupportSkitteringStonePlayer",
@@ -6256,6 +7915,13 @@
       "selectable": true,
       "imageId": "Skyfall",
       "image": "/images/poe2/skills/icons-48.svg#icon-1"
+    },
+    {
+      "skillId": "SlicingWindsPlayer",
+      "name": "Slicing Winds",
+      "selectable": true,
+      "imageId": "Slicing_Winds",
+      "image": "/images/poe2/skills/icons-83.svg#icon-4"
     },
     {
       "skillId": "SupportSlowPotencyPlayer",
@@ -6307,6 +7973,13 @@
       "image": "/images/poe2/skills/icons-48.svg#icon-7"
     },
     {
+      "skillId": "SupportSoleraisSpitePlayer",
+      "name": "Solerai's Spite",
+      "selectable": true,
+      "imageId": "Solerais_Spite",
+      "image": "/images/poe2/skills/icons-83.svg#icon-5"
+    },
+    {
       "skillId": "SorceryWardPlayer",
       "name": "Sorcery Ward",
       "selectable": true,
@@ -6328,6 +8001,13 @@
       "image": "/images/poe2/skills/icons-48.svg#icon-9"
     },
     {
+      "skillId": "SoulExtractionPlayer",
+      "name": "Soul Extraction",
+      "selectable": true,
+      "imageId": "Soul_Extraction",
+      "image": "/images/poe2/skills/icons-83.svg#icon-6"
+    },
+    {
       "skillId": "SoulOfferingPlayer",
       "name": "Soul Offering",
       "selectable": true,
@@ -6346,7 +8026,7 @@
       "name": "Soulrend",
       "selectable": true,
       "imageId": "Soulrend",
-      "image": "/images/poe2/skills/icons-48.svg#icon-12"
+      "image": "/images/poe2/skills/icons-83.svg#icon-7"
     },
     {
       "skillId": "SupportSparPlayer",
@@ -6403,6 +8083,20 @@
       "selectable": true,
       "imageId": "Spearfield",
       "image": "/images/poe2/skills/icons-49.svg#icon-2"
+    },
+    {
+      "skillId": "SupportSpectralStaggershotPlayer",
+      "name": "Spectral Staggershot",
+      "selectable": true,
+      "imageId": "Spectral_Staggershot",
+      "image": "/images/poe2/skills/icons-83.svg#icon-8"
+    },
+    {
+      "skillId": "SupportSpectralTwinshotPlayer",
+      "name": "Spectral Twinshot",
+      "selectable": true,
+      "imageId": "Spectral_Twinshot",
+      "image": "/images/poe2/skills/icons-83.svg#icon-9"
     },
     {
       "skillId": "SupportSpectralVolleyPlayer",
@@ -6462,10 +8156,10 @@
     },
     {
       "skillId": "SummonSpiralingConspiracyPlayer",
-      "name": "Spiraling Conspiracy",
+      "name": "Spiralling Conspiracy",
       "selectable": true,
-      "imageId": "Spiraling_Conspiracy",
-      "image": "/images/poe2/skills/icons-49.svg#icon-9"
+      "imageId": "Spiralling_Conspiracy",
+      "image": "/images/poe2/skills/icons-83.svg#icon-10"
     },
     {
       "skillId": "SpiritVesselPlayer",
@@ -6473,6 +8167,20 @@
       "selectable": true,
       "imageId": "Spirit_Vessel",
       "image": "/images/poe2/skills/icons-49.svg#icon-10"
+    },
+    {
+      "skillId": "SummonSpiritOfNgamahuPlayer",
+      "name": "Spirit of Ngamahu",
+      "selectable": true,
+      "imageId": "Spirit_of_Ngamahu",
+      "image": "/images/poe2/skills/icons-90.svg#icon-14"
+    },
+    {
+      "skillId": "SpiritsOfSoleraiPlayer",
+      "name": "Spirits of Solerai",
+      "selectable": true,
+      "imageId": "Spirits_of_Solerai",
+      "image": "/images/poe2/skills/icons-83.svg#icon-11"
     },
     {
       "skillId": "SupportSplinteringTotemPlayer",
@@ -6487,6 +8195,13 @@
       "selectable": true,
       "imageId": "Splinter_Totem_II",
       "image": "/images/poe2/skills/icons-49.svg#icon-12"
+    },
+    {
+      "skillId": "SupportSplinteringIcePlayer",
+      "name": "Splintering Ice",
+      "selectable": true,
+      "imageId": "Splintering_Ice",
+      "image": "/images/poe2/skills/icons-83.svg#icon-12"
     },
     {
       "skillId": "SupportSpreadingFrostPlayer",
@@ -6559,6 +8274,27 @@
       "image": "/images/poe2/skills/icons-50.svg#icon-5"
     },
     {
+      "skillId": "StoneWardPlayer",
+      "name": "Stone Ward",
+      "selectable": true,
+      "imageId": "Stone_Ward",
+      "image": "/images/poe2/skills/icons-90.svg#icon-15"
+    },
+    {
+      "skillId": "ByrnabasTornadoColdPlayer",
+      "name": "Storm Caster",
+      "selectable": true,
+      "imageId": "Storm_Caster",
+      "image": "/images/poe2/skills/icons-91.svg#icon-0"
+    },
+    {
+      "skillId": "ByrnabasTornadoLightningPlayer",
+      "name": "Storm Caster",
+      "selectable": true,
+      "imageId": "Storm_Caster",
+      "image": "/images/poe2/skills/icons-91.svg#icon-0"
+    },
+    {
       "skillId": "StormLancePlayer",
       "name": "Storm Lance",
       "selectable": true,
@@ -6601,6 +8337,13 @@
       "image": "/images/poe2/skills/icons-50.svg#icon-11"
     },
     {
+      "skillId": "StormhuntPlayer",
+      "name": "Stormhunt",
+      "selectable": true,
+      "imageId": "Stormhunt",
+      "image": "/images/poe2/skills/icons-91.svg#icon-1"
+    },
+    {
       "skillId": "SupportStreamlinedRoundsPlayer",
       "name": "Streamlined Rounds",
       "selectable": true,
@@ -6629,11 +8372,11 @@
       "image": "/images/poe2/skills/icons-50.svg#icon-15"
     },
     {
-      "skillId": "SupportStunPlayerThree",
-      "name": "Stun III",
+      "skillId": "SupportStunforgedPlayer",
+      "name": "Stunforged",
       "selectable": true,
-      "imageId": "Stun_III",
-      "image": "/images/poe2/skills/icons-51.svg#icon-0"
+      "imageId": "Stunforged",
+      "image": "/images/poe2/skills/icons-83.svg#icon-13"
     },
     {
       "skillId": "SupportKnightsAnthem",
@@ -6657,6 +8400,20 @@
       "image": "/images/poe2/skills/icons-62.svg#icon-4"
     },
     {
+      "skillId": "SupportRefractionPlayerThree",
+      "name": "Subjugation",
+      "selectable": true,
+      "imageId": "Subjugation",
+      "image": "/images/poe2/skills/icons-83.svg#icon-14"
+    },
+    {
+      "skillId": "SulphiteGrenadePlayer",
+      "name": "Sulphite Grenade",
+      "selectable": true,
+      "imageId": "Sulphite_Grenade",
+      "image": "/images/poe2/skills/icons-91.svg#icon-2"
+    },
+    {
       "skillId": "SummonMercenaryCompanionPlayer",
       "name": "Summon Companion",
       "selectable": true,
@@ -6669,6 +8426,13 @@
       "selectable": true,
       "imageId": "Summon_Infernal_Hound",
       "image": "/images/poe2/skills/icons-51.svg#icon-1"
+    },
+    {
+      "skillId": "SquireCompanionPlayer",
+      "name": "Summon Squire",
+      "selectable": true,
+      "imageId": "Summon_Squire",
+      "image": "/images/poe2/skills/icons-83.svg#icon-15"
     },
     {
       "skillId": "SunderPlayer",
@@ -6699,6 +8463,20 @@
       "image": "/images/poe2/skills/icons-51.svg#icon-5"
     },
     {
+      "skillId": "SupportBlindPlayer",
+      "name": "Surprise Attack",
+      "selectable": true,
+      "imageId": "Surprise_Attack",
+      "image": "/images/poe2/skills/icons-84.svg#icon-0"
+    },
+    {
+      "skillId": "SuspendInTimePlayer",
+      "name": "Suspend in Time",
+      "selectable": true,
+      "imageId": "Suspend_in_Time",
+      "image": "/images/poe2/skills/icons-91.svg#icon-3"
+    },
+    {
       "skillId": "SupportSwiftAfflictionPlayer",
       "name": "Swift Affliction I",
       "selectable": true,
@@ -6713,13 +8491,6 @@
       "image": "/images/poe2/skills/icons-51.svg#icon-7"
     },
     {
-      "skillId": "SupportSwiftAfflictionPlayerThree",
-      "name": "Swift Affliction III",
-      "selectable": true,
-      "imageId": "Swift_Affliction_III",
-      "image": "/images/poe2/skills/icons-51.svg#icon-8"
-    },
-    {
       "skillId": "Melee1HSwordPlayer",
       "name": "Sword Slash",
       "selectable": true,
@@ -6728,6 +8499,13 @@
     },
     {
       "skillId": "Melee2HSwordPlayer",
+      "name": "Sword Slash",
+      "selectable": true,
+      "imageId": "Sword_Slash",
+      "image": "/images/poe2/skills/icons-51.svg#icon-9"
+    },
+    {
+      "skillId": "MeleeSwordShieldPlayer",
       "name": "Sword Slash",
       "selectable": true,
       "imageId": "Sword_Slash",
@@ -6769,6 +8547,13 @@
       "image": "/images/poe2/skills/icons-62.svg#icon-6"
     },
     {
+      "skillId": "TasaliosChargePlayer",
+      "name": "Tasalio's Charge",
+      "selectable": true,
+      "imageId": "Tasalios_Charge",
+      "image": "/images/poe2/skills/icons-91.svg#icon-4"
+    },
+    {
       "skillId": "SupportTasaliosRhythmPlayer",
       "name": "Tasalio's Rhythm",
       "selectable": true,
@@ -6790,11 +8575,25 @@
       "image": "/images/poe2/skills/icons-51.svg#icon-12"
     },
     {
+      "skillId": "TearThroughRealityPlayer",
+      "name": "Tear Through Reality",
+      "selectable": true,
+      "imageId": "Tear_Through_Reality",
+      "image": "/images/poe2/skills/icons-91.svg#icon-5"
+    },
+    {
       "skillId": "SupportTecrodsRevengePlayer",
       "name": "Tecrod's Revenge",
       "selectable": true,
       "imageId": "Tecrods_Revenge",
       "image": "/images/poe2/skills/icons-62.svg#icon-9"
+    },
+    {
+      "skillId": "SupportJaggedGroundPlayerTwo",
+      "name": "Tectonic Ground",
+      "selectable": true,
+      "imageId": "Tectonic_Ground",
+      "image": "/images/poe2/skills/icons-84.svg#icon-1"
     },
     {
       "skillId": "SupportSlamAftershocksPlayer",
@@ -6823,6 +8622,13 @@
       "selectable": true,
       "imageId": "Tempest_Flurry",
       "image": "/images/poe2/skills/icons-52.svg#icon-0"
+    },
+    {
+      "skillId": "MutewindTempestPlayer",
+      "name": "Tempest of the Snowy Peaks",
+      "selectable": true,
+      "imageId": "Tempest_of_the_Snowy_Peaks",
+      "image": "/images/poe2/skills/icons-91.svg#icon-6"
     },
     {
       "skillId": "TemporalChainsPlayer",
@@ -6868,10 +8674,10 @@
     },
     {
       "skillId": "SupportThrillOfTheKillPlayer",
-      "name": "Thrill of the Kill",
+      "name": "Thrill of the Kill I",
       "selectable": true,
-      "imageId": "Thrill_of_the_Kill",
-      "image": "/images/poe2/skills/icons-52.svg#icon-8"
+      "imageId": "Thrill_of_the_Kill_I",
+      "image": "/images/poe2/skills/icons-84.svg#icon-2"
     },
     {
       "skillId": "SupportThrillOfTheKillPlayerTwo",
@@ -6886,6 +8692,13 @@
       "selectable": true,
       "imageId": "Thundergods_Wrath",
       "image": "/images/poe2/skills/icons-52.svg#icon-10"
+    },
+    {
+      "skillId": "TriggeredThunderousImpactPlayer",
+      "name": "Thunderous Impact",
+      "selectable": true,
+      "imageId": "Thunderous_Impact",
+      "image": "/images/poe2/skills/icons-91.svg#icon-7"
     },
     {
       "skillId": "ThunderousLeapPlayer",
@@ -6958,11 +8771,25 @@
       "image": "/images/poe2/skills/icons-53.svg#icon-4"
     },
     {
+      "skillId": "TriggeredToxicPustuleOnPoisonPlayer",
+      "name": "Toxic Pustules",
+      "selectable": true,
+      "imageId": "Toxic_Pustules",
+      "image": "/images/poe2/skills/icons-91.svg#icon-8"
+    },
+    {
       "skillId": "TrailOfCaltropsPlayer",
       "name": "Trail of Caltrops",
       "selectable": true,
       "imageId": "Trail_of_Caltrops",
       "image": "/images/poe2/skills/icons-53.svg#icon-5"
+    },
+    {
+      "skillId": "TransiencePlayer",
+      "name": "Transience",
+      "selectable": true,
+      "imageId": "Transience",
+      "image": "/images/poe2/skills/icons-84.svg#icon-3"
     },
     {
       "skillId": "SupportTremorsPlayer",
@@ -7119,6 +8946,13 @@
       "image": "/images/poe2/skills/icons-54.svg#icon-3"
     },
     {
+      "skillId": "SupportJaggedGroundThreePlayer",
+      "name": "Unstable Ground",
+      "selectable": true,
+      "imageId": "Unstable_Ground",
+      "image": "/images/poe2/skills/icons-84.svg#icon-4"
+    },
+    {
       "skillId": "SupportUnsteadyTempoPlayer",
       "name": "Unsteady Tempo",
       "selectable": true,
@@ -7148,17 +8982,10 @@
     },
     {
       "skillId": "SupportUpheavalPlayer",
-      "name": "Upheaval I",
+      "name": "Upheaval",
       "selectable": true,
-      "imageId": "Upheaval_I",
-      "image": "/images/poe2/skills/icons-54.svg#icon-9"
-    },
-    {
-      "skillId": "SupportUpheavalPlayerTwo",
-      "name": "Upheaval II",
-      "selectable": true,
-      "imageId": "Upheaval_II",
-      "image": "/images/poe2/skills/icons-54.svg#icon-10"
+      "imageId": "Upheaval",
+      "image": "/images/poe2/skills/icons-84.svg#icon-5"
     },
     {
       "skillId": "SupportUpwellingPlayer",
@@ -7210,11 +9037,25 @@
       "image": "/images/poe2/skills/icons-63.svg#icon-3"
     },
     {
+      "skillId": "CulturalBannerVaalPlayer",
+      "name": "Vaal Standard",
+      "selectable": true,
+      "imageId": "Vaal_Standard",
+      "image": "/images/poe2/skills/icons-91.svg#icon-9"
+    },
+    {
       "skillId": "ValakosChargePlayer",
       "name": "Valako's Charge",
       "selectable": true,
       "imageId": "Valakos_Charge",
       "image": "/images/poe2/skills/icons-55.svg#icon-0"
+    },
+    {
+      "skillId": "SupportVampirismPlayer",
+      "name": "Vampirism",
+      "selectable": true,
+      "imageId": "Vampirism",
+      "image": "/images/poe2/skills/icons-84.svg#icon-6"
     },
     {
       "skillId": "SupportVanguardPlayer",
@@ -7273,6 +9114,27 @@
       "image": "/images/poe2/skills/icons-55.svg#icon-6"
     },
     {
+      "skillId": "ViperStrikePlayer",
+      "name": "Viper Strike",
+      "selectable": true,
+      "imageId": "Viper_Strike",
+      "image": "/images/poe2/skills/icons-84.svg#icon-7"
+    },
+    {
+      "skillId": "VipersBitePlayer",
+      "name": "Viper's Bite",
+      "selectable": true,
+      "imageId": "Vipers_Bite",
+      "image": "/images/poe2/skills/icons-84.svg#icon-8"
+    },
+    {
+      "skillId": "SupportViridisLeadPlayer",
+      "name": "Viridi's Lead",
+      "selectable": true,
+      "imageId": "Viridis_Lead",
+      "image": "/images/poe2/skills/icons-84.svg#icon-9"
+    },
+    {
       "skillId": "VirtuousBarrierPlayer",
       "name": "Virtuous Barrier",
       "selectable": true,
@@ -7320,6 +9182,13 @@
       "selectable": true,
       "imageId": "Volatile_Power",
       "image": "/images/poe2/skills/icons-55.svg#icon-13"
+    },
+    {
+      "skillId": "SupportVolatileShadesPlayer",
+      "name": "Volatile Shades",
+      "selectable": true,
+      "imageId": "Volatile_Shades",
+      "image": "/images/poe2/skills/icons-84.svg#icon-10"
     },
     {
       "skillId": "SupportVolatilityPlayer",
@@ -7434,6 +9303,20 @@
       "image": "/images/poe2/skills/icons-56.svg#icon-10"
     },
     {
+      "skillId": "WarmthPlayer",
+      "name": "Warmth",
+      "selectable": true,
+      "imageId": "Warmth",
+      "image": "/images/poe2/skills/icons-91.svg#icon-10"
+    },
+    {
+      "skillId": "SupportWastingHexPlayer",
+      "name": "Wasting Hex",
+      "selectable": true,
+      "imageId": "Wasting_Hex",
+      "image": "/images/poe2/skills/icons-84.svg#icon-11"
+    },
+    {
       "skillId": "WaveOfFrostPlayer",
       "name": "Wave of Frost",
       "selectable": true,
@@ -7441,11 +9324,32 @@
       "image": "/images/poe2/skills/icons-56.svg#icon-11"
     },
     {
+      "skillId": "WeaverTrapThrowPlayer",
+      "name": "Weaver's Trap",
+      "selectable": true,
+      "imageId": "Weavers_Trap",
+      "image": "/images/poe2/skills/icons-84.svg#icon-12"
+    },
+    {
+      "skillId": "WerewolfPackPlayer",
+      "name": "Werewolf Pack",
+      "selectable": true,
+      "imageId": "Werewolf_Pack",
+      "image": "/images/poe2/skills/icons-91.svg#icon-11"
+    },
+    {
       "skillId": "WhirlingAssaultPlayer",
       "name": "Whirling Assault",
       "selectable": true,
       "imageId": "Whirling_Assault",
       "image": "/images/poe2/skills/icons-56.svg#icon-12"
+    },
+    {
+      "skillId": "WhirlingBladesPlayer",
+      "name": "Whirling Blades",
+      "selectable": true,
+      "imageId": "Whirling_Blades",
+      "image": "/images/poe2/skills/icons-84.svg#icon-13"
     },
     {
       "skillId": "WhirlingSlashPlayer",
@@ -7460,6 +9364,13 @@
       "selectable": true,
       "imageId": "Whirlwind_Lance",
       "image": "/images/poe2/skills/icons-56.svg#icon-14"
+    },
+    {
+      "skillId": "WhispersOfTheDamnedPlayer",
+      "name": "Whispers of the Damned",
+      "selectable": true,
+      "imageId": "Whispers_of_the_Damned",
+      "image": "/images/poe2/skills/icons-84.svg#icon-14"
     },
     {
       "skillId": "WildProtectorPlayer",
@@ -7495,6 +9406,13 @@
       "selectable": true,
       "imageId": "Wildwoods_Gifts",
       "image": "/images/poe2/skills/icons-57.svg#icon-3"
+    },
+    {
+      "skillId": "SupportWindBladesPlayer",
+      "name": "Wind Blades",
+      "selectable": true,
+      "imageId": "Wind_Blades",
+      "image": "/images/poe2/skills/icons-84.svg#icon-15"
     },
     {
       "skillId": "GaleStrikePlayer",
@@ -7579,6 +9497,13 @@
       "selectable": true,
       "imageId": "Wolf_Pack",
       "image": "/images/poe2/skills/icons-57.svg#icon-14"
+    },
+    {
+      "skillId": "WorldcutterPlayer",
+      "name": "Worldcutter",
+      "selectable": true,
+      "imageId": "Worldcutter",
+      "image": "/images/poe2/skills/icons-85.svg#icon-0"
     },
     {
       "skillId": "SupportXibaquasRendingPlayer",

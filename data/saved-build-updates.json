@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "dataVersion": "0.5.5.5",
+  "dataVersion": "1.0.0.1",
   "notices": [
     {
       "id": "one-zero-passive-review",
-      "revision": 1,
+      "revision": 2,
       "date": "2026-11-15",
       "presets": [
         "monk-whirling-assault",
@@ -25,8 +25,8 @@
         "en": "Review passives and equipment before 1.0"
       },
       "body": {
-        "ja": "保存構成と計算データは0.5.5用です。正式版1.0の対応確認が終わるまでは、1.0での強さ・取得ルートを保証しません。発表内容と今の構成を見比べてください。",
-        "en": "Saved presets and calculation data target 0.5.5. Their performance and passive routes are not verified for 1.0. Review the announced changes before adapting a build."
+        "ja": "保存した構成は0.5.5時代のもので、正式版1.0での検証はまだ終わっていません。計算データは1.0に対応しましたが、1.0での強さ・取得ルートは保証しません。発表内容と今の構成を見比べてください。",
+        "en": "Saved presets are from 0.5.5 and are not yet verified for 1.0. Calculation data now targets 1.0, but their performance and passive routes are not verified for 1.0. Review the announced changes before adapting a build."
       },
       "href": "/poe2-1-0/build-status/",
       "source": "https://steamcommunity.com/app/2694490/?l=japanese",
@@ -106,7 +106,7 @@
       ]
     }
   ],
-  "engine": "0.0.46",
+  "engine": "0.1.0",
   "guideRevisions": {
     "monk-whirling-assault": "43a23cc9aab6d435",
     "monk-falling-thunder": "227ecda1e5ff069d",

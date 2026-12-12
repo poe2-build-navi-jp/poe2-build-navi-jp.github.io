@@ -1,4 +1,4 @@
-import {parseSave} from './simulator-model.js?v=fdda84f09b';
+import {parseSave} from './simulator-model.js?v=3701785ddd';
 
 export const GROWTH_PREFIX='poe2-build-growth:v1:';
 export const GROWTH_LIMIT=30;
@@ -30,7 +30,7 @@ export function makeGrowth(data,label,{id,at}){
  const saved=parseSave(JSON.stringify(data.saved)),r=saved.request,group=r.socket_groups?.[r.main_socket_group||0],gem=group?.gems?.find(g=>g.skill_id)||{};
  const config=canonical(r.config_inputs||{});
  const record={id,at,preset:saved.preset,label:label.trim(),level:r.character.level,values:Object.fromEntries(GROWTH_STATS.map(key=>[key,data.values?.[key]??null])),
-  conditions:{engine:data.runtime.release,data:data.runtime.dataVersion,tree:r.tree_version||'0_5',className:r.character.class_name,ascendancy:r.character.ascendancy_name||'',weaponSet:saved.weaponSets?.active||1,
+  conditions:{engine:data.runtime.release,data:data.runtime.dataVersion,tree:r.tree_version||'1_0',className:r.character.class_name,ascendancy:r.character.ascendancy_name||'',weaponSet:saved.weaponSets?.active||1,
    mainSkill:canonical({id:gem.skill_id||'',minion:gem.minion||'',active:group?.main_active_skill||0}),config},
   counts:{gear:r.items.filter(item=>item.text?.trim()).length,gems:(r.socket_groups||[]).reduce((sum,group)=>sum+group.gems.length,0),passives:new Set(r.allocated_nodes||[]).size},warning:data.warning};
  if(GROWTH_STATS.every(key=>record.values[key]===null))fail('GROWTH_NOT_READY');

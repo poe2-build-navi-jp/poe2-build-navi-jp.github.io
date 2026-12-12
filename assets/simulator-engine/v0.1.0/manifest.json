@@ -1,0 +1,55 @@
+{
+  "packageVersion": "0.1.0",
+  "schemaVersion": 26,
+  "dataVersion": "1.0.0.1",
+  "commit": "aa115b185b1f7c3206a790ade2e9e2acde6216fb",
+  "build": {
+    "version": 1,
+    "sourceFingerprint": "d55a0e18378aef844a57dcc9df8ac95d547abc4fb9a1887e88ad70d395adb8e1",
+    "commit": "aa115b185b1f7c3206a790ade2e9e2acde6216fb",
+    "dirty": false,
+    "schemaVersion": 26,
+    "target": "web",
+    "profile": "wasm-release",
+    "features": [
+      "wasm"
+    ],
+    "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)\nbinary: rustc\ncommit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf\ncommit-date: 2026-11-25\nhost: x86_64-unknown-linux-gnu\nrelease: 1.100.1\nLLVM version: 23.1.5",
+    "wasmPack": "wasm-pack 0.15.1",
+    "buildInputs": {
+      "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)\nbinary: rustc\ncommit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf\ncommit-date: 2026-11-25\nhost: x86_64-unknown-linux-gnu\nrelease: 1.100.1\nLLVM version: 23.1.5",
+      "wasmPack": "wasm-pack 0.15.1",
+      "environment": "f3df52d4d673bd222a5665e029a322acd89d32a43b23677793e9f5258ee2709e",
+      "cargoConfig": "2c565007e0c301d24a9d232fa48a4374f50b9d3c4282736380a1081de946d17c"
+    },
+    "files": {
+      "package.json": "d0d24d9931bcc44fcf3eb47453cf2ede3f261d7bf6a4772e3090bb5c6a8d5fa9",
+      "pobr_wasm.js": "46bdc3e8f6eeb08381d6adcbc65514442cf7307a316394a2e1c0a5674db56ad3",
+      "pobr_wasm_bg.wasm": "6f488a687e8440971d068d67c059d0f401f819caee479efe06b1ff95577e0364",
+      "pobr_wasm.d.ts": "03261b19545092370f101de502a4562872ac31243795721b12045fed593c624f",
+      "pobr_wasm_bg.wasm.d.ts": "b48aad2fe4e14ad7a5dc6891670e28dd6fc2712ce5f06e51001789148bdd624e"
+    }
+  },
+  "target": "web",
+  "dataFileCount": 82,
+  "files": [
+    {
+      "name": "pobr_wasm.js",
+      "bytes": 49292,
+      "gzipBytes": 5640,
+      "sha256": "46bdc3e8f6eeb08381d6adcbc65514442cf7307a316394a2e1c0a5674db56ad3"
+    },
+    {
+      "name": "pobr_wasm_bg.wasm",
+      "bytes": 6629877,
+      "gzipBytes": 2491408,
+      "sha256": "6f488a687e8440971d068d67c059d0f401f819caee479efe06b1ff95577e0364"
+    },
+    {
+      "name": "pobr-data.json.gz",
+      "bytes": 7402016,
+      "uncompressedBytes": 96100689,
+      "sha256": "86df9dc96311e6ce8e68c4ac9f5599394075906b704036455da57320017bb774"
+    }
+  ]
+}

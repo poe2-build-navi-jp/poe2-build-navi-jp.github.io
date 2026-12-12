@@ -14,7 +14,7 @@ worker.on('error',error=>{for(const task of tasks.values())task.reject(error);})
 const rpc=(action,payload)=>new Promise((resolve,reject)=>{const key=++id;tasks.set(key,{resolve,reject});worker.postMessage({id:key,action,payload});});
 try{
  const catalog=await rpc('boot');
- assert.equal(catalog.runtime.release,'0.0.46');assert.equal(catalog.runtime.dataVersion,'0.5.5.5');
+ assert.equal(catalog.runtime.release,'0.1.0');assert.equal(catalog.runtime.dataVersion,'1.0.0.1');
  const edges=model.treeEdges(catalog.tree),validNodes=new Set(catalog.tree.map(n=>n.skill));
  const expected=new Set(catalog.tree.flatMap(n=>n.connections.filter(id=>validNodes.has(id)).map(id=>[n.skill,id].sort((a,b)=>a-b).join(':'))));
  assert.equal(edges.length,expected.size,'every directed source connection must be rendered once');
@@ -46,13 +46,14 @@ try{
  assert.throws(()=>model.parseJapaneseModifiers('追加物理ダメージ 20〜10',equipment,{}));assert.throws(()=>model.parseJapaneseModifiers('不明な効果 +100',equipment,{}));
  assert.deepEqual(model.passiveComparison([1,2],[2,3]),{shared:[2],referenceOnly:[3],ownOnly:[1]});
  const routes=JSON.parse(await readFile(resolve(root,'data/simulator-routes.json'),'utf8'));
- assert.equal(routes.source,'poe.ninja');assert.equal(Object.keys(routes.templates).length,12);
+ assert.equal(routes.source,'poe.ninja');assert.equal(routes.dataVersion,'0.5.5.5','routes are 0.5.5 poe.ninja references; their nodes are checked against the 0_5 tree, not the current tree');assert.equal(Object.keys(routes.templates).length,12);
+ const tree05=await rpc('tree','0_5');
  for(const template of Object.values(routes.templates)){
   assert.match(template.source.url,/^https:\/\/poe\.ninja\/ja\/poe2\/builds\/forbiddenrites\/character\//);assert.ok(Date.parse(template.source.verifiedAt));assert.equal(template.source.method,'public-export-textbox');assert.equal(template.source.selection,'class-and-main-skill-filtered-first-row');
-  const all=new Set(template.rawNodes);for(const step of template.steps){assert.ok(step.nodes.length>100);for(const id of step.nodes){assert.ok(all.has(id),'no invented route nodes');assert.ok(catalog.tree.some(n=>n.skill===id));}assert.ok(!step.nodes.includes(template.root));assert.equal(step.path,undefined,'completion snapshot must not invent an acquisition order');}
-  for(let i=0;i<template.steps.length;i++){const expected=template.rawNodes.filter(id=>!(template.weaponSets[1-i] || []).includes(id)||(template.weaponSets[i] || []).includes(id)).filter(id=>id!==template.root&&!['mastery','ascendancy_start'].includes(catalog.tree.find(n=>n.skill===id).kind));assert.deepEqual([...template.steps[i].nodes].sort((a,b)=>a-b),expected.sort((a,b)=>a-b));}
+  const all=new Set(template.rawNodes);for(const step of template.steps){assert.ok(step.nodes.length>100);for(const id of step.nodes){assert.ok(all.has(id),'no invented route nodes');assert.ok(tree05.some(n=>n.skill===id));}assert.ok(!step.nodes.includes(template.root));assert.equal(step.path,undefined,'completion snapshot must not invent an acquisition order');}
+  for(let i=0;i<template.steps.length;i++){const expected=template.rawNodes.filter(id=>!(template.weaponSets[1-i] || []).includes(id)||(template.weaponSets[i] || []).includes(id)).filter(id=>id!==template.root&&!['mastery','ascendancy_start'].includes(tree05.find(n=>n.skill===id).kind));assert.deepEqual([...template.steps[i].nodes].sort((a,b)=>a-b),expected.sort((a,b)=>a-b));}
  }
- const edgeKeys=new Set(model.drawableTreeEdges(catalog.tree).map(e=>[e.from,e.to].sort((a,b)=>a-b).join(':')));assert.ok(Object.keys(routes.geometry.arcs).length>1000);for(const [key,path]of Object.entries(routes.geometry.arcs)){assert.ok(edgeKeys.has(key),'curves only follow real graph connections');assert.match(path,/^M[-\d.]+ [-\d.]+ A[\d.]+ [\d.]+ 0 0 [01] [-\d.]+ [-\d.]+$/);}
+ const edgeKeys=new Set(model.drawableTreeEdges(tree05).map(e=>[e.from,e.to].sort((a,b)=>a-b).join(':')));assert.ok(Object.keys(routes.geometry.arcs).length>1000);for(const [key,path]of Object.entries(routes.geometry.arcs)){assert.ok(edgeKeys.has(key),'curves only follow real graph connections');assert.match(path,/^M[-\d.]+ [-\d.]+ A[\d.]+ [\d.]+ 0 0 [01] [-\d.]+ [-\d.]+$/);}
  assert.equal(routes.templates['huntress-companion'].source.level,99,'do not relabel an actual level 99 reference as level 100');
  let weapons={request:structuredClone(request),equipmentDrafts:{},weaponSets:null};
  const wand=equipment.bases.find(b=>b.itemClass==='Wand'),weaponDraft={baseId:wand.id,name:'セット1の武器',level:80,quality:0,modifiers:[{id:'life',values:[100]}]};
@@ -69,7 +70,7 @@ try{
  const swapped={...request,weapon_swap:{active:2,exclusive_nodes:[[],[]]}};assert.deepEqual(model.applyTreeAllocation(swapped,{shared:[1],exclusive:[[2],[3]]}).allocated_nodes,[1,3]);assert.deepEqual(swapped.weapon_swap.exclusive_nodes,[[],[]]);
  for(const entry of [...catalog.gems,...catalog.uniques,...catalog.minions.monsters.filter(m=>!m.name.startsWith('[DNT]'))])assert.match(locale.names[entry.name] || '',/[ぁ-んァ-ヶ一-龥]/,entry.name);
  for(const node of catalog.tree){assert.match(locale.names[node.name] || '',/[ぁ-んァ-ヶ一-龥]/,node.name);assert.ok(Array.isArray(locale.descriptions[locale.nodes[node.skill]]),String(node.skill));}
- const runtimeRoot=resolve(root,'assets/simulator-engine/v0.0.46'),manifest=JSON.parse(await readFile(resolve(runtimeRoot,'runtime.json'),'utf8'));
+ const runtimeRoot=resolve(root,'assets/simulator-engine/v0.1.0'),manifest=JSON.parse(await readFile(resolve(runtimeRoot,'runtime.json'),'utf8'));
  const packed=await Promise.all(manifest.data.parts.map(p=>readFile(resolve(runtimeRoot,p.file))));
  const sourceData=JSON.parse(gunzipSync(Buffer.concat(packed)).toString());
  for(const unique of JSON.parse(sourceData.files['overlay/uniques.json']).uniques){const displayed=model.localizeItemText(unique.raw,locale.names);assert.equal(model.restoreItemText(displayed,locale.names,unique.raw),unique.raw,unique.name);}

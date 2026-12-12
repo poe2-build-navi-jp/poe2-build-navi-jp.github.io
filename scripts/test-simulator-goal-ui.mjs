@@ -81,6 +81,30 @@ try {
   assert.equal(d.querySelector('[data-goal-group="gems"] summary span').textContent, '3');
   assert(d.querySelector('[data-goal-group="gems"]').open, 'an open checklist stays open after recalculation');
   assert.equal(w.localStorage.getItem(goals.goalKey(preset)), stored, 'edits cannot change the frozen target');
+  // The complete example is a 0_5 target, so its passives cannot be compared
+  // to the current 1_0 plan. Use a named 1_0 target instead: allocate a node,
+  // save it as the target, then refund it so the goal has a missing passive.
+  click('[data-tab="tree"]');
+  await wait(()=>d.querySelectorAll('#sim-tree-nodes circle').length>0);
+  const nodeSearch=d.getElementById('sim-node-search');
+  nodeSearch.value='59779';
+  nodeSearch.dispatchEvent(new w.Event('input',{bubbles:true}));
+  click('[data-node-result="59779"]');
+  click('#sim-node-preview');
+  await wait(()=>!!d.getElementById('sim-node-apply'));
+  click('#sim-node-apply');
+  await wait(ready);
+  const withNode = JSON.parse(w.localStorage.getItem(auto));
+  const nodeEntry = {id: 'goal-node-target', name: 'Node target', saved: withNode};
+  w.localStorage.setItem(model.namedPlanKey(preset), JSON.stringify({version: 1, plans: [nodeEntry]}));
+  w.dispatchEvent(new w.CustomEvent('poe2:saved-builds'));
+  click('#sim-node-preview');
+  await wait(()=>!!d.getElementById('sim-node-apply'));
+  click('#sim-node-apply');
+  await wait(ready);
+  change('#sim-goal-select', 'plan:goal-node-target');
+  click('#sim-goal-set');
+  await wait(ready);
   const beforeNavigation = w.localStorage.getItem(auto);
   click('[data-goal-group="passives"] > summary');
   click('[data-goal-node]');
