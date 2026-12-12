@@ -1221,7 +1221,7 @@
       },
       {
         "caution": "ミニオンは各種1体ずつが原則で、スケルトンスナイパー（Skeletal Sniper）だけは単体火力の補助としてスピリット次第で2〜3体使う。ミニオン自身のダメージは（序盤のスナイパーを除き）重要ではなく、死んでも招集（Muster）のボーナスは得られる。",
-        "gearPriority": "「全ミニオンスキルレベル+」が最優先で、セプター・ヘルム・アミュレットで確保する（ミニオンの火力と耐久の両方が伸びる）。筋力も火力とライフに直結する。神殿のセプター（Shrine Sceptre）はピュリティオブファイヤー（Purity of Fire）を付与するため、溢れる魔力の加護 I（Upwelling I）とクラリティ I（Clarity I）を無料で使えて序盤の最適解になる。",
+        "gearPriority": "「全ミニオンスキルレベル+」が最優先で、セプター・ヘルム・アミュレットで確保する（ミニオンの火力と耐久の両方が伸びる）。筋力も火力とライフに直結する。神殿のセプター（Shrine Sceptre）はピュリティオブファイヤー（Purity of Fire）を付与するため、クラリティ I（Clarity I）を無料で使える。（溢れる魔力の加護 I（Upwelling I）は1.0で入手不可のため外します。代替は1.0で再検討中です。）",
         "label": "Lv36〜キャンペーン終了（サポーティングファイヤー移行）",
         "mainSkill": "サポーティングファイヤー（Supporting Fire）をクールダウンごとに使用。招集（Muster）のためにミニオンを各種1体ずつ並べる",
         "nowActions": [
@@ -1231,7 +1231,7 @@
         ],
         "passivePriority": "Lv36でリスペック。成長する群れ（Growing Swarm）と指揮スキルのクールダウン回復が最優先。不死のアルコン（Archon of Undeath）、恐怖の君主（Lord of Horrors）、あなたの命ずるがままに（At Your Command）、パペットマスター（Puppet Master）、巨大な一団（Gigantic Following）を取る。余った能力値は筋力を優先。",
         "replaceGear": "クロスボウ前提の装備から、ミニオンスキルレベルと筋力の装備へ総入れ替えする。",
-        "supports": "サポーティングファイヤー（Supporting Fire）：ファイヤーアチューンメント（Fire Attunement）、マルチショット II（Multishot II）、命令 I（Bidding I）、招集（Muster）が移行時の必須枠（原典のジェム刻印優先度）。単体はスケルトンスナイパー（Skeletal Sniper）の指揮スキル（ガスアロー（Gas Arrow））を、ファイヤーアチューンメントで点火して使う。セプターのオーラは溢れる魔力の加護 II（Upwelling II）とクラリティ II（Clarity II）が優先。デバフはエレメンタルウィークネス（Elemental Weakness）とフロストボム（Frost Bomb）。",
+        "supports": "サポーティングファイヤー（Supporting Fire）：ファイヤーアチューンメント（Fire Attunement）、マルチショット II（Multishot II）、命令 I（Bidding I）、招集（Muster）が移行時の必須枠（原典のジェム刻印優先度）。単体はスケルトンスナイパー（Skeletal Sniper）の指揮スキル（ガスアロー（Gas Arrow））を、ファイヤーアチューンメントで点火して使う。セプターのオーラはクラリティ II（Clarity II）が優先。（溢れる魔力の加護 II（Upwelling II）は1.0で入手不可のため外します。代替は1.0で再検討中です。）デバフはエレメンタルウィークネス（Elemental Weakness）とフロストボム（Frost Bomb）。",
         "transitionCondition": "キャンペーン終了と、包み込む夜明け（Enfolding Dawn）の購入資金（高貴なオーブ（Exalted Orb））の確保。"
       },
       {
@@ -1246,7 +1246,7 @@
         ],
         "passivePriority": "不死のアルコン（Archon of Undeath）関連のノードを揃えていく。揃うと単体火力がサポーティングファイヤー側に寄り、スケルトンスナイパー（Skeletal Sniper）を減らせるようになる。",
         "replaceGear": "包み込む夜明け（Enfolding Dawn）→メギノルドのベルト（Meginord's Girdle）の順に購入する。",
-        "supports": "サポーティングファイヤー（Supporting Fire）の命令（Bidding）は、単体寄りの命令 II（Bidding II）か、殲滅が安定する命令 III（Bidding III）かを好みで選ぶ。スケルトンブルート（Skeletal Brute）はアーマー破壊 III（Armour Break III）でアーマーを割り、ボスへの威嚇も担う。",
+        "supports": "サポーティングファイヤー（Supporting Fire）の命令（Bidding）は、単体寄りの命令 II（Bidding II）か、殲滅が安定する命令 III（Bidding III）かを好みで選ぶ。スケルトンブルート（Skeletal Brute）はボスへの威嚇も担う。（アーマー破壊 III（Armour Break III）は1.0で入手不可のため外します。代替は1.0で再検討中です。）",
         "transitionCondition": "Red Maps到達と、トレンチティンバー（Trenchtimbre）やお告げのセプター（Omen Sceptre）への更新資金。"
       },
       {
@@ -1276,7 +1276,7 @@
         ],
         "passivePriority": "支配（Dominion）のインスタレーションが最優先（不死のアルコン（Archon of Undeath）の回復期間が消え、ほぼ常時維持できる）。英雄の悲劇（Heroic Tragedy）のブラックサイストレーニング（Black Scythe Training）で筋力がESに変換され、カオスイノキュレーション（Chaos Inoculation）と組み合わせてES 10,000超を狙う。ジャイアンズブラッド（Giant's Blood）でチョーバー・チェバー（Chober Chaber）を片手で持つ。",
         "replaceGear": "ライフ系モッドをESへ総入れ替え。Min-Maxではメイジブラッド（Mageblood）とジクアニの命題（Jiquani's Thesis）まで視野に入れる。",
-        "supports": "ヴォラナの包囲（Vorana's Siege）で範囲と孤立した敵へのダメージを伸ばす。ウール・ネトルの抱擁（Uul-Netol's Embrace）は物理ダメージの40%を混沌として追加する強力なリネージサポート（高額なMin-Max枠）。ミニオン側はアマナムの十分の一税（Amanamu's Tithe）、テクロッドの復讐（Tecrod's Revenge）、ブルータスの脳（Brutus' Brain）、彼女の宣言（Her Declaration）で詰める。",
+        "supports": "ヴォラナの包囲（Vorana's Siege）で範囲と孤立した敵へのダメージを伸ばす。ウール・ネトルの抱擁（Uul-Netol's Embrace）は物理ダメージの40%を混沌として追加する強力なリネージサポート（高額なMin-Max枠）。ミニオン側はアマナムの十分の一税（Amanamu's Tithe）、テクロッドの復讐（Tecrod's Revenge）、彼女の宣言（Her Declaration）で詰める。（ブルータスの脳（Brutus' Brain）は1.0で入手不可のため外します。代替は1.0で再検討中です。）",
         "transitionCondition": "完成形。以後はジュエルのモッド（ES最大値、ESリチャージ開始速度）と各装備の最大ロール化を詰める（ジュエルにクリティカル率は付かなくなりました）。"
       }
     ],
