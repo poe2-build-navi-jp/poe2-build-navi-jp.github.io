@@ -2,10 +2,10 @@
  {
   "path": "/guides/poe2-0-5-5-builds/",
   "publishedAt": "2026-09-12",
-  "kicker": "PATCH 0.5.5 / BUILD GUIDE",
-  "title": "PoE2 0.5.5 おすすめビルド一覧｜初心者向け育成",
-  "description": "PoE2 0.5.5のおすすめビルドを職業・初心者・弓・近接・SSFなどから比較。現在Lvから今やること3つとEndgameまでの育成手順を確認できます。",
-  "h1": "PoE2 0.5.5おすすめビルド一覧",
+  "kicker": "PATCH 1.0.0 / BUILD GUIDE",
+  "title": "PoE2 1.0 おすすめビルド一覧｜初心者向け育成",
+  "description": "PoE2 1.0のおすすめビルドを職業・初心者・弓・近接・SSFなどから比較。現在Lvから今やること3つとEndgameまでの育成手順を確認できます。掲載ビルドは0.5.5の資料で作成したもので、1.0.0では未確認です。",
+  "h1": "PoE2 1.0おすすめビルド一覧",
   "answer": "迷ったら、初心者はミニオン、弓はアイスショット、近接は旋風強襲、SSFはエッセンスドレインから選べます。各ビルドで現在Lvを入力すると、今やること3つを確認できます。",
   "quickActions": [
    "近接・遠距離・召喚など、続けたい戦い方を決める",
@@ -26,9 +26,12 @@
     ]
    },
    {
-    "heading": "0.5.5で最初に確認すること",
+    "heading": "1.0で最初に確認すること",
     "paragraphs": [
-     "0.5.5はForbidden Ritesイベントリーグを含む更新です。イベント開始は公式発表で2026年9月4日13時（PDT）、日本時間9月5日5時と確認しています。",
+     "掲載ビルドは0.5.5の資料で作成したもので、1.0.0で確認済み：0 / 26ビルドです。1.0での再確認が済むまでは、0.5.5の育成手順を目安として使い、1.0のビルド対応状況ページで確認状況を見てください。",
+     "現行リーグはConquerors of Wraeclastです。2026年12月12日（日本時間）に正式版1.0と同時に始まりました。軍勢を率いて城を攻略する、攻城戦がテーマのリーグです。0.5.5のForbidden Ritesイベントリーグは終了しています。",
+     "キャンペーンはAct 1〜6の全6章になりました。1.0でAct 5・6が追加され、間幕（Interlude）は削除されました。",
+     "新クラスとしてデュエリストとシャドウが加わり、職業は全10職になりました。新アセンダンシーはMaster at Arms・Knight（デュエリスト）、Assassin・Infiltrator（シャドウ）、Abyssal Lich（ウィッチ第4）です。",
      "掲載ビルドは対応パッチ、最終確認日、強み、弱み、8段階ロードマップを分けて表示します。固定DPSや固定相場は同条件で検証できないため掲載していません。"
     ]
    },
@@ -60,8 +63,8 @@
     "url": "/builds/"
    },
    {
-    "label": "Forbidden Rites初心者ガイド",
-    "url": "/guides/forbidden-rites-beginner/"
+    "label": "1.0の始め方を見る",
+    "url": "/poe2-1-0/how-to-start/"
    },
    {
     "label": "1.0のビルド対応状況",
@@ -73,6 +76,11 @@
     "name": "Path of Exile 2公式：Content Update 0.5.0と0.5.5イベント",
     "url": "https://www.pathofexile.com/forum/view-thread/3999858",
     "checkedAt": "2026-09-12"
+   },
+   {
+    "name": "GGG公式：Path of Exile 2 1.0パッチノート",
+    "url": "https://pathofexile2.com/community/post/683",
+    "checkedAt": "2026-12-12"
    }
   ]
  },
@@ -1030,7 +1038,7 @@
     "url": "/poe2-1-0/build-status/"
    },
    {
-    "label": "現在の0.5.5ビルド",
+    "label": "おすすめビルド一覧を見る",
     "url": "/guides/poe2-0-5-5-builds/"
    }
   ],
