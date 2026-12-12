@@ -74,7 +74,7 @@ const connections={
  'act-3-walkthrough':['valuable-drops-early'],
  'act-4-walkthrough':['valuable-drops-act-4'],
  'beginner-currency-farming':['valuable-drops-early','valuable-drops-act-4'],
- 'after-campaign':['interlude-walkthrough','endgame-contents','atlas-progression','waystones-tablets','beginner-currency-farming']
+ 'after-campaign':['act-4-walkthrough','endgame-contents','atlas-progression','waystones-tablets','beginner-currency-farming']
 };
 for(const [slug,targets] of Object.entries(connections)){
  const file=`guides/${slug}/index.html`;let html=await read(file);
