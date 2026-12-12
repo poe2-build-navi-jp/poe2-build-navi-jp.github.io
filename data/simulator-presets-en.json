@@ -190,7 +190,7 @@
         "label": "Endgame Complete (Lineage Supports, Deflection Cap)",
         "mainSkill": "Clear with Shattering Palm and melt bosses with overlapping Storm Wave fissures. Bells are supplied by both Hollow Focus and Tempest Bell",
         "supports": "Lineage supports for Storm Wave: Kaom's Madness adds a fissure; Garukhan's Resolve became a combo finisher in 1.0, requiring 12 combo to use the affected skill (expensive). The finished support setup will be re-checked for 1.0. Vorana's Siege covers both area and single target. Mana is handled with Oisín's Oath. Fragments Of The Past applies Maim and Cold Exposure, but consumes Runewords. Move Rage III to the Shattering Palm side once your gear is ready.",
-        "passivePriority": "Once Chakra of Rhythm plus Rune of Culmination lets Shattering Palm gain 2 combo from a single attack, switch Martial Adept to Hollow Focus Technique. The final ascendancy is Runic Meridians. The Hollowkeeper requires First Principle of the Hollow and First Teachings of the Keeper first. In the late game, fill out the critical nodes.",
+        "passivePriority": "Once Chakra of Rhythm plus Rune of Culmination lets Shattering Palm gain 2 combo from a single attack, switch Martial Adept to Hollow Focus Technique. The final ascendancy is Runic Meridians. The Hollowkeeper requires First Principle of the Hollow and First Teachings of the Keeper first.",
         "gearPriority": "The best weapon is a rare staff with high critical damage bonus and attack speed (in 1.0, the Fists of Stone glove conversion of Way of the Stonefist was weakened. Maximum base critical chance is +2% (previously +3%), attack area of effect is increased by up to 22% (previously 32%), and faster start of Energy Shield Recharge is up to 33% (previously 55%). The critical chance of the Fists of Stone version of Maligaro's Virtuosity is now 25-30% (previously 25-40%). Glove priority will be re-checked for 1.0). An empowered Duality is also an option; choose the damage version for the empowerment. Aim for the 95% Deflection cap eventually, with 2 or more pieces. The amulet should have +3 to melee skills, overall defence and Evasion%, and Spirit helps so you do not have to compromise on Evasion on the body armour. The ideal Heart of the Well has double damage converted to added damage plus Rage on melee hit. Place the Time-Lost Sapphire near Dizzying Hits (the source guide's description as of 0.5.5). Jewel sockets were relocated in 1.0, so the socket position will be re-checked for 1.0.",
         "caution": "Rapid Attacks III became unavailable in 1.0 (the attack-speed support choice will be checked for 1.0) (a single-target damage check item from the source guide's FAQ). Elemental Weakness needs levelling at higher levels and its Intelligence requirement is heavy. The right distance for Storm Wave's overlapping fissures differs for each boss's hitbox, so some of it comes down to experience.",
         "transitionCondition": "The completed form. From here, maximize jewels and each gear piece's rolls and refine critical damage."
@@ -198,7 +198,7 @@
     ],
     "mainSkill": "Storm Wave",
     "path": "/builds/monk/hollow-focus-storm-wave/",
-    "contentRevision": "42c5ffc03881538d"
+    "contentRevision": "6d3aa1b5fa73ef58"
   },
   {
     "id": "monk-infernal-legion-chayula",
@@ -367,12 +367,12 @@
         "passivePriority": "Instilling Dominion is the top priority (it removes Archon of Undeath's recovery period, keeping it up almost permanently). Heroic Tragedy's Black Scythe Training converts Strength to ES, and combined with Chaos Inoculation you aim for over 10,000 ES. Giant's Blood lets you wield Chober Chaber in one hand.",
         "gearPriority": "Maximize ES on the helm, gloves and boots. Chober Chaber is a strict upgrade over Trenchtimbre; aim for a corrupted +4 to all minion skills roll with an 80-85 Intelligence requirement. Morior Invictus requires all elemental resistances and all attributes, with reduced critical damage taken as the optimal third line. Use a Raven-Touched Shard to put Gigantic Following on the helm, and Cadigan's Epiphany for another instillation on the gloves.",
         "caution": "Heroic Tragedy must bear the 'Vorana' inscription (the numbers do not matter). If you do not have a Megalomaniac with Growing Swarm, path to Growing Swarm the normal way.",
-        "transitionCondition": "Finished form. From here, refine jewel mods (maximum ES, faster start of ES Recharge) and max out the rolls on each piece of gear (minion critical mods will be re-checked for 1.0)."
+        "transitionCondition": "Finished form. From here, refine jewel mods (maximum ES, faster start of ES Recharge) and max out the rolls on each piece of gear (jewels no longer roll critical strike chance)."
       }
     ],
     "mainSkill": "Supporting Fire",
     "path": "/builds/mercenary/supporting-fire-tactician/",
-    "contentRevision": "150aef18bf2e5d40"
+    "contentRevision": "a6b43087b2fc52dc"
   },
   {
     "id": "ranger-glacial-lance-deadeye",
@@ -405,8 +405,8 @@
       },
       {
         "label": "After the First Trial to Campaign End (Glacial Lance Switch)",
-        "mainSkill": "Glacial Lance. Summon Mirage Deadeye by attacking and Mirage Archer with a dodge roll.",
-        "supports": "Mirage Archer requires a tier 8 Spirit gem (per poe2db; the source guide lists Tier 7+). For bosses, place War Banner, apply Freezing Mark with Pounce, then freeze with Arctic Howl once the freeze is prepared and trigger Raging Cry. Fire Barrage with Frenzy Charges from Combat Frenzy.",
+        "mainSkill": "Glacial Lance. Summon Mirage Deadeye by attacking and Projected Mirage (formerly Mirage Archer) with a dodge roll.",
+        "supports": "Projected Mirage (formerly Mirage Archer) requires a tier 8 Spirit gem (per poe2db; the source guide lists Tier 7+). For bosses, place War Banner, apply Freezing Mark with Pounce, then freeze with Arctic Howl once the freeze is prepared and trigger Raging Cry. Fire Barrage with Frenzy Charges from Combat Frenzy.",
         "passivePriority": "Ascendancy order: Mirage Deadeye → Gathering Winds → Called Shots → Avidity (per the source guide). Keep prioritising damage on the tree.",
         "gearPriority": "Use a Shrine Sceptre (resistances) or an Omen Sceptre (boss critical chance). Attack speed and damage on the weapon set 2 talisman scale Pounce and Arctic Howl (lower priority). Fill attribute and resistance gaps with runes.",
         "caution": "Pounce requires a talisman in the weapon set 2 off-hand. Use both Mirages on cooldown.",
@@ -442,7 +442,7 @@
     ],
     "mainSkill": "Glacial Lance",
     "path": "/builds/ranger/glacial-lance-deadeye/",
-    "contentRevision": "d030c06c6fe6050e"
+    "contentRevision": "a2211da37b0e0d52"
   },
   {
     "id": "monk-lightning-minion-chayula",
@@ -475,7 +475,7 @@
       },
       {
         "label": "Early Mapping (Spark Spectres)",
-        "mainSkill": "Replace the Vaal Guard with a Powered Zealot or Chaos Zealot Spectre that casts Spark. Powered Zealots can be found inside maps, Chaos Zealots sometimes in the Trial of Chaos. You support the army with Pain Offering and Despair (per the source guide).",
+        "mainSkill": "Replace the Vaal Guard with a Powered Zealot or Chaos Zealot Spectre that casts Spark. Powered Zealots can be found inside maps, Chaos Zealots sometimes in the Trial of Chaos. You support the army with Pain Offering and Despair (per the source guide). Powered Zealots and Chaos Zealots cast Spark, so they are spell-based; the 1.0 Spectre spell damage reduction of about 55% (at gem level 20) hits them directly. Whether to switch will be checked for 1.0.",
         "supports": "Before switching, cut Wildshards II and Pierce III first. Spend the first Perfect Jeweller's Orb on Bind Spectre. Replace the Skeletal Storm Mage with Wardbound Minions and combine it with Warding Rune of Bodyguards to give your minions Onslaught. Refutation is unavailable in 1.0. The procedure for giving minions Onslaught and blocking will be checked for 1.0.",
         "passivePriority": "Take Enhanced Barrier, Mindful Awareness and Spectral Ward to raise ES and evasion, and The Soul Meridian to reduce minion Spirit reservation. Anoint the amulet with Essence Infusion (per the source guide).",
         "gearPriority": "Get Alpha's Howl. It greatly increases Spirit and doubles your Presence radius while using Selfless Remnants and Waking Dream. A +2 to Minion Skills helmet can substitute if it is better. Prioritise reservation efficiency and movement speed on Bones of Ullr. Runeforge Enfolding Dawn (per the source guide).",
@@ -512,7 +512,7 @@
     ],
     "mainSkill": "A minion army build whose main damage comes from Spectres bound with Bind Spectre. Late in the campaign a bomb-throwing Vaal Guard carries the damage; from mapping onward, Powered Zealot/Chaos Zealot Spectres casting Spark take over, while Waking Dream's violet flame is passed to the minions with Selfless Remnants to stack added chaos damage.",
     "path": "/builds/monk/lightning-minion-chayula/",
-    "contentRevision": "17d08dbc5813c6e3"
+    "contentRevision": "3fd4f7c9a8cfeb11"
   },
   {
     "id": "ranger-twister-deadeye",
@@ -566,7 +566,7 @@
         "mainSkill": "The critical Twister + Barrage setup. Generate power charges with Spear Stab + Ailith's Chimes and extend them with Charge Regulation.",
         "supports": "Barrage: Perpetual Charge, then Rapid Casting II, then Heightened Charges, then Cooldown Recovery II, then Efficiency II. Twister: Retreat, then Acceleration, then Rakiata's Flow, then Deliberation, then Salvo. Once you socket Olroth's Conviction, remove Salvo from Twister. Whirling Slash: Rage III, then Blazing Critical. (Inexorable Critical II is unavailable in 1.0, so it is removed. An alternative will be checked for 1.0.) Spear Stab: Culmination II, then Ailith's Chimes, then Charge Profusion, then Rage III. See the source guide's planner for the exact slots.",
         "passivePriority": "The balance of Evasion/Deflection nodes will be re-checked for 1.0. Deflection nodes become serious with a body armour of 1500 or more Evasion. Use Heart of the Well's 'gain damage as fire' to balance Trinity. Put '% increased Energy Shield' on rare Sapphires.",
-        "gearPriority": "The top priority is Olroth's Conviction, which lets you use Barrage 3 times per cooldown. Weapons are high-physical-damage spears. Aim for 10% or more critical chance on The Ordained. A sceptre with Sacred Flame is the maximum-damage option. In 1.0, Rakiata's Flow was changed to support only empowered spells or attacks. Whether Twister counts as 'empowered' will be checked for 1.0. Until that check is done, adopting Rakiata's Flow and the caution about using it with Sacred Flame will be re-checked for 1.0. For balancing Trinity, choose from Guiding Palm of the Eye, Guiding Palm of the Heart, or Guiding Palm of the Mind. Uhtred's Sidereus and the Runeforged Sekhema's Sandals are also candidates.",
+        "gearPriority": "The top priority is Olroth's Conviction, which lets you use Barrage 3 times per cooldown. (In 1.0, the cost changed from additional Runic Ward equal to 100% of your life and mana costs to +500 Runic Ward.) Weapons are high-physical-damage spears. Aim for 10% or more critical chance on The Ordained. A sceptre with Sacred Flame is the maximum-damage option. In 1.0, Rakiata's Flow was changed to support only empowered spells or attacks. Whether Twister counts as 'empowered' will be checked for 1.0. Until that check is done, adopting Rakiata's Flow and the caution about using it with Sacred Flame will be re-checked for 1.0. For balancing Trinity, choose from Guiding Palm of the Eye, Guiding Palm of the Heart, or Guiding Palm of the Mind. Uhtred's Sidereus and the Runeforged Sekhema's Sandals are also candidates.",
         "caution": "When using Sacred Flame together with Rakiata's Flow, keep the boss away from you when using Twister (they cancel each other out). Trinity has a breakpoint at Lv23 for '+1% more elemental damage', so reach it with Uhtred's Augury or Uhtred's Omen. Garukhan's Resolve became a combo finisher in 1.0, requiring 12 combo to use the affected skill. The assessment 'strongest for damage' is removed, and the rotation and assessment will be re-checked for 1.0.",
         "transitionCondition": "Reach the point where you can spend currency on expensive completed-build gear such as Mageblood or Headhunter."
       },
@@ -582,7 +582,7 @@
     ],
     "mainSkill": "Twister",
     "path": "/builds/ranger/twister-deadeye/",
-    "contentRevision": "8a1ece4517201d08"
+    "contentRevision": "02bc1b92b0ba201a"
   },
   {
     "id": "monk-minion-chayula",
@@ -671,7 +671,7 @@
         "supports": "Give Glacial Cascade Concentrated Area and Rage I. Give Frozen Locus Ice Bite. Give Herald of Ice Magnified Area.",
         "passivePriority": "Rush to Hollow Palm Technique as fast as possible. Take efficient early damage nodes along the way, and enough attributes to meet gear and gem requirements (per the source guide).",
         "gearPriority": "A magic or rare quarterstaff with high DPS. Boots with 10% or more movement speed. Helmet, body armour and belt with plenty of Life. You may use an Artificer's Orb to socket the weapon and reinforce it with Lesser Runes (per the source guide).",
-        "caution": "Most of Glacial Cascade's damage comes from the final big spike. To break Frozen Locus in one hit, land the big spike on it. Consuming a freeze adds a 250% or 425% damage multiplier (per the source guide).",
+        "caution": "Most of Glacial Cascade's damage comes from the final big spike. To break Frozen Locus in one hit, land the big spike on it. Consuming a freeze adds a 250% or 345% damage multiplier (per the source guide).",
         "transitionCondition": "Take Hollow Palm Technique at level 13 and continue through Act 1."
       },
       {
@@ -722,7 +722,7 @@
     ],
     "mainSkill": "Oil Barrage consumes Power Charges to fire chaining, forking and Nova projectiles. Generate Power Charges by consuming Hollow Focus bells and slain enemies' corpses with Devour. Level with Frozen Locus and Glacial Cascade early on, switch to Storm Wave from Act 2, and change to Oil Barrage in Early Maps.",
     "path": "/builds/monk/oil-barrage/",
-    "contentRevision": "76fe31eed02ea384"
+    "contentRevision": "373e9b3d58957b47"
   },
   {
     "id": "druid-frostbolt-comet-oracle",
@@ -1081,17 +1081,17 @@
       },
       {
         "label": "Lv31〜40",
-        "mainSkill": "Kelari's Deception + Kelari's Brutality. Add Ruzhan's Trap from level 40.",
+        "mainSkill": "Kelari's Deception + Kelari's Brutality. Add Ruzhan's Gambit from level 40.",
         "supports": "Consider adding Muster at level 36. Check Ruzhan's supports in the original when switching.",
         "passivePriority": "Continue the original Act 3–Act 4 staged trees.",
         "gearPriority": "Armour, Life, resistances and required attributes.",
-        "caution": "Ruzhan's Trap is for level 40 onward. Do not remove your existing damage tools prematurely.",
-        "transitionCondition": "Reach level 40 and use Ruzhan's Trap at the start of combat."
+        "caution": "Ruzhan's Gambit is for level 40 onward. Do not remove your existing damage tools prematurely.",
+        "transitionCondition": "Reach level 40 and use Ruzhan's Gambit at the start of combat."
       },
       {
         "label": "Level 41 to campaign completion",
-        "mainSkill": "Place Ruzhan's Trap at the start, using Kelari's Deception and Kelari's Brutality between casts.",
-        "supports": "Use the original Act 4+ setup for Ruzhan's Trap and check Kelari's supports at the same stage.",
+        "mainSkill": "Place Ruzhan's Gambit at the start, using Kelari's Deception and Kelari's Brutality between casts.",
+        "supports": "Use the original Act 4+ setup for Ruzhan's Gambit and check Kelari's supports at the same stage.",
         "passivePriority": "Use the Act 4+ minion staged tree and connect it to the post-campaign defensive setup.",
         "gearPriority": "Armour, Life, elemental resistances and useful minion stats.",
         "caution": "Command order differs between ordinary enemies and bosses. Usually prioritise the trap; against tough enemies, follow Kelari's Brutality with Deception.",
@@ -1099,7 +1099,7 @@
       },
       {
         "label": "Starting maps",
-        "mainSkill": "Ruzhan's Trap + Kelari's commands. Add a mapping Spectre only when its requirements are met.",
+        "mainSkill": "Ruzhan's Gambit + Kelari's commands. Add a mapping Spectre only when its requirements are met.",
         "supports": "For Kelari, start with Bidding II, Muster and Hulking Minions, then check remaining slots in the current original setup. Move Ruzhan to the original Mapping setup too.",
         "passivePriority": "Move to the starting-maps minion and defence tree. Do not switch straight to the finished tree before obtaining the gear.",
         "gearPriority": "Stabilise resistances and defences first, then improve minion gem levels, damage and attack speed.",
@@ -1108,7 +1108,7 @@
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "Build around Ruzhan's Trap with Kelari's commands, using Bind Spectre to assist clearing.",
+        "mainSkill": "Build around Ruzhan's Gambit with Kelari's commands, using Bind Spectre to assist clearing.",
         "supports": "Original candidates include Bidding II, Muster and Hulking Minions for Kelari; and Bidding III, Muster, Long Fuse II, Hulking Minions and Magnified Area II for Ruzhan.",
         "passivePriority": "Progress to the Endgame minion and Energy Shield stage. Change defensive setups only after obtaining the equipment.",
         "gearPriority": "Maximum Energy Shield, Energy Shield from your Focus, minion critical strikes and damage, recharge and resistances.",
@@ -1117,7 +1117,7 @@
       },
       {
         "label": "Completed endgame setup",
-        "mainSkill": "Combine Ruzhan's Trap and Kelari's commands with Spectres chosen for a verified purpose.",
+        "mainSkill": "Combine Ruzhan's Gambit and Kelari's commands with Spectres chosen for a verified purpose.",
         "supports": "Match the original's finished Kelari and Ruzhan candidates, adjusting for equipment and Spirit allocation.",
         "passivePriority": "Use the current Endgame staged tree as a baseline and adjust for missing Energy Shield, minion stats and resistances.",
         "gearPriority": "Minion gem levels, maximum Energy Shield, Energy Shield from your Focus, minion damage, recharge and resistances.",
@@ -1127,7 +1127,7 @@
     ],
     "mainSkill": "Kelari's Deception / Ruzhan's Trap",
     "path": "/builds/sorceress/sand-and-fire/",
-    "contentRevision": "9f5f33440991f4f5"
+    "contentRevision": "7c7bce4ab35b2dac"
   },
   {
     "id": "huntress-companion",
@@ -1231,7 +1231,7 @@
     "stages": [
       {
         "label": "Levels 1-21 (Crossbow Leveling)",
-        "mainSkill": "Progress with a crossbow. Flash Grenade is the leveling mainstay, Explosive Grenade is single-target for bosses you have stopped in place, Frost Bomb supports against bosses, and Crossbow Shot fills in as the basic attack",
+        "mainSkill": "Progress with a crossbow. Flash Grenade is the leveling mainstay, Explosive Grenade is single-target for bosses you have stopped in place, Frost Bomb supports against bosses, and Crossbow Shot fills in as the basic attack. Crossbows were fully reworked in 1.0. Each grenade consumes 1 cooldown, and extra grenades are fired in a burst. Ammo skill costs are paid on use. Which grenades to use and in what order will be re-checked for 1.0.",
         "supports": "Attach area-expanding supports/runes to Flash Grenade (per Zizaran's video summary; check the original Maxroll planner for the exact gem setup).",
         "passivePriority": "Use the pre-transition offensive tree. Follow the original leveling tree (planner).",
         "gearPriority": "Flat added damage, Life and resistances. Minimal gear is fine (per Zizaran's video summary).",
@@ -1251,7 +1251,7 @@
         "label": "Act 3 to Campaign End (Army Online)",
         "mainSkill": "With The Natural Order, Tame Beast can capture unique beasts. Build your army around Mighty Silverfist as the lead candidate, plus Wolf Pack and skeletal minions. You support with Pain Offering, Mark for Death and Charged Mark",
         "supports": "Skeletal minions also serve as the target for Pain Offering (per the U4GM summary). Keep the companion support approach from the transition stage.",
-        "passivePriority": "Second ascendancy point: The Natural Order. Third: The Catha's Balance, which adds 60% of your main-hand weapon damage to your companions (order per Switchblade Gaming).",
+        "passivePriority": "Second ascendancy point: The Natural Order. Third: The Mórrigan's Balance (renamed in 1.0; formerly The Catha's Balance), which adds 60% of your main-hand weapon damage to your companions (order per Switchblade Gaming).",
         "gearPriority": "Balance +minion skill levels (helmet and sceptre), Spirit, Life and resistances.",
         "caution": "Only one Tamed Beast (unique beast) can accompany you at a time (The Natural Order, poe2db). Getting the companion you want (such as Mighty Silverfist or a beast with a Haste aura) takes targeted farming (a drawback in Zizaran's video summary).",
         "transitionCondition": "Finish the campaign with your army roster assembled and ready for maps."
@@ -1286,7 +1286,7 @@
     ],
     "mainSkill": "An army of a unique beast captured with Tame Beast, the Wild Protector bear, Wolf Pack and skeletal minions",
     "path": "/builds/huntress/minion-spirit-walker/",
-    "contentRevision": "e06e757d6969725e"
+    "contentRevision": "14d5dd009646dacc"
   },
   {
     "id": "ranger-ice-shot-deadeye",
@@ -1434,7 +1434,7 @@
       },
       {
         "label": "Starting maps",
-        "mainSkill": "Around level 67, decide whether to switch from Vaal Guard Spectre to Powered Zealot.",
+        "mainSkill": "Around level 67, decide whether to switch from Vaal Guard Spectre to Powered Zealot. (If Powered Zealot is spell-based, the 1.0 Spectre spell damage reduction of about 55% hits it directly. Whether it is spell- or attack-based will be checked for 1.0. Until the check is done, hold off on switching and keep the Vaal Guard setup as the default.)",
         "supports": "Follow the source guide's Lvl 67 - Powered Zealot Swap, Lvl 70 and Lvl 75 setups in order.",
         "passivePriority": "Follow the Lvl 67, 70 and 75 passive trees in order.",
         "gearPriority": "Minion levels, Spirit, Energy Shield, block, elemental resistances and movement speed.",
@@ -1443,7 +1443,7 @@
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "A Spectre setup including Powered Zealot.",
+        "mainSkill": "A Spectre setup including Powered Zealot. (If Powered Zealot is spell-based, the 1.0 Spectre spell damage reduction of about 55% hits it directly. Whether it is spell- or attack-based will be checked for 1.0.)",
         "supports": "Gradually update to the source guide's Lvl 80, Lvl 85 and Lvl 90 setups.",
         "passivePriority": "Follow the Lvl 80, 85 and 90 passive trees in order.",
         "gearPriority": "Minion levels, Spirit, Energy Shield, block, resistances and modifiers that benefit minions.",
@@ -1454,7 +1454,7 @@
         "label": "Completed endgame setup",
         "mainSkill": "Use the Sniper/Spectre army as your main damage source, with Flame Wall and Exposure support as needed.",
         "supports": "Compare the source guide's Day 4, Day 6 and Final Update versions, and use only the setup matching your chosen gear stage.",
-        "passivePriority": "Use the Final Update for 0.5 tree as your baseline and adjust for missing equipment.",
+        "passivePriority": "The tree was fully rebuilt in 1.0, so the 0.5 tree no longer works. A new tree plan will be made for 1.0.",
         "gearPriority": "Upgrade minion levels, Spirit, Energy Shield, block and resistances in order of need.",
         "caution": "Do not mix Final Update gear and trees with earlier stages without a plan. Minion AI and visual clarity remain weaknesses.",
         "transitionCondition": "After completing the setup, address Spirit, minion damage and your own defences one bottleneck at a time."
@@ -1462,7 +1462,7 @@
     ],
     "mainSkill": "Skeletal Sniper / Spectre",
     "path": "/builds/witch/minion-infernalist/",
-    "contentRevision": "9dddf836d5076bf3"
+    "contentRevision": "adf2310b1b4790bd"
   },
   {
     "id": "druid-plant-oracle",
@@ -1887,7 +1887,7 @@
         "label": "Completed endgame setup",
         "mainSkill": "Prepare whirlwinds with Whirling Slash, enhance the next attack with Ice-Tipped Arrows and Barrage, then fire Twister.",
         "supports": "Match supports to the endgame stage you are using, upgrading gradually as you obtain them.",
-        "passivePriority": "Check the source's endgame tree and align critical strikes, cold damage, attack speed and Evasion-based defences with the same stage.",
+        "passivePriority": "The source's endgame tree no longer works in 1.0. Scale cold damage and attack speed, and rebuild the setup around Evasion-based defences for 1.0. The critical strike chance target will be set again for 1.0.",
         "gearPriority": "A strong spear, required Spirit, resistances, Evasion and Life or Energy Shield. Consider optional uniques after completing your basic equipment.",
         "caution": "Unverified in 1.0. Recheck patch notes and stage-by-stage sources after the full release.",
         "transitionCondition": "Have the chosen 0.5.5 stage in place and be able to compare changes in game."
@@ -1895,7 +1895,7 @@
     ],
     "mainSkill": "Twister",
     "path": "/builds/huntress/twister-spirit-walker/",
-    "contentRevision": "951ab4db9f5741bb"
+    "contentRevision": "3e8764f262f07b34"
   },
   {
     "id": "sorceress-spark-stormweaver",

@@ -12,7 +12,7 @@ for(const slug of ['shadow','duelist','campaign','conquerors-of-wraeclast','bala
  assert.equal(d.querySelectorAll('h1').length,1,path);
  const faq=[...d.querySelectorAll('script[type="application/ld+json"]')].map(s=>JSON.parse(s.textContent)).flat().filter(s=>s['@type']==='FAQPage');
  if(source.faq?.length){assert.equal(faq.length,1,path+' FAQ schema after reading-layout regeneration');assert.equal(faq[0].mainEntity.length,source.faq.length,path+' FAQ questions');}
- assert(d.querySelector('main').textContent.includes('対象：1.0発表情報（公開前）'),path+' version label');
+ assert(d.querySelector('main').textContent.includes('対象：1.0発表情報（2026年12月12日公開済み）'),path+' version label');
  assert(!/発表内容：ExileConの後に追記|アセンダンシーの名前と内容/.test(d.querySelector('main').textContent),path+' stale reveal');
  for(const a of d.querySelectorAll('main a[href^="/poe2-1-0/"]'))await read(a.getAttribute('href').slice(1).split('#')[0]+'index.html');
  assert(source.sources.some(s=>s.checkedAt==='2026-11-15'&&s.url.includes('pathofexile.com')),path+' primary evidence');

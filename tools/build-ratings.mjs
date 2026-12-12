@@ -27,6 +27,7 @@ export const AXIS_SCOPE={
 // comparable performance measurements and must not be rendered as such.
 export const evidenceLabel=(axis,evidence)=>{
  if(axis==='beginner'){
+  if(evidence?.underReview)return '1.0で再確認中';
   const count=BEGINNER_CHECKS.filter(([key])=>evidence.checks[key]===true).length;
   return count?`確認済み条件 ${count}/4`:'確認できた条件なし';
  }
