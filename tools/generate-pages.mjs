@@ -13,7 +13,7 @@ const baseUrl = "https://poe2-build-navi-jp.github.io";
 const escapeHtml = (value) => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 const publicBuilds = builds.filter((build) => build.status !== "draft");
 const statusLabels = {
-  verified: "Lv1〜Endgameの主要情報を確認済み",
+  verified: "Lv1〜Endgameの主要情報（0.5.5の資料）を確認済み",
   partial: "一部の段階を確認中（不足箇所は各段階に表示）",
   "needs-review": "対応パッチ変更箇所を再確認中",
   draft: "下書き"

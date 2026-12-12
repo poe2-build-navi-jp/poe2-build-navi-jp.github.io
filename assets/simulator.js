@@ -9,14 +9,14 @@ const clone = value => structuredClone(value);
 const libraryEvent=(type,detail=null)=>window.dispatchEvent(new window.CustomEvent('poe2:'+type,{detail}));
 const [presets,exampleData] = await loadCatalogs();
 let localization={names:{}},equipmentCatalog,routeCatalog,passiveIcons,editorCatalogPromise;
-async function loadCatalogs(){for(;;){try{return await Promise.all(['/data/simulator-presets.json?v=5090bd6c89','/data/simulator-examples.json?v=4d39594736'].map(async url => {
+async function loadCatalogs(){for(;;){try{return await Promise.all(['/data/simulator-presets.json?v=2f08e4a43a','/data/simulator-examples.json?v=4d39594736'].map(async url => {
  const r=await fetch(url);if(!r.ok)throw Error('ビルド一覧を読み込めません。再試行してください。');return r.json();
 }));}catch(error){$('sim-catalog-error').hidden=false;$('sim-catalog-message').textContent=error.message;await new Promise(resolve=>{$('sim-catalog-retry').onclick=resolve;});$('sim-catalog-error').hidden=true;}}}
 const trackSim=(name,extra={})=>{if(typeof window.gtag==='function')window.gtag('event',name,{page_path:location.pathname,...(selectedPreset?{build_id:selectedPreset.id}:{}),...extra});};
 let sharedReadOnly=false,incomingLevel=null,stageBackup=null,auditSequence=0,readyGeneration=0,entrySource='chooser';
 let names=localization.names;
 function loadEditorCatalogs(){
- return editorCatalogPromise ||= Promise.all([Promise.all(['/data/simulator-localization.json?v=09aeaef6af','/data/simulator-equipment.json?v=846e3f9450','/data/simulator-routes.json?v=856fb198d8'].map(async url=>{const response=await fetch(url);if(!response.ok)throw Error('編集用データを読み込めません。「再試行」を押してください。');return response.json();})),fetch('/data/passive-icons.json?v=e00312e664').then(response=>response.ok?response.json():null).catch(()=>null)]).then(([values,icons])=>{[localization,equipmentCatalog,routeCatalog]=values;passiveIcons=icons;names=localization.names;}).catch(error=>{editorCatalogPromise=null;throw error;});
+ return editorCatalogPromise ||= Promise.all([Promise.all(['/data/simulator-localization.json?v=e3367dfb52','/data/simulator-equipment.json?v=846e3f9450','/data/simulator-routes.json?v=856fb198d8'].map(async url=>{const response=await fetch(url);if(!response.ok)throw Error('編集用データを読み込めません。「再試行」を押してください。');return response.json();})),fetch('/data/passive-icons.json?v=e00312e664').then(response=>response.ok?response.json():null).catch(()=>null)]).then(([values,icons])=>{[localization,equipmentCatalog,routeCatalog]=values;passiveIcons=icons;names=localization.names;}).catch(error=>{editorCatalogPromise=null;throw error;});
 }
 const label=name=>name==='Soul Crystal: {0}'?'ソウルクリスタル（召喚対象を設定）':name==='Companion: {0}'?'コンパニオン（召喚対象を設定）':name==='Spectre: {0}'?'スペクター（召喚対象を設定）':names[name] || name;
 const nodeStats=node=>passiveDescriptions(node,localization,plan?.request.attribute_choices || {},!plan?.request.tree_version||plan.request.tree_version==='1_0');
