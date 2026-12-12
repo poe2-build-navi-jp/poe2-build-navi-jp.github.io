@@ -22,7 +22,7 @@ const ALIASES={build:['ビルド'],dps:['DPS'],'skill-gem':['スキルジェム'
 const patterns=Object.fromEntries(Object.entries(ALIASES).map(([slug,words])=>[slug,new RegExp(words.map(w=>/^[A-Za-z]+$/.test(w)?`(?<![A-Za-z])${w}(?![A-Za-z])`:w).join('|'))]));
 const TROUBLE=[['すぐ死ぬ','/guides/why-i-die/'],['火力が出ない','/guides/increase-damage/'],['マナが足りない','/guides/mana-problem/'],['ボスに勝てない','/guides/cant-beat-boss/'],['周回が遅い','/guides/slow-mapping/'],['装備の更新','/guides/gear-upgrade/']];
 const BASICS=[['スキルジェム','/guides/skill-gems/'],['サポートジェム','/guides/support-gems/'],['装備の見方','/guides/equipment-basics/'],['キャンペーン終了後','/guides/after-campaign/']];
-const ACTS=[['Act 1','/guides/act-1-walkthrough/'],['Act 2','/guides/act-2-walkthrough/'],['Act 3','/guides/act-3-walkthrough/'],['Act 4','/guides/act-4-walkthrough/'],['間幕','/guides/interlude-walkthrough/']];
+const ACTS=[['Act 1','/guides/act-1-walkthrough/'],['Act 2','/guides/act-2-walkthrough/'],['Act 3','/guides/act-3-walkthrough/'],['Act 4','/guides/act-4-walkthrough/']];
 const ACT_LINKS=ACTS.map(([label,url])=>[`${label}攻略`,url]);
 const HUB_LINKS=[['Forbidden Rites初心者ガイド','/guides/forbidden-rites-beginner/'],['1.0のビルド対応状況','/poe2-1-0/build-status/']];
 const ACT_HUB_LINKS=ACTS.slice(0,4).map(([label,url])=>[`${label}攻略`,url]);

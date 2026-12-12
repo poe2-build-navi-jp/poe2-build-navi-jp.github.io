@@ -1310,25 +1310,25 @@
       },
       {
         "label": "Lv11〜20",
-        "mainSkill": "ライトニングアロー + ライトニングロッド",
+        "mainSkill": "Lv14まではライトニングアロー + ライトニングロッド。Act 2入場時（Lv14）にアイスショットへ切り替える。",
         "supports": "序盤サポートを継続し、原典のlvl 15-23構成へ進む。",
         "passivePriority": "lvl 1-14からlvl 15-23の段階別ツリーへ進む。",
         "gearPriority": "Lv11の弓更新、Lv16以降の弓とソケット、矢筒のスキルレベル・追加ダメージ。",
         "caution": "原典では序盤の弓に高価な通貨を使い切らず、次の弓更新へ残す方針。",
-        "transitionCondition": "Lv21到達。弓更新用の素材を残し、火力と耐性が維持できている。"
+        "transitionCondition": "Lv21到達。アイスショットへの切替が済み、弓更新用の素材を残し、火力と耐性が維持できている。"
       },
       {
         "label": "Lv21〜30",
-        "mainSkill": "Lv23まではライトニングアロー＋ライトニングロッド。原典のlvl 24-30ではライトニングアローを継続し、凍結の呪印（Freezing Mark）・フリージングサルヴォ（Freezing Salvo）・アイスティップアロー（Ice-Tipped Arrows）などを追加する。",
+        "mainSkill": "アイスショットを主力に進める。原典のlvl 24-30では凍結の呪印（Freezing Mark）・フリージングサルヴォ（Freezing Salvo）・アイスティップアロー（Ice-Tipped Arrows）などを追加する。",
         "supports": "原典は切替用にLv7スキルジェム1個、Lv5または6を2個、サポート4〜5個を案内。Lv7は凍結の呪印（Freezing Mark）を優先し、次のLv7でスナイプを追加。スナイプ：効果範囲集中（Concentrated Area）、好機の幅 I（Window of Opportunity I）、元素武装 II（Elemental Armament II）。",
-        "passivePriority": "lvl 24-30段階別ツリーを使用し、Lv31の切替地点へ接続。",
+        "passivePriority": "lvl 24-30段階別ツリーを使用する。アイスショットへの切替はLv14（Act 2入場時）に済ませている。",
         "gearPriority": "弓、矢筒、ライフ、耐性、移動速度。必要な知性も確認。",
-        "caution": "Lv24の切替先ジェムと必要条件が揃うまでは、現在成立している主力を残す。原典のジェム準備案であり、Lv31のアイスショット切替とは分けて確認する。",
-        "transitionCondition": "Lv31到達。アイスショットと切替後のサポートを用意できる。"
+        "caution": "Lv24の切替先ジェムと必要条件が揃うまでは、現在成立している主力を残す。原典のジェム準備案であり、Lv14のアイスショット切替とは分けて確認する。",
+        "transitionCondition": "Lv31到達。アイスショットと切替後のサポートを用意できている。"
       },
       {
         "label": "Lv31〜40",
-        "mainSkill": "アイスショットへ切替。単体にはスナイプを使用",
+        "mainSkill": "アイスショットを主力に進める。単体にはスナイプを使用",
         "supports": "原典のlvl 31-41では、アイスショットにアタックスピード増加 I（Rapid Attacks I）、元素武装 II（Elemental Armament II）、アイスバイト I（Ice Bite I）を掲載。ヘラルドオブサンダー（Herald of Thunder）をヘラルドオブアイス（Herald of Ice）へ交換する。所持ジェム・Spirit・能力値を確認して移行する。",
         "passivePriority": "lvl 31-41段階別ツリーへ移る。完成ツリーへ一括変更しない。",
         "gearPriority": "冷気または物理の追加アタックダメージ、弓DPS、矢筒、ライフ、耐性。",
@@ -1374,7 +1374,7 @@
     ],
     "mainSkill": "アイスショット",
     "path": "/builds/ranger/ice-shot-deadeye/",
-    "contentRevision": "74eb16e2214b1fd0"
+    "contentRevision": "a05d38bdfd3c2577"
   },
   {
     "id": "witch-minion-infernalist",

@@ -41,7 +41,7 @@ assert.match(mapping.sections[1].bullets[1],/個数だけで復活回数を計�
 assert.doesNotMatch(JSON.stringify(mapping.sections),/6つ以上では通常0回|獲得経験値は50%/);
 assert.doesNotMatch(by('monk-whirling-assault').levelingStages[4].nowActions.join(' '),/マナ不足ならEfficiency IIを使う/);
 const ice=by('ranger-ice-shot-deadeye');
-assert.match(ice.levelingStages[2].mainSkill,/lvl 24-30.*ライトニングアロー.*Freezing Mark/);
+assert.match(ice.levelingStages[2].mainSkill,/lvl 24-30.*Freezing Mark/);
 assert.match(ice.levelingStages[2].nowActions[0],/Lv7ジェム1個.*Lv5または6ジェム2個/);
 assert.match(ice.levelingStages[3].supports,/lvl 31-41.*Herald of Ice/);
 console.log('PASS: baseline exceptions, ES-loss trigger and source-specific transition preparation');
