@@ -3078,8 +3078,8 @@
       "ヒスイの島"
     ],
     "category": "endgame",
-    "version": "0.5.5e",
-    "scope": "2026年10月9日、0.5.5e時点の主要な進行素材・入場アイテム・専用クラフト素材を対象にした辞典です。キャンペーンでも入手する共通素材は、エンドゲームで迷いやすい用途を補足しています。全Uniqueや全通貨の網羅ではありません。GGG公式変更を優先し、アイテム・クエストデータで使用先を照合しました。実ゲームでの操作検証ではなく、操作名は英語UIを併記しています。 リネージュサポートの節は2026年11月11日に0.5.5系の公式変更と現行DBを照合して追加。確率未公開・入手元未確認を区別しています。",
+    "version": "1.0.0（2026-12-13確認）",
+    "scope": "2026年12月13日、1.0.0時点で資料確認。1.0の主要な進行素材・入場アイテム・専用クラフト素材を対象にした辞典です。キャンペーンでも入手する共通素材は、エンドゲームで迷いやすい用途を補足しています。全Uniqueや全通貨の網羅ではありません。GGG公式変更を優先し、アイテム・クエストデータで使用先を照合しました。実ゲームでの操作検証ではなく、操作名は英語UIを併記しています。リネージュサポートの節は2026年11月11日に0.5.5系の公式変更と現行DBを照合して追加し、1.0で追加された13種を追記しました。確率未公開・入手元がDBで空白のものは区別しています。",
     "actions": [
       "拾った名前を目次で探し、Atlas・拠点・装備のどこに使うか確認する",
       "クエスト版、通常版、対象リーグ、必要個数を確かめる",
@@ -3105,7 +3105,7 @@
         "heading": "リネージュサポートの入手方法：通常の未加工サポートとは別",
         "paragraphs": [
           "ラキアタの流れなどのリネージュサポートは、通常の未加工サポートジェムから選んで作る種類ではありません。自力で狙う入手先を調べるか、取引可能なリーグで他プレイヤーから購入します。[source:47]",
-          "2026年11月11日、0.5.5系として確認したDBの77項目は、Global明記21件、特定のボス・コンテンツ明記48件、入手元空欄8件でした。下記はデータ上の入手元であり、全件の実機ドロップ検証や確定入手の保証ではありません。PoE2DBは第三者のゲームデータサイトです。[source:43]"
+          "1.0で13種が追加され、現在は90種です。2026年11月11日、0.5.5系として確認した77項目は、Global明記21件、特定のボス・コンテンツ明記48件、入手元空欄8件でした。下記はデータ上の入手元であり、全件の実機ドロップ検証や確定入手の保証ではありません。PoE2DBは第三者のゲームデータサイトです。1.0で追加された13種は、Darktongue's Reproach、Greatwolf's Bane、Hyrri's Draw、Innocence's Ambition、Lundara's Gale、Meginord's Pride、Ngamahu's Fire、Sevira's Devotion、Sevira's Malice、Silas' Hunger、Sin's Lament、Solerai's Spite、Viridi's Leadです。追加13種の個別の入手元は、1.0.0パッチノートに記載がありません。[source:43][source:49]"
         ],
         "bullets": [],
         "steps": []
@@ -3114,7 +3114,7 @@
         "id": "rakiatas-flow",
         "heading": "ラキアタの流れ：ヒスイの島のマノキを狙う",
         "paragraphs": [
-          "自力で狙う基本の入手先はヒスイの島（The Jade Isles）の選ばれし者、マノキ（Manoki, the Chosen）です。ジェムのDropped byとマップのボスを照合しています。[source:41][source:42]",
+          "自力で狙う基本の入手先はヒスイの島（The Jade Isles）の選ばれし者、マノキ（Manoki, the Chosen）です。ジェムのDropped byとマップのボスを照合しています。[source:41][source:42]ヒスイの島は1.0で失敗可能になり、死亡しすぎると再挑戦できません。[source:49]",
           "確定ドロップではなく、基礎確率・平均必要周回数は確認できません。装備要求レベルやDBのDropLevelを、そのまま最低入場Tierと読み替えないでください。T15必須、Lv79以上・6モッド必須という条件も本ジェムの入手条件としては確認できていません。旧アトラスポイント条件との混同に注意します。[source:42]"
         ],
         "bullets": [],
@@ -3133,7 +3133,7 @@
           "予期せぬ脅威（Jado T2）：マップ完了時5％で近くのアノマリーマップを公開する探索補助。ジェムのドロップ率ではない。[source:44]",
           "語られざる歴史（Jado T4）：リネージュ発見確率35％増加に加え、ピナクルボスのリネージュ率50％増加。ただしピナクルボスが受けるダメージも35％低下して倒しにくくなる。プレイヤーの被ダメージ軽減ではない。[source:44]",
           "マノキはアノマリーの致命的マップボス分類。ピナクル限定の50％やボス硬化をマノキへ適用しない。非ピナクルへ誤適用されていた問題は公式0.5.4bで修正されている。[source:48][source:45]",
-          "increased chanceは基礎確率への増加で、表示数字の確率で落ちるという意味ではない。IIR・数量・ウェイストーンドロップ率がラキアタに与える具体的な影響は、今回確かな根拠を確認できていない。"
+          "increased chanceは基礎確率への増加で、表示数字の確率で落ちるという意味ではない。IIR・数量・ウェイストーンドロップ率がラキアタに与える具体的な影響は、公開されている数値がありません。"
         ],
         "steps": []
       },
@@ -3141,7 +3141,7 @@
         "id": "lineage-anomaly",
         "heading": "アノマリー4種の開放条件と入手元",
         "paragraphs": [
-          "開放手順は現行データ上部を参照。名称からボスを推測せず、入手元を照合します。[source:42][source:43]"
+          "開放手順は現行データ上部を参照。名称からボスを推測せず、入手元を照合します。[source:42][source:43]4つのアノマリーMap（ヒスイの島・廃屋敷・封印された地下室・神聖な貯水池）は1.0で失敗可能になり、死亡しすぎると再挑戦できません。[source:49]"
         ],
         "bullets": [
           "ヒスイの島：嵐の目周辺でカルイビーコンを起動。マノキからラキアタの流れ、カオムの狂気、タウホアの加護、タサリオのリズム。",
@@ -3207,7 +3207,7 @@
         "heading": "入手元が未確定の8種",
         "paragraphs": [
           "セラフの心臓、アービターの射程、ブリーチロードの亀裂、ブリーチロードの融合体、ヴルーンの余波、ヴルーンの必然、メドヴェッドの伐採、オルロスの驕りは、確認したDBの入手元欄が空白でした。空白だけで一般ドロップ・未実装と判断しません。[source:43]",
-          "名前や旧動画だけで特定ボス周回を勧めず、最新の個別データや実際の報酬説明が確認できるまで未確認として分離します。"
+          "名前や旧動画だけで特定ボス周回を勧めることはしません。入手元は、DBの個別データや実際の報酬説明で示されたものだけを案内します。[source:43]"
         ],
         "bullets": [],
         "steps": []
@@ -3230,7 +3230,7 @@
           "使う場所はMap DeviceのMap選択後の枠です。Waystoneを鑑定し、使用可能なTablet枠へ置いて起動します。同種のTabletを複数置けますが、追加コンテンツ不可のMapには使えません。起動前に表示される残り使用回数を確認しましょう。詳しい画面操作はWaystone・Tablet記事へ。[source:1][source:11]"
         ],
         "bullets": [
-          "エクスペディションの石板（Expedition Tablet）は0.5.5時点ではStandardとForbidden Rites向けでした。Forbidden RitesとRunes of Aldurは終了したリーグです。1.0での入手先は、現行リーグでの確認が必要です。[12]",
+          "エクスペディションの石板は0.5.5ではStandardとForbidden Rites向けでした。Forbidden RitesとRunes of Aldurは終了したリーグで、現行リーグはConquerors of Wraeclastです。Expeditionは1.0でもコアコンテンツとして遊べるため、石板も引き続き入手できます。[source:12][source:49]",
           "使えない枠はグレー表示され、残り回数の表示も赤くなります。無理に別の枠へ入れるより、MapとTabletの条件を読み直しましょう。[source:11]"
         ],
         "steps": []
@@ -3240,7 +3240,7 @@
         "heading": "Crisis Fragment：Burning Monolithへの鍵",
         "paragraphs": [
           "初回FortressではWestern Enigma ChamberのCount GeonorからAncient Crisis Fragment、Eastern Enigma ChamberのDoryaniからWeathered Crisis Fragmentを得るクエストです。ボスを倒した後、Ancient Enigmaへ戻って鍵を拾う段階まで確認します。[source:6]",
-          "通常の周回用は3種類です。Iron CitadelからAncient、Copper CitadelからFaded、Stone CitadelからWeatheredを集め、The Burning Monolithで使います。通常CitadelはTier 15以上のWaystoneが入口です。初回の2つのEnigmaと、周回用の3種類を混ぜて数えないようにしましょう。[source:13]"
+          "通常の周回用は3種類です。Iron CitadelからAncient、Copper CitadelからFaded、Stone CitadelからWeatheredを集め、The Burning Monolithで使います。通常CitadelはTier 15以上のWaystoneが入口です。初回の2つのEnigmaと、周回用の3種類を混ぜて数えないようにしましょう。[source:13]1.0ではAncient・Faded・WeatheredのCrisis Fragmentのドロップ率が、TabletのWaystone増加で伸びなくなりました。Waystone自体のWaystone増加は引き続き効きます。[source:49]"
         ],
         "bullets": [],
         "steps": [
@@ -3253,10 +3253,10 @@
         "id": "origin-core",
         "heading": "Origin Spark・Origin Cradle・Origin Core：Origin Towerの装置へ",
         "paragraphs": [
-          "Origin SparkとOrigin Cradleは、Arbiter of Divinityに会うための部品です。初回はPatriarch HallsのPhyx、Matriarch HallsのPhyaを倒し、それぞれのAncient Curiosityを作動させて回収します。通常版Coreにも、SparkとCradleを各1個使うレシピがあります。[source:6][source:2]"
+          "Origin SparkとOrigin Cradleは、Arbiter of Divinityに会うための部品です。初回はPatriarch HallsのPhyx、Matriarch HallsのPhyaを倒し、それぞれのAncient Curiosityを作動させて回収します。通常版Coreにも、SparkとCradleを各1個使うレシピがあります。[source:6][source:2]Patriarch HallsとMatriarch Hallsは1.0で失敗可能になり、死亡しすぎると再挑戦できません。[source:49]"
         ],
         "bullets": [
-          "クエスト版Coreと通常版Coreは用途の段階が違います。0.5.5でFortress全体の完了扱いになるのは、非クエスト版でArbiter of Divinityを倒した時のMap所有者です。初回版へ同じ効果を期待しないでください。[source:12]"
+          "クエスト版Coreと通常版Coreは用途の段階が違います。0.5.5では非クエスト版でArbiter of Divinityを倒すとMap所有者のFortress全体が完了扱いになりましたが、1.0ではその仕組みはなくなりました。Origin CradleとOrigin Sparkのドロップ率も、1.0でTabletのWaystone増加で伸びなくなりました。[source:49]"
         ],
         "steps": [
           "両Hallsのボス撃破とAncient Curiosityの操作を終え、SparkとCradleを持つ。初回の取得にはボス死亡時の立ち会いが必要です。[source:6][source:14]",
@@ -3301,7 +3301,7 @@
         "id": "simulacrum-reflection",
         "heading": "Simulacrum・Raven’s Reflection：霧のマップとThe Withered Willowの鏡へ",
         "paragraphs": [
-          "Simulacrum SplinterはDeliriumで集める破片で、300個が1個のSimulacrumになります。アイテム版Simulacrumは、AtlasでDeliriumの霧に覆われた100%以上DeliriousなMapへ使い、遭遇を追加します。対象Mapの条件を確認してから使いましょう。[source:7][source:17]",
+          "Simulacrum SplinterはDeliriumで集める破片で、300個が1個のSimulacrumになります。アイテム版Simulacrumは、AtlasでDeliriumの霧に覆われた100%以上DeliriousなMapへ使い、遭遇を追加します。対象Mapの条件を確認してから使いましょう。[source:7][source:17]1.0ではSimulacrumの破片がDelirium遭遇の終了まで保留されなくなりました。[source:49]",
           "Grand Mirrorから霧を広げて100%に到達すると現れるSimulacrumと、手持ちのSimulacrumアイテムを使って追加する操作は区別します。現行Simulacrumは7波。完了後のRaven’s ReflectionはThe Withered Willowの鏡へ持っていく次段階の鍵です。[source:18][source:1][source:7]"
         ],
         "bullets": [],
@@ -3315,7 +3315,7 @@
         "id": "king-keys",
         "heading": "An Audience with the King・Head of the King：AtlasからCaer Tarthへ",
         "paragraphs": [
-          "An Audience with the King（王への謁見）は、Ritualで使わなかったTributeを王へ捧げて獲得を進める鍵です。使う場所はAtlasで、Crux of Nothingnessを公開します。そこでThe King in the Mistsを倒すとHead of the Kingが次の進行につながります。[source:1][source:5]"
+          "An Audience with the King（王への謁見）は、Ritualで使わなかったTributeを王へ捧げて獲得を進める鍵です。使う場所はAtlasで、Crux of Nothingnessを公開します。そこでThe King in the Mistsを倒すとHead of the Kingが次の進行につながります。[source:1][source:5]1.0では、Aoifeに会う前にAn Audience with the Kingを拾った場合、クエストがCaer Tarthへ向かうようになりました。[source:49]"
         ],
         "bullets": [],
         "steps": [
@@ -3375,7 +3375,7 @@
           "Sagaは「次に使うLogbook」に効果を付けるアイテムです。Medved、Vorana、Uhtred、OlrothのSagaは、公開する海域に対応ボスを保証します。インベントリで有効化してからLogbookを使う順番なので、次の1冊を決めてから準備しましょう。[source:28]"
         ],
         "bullets": [
-          "Aldur’s Sagaは0.5.5時点でRunes of Aldur以外では入手できませんでした。Runes of Aldurは終了したリーグで、1.0での入手可否は未確認です。0.5.5ではStandard・Forbidden RitesのGrand Expeditionで、そのModが自然出現する形でした。[source:12]",
+          "Aldur’s SagaはRunes of Aldurリーグ限定の入手で、1.0ではドロップしません。0.5.5ではStandard・Forbidden RitesのGrand Expeditionで、そのModが自然出現する形でした。[source:12][source:49]",
           "Grand Expedition内のBuried StrongboxにはCryptic Keyを使えません。0.5.5dで明確化された対象制限です。[source:11]"
         ],
         "steps": [
@@ -3401,11 +3401,11 @@
         "id": "verisium",
         "heading": "Verisium・Exceptional Verisium・Crest：解放済みAnvilで使う",
         "paragraphs": [
-          "Expedition系のVerisiumはRuneforgingの素材です。Anvilで対象装備とレシピを選び、表示される素材を消費して加工します。Exceptional VerisiumやCrestを要求するレシピもあり、すべての装備が同じ素材・同じ個数で加工できるわけではありません。[source:29][source:26]"
+          "Expedition系のVerisiumはRuneforgingの素材です。Anvilで対象装備とレシピを選び、表示される素材を消費して加工します。Exceptional VerisiumやCrestを要求するレシピもあり、すべての装備が同じ素材・同じ個数で加工できるわけではありません。[source:29][source:26]1.0ではAldur's Legacy Runeが7種追加され、Socket-Boundになりました。同じUniqueアイテムから生まれたLegacy Runeを、そのUniqueへ戻すことはできません。[source:49]"
         ],
         "bullets": [
           "CrestはMedved’s Crest of the Circle、Vorana’s Crest of the Scythe、Uhtred’s Crest of the Chalice、Olroth’s Crest of the Sunの4系統。対応するレシピをAnvilで確認する。[source:29]",
-          "Act4のルーンシーカー（The Runeseeker）からAnvilを解放します。0.5.5ではRunes of Aldurだけ解放条件が異なっていましたが、このリーグは終了しました。古いリーグ攻略の「Act1へ行く」をそのまま適用しないでください。[12]",
+          "Act4のルーンシーカー（The Runeseeker）からAnvilを解放します。0.5.5ではRunes of Aldurだけ解放条件が異なっていましたが、このリーグは終了しました。古いリーグ攻略の「Act1へ行く」をそのまま適用しないでください。[source:12]",
           "加工前に出力側の防御値とRunic Wardを比較し、今の装備より本当に使いやすくなるか確認するのがおすすめです。[source:29]"
         ],
         "steps": []
@@ -3428,7 +3428,7 @@
         "id": "omens",
         "heading": "Omen：インベントリで有効化し、次の対象操作に使う",
         "paragraphs": [
-          "OmenはRitualで狙える消費アイテムです。多くはインベントリで有効化すると「次の対応する操作」に働くため、対象装備へ直接貼り付ける素材とは扱いが違います。効果文のnext以降を読んでから操作しましょう。[source:28][source:1]"
+          "OmenはRitualで狙える消費アイテムです。多くはインベントリで有効化すると「次の対応する操作」に働くため、対象装備へ直接貼り付ける素材とは扱いが違います。効果文のnext以降を読んでから操作しましょう。[source:28][source:1]1.0ではOmen of Chaotic Rarity・Omen of Chaotic Quantity・Omen of Chaotic Monsters・Omen of Chaotic Effectivenessの4種が入手不可になりました。[source:49]"
         ],
         "bullets": [
           "効果の強いOmenほど安全とは限りません。Omen of PutrefactionはMod全体をDesecrated Modへ置き換え、装備をCorruptします。単に良いModが1個増える効果ではありません。[source:28]"
@@ -3474,7 +3474,7 @@
         "id": "sacred-bloom",
         "heading": "Sacred Bloom：【終了したリーグの記録】Forbidden RitesのAtlasへ使う",
         "paragraphs": [
-          "聖なる花（Sacred Bloom）は、終了した0.5.5のイベントリーグ「Forbidden Rites」のRitual報酬に追加されたアイテムです。AtlasのMapへ使うと、そのMapと接続しているMapにViridian Wildwoodを追加します。StandardやRunes of Aldurでも同じように拾える共通素材ではありませんでした。Sacred Bloomの1.0での存続は未確認です。[source:12][source:34]"
+          "聖なる花（Sacred Bloom）は、終了した0.5.5のイベントリーグ「Forbidden Rites」のRitual報酬に追加されたアイテムです。AtlasのMapへ使うと、そのMapと接続しているMapにViridian Wildwoodを追加します。StandardやRunes of Aldurでも同じように拾える共通素材ではありませんでした。Sacred BloomはForbidden Ritesリーグ限定の報酬で、1.0のリーグはConquerors of Wraeclastのため、1.0では入手できません。[source:12][source:34][source:49]"
         ],
         "bullets": [],
         "steps": [
@@ -3819,7 +3819,7 @@
       {
         "name": "PoE2DB：リネージュ一覧",
         "url": "https://poe2db.tw/jp/Lineage",
-        "checkedAt": "2026-11-11",
+        "checkedAt": "2026-12-13",
         "supports": "77項目の入手元分類。空欄をGlobalや未実装と断定しない。"
       },
       {
@@ -3851,14 +3851,26 @@
         "url": "https://poe2db.tw/us/Deadly_Map_Boss",
         "checkedAt": "2026-11-11",
         "supports": "マノキはアノマリーの致命的マップボス分類。"
+      },
+      {
+        "name": "GGG: 1.0.0 パッチノート",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-13"
       }
     ],
     "verification": {
-      "method": "出典の確認日（2026-10-09・2026-11-11）以降に公開された公式パッチノート（0.5.5e Hotfix 1・0.5.5f・0.5.5f Hotfix・0.5.5f Restart・0.5.5h）を照合しました。",
-      "confirmed": "0.5.5e Hotfix 1・0.5.5f・0.5.5f Hotfix・0.5.5f Restart・0.5.5hの内容を確認し、この記事の手順・名称・数値を変える変更は見つかりませんでした。",
-      "unverified": "出典ページそのものの再取得と、ゲーム内での再確認はしていません。"
+      "method": "1.0.0公式パッチノートの「Endgame Changes」「League Changes」「Support Gem Changes」で各アイテムの変更を確認し、0.5.5・0.5.5d・0.5.5e・0.5.5hの公式パッチノートとPoE2DBの現行ゲームデータで本文の各項目を確認しました。リネージュの一覧はPoE2DBの現行データ（90種）で数え直しました。",
+      "confirmed": "1.0でリネージュサポートが13種追加され90種になったこと。1.0で非クエスト版Origin Coreによる要塞全体の完了がなくなったこと。Crisis Fragment・Origin Cradle・Origin Sparkのドロップ率がTabletのWaystone増加で伸びなくなったこと。Simulacrumの破片が遭遇終了まで保留されなくなったこと。RitualのOmen4種が入手不可になったこと。Aldur's Sagaが1.0ではドロップしないこと。Sacred BloomはForbidden Ritesリーグ限定で1.0では入手できないこと。アノマリー4MapとPatriarch・Matriarch Hallsが失敗可能になったこと。Aldur's Legacy Runeが7種追加されSocket-Boundになったこと。その他の項目の進行・使用先に1.0での変更がないこと。",
+      "unverified": "全アイテムの網羅的な一覧、各アイテムのドロップ確率、Conquerors of Wraeclastの勢力戦・司令官システムで得られる報酬の詳細。"
     },
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "revisionNotes": [
+      {
+        "date": "2026-12-13",
+        "summary": "1.0.0公式パッチノートとPoE2DBの現行データで全30節を確認し、版表記を1.0.0に更新。リネージュサポート13種の追加（計90種）、要塞全体の完了の廃止、ボス破片のドロップ率変更、Simulacrumの破片、RitualのOmen廃止、Aldur's Sagaのドロップ終了、Sacred Bloomの入手不可、失敗可能Mapを反映。"
+      }
+    ]
   },
   {
     "slug": "atlas-passive-trees",
