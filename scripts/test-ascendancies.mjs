@@ -19,7 +19,7 @@ for(const a of data.ascendancies){
  // After a major release the shown title is rewritten (tools/version-title.mjs); the original stays in a head comment.
  const saved=html.match(/<!-- version-title:original (.*?) -->/)?.[1];
  const title=saved?JSON.parse(decodeURIComponent(saved)).title:html.match(/<title>([^<]*)<\/title>/)[1];
- // The 22 pre-1.0 entries name 0.5.5; the five added in 1.0 name 1.0.0.
+ // Node facts are checked against the per-entry version (1.0.0 for all 27 since 2026-12-14).
  const checkedVersion=a.version||data.version;
  assert.ok(title.includes(`（${checkedVersion}）`),`${a.slug}: title names the checked version, not the live game version`);
  assert.equal(text(html.match(/<h1>([\s\S]*?)<\/h1>/)[1]),title.replaceAll('&amp;','&'),`${a.slug}: h1 matches title`);
