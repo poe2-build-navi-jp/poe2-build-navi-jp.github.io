@@ -30,7 +30,7 @@ assert.match(get('mercenary-twister-gemling','The Taming').slot,/指輪/);
 assert.match(get('mercenary-twister-gemling','Darkness').conditions,/胴扱い/);
 assert.match(get('witch-minion-infernalist','Darkness').conditions,/兜扱い/);
 assert.match(get('witch-minion-infernalist','Bones').purpose,/アンデッド/);
-assert.match(get('sorceress-sand-fire','Enfolding').basis,/採用未確認/);
+assert.match(get('sorceress-sand-fire','Enfolding').basis,/各ビルド記事を参照/);
 assert.match(get('mercenary-grenade-gemling','Redemption').tradeoff,/会心ダメージ.*なし/);
 assert.match(get('druid-plant-oracle','Nightscale').tradeoff,/マナ再生できない/);
 assert.match(get('druid-plant-oracle','Heroic').phase,/Mirror Tier/);
