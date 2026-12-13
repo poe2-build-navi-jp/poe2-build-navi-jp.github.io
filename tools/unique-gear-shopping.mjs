@@ -9,7 +9,7 @@ export function uniqueGearShopping(data, site, {esc, refs}){
   const sections=guide.sections.filter(s=>s.buildId);
   return `<details class="unique-gear-jump"><summary>自分のビルドの装備を見る</summary><nav aria-label="ビルド別の装備購入順"><ul>${sections.map(s=>`<li><a href="#${esc(purchaseId(s.id))}">${esc(s.heading.replace('のおすすめユニーク装備',''))}</a></li>`).join('')}</ul></nav></details>`;
  };
- const note=()=>`<p class="unique-gear-review-note"><a href="${esc(review.url)}" target="_blank" rel="noopener noreferrer">${esc(review.noteVersion)} 公式ノート</a>（${esc(review.checkedAt)}照合）。${esc(review.note)}${stale?' その後のサイト対象パッチは再確認待ちです。':''}</p><p>取引では自分のリーグを選び、コピーした英語名を検索欄へ。<a href="/guides/trade/">取引の手順を見る</a>。SSFでは自力入手の候補とレア装備の代替を参照してください。自力入手欄のない装備は入手先未確認です。</p>`;
+ const note=()=>`<p class="unique-gear-review-note"><a href="${esc(review.url)}" target="_blank" rel="noopener noreferrer">${esc(review.noteVersion)} 公式ノート</a>（${esc(review.checkedAt)}照合）。${esc(review.note)}${stale?' その後のサイト対象パッチは再確認待ちです。':''}</p><p>取引では自分のリーグを選び、コピーした英語名を検索欄へ。<a href="/guides/trade/">取引の手順を見る</a>。SSFでは自力入手の候補とレア装備の代替を参照してください。自力入手欄のない装備は、入手先をこのページでは扱いません。</p>`;
  const order=(section,guide)=>{
   const steps=orders[section.buildId];
   if(!steps||steps.length!==labels.length||steps.some(s=>!s.trim()))throw Error(`Incomplete purchase order: ${section.buildId}`);
