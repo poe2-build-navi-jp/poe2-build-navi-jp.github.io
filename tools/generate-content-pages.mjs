@@ -87,7 +87,7 @@ for (const guide of guides) {
 const termProvenance = term => {
   const p=term.provenance;
   if(!p || ['method','scope','unknown'].some(k=>!p[k]?.trim()))throw new Error(`${term.slug}: missing term provenance`);
-  return `<section class="guide-verification term-provenance" aria-labelledby="term-evidence-title"><h2 id="term-evidence-title">この用語の根拠と参照時点</h2><dl>${[['資料の扱い',p.method],['説明の範囲',p.scope],['未確認の範囲',p.unknown]].map(([label,value])=>`<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('')}</dl><p><a href="#term-sources">出典と資料別の確認日</a></p></section>`;
+  return `<section class="guide-verification term-provenance" aria-labelledby="term-evidence-title"><h2 id="term-evidence-title">この用語の根拠と参照時点</h2><dl>${[['資料の扱い',p.method],['説明の範囲',p.scope],['対象外の範囲',p.unknown]].map(([label,value])=>`<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('')}</dl><p><a href="#term-sources">出典と資料別の確認日</a></p></section>`;
 };
 for (const term of terms) {
   const dir = resolve(root, "dictionary", term.slug);
