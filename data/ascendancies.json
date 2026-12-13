@@ -20,7 +20,7 @@
         {
           "en": "Earthbreaker",
           "ja": "大地を破壊するもの",
-          "effect": "自ら使用するスラムスキルは25%の確率で余震を追加で1回引き起こす"
+          "effect": "自ら使用するスラムスキルは35%の超過可能確率で余震を引き起こす"
         },
         {
           "en": "Ancestral Empowerment",
@@ -57,7 +57,9 @@
           "maxrollName": "Boneshatter Titan"
         }
       ],
-      "poe2db": "https://poe2db.tw/jp/Titan"
+      "poe2db": "https://poe2db.tw/jp/Titan",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "warbringer",
@@ -81,12 +83,12 @@
         {
           "en": "Warcaller's Bellow",
           "ja": "ウォーコーラーの叫び",
-          "effect": "ウォークライが死体を爆破し、ウォークライのクールダウンを無視する"
+          "effect": "ウォークライは死体を爆破し、そのライフの25%を物理ダメージとして与える。ウォークライは使用時にクールダウンの使用回数を消費しない"
         },
         {
           "en": "Answered Call",
           "ja": "応えられた呼び声",
-          "effect": "トーテムの最大数+1、トーテム召喚時にアンセストラルスピリットをトリガーする"
+          "effect": "トーテムの最大数+1、トーテム召喚時にアンセストラルスピリットをトリガーする。精霊には追加効果がある（ピン留めした敵の被物理ダメージ20%増加、味方のスラムに余震の超過可能確率25%、味方のストライクがスプラッシュ化、オーラ内で6秒ごとに耐久チャージ獲得）"
         },
         {
           "en": "Renly's Training",
@@ -96,7 +98,7 @@
         {
           "en": "Turtle Charm",
           "ja": "亀のお守り",
-          "effect": "ブロックしたヒットからダメージの20%を受け、ブロック率の最大値は75%"
+          "effect": "ブロックしたヒットからダメージの15%を受け、ブロック率の最大値は75%"
         }
       ],
       "maxrollTier": "C",
@@ -108,7 +110,9 @@
           "maxrollName": "Shield Wall Warbringer"
         }
       ],
-      "poe2db": "https://poe2db.tw/jp/Warbringer"
+      "poe2db": "https://poe2db.tw/jp/Warbringer",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "smith-of-kitava",
@@ -132,12 +136,12 @@
         {
           "en": "Living Weapon",
           "ja": "生ける武器",
-          "effect": "マニフェストウェポンを付与する"
+          "effect": "マニフェストウェポンを付与する。具現化した武器はダメージが50% moreになる"
         },
         {
           "en": "Heat of the Forge",
           "ja": "鍛冶場の熱",
-          "effect": "ヒット時火スペルを付与する"
+          "effect": "ヒット時火スペルを付与する。ソケットしたスキルはレベル1〜20でダメージが20〜400%増加し、品質でエネルギー獲得量が最大30%増加する"
         },
         {
           "en": "Smith's Masterwork",
@@ -153,7 +157,9 @@
       "maxrollTier": "A",
       "pathofexileggTier": "D",
       "maxrollBuilds": [],
-      "poe2db": "https://poe2db.tw/jp/Smith_of_Kitava"
+      "poe2db": "https://poe2db.tw/jp/Smith_of_Kitava",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "witchhunter",
@@ -167,7 +173,7 @@
         {
           "en": "Witchbane",
           "ja": "ウイッチベイン",
-          "effect": "敵は最大ライフの30%と同量のコンセントレーションを持ち、ヒットでそれを破壊する"
+          "effect": "敵は最大ライフの30%と同量のコンセントレーションを持ち、ヒット時に与えたダメージの100%と同量を破壊する。5秒間失わなければ毎秒10%再獲得する"
         },
         {
           "en": "No Mercy",
@@ -182,12 +188,12 @@
         {
           "en": "Obsessive Rituals",
           "ja": "執念の儀式",
-          "effect": "ソーサリーワードを付与し、アーマーと回避力が50%低下する"
+          "effect": "ソーサリーワードを付与し、アーマーと回避力が50%低下する。バリアはアーマーと回避力の合計の30%と同量の元素ダメージを受けられる（上限5,000）"
         },
         {
           "en": "Zealous Inquisition",
           "ja": "熱狂的な異端審問",
-          "effect": "倒した敵が10%の確率で爆発する（アンデッドとデーモンには確率二倍）"
+          "effect": "倒した敵が10%の確率で爆発し、その最大ライフの100%を物理ダメージとして与える（アンデッドとデーモンには確率二倍）"
         },
         {
           "en": "Weapon Master",
@@ -200,7 +206,7 @@
       "maxrollBuilds": [
         {
           "tier": "B",
-          "name": "Permafrost Bolt（日本語名未確認）・ウィッチハンター",
+          "name": "パーマフロストボルト・ウィッチハンター",
           "maxrollName": "Permafrost Bolt Witchhunter"
         },
         {
@@ -209,7 +215,9 @@
           "maxrollName": "Oil Grenade Witchhunter"
         }
       ],
-      "poe2db": "https://poe2db.tw/jp/Witchhunter"
+      "poe2db": "https://poe2db.tw/jp/Witchhunter",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "gemling-legionnaire",
@@ -223,7 +231,7 @@
         {
           "en": "Essence of Virtue",
           "ja": "美徳のエッセンス",
-          "effect": "ヴァーチュアスバリアを付与する"
+          "effect": "ヴァーチュアスバリアを付与する（バリアのスタック上限は3）"
         },
         {
           "en": "Advanced Thaumaturgy",
@@ -238,21 +246,21 @@
         {
           "en": "Integrated Efficiency",
           "ja": "統合された効率",
-          "effect": "連結したサポートジェムの色ごとにダメージ・クリティカル率・スキルスピードが増加する"
+          "effect": "連結した赤サポートジェムごとにダメージ20%増加、緑サポートジェムごとにスキルスピード6%増加、青サポートジェムごとにクリティカルヒット率20%増加"
         },
         {
           "en": "Thaumaturgical Infusion",
           "ja": "ソーマタージの注入",
-          "effect": "ソケットしたサポートジェム3個ごとに対応する耐性の最大値+1%"
+          "effect": "ソケットした青サポートジェム3個ごとに冷気耐性の最大値+1%、赤3個ごとに火耐性の最大値+1%、緑3個ごとに雷耐性の最大値+1%"
         },
         {
           "en": "Enhanced Effectiveness",
-          "ja": "エンハンスト・エフェクティブネス",
+          "ja": "向上した効能",
           "effect": "能力値が20%減少する代わりに、能力値から得られる固有ボーナスが2倍になる"
         },
         {
           "en": "Gem Studded",
-          "ja": "ジェム・スタッデッド",
+          "ja": "ジェムの嵌め込み",
           "effect": "ソケットしたサポートジェムで最も多い色ごとに効果を得る。赤：受けるヒットにクリティカルダメージボーナスが付かない。青：スキルのコストが30%減少する。緑：移動しながらのスキル使用時の移動速度ペナルティが40%減少する"
         }
       ],
@@ -265,7 +273,9 @@
           "maxrollName": "Twister Gemling"
         }
       ],
-      "poe2db": "https://poe2db.tw/jp/Gemling_Legionnaire"
+      "poe2db": "https://poe2db.tw/jp/Gemling_Legionnaire",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "tactician",
@@ -304,7 +314,7 @@
         {
           "en": "Stay Light, Use Cover",
           "ja": "素早く動け、身を隠せ",
-          "effect": "200%のアーマーで防御し、回避率と物理ダメージ軽減率の最大値は50%"
+          "effect": "200%のアーマーで防御し、敵は距離に応じて命中力ペナルティを持つ。回避率と物理ダメージ軽減率の最大値は50%"
         }
       ],
       "maxrollTier": "A",
@@ -316,7 +326,9 @@
           "maxrollName": "Supporting Fire Tactician"
         }
       ],
-      "poe2db": "https://poe2db.tw/jp/Tactician"
+      "poe2db": "https://poe2db.tw/jp/Tactician",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "invoker",
@@ -330,12 +342,12 @@
         {
           "en": "I am the Thunder...",
           "ja": "私は雷であり...",
-          "effect": "ダメージの10%を追加雷ダメージとして獲得し、感電時に25%の確率で感電領域を生成する"
+          "effect": "ダメージの15%を追加雷ダメージとして獲得し、感電時に25%の確率で感電領域を生成する"
         },
         {
           "en": "I am the Blizzard...",
           "ja": "私は吹雪であり...",
-          "effect": "ダメージの10%を追加冷気ダメージとして獲得し、凍結時に冷却領域を生成する"
+          "effect": "ダメージの15%を追加冷気ダメージとして獲得し、凍結時に冷却領域を生成する"
         },
         {
           "en": "Sunder my Enemies...",
@@ -345,17 +357,17 @@
         {
           "en": "...and Scatter Them to the Winds",
           "ja": "...敵を粉砕し、風に乗って飛ばせ",
-          "effect": "近接クリティカルヒット時にエレメンタルエクスプレッションをトリガーする"
+          "effect": "近接クリティカルヒット時にエレメンタルエクスプレッションをトリガーする。エレメンタルエクスプレッションはアタックで、物理ダメージの100%を火・雷・冷気ダメージに変換する"
         },
         {
           "en": "Lead me through Grace...",
           "ja": "恵みを通して導き...",
-          "effect": "鎧のESと回避力からスピリットを得る（装備品からはスピリットを得られなくなる）"
+          "effect": "鎧のES8ごと・回避力20ごとにスピリット+1を得る（装備品からはスピリットを得られなくなる）"
         },
         {
           "en": "...and I Shall Rage",
           "ja": "...そして我は怒る",
-          "effect": "アンバウンドアバターを付与する"
+          "effect": "アンバウンドアバターを付与する。Unbound中は元素ダメージが50% moreになり、与えた全ダメージが感電・発火・冷却・凍結に寄与する"
         }
       ],
       "maxrollTier": "C",
@@ -367,12 +379,14 @@
           "maxrollName": "Ice Strike Invoker"
         }
       ],
-      "poe2db": "https://poe2db.tw/jp/Invoker"
+      "poe2db": "https://poe2db.tw/jp/Invoker",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "acolyte-of-chayula",
-      "name": "チャユラの門弟",
-      "alias": null,
+      "name": "チャユラの信奉者",
+      "alias": "チャユラの門弟",
       "englishName": "Acolyte of Chayula",
       "classSlug": "monk",
       "className": "モンク",
@@ -381,7 +395,7 @@
         {
           "en": "Chayula's Gift",
           "ja": "チャユラの贈り物",
-          "effect": "混沌耐性の最大値+10%、混沌耐性が二倍になる"
+          "effect": "混沌耐性の最大値+10%、混沌耐性が二倍になる。物理ダメージの20%を混沌ダメージとして受ける"
         },
         {
           "en": "Sap of Nightmares",
@@ -391,7 +405,7 @@
         {
           "en": "Archon of Chayula",
           "ja": "チャユラのアルコン",
-          "effect": "アルコンオブチャユラを付与する"
+          "effect": "アルコンオブチャユラを付与する（Sustainedタグ付き）"
         },
         {
           "en": "Waking Dream",
@@ -400,13 +414,13 @@
         },
         {
           "en": "Herald of the Dreamer",
-          "ja": "ヘラルド・オブ・ザ・ドリーマー",
-          "effect": "チャユラのヘラルド（Herald of Chayula）を付与する"
+          "ja": "夢見人のヘラルド",
+          "effect": "ヘラルドオブチャユラを付与する。ヘラルド以外のアタックヒットがDecayを付与し、Decay状態の敵を倒すと混沌ダメージの爆発が起きる。ドリーマーズ・ラースで生存中の対象にも爆発を起こせる"
         },
         {
           "en": "Order of the Keepers",
-          "ja": "オーダー・オブ・ザ・キーパーズ",
-          "effect": "炎の番人（Keeper of the Flame）を付与する"
+          "ja": "守護者の教団",
+          "effect": "コンパニオンのキーパーオブフレイムを付与する。キーパーオブフレイムはソケットしたクォータースタッフアタックを使用する"
         }
       ],
       "maxrollTier": "B",
@@ -414,7 +428,7 @@
       "maxrollBuilds": [
         {
           "tier": "A",
-          "name": "Infernal Legion（日本語名未確認）・チャユラの門弟",
+          "name": "インファーナルリージョン・チャユラの門弟",
           "maxrollName": "Infernal Legion Acolyte of Chayula"
         },
         {
@@ -433,7 +447,9 @@
           "maxrollName": "Poisonburst Arrow Acolyte of Chayula"
         }
       ],
-      "poe2db": "https://poe2db.tw/jp/Acolyte_of_Chayula"
+      "poe2db": "https://poe2db.tw/jp/Acolyte_of_Chayula",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "martial-artist",
@@ -452,7 +468,7 @@
         {
           "en": "Hollow Form Technique",
           "ja": "ホロウフォーム技法",
-          "effect": "ホロウフォームを付与する"
+          "effect": "ホロウフォームを付与する。使用中はパワーチャージを獲得できない"
         },
         {
           "en": "Hollow Focus Technique",
@@ -462,17 +478,17 @@
         {
           "en": "Runic Meridians",
           "ja": "ルーンの経絡",
-          "effect": "兜・鎧・手袋・靴にルーン限定のソケットを獲得する"
+          "effect": "ルーン限定のソケットを兜に1個・鎧に2個・手袋に1個・靴に1個獲得する"
         },
         {
           "en": "Way of the Mountain",
           "ja": "山の道",
-          "effect": "敵を移動不可にした時に山の教えを獲得する"
+          "effect": "敵を移動不可にした時に山の教えを獲得する（最大30）。山の教えがある間、自分とアセンダンシーのアタックはダメージが15% moreになり、スタン閾値が50% moreになる"
         },
         {
           "en": "Way of the Stonefist",
           "ja": "石拳の道",
-          "effect": "装備中の手袋のベースタイプが石の拳に変化し、能力値要求を無視する"
+          "effect": "装備中の手袋のベースタイプが石の拳に変化し、接頭辞・接尾辞がより強力な関連モッドに変化する。石の拳のモッドはプレイヤーレベル2ごとに付与される"
         }
       ],
       "maxrollTier": "S",
@@ -504,7 +520,9 @@
           "maxrollName": "Oil Barrage Martial Artist"
         }
       ],
-      "poe2db": "https://poe2db.tw/jp/Martial_Artist"
+      "poe2db": "https://poe2db.tw/jp/Martial_Artist",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "deadeye",
@@ -523,7 +541,7 @@
         {
           "en": "Gathering Winds",
           "ja": "風集め",
-          "effect": "スキル使用時に追い風を獲得し、ヒットを受けると全て失う"
+          "effect": "スキル使用時に追い風を獲得する（ヒットを受けると追い風は全て失われる）"
         },
         {
           "en": "Avidity",
@@ -532,7 +550,7 @@
         },
         {
           "en": "Called Shots",
-          "ja": "狙い撃ち",
+          "ja": "コールショット",
           "effect": "コールショットを付与する"
         },
         {
@@ -575,7 +593,9 @@
           "maxrollName": "Spiral Volley Deadeye"
         }
       ],
-      "poe2db": "https://poe2db.tw/jp/Deadeye"
+      "poe2db": "https://poe2db.tw/jp/Deadeye",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "pathfinder",
@@ -599,17 +619,17 @@
         {
           "en": "Sustainable Practices",
           "ja": "持続可能な戦術",
-          "effect": "回避力の50%が元素ダメージ軽減も付与する"
+          "effect": "回避力の60%が元素ダメージ軽減も付与する"
         },
         {
           "en": "Enduring Elixirs",
           "ja": "持続するエリクサー",
-          "effect": "未リザーブライフがフルでもライフフラスコの効果が取り除かれない"
+          "effect": "未リザーブライフがフルでもライフフラスコの効果が取り除かれない（効果は累積しない）"
         },
         {
           "en": "Explosive / Shattering / Fulminating / Acidic / Bleeding Concoction",
           "ja": "各種の混合物",
-          "effect": "5種類のコンコクションスキルを付与する"
+          "effect": "5種類のコンコクションスキルを付与する。酸の混合物は毒状態の敵の毒をネクロティックポイズンに変え、ガス雲を生成する"
         },
         {
           "en": "Path of the Sorceress / Warrior",
@@ -622,7 +642,7 @@
       "maxrollBuilds": [
         {
           "tier": "C",
-          "name": "Cold Spark（日本語名未確認）・パスファインダー",
+          "name": "スパーク（冷気型）・パスファインダー",
           "maxrollName": "Cold Spark Pathfinder"
         },
         {
@@ -636,7 +656,9 @@
           "maxrollName": "Spiral Volley Poison Pathfinder"
         }
       ],
-      "poe2db": "https://poe2db.tw/jp/Pathfinder"
+      "poe2db": "https://poe2db.tw/jp/Pathfinder",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "amazon",
@@ -660,7 +682,7 @@
         {
           "en": "Predatory Instinct",
           "ja": "捕食者の本能",
-          "effect": "レア・ユニークの敵にウィークネスを露呈し、その敵へのダメージが50%上昇する"
+          "effect": "レア・ユニークの敵にウィークネスを露呈し、オープンウィークネス状態の敵へのダメージが25%上昇する"
         },
         {
           "en": "In for the Kill",
@@ -697,7 +719,9 @@
           "maxrollName": "Bleed Rake Amazon"
         }
       ],
-      "poe2db": "https://poe2db.tw/jp/Amazon"
+      "poe2db": "https://poe2db.tw/jp/Amazon",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "ritualist",
@@ -726,12 +750,12 @@
         {
           "en": "Mind Phylacteries",
           "ja": "思考の護符",
-          "effect": "チャージが足りない時に最大マナの25%を消費してチャームをトリガーできる"
+          "effect": "チャージが足りない時に最大マナの20%を消費してチャームをトリガーできる"
         },
         {
           "en": "Wildwood Persistence",
           "ja": "ワイルドウッドのしぶとさ",
-          "effect": "喪失中の未リザーブライフ5%ごとにライフ回復レートが10%増加する"
+          "effect": "喪失中の未リザーブライフ5%ごとにライフ回復レートが10%増加する。元素ダメージが出血の強度にも寄与し、穢れた血に完全無効化になる"
         },
         {
           "en": "",
@@ -742,7 +766,9 @@
       "maxrollTier": "D",
       "pathofexileggTier": "D",
       "maxrollBuilds": [],
-      "poe2db": "https://poe2db.tw/jp/Ritualist"
+      "poe2db": "https://poe2db.tw/jp/Ritualist",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "spirit-walker",
@@ -756,7 +782,7 @@
         {
           "en": "The Natural Order",
           "ja": "自然の秩序",
-          "effect": "テイムビーストでユニークの獣を捕獲できる（一度に1体まで）"
+          "effect": "テイムビーストでユニークの獣を捕獲できる（一度に1体まで）。ユニークのテイムビーストは移動スピードが30%増加し、ランダムなアズメリの精霊に憑依される（20秒ごとに切り替わる）"
         },
         {
           "en": "The Mórrigan's Balance",
@@ -766,7 +792,7 @@
         {
           "en": "Idolatry",
           "ja": "偶像崇拝",
-          "effect": "装備品のアイドルの数ごとにコンパニオンのダメージが10%増加する"
+          "effect": "装備品のアイドルごとにコンパニオンのダメージが10%増加し、リザーブ効率が2%増加する。アイドル以外のオーグメントごとに全ての元素耐性-4%"
         },
         {
           "en": "Vivid Stampede",
@@ -776,7 +802,7 @@
         {
           "en": "Primal Bounty",
           "ja": "プライマルバウンティー",
-          "effect": "ドッジでオウルフェザーを使い、プライマルバウンティーを強化する"
+          "effect": "ドッジでオウルフェザーを使い、プライマルバウンティーを強化する。強化されたスキルは投射物速度が20〜25%増加し、ダメージの5〜8%を追加冷気ダメージとして獲得する（レベル1〜20）"
         },
         {
           "en": "Wild Protector",
@@ -803,7 +829,9 @@
           "maxrollName": "Companion Spirit Walker"
         }
       ],
-      "poe2db": "https://poe2db.tw/jp/Spirit_Walker"
+      "poe2db": "https://poe2db.tw/jp/Spirit_Walker",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "stormweaver",
@@ -817,7 +845,7 @@
         {
           "en": "Tempest Caller",
           "ja": "テンペストコーラー",
-          "effect": "スペルによるクリティカルヒット時にエレメンタルストームをトリガーする"
+          "effect": "スペルによるクリティカルヒット時にエレメンタルストームをトリガーする。エレメンタルストームのダメージは20% moreになる"
         },
         {
           "en": "Multiplying Squalls",
@@ -842,7 +870,7 @@
         {
           "en": "Force of Will",
           "ja": "意思の力",
-          "effect": "ダメージの20%をライフより先にマナで受ける"
+          "effect": "ダメージの20%をライフより先にマナで受ける。喪失マナ10%ごとにアーケインサージの効果が20%増加する"
         }
       ],
       "maxrollTier": "B",
@@ -859,7 +887,9 @@
           "maxrollName": "Arc Stormweaver"
         }
       ],
-      "poe2db": "https://poe2db.tw/jp/Stormweaver"
+      "poe2db": "https://poe2db.tw/jp/Stormweaver",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "chronomancer",
@@ -904,7 +934,9 @@
       "maxrollTier": "D",
       "pathofexileggTier": "C",
       "maxrollBuilds": [],
-      "poe2db": "https://poe2db.tw/jp/Chronomancer"
+      "poe2db": "https://poe2db.tw/jp/Chronomancer",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "disciple-of-varashta",
@@ -965,7 +997,9 @@
           "maxrollName": "Disciple of Varashta Plant"
         }
       ],
-      "poe2db": "https://poe2db.tw/jp/Disciple_of_Varashta"
+      "poe2db": "https://poe2db.tw/jp/Disciple_of_Varashta",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "blood-mage",
@@ -974,7 +1008,7 @@
       "englishName": "Blood Mage",
       "classSlug": "witch",
       "className": "ウィッチ",
-      "theme": "ライフをコストにしたスペル、スペルのクリティカル、ライフリーチと出血のノードが中心です。",
+      "theme": "ライフをコストにしたスペル、スペルのクリティカル、ライフリーチと血を操るスキルのノードが中心です。",
       "nodes": [
         {
           "en": "Sanguimancy",
@@ -999,18 +1033,20 @@
         {
           "en": "Blood Barbs",
           "ja": "血の茨",
-          "effect": "元素ダメージが出血の強度にも寄与し、呪い状態の対象への出血は悪化する"
+          "effect": "イグザングイネイトを付与する。前方円錐状にチェインする血の触手を放ち、ヒットした敵に物理ダメージを与えて腐敗した血を付与する"
         },
         {
           "en": "Dominion of Blood",
-          "ja": "ドミニオン・オブ・ブラッド",
-          "effect": "ドミネート（Dominate）を付与する"
+          "ja": "血の支配",
+          "effect": "ドミネートを付与する。短い遅延の後に範囲内を呪い、倒したモンスターを短時間自分の支配下で召喚する"
         }
       ],
       "maxrollTier": "B",
       "pathofexileggTier": "A",
       "maxrollBuilds": [],
-      "poe2db": "https://poe2db.tw/jp/Blood_Mage"
+      "poe2db": "https://poe2db.tw/jp/Blood_Mage",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "infernalist",
@@ -1019,12 +1055,12 @@
       "englishName": "Infernalist",
       "classSlug": "witch",
       "className": "ウィッチ",
-      "theme": "インファーナルフレイム、悪魔形態、ヘルハウンド、可燃性・発火を扱うノードが中心です。",
+      "theme": "マナを火ダメージに変える契約、悪魔形態、ヘルハウンドを扱うノードが中心です。",
       "nodes": [
         {
           "en": "Pyromantic Pact",
-          "ja": "火術の契約",
-          "effect": "最大マナが二倍の最大インファーナルフレイムに置き換わり、スキルコストとしてインファーナルフレイムを獲得する"
+          "ja": "パイロマンティックパクト",
+          "effect": "パイロマンティックパクトを付与し、ダメージの5%を追加火ダメージとして獲得する。チャネリングでないスペルは最大マナに基づく追加マナを消費し、現在マナに基づく追加火ダメージを与える（High Mana中はどちらも2倍）"
         },
         {
           "en": "Demonic Possession",
@@ -1034,22 +1070,22 @@
         {
           "en": "Loyal Hellhound",
           "ja": "忠実なヘルハウンド",
-          "effect": "インファーナルハウンド召喚を付与する"
+          "effect": "インファーナルハウンド召喚を付与する。ハウンドはコンパニオンではなく、対象に突進して爆発するコマンドスキルを持つ"
         },
         {
           "en": "Beidat's Gaze / Hand / Will",
           "ja": "ベイダットの凝視・手・意思",
-          "effect": "ライフの25%をリザーブして最大マナ・ES・スピリットを得る"
+          "effect": "ライフの33%をリザーブして最大マナ・ES・スピリットを得る（最大ライフ6ごとにマナ+1、8ごとにES+1、25ごとにスピリット+1）"
         },
         {
           "en": "Loyal Pack",
-          "ja": "ロイヤル・パック",
-          "effect": "インファーナルハウンドを2体追加で召喚する"
+          "ja": "忠実な群れ",
+          "effect": "インファーナルハウンドを2体追加で召喚する（忠実なヘルハウンドが前提）"
         },
         {
           "en": "Vassal of K'Tash",
-          "ja": "ヴァッサル・オブ・ケイタッシュ",
-          "effect": "デーモン・マグス（Demon Magus）を付与する"
+          "ja": "カタッシュの臣下",
+          "effect": "デーモンメーガス召喚を付与する。復活するデーモンメーガスがソケットしたスペルを唱える"
         }
       ],
       "maxrollTier": "B",
@@ -1066,7 +1102,9 @@
           "maxrollName": "Minion Army Infernalist"
         }
       ],
-      "poe2db": "https://poe2db.tw/jp/Infernalist"
+      "poe2db": "https://poe2db.tw/jp/Infernalist",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "lich",
@@ -1084,8 +1122,8 @@
         },
         {
           "en": "Price of Power",
-          "ja": "力の代価",
-          "effect": "スペルはパワーチャージを1個消費しダメージが40%上昇する"
+          "ja": "力の代償",
+          "effect": "パワーチャージを消費しないスペルは、可能ならパワーチャージを1個消費してダメージが40% moreになる"
         },
         {
           "en": "Eternal Life",
@@ -1100,12 +1138,12 @@
         {
           "en": "Necromantic Conduit",
           "ja": "死霊術の回路",
-          "effect": "低マナでない時にプレイヤーと存在下の味方はアンホーリーマイトを持つ"
+          "effect": "低マナでない時にプレイヤーと存在下の味方はアンホーリーマイトを持つ。毎秒マナの5%を失う"
         },
         {
           "en": "Crystalline Phylactery",
           "ja": "結晶の魂の器",
-          "effect": "ユニーク以外の基本ジュエルだけソケットでき、ジュエルのボーナスが100%増加する"
+          "effect": "ユニーク以外の基本ジュエルだけソケットでき、ジュエルのボーナスが100%増加する。ESが0の時にマナコストが50%上昇する"
         }
       ],
       "maxrollTier": "A",
@@ -1118,7 +1156,7 @@
         },
         {
           "tier": "B",
-          "name": "Infernal Legion（日本語名未確認）・リッチ",
+          "name": "インファーナルリージョン・リッチ",
           "maxrollName": "Infernal Legion Lich"
         },
         {
@@ -1132,7 +1170,9 @@
           "maxrollName": "Essence Drain Lich"
         }
       ],
-      "poe2db": "https://poe2db.tw/jp/Lich"
+      "poe2db": "https://poe2db.tw/jp/Lich",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "oracle",
@@ -1151,17 +1191,17 @@
         {
           "en": "Unnamed Heartwood",
           "ja": "名もなき芯材",
-          "effect": "召喚できるトーテムの最大数+1"
+          "effect": "召喚できるトーテムの最大数+1。トーテムはライフが0になった6秒後に死亡し、トーテムのスキルのコスト効率が50%増加する"
         },
         {
           "en": "Forced Outcome",
           "ja": "強制された結果",
-          "effect": "クリティカル必然"
+          "effect": "クリティカル必然。クリティカルしなかった回数ごとにクリティカルダメージボーナスが50%低下する"
         },
         {
           "en": "The Lesser Harm",
           "ja": "小さき害",
-          "effect": "プレイヤーへの敵のクリティカルヒット率が不幸になる"
+          "effect": "プレイヤーへの敵のクリティカルヒット率と、プレイヤーをヒットする敵のダメージが不幸になる"
         },
         {
           "en": "Fateful Vision",
@@ -1193,7 +1233,9 @@
           "maxrollName": "Frostbolt Cast On Crit Comet Oracle"
         }
       ],
-      "poe2db": "https://poe2db.tw/jp/Oracle"
+      "poe2db": "https://poe2db.tw/jp/Oracle",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "shaman",
@@ -1217,12 +1259,12 @@
         {
           "en": "Furious Wellspring",
           "ja": "激昂の源泉",
-          "effect": "憤怒の最大数+7、憤怒が毎秒最大値の6%自動回復する"
+          "effect": "憤怒の最大数+7、憤怒が毎秒最大値の6%自動回復する。憤怒の固有効果による喪失がなくなり、スキルの憤怒コスト+5"
         },
         {
           "en": "Reactive Growth",
           "ja": "反応的成長",
-          "effect": "受ける元素ダメージが10%低下し、受けた属性に適応する"
+          "effect": "受ける元素ダメージが10%低下する。受けたヒットの最も高い元素ダメージ属性に適応し、適応スタックごとにその属性から受けるダメージが10%低下する（基礎の上限は3スタック）"
         },
         {
           "en": "Sacred Flow",
@@ -1255,11 +1297,13 @@
         },
         {
           "tier": "B",
-          "name": "Demon Calamity（日本語名未確認）・シャーマン",
+          "name": "ウォーキングカラミティ（デーモンベア型）・シャーマン",
           "maxrollName": "Demon Calamity Shaman"
         }
       ],
-      "poe2db": "https://poe2db.tw/jp/Shaman"
+      "poe2db": "https://poe2db.tw/jp/Shaman",
+      "version": "1.0.0",
+      "checkedAt": "2026-12-14"
     },
     {
       "slug": "master-at-arms",
@@ -1470,7 +1514,7 @@
       "pathofexileggTier": null,
       "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Abyssal_Lich",
-      "selectabilityNote": "1.0のゲームデータにはノードが登録されていますが、1.0開始時点で選択できるかどうかは未確認です。二次情報では1.0のプレイ可能アセンダンシーを26種としており、アビサルリッチは含まれていません。",
+      "selectabilityNote": "1.0のゲームデータにはノードが登録されています。二次情報では1.0のプレイ可能アセンダンシーを26種としており、アビサルリッチは含まれていません。",
       "nodes": [
         {
           "en": "Crystalline Phylactery",
