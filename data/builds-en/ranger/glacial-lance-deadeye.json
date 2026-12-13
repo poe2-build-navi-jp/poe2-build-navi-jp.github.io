@@ -62,15 +62,15 @@
         "caution": "Pounce requires a talisman in Weapon Set 2's off-hand. Use both mirages on cooldown.",
         "gearPriority": "Sceptre: a Shrine Sceptre (resistances) or an Omen Sceptre (boss critical chance). Attack speed and damage on the Weapon Set 2 talisman also grow Pounce and Arctic Howl (lower priority). Fill attribute and resistance shortfalls with runes.",
         "label": "After the First Trial – Campaign End (switch to Glacial Lance)",
-        "mainSkill": "Glacial Lance. Attacks summon Mirage Deadeye, and dodge rolls summon Mirage Archer.",
+        "mainSkill": "Glacial Lance. Attacks summon Mirage Deadeye, and dodge rolls summon Projected Mirage.",
         "nowActions": [
           "Switch to Glacial Lance after the first trial",
-          "Prepare a Tier 8 Spirit gem and enable Mirage Archer",
+          "Prepare a Tier 8 Spirit gem and enable Projected Mirage",
           "On bosses, use Pounce → Arctic Howl in that order"
         ],
         "passivePriority": "Ascendancy order: Mirage Deadeye → Gathering Winds → Called Shots → Avidity (source). The tree continues damage first.",
         "replaceGear": "Continue updating the spear. If Spirit is short, secure it with the sceptre and amulet.",
-        "supports": "Mirage Archer requires a Tier 8 Spirit gem (poe2db; the source writes Tier 7+). In boss fights, place War Banner, apply Freezing Mark with Pounce, and once freeze is primed, freeze with Arctic Howl and trigger Raging Cry. Fire Barrage with Combat Frenzy's Frenzy Charges.",
+        "supports": "Projected Mirage requires a Tier 8 Spirit gem (poe2db; the source writes Tier 7+). In boss fights, place War Banner, apply Freezing Mark with Pounce, and once freeze is primed, freeze with Arctic Howl and trigger Raging Cry. Fire Barrage with Combat Frenzy's Frenzy Charges.",
         "transitionCondition": "Campaign finished. Glacial Lance and both mirages are operated stably."
       },
       {
@@ -124,7 +124,7 @@
       "available": "Glacial Lance is a Tier 7 spear skill requiring level 22 (poe2db Tier 7; matches the site's verified same-tier conversion). The source is structured to switch not by level but after clearing the first trial in Act 2.",
       "checkedAt": "2026-11-25",
       "guide": "https://maxroll.gg/poe2/build-guides/glacial-lance-deadeye",
-      "recommendedSwitch": "Switch after obtaining the ascendancy (Mirage Deadeye) in the first trial. Enabling Mirage Archer requires a Tier 8 Spirit gem (poe2db; the source writes Tier 7+).",
+      "recommendedSwitch": "Switch after obtaining the ascendancy (Mirage Deadeye) in the first trial. Enabling Projected Mirage requires a Tier 8 Spirit gem (poe2db; the source writes Tier 7+).",
       "source": "https://maxroll.gg/poe2/build-guides/glacial-lance-deadeye"
     },
     "mappingRating": 5,
@@ -137,7 +137,7 @@
           "noDodgeRequirement": false,
           "ssfConfirmed": false
         },
-        "note": "The main skill Glacial Lance is usable from Lv22 as a Tier 7 gem, so the early condition under the beginner standard (Lv22 or below) is counted as a confirmed condition. Operation is also counted because the source summary states explicitly \"only a few buttons; one-button mapping is smooth and easy\". However, Mirage Archer is summoned by dodge roll, so dodge operation is built into the rotation and the dodge condition is not counted. SSF viability is not stated in the source (\"functions without uniques\" is not an SSF statement).",
+        "note": "The main skill Glacial Lance is usable from Lv22 as a Tier 7 gem, so the early condition under the beginner standard (Lv22 or below) is counted as a confirmed condition. Operation is also counted because the source summary states explicitly \"only a few buttons; one-button mapping is smooth and easy\". However, Projected Mirage is summoned by dodge roll, so dodge operation is built into the rotation and the dodge condition is not counted. SSF viability is not stated in the source (\"functions without uniques\" is not an SSF statement).",
         "score": 3,
         "verifiedChecks": {
           "earlyMainSkill": {
@@ -196,7 +196,7 @@
       "source": "https://maxroll.gg/poe2/build-guides/glacial-lance-deadeye",
       "ssfNote": "The source (Maxroll) states it \"functions without uniques\", but does not state whether it works in SSF. It also contains trade-assuming descriptions such as buying the Idol of Eramir and instillations on amulets, so it is not treated as SSF-confirmed."
     },
-    "seoDescription": "PoE2 0.5.5: Glacial Lance Deadeye — early skills, the Act 2 switch, supports, gear and passives from Lv1 to Endgame. Enter your current level to see the three things to do now.",
+    "seoDescription": "PoE2 build guide based on 0.5.5 sources: Glacial Lance Deadeye — early skills, the Act 2 switch, supports, gear and passives from Lv1 to Endgame. Enter your current level to see the three things to do now.",
     "seoTitle": "PoE2 Glacial Lance Deadeye Build Guide 0.5.5",
     "slug": "glacial-lance-deadeye",
     "sources": [
@@ -229,7 +229,7 @@
     "status": "verified",
     "strengths": [
       "You can clear while freezing the whole screen, with fast clear speed (source strengths: Great Clear Speed / Full Screen Freezes).",
-      "Mirage Deadeye and Mirage Archer help with both clear and single-target attacks (per the source's introduction and summary).",
+      "Mirage Deadeye and Projected Mirage help with both clear and single-target attacks (per the source's introduction and summary).",
       "Single-target damage is also good, and large bosses can be brought down with Barrage's rapid fire (source strength: Good Boss Damage).",
       "It functions without uniques, and you can play safely behind defensive layers of freeze, Evasion, Deflect and ES (per the source's introduction and its summary, \"safe and fast league starter\")."
     ],
@@ -240,7 +240,7 @@
       "Deep Endgame needs gear (source weakness: Needs Some Gear for Deep Endgame). The Idol of Eramir and Thaumaturgic Generator instillations tend to be expensive.",
       "The signature Glacial Lance is a Tier 7 gem, from Lv22. You level with Twister until the first trial in Act 2.",
       "Running Barrage with Olroth's Conviction requires Ward on gear, and it stalls if you do not meet the guideline of 1.5–2× the cost (source FAQ).",
-      "Re-checking for 1.0: Rakiata's Flow now only supports empowered spells or attacks, and whether Glacial Lance qualifies is unconfirmed. Headhunter was rebalanced in 1.0 (+10–20 Strength/Dexterity, was +20–40). The movement speed penalty while using spear skills eased to 50% (was 70%). Mirage Archer was renamed to Projected Mirage in 1.0. Reservation Efficiency dropped from 40% to 20%. Almost all critical strike chance nodes were removed from the tree, so the 'take all the critical nodes' instruction was removed. Twister leveling is about -26% weaker."
+      "Re-checking for 1.0: Rakiata's Flow now only supports empowered spells or attacks, and whether Glacial Lance qualifies is unconfirmed. Headhunter was rebalanced in 1.0 (+10–20 Strength/Dexterity, was +20–40). The movement speed penalty while using spear skills eased to 50% (was 70%). Projected Mirage was renamed to Projected Mirage in 1.0. Reservation Efficiency dropped from 40% to 20%. Almost all critical strike chance nodes were removed from the tree, so the 'take all the critical nodes' instruction was removed. Twister leveling is about -26% weaker."
     ]
   },
   "related": [
