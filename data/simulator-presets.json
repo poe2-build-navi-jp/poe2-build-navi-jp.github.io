@@ -302,7 +302,7 @@
       {
         "label": "Endgame完成（リネージサポートで亀裂を分岐）",
         "mainSkill": "アーンの城塞（Ahn's Citadel）とカオムの狂気（Kaom's Madness）で分岐させたシールドウォール（Shield Wall）の亀裂を、フォティファイイングクライ（Fortifying Cry）／インファーナルクライ（Infernal Cry）／サンダー（Sunder）／移動スキルで起爆する",
-        "supports": "シールドウォール（Shield Wall）：アタックスピード増加 II（Rapid Attacks II）＋アーンの城塞（Ahn's Citadel）＋カオムの狂気（Kaom's Madness）＋重撃（Heft）＋レイジフォージド II（Rageforged II）。フォティファイイングクライ（Fortifying Cry）：憤怒のクライ（Raging Cry）＋ヘビースイング（Heavy Swing）＋ブルータリティ III（Brutality III）＋アタルイの血抜き（Atalui's Bloodletting）＋重撃（Heft）。サンダー（Sunder）：リグワルドの獰猛（Rigwald's Ferocity）＋憤怒 III（Rage III）＋持続時間延長 II（Prolonged Duration II）。ウォーバナー（War Banner）：ダレッソの熱情（Daresso's Passion）＋効果範囲拡大 II（Magnified Area II）＋持続時間延長 II（Prolonged Duration II）。スカベンジドプレーティング（Scavenged Plating）とテイムビースト（Tame Beast）も原典プランナーに含まれる。",
+        "supports": "シールドウォール（Shield Wall）：アタックスピード増加 II（Rapid Attacks II）＋アーンの城塞（Ahn's Citadel）＋カオムの狂気（Kaom's Madness）＋重撃（Heft）＋レイジフォージド II（Rageforged II）。フォティファイイングクライ（Fortifying Cry）：憤怒のクライ（Raging Cry）＋ヘビースイング（Heavy Swing）＋純粋なブルータリティ（Pure Brutality、旧ブルータリティ III）＋アタルイの血抜き（Atalui's Bloodletting）＋重撃（Heft）。サンダー（Sunder）：リグワルドの獰猛（Rigwald's Ferocity）＋憤怒 III（Rage III）＋持続時間延長 II（Prolonged Duration II）。ウォーバナー（War Banner）：ダレッソの熱情（Daresso's Passion）＋効果範囲拡大 II（Magnified Area II）＋持続時間延長 II（Prolonged Duration II）。スカベンジドプレーティング（Scavenged Plating）とテイムビースト（Tame Beast）も原典プランナーに含まれる。",
         "passivePriority": "金床の重さ（Anvil's Weight）で全てのダメージでアーマーブレイクできるようにし、内部破裂の衝撃（Imploding Impacts）で敵のアーマーを0未満まで下げる。最後にヒスイの遺産（Jade Heritage）で追加の物理ダメージ軽減と強力なガードスキルを得る。",
         "gearPriority": "盾のアーマーを詰める。胴はライフ＋アーマー＋「アーマーが元素ダメージにも適用される」。グローブの攻撃速度、ジュエリーの冒涜スキルスピード。ユニークはスリルスティール（Thrillsteel）。",
         "caution": "単体火力が足りない場合は、アーンの城塞（Ahn's Citadel）とカオムの狂気（Kaom's Madness）を効果範囲集中（Concentrated Area）と近距離戦闘 II（Close Combat II）に入れ替え、アーマーを割り切った相手にサンダー（Sunder）を使うのが原典FAQの解法。最終盤の伸びは控えめなのが原典の短所。",
@@ -311,7 +311,7 @@
     ],
     "mainSkill": "シールドウォール",
     "path": "/builds/warrior/shield-wall-warbringer/",
-    "contentRevision": "f1145e10defc2720"
+    "contentRevision": "6c999f1f7c39c107"
   },
   {
     "id": "mercenary-supporting-fire-tactician",
@@ -345,7 +345,7 @@
       {
         "label": "Mapping開始（Early）",
         "mainSkill": "サポーティングファイヤー（Supporting Fire）が殲滅を担い、スケルトンアーソニスト（Skeletal Arsonist）の指揮スキルで不死のアルコン（Archon of Undeath）とパペットマスター（Puppet Master）を回す",
-        "supports": "サポーティングファイヤー（Supporting Fire）の命令（Bidding）は、単体寄りの命令 II（Bidding II）か、殲滅が安定する命令 III（Bidding III）かを好みで選ぶ。スケルトンブルート（Skeletal Brute）はボスへの威嚇も担う。（アーマー破壊 III（Armour Break III）は1.0で入手不可のため外します。代替は1.0で再検討中です。）",
+        "supports": "サポーティングファイヤー（Supporting Fire）の命令（Bidding）は、単体寄りの命令 II（Bidding II）か、殲滅が安定する主人の意志（Master's Will、旧命令 III）かを好みで選ぶ。スケルトンブルート（Skeletal Brute）はボスへの威嚇も担う。（アーマー破壊 III（Armour Break III）は1.0で入手不可のため外します。代替は1.0で再検討中です。）",
         "passivePriority": "不死のアルコン（Archon of Undeath）関連のノードを揃えていく。揃うと単体火力がサポーティングファイヤー側に寄り、スケルトンスナイパー（Skeletal Sniper）を減らせるようになる。",
         "gearPriority": "最初の購入は包み込む夜明け（Enfolding Dawn）で、高貴なオーブ（Exalted Orb）を貯めてすぐに買う（鍛造で強化するとアーマーとESが大きく伸びる）。次にメギノルドのベルト（Meginord's Girdle）で大量の筋力と冷気耐性を得る。",
         "caution": "不死のアルコン（Archon of Undeath）を得た時点でサポーティングファイヤーがクールダウン中だと、クールダウンは後付けで短縮されない。先にスケルトンアーソニスト（Skeletal Arsonist）の指揮でアルコンを発動させてから撃つこと。",
@@ -372,7 +372,7 @@
     ],
     "mainSkill": "サポーティングファイヤー",
     "path": "/builds/mercenary/supporting-fire-tactician/",
-    "contentRevision": "9bfc7a6805892373"
+    "contentRevision": "d5022f34c9c510d5"
   },
   {
     "id": "ranger-glacial-lance-deadeye",
@@ -598,7 +598,7 @@
       {
         "label": "Lv1〜37（クロスボウ・グレネード育成）",
         "mainSkill": "クォータースタッフで最初の2〜3レベルを進め、間に合わせのクロスボウ（Renlyから購入可）を手に入れたらエクスプローシブグレネード（Explosive Grenade）とフラッシュグレネード（Flash Grenade）で進める。フロストボム（Frost Bomb）で露出を入れ、ウォーバナー（War Banner）でボス火力を上げる",
-        "supports": "エクスプローシブグレネードにマルチショット II（Multishot II）と元素武装 I（Elemental Armament I）、フラッシュグレネードにマルチショット IIとライトニングアチューンメント（Lightning Attunement）、フロストボムにキャストスピード増加 I（Rapid Casting I）。ブリーチ侵入（Into the Breach）は最初のアセンダンシー取得後に解禁（レムナントブースト II＋共鳴のレムナント II）。",
+        "supports": "エクスプローシブグレネードにマルチショット II（Multishot II）と元素武装 I（Elemental Armament I）、フラッシュグレネードにマルチショット IIとライトニングアチューンメント（Lightning Attunement）、フロストボムにキャストスピード増加 I（Rapid Casting I）。ブリーチ侵入（Into the Breach）は最初のアセンダンシー取得後に解禁（レムナントレゾナンス＋共鳴のレムナント II）。",
         "passivePriority": "衝撃の一撃（Concussive Attack）、眩暈の薙ぎ払い（Dizzying Sweep）、殺人者の本能（Killer Instinct）、盲目にする一撃（Blinding Strike）、カイトランナー（Kite Runner）でグレネードの火力を上げる。最初のアセンダンシーは目覚めた夢（Waking Dream）→選択の力（Choice of Power）の順（原典）。（選択の力は1.0のツリーに存在しないため、この手順は1.0で再確認します。確認が済むまで、目覚めた夢のみでの運用を既定とします）",
         "gearPriority": "物理／雷ダメージの高いクロスボウ（Act 3で爆撃のクロスボウへ）。最大ライフと耐性優先。鎧または鎧／回避ベースが望ましいが、回避のみは序盤きついと原典が述べる。+1ミニオンスキルの兜・アミュレット・セプターを見かけたら確保しておく（Act 3終盤の切替用）。",
         "caution": "モンクのAct 1序盤は厳しい区間と原典が述べる。エクスプローシブグレネード解禁までは無理をしない。レア品は拾って売り、リスペック用のゴールドを貯め始める。",
@@ -607,7 +607,7 @@
       {
         "label": "Lv38〜41（ミニオンへ切替：ヴァールガード・スペクター）",
         "mainSkill": "バインドスペクター（Bind Spectre）で爆弾を投げるヴァールガードを束縛し、フレイムウォール（Flame Wall）でレイジングスピリット（Raging Spirits）を出す。ウルフパック（Wolf Pack）＋ペインオファリング（Pain Offering）＋ディスペア（Despair）でミニオンを強化する",
-        "supports": "ヴァールガード・スペクターにマルチショット II（Multishot II）＋狂乱の餌付け I（Feeding Frenzy I）＋招集（Muster）。レイジングスピリットに死に際（Last Gasp）＋ミニオンスプラッシュ I（Minion Splash I）＋狂乱の餌付け。ペインオファリングにミートシールド II（Meat Shield II）＋死の舞踏（Danse Macabre）。ブリーチ侵入にレムナントブースト II（Remnant Potency II）＋共鳴のレムナント II（Harmonic Remnants II）＋献身のレムナント（Selfless Remnants）。",
+        "supports": "ヴァールガード・スペクターにマルチショット II（Multishot II）＋狂乱の餌付け I（Feeding Frenzy I）＋招集（Muster）。レイジングスピリットに死に際（Last Gasp）＋ミニオンスプラッシュ I（Minion Splash I）＋狂乱の餌付け。ペインオファリングにミートシールド II（Meat Shield II）＋死の舞踏（Danse Macabre）。ブリーチ侵入にレムナントレゾナンス（Remnant Resonance、旧レムナントブースト II）＋共鳴のレムナント II（Harmonic Remnants II）＋献身のレムナント（Selfless Remnants）。",
         "passivePriority": "Lv41〜43前後で約35,000ゴールドのリスペック。容赦ない堕落者（Relentless Fallen）でミニオンの機動力と火力、恐怖の君主（Lord of Horrors）と魂の経絡（The Soul Meridian）でスピリット予約の軽減、レムナント吸引（Remnant Attraction）と強化のレムナント（Empowering Remnants）で目覚めた夢と選択の力を強化する。（選択の力は1.0のツリーに存在しないため、この手順は1.0で再確認します。確認が済むまで、目覚めた夢のみでの運用を既定とします）",
         "gearPriority": "全ミニオンスキルレベル付きのセプター・兜・アミュレット。ラトリングセプターが最適ベースだが、Modの内容の方がベースより重要（原典）。プレゼンス内の味方への追加ダメージ（火／冷気／雷／物理）の高ロールが火力を大きく伸ばす（選択の力と目覚めた夢で乗算されるため）。（選択の力は1.0のツリーに存在しないため、この手順は1.0で再確認します。確認が済むまで、目覚めた夢のみでの運用を既定とします）",
         "caution": "ヴァールガードは同名のモンスターが3種いる（近接・50スピリット／遠隔・60スピリット／爆弾型・50スピリット）。爆弾を投げる型を束縛すること。爆弾型スペクターはパフォーマンス問題を起こすことがある（原典注記）。PCが耐えられない場合や不快な場合はスケルトンリーバーで代替可。切替直後はグレネード育成より火力が落ちる（原典明記）。",
@@ -652,7 +652,7 @@
     ],
     "mainSkill": "バインドスペクターで束縛したヴァールガード、スケルトンリーバー、プレイグハーヴェスターを中心とするミニオンアーミー。ブリーチ侵入のレムナントを選択の力でカオス追加ダメージに絞り、献身のレムナントでミニオンへ移して火力を伸ばす。（選択の力は1.0のツリーに存在しないため、この手順は1.0で再確認します。確認が済むまで、目覚めた夢のみでの運用を既定とします）序盤はクロスボウ＋エクスプローシブグレネードで育成し、Act 3終盤でミニオンへ切り替える",
     "path": "/builds/monk/minion-chayula/",
-    "contentRevision": "cba70fdd1e398012"
+    "contentRevision": "079911f9ab377da0"
   },
   {
     "id": "monk-oil-barrage",
@@ -765,7 +765,7 @@
       {
         "label": "Maps（コメット始動）",
         "mainSkill": "コメットの発動手段は1.0で再検討中です。決まるまで、コメットは手動で撃つか、フロストボルト直撃型で進めてください。アイスノヴァで敵を凍結させ、フロストウォールの結晶を破壊してエネルギーをためる。単体はシギルオブパワー（Sigil of Power）とエレメンタルウィークネスでデバフしてから叩く（注：1.0ではクリティカル時キャストによるコメットの連発・自動発動は成立しません。発動手段は1.0で再検討します。）",
-        "supports": "アイスノヴァに効果範囲拡大 II＋アストラルプロジェクション＋スーパークリティカル（Supercritical）＋嵐の連鎖（Rising Tempest）。フロストダーツに元素ダメージ集中＋熟考詠唱＋スーパークリティカル＋元素耐性貫通（Elemental Penetration）。フロストウォールにスペルカスケード＋氷柱＋クールダウン解消 II（Cooldown Recovery II）＋要塞（Fortress）。フロストボムに上限超過＋スペルエコー＋クールダウン解消 II＋曝露ブースト（Potent Exposure）。スナップに効果範囲拡大 II＋クールダウン解消 II＋元素ダメージ集中＋嵐の連鎖。コメットの発動手段は1.0で再検討中です。エレメンタルウィークネスに呪いブースト＋コスト軽減 II＋迅速な呪い（Focused Curse）＋キャストスピード増加 II（Rapid Casting II）。シギルオブパワーに持続時間延長 II＋クールダウン解消 II＋効果範囲拡大 II。サイフォンエレメントに共鳴のレムナント II＋レムナントブースト II（Remnant Potency II）。（レムナントブースト IIの効果・入手方法は1.0で未確認です。）（注：1.0ではクリティカル時キャストによるコメットの連発・自動発動は成立しません。発動手段は1.0で再検討します。）",
+        "supports": "アイスノヴァに効果範囲拡大 II＋アストラルプロジェクション＋スーパークリティカル（Supercritical）＋嵐の連鎖（Rising Tempest）。フロストダーツに元素ダメージ集中＋熟考詠唱＋スーパークリティカル＋元素耐性貫通（Elemental Penetration）。フロストウォールにスペルカスケード＋氷柱＋クールダウン解消 II（Cooldown Recovery II）＋要塞（Fortress）。フロストボムに上限超過＋スペルエコー＋クールダウン解消 II＋曝露ブースト（Potent Exposure）。スナップに効果範囲拡大 II＋クールダウン解消 II＋元素ダメージ集中＋嵐の連鎖。コメットの発動手段は1.0で再検討中です。エレメンタルウィークネスに呪いブースト＋コスト軽減 II＋迅速な呪い（Focused Curse）＋キャストスピード増加 II（Rapid Casting II）。シギルオブパワーに持続時間延長 II＋クールダウン解消 II＋効果範囲拡大 II。サイフォンエレメントに共鳴のレムナント II＋レムナントレゾナンス（Remnant Resonance、旧レムナントブースト II）。（レムナントブースト IIは1.0でレムナントレゾナンスに改名されました。）（注：1.0ではクリティカル時キャストによるコメットの連発・自動発動は成立しません。発動手段は1.0で再検討します。）",
         "passivePriority": "Mapsで旧ツリーの140ノード（1.0では使えません）。交錯する現実（Entwined Realities）などオラクルのアセンダンシーノードと多数のキーストーンを取る（原典サマリー）。",
         "gearPriority": "マナ：キル時最大マナ2%回復のジュエル（1.0ではジュエルソケットが移設されたため、装着位置は1.0で再確認します）を用意する（原典FAQ）。ワンド＋フォーカスを冷気スペルレベル＋スペルダメージ（more）重視へ更新する（原典サマリー）。",
         "caution": "コメット1発あたりの必要エネルギーは1.0で未確認です（プレイヤー試算では240）。凍結した敵の数が少ないとコメットが回らない（原典FAQ）。",
@@ -792,7 +792,7 @@
     ],
     "mainSkill": "フロストボルト— スネークピット（左リング）で貫通が分岐に変わり、爆発が重なってクリアする。フロストウォールの氷の結晶をフロストボルトで破壊する。スネークピット入手前はアイスノヴァ（クリア）とフロストダーツ（単体）で育成し、Lv32でスネークピットを装備できたらフロストボルトへ切り替える。（1.0ではクリティカル時キャストによるコメットの連発は成立しません。コメットは手動で撃つ運用です。）",
     "path": "/builds/druid/frostbolt-comet-oracle/",
-    "contentRevision": "71f643357dd02405"
+    "contentRevision": "a809df5c1a421e5e"
   },
   {
     "id": "sorceress-frostbolt-comet-varashta",
@@ -835,7 +835,7 @@
       {
         "label": "Maps（元素系状態異常時キャスト＋コメット始動）",
         "mainSkill": "Lv58で元素系状態異常時キャスト（Cast on Elemental Ailment）にコメット（Comet）とリビングボム（Living Bomb）を入れ、凍結時に自動でコメットを落とす。コメットは炎のレムナントで強化され、リビングボムが自動で炎のレムナントを作る。アイスノヴァで敵を凍結させ、フロストウォールの結晶を破壊してエネルギーをためる。単体はシギルオブパワー（Sigil of Power）とエレメンタルウィークネスでデバフしてから叩く",
-        "supports": "アイスノヴァにアストラルプロジェクション＋効果範囲拡大 II＋アイスバイト II＋嵐の連鎖（Rising Tempest）。フロストダーツに元素ダメージ集中＋熟考詠唱＋元素耐性貫通（Elemental Penetration）＋冷気マスタリー（Cold Mastery）。フロストウォールにスペルカスケード＋氷柱＋要塞（Fortress）＋クールダウン解消 II（Cooldown Recovery II）。フロストボムに上限超過＋スペルエコー＋クールダウン解消 II＋曝露ブースト（Potent Exposure）。スナップに効果範囲拡大 II＋クールダウン解消 II＋元素ダメージ集中＋電気刺激（Innervate）。元素系状態異常時キャストにコメット＋リビングボム＋コスト軽減 II（Efficiency II）＋効果範囲集中（Concentrated Area）。エレメンタルウィークネスに呪いブースト＋コスト軽減 II＋迅速な呪い（Focused Curse）＋キャストスピード増加 II（Rapid Casting II）。シギルオブパワーに持続時間延長 II＋クールダウン解消 II＋効果範囲拡大 II。サイフォンエレメントに共鳴のレムナント II＋レムナントブースト II（Remnant Potency II）。（レムナントブースト IIの効果・入手方法は1.0で未確認です。）",
+        "supports": "アイスノヴァにアストラルプロジェクション＋効果範囲拡大 II＋アイスバイト II＋嵐の連鎖（Rising Tempest）。フロストダーツに元素ダメージ集中＋熟考詠唱＋元素耐性貫通（Elemental Penetration）＋冷気マスタリー（Cold Mastery）。フロストウォールにスペルカスケード＋氷柱＋要塞（Fortress）＋クールダウン解消 II（Cooldown Recovery II）。フロストボムに上限超過＋スペルエコー＋クールダウン解消 II＋曝露ブースト（Potent Exposure）。スナップに効果範囲拡大 II＋クールダウン解消 II＋元素ダメージ集中＋電気刺激（Innervate）。元素系状態異常時キャストにコメット＋リビングボム＋コスト軽減 II（Efficiency II）＋効果範囲集中（Concentrated Area）。エレメンタルウィークネスに呪いブースト＋コスト軽減 II＋迅速な呪い（Focused Curse）＋キャストスピード増加 II（Rapid Casting II）。シギルオブパワーに持続時間延長 II＋クールダウン解消 II＋効果範囲拡大 II。サイフォンエレメントに共鳴のレムナント II＋レムナントレゾナンス（Remnant Resonance、旧レムナントブースト II）。（レムナントブースト IIは1.0でレムナントレゾナンスに改名されました。）",
         "passivePriority": "1.0でツリーが全面再構築されたため、旧ツリーのノード数は使えません。新しいツリー計画は作り直し中です。冷気ダメージ・ライフ＋ESを伸ばすノードへ振り直します。1.0ではツリーのクリティカル率ノードがほぼ全削除されたため、クリティカル率の目標値は設定しません。",
         "gearPriority": "マナ：キル時最大マナ2%回復のジュエル（1.0ではジュエルソケットが移設されたため、装着位置は1.0で再確認します）を用意する（原典FAQ）。スタッフ＋フォーカスを冷気スペルレベル＋スペルダメージ（more）重視へ更新する（原典サマリー）。胴かアミュレットでスピリット＋30以上を確保する（原典）。",
         "caution": "コメット1発あたりの必要エネルギーは1.0で未確認です（プレイヤー試算では240）。凍結した敵の数が少ないとコメットが回らない（原典FAQ）。ボスは数秒に1回しか凍結しないため、元素系状態異常時キャストでは単体火力が低い（原典）。",
@@ -862,7 +862,7 @@
     ],
     "mainSkill": "フロストボルト— スネークピット（左リング）で貫通が分岐に変わり、爆発が重なってクリアする。フロストウォールの氷の結晶をフロストボルトで破壊して元素系状態異常時キャスト／1.0ではクリティカル時キャストによるコメットの連発は成立しません。スネークピット入手前はアイスノヴァ（クリア）とフロストダーツ（単体）で育成し、Lv32でスネークピットを装備できたらフロストボルトへ切り替える。ヴァラシュタの弟子のアセンダンシー「力の装具」でスタッフとフォーカスを併用し、「バリャのレイライン」でタイムロストサファイアの範囲を広げる",
     "path": "/builds/sorceress/frostbolt-comet-varashta/",
-    "contentRevision": "0936e6775e8daf09"
+    "contentRevision": "a2eb07685b1b1c22"
   },
   {
     "id": "mercenary-twister-gemling",
@@ -1081,17 +1081,17 @@
       },
       {
         "label": "Lv31〜40",
-        "mainSkill": "ケラリの幻惑 + ケラリの残虐。Lv40以降はルザンの罠（Ruzhan's Gambit）を追加。",
-        "supports": "Lv36で招集（Muster）を追加候補。ルザン用サポートは切替時に原典を確認。",
+        "mainSkill": "ケラリの幻惑 + ケラリの残虐。Lv40以降はルザンの策略（Ruzhan's Gambit）を追加。",
+        "supports": "Lv36で招集（Muster）を追加候補（招集は1.0でアンデッドのミニオン限定に変わったため、ジンへの適用はゲーム内で確認してください）。ルザン用サポートは切替時に原典を確認。",
         "passivePriority": "原典のAct 3〜Act 4段階別ツリーを継続。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
         "gearPriority": "アーマー、ライフ、耐性、必要能力値。",
-        "caution": "ルザンの罠（Ruzhan's Gambit）はLv40以降。先に既存の処理手段を外さない。",
-        "transitionCondition": "Lv40到達。ルザンの罠（Ruzhan's Gambit）を戦闘開始時に使える。"
+        "caution": "ルザンの策略（Ruzhan's Gambit）はLv40以降。先に既存の処理手段を外さない。",
+        "transitionCondition": "Lv40到達。ルザンの策略（Ruzhan's Gambit）を戦闘開始時に使える。"
       },
       {
         "label": "Lv41〜キャンペーン終了",
-        "mainSkill": "ルザンの罠（Ruzhan's Gambit）を開始時に置き、ケラリの幻惑・残虐を合間に指示。",
-        "supports": "ルザンの罠（Ruzhan's Gambit）は原典のAct 4+構成へ。ケラリ用サポートも同段階を確認。",
+        "mainSkill": "ルザンの策略（Ruzhan's Gambit）を開始時に置き、ケラリの幻惑・残虐を合間に指示。",
+        "supports": "ルザンの策略（Ruzhan's Gambit）は原典のAct 4+構成へ。ケラリ用サポートも同段階を確認。",
         "passivePriority": "Act 4+のミニオン段階別ツリーを使用し、キャンペーン後の防御型へ接続。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
         "gearPriority": "アーマー、ライフ、属性耐性、ミニオン系の有効能力。",
         "caution": "通常敵とボスでは指示順が異なる。通常は罠を優先し、強敵では残虐から幻惑を重ねる。",
@@ -1099,7 +1099,7 @@
       },
       {
         "label": "Mapping開始",
-        "mainSkill": "ルザンの罠（Ruzhan's Gambit） + ケラリの指示。マッピング用Spectreは条件を満たした場合のみ追加。",
+        "mainSkill": "ルザンの策略（Ruzhan's Gambit） + ケラリの指示。マッピング用Spectreは条件を満たした場合のみ追加。",
         "supports": "ケラリ：命令 II（Bidding II）、招集（Muster）、ミニオン巨大化（Hulking Minions）を軸に、残りは原典の現行構成を確認。ルザンも原典のMapping構成へ。",
         "passivePriority": "Mapping開始用のミニオン・防御ツリーへ移行。装備が揃う前に完成形へ一括変更しない。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
         "gearPriority": "まず耐性と防御。次にミニオンのジェムレベル、ダメージ、攻撃速度。",
@@ -1108,16 +1108,16 @@
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "ルザンの罠（Ruzhan's Gambit）を軸にケラリの指示を重ね、バインドスペクター（Bind Spectre）を周回補助として運用。",
-        "supports": "ケラリは命令 II（Bidding II）、招集（Muster）、ミニオン巨大化（Hulking Minions）など、ルザンは命令 III（Bidding III）、招集（Muster）、遅延起爆 II（Long Fuse II）、ミニオン巨大化（Hulking Minions）、効果範囲拡大 II（Magnified Area II）が原典候補。",
+        "mainSkill": "ルザンの策略（Ruzhan's Gambit）を軸にケラリの指示を重ね、バインドスペクター（Bind Spectre）を周回補助として運用。",
+        "supports": "ケラリは命令 II（Bidding II）、招集（Muster）、ミニオン巨大化（Hulking Minions）など、ルザンは主人の意志（Master's Will、旧命令 III）、招集（Muster）、遅延起爆 II（Long Fuse II）、ミニオン巨大化（Hulking Minions）、効果範囲拡大 II（Magnified Area II）が原典候補。",
         "passivePriority": "Endgameのミニオン・ES段階へ進む。防御切替は装備が揃ってから行う。",
         "gearPriority": "最大ES、Focus由来ES、ミニオンのクリティカル・ダメージ（1.0でジュエルにクリティカル率は付かなくなり、特定の武器・スキル種のクリティカルダメージボーナスもジュエルに付かなくなりました。ミニオンのクリティカル・ダメージの入手先は1.0で確認します）、リチャージ、耐性。",
-        "caution": "1.0でExposureは-30%（旧-20%）に強化されました。ルザンの罠（Ruzhan's Gambit）とExposureの相互作用は、改名と合わせて1.0で再確認します。",
+        "caution": "1.0でExposureは-30%（旧-20%）に強化されました。ルザンの策略（Ruzhan's Gambit）とExposureの相互作用は、改名と合わせて1.0で再確認します。",
         "transitionCondition": "ESと耐性が安定し、各ミニオンの役割とSpirit配分を説明できる。"
       },
       {
         "label": "Endgame完成",
-        "mainSkill": "ルザンの罠（Ruzhan's Gambit）とケラリの指示を基本に、用途を確認したSpectreを組み合わせる。",
+        "mainSkill": "ルザンの策略（Ruzhan's Gambit）とケラリの指示を基本に、用途を確認したSpectreを組み合わせる。",
         "supports": "ケラリとルザンの完成候補を原典に合わせ、装備とSpirit配分に応じて調整。",
         "passivePriority": "現行Endgame段階別ツリーを基準に、ES・ミニオン・耐性の不足へ合わせて調整。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
         "gearPriority": "ミニオンのジェムレベル、最大ES、Focus由来ES、ミニオン火力、リチャージ、耐性。",
@@ -1127,7 +1127,7 @@
     ],
     "mainSkill": "ケラリの幻惑 / Ruzhan's Gambit",
     "path": "/builds/sorceress/sand-and-fire/",
-    "contentRevision": "b9aa6d1c77de0ab8"
+    "contentRevision": "afa3f8b34a7d3557"
   },
   {
     "id": "huntress-companion",
