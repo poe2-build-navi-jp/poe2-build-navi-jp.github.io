@@ -231,7 +231,7 @@
   {
     "slug": "atlas-progression",
     "title": "Atlas攻略｜Fortressとパッシブポイントの進め方",
-    "summary": "最初のTowerからFortressへ。0.5系で変わったAtlas進行、クエスト版と周回版、鍵を拾えない時の条件を確認します。",
+    "summary": "最初のTowerからFortressへ。1.0で作り直されたAtlas進行、アイコン付きMapとクエスト目標によるポイント取得、鍵を拾えない時の条件を確認します。",
     "category": "endgame",
     "actions": [
       "Atlasで最初のTowerとクエストの目的地を確認する",
@@ -243,7 +243,7 @@
         "id": "tower",
         "heading": "最初のTowerからFortressへ",
         "paragraphs": [
-          "0.5.0以降、最初のTowerを完了するとFortressが現れ、内部のMapを進めてAtlasパッシブポイントを得ます。以前のポイント取得方法を置き換える変更です。[source:1]",
+          "最初のTowerを完了するとFortressが現れ、内部のMapを進めてAtlasパッシブポイントを得ます。1.0では中核Atlasツリーが作り直され、全75ポイントになりました。ポイントはアイコン付きのMapの完了とクエスト目標から得ます。[source:1][source:4]",
           "ポイントが増えない時は、単にMapを何周したかではなく、進行対象の場所を完了したかを確認します。まず世界地図で未完了の目的地を見つけ、無理なく攻略できるビルド状態かを照合してください。"
         ],
         "bullets": []
@@ -252,13 +252,13 @@
         "id": "all-atlas-points",
         "heading": "アトラスポイントを全部取る条件：アービターを3回倒せばよい？",
         "paragraphs": [
-          "メインAtlasのFortressをまとめて完了させる条件は、討伐回数3回ではありません。0.5.5では、非クエスト版のOrigin Coreで神性のアービター（Arbiter of Divinity）を倒すと、そのMap所有者のPrecursor Fortress全体が完了し、Atlasパッシブを配分できるようになります。[source:2]",
-          "クエスト版Origin Coreでの討伐ではFortressの区画完了になりません。「同じボスを合計3回倒す」「パーティー参加者全員に反映される」とは読み替えず、使用したコアとMap所有者を確認してください。[source:2]",
+          "1.0では、非クエスト版Origin Coreで神性のアービター（Arbiter of Divinity）を倒しても、Fortress全体が完了することはなくなりました。0.5.5までのFortress完了によるポイント付与の仕組みは、1.0でなくなりました。Atlasパッシブポイントは、アイコン付きのMapの完了とクエスト目標から得ます。中核ツリーは全75ポイントで、必要なポイントより多くの取得機会があります。[source:4]",
+          "「同じボスを合計3回倒す」「パーティー参加者全員に反映される」とは読み替えず、世界地図でアイコン付きの未完了Mapとクエスト目標を確認してください。クエスト版・非クエスト版のコアの区別でFortress全体が完了することは、1.0ではなくなりました。[source:4]",
           "ここでいう全完了はメインAtlasに関係するFortressです。Breach・Ritual・Delirium・Expedition・Temple・Abyssの専用ポイントまで、この討伐だけで一括取得できるという意味ではありません。専用ツリーはそれぞれの進行・ボス条件を確認します。"
         ],
         "steps": [
-          "挑戦前：相手が神性のアービターか、Origin Coreが非クエスト版かを確認する。灰のアービターとは区別する。",
-          "パーティー：今回ポイントを進めたい本人がMap所有者になっているかを確認する。",
+          "確認前：世界地図でアイコン付きの未完了Mapとクエスト目標を確認する。神性のアービターと灰のアービターは別のボスです。",
+          "進行中：アイコン付きMapの完了とクエスト目標を進め、メインツリーでポイントを確認する。",
           "撃破後：Fortressの完了状態とメインツリーを確認する。残っているのが専用ツリーなら、そのコンテンツの取得条件へ進む。"
         ],
         "bullets": []
@@ -276,8 +276,8 @@
         "id": "origin-core",
         "heading": "Origin Coreの種類で完了扱いが違う",
         "paragraphs": [
-          "0.5.5では、非クエスト版Origin CoreでArbiter of Divinityを倒すと、Map所有者のFortress全体が完了します。クエスト版で倒してもFortressの区画完了にはなりません。[source:2]",
-          "同名ボスを倒しただけで同じ進行になるとは限りません。使った入場アイテム、クエスト版かどうか、Map所有者が誰かを確認してください。"
+          "0.5.5では、非クエスト版Origin CoreでArbiter of Divinityを倒すと、Map所有者のFortress全体が完了しました。この仕組みは1.0でなくなりました。1.0では、コアの種類にかかわらず、討伐だけでFortress全体が完了することはありません。[source:4]",
+          "同名ボスを倒しただけで同じ進行になるとは限りません。使った入場アイテムと、アイコン付きMap・クエスト目標の完了状況を確認してください。"
         ],
         "bullets": []
       },
@@ -316,6 +316,12 @@
         "name": "GGG: 0.5.5c パッチノート",
         "url": "https://www.pathofexile.com/forum/view-thread/4006357",
         "checkedAt": "2026-10-09"
+      },
+      {
+        "name": "GGG: 1.0.0 パッチノート",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-13",
+        "supports": "中核Atlasツリーの作り直し（全75ポイント）、ポイントはアイコン付きMapとクエスト目標からのみ取得、Fortress完了によるポイント付与の仕組みの廃止。"
       }
     ],
     "related": [
@@ -337,18 +343,25 @@
       }
     ],
     "verification": {
-      "method": "公式の進行条件を照合したガイド。運営者の周回実測としては扱いません。 出典の確認日（2026-10-09・2026-11-11）以降に公開された公式パッチノート（0.5.5e Hotfix 1・0.5.5f・0.5.5f Hotfix・0.5.5f Restart・0.5.5h）を照合しました。",
-      "confirmed": "最初のTowerからFortressへの進行、コアの種類による完了対象、鍵の取得に必要なボス死亡時の参加条件。 0.5.5e Hotfix 1・0.5.5f・0.5.5f Hotfix・0.5.5f Restart・0.5.5hの内容を確認し、この記事の手順・名称・数値を変える変更は見つかりませんでした。",
-      "unverified": "全クエスト分岐の実プレイ再現、パーティー別の不具合、周回時間と最適ルート。 出典ページそのものの再取得と、ゲーム内での再確認はしていません。"
+      "method": "公式の進行条件を照合したガイド。運営者の周回実測としては扱いません。1.0.0公式パッチノートで中核Atlasツリーの作り直しとポイント取得方法を確認しました。",
+      "confirmed": "最初のTowerからFortressへの進行、アイコン付きMapとクエスト目標からのポイント取得（全75ポイント）、Fortress完了によるポイント付与の廃止、鍵の取得に必要なボス死亡時の参加条件、失敗したCorrupted Nexusの再挑戦。0.5.5cの鍵の取得条件と0.5.5のNexus再挑戦は、1.0パッチノートに変更の記載がないことを確認しました。",
+      "unverified": "全クエスト分岐の実プレイ再現、パーティー別の不具合、周回時間と最適ルート。"
     },
-    "version": "1.0.0（2026-12-12確認。参照仕様：0.5.0・0.5.5・0.5.5cが基。全文の1.0再検証は未了）",
+    "version": "1.0.0（2026-12-13確認）",
     "faq": [
       {
         "question": "アービターを3回倒せばアトラスポイントを全部もらえますか？",
-        "answer": "3回という累計回数が条件ではありません。0.5.5では非クエスト版Origin Coreで神性のアービターを倒すと、Map所有者のFortress全体が完了します（0.5.5時点のルールで、1.0での継続性は未確認です）。クエスト版では区画完了にならず、6専用ツリーのポイントも別条件です。[source:2]"
+        "answer": "3回という累計回数が条件ではありません。1.0では、非クエスト版Origin Coreで神性のアービターを倒してもFortress全体は完了しません。0.5.5までのFortress完了によるポイント付与は1.0でなくなりました。ポイントはアイコン付きのMapの完了とクエスト目標から得ます。6専用ツリーのポイントも別条件です。[source:4]"
       }
     ],
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "revisionNotes": [
+      {
+        "date": "2026-12-13",
+        "summary": "1.0.0公式パッチノートで中核Atlasツリーの作り直し（全75ポイント）とFortress完了によるポイント付与の廃止を確認し、Origin Coreの節とFAQを1.0の内容に書き換え。鍵の取得条件とCorrupted Nexusの再挑戦は1.0で変更がないことを確認。"
+      }
+    ]
   },
   {
     "slug": "waystones-tablets",
@@ -415,7 +428,8 @@
         "heading": "1.0での変更：石板の効果と失敗できるマップ",
         "paragraphs": [
           "1.0で、Crisis Fragment（Ancient／Faded／Weathered）・Origin Cradle・Origin Sparkのドロップ率は、石板の「エリアで見つかるウェイストーン増加」では伸びなくなりました（ウェイストーン自体の発見率は有効です）。[source:3]",
-          "The Jade Isles・Sacred Reservoir・Derelict Mansion・Sealed Vault・The Patriarch Halls・The Matriarch Hallsの6マップは失敗可能になり、死亡すると再挑戦できません。[source:3]"
+          "The Jade Isles・Sacred Reservoir・Derelict Mansion・Sealed Vault・The Patriarch Halls・The Matriarch Hallsの6マップは失敗可能になり、死亡すると再挑戦できません。[source:3]",
+          "1.0で、Waystoneのポップアップにそのエリアのモンスターレベルが表示されるようになりました。Tierとエリアレベルの対応は基本値のままです。[source:3]"
         ],
         "bullets": []
       }
@@ -465,13 +479,20 @@
       }
     ],
     "verification": {
-      "method": "公式パッチノートに基づく操作確認ガイド。実プレイによる再現検証は掲載していません。 出典の確認日（2026-10-09）以降に公開された公式パッチノート（0.5.5e Hotfix 1・0.5.5f・0.5.5f Hotfix・0.5.5f Restart・0.5.5h）を照合しました。",
-      "confirmed": "0.5.0の起動前鑑定と同種Tablet併用、0.5.5dの無効な枠・グレー表示と赤字の説明を確認。 0.5.5e Hotfix 1・0.5.5f・0.5.5f Hotfix・0.5.5f Restart・0.5.5hの内容を確認し、この記事の手順・名称・数値を変える変更は見つかりませんでした。",
-      "unverified": "全Map・操作環境での再現結果、各Tablet組合せの効率、Waystoneの維持率。 出典ページそのものの再取得と、ゲーム内での再確認はしていません。"
+      "method": "公式パッチノートに基づく操作確認ガイド。実プレイによる再現検証は掲載していません。1.0.0公式パッチノートで石板の効果と失敗できるマップの変更を確認しました。",
+      "confirmed": "0.5.0の起動前鑑定と同種Tablet併用、0.5.5dの無効な枠・グレー表示と赤字の説明、1.0の石板によるフラグメント類ドロップ率の変更と6マップの失敗可能化、Waystoneポップアップへのモンスターレベル表示の追加。0.5.5e Hotfix 1・0.5.5f・0.5.5f Hotfix・0.5.5f Restart・0.5.5hの内容を確認し、この記事の手順・名称・数値を変える変更は見つかりませんでした。",
+      "unverified": "全Map・操作環境での再現結果、各Tablet組合せの効率、Waystoneの維持率。"
     },
-    "version": "1.0.0（2026-12-12確認。参照仕様：0.5.0・0.5.5dを基にしています）",
-    "checkedAt": "2026-11-23",
-    "metaDescription": "PoE2のウェイストーンとタブレットの使い方を解説。ウェイストーンは起動前に鑑定が必要です。タブレットが適用されない時の表示、マップの種類、追加効果を起動前に確認する手順をまとめます。"
+    "version": "1.0.0（2026-12-13確認）",
+    "checkedAt": "2026-12-13",
+    "metaDescription": "PoE2のウェイストーンとタブレットの使い方を解説。ウェイストーンは起動前に鑑定が必要です。タブレットが適用されない時の表示、マップの種類、追加効果を起動前に確認する手順をまとめます。",
+    "updatedAt": "2026-12-13",
+    "revisionNotes": [
+      {
+        "date": "2026-12-13",
+        "summary": "1.0.0公式パッチノートで石板の効果と失敗できるマップの変更を確認し、Waystoneポップアップへのモンスターレベル表示を追加。起動前鑑定と同種Tablet併用は1.0で変更がないことを確認。"
+      }
+    ]
   },
   {
     "slug": "expedition",
@@ -3887,7 +3908,7 @@
   {
     "slug": "atlas-passive-trees",
     "title": "PoE2アトラスパッシブツリー攻略｜優先ノードと6専用ツリーの選び方",
-    "summary": "最初に取る候補、各専用ツリーの効果とポイント条件、後回しにしたい危険なノードまで。0.5系の再振り分け制限とAtlas Masterも整理します。",
+    "summary": "最初に取る候補、各専用ツリーの効果とポイント条件、後回しにしたい危険なノードまで。1.0の再振り分け制限とAtlas Masterも整理します。",
     "category": "endgame",
     "actions": [
       "通常ノードは払い戻せない前提で、効果と解放条件を確認する",
@@ -3895,7 +3916,7 @@
       "よく遊ぶ専用ツリーを1つ選び、報酬側の候補から伸ばす"
     ],
     "scope": "対象はPoE2の0.5系Atlas。2026年10月9日に現行0.5.5eまでの公式パッチとPoE2DBのゲームデータ欄を確認。メインの主要分岐、6専用系統、3人のAtlas Masterを扱います。英語名は資料表記で、本文の取得優先・見送る条件は初心者向けの編集提案です。実ゲームでの操作検証、全ノードの最短接続順、各専用ツリーの総ポイント上限、相場に基づく最高収益の断定はしていません。 メイン全獲得の条件に限り、2026年11月11日に公式0.5.5の該当項目を再確認しました。",
-    "version": "1.0.0（2026-12-12確認。0.5.5e時点の確認が基。全文の1.0再検証は未了）",
+    "version": "1.0.0（2026-12-13確認）",
     "sections": [
       {
         "id": "first-priorities",
@@ -3905,7 +3926,7 @@
           "以下の順位は、効果と失敗時の損失から考えた初心者向けの編集提案です。ツリー上のクリック順や全ビルド共通の最適解ではありません。現在地から必要な経路、未達成のクエスト条件、適用されるエリアレベルを先に確認してください。"
         ],
         "bullets": [
-          "Waystone不足：PathkeepersやAtop the Worldなど、Map BossからのWaystone数量を増やす候補を確認する。探索も進めたいならAtop the Worldの役割が大きい。[source:5]",
+          "Waystone不足：Eons of Dominationなど、Map BossからのWaystone数量を増やす候補を確認する。探索も進めたいならSpires of the Precursorsの役割が大きい。[source:5]",
           "死亡・失敗が多い：報酬倍率より完了率を優先。選択ノードの難度上昇を避け、Atlas MasterではDoryaniのStitch the Fleshも候補にする。[source:21]",
           "周回が安定：Ritualなら取り置き、BreachならGenesis Tree、Deliriumなら時間と素材など、実際に使う報酬経路を先に育てる。使わない専用ツリーのために、序盤から遠回りする必要はない。"
         ],
@@ -3915,23 +3936,23 @@
         "id": "all-atlas-points",
         "heading": "アトラスポイントを全部取る条件：アービターを3回倒せばよい？",
         "paragraphs": [
-          "メインAtlasのFortressをまとめて完了させる条件は、討伐回数3回ではありません。0.5.5では、非クエスト版のOrigin Coreで神性のアービター（Arbiter of Divinity）を倒すと、そのMap所有者のPrecursor Fortress全体が完了し、Atlasパッシブを配分できるようになります。[source:3]",
-          "クエスト版Origin Coreでの討伐ではFortressの区画完了になりません。「同じボスを合計3回倒す」「パーティー参加者全員に反映される」とは読み替えず、使用したコアとMap所有者を確認してください。[source:3]",
+          "1.0では、非クエスト版Origin Coreで神性のアービター（Arbiter of Divinity）を倒しても、Fortress全体が完了することはなくなりました。0.5.5までのFortress完了によるポイント付与の仕組みは、1.0でなくなりました。Atlasパッシブポイントは、アイコン付きのMapの完了とクエスト目標から得ます。中核ツリーは全75ポイントで、必要なポイントより多くの取得機会があります。[source:25]",
+          "「同じボスを合計3回倒す」「パーティー参加者全員に反映される」とは読み替えず、世界地図でアイコン付きの未完了Mapとクエスト目標を確認してください。クエスト版・非クエスト版のコアの区別でFortress全体が完了することは、1.0ではなくなりました。[source:25]",
           "ここでいう全完了はメインAtlasに関係するFortressです。Breach・Ritual・Delirium・Expedition・Temple・Abyssの専用ポイントまで、この討伐だけで一括取得できるという意味ではありません。専用ツリーはそれぞれの進行・ボス条件を確認します。"
         ],
         "steps": [
-          "挑戦前：相手が神性のアービターか、Origin Coreが非クエスト版かを確認する。灰のアービターとは区別する。",
-          "パーティー：今回ポイントを進めたい本人がMap所有者になっているかを確認する。",
+          "確認前：世界地図でアイコン付きの未完了Mapとクエスト目標を確認する。神性のアービターと灰のアービターは別のボスです。",
+          "進行中：アイコン付きMapの完了とクエスト目標を進め、メインツリーでポイントを確認する。",
           "撃破後：Fortressの完了状態とメインツリーを確認する。残っているのが専用ツリーなら、そのコンテンツの取得条件へ進む。"
         ],
         "bullets": []
       },
       {
         "id": "current-system",
-        "heading": "0.5系の前提：メイン、専用ツリー、Masterを分ける",
+        "heading": "1.0の前提：メイン、専用ツリー、Masterを分ける",
         "paragraphs": [
-          "2026年10月9日の確認時点では、最新掲載パッチは0.5.5eです。この記事の名称・効果は0.5系を対象にしています。[source:1]",
-          "メインAtlasはFortress内のMap完了でポイントを増やし、最終的に全ノードを取得できる設計です。0.5.0で旧取得方法が置き換わっています。以前の「メイン40点」「専用8点」という上限表やNexus中心の配分を、この版へそのまま持ち込まないでください。[source:2]",
+          "この記事の名称・効果は1.0（2026-12-13確認）の現行データを対象にしています。中核Atlasツリーは1.0で作り直され、全75ポイントになりました。[source:25]",
+          "メインAtlasはアイコン付きMapの完了とクエスト目標でポイントを増やし、最終的に全ノードを取得できる設計です。専用ツリーはリーグ頂点ボスの撃破で3点ずつ得ます。以前の「メイン40点」「専用8点」という上限表やNexus中心の配分を、この版へそのまま持ち込まないでください。[source:2][source:25]",
           "本記事ではメインの主要分岐に加え、Breach・Ritual・Delirium・Expedition・Temple・Abyssの6専用系統を解説します。旧Map Boss専用10点ルートは現行の取得手順として案内せず、現行データで確認できるボス報酬ノードを別節で扱います。Atlas Masterも独立した選択システムとして最後に整理します。[source:4]"
         ],
         "bullets": [],
@@ -3962,14 +3983,14 @@
           "いずれも「取れば毎回地図が増える」という保証はありません。まずボスまで倒してMapを完了できる難度で使い、在庫が減り続けるかを確認します。WaystoneのRarity、数量、Tierは別の概念です。"
         ],
         "bullets": [
-          "Pathkeepers：Map Bossが落とすWaystoneの数量15%増加。地図在庫に困る人が、取得可能な経路にあるか最初に確認したい候補。[source:5]",
-          "Atop the World：Towerの地図公開半径33%増加と、Map BossからのWaystone数量10%増加。探索と地図維持の両方に使える。EasternまたはWestern Gateway完了が必要で、対象はエリアLv70以上。[source:5]",
-          "Valuable Paths：見つかるWaystoneのRarity50%増加、Map Bossからの数量10%増加。Gateway完了・エリアLv70以上が条件。Tier上昇を保証する効果ではない。[source:5]",
-          "Archaeological Interest：Map BossからのWaystone数量10%増加とTablet数量15%増加。Gateway完了・エリアLv70以上で、地図とTabletの両方を使い続けたい人向け。[source:5]"
+          "Eons of Domination／Eons of Escalation／Eons of Contamination：Map Bossが落とすWaystoneの数量10%増加。地図在庫に困る人が、取得可能な経路にあるか最初に確認したい候補。[source:5]",
+          "Spires of the Precursors：Towerの地図公開半径33%増加。Towerを完了すると近隣の3MapへAncient Modifierを3つ追加する。Burning Monolith完了・エリアLv75以上が条件。探索と地図維持の両方に使える。[source:5]",
+          "Mutating Monsters／Adaptive Biology：Map BossからのWaystone数量10%増加に加え、Rare敵の最大MOD数+1とMODごとのRarity増加。Gateway完了・エリアLv70以上。敵が硬くなるため、地図維持だけが目的なら後回しにできる。[source:5][source:12]",
+          "Environment of the Exceptional：TabletをRareへ強化でき最大MOD数+1になるほか、Map BossからのWaystone数量15%増加。Burning Monolith完了・エリアLv75以上。地図とTabletの両方を使い続けたい人向け。[source:9]"
         ],
         "steps": [
           "在庫不足なら、手の届くWaystone数量候補を優先する。",
-          "目的地が見つからないなら、Atop the Worldを取得できる条件を先に進める。",
+          "目的地が見つからないなら、Spires of the Precursorsを取得できる条件を先に進める。",
           "在庫に十分な余裕ができたら、数量候補だけに固執せず使うコンテンツへ進む。"
         ]
       },
@@ -3977,13 +3998,13 @@
         "id": "main-content",
         "heading": "メインのコンテンツ選択：Shrine・Essenceから考える",
         "paragraphs": [
-          "The Chosen PathではEssence、Rogue Exile、Summoning Circle、Shrine、Strongbox、Azmeri Spiritから対象を選び、その出現確率を100%増加させます。Gateway完了・エリアLv70以上が条件です。報酬名の人気より、見つけたら毎回攻略するものを選ぶ方が序盤の投資を活かせます。[source:4]"
+          "The Chosen PathではEssence、Rogue Exile、Summoning Circle、Shrine、Strongbox、Azmeri Spiritから対象を選び、その出現確率を300%増加させます。Gateway完了・エリアLv70以上が条件です。報酬名の人気より、見つけたら毎回攻略するものを選ぶ方が序盤の投資を活かせます。[source:4]"
         ],
         "bullets": [
           "Shrine中心：Seasonal BlessingはShrineバフの持続時間50%増加。バフを取ってから先へ進む周回と相性がよい。バフを拾わない、移動に時間がかかる場合は効果を活かしにくい。[source:7]",
           "Shrineの選択注意：Fabled Showdownには25%の確率でボス部屋入場時に自分へバフを再付与する候補と、25%の確率でボスへバフを与えて追加報酬を得る候補がある。初見ボスでは後者を安易に選ばない。[source:7]",
-          "Essence中心：Flawless PatternsはPerfect Essence発見確率30%増加。Gateway完了・エリアLv70以上。素材収集が目的なら候補になるが、Essence敵を安定して倒せることを先に確認する。[source:8]",
-          "Crystalline OvergrowthはEssence敵に15%の確率でEssenceを1つ追加。素材は増やせるが、閉じ込められた敵の追加効果も読む。素材名だけを見て開放しない。[source:8]",
+          "Essence中心：Crystalline OvergrowthはPerfect Essence発見確率30%増加、Essence敵のPack Sizeが2倍になる確率25%、手下のGreater Essenceドロップ確率2%。Gateway完了・エリアLv70以上。素材収集が目的なら候補になるが、Essence敵を安定して倒せることを先に確認する。[source:8]",
+          "Essence敵の手下は強化される（Empowered）ため、素材を増やす分だけ戦闘も重くなる。閉じ込められた敵の追加効果も読む。素材名だけを見て開放しない。[source:8]",
           "Rogue Exile・Summoning Circle・Azmeri Spirit・Strongboxは、途中に強敵や追加戦闘を増やす分岐もある。単体火力が不足する人は、出現率と敵強化を一度に大量取得せず、攻略時間を見て増やす。"
         ],
         "steps": []
@@ -3995,11 +4016,11 @@
           "Tabletを使う資金と在庫ができた段階で、加工・節約・対象コンテンツの強化を考えます。効果を受ける地図が少ないうちは、遠い地形限定ノードより普段の周回で働く効果を優先してください。"
         ],
         "bullets": [
-          "Reverse Transcription：Burning Monolith完了後、TabletをRareへ強化できるようになり、最大MOD数が1増える。加工して使う予定があるなら重要。ノードを取るだけで手持ちTabletが自動でRareになるわけではない。[source:9]",
-          "Partial Translation：FortressのPinnacle Boss撃破が解放条件。こちらもTabletのRare化と最大MOD数+1に関わるため、序盤の初手候補ではない。[source:9]",
-          "Curiously Durable Stone：FortressのPinnacle Boss撃破後、エリアLv75以上でMapを開く際に8%の確率でTablet使用回数を消費しない。継続的にTabletを使う人向けで、消費が少ない人は優先度が下がる。[source:9]",
-          "Mountain Mastery：Burning Monolith完了・エリアLv75以上。MountainでTablet数量50%増加、Rune数量50%増加、Item Rarity6%増加から選ぶ。Mountainを回らない時は働かない。[source:10]",
-          "Forest Mastery：同じくBurning Monolith完了・エリアLv75以上。ForestでUncut Gem発見、Lineage Support発見、Rare敵の増加から選ぶ。装備更新目的と敵の増量を分けて選ぶ。[source:10]"
+          "Environment of the Exceptional：Burning Monolith完了後、TabletをRareへ強化できるようになり、最大MOD数が1増える。加工して使う予定があるなら重要。ノードを取るだけで手持ちTabletが自動でRareになるわけではない。[source:9]",
+          "Divine Power：FortressのPinnacle Boss撃破が解放条件。こちらもTabletのRare化と最大MOD数+1に関わるほか、Mapを開く際に8%の確率でTablet使用回数を消費しない。序盤の初手候補ではない。[source:9]",
+          "Divine Powerの使用回数：Mapを開く際に8%の確率でTablet使用回数を消費しない。継続的にTabletを使う人向けで、消費が少ない人は優先度が下がる。[source:9]",
+          "Mountain Mastery：Burning Monolith完了・エリアLv75以上。MountainでTablet数量60%増加、Rune数量60%増加、Item Rarity8%増加から選ぶ。Mountainを回らない時は働かない。[source:10]",
+          "Forest Mastery：同じくBurning Monolith完了・エリアLv75以上。ForestでUncut Gem発見確率60%増加、Lineage Support発見確率60%増加、Rare敵18%増加から選ぶ。装備更新目的と敵の増量を分けて選ぶ。[source:10]"
         ],
         "steps": []
       },
@@ -4010,8 +4031,8 @@
           "ボス特化を始める目安は、現在のMapボスを安定して倒せることです。初回撃破のための装備強化と、撃破後のドロップ強化を混同しないでください。Atlasの報酬ノードだけではキャラクターの単体火力不足を解消できません。"
         ],
         "bullets": [
-          "Fit for a King：Map Bossが落とすアイテムのRarity20%増加。[source:11]",
-          "Hard-Won Treasures：Map Bossのアイテム数量15%増加。Matriarch Halls完了、エリアLv75以上という条件があるため、最初から取れる報酬として計算しない。[source:11]",
+          "Eons of Domination：Map Bossが落とすアイテムのRarity20%増加。Overseer Precursor TabletがPowerful Map Bossから落ちることもある。[source:11]",
+          "Matriarch's Power：Map Bossのアイテム数量15%増加。Matriarch Halls完了、エリアLv75以上という条件があるため、最初から取れる報酬として計算しない。[source:11]",
           "Map Bossと書かれた効果を、すべてのPinnacle Boss戦に自動で広げて解釈しない。対象がMap Boss、Powerful Map Boss、Pinnacle Bossのどれかを確認する。",
           "最初の練習では、追加ボスやボス強化を重ねるより簡単な条件で戦闘を覚える。報酬ノードを取っても倒し切れなければ、その周の利益に結びつかない。"
         ],
@@ -4024,9 +4045,9 @@
           "報酬が大きく見えるノードでも、敵の性質を変えるものは後回しにできます。以下は弱いと断定するリストではなく、装備・火力が足りない段階で優先しない候補です。"
         ],
         "bullets": [
-          "No Simple Battles：Rare敵のMODを最低3個にする。MODごとのRarity増加もあるが、複合効果を持つ敵が増える。通常Rare敵ですでに苦戦している場合は急がない。[source:12]",
+          "Patriarch's Power：Tablet1つにつきWaystoneの明示MOD効果3%増加。Patriarch Halls完了・エリアLv75以上。危険な地図MODも強めるため、手持ちのWaystoneを選別できる人向け。[source:9]",
           "Mutating Monsters／Adaptive Biology：Rare敵のMOD付与確率を増やし、最大MOD数も1増やす。報酬だけのボタンとして扱わない。[source:12]",
-          "Enigmatic Intensification：Tablet1つにつきWaystoneの明示MOD効果3%増加。Patriarch Halls完了・エリアLv75以上。危険な地図MODも強めるため、手持ちのWaystoneを選別できる人向け。[source:9]",
+          "Eons of Escalation：エリア内のRare敵75%増加と、Rare敵1体の複製。報酬は増えるが、敵の数が一気に増えるため、処理速度が追いつかない段階では急がない。[source:5]",
           "The Journey Ahead：Pack Size、Effectiveness、Rarityを選ぶノード。まずは敵の処理速度を見て選び、Effectivenessを報酬だけの増加として選ばない。[source:4][source:6]"
         ],
         "steps": []
@@ -4036,7 +4057,7 @@
         "heading": "専用ツリーのポイントはどこで得る？",
         "paragraphs": [
           "BreachはMonastery of the Keepers、RitualはCaer Tarth、DeliriumはWithered Willow、TempleはVaal Ruins周辺、AbyssはWell of Souls周辺の対象Map完了が入口です。ExpeditionはExpeditionボスの撃破がポイント条件として記載されています。通常Mapを無関係に周回し続けても、目的の専用ポイントが増えるとは限りません。[source:4]",
-          "現行データではBreach・Ritual・Delirium・Temple・Abyssの対象Pinnacle Bossについて、エリア所有者へ撃破ごとに6ポイントを得る説明があります。これは各ツリーの総上限が6点という意味ではありません。既得ポイント、対象クエスト、所有者をゲーム画面で照合してください。[source:4]",
+          "1.0では、リーグ頂点ボスの撃破で該当ツリーのポイントを3点得ます。0.5系の6点ではありません。既得ポイント、対象クエスト、所有者をゲーム画面で照合してください。[source:25]",
           "Abyssは例外的な付与タイミングに注意。Vessel of Kulemak戦では最初にボスを倒した瞬間ではなく、指輪を取るか最終形態を倒してMapを完了した時点でポイントが付与されます。[source:20]"
         ],
         "bullets": [],
@@ -4164,7 +4185,8 @@
         "heading": "Atlas Masterも別枠で確認：Doryani・Jado・Hilda",
         "paragraphs": [
           "Masterはそれぞれ12ノードから4つを選ぶ仕組みで、クエストを進めて選択肢を解放します。3人分の設定を用意し、Mapの間に使うMasterを切り替えられます。3人の全効果を同時に受ける前提では組まないでください。[source:2]",
-          "入口はDoryaniがCorrupted Nexus、HildaがHilda's Campsite、Jadoが開始地点付近のAnomaly Mapです。メインのAtlasポイントを得るためのFortress進行とは分けて確認します。[source:2]"
+          "入口はDoryaniがCorrupted Nexus、HildaがHilda's Campsite、Jadoが開始地点付近のAnomaly Mapです。メインのAtlasポイントを得るためのFortress進行とは分けて確認します。[source:2]",
+          "1.0でJadoの選択肢の一部が変わり、Secrets of the Azmeriが加わりました。Masterの選択自体はMapの合間に切り替えられます。[source:25]"
         ],
         "bullets": [
           "Doryani：安定重視の入口。Stitch the FleshはMapの復活回数を1増やすが上限は6。失敗しやすい通常Mapの練習候補で、Hardcoreの死亡対策として頼らない。[source:21]",
@@ -4220,11 +4242,11 @@
     "faq": [
       {
         "question": "アービターを3回倒せばアトラスポイントを全部もらえますか？",
-        "answer": "3回という累計回数が条件ではありません。0.5.5では非クエスト版Origin Coreで神性のアービターを倒すと、Map所有者のFortress全体が完了します（0.5.5時点のルールで、1.0での継続性は未確認です）。クエスト版では区画完了にならず、6専用ツリーのポイントも別条件です。[source:3]"
+        "answer": "3回という累計回数が条件ではありません。1.0では、非クエスト版Origin Coreで神性のアービターを倒してもFortress全体は完了しません。0.5.5までのFortress完了によるポイント付与は1.0でなくなりました。ポイントはアイコン付きのMapの完了とクエスト目標から得ます。6専用ツリーのポイントも別条件です。[source:25]"
       },
       {
         "question": "何を最優先で取ればよいですか？",
-        "answer": "Waystoneが不足するなら、まず取得可能なPathkeepersやAtop the WorldなどのMap Boss由来のWaystone数量候補です。安定してMapを完了できるようになったら、普段攻略する専用コンテンツの報酬へ進みます。固定の最初の10点として押す順序ではなく、解放条件と現在の問題に合わせる優先候補です。[source:5]"
+        "answer": "Waystoneが不足するなら、まず取得可能なEons of DominationなどのMap Boss由来のWaystone数量候補です。安定してMapを完了できるようになったら、普段攻略する専用コンテンツの報酬へ進みます。固定の最初の10点として押す順序ではなく、解放条件と現在の問題に合わせる優先候補です。[source:5]"
       },
       {
         "question": "専用ツリーを全部先に完成させる必要がありますか？",
@@ -4232,19 +4254,19 @@
       },
       {
         "question": "Atlasのポイントを間違って振ったら払い戻せますか？",
-        "answer": "現行0.5系では通常Atlasノードの払い戻しを前提にできません。公式に変更可能とされているのは複数候補を持つ選択ノードです。難度を上げる固定ノードは内容を確認してから取得してください。[source:2]"
+        "answer": "1.0では通常Atlasノードの払い戻しを前提にできません。公式に変更可能とされているのは複数候補を持つ選択ノードです。難度を上げる固定ノードは内容を確認してから取得してください。[source:2]"
       },
       {
         "question": "WaystoneのRarityを増やすとTierも上がりますか？",
-        "answer": "Rarity・数量・Tierは別です。たとえばValuable PathsのRarity50%増加とMap Boss由来の数量10%増加を、Waystoneが必ず1Tier上になる効果として読まないでください。[source:5]"
+        "answer": "Rarity・数量・Tierは別です。たとえばMap Boss由来のWaystone数量10%増加を、Waystoneが必ず1Tier上になる効果として読まないでください。[source:5]"
       },
       {
-        "question": "300以上のノードを全部取るのが常に正解ですか？",
+        "question": "全部のノードを取るのが常に正解ですか？",
         "answer": "全取得できる設計でも、敵強化や遭遇内容の変更が今の周回に合うとは限りません。最初は必要な報酬・探索・維持を優先し、難度を変える固定ノードは後で判断する方針がおすすめです。[source:2]"
       },
       {
         "question": "記事の英語ノード名がゲームの日本語表示と違います。",
-        "answer": "英語名は確認したデータ上の名前です。未確認の日本語訳を正式名称として付けず、本文で効果を日本語説明しています。効果・数値・解放条件を併せて照合してください。データベースには古い説明も残るため、本記事は0.5系公式変更と現行ノード欄を優先しています。"
+        "answer": "英語名は確認したデータ上の名前です。日本語訳を正式名称として付けず、本文で効果を日本語説明しています。効果・数値・解放条件を併せて照合してください。データベースには古い説明も残るため、本記事は1.0の公式変更と現行ノード欄を優先しています。"
       },
       {
         "question": "どのツリーが一番稼げますか？",
@@ -4273,14 +4295,14 @@
       {
         "name": "PoE2DB：Atlas Tree Modifiers／現行ゲームデータ（二次資料）",
         "url": "https://poe2db.tw/us/Atlas_passive_skill",
-        "checkedAt": "2026-10-09",
-        "supports": "各専用ツリーのポイント条件、メイン選択ノード、Temple・Abyssの主要ノードと解放条件。下部Community Wikiの旧40点／8点表は採用しない。"
+        "checkedAt": "2026-12-13",
+        "supports": "各専用ツリーのポイント条件、メイン選択ノード、Temple・Abyssの主要ノードと解放条件。1.0の現行データ（184ノード）で照合。下部Community Wikiの旧40点／8点表は採用しない。"
       },
       {
         "name": "PoE2DB：Waystone関連パッシブ（二次資料）",
         "url": "https://poe2db.tw/us/Waystones",
-        "checkedAt": "2026-10-09",
-        "supports": "Pathkeepers、Atop the World、Valuable Paths、Archaeological Interestの数値と適用条件。 Close to the Surfaceの地下へのMap MOD適用。"
+        "checkedAt": "2026-12-13",
+        "supports": "Eons of Domination、Eons of Escalation、Eons of Contamination、Mutating Monsters、Adaptive Biology、Spires of the Precursors、Environment of the Exceptionalの数値と適用条件。Close to the Surfaceの地下へのMap MOD適用。"
       },
       {
         "name": "PoE2DB：Monster Effectiveness（二次資料）",
@@ -4297,32 +4319,32 @@
       {
         "name": "PoE2DB：Essence関連パッシブ（二次資料）",
         "url": "https://poe2db.tw/us/Essence",
-        "checkedAt": "2026-10-09",
-        "supports": "Flawless Patterns、Crystalline Overgrowth、Essenceの追加難度に関するデータ。"
+        "checkedAt": "2026-12-13",
+        "supports": "Crystalline Overgrowthの現行効果（Perfect Essence発見確率30%増加、Pack Size 2倍確率25%、Greater Essenceドロップ確率2%）。"
       },
       {
         "name": "PoE2DB：Tablets関連パッシブ（二次資料）",
         "url": "https://poe2db.tw/us/Tablets",
-        "checkedAt": "2026-10-09",
-        "supports": "Reverse Transcription、Partial Translation、Curiously Durable Stone、Enigmatic Intensificationの数値と条件。"
+        "checkedAt": "2026-12-13",
+        "supports": "Environment of the Exceptional、Divine Power、Patriarch's Powerの数値と条件。TabletのRare化と最大MOD数+1、8%の使用回数不消費、Waystone明示MOD効果の増加。"
       },
       {
         "name": "PoE2DB：Biome関連パッシブ（二次資料）",
         "url": "https://poe2db.tw/us/Biome",
-        "checkedAt": "2026-10-09",
-        "supports": "地形限定効果、Mountain Mastery、Forest Masteryの選択肢と解放条件。"
+        "checkedAt": "2026-12-13",
+        "supports": "地形限定効果、Mountain Mastery（Tablet数量60%・Rune数量60%・Item Rarity8%）、Forest Mastery（Uncut Gem発見60%・Lineage Support発見60%・Rare敵18%）の選択肢と解放条件。"
       },
       {
         "name": "PoE2DB：Map Boss関連パッシブ（二次資料）",
         "url": "https://poe2db.tw/us/Map_Boss",
-        "checkedAt": "2026-10-09",
-        "supports": "Fit for a King、Hard-Won Treasures、ボス報酬の適用対象。旧Community Wikiのボスポイント手順は採用しない。"
+        "checkedAt": "2026-12-13",
+        "supports": "Eons of Domination（Map BossのアイテムRarity20%増加）、Matriarch's Power（Map Bossのアイテム数量15%増加）、ボス報酬の適用対象。"
       },
       {
         "name": "PoE2DB：Monster Modifiers（二次資料）",
         "url": "https://poe2db.tw/us/Monster_Modifiers",
-        "checkedAt": "2026-10-09",
-        "supports": "No Simple Battles、Mutating Monsters、Adaptive Biology、Monster Rarityの効果。"
+        "checkedAt": "2026-12-13",
+        "supports": "Mutating Monsters、Adaptive Biology、Monster Rarityの効果。"
       },
       {
         "name": "PoE2DB：Breachの現行Atlasパッシブ（二次資料）",
@@ -4375,8 +4397,8 @@
       {
         "name": "PoE2DB：Masters of the Atlas（二次資料）",
         "url": "https://poe2db.tw/us/Atlas_Masters",
-        "checkedAt": "2026-10-09",
-        "supports": "Doryani、Jado、Hildaの現行Masterノード。復活・追加ユニーク・ボス強化・危険な選択肢。"
+        "checkedAt": "2026-12-13",
+        "supports": "Doryani、Jado、Hildaの現行Masterノード。復活・追加ユニーク・ボス強化・危険な選択肢。1.0でJadoの選択肢にSecrets of the Azmeriが加わったことを確認。"
       },
       {
         "name": "GGG公式：0.5.5d",
@@ -4395,6 +4417,12 @@
         "url": "https://www.pathofexile.com/forum/view-thread/4004106",
         "checkedAt": "2026-10-09",
         "supports": "Expedition自然出現不具合の修正。"
+      },
+      {
+        "name": "GGG: 1.0.0 パッチノート",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-13",
+        "supports": "中核Atlasツリーの作り直し（全75ポイント）、ポイントはアイコン付きMapとクエスト目標からのみ取得、Fortress完了によるポイント付与の廃止、リーグ頂点ボス撃破で該当ツリーのポイント3点、Atlas Masterの選択肢変更（JadoのSecrets of the Azmeri）。"
       }
     ],
     "related": [
@@ -4420,11 +4448,18 @@
       }
     ],
     "verification": {
-      "method": "出典の確認日（2026-10-09・2026-11-11）以降に公開された公式パッチノート（0.5.5e Hotfix 1・0.5.5f・0.5.5f Hotfix・0.5.5f Restart・0.5.5h）を照合しました。",
-      "confirmed": "0.5.5e Hotfix 1・0.5.5f・0.5.5f Hotfix・0.5.5f Restart・0.5.5hの内容を確認し、この記事の手順・名称・数値を変える変更は見つかりませんでした。",
-      "unverified": "出典ページそのものの再取得と、ゲーム内での再確認はしていません。"
+      "method": "PoE2DBの現行Atlasデータ（184ノード、2026-12-13取得）と1.0.0公式パッチノートで、記事の全ノード名・数値・解放条件を照合しました。出典の確認日（2026-10-09・2026-11-11）以降に公開された公式パッチノート（0.5.5e Hotfix 1・0.5.5f・0.5.5f Hotfix・0.5.5f Restart・0.5.5h・1.0.0）を照合しました。",
+      "confirmed": "中核Atlasツリーの作り直し（全75ポイント）とポイント取得方法、リーグ頂点ボス撃破による専用ポイント3点、Waystone・Tablet・ボス報酬ノードの1.0での名称と数値（Eons of Dominationなど）、The Chosen Pathの300%増加、Mountain Mastery・Forest Masteryの新数値、Crystalline Overgrowthの新効果、Breach・Ritual・Delirium・Expedition・Temple・Abyssの全専用ノードの数値、Atlas Master 3人の選択肢と効果。0.5.5e Hotfix 1・0.5.5f・0.5.5f Hotfix・0.5.5f Restart・0.5.5hの内容を確認し、この記事の手順・名称・数値を変える変更は見つかりませんでした。",
+      "unverified": "全ノードの実プレイ再現、各ツリーの収益比較、全Master組合せの検証。"
     },
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-12-13",
+    "updatedAt": "2026-12-13",
+    "revisionNotes": [
+      {
+        "date": "2026-12-13",
+        "summary": "1.0.0公式パッチノートとPoE2DB現行データ（184ノード）で全ノードを照合。1.0で存在しない12ノード（Pathkeepers、Atop the World、Valuable Paths、Archaeological Interest、Flawless Patterns、Reverse Transcription、Partial Translation、Curiously Durable Stone、Fit for a King、Hard-Won Treasures、No Simple Battles、Enigmatic Intensification）を現行ノードへ置き換え、The Chosen Pathを300%へ、Mountain・Forest MasteryとCrystalline Overgrowthを新数値へ更新。専用ポイントは頂点ボス撃破で3点に。"
+      }
+    ]
   },
   {
     "slug": "ascendancy-trials",
@@ -10260,16 +10295,16 @@
     "metaDescription": "PoE2のティア16ウェイストーンはT15へのヴァールオーブ使用で狙います。リフォージの上限、失敗時の判断、T15の補充、トレード、アイテムのTierとエリアレベルの違いを出典付きで解説。",
     "summary": "自作・完成品の取引・T15の補充を比較し、失敗した石の扱いまで整理します。リフォージの上限とエリアレベルの違いを押さえ、周回用の石を残しながらT16を用意しましょう。",
     "category": "endgame",
-    "version": "1.0.0（2026-12-12確認。参照仕様：0.1.1・0.5.0／データ：2026-10-25照合のPoE2DB）",
-    "checkedAt": "2026-10-25",
+    "version": "1.0.0（2026-12-13確認）",
+    "checkedAt": "2026-12-13",
     "publishedAt": "2026-10-25",
-    "updatedAt": "2026-11-03",
+    "updatedAt": "2026-12-13",
     "actions": [
       "未コラプトのT15とヴァールオーブを用意し、周回用の予備を分ける",
       "必要な調整を済ませてからコラプトし、Tierと追加効果を再確認する",
       "T16化しなかったら別の未コラプトT15で試すか、取引可能なら完成品を比較する"
     ],
-    "scope": "公式パッチノートと非公式ゲームデータベースPoE2DBを照合した入手ガイドです。0.1.1はT15からT16への変化を確認できる過去の公式資料として使用し、現在のレシピや表示値は現行DBで補っています。実機での試行記録ではありません。成功確率、全コラプト結果の内訳、特殊な報酬の網羅、相場は未確認です。",
+    "scope": "公式パッチノートと非公式ゲームデータベースPoE2DBを照合した入手ガイドです。0.1.1はT15からT16への変化を確認できる過去の公式資料として使用し、現在のレシピや表示値は現行DBで補っています。実機での試行記録ではありません。成功確率、全コラプト結果の内訳、特殊な報酬の網羅、相場はこの記事の対象外です。",
     "sections": [
       {
         "id": "routes",
@@ -10468,6 +10503,7 @@
         "heading": "T16アイテムとエリアレベルは違う",
         "paragraphs": [
           "PoE2DBの基本値ではT14はエリアレベル78、T15は79、T16は80です。これはWaystoneのTierに対応する基本エリアレベルです。[source:4]",
+          "1.0で、Waystoneのポップアップにそのエリアのモンスターレベルが表示されるようになりました。Tierとエリアレベルの対応は基本値のままです。[source:9]",
           "エリアレベルを変える別の効果と、石自体のTierが上がることは区別します。高レベルのエリアに入れたことだけでは「T16ウェイストーンを入手した」証拠にはなりません。目的がT16というアイテムなのか、高レベルのエリアでの周回なのかを先に整理しましょう。"
         ],
         "table": {
@@ -10545,17 +10581,17 @@
       {
         "name": "PoE2DB: Corrupted（非公式・Waystoneのコラプト説明）",
         "url": "https://poe2db.tw/us/Corrupted",
-        "checkedAt": "2026-10-25"
+        "checkedAt": "2026-12-13"
       },
       {
         "name": "PoE2DB: Reforging Bench（非公式・レシピ一覧）",
         "url": "https://poe2db.tw/us/Reforging_Bench",
-        "checkedAt": "2026-10-25"
+        "checkedAt": "2026-12-13"
       },
       {
         "name": "PoE2DB: Waystones（非公式・エリアレベルと供給の説明）",
         "url": "https://poe2db.tw/us/Waystones",
-        "checkedAt": "2026-10-25"
+        "checkedAt": "2026-12-13"
       },
       {
         "name": "GGG: 0.5.0 パッチノート（鑑定・モッド・Omen変更）",
@@ -10565,17 +10601,23 @@
       {
         "name": "PoE2DB: Vaal Orb（非公式・コラプト後の制約）",
         "url": "https://poe2db.tw/us/Vaal_Orb",
-        "checkedAt": "2026-10-25"
+        "checkedAt": "2026-12-13"
       },
       {
         "name": "PoE2DB: Cartographer’s Chisel（非公式・Not in game表記）",
         "url": "https://poe2db.tw/us/Cartographers_Chisel",
-        "checkedAt": "2026-10-25"
+        "checkedAt": "2026-12-13"
       },
       {
         "name": "PoE2DB: Atziri’s Temple（非公式・コラプト部屋の対象）",
         "url": "https://poe2db.tw/us/Atziris_Temple",
-        "checkedAt": "2026-10-25"
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "name": "GGG: 1.0.0 パッチノート",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-13",
+        "supports": "Waystoneのポップアップへのモンスターレベル表示の追加。コラプトとリフォージの仕組みに1.0での変更の記載がないこと。"
       }
     ],
     "related": [
@@ -10610,8 +10652,8 @@
     ],
     "ogImage": "/images/poe2/og/poe2-guides-tier-16-waystones-og.webp",
     "verification": {
-      "method": "公式パッチノート・非公式PoE2DBと、提供されたT16画像を照合。作成試行の実測ではありません。",
-      "confirmed": "T15コラプトの入手経路とリフォージレシピを資料で確認。画像ではT16・コラプト状態を確認できます。",
+      "method": "公式パッチノート・非公式PoE2DBと、提供されたT16画像を照合。作成試行の実測ではありません。1.0.0公式パッチノートでコラプトとリフォージの仕組みに変更がないことを確認しました。",
+      "confirmed": "T15コラプトの入手経路とリフォージレシピ、T14・T15・T16の基本エリアレベル（78・79・80）、コラプトによるTier+1とモッド再抽選、T16はT15のコラプトでのみ入手できることを資料で確認。画像ではT16・コラプト状態を確認できます。",
       "unverified": "成功確率、全コラプト結果、特殊報酬の全例外、相場。画像だけでは入手操作は確認できません。"
     },
     "tocLabel": "目次を開く：T16の入手・準備・注意点",
@@ -10641,6 +10683,10 @@
       {
         "date": "2026-11-03",
         "summary": "周回用T15と試作用を分ける補充方針、結果別の確認先を追加。成功確率の実測は行っていません。"
+      },
+      {
+        "date": "2026-12-13",
+        "summary": "1.0.0公式パッチノートでコラプトとリフォージの仕組みに変更がないことを確認し、Waystoneポップアップへのモンスターレベル表示を追加。PoE2DBのエリアレベルとコラプト結果を2026-12-13に再照合。"
       }
     ]
   },
