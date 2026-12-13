@@ -44,6 +44,7 @@ const schemas=[...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/sc
 const article=schemas.find(s=>s['@type']==='Article');
 assert.equal(article.image,preview);
 assert.equal(article.datePublished,'2026-10-25');
-assert.equal(guide.checkedAt,'2026-10-24');
+// 2026-12-13の1.0.0改定で仕様（起源のコアの要塞完了ルール、装備ユニークのリワーク）を再確認したため、確認日を更新。記録画像自体は上のハッシュ検査で変わっていないことを確認している。
+assert.equal(guide.checkedAt,'2026-12-13');
 assert(html.includes('運営者の実戦クリア記録'));
 console.log('PASS: accessible escaped record tables and separate screenshot attribution');
