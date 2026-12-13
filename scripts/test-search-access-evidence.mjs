@@ -22,7 +22,7 @@ assert.deepEqual(guides.filter(g=>g.verification).map(g=>g.slug).sort(),targets.
 for(const g of guides){const d=new JSDOM(read(`guides/${g.slug}/index.html`)).window.document;const block=d.querySelector('.guide-verification');assert(block,`${g.slug}: review panel`);if(!targets.includes(g.slug))continue;
  // The review panel also shows scope and dates; the three evidence rows must always be there.
  const labels=[...block.querySelectorAll('dt')].map(dt=>dt.textContent.trim());
- for(const label of ['確認方法','確認した範囲','未確認の範囲'])assert(labels.includes(label),`${g.slug}: ${label}`);
+ for(const label of ['確認方法','確認した範囲','対象外の範囲'])assert(labels.includes(label),`${g.slug}: ${label}`);
  for(const key of ['method','confirmed','unverified'])assert(block.textContent.includes(formatJapaneseNames(g.verification[key])),`${g.slug}: ${key}`);
  assert(d.querySelector('.guide-direct-answer'));
  assert(d.querySelector('.content-action').compareDocumentPosition(block)&4);

@@ -1,0 +1,548 @@
+{
+  "version": 1,
+  "origin": "https://poe2-build-navi-jp.github.io",
+  "baseCommit": "f7973557132a3d1c380efe4b59da176ecc10d2f2",
+  "headCommit": "fd43fcaf215567045319444b5250ee6f22c3b6ae",
+  "urls": [
+    {
+      "url": "https://poe2-build-navi-jp.github.io/dictionary/ascendancy/",
+      "change": "updated",
+      "beforeHash": "db324468f5f910fa1058fc49d0890e2012da5d56faa3b8f4803de176a496f79c",
+      "afterHash": "07d7e2c7e1dea3056e116f15d534ba99e22ae1f847644ad0d6679ad2b2759c52"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/dictionary/build/",
+      "change": "updated",
+      "beforeHash": "29d3323cc27d267a31b9fb67a59b61f2dbf416fac06718847d6fb8fe25e1dfd7",
+      "afterHash": "8584be089cecaf907c549c11b1510853801247f0209f0b6436f84dbad5b1e22d"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/dictionary/dps/",
+      "change": "updated",
+      "beforeHash": "db928104700623c626a922b8b71f6af030dd74cb5e687d70a95f01165dcd0938",
+      "afterHash": "492ad8361c991064f77c47eac5ba3ac01ea055486259b4b121ba3c810522cf90"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/dictionary/endgame/",
+      "change": "updated",
+      "beforeHash": "2568d3ae929a34a4923d1f1dd1e6a3f6f8bdf5eee952a8bc4a2065934fbea020",
+      "afterHash": "6927fd2934da7aba5bd8044b677dfa9985896830068d872db6d2a5d1be68fed9"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/dictionary/energy-shield/",
+      "change": "updated",
+      "beforeHash": "7ac4652e9749c372a45077b3cec3e244cb6a86e6ec19e01eba8a3252bafdb92c",
+      "afterHash": "7788c55c593e6d17304addf450bb22e952498d968019c1f7d96333b5f8a4331b"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/dictionary/league-starter/",
+      "change": "updated",
+      "beforeHash": "528eb9ec56e8c0281a9fe763a9c82c15cb3ac65f17c09d7e5f77bddd3684639b",
+      "afterHash": "a44f8420df36cb84d2039c5755d2aa21de7dbaa9b01b43fab63a2538cf60326a"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/dictionary/mapping/",
+      "change": "updated",
+      "beforeHash": "144d203d9fea3ae3dcba0a65bbb65bc570137370ae112dcb69998fa06963007c",
+      "afterHash": "4b0f272df231e0a7cdc0438fd7f5ef498579ffe55205f5e98bdf668b5b574d6f"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/dictionary/passive-tree/",
+      "change": "updated",
+      "beforeHash": "83f47b44131220c22d790653b8c40c02039358b5a7d834a6d0aeebb23fc9516f",
+      "afterHash": "bd21e70aced54656419bf85dd58b7996ebbc6905689d3f69f3451587c921b94c"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/dictionary/resistance/",
+      "change": "updated",
+      "beforeHash": "2e8c17dd7d3949e808473a9e46504c655f7e8560101d7e019ae7fa4a2c79f40c",
+      "afterHash": "ae8af9a88424f2a491115e73859ddfb2c50ba82af84a554ddc2e65865e897e7c"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/dictionary/skill-gem/",
+      "change": "updated",
+      "beforeHash": "41bba6b4d93953d090a87c1f5ab93da069876509a73e82f44bdc78fa853dbe85",
+      "afterHash": "0e587dbfc183d92b62a1d9fc16de12b0fb9c407290e06764cd5c5f9c59030332"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/dictionary/spirit/",
+      "change": "updated",
+      "beforeHash": "059d745d87070db32c587d138eeb7ef8ca837a204ff523036f3ad2781980ae2a",
+      "afterHash": "20ceff166f14990835be80f980c66ea47e99bc43289baf3ca80d4f4545c7119f"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/dictionary/ssf/",
+      "change": "updated",
+      "beforeHash": "ded2b1619b718d47ff6a63b7394de13845787bfe609e692a9afdaef0c1159921",
+      "afterHash": "981b37710fa730a552175531faf36bdea4c9d4f62c176a0ca94bd2ecfdd3dffa"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/dictionary/support-gem/",
+      "change": "updated",
+      "beforeHash": "4ec596016ded28a68d97bc21273fbdb4bb31710d9decdd7e45bc0c7a75b6542e",
+      "afterHash": "37a7859f7ee2205fbe814859b2f7e0b838f4fcbd918009b83baf715f38fa833a"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/abyss/",
+      "change": "updated",
+      "beforeHash": "669ee40c899a4e55ad43ccec39e6a0ad22ee344fa4667577da12dc1a7f1c4a21",
+      "afterHash": "f2eabd740561c463fd9e8bfb7cf178578704982f940afe653dadd29c48ebcc14"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/act-1-walkthrough/",
+      "change": "updated",
+      "beforeHash": "9a49a4f63b9968d649747491680b26c29e4d301ae4316f36a205c8871d396411",
+      "afterHash": "1b665966e1218843a51321aa59e5a23f40538828a22e96c7f0897d4e87c26459"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/act-2-walkthrough/",
+      "change": "updated",
+      "beforeHash": "151ed16e9ba06a8af3bb21ac5d26393bead9a73a6fb3959841a70298a1a548dc",
+      "afterHash": "bd35d3091d7a1b429dcf2414292689a121dc5afee3285cab9188ca81bfd8df00"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/act-3-walkthrough/",
+      "change": "updated",
+      "beforeHash": "4b4506fda7e4e593d8de464b4a4929bb0ad0ecab08254162efed9671c508960c",
+      "afterHash": "b625df2ac620ee39f0090c88cb53f45cca84bf95e70c9cc909a5e3ac836e775f"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/act-4-walkthrough/",
+      "change": "updated",
+      "beforeHash": "3af522836c445d861b10f0ccaa9bf28c880986eaae055c9bcf726666228e73b6",
+      "afterHash": "c84c0c101e6d829827f5c1ac09d4709b3c3f76b4fa01486f2a1e346770185c5a"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/after-campaign/",
+      "change": "updated",
+      "beforeHash": "ca0949b49fa61b105a8dfd94940ac0781f6bb89012d2736ff216def14d94b08c",
+      "afterHash": "7e0a6f38f115eb7060fc64a358c1da9f63eaee1ccb7253155a35d4dee8a0b8f9"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/ailments/",
+      "change": "updated",
+      "beforeHash": "2c29d09e795d23636f095b4d0ed21ab586363f6b716f3bfa128c30b5ae521516",
+      "afterHash": "1237103c6de9ccb41948911fe3e0b8981379d37a3262f686ef5b813a4c9b69c4"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/arbiter-of-ash-clear-record/",
+      "change": "updated",
+      "beforeHash": "0509186a5b1a4da5a5f5275169b5c56aeb2f5cfee17510c4125fc4b90b1d6d7e",
+      "afterHash": "b7dff8d07f4ff6a09ef0baeffa41410ee579e40bde94ae7b6b9c0df1616b3078"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/arbiter-of-divinity/",
+      "change": "updated",
+      "beforeHash": "7fa0a57d3f54b42d31d20294bce12adeedec1cfe13f13134dde18bf43b2794ba",
+      "afterHash": "ebced95b61d51b4efe0411cfdd8c17bd73e582895bcbb3c4b69bd9447ae7e9f4"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/ascendancy-trials/",
+      "change": "updated",
+      "beforeHash": "74b1b2b60ba0a568dab273230b3b4e4b5d64898074cbf2177febd63d38ac6127",
+      "afterHash": "499a294bc0c735cc6dc1ac3589a6e383ddb072b5060ea375bf1e27c8c4bf4d49"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/atlas-passive-trees/",
+      "change": "updated",
+      "beforeHash": "a00bdc9a753864c927a0f369516c0106733e98fe3ed9b689958f2c6c0486e41a",
+      "afterHash": "3ea2900dc36b89d72497d7b5e3da0c6d7e4930bda01d6b95016fe1f2564cc00e"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/atlas-progression/",
+      "change": "updated",
+      "beforeHash": "31d6065b7ac058525d2578879354a5b236353d940aa0bcaf1e9182bec327f260",
+      "afterHash": "137486ebb005c2e71d3194f50e9ccfd416b7f1900c8cb6ff8458d09f8f163f3a"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/atziri-temple/",
+      "change": "updated",
+      "beforeHash": "baad046b7820a7333317540c301b686625b6aff69db7b9400271387c51a3021b",
+      "afterHash": "af3c28e005f0811b30c1d82c9913b0af5642f9df8b1dccffb50dca3abee3b02e"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/beginner-currency-farming/",
+      "change": "updated",
+      "beforeHash": "854117cfc795f6de0686b49aa63ebab4c3492996edcdf481cef0aad00caf1599",
+      "afterHash": "30679769e8630577ca1574a49d2cfbeb6ebf3fbd220d6d01c6c7adb909e66488"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/bodach/",
+      "change": "updated",
+      "beforeHash": "3d8dde2c17f31e58b833f164a13a368977283bfaf6e75586a3c5cb226350e7bf",
+      "afterHash": "062f0e4748bd29213da7eea4d350d61824f11eb0d14681bf0db8e821da8b0ef5"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/bosses/",
+      "change": "updated",
+      "beforeHash": "518431b2f311cb9c4fe507a7537f9c8085840c41657a834f24aff3e7c0834cfb",
+      "afterHash": "899c1a622f2995bf2f503222f2776d8e62aeb3b03ec104649ce3c0cdcbb5dac6"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/breach/",
+      "change": "updated",
+      "beforeHash": "33bf1b55abfdbba37ea279dfcf1db49cec63de93672c861ab180fb79185fdcb9",
+      "afterHash": "3dd0ca9532f22a3948a0405618cec79dc5b904d6f3128eb9675c702545f256ac"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/budget-gear-crafting/",
+      "change": "updated",
+      "beforeHash": "959efcf34af69fe6334484583c44ff7f4b30920efb95a9797e133274c9a9733f",
+      "afterHash": "983c7b06d4085f9a42c9e253cf7dad2c4cc541dc0a4d7b83dbe083824f47b97b"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/build-gear-buying-order/",
+      "change": "updated",
+      "beforeHash": "084851bfe5597783ec36cf5d05310a59ea3df92545817fa4f750054aeb081803",
+      "afterHash": "67a344056d822e011d38593ffb47d6304b89ec72ce0cac798d934c4ff062d5bf"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/build-tier-list/",
+      "change": "updated",
+      "beforeHash": "deb265ceacfc64a1c34ceb27f42085867030aadcf8f92519a967e46b64438811",
+      "afterHash": "6f32f38427f772c5272f63dd7093a6ee7349f925b45ea9e6bf12212d2eac8c0f"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/campaign-progression/",
+      "change": "updated",
+      "beforeHash": "dc6bae3bf5b0e6719ba66bbdce5e63299561938acd40397a7988438858efd62b",
+      "afterHash": "b639c07eadd2d5935fc0caf90d59217c6785656e5fceb6a2a7535d1e62594129"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/cant-beat-boss/",
+      "change": "updated",
+      "beforeHash": "ac39636c9ed15274fff876b77fce5448bcfb2bf27d8c1153962cc5b251168b79",
+      "afterHash": "c8b71c9eeb06ceb4b65621db30ccc71a2f1bc1e6b94882cc35b978cfc0403197"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/corruption/",
+      "change": "updated",
+      "beforeHash": "49c34b3d50f561c9835f7950d5046d4e81350ec7e729e16c5d8f681073c3571b",
+      "afterHash": "d09cceb169ab65bd71b4296a0edc33ce050340ce084953d85ec65de7d668eeca"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/currency-guide/",
+      "change": "updated",
+      "beforeHash": "a9cf0f5cfff3212eddf7c00a5cbab1b3198b7113c530e38b1aa48a78686acb19",
+      "afterHash": "5eb90610579f29ff3ec955997da9717c6c8ffabaf8b73bcf62f2101ec0affcaf"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/delirium/",
+      "change": "updated",
+      "beforeHash": "6755252d0e4e4c5c28c00ec2ba3405eaa8952978057fc53a6386b99798ce7fe1",
+      "afterHash": "2e18b1e6eeecc9f97104db5b6c5c81a04ccd32c179d67b778b9d98ac7984850f"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/druid-shapeshift/",
+      "change": "updated",
+      "beforeHash": "9ce8e6beec765d12992899063d10d7db281fcb1dd98245274f26732cb2da38ca",
+      "afterHash": "7191a62e75a1a50a46acf13de6eac72d8aa6a9070c27992828d70611ee9717db"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/endgame-contents/",
+      "change": "updated",
+      "beforeHash": "7c23115737d43b3292d470f4e109e374c4f4c76798ad22dfa42aaa9a124254c4",
+      "afterHash": "c16d53933ee3788aef80bf23cb145041b3910d54505a80c51d99b9312ca17ca6"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/endgame-items/",
+      "change": "updated",
+      "beforeHash": "9bfd5d84905c0cc12fc218d7b72bef2ab1cbda5efcdc108d1c7ab64091164dea",
+      "afterHash": "01fbf2cc583530e95476b2db09a8027448cc10d0b7b6acce1ac5575d24f37e2c"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/equipment-basics/",
+      "change": "updated",
+      "beforeHash": "07f7f3b64a12fffd1f2829b7c3175af700ffbc790ae934dbb914645977271dc5",
+      "afterHash": "77fd91228f06b0d49b55a126bf19b0b794fbb5151d75ea5a6110699fc886910f"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/expedition/",
+      "change": "updated",
+      "beforeHash": "64c3584aad92b7b74409b96dee3bd00edd73ee3165c779c7fdd8fac8c24a0c54",
+      "afterHash": "ebc85cfdf775df638c0b822b495f3a903881c80060a0da854e378ad1612af777"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/external-tools/",
+      "change": "updated",
+      "beforeHash": "5d152a3523e88c5fb82d4905af9ae1cee885b182ef323d87b74084063de821aa",
+      "afterHash": "c21e02d6bddd0e2fb2437e9d3296a94caea67632f72c254264a925fe82934c91"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/flameblast/",
+      "change": "updated",
+      "beforeHash": "29495310b4c16ad641d397c6ddff2c8fbd724e81f4688b39d4c35fad0ef6d043",
+      "afterHash": "4777081651d7cf0104c394d78cc72b0a5e587d0197ea09c31da8d6979588e41f"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/gear-upgrade/",
+      "change": "updated",
+      "beforeHash": "eb6b1fd287b87fe10bd9df682b9213e6c1c8b69d8114b113f83c5bd0e966afc8",
+      "afterHash": "798b7998d2e8be9eadfeca8cd12e4f35aef28835d1c939a1372deef7254971f3"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/increase-damage/",
+      "change": "updated",
+      "beforeHash": "1c7c64a258af606a9a7cb7af19de3e9c1f34b403e38a3f4fe6b4833098150afb",
+      "afterHash": "043502d7c60fca80225e328cad8c7053cd5ce4ca57d9bc702e9eca8a8e2ff056"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/interlude-walkthrough/",
+      "change": "updated",
+      "beforeHash": "f1389a0814c3dfc97bb74582da58baf56b3f8dfb912b616b2beab8ebcceb8e15",
+      "afterHash": "e20b8cff55bc8d45919fefa9c23bc6b9d4a2aadf41ac650509be589c97427a03"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/leagues/",
+      "change": "updated",
+      "beforeHash": "00020d603cc9fdefca3c79665de02a4e77996ce7ae2f260ea4aca501622154dc",
+      "afterHash": "48c6038835a5b773adceb696f831f570ff1063995a0cfec3f759e2111959c688"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/lightning-spear-build/",
+      "change": "updated",
+      "beforeHash": "1942b6ad855c7422fa870f36ec06e73809190a19827a18ce325a3b083616433d",
+      "afterHash": "983cff396c753185cb883d6269cb0610f3e3546c553d7e2ab5f6e4dfc9f2db9d"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/lineage-supports/",
+      "change": "updated",
+      "beforeHash": "ca90ca1207a08afe808f0db4c899624b237f69cc101bf3001167ebf418e95915",
+      "afterHash": "dcf0b7ad7e89667c5a0382837867e6daa9147c39bde311fc8e9837f7515e60ea"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/loot-filter/",
+      "change": "updated",
+      "beforeHash": "f6a19433bc1f18074b34874ce8c6e166e595e51cfbdae5d7e38b799aafc67ab4",
+      "afterHash": "1eebff14b239fcf1d288c14c4710884939f5a9aaedace3125d18f00fac33215e"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/mageblood-acquisition/",
+      "change": "updated",
+      "beforeHash": "de3a4b4221403f88b5e3ee8ea23d0991af9bfd1c80aa463d7971fd12830d5abd",
+      "afterHash": "0f009c938cda5197252f6bf67698e138462f09f73821e1dc42faab2171ff7953"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/mageblood-legacies/",
+      "change": "updated",
+      "beforeHash": "6add31d3e02ac683cad54b12835435b8dec0b23bec52095a8e8c9e019a49c9e8",
+      "afterHash": "f523f85e08cbb73dedd6986cadf978d083cc6e4d01da67da8b9a7204623a82a6"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/mana-problem/",
+      "change": "updated",
+      "beforeHash": "258d1847eb58940a9e2096a998430f39369c1a75695fadd4f9384f588e9692ff",
+      "afterHash": "e49ea7ca84fe3e589ba0471c3748f843707c78a1562cdc30549b3c59cfe9085b"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/map-events/",
+      "change": "updated",
+      "beforeHash": "a314972963a4a0c65b54a5184277081f5dd366553943ce82fadd60e33093b502",
+      "afterHash": "ad0d8b079f1f1be3ec535545043e3d7516a506f2fe3a04a2608022c5a028fa37"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/mapping/",
+      "change": "updated",
+      "beforeHash": "fbb075ffe8fb966b4153c0d38df9075b4eb55a80bfce02e8db04327ad853309c",
+      "afterHash": "8f6f1986058823b73cc6990c8cea504c4fdd8a3196a7984e478242d569ef53f6"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/minion-builds/",
+      "change": "updated",
+      "beforeHash": "f9f011a289fbd427eb2ec3d54811fb892bc3bdb1daf574534cd1301c5ea918c5",
+      "afterHash": "a1d3ef1b4483237fde357a0c25e536de2441353384b3bbbda85fb9c74a35ba07"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/multiplayer/",
+      "change": "updated",
+      "beforeHash": "c72d61b22fcb79491fde0049fe802c352dbd595a1dc7e7093c06d6c8c40dadd1",
+      "afterHash": "083388986ebe0fb435c46323f567ad003eefd77477259ee21b53c106c1163ffc"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/passive-respec/",
+      "change": "updated",
+      "beforeHash": "1a78718ea7fcfbffb4e1bafce899fdc5065b93c0adab4d86f4a9ff30b55a54ad",
+      "afterHash": "7b03926512448377659844844e6f7cb3652a3ee1b7b15095792d9a30f14a0364"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/passive-tree/",
+      "change": "updated",
+      "beforeHash": "53939d93d68d65578503cce4fe387b991ff4e5fdaa00c282a1d977606f21c685",
+      "afterHash": "f486a1c262ab147d861cb573cda7ec5bf5abdddb4fe99e8ba3d053b42b09c10b"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/permanent-rewards/",
+      "change": "updated",
+      "beforeHash": "15dedbcf6f22821ddb490750679ad1380deb0653a52b518d5bcf62e1a118cd90",
+      "afterHash": "6c6385f5e5e4553913b8152eec2cb0ec1d6cfc1f189dd284c498ad46759ad749"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/persistent-buffs/",
+      "change": "updated",
+      "beforeHash": "a3c234b6a2394690f66408bfd21c4e8a5183cd9ccaee061952dc0c004e4713f7",
+      "afterHash": "3a9b861cd19ca13631f90333241aa33dd07b946d06b34f23bc2cd20c4139bdab"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/pinnacle-bosses/",
+      "change": "updated",
+      "beforeHash": "f329521ba0dc84e508173e5e037d9314db0dddd75ef22966058e722ef4c41a1a",
+      "afterHash": "0d07d2d302004ad42a799f27db61e6b861e2259d4fcb02d96ec0fbdcf169283e"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/poison-bow-build/",
+      "change": "updated",
+      "beforeHash": "1d5fa6a93168a87e4d5edc988539f7b350a155e4c0ec86ecaa318a50058ff8a4",
+      "afterHash": "7170423c610b19182a5b4c4a9355aca4ffe4d009cc9cce983d3a54304ed6cf11"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/resistance/",
+      "change": "updated",
+      "beforeHash": "424babfa6decdf147d1cce7fef222c8531c73b61030d36e97d4780117cce8a33",
+      "afterHash": "e9703da5ced198257cff15f1df678afa20a97d7168c875faefbe6f6e38c5d9c9"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/rite-of-passage/",
+      "change": "updated",
+      "beforeHash": "d30c1b28af8f67e7b2b993490f0ee31fc642461cad26790de3b042f8d6ccef7b",
+      "afterHash": "20292d518a3eb971fabddeaa0d5ba4a77763b2c9592a805f582d817f54cb4478"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/ritual/",
+      "change": "updated",
+      "beforeHash": "9d22943a17b1419f1704759b2a74d85a34a72cdb50f705b161133c5d7a5524e9",
+      "afterHash": "a547e0db0d3ed17495869137a00b58b39a9e902367cc777df6db24d537f35ff5"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/runeseekers-call/",
+      "change": "updated",
+      "beforeHash": "36be63066caf181bea5c566e48d7337f8827342b3a26a11f31e44ca8e708b0e7",
+      "afterHash": "c6b406ccb651a20f7f70ae5e7163f68e4c82ba3252178b65a458cd03405c3a70"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/runic-ward/",
+      "change": "updated",
+      "beforeHash": "1840557079feed79058c7385cfb752918e14ad2df2040928f05f37ffd06778ba",
+      "afterHash": "ddb5ddc60a76fa09c1e4488003dfe58261caa0cc86e2b3fe593dca013b58f02e"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/simulator-boots-comparison/",
+      "change": "updated",
+      "beforeHash": "bc07bfcc1a1154a39aabeff029816e02190ac516d7deec09f5d3febe77ce9ba2",
+      "afterHash": "b71006433cfdd63b8012bdbb5ce4fe57bfa17a79e744a59f07e5248b6bd11212"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/simulator-ring-comparison/",
+      "change": "updated",
+      "beforeHash": "f1a0bf7b2749f735797088da171e832459ce55889e0eb7ccc0734a7ce7364f6f",
+      "afterHash": "b56c74288d3db66de14d70513d480c336c17c62bfbf94e94819362d85a9dfb84"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/skill-gems/",
+      "change": "updated",
+      "beforeHash": "52b6f016546248ffb3a8fee3e377024b01f34e8884872426dea2e45c58cb5ba9",
+      "afterHash": "f94aa8cf4d65ed8913296254110775384885a95ef465c0670a8d35c398fbcef5"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/slow-mapping/",
+      "change": "updated",
+      "beforeHash": "aa71569edba6ab57a1b8a5f655804a4284df184e76ebf92da0f535e5034fb7de",
+      "afterHash": "238280eb71a554fbc911facae12bb0fd471e32c71c6a8f0c037c87678bafdb6e"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/sorceress-builds/",
+      "change": "updated",
+      "beforeHash": "319fe834ef414b000bfa9e4704e677bbbfe6213b75782755eba70308453251c7",
+      "afterHash": "02496044547418cabc49df7826b274a03be92eb9f5093c8fc05a229f4edb15f7"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/stuck-at-level-90/",
+      "change": "updated",
+      "beforeHash": "28e6f8e29342acedecaca9ff8d2593032ecfd1d3a1eb1627909cfaa44ceab7ce",
+      "afterHash": "623f388046d6bd15e0062489f2e87961a731f1427c2381ff87114a36087e9b0a"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/support-gems/",
+      "change": "updated",
+      "beforeHash": "01d62953c8048158d4b577dcfa09803f8bfefcfbe30d3428268240750657aa47",
+      "afterHash": "bbe17d22575793665ebfe8695e9f80c11af00c83dd236542e2161ce4bbabb25b"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/tame-beast-guide/",
+      "change": "updated",
+      "beforeHash": "1f06ddbaf9b4325c7ebae9a8039be6ede3459c54cfd168c64e988139960d1aeb",
+      "afterHash": "bf5d5da06fa2baaae4dec9b5a69d8535154007710f29491518d12a4b90e57990"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/tangmazu/",
+      "change": "updated",
+      "beforeHash": "ebabf3b95225c3c6afa43836fd79ddf04764e82b47028d38d7127351c81e2edc",
+      "afterHash": "69ccfbefbde445bf8d397ae54ae54c212a0365160c71f24243ab4b77724cd2f8"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/tier-16-waystones/",
+      "change": "updated",
+      "beforeHash": "1aed89c3930993fa7e536982ad098d8240e09ea191b4590a7c9c57002e13ed6b",
+      "afterHash": "56c5f7d8ff7f8cd3c850af2ed1e011ae587afadfa950d6d688c60e838b8d1e7b"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/trade/",
+      "change": "updated",
+      "beforeHash": "8b2da7176e35e69ca2a8dda958d60b23e30248d82a553147ddb8c65b9351477e",
+      "afterHash": "abde3185a0df6d7cff4d1bb28265ac724b6f0c8fde390760347b9c656e97ae65"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/trial-of-chaos/",
+      "change": "updated",
+      "beforeHash": "2486f771dfeda488a8d565f9b7f6c64bf82b63afaa7c79af6229991fa5ae3f8d",
+      "afterHash": "42b2fc1bdad537b0896a6b5008b3a039c65b9bab232582936fd964a3c0d17c99"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/twister-gemling-transition/",
+      "change": "updated",
+      "beforeHash": "92b1bb825ea63fca0ca6908f77da1c73fecf8db161e0c963791c607779725cd9",
+      "afterHash": "6b6be9d81268a826e1ef6a21cd5c606d80aae43b3178181ea282aa48d2c3e666"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/unique-gear/",
+      "change": "updated",
+      "beforeHash": "61a7c4853a6ac4820bc5c01d5e435b3a318e4a29337f3dd3e00cc2ed00ec7a97",
+      "afterHash": "d331e63f88e97c8d54db656f1608dd19b5bac46ecadbae2c55d0ee8ea422cbb6"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/valuable-drops-act-4/",
+      "change": "updated",
+      "beforeHash": "d46b5d8d72a750993f965cb9393f2c8aaa640688cdef46a614acd54da5b1e1ca",
+      "afterHash": "ea8d5a776775a5c899499066ae62e9e691c83051f21d2014db327ad99a3399e5"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/valuable-drops-early/",
+      "change": "updated",
+      "beforeHash": "ded228f845b8b80c577162639fe3735b5a8628c84e838a96f0174bbcbb686ab4",
+      "afterHash": "b908f2df858d6385d6055a62a84df632165032198c007a1bd38e5f78e35a8090"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/waystones-tablets/",
+      "change": "updated",
+      "beforeHash": "319a9a12723a7b46141192598bad80ffd20cb1e71cc54eaa8c5709dd0f1304de",
+      "afterHash": "bc8d01d62c18cb8301b99bd3edd4e1beeabb90a476b2de20392a553aaecfd101"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/weapon-set-passives/",
+      "change": "updated",
+      "beforeHash": "702c716c7b0a53fa787e8d79f9df928c116031a28744e106ffc68ebdc4cf7e81",
+      "afterHash": "fde02563959262a735b736d11e9ea139df122dce9bd5751b05ee9f2e5de175b0"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/why-i-die/",
+      "change": "updated",
+      "beforeHash": "f962d9895d50dda79adb9d23f50c35254200d3c4d3d08332bfb95bd20772d9c8",
+      "afterHash": "ebeabad429c921f73a18e09e9192b0f70f90c37173826eae06ab44c76736ffd3"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/xesht/",
+      "change": "updated",
+      "beforeHash": "d3e718f5f607029571af6cc2aa4caa777ecad2c257a1aff4790873084967fd72",
+      "afterHash": "97620913a01a385d409e616f2423977c3d2075635d3aafbf41d10f4b9b914b2b"
+    }
+  ]
+}
