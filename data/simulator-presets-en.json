@@ -99,63 +99,81 @@
     ],
     "stages": [
       {
-        "label": "Levels 1-15 (Act 1, Quarterstaff)",
-        "mainSkill": "For packs, Frozen Locus plus Herald of Ice. For single targets, Falling Thunder",
-        "supports": "Falling Thunder: Elemental Armament I, then Lightning Attunement. Frozen Locus: Elemental Armament I, then Cold Attunement. Wind Blast: Rage I, then Rapid Attacks I. Herald of Ice: Magnified Area I. The support setup covers what could be cross-checked against the original planner's per-stage table via a secondary summary; check the original for the exact current slots.",
-        "passivePriority": "Follow the original's Campaign per-stage tree. There is a first respec at level 10, so keep some gold in reserve. (Not usable in 1.0. A new tree plan will be made for 1.0.)",
-        "gearPriority": "Use an Orb of Transmutation obtained from Clearfell's league mechanic reward on a Wrapped Quarterstaff. Look for a Long Quarterstaff in Red Vale. Gear: Life/ES, added damage on gloves and rings, movement speed on boots.",
-        "caution": "The original also calls Act 1 a rough spot. Boss damage is reduced for the first 5 seconds of the fight, so wait a little before spending Power Charges. Boss order: prepare a stun with Wind Blast, stun with Wing Blast to build 3 Power Charges, spend 1 with Rend for the lightning buff, place Frost Bomb at its feet, then Falling Thunder with the remaining 2.",
-        "transitionCondition": "Reach level 16 and have the gold for the second respec. Transition to Hollow Palm Technique."
+        "label": "Lv1〜10",
+        "mainSkill": "Play with a quarterstaff. Packs: Frozen Locus + Herald of Ice. Single target: Falling Thunder. On bosses, heavy-stun with Wing Blast for 3 Power Charges, spend 1 on Rend for the lightning buff, then spend the rest on Falling Thunder.",
+        "supports": "Use available supports: elemental supports for Falling Thunder, cold supports for Frozen Locus. Put the first Lesser Jeweller's Orb on Falling Thunder and the second on Storm Wave (1.0 guide).",
+        "passivePriority": "Take the lightning/stun nodes near the Monk start (Flow Like Water, Crashing Wave, Storm Surge). Keep some gold for the first respec at Lv10.",
+        "gearPriority": "Use an Orb of Transmutation on a Wrapped Quarterstaff. Life on helmet, body and belt; added physical damage to attacks on gloves and rings; movement speed on boots.",
+        "caution": "The early Monk is fragile. Killing Palm finishing blows also grant Power Charges, so aim for last hits in packs.",
+        "transitionCondition": "Reach Lv11. The boss sequence of 3 charges into Falling Thunder works."
       },
       {
-        "label": "Level 16 to End of Act 2 (Hollow Palm Transition)",
-        "mainSkill": "Unarmed attacks with Hollow Palm Technique are the mainstay. Falling Thunder for single targets",
-        "supports": "While on Hollow Palm you use no weapon and scale damage with melee skill levels. The Act 2 single-target loop: shock with Storm Wave, consume the shock with Siphoning Strike for Power Charges, then Falling Thunder. Check the original planner for exact support slots.",
-        "passivePriority": "Respec into Hollow Palm Technique at level 16. Finish the Trial of the Sekhemas at level 22 and take Hollow Focus Technique as your first ascendancy.",
-        "gearPriority": "Remove the quarterstaff. +melee skill levels on gloves and amulet matter most. Gear: Life, Evasion, ES and resistances.",
-        "caution": "Devour the Hollow Focus bell before a boss and you can start the fight with 3 Power Charges. Keep Frost Bomb's Exposure up.",
-        "transitionCondition": "Clear Acts 3-4 while staying on Hollow Palm."
+        "label": "Lv11〜20",
+        "mainSkill": "Upgrade to Renly's Gothic Quarterstaff at Lv11, then swap to unarmed Hollow Palm Technique at Lv16. Single target stays Falling Thunder.",
+        "supports": "Killing Palm: Thrill of the Kill I, later Charge Profusion I. Rend: Heightened Charges is a candidate (1.0 guide).",
+        "passivePriority": "Respec a second time at Lv16 for Hollow Palm Technique. Move toward quarterstaff/Power Charge notables (Martial Artistry, Overflowing Power, One with the Storm).",
+        "gearPriority": "After the swap you drop the weapon. Melee skill levels on gloves and amulet are the top priority. Life, evasion/energy shield and resistances on armour.",
+        "caution": "Right after the Hollow Palm swap the build feels weak without melee skill levels. Check gloves and amulet before swapping.",
+        "transitionCondition": "Reach Lv21. Progress is stable unarmed."
       },
       {
-        "label": "Act 3 to Campaign End (Hollow Palm Continues)",
-        "mainSkill": "Hollow Palm unarmed attacks plus Falling Thunder",
-        "supports": "Keep the campaign setup. Maintain the Thrill of the Kill buff with Devour and Killing Palm finishers, and keep Rend's lightning buff up in boss fights. Check the original planner for exact support slots.",
-        "passivePriority": "Continue the original's Campaign tree. Second ascendancy: Way of the Stonefist, which converts glove modifiers so attack speed becomes Onslaught chance, added damage is gained as added damage, and defences convert to Evasion/ES.",
-        "gearPriority": "Keep upgrading gloves and amulet with melee skill levels. Start shifting gear toward Evasion and ES, and bring resistances close to the cap.",
-        "caution": "Hollow Palm starts falling off late. You do not need weapon upgrades in this phase, so save your crafting currency instead of spending it.",
-        "transitionCondition": "Reaching Acts 5-6 and Lv54 (the Interludes were removed in 1.0). Have the crafting materials for a Waxing Quarterstaff ready."
+        "label": "Lv21〜30",
+        "mainSkill": "From Act 2, charge generation changes: Devour the Hollow Focus bell and consume Storm Wave shocks with Siphoning Strike for Power Charges. Add Herald of Ice after the King in the Mists.",
+        "supports": "Storm Wave's job is applying shock. Add Falling Thunder supports as sockets and gems allow.",
+        "passivePriority": "Take the first ascendancy, Hollow Focus Technique, around Lv22 in Act 2. Bells appear and Devour charge generation comes online.",
+        "gearPriority": "Keep updating melee skill level gloves and amulet. Fix any negative resistance with one gear swap.",
+        "caution": "Devour a bell before bosses so you start the fight holding Power Charges.",
+        "transitionCondition": "Reach Lv31. The bell-Devour and shock-consume loop works."
       },
       {
-        "label": "Act 5-6 (Level 54, Return to Quarterstaff)",
-        "mainSkill": "Waxing Quarterstaff plus Falling Thunder",
-        "supports": "You return to a weapon, so put Falling Thunder's supports back to a weapon-based setup. Check the original planner for exact slots.",
-        "passivePriority": "Remove Hollow Palm Technique and rebuild the tree around a quarterstaff.",
-        "gearPriority": "Crafting a Waxing Quarterstaff with your saved currency is the top priority.",
-        "caution": "If you leave Hollow Palm's slowdown unaddressed, you may get stuck in Acts 5-6. Return to a weapon early once you reach Lv54 (the Interludes were removed in 1.0).",
-        "transitionCondition": "Finish the campaign. Start stockpiling the gems for the Whirling Assault setup for maps."
+        "label": "Lv31〜40",
+        "mainSkill": "Stay unarmed. Add Herald of Thunder after the Act 3 Bog Witch to lift pack clear. Single target stays Falling Thunder.",
+        "supports": "Both heralds are for pack clear. For Falling Thunder, supports that keep charges flowing, such as Perpetual Charge, are candidates.",
+        "passivePriority": "Second ascendancy: Way of the Stonefist. Glove modifiers convert and scale, but the conversion was nerfed in 1.0, so compare gloves by their converted values.",
+        "gearPriority": "Shift armour toward evasion/energy shield and bring resistances toward the cap. Keep updating melee skill level gear.",
+        "caution": "Hollow Palm starts to fall off late. Do not spend the currency saved for crafting the return weapon.",
+        "transitionCondition": "Reach Lv41, ready for Acts 4–6."
       },
       {
-        "label": "Mapping Begins (Whirling Assault Respec)",
-        "mainSkill": "Build energy with Whirling Assault, generate Power Charges with Reaper's Invocation into Profane Ritual. Spend them with Charged Staff and Falling Thunder",
-        "supports": "Whirling Assault is for building energy; Falling Thunder carries the damage. Adding Mantra of Destruction adds chaos damage based on the combo consumed.",
-        "passivePriority": "Respec into the maps tree. Switch to setting up Power Charges before bosses by clearing the Hollow Focus bell with Killing Palm.",
-        "gearPriority": "First purchase candidate: Ailith's Chimes. Whirling Assault has no inherent conversion, so the original advises an elemental-damage quarterstaff.",
-        "caution": "Until you have Ailith's Chimes, the finished charge engine is not online. Use Tempest Bell for the first charge generation in some situations (in 1.0, Tempest Bell's hits before it is destroyed were reduced to +5 (previously +10) (a change to the Gemling quality effect). The bell rotation will be re-checked for 1.0. Note that this quality-effect change comes from the Gemling's Advanced Thaumaturgy, and whether it applies directly to the Martial Artist is unconfirmed).",
-        "transitionCondition": "Obtain Ailith's Chimes and take Martial Master."
+        "label": "Level 41 to campaign completion",
+        "mainSkill": "Acts 4–6 unarmed, then return to a crafted strong quarterstaff around Lv54. Single target: Falling Thunder. Packs: the two heralds chaining.",
+        "supports": "Back on a weapon, return Falling Thunder to weapon-based supports. 1.0 guides swap Nova Projectiles I for clear and Fist of War supports for single target.",
+        "passivePriority": "Third ascendancy: Martial Master. Combo spending plus Ailith's Chimes brings the finished charge engine close.",
+        "gearPriority": "Crafting a strong quarterstaff with saved currency is the top priority. Aim for high physical damage plus critical chance; critical chance comes from gear only.",
+        "caution": "Resistance penalties stack up. Keep fire, cold and lightning positive on the sheet and bring the lowest toward 75% first.",
+        "transitionCondition": "Campaign finished, back on a weapon, charge loop stable."
       },
       {
-        "label": "Endgame Complete (CI, Charge Engine Complete)",
-        "mainSkill": "Alternate Whirling Assault and Falling Thunder. Build up to 6 Power Charges, then Falling Thunder",
-        "supports": "Whirling Assault: Culmination II plus Ailith's Chimes convert consumed combo into Power Charges. Falling Thunder: Nova Projectiles I for maps. The pinnacle-boss-only setup removes Nova Projectiles I and other utility supports. Cover critical strikes with Charge Regulation. Blindside and Pinpoint Critical are unavailable in 1.0, so we won't use them. Alternative ways to cover critical strikes will be checked for 1.0.",
-        "passivePriority": "Respec into Chaos Inoculation and rebuild ailment and stun thresholds around ES. Runic Meridians lets you socket additional runes. The original states Abasement and Shimmering Mirage are required to prevent permanent stuns and freezes. Martial Adept recovers ES when you consume combo.",
-        "gearPriority": "A Sinister Quarterstaff with high physical damage and critical chance. Convert Fists of Stone gloves with Way of the Stonefist (in 1.0, the Fists of Stone conversion was weakened. Maximum base critical chance is +2% (previously +3%), attack area of effect is increased by up to 22% (previously 32%), and faster start of Energy Shield Recharge is up to 33% (previously 55%). The critical chance of the Fists of Stone version of Maligaro's Virtuosity is now 25-30% (previously 25-40%)). Armour: Evasion/ES; boots: 35% movement speed. Raise Falling Thunder's level with Prism of Belief.",
-        "caution": "Herald of Ice explosions require Freeze. Secure cold damage through Heart of the Well or Fists of Stone's 'gain damage as cold'. If the big hit does not crit, you have to rebuild your charges from scratch.",
-        "transitionCondition": "The build is complete. After this, refine jewels to three modifiers and push every gear piece to its maximum rolls."
+        "label": "Starting maps",
+        "mainSkill": "Early maps. Charge generation moves to Reaper's Invocation + Profane Ritual. Spend with Falling Thunder and Charged Staff.",
+        "supports": "Falling Thunder: Perpetual Charge + Fist of War I is the 1.0 guide setup. Swap in Nova Projectiles I for clear.",
+        "passivePriority": "Final ascendancy: Runic Meridians. Build evasion/energy shield, and take Abasement and Shimmering Mirage against stun and freeze.",
+        "gearPriority": "Stabilise resistances and defence first, then quarterstaff physical damage and critical chance. Make Ailith's Chimes a purchase goal for endgame.",
+        "caution": "Until Ailith's Chimes arrives, the finished charge engine is incomplete. Run on the generation methods you have, such as Devour.",
+        "transitionCondition": "Charge upkeep is stable in low-tier maps."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Martial Master's combo + Culmination II + Ailith's Chimes converts combo spending into Power Charges. In 1.0 Ailith's Chimes grants a Power Charge when you consume combo.",
+        "supports": "Swap Falling Thunder between Nova Projectiles I for clear and Fist of War II for single target. Blindside and Pinpoint Critical are unobtainable in 1.0 and are not used.",
+        "passivePriority": "Move into critical notables (Throatseeker, Cooked, Moment of Truth). The tree has almost no critical chance, so cover it with gear.",
+        "gearPriority": "Melee skill levels, evasion/energy shield, missing resistances. Added cold damage on rings keeps Herald of Ice freezing.",
+        "caution": "Tempest Bell now breaks after +5 hits. Rebuild bell placement and detonation timing.",
+        "transitionCondition": "Clearing and boss roles are clear."
+      },
+      {
+        "label": "Completed endgame setup",
+        "mainSkill": "The finished build is Chaos Inoculation with energy shield/evasion, repeating big Falling Thunder hits on stored Power Charges.",
+        "supports": "Finished candidates: Perpetual Charge plus Fist of War II (single target) or Nova Projectiles I (clear) on Falling Thunder. Quality is high priority: 20% quality gives 30% more damage per charge.",
+        "passivePriority": "Move to Chaos Inoculation and rebuild ailment and stun thresholds around energy shield. Abasement and Shimmering Mirage prevent permanent stun and freeze.",
+        "gearPriority": "High physical damage plus critical chance quarterstaff, 35% movement speed boots, added cold damage on rings. Useful uniques in the 1.0 guide include Luminous Pace, Bitterbloom, Matsya, Grip of Winter, Fists of Stone and Heart of the Well; Ailith's Chimes is the required one.",
+        "caution": "No fixed price or DPS is guaranteed, so do not treat numbers as targets. Update only the slot that fixes the bottleneck.",
+        "transitionCondition": "After finishing, improve single-target damage, defence and charge upkeep one at a time."
       }
     ],
     "mainSkill": "Falling Thunder",
     "path": "/builds/monk/falling-thunder/",
-    "contentRevision": "ab4effbb353b3a5c"
+    "contentRevision": "f68d2cc9d70d7f73"
   },
   {
     "id": "monk-hollow-focus-storm-wave",
@@ -169,36 +187,81 @@
     ],
     "stages": [
       {
-        "label": "Levels 1 to Campaign End (Twister Leveling)",
-        "mainSkill": "A combo setup that builds stages with Whirling Slash and releases Twister. For bosses, use War Banner or Herald of Ice",
-        "supports": "Gem-engraving priorities follow the source guide: cut Frost Bomb early, and take Fangs of Frost with the first level 3 gem. The first two level 5 gems go to Barrage and Ice-Tipped Arrows. Take Freezing Mark with the first level 7 gem. Supports go to Whirling Slash (Rage I and Rapid Attacks I); the rest go to Twister. Link Frost Nexus to Twister to create cold ground; Salvo is also an option later on.",
-        "passivePriority": "Rush to Concussive Attack first. The keystone 'Dance with Death' was removed in 1.0, so the wording about hurrying to it in the acquisition order is removed and the tree plan will be rebuilt for 1.0. Do not automatically substitute Withering Disintegration. Along the way, take attack speed for weapon set 1, and Essence of the Mountain plus Hail for weapon set 2 to support freeze buildup and cold damage. The first ascendancy is Way of the Mountain, which helps with stun, damage, and defense while enemies are frozen.",
-        "gearPriority": "Weapon set 1 is built for Whirling Slash speed: from Act 2, look for a Winged Spear and use an Essence of Haste. No off-hand. If you have the currency, Skysliver is also an option. Weapon set 2 is built for Twister damage: stack added elemental damage; attack speed is not needed. Early on, use a buckler to Parry into Fangs of Frost; later, switch to a spirit sceptre to add spirit gems. Armour starts as Armour/Evasion and later shifts to Evasion/ES.",
-        "caution": "The source guide states that Monk has the weakest early game of all classes, and Act 1 is the weakest point even for Twister leveling. During the single-target rotation, do not leave the wind cloud of Whirling Slash. Dodge rolling forces you to start over.",
-        "transitionCondition": "Finish the campaign and reach maps."
+        "label": "Lv1〜10",
+        "mainSkill": "Prepare a Huntress first and pass a spear plus Whirling Slash / Twister gems to the Monk via the stash. Weapon set 1 is Whirling Slash (fast spear), set 2 is Twister (elemental added damage). Bosses: War Banner or Herald of Ice.",
+        "supports": "Engrave Frost Bomb early and Fangs of Frost at Lv3. Supports: Rage I + Rapid Attacks I on Whirling Slash, the rest on Twister. Link Frost Nexus to Twister for chilled ground.",
+        "passivePriority": "Rush Concussive Attack. Set 1 takes attack speed; set 2 takes Essence of the Mountain and freeze nodes. The Dance with Death rush route was removed in 1.0 and is not used.",
+        "gearPriority": "Fast spear in set 1, elemental added damage spear in set 2. Life and resistances on armour, movement speed on boots.",
+        "caution": "The early Monk is the weakest class. Stay inside the Whirling Slash wind cloud during the single-target rotation; dodge rolling breaks the sequence.",
+        "transitionCondition": "Reach Lv11. The Twister leveling sequence is fixed."
       },
       {
-        "label": "Early Mapping (Storm Wave Transition)",
-        "mainSkill": "Storm Wave for single targets. Clearing uses Shattering Palm plus the ice explosions of Herald of Ice. The bells from Hollow Focus and Tempest Bell support both",
-        "supports": "The Armour Break setup around Herald of Ice will be rebuilt for 1.0. Armour Break III is unavailable in 1.0 (existing gems become equivalent to Break Endurance). The clear procedure using Armour Explosion will be re-checked for 1.0. Shattering Palm takes Magnified Area II and Ancestral Call II, with Rage III also an option, and it serves as a trigger for Ice Bite II. Recommended links for Hollow Focus include Magnified Area II and Cooldown Reduction II (per poe2db).",
-        "passivePriority": "The second ascendancy is Way of the Stonefist. The third is Martial Adept or Hollow Focus Technique. Early Power Charge generation runs through Resonance plus Combat Frenzy into Charged Staff (in 1.0, the Hollow Form skill gained the restriction 'cannot gain Power Charges while in use'. Whether the bell Power Charge generation rotation is affected by this restriction will be checked for 1.0). Take Heavy Frost and Thin Ice, area nodes, and the Dizzying Sweep line.",
-        "gearPriority": "Stack as much Evasion as possible as the main defense (combined with Deflection and ES). For the early helmet, Vestige of Darkness is excellent; otherwise use Grip of Winter. For the weapon, look for a staff with maximum physical damage; attack speed, critical damage bonus, critical strike chance, and melee skill levels are also desirable. Note that melee skill levels make mana costs heavier. Gloves are the most important piece as the conversion target of Way of the Stonefist: physical damage to attacks enables Armour Break from Herald of Ice. (In 1.0, Armour Break III became unobtainable. Whether the Armour Break into Armour Explosion combo with Herald of Ice still works in 1.0 will be re-checked.) At least one ring needs physical damage life/mana leech.",
-        "caution": "Freeze is a prerequisite for maximum damage. Without Vestige of Darkness, use Grip of Winter to make freezing easier. Mana problems are common; physical damage mana leech is needed on at least one piece. The source guide warns of a known bug where Charged Staff loses its effect when you swap weapons.",
-        "transitionCondition": "Have Deflection gear on at least two pieces and reach the point where you can spend currency on lineage supports and the final weapon."
+        "label": "Lv11〜20",
+        "mainSkill": "Continue Twister leveling. Add Barrage into Ice-Tipped Arrows at Lv5 and Freezing Mark at Lv7. From Act 2, upgrade to a Winged Spear; buying Skysliver is an option.",
+        "supports": "Barrage and Ice-Tipped Arrows are boss top-ups. Prioritise growing Twister supports.",
+        "passivePriority": "First ascendancy: Way of the Mountain. Freezing grants Mountain's Teachings, helping stun, damage and defence while enemies are frozen.",
+        "gearPriority": "Shift armour from armour/evasion to evasion/energy shield. Fix negative resistances as they appear.",
+        "caution": "Spear skill movement speed penalty was eased to 50% (was 70%) in 1.0. Cover the Twister nerf with gear updates.",
+        "transitionCondition": "Reach Lv21, ready for the Storm Wave unlock."
       },
       {
-        "label": "Endgame Complete (Lineage Supports, Deflection Cap)",
-        "mainSkill": "Clear with Shattering Palm and melt bosses with overlapping Storm Wave fissures. Bells are supplied by both Hollow Focus and Tempest Bell",
-        "supports": "Lineage supports for Storm Wave: Kaom's Madness adds a fissure; Garukhan's Resolve became a combo finisher in 1.0, requiring 12 combo to use the affected skill (expensive). The finished support setup will be re-checked for 1.0. Vorana's Siege covers both area and single target. Mana is handled with Oisín's Oath. Fragments Of The Past applies Maim and Cold Exposure, but consumes Runewords. Move Rage III to the Shattering Palm side once your gear is ready.",
-        "passivePriority": "Once Chakra of Rhythm plus Rune of Culmination lets Shattering Palm gain 2 combo from a single attack, switch Martial Adept to Hollow Focus Technique. The final ascendancy is Runic Meridians. The Hollowkeeper requires First Principle of the Hollow and First Teachings of the Keeper first.",
-        "gearPriority": "The best weapon is a rare staff with high critical damage bonus and attack speed (in 1.0, the Fists of Stone glove conversion of Way of the Stonefist was weakened. Maximum base critical chance is +2% (previously +3%), attack area of effect is increased by up to 22% (previously 32%), and faster start of Energy Shield Recharge is up to 33% (previously 55%). The critical chance of the Fists of Stone version of Maligaro's Virtuosity is now 25-30% (previously 25-40%). Glove priority will be re-checked for 1.0). An empowered Duality is also an option; choose the damage version for the empowerment. Aim for the 95% Deflection cap eventually, with 2 or more pieces. The amulet should have +3 to melee skills, overall defence and Evasion%, and Spirit helps so you do not have to compromise on Evasion on the body armour. The ideal Heart of the Well has double damage converted to added damage plus Rage on melee hit. Place the Time-Lost Sapphire near Dizzying Hits (the source guide's description as of 0.5.5). Jewel sockets were relocated in 1.0, so the socket position will be re-checked for 1.0.",
-        "caution": "Rapid Attacks III became unavailable in 1.0 (the attack-speed support choice will be checked for 1.0) (a single-target damage check item from the source guide's FAQ). Elemental Weakness needs levelling at higher levels and its Intelligence requirement is heavy. The right distance for Storm Wave's overlapping fissures differs for each boss's hitbox, so some of it comes down to experience.",
-        "transitionCondition": "The completed form. From here, maximize jewels and each gear piece's rolls and refine critical damage."
+        "label": "Lv21〜30",
+        "mainSkill": "Storm Wave unlocks at Lv21, but full use starts after maps. The 1.0 guide skeleton keeps Twister leveling through the campaign. Alternatives from Lv21 include Storm Wave + Siphoning Strike, or Frozen Locus / Glacial Cascade / Ice Strike leveling, all slower than Twister.",
+        "supports": "Keep the Twister setup. Grow gems with the future main skills in mind (Storm Wave, then Shattering Palm, then Tempest Bell).",
+        "passivePriority": "Second ascendancy: Way of the Stonefist. Glove modifiers convert, but the conversion was nerfed in 1.0.",
+        "gearPriority": "Start looking for a high physical damage quarterstaff. Gloves want added physical damage to attacks and melee skill levels.",
+        "caution": "Swapping to Storm Wave early can slow leveling. Do not drop a stable Twister setup without reason.",
+        "transitionCondition": "Reach Lv31, connecting into the late campaign."
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "Continue Twister leveling and prepare the map swap. Charged Staff is used at 3 charges; early charges come from Resonance + Combat Frenzy.",
+        "supports": "Level the three main gems (Storm Wave, Shattering Palm, Tempest Bell). Keep Herald of Ice high as well.",
+        "passivePriority": "Third ascendancy: Hollow Focus Technique. If combo generation is weak, take Martial Adept first and swap once Chakra of Rhythm and Rune of Culmination are ready.",
+        "gearPriority": "Start stacking evasion on every slot. Vestige of Darkness is the helmet goal; Grip of Winter helps freezing until then.",
+        "caution": "Mana problems are common. Secure physical damage mana leech on a ring or gloves.",
+        "transitionCondition": "Reach Lv41, ready for Acts 4–6."
+      },
+      {
+        "label": "Level 41 to campaign completion",
+        "mainSkill": "Acts 4–6 on Twister leveling to finish the campaign. Prepare gems and gear for the Storm Wave + Shattering Palm swap on reaching maps.",
+        "supports": "Keep the Twister setup while leveling swap gems. Prepare Hand of Chayula with Elemental Weakness and Freezing Mark.",
+        "passivePriority": "Final ascendancy: Runic Meridians. Drop Resonance once Ailith's Chimes is complete.",
+        "gearPriority": "Bring resistances toward 75% and lift evasion and Deflect. Movement speed on boots.",
+        "caution": "Resistance penalties stack up. Fill the lowest element first.",
+        "transitionCondition": "Campaign finished; swap to the three main skills in maps."
+      },
+      {
+        "label": "Starting maps",
+        "mainSkill": "Early maps. Single target: overlapping Storm Wave fissures. Clear: Shattering Palm + Herald of Ice armour explosion chain. Tempest Bell (consumes 4 combo) supports both. On bosses, apply Elemental Weakness and Freezing Mark with Hand of Chayula first.",
+        "supports": "Gem level priority: Storm Wave, Shattering Palm, Tempest Bell. Armour Break III is unobtainable in 1.0 and is not used. Armour Explosion itself was buffed.",
+        "passivePriority": "Take freeze nodes such as Heavy Frost and Thin Ice, plus area nodes. Charges come from Resonance + Combat Frenzy into Charged Staff.",
+        "gearPriority": "Quarterstaff: physical damage, then attack speed, critical damage bonus, critical chance. Melee skill levels strain early mana, so they come later. Gloves: attack speed, melee skill levels, added physical damage to attacks, resistances.",
+        "caution": "Freezing is the premise for full damage. If freeze is unreliable, add freeze buildup such as Grip of Winter.",
+        "transitionCondition": "Clear and single-target roles are stable in low-tier maps."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Charge generation moves to Hand of Chayula + Culmination II + Ailith's Chimes. In 1.0 Ailith's Chimes grants a Power Charge when you consume combo.",
+        "supports": "Oisín's Oath on Shattering Palm fixes mana. Kaom's Madness on Storm Wave adds a fissure (cheap). Fragments Of The Past applies Maim and Cold Exposure (consumes Runic Ward).",
+        "passivePriority": "Once Chakra of Rhythm + Rune of Culmination stabilises combo generation, swap Martial Adept to Hollow Focus Technique. Drop Resonance.",
+        "gearPriority": "Amulet: melee skill levels, evasion/global defences, Spirit, resistances. Rings: added cold/physical damage and life/mana leech. Keep Deflect on two or more pieces.",
+        "caution": "Tempest Bell now breaks after +5 hits. Rebuild placement and detonation.",
+        "transitionCondition": "Clearing and boss roles are clear."
+      },
+      {
+        "label": "Completed endgame setup",
+        "mainSkill": "The finished build clears with Shattering Palm and kills bosses with overlapping Storm Wave fissures. Bells come from both Hollow Focus and Tempest Bell.",
+        "supports": "Kaom's Madness and Vorana's Siege on Storm Wave. Garukhan's Resolve became a finisher needing 12 combo in 1.0, so use it only in setups where combo generation keeps up.",
+        "passivePriority": "Fill defence and attribute gaps while growing freeze, area and attack rate. The tree has almost no critical chance nodes, so critical chance comes from gear only.",
+        "gearPriority": "Best is a rare staff with high physical damage, attack speed and critical damage bonus. Enhanced Duality is also a candidate. Charms in the 1.0 guide include Nascent Hope and Rite of Passage.",
+        "caution": "No fixed price or DPS is guaranteed. The right fissure distance differs by boss hitbox.",
+        "transitionCondition": "After finishing, improve single-target damage, defense and mana one item at a time."
       }
     ],
     "mainSkill": "Storm Wave",
     "path": "/builds/monk/hollow-focus-storm-wave/",
-    "contentRevision": "40d7fbb7ca4cbc65"
+    "contentRevision": "2db81aafed7f8f70"
   },
   {
     "id": "monk-infernal-legion-chayula",
@@ -282,36 +345,81 @@
     ],
     "stages": [
       {
-        "label": "Levels 1-22 (Two-Handed Mace Leveling)",
-        "mainSkill": "Rolling Slam and Boneshatter are the core skills. Perfect Strike handles single targets.",
-        "supports": "Normal attacks: Rapid Attacks II plus Concentrated Area. Rolling Slam: Brink I. Boneshatter: Impact Shockwave plus Magnified Area I. Perfect Strike: Window of Opportunity I plus Rapid Attacks I. Infernal Cry: Tireless. Herald of Ash is used alongside. This is the source planner's Level 1-22 setup.",
-        "passivePriority": "Take only as much attribute as gear and gems require, and put the rest into Strength to grow Life. The first ascendancy is Answered Call, which houses ancestral spirits in your totems for buffs.",
+        "label": "Lv1〜10",
+        "mainSkill": "Progress with Boneshatter + Rolling Slam. Add Earthquake in Act 1 and take Shockwave Totem with the first Lv6 gem. Pulse the totem inside Jagged Ground.",
+        "supports": "Use available supports: area supports for Boneshatter, stun supports for Rolling Slam. Run Herald of Ash alongside.",
+        "passivePriority": "Until Lv22, take melee/stun nodes near the Warrior start (Brutal, Smash, Singular Purpose, Crushing Verdict). Attributes only as required; the rest into Strength.",
         "gearPriority": "A two-handed mace and armour with Life, resistances and Armour. Save gold for the switch at level 22 and for gambling a shield.",
-        "caution": "In 1.0, the attack speed penalty on all maces was removed (for example, Sunder now has 100% attack speed, previously 40%). The weakness 'slow animations early on' will be re-checked for 1.0; that is the source guide's listed drawback. Shield Wall is not yet usable, so this is a period of pushing through with two-handed mace damage.",
-        "transitionCondition": "Reach level 22 and secure a level 7 Uncut Skill Gem. Gamble a shield with gold and prepare one with high Armour."
+        "caution": "The mace attack speed penalty was removed in 1.0, so the early game is less sluggish than the old version.",
+        "transitionCondition": "Reach Lv11. The totem support is part of the loop."
       },
       {
-        "label": "Level 22 to End of Campaign (Shield Wall Switch)",
-        "mainSkill": "Detonate the fissures of Shield Wall with Fortifying Cry and Infernal Cry. Shockwave Totem provides supporting damage.",
-        "supports": "Shield Wall: Rapid Attacks I plus Fire Infusion plus Magnified Area I. Fortifying Cry: Brutality II plus Raging Cry. Infernal Cry: Tireless plus Raging Cry. Shockwave Totem: Urgent Totems I. Leap Slam and Shield Charge: Rapid Attacks I. In the late-campaign planner, Shield Wall gains Impale and supports such as Magnified Area II are upgraded to higher tiers.",
-        "passivePriority": "Once Fortifying Cry is available, switch from Answered Call to Warcaller's Bellow. Warcries lose their cooldown, so you can detonate fissures at any time, and nearby corpses explode as well. Assign the weapon set 2 passives exclusively to warcries.",
+        "label": "Lv11〜20",
+        "mainSkill": "Continue Boneshatter and prepare the Lv22 Shield Wall swap. First ascendancy: Answered Call, buffing the totem leveling phase.",
+        "supports": "Grow Shockwave Totem supports. If mana is tight, do not level utility gems.",
+        "passivePriority": "Continue melee/stun nodes. Take Answered Call as the first ascendancy.",
+        "gearPriority": "Prioritise life and resistances. Secure gold for shield gambling.",
+        "caution": "Shield Wall is not usable yet. This is the phase of pushing through on two-handed mace damage.",
+        "transitionCondition": "Reach Lv21 with the Lv22 swap ready."
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "At Lv22 (Tier 7 gem), gamble a high-armour shield with gold and swap to Shield Wall. Detonate fissures with Fortifying Cry / Infernal Cry.",
+        "supports": "Shield Wall candidates: attack speed and area supports. Detonate by alternating Fortifying Cry and Infernal Cry.",
+        "passivePriority": "Once Fortifying Cry unlocks, swap Answered Call to Warcaller's Bellow. Assign weapon set 2 passives to warcries. After the swap, move into armour/shield notables (Sturdy Metal, Polished Iron, Blade Catcher).",
         "gearPriority": "Always look for the shield with the highest Armour. Weapon damage is irrelevant to your damage. The chest wants Life and Armour; aim for 75% resistances.",
-        "caution": "If mana is tight, a single mana leech roll on a ring or gloves solves it. The source guide's FAQ says not to level the Leap Slam, Infernal Cry or Shield Charge gems.",
-        "transitionCondition": "Finish the campaign and have a clear path to obtaining the Ahn's Citadel and Kaom's Madness lineage supports."
+        "caution": "If mana is tight, put mana leech on a ring or gloves. Do not level Leap Slam / Infernal Cry / Shield Charge gems.",
+        "transitionCondition": "Reach Lv31. The place-then-detonate rotation is fixed."
       },
       {
-        "label": "Endgame Complete (Branching Fissures with Lineage Supports)",
-        "mainSkill": "Detonate Shield Wall fissures branched by Ahn's Citadel and Kaom's Madness with Fortifying Cry, Infernal Cry, Sunder and movement skills.",
-        "supports": "Shield Wall: Rapid Attacks II plus Ahn's Citadel plus Kaom's Madness plus Heft plus Rageforged II. Fortifying Cry: Raging Cry plus Heavy Swing plus Pure Brutality (formerly Brutality III) plus Atalui's Bloodletting plus Heft. Sunder: Rigwald's Ferocity plus Rage III plus Prolonged Duration II. War Banner: Daresso's Passion plus Magnified Area II plus Prolonged Duration II. Scavenged Plating and Tame Beast are also included in the source guide's planner.",
-        "passivePriority": "Anvil's Weight lets all of your damage break Armour, and Imploding Impacts pushes enemy Armour below zero. Finally, Jade Heritage grants additional physical damage reduction and a powerful guard skill.",
-        "gearPriority": "Refine the shield's Armour. The chest wants Life plus Armour plus 'Armour also applies to Elemental Damage'. Attack speed on gloves and desecrated skill speed on jewellery. Thrillsteel is the unique candidate.",
-        "caution": "If single-target damage falls short, swap Ahn's Citadel and Kaom's Madness for Concentrated Area and Close Combat II, fully break the enemy's Armour, then use Sunder — the source FAQ's solution. Scaling in the very endgame is modest, a listed downside of the source guide.",
-        "transitionCondition": "The completed form. From here, refine the Armour of your shield and chest and push every gear piece toward maximum rolls."
+        "label": "Lv31〜40",
+        "mainSkill": "Continue Shield Wall plus warcry detonation. Sunder / Leap Slam / Shield Charge also detonate.",
+        "supports": "Upgrade supports to higher tiers. Impale now caps at 20 stacks, so build around the cap if you use it.",
+        "passivePriority": "Weapon set 1 takes area/burning (Reverberating Impact, Burning Strikes); set 2 takes warcries (Admonisher, Vocal Empowerment, Escalation, Cacophony).",
+        "gearPriority": "Lift shield armour, 75% resistances and life in that order. Glove attack speed and jewellery skill speed improve feel.",
+        "caution": "Totem skill costs are paid by the player. If mana runs dry, hold back utility gem levels.",
+        "transitionCondition": "Reach Lv41, ready for Acts 4–6."
+      },
+      {
+        "label": "Level 41 to campaign completion",
+        "mainSkill": "From Act 3 through Act 6, keep the same setup. Bosses get War Banner + Daresso's Passion for single-target lift.",
+        "supports": "Prepare the boss swap: lineage supports out, Concentrated Area + Close Combat II in.",
+        "passivePriority": "Next ascendancy: Anvil's Weight. All damage can break armour, covering the role removed from the tree.",
+        "gearPriority": "Bring resistances toward 75% and keep updating shield and body armour. Movement speed on boots.",
+        "caution": "Resistance penalties stack up. Fill the lowest element first.",
+        "transitionCondition": "Campaign finished; placement and detonation are stable."
+      },
+      {
+        "label": "Starting maps",
+        "mainSkill": "Early maps. Detonate Shield Wall fissures with warcries, Sunder or movement skills. Warcaller's Bellow corpse explosions chain the clear.",
+        "supports": "Ahn's Citadel + Kaom's Madness branching fissures are the finished pillar. Before that, setups such as Rapid Attacks II + Magnified Area II + Fire Attunement + Close Combat II also work.",
+        "passivePriority": "Next ascendancy: Imploding Impacts, pushing enemy armour below zero.",
+        "gearPriority": "Stabilise 75% resistances and life first, then shield armour. Body wants life, armour and the 'armour also applies to elemental damage' modifier.",
+        "caution": "If single target lags, try the boss swap (Concentrated Area + Close Combat II) first.",
+        "transitionCondition": "Clear and single-target roles are stable in low-tier maps."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Branched fissures from Ahn's Citadel + Kaom's Madness, detonated by warcries and Sunder, complete the shape. Bosses: War Banner + Daresso's Passion.",
+        "supports": "On bosses, swap the two lineage supports to Concentrated Area + Close Combat II. Keep weapon set 1 for attacks and set 2 for warcries only.",
+        "passivePriority": "Final ascendancy: Jade Heritage. With Thrillsteel, Renly's Training is also a candidate.",
+        "gearPriority": "Grow melee skill levels (weapon, gloves, amulet) and skill speed. Unique candidate: Thrillsteel (20% skill speed, 10% movement speed); alternative: Constricting Command.",
+        "caution": "Armour-break supports are unobtainable. Armour breaking comes from Anvil's Weight plus Imploding Impacts.",
+        "transitionCondition": "Clearing and boss roles are clear."
+      },
+      {
+        "label": "Completed endgame setup",
+        "mainSkill": "The finished build is branched fissures plus warcry detonation. Shield armour is the damage base; body armour and resistances are the defence base.",
+        "supports": "Finished candidates: Ahn's Citadel + Kaom's Madness on Shield Wall. Boss swap: Concentrated Area + Close Combat II.",
+        "passivePriority": "Fill defence and attribute gaps while growing shield and warcry nodes. Small block nodes were buffed to 8% (was 6%) in 1.0.",
+        "gearPriority": "Priority: 1) maximum shield armour 2) 75% resistances 3) life 4) body life + armour 5) 'armour also applies to elemental damage' 6) glove attack speed and jewellery skill speed 7) melee skill levels.",
+        "caution": "No fixed price or DPS is guaranteed. Modest very-endgame scaling is part of this build's character.",
+        "transitionCondition": "After finishing, improve single-target damage, defense and mana one item at a time."
       }
     ],
     "mainSkill": "Shield Wall",
     "path": "/builds/warrior/shield-wall-warbringer/",
-    "contentRevision": "6c999f1f7c39c107"
+    "contentRevision": "3c1c3c97c86687e7"
   },
   {
     "id": "mercenary-supporting-fire-tactician",
@@ -693,63 +801,81 @@
     ],
     "stages": [
       {
-        "label": "Levels 1-13 (Hollow Palm Leveling, First Half of Act 1)",
-        "mainSkill": "Progress with a quarterstaff. At level 2, place Frozen Locus and detonate it with Glacial Cascade's big spike. At level 6, add Pounce for movement, and at level 10, add Herald of Ice. At level 13, take Hollow Palm Technique, after which you no longer need a quarterstaff.",
-        "supports": "Give Glacial Cascade Concentrated Area and Rage I. Give Frozen Locus Ice Bite. Give Herald of Ice Magnified Area.",
-        "passivePriority": "Rush to Hollow Palm Technique as fast as possible. Take efficient early damage nodes along the way, and enough attributes to meet gear and gem requirements (per the source guide).",
-        "gearPriority": "A magic or rare quarterstaff with high DPS. Boots with 10% or more movement speed. Helmet, body armour and belt with plenty of Life. You may use an Artificer's Orb to socket the weapon and reinforce it with Lesser Runes (per the source guide).",
-        "caution": "Most of Glacial Cascade's damage comes from the final big spike. To break Frozen Locus in one hit, land the big spike on it. Consuming a freeze adds a 250% or 345% damage multiplier (per the source guide).",
-        "transitionCondition": "Take Hollow Palm Technique at level 13 and continue through Act 1."
+        "label": "Lv1〜10",
+        "mainSkill": "Play with a quarterstaff: Glacial Cascade + Frozen Locus + Frost Bomb. In the Red Vale, secure a Long Quarterstaff and a Nettle Talisman.",
+        "supports": "Glacial Cascade with Rage I + Concentrated Area, Frozen Locus with Magnified Area I, per the 1.0 played guide.",
+        "passivePriority": "Take paths toward elemental damage and attack speed first. The tree has almost no critical chance nodes, so do not plan around them.",
+        "gearPriority": "Weapon physical and added damage, movement speed boots, life and resistances on armour.",
+        "caution": "The early Monk is fragile. Keep the order of placing Frozen Locus before detonating it.",
+        "transitionCondition": "Reach Lv11, ready to move to a talisman."
       },
       {
-        "label": "Levels 14 to End of Campaign (Storm Wave Leveling)",
-        "mainSkill": "Switch to Storm Wave in Act 2 (around level 22) and clear by detonating Frozen Locus. Freeze single targets with Wave of Frost, then consume the freeze with Glacial Cascade's big spike for heavy damage. Add Herald of Thunder in Act 3.",
-        "supports": "Give Storm Wave Rage II and Elemental Armament II. (Branching Fissures is unavailable in 1.0, so it is removed. An alternative will be checked for 1.0.) Give Glacial Cascade Concentrated Area, Elemental Armament II and Elemental Focus. Give Frozen Locus Ice Bite II, Elemental Armament II and Innervate. Give Frost Bomb Potent Exposure. Give Herald of Ice Magnified Area II and Elemental Armament II. Give Hand of Chayula Freezing Mark and Elemental Weakness. Give Wave of Frost Deep Freeze and Ice Bite II. Give Pounce Cooldown Recovery II.",
-        "passivePriority": "Start allocating points for weapon set 2 (for Pounce). Take Ascendancy points in the order Way of the Mountain, then Hollow Focus Technique. Near the end of the campaign there is a respec toward strong scaling nodes for the move to maps (per the source guide's note).",
-        "gearPriority": "Gloves and amulet with + to melee skill levels, and rings with flat elemental damage to attacks. Prioritise Life and resistances. Boots with 20-30% movement speed. When trading, Horns of Bynden and Luminous Pace are early options (per the source guide).",
-        "caution": "There are a few passive respecs near the end of the campaign. If you are short on gold, sell rares to save up (per the source guide).",
-        "transitionCondition": "Clear the campaign and enter Early Maps. Prepare a Spiny Talisman with 300+ elemental DPS."
+        "label": "Lv11〜20",
+        "mainSkill": "Move to a talisman at Lv6–14: Rend + Pounce + Wing Blast + Herald of Ash + Devour. Power Charges come from Wing Blast stuns at Lv6–13 and from Devour (corpses/bells) from Lv14. Add Ferocious Roar at Lv14 and Mark for Death on Pounce.",
+        "supports": "Grow Rend as the clear pillar. Add supports as sockets and gems allow.",
+        "passivePriority": "Start ascendancies with Way of the Mountain or Hollow Focus Technique. Once bells appear, Devour charge generation stabilises. See the source guide planner for the exact order.",
+        "gearPriority": "Talisman: high flat damage/DPS, attack speed and critical stats. Life and resistances on armour.",
+        "caution": "Charge generation changes by stage. Do not miss the switch from stuns to Devour.",
+        "transitionCondition": "Reach Lv21. Devour keeps charges running."
       },
       {
-        "label": "Early Maps (Switching to Oil Barrage)",
-        "mainSkill": "Switch to Oil Barrage. At the start of a map, consume the Hollow Focus bell with Devour to gain the first Power Charge, then clear with Oil Barrage. Keep Devouring bells and the corpses of slain enemies to maintain Power Charges (in 1.0, Hollow Form gained the restriction 'cannot gain Power Charges while in use'. Whether this rotation is affected by that restriction will be checked for 1.0). Place Tempest Bell with Whirling Assault to add more chain and fork origins.",
-        "supports": "Give Oil Barrage Ricochet II, Fork, Salvo and Nova Projectiles I. Give Rend Heightened Charges, Prolonged Duration II and Rage III. Give Hollow Focus Cooldown Recovery II, Magnified Area II and Overabundance II. Give Devour Blazing Critical, Thrill of the Kill II, Charge Profusion II and Rage III. Give Tempest Bell Ancestral Call II, Magnified Area II and Delayed Gratification. Give Whirling Assault Practiced Combo and Rage III. Give Hand of Chayula Freezing Mark, Elemental Weakness and Mark of Siphoning II. Refutation is unavailable in 1.0. The parry procedure will be checked for 1.0. Give Wind Dancer Magnified Area II, Stun III and Enduring Impact II. Give Ghost Dance Cooldown Recovery II and Clarity. Use Charge Regulation as a permanent buff.",
-        "passivePriority": "Take Way of the Stonefist as the third Ascendancy. Weapon set 1 takes attack nodes; weapon set 2 takes parry nodes (per the source guide). (Refutation is unavailable in 1.0, so the nodes around strengthening Refutation will be rebuilt for 1.0.)",
-        "gearPriority": "A Spiny Talisman with 300+ elemental DPS (about 5-20 Exalted Orbs, plus 10-20 more Exalted Orbs of extra investment). Basic gear of 1-2 Exalted Orbs per slot. After taking Way of the Stonefist, choose gloves by the mod priority critical damage, then base critical chance, then attack speed, then Onslaught on hit (per the source guide).",
-        "caution": "Always use Nova Projectiles I. Socketing tier II leaves no room for the other gems (a strong warning in the source guide). While critical chance is low, you can supplement Power Charge generation with a Blasphemy, Repulsion and Ailith's Chimes setup instead (at the cost of the Charge Regulation and Ghost Dance slots).",
-        "transitionCondition": "Reach level 77 or higher and update the talisman to 380+ elemental DPS. Engrave the amulet with Thaumaturgic Generator."
+        "label": "Lv21〜30",
+        "mainSkill": "Progress on Rend and prepare for the Oil Barrage unlock at Lv31. Oil Barrage requires Lv31, 32 Strength and 32 Intelligence, far earlier than the old Early Maps swap.",
+        "supports": "Grow Rend supports while preparing Oil Barrage supports (Concentrated Area, Elemental Armament II). Ricochet is not used because empowered Oil Barrage does not chain.",
+        "passivePriority": "Advance ascendancies through Hollow Focus Technique, Way of the Stonefist and Runic Meridians. Runic Meridians also helps resistances.",
+        "gearPriority": "Check attribute requirements (32 Strength, 32 Intelligence). Update talisman flat damage and attack speed.",
+        "caution": "Oil Barrage cannot be used before Lv31. Do not break a stable Rend setup early.",
+        "transitionCondition": "Reach Lv31 and swap to Oil Barrage."
       },
       {
-        "label": "Levels 77 to Late Maps (Stronger Talisman and Better Defences)",
-        "mainSkill": "Oil Barrage stays the main skill. Pinpoint Critical is unavailable in 1.0, so this stage's switching procedure will not be used. A replacement support will be checked for 1.0. Put Oil Barrage in Spirit Vessel to raise single-target damage.",
-        "supports": "In addition to the Early Maps setup, do not use Pinpoint Critical on Oil Barrage, since it is unavailable in 1.0 (the replacement will be checked for 1.0). Add Perpetual Charge to Rend. Add Prolonged Duration II to Hollow Focus. Add Charged Mark to Hand of Chayula. Refutation is unavailable in 1.0, so we won't use it. The parry procedure will be checked for 1.0. Give Spirit Vessel Oil Barrage, Potent Exposure, Hulking Minions, Romira's Requital and Amanamu's Tithe.",
-        "passivePriority": "The fourth ascendancy is Runic Meridians. No critical chance target is set for 1.0 (almost all critical chance nodes on the tree were removed, and reaching 100% is intentionally difficult). Time-Lost jewels prioritise critical damage (critical chance mods no longer appear on jewels in 1.0) (1-2 mods; the radius does not matter at this stage) (per the source guide).",
-        "gearPriority": "A talisman with 380+ elemental DPS and + to melee/attack skill levels (10-50 Exalted Orbs, optionally 1-2 Divine Orbs). Upgrade skill gems with Uncut Skill Gems (Lv17-18). Engrave a Thaumaturgic Generator on the amulet. Forgotten Warden greatly raises survivability. Time-Lost jewels (critical damage first (critical chance mods no longer appear on jewels in 1.0)) (per the source guide).",
-        "caution": "Refutation is unavailable in 1.0, so we won't use it. The Forgotten Warden Spirit Vessel setup will be rebuilt for 1.0.",
-        "transitionCondition": "Move to Endgame once your talisman reaches 490+ elemental DPS, item rarity approaches 150%, and your gems reach level 19-20 with 20% quality."
+        "label": "Lv31〜40",
+        "mainSkill": "Lv31–45: Oil Barrage + Concentrated Area + Burgeon I + Elemental Armament II. Split clear with Rend and hit single targets with close-range Oil Barrage.",
+        "supports": "Oil Barrage: Concentrated Area, Burgeon I, Elemental Armament II. Ricochet is removed at every stage.",
+        "passivePriority": "Build energy shield/evasion defence. Critical chance comes from gear only, so the tree axes on elemental damage, attack speed and defence.",
+        "gearPriority": "Weapon and gloves for damage, body for defence. Fix negative resistances as they appear.",
+        "caution": "Empowered Oil Barrage does not chain, so leave packs to Rend. Do not try to do everything with one setup.",
+        "transitionCondition": "Reach Lv41, ready for Acts 4–6."
       },
       {
-        "label": "Endgame (High Item Rarity)",
-        "mainSkill": "Oil Barrage (level 20, 20% quality). Power Charge generation becomes increasingly automatic with Thaumaturgic Generator, Way of the Stonefist gloves (Power Charge on critical hit) and Hollow Focus's Ailith's Chimes. Against bosses, place a Tempest Bell with Whirling Assault to raise single-target damage.",
-        "supports": "Give Oil Barrage Elemental Armament II. Give Hollow Focus Living Lightning II, Culmination II, Ailith's Chimes and Charge Profusion II. Rapid Attacks III is unavailable in 1.0, so we won't use it on Rend. A replacement attack-speed support will be checked for 1.0. Add Mark for Death II to Hand of Chayula. Refutation is unavailable in 1.0, so we won't use it. The parry procedure will be checked for 1.0. Add Blind II to Wind Dancer. Spirit Vessel is the same as in Late Maps. (Note: Pinpoint Critical became unavailable in 1.0. Rapid Attacks III also became unavailable, and the same line was renamed to Frantic Rapid Attacks. Replacement supports will be checked for 1.0.)",
-        "passivePriority": "No critical chance target is set for 1.0 (almost all critical chance nodes on the tree were removed, and reaching 100% is intentionally difficult). Balance Energy Shield with Evasion and Deflection. Fill in area-expanding jewels (3-4 mod Time-Lost jewels prioritising critical damage (critical chance mods no longer appear on jewels in 1.0), and suffix-effect-increasing jewels) (per the source guide).",
-        "gearPriority": "A talisman with 490+ elemental DPS and +skill levels. Aim for 150% item rarity. Boots with 35%+ movement speed, evasion and deflection. Upgrade Forgotten Warden to a better roll. Gems at level 19-20 with 20% quality (per the source guide).",
-        "caution": "The channelling delay is resolved by skill speed later on (a weakness listed in the source guide). This build assumes a 'don't get hit' playstyle, and some enemies such as Abyss monsters need high damage and area (per the source guide's FAQ).",
-        "transitionCondition": "Move to Aspirational once you are ready for long-term goals such as level 21 gems, Rakiata's Flow and Zarokh's Gift."
+        "label": "Level 41 to campaign completion",
+        "mainSkill": "Acts 4–6. Clear: Rend / Cross Slash. Single target: close-range Oil Barrage. Keep Power Charges up with Devour.",
+        "supports": "Single-target Oil Barrage map setup: Retreat III, Concentrated Area, Elemental Armament II, Burgeon II, Close Combat II. Add them in stages as sockets allow.",
+        "passivePriority": "Finish all ascendancies. The four axes are Way of the Mountain, Hollow Focus Technique, Way of the Stonefist and Runic Meridians.",
+        "gearPriority": "Bring resistances toward 75% and update talisman and glove damage. Movement speed on boots.",
+        "caution": "Resistance penalties stack up. Fill the lowest element first.",
+        "transitionCondition": "Campaign finished; the clear/single-target split is stable."
       },
       {
-        "label": "Aspirational (Level 21 Gems, Long-Term Goals)",
-        "mainSkill": "Oil Barrage at level 21 and 0% quality (when using Rakiata's Flow). Remove Elemental Weakness from Hand of Chayula and remove Oil Barrage from Spirit Vessel (the source guide's instruction for the Rakiata's Flow setup). You may use Hand of Chayula instead of Pounce. For mapping, you can switch to a Blasphemy and Repulsion setup instead (in that case, add +50 Spirit on the body armour).",
-        "supports": "Give Oil Barrage Rakiata's Flow. Add Eternal Mark to Hand of Chayula. Add Uhtred's Exodus to Charge Regulation. For mapping, give Blasphemy Repulsion, Living Lightning II, Culmination II, Ailith's Chimes and Charge Profusion II.",
-        "passivePriority": "Fill in critical damage with 5-mod jewels and 4-5 mod Time-Lost jewels (critical chance mods no longer appear on jewels in 1.0). How jewel quality is handled will be re-checked for 1.0 (the source guide's description as of 0.5.5).",
-        "gearPriority": "The best elemental DPS (or physical DPS) talisman you can buy (attack speed, +skill levels). Put a Raven-Touched Shard on your helmet, and change your amulet's engraving from the Thaumaturgy device to Zarokh's Gift. Keep item rarity at 150% or more. For Rite of Passage spirits, prioritise Spirit of the Stag (movement speed, skill speed, added lightning damage) first, then Spirit of the Cat (critical chance, evasion), Spirit of the Wolf (movement speed, skill speed, armour break), Spirit of the Owl (energy shield, damage) and Spirit of the Bear (maximum life, damage reduction) in that order (per the source guide's priority).",
-        "caution": "Aspirational gear is a long-term goal, gathered over most of the league (per the source guide). The spirits' Japanese names are unconfirmed on poe2db, so they are shown in English (see the research report).",
-        "transitionCondition": "Completed build. From here, work on multi-mod jewels, max rolls on each piece of gear, and strict Time-Lost Jewel selection."
+        "label": "Starting maps",
+        "mainSkill": "Early maps. Clear: Rend / Cross Slash. Single target: close-range Oil Barrage. Keep charges with Devour, moving to Pounce + Culmination + Ailith's Chimes in endgame.",
+        "supports": "Rend: Heavy Swing, Rage III, Innervate. Oil Barrage: Nova Projectiles, Salvo, Fork, Hit and Run, Elemental Armament II, per the played guide update.",
+        "passivePriority": "Fill defence and attribute gaps while growing elemental damage and attack speed.",
+        "gearPriority": "Stabilise resistances and defence first, then talisman flat damage/DPS. Crafting bases want item level 75+, ideally an item level 82 Spiny Talisman or similar.",
+        "caution": "In 1.0 Ailith's Chimes grants a Power Charge when you consume combo. Until it arrives, run on Devour.",
+        "transitionCondition": "The split and charge upkeep are stable in low-tier maps."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "In red maps, add Fork + Salvo + Nova Projectiles I to Oil Barrage and bring in Ailith's Chimes. Single target moves to Flame Breath + Rakiata's Flow. Rakiata's Flow now only supports empowered spells/attacks, and Oil Barrage counts as empowered.",
+        "supports": "Flame Breath: Concentrated Area, Burgeon II, Ambrosia II. Flame Breath needs 1 Power Charge and Rage.",
+        "passivePriority": "Grow critical damage and defence. Critical chance comes from gear only.",
+        "gearPriority": "Melee skill levels, energy shield/evasion, missing resistances. Unique candidates include Surge of the Tide (unique talisman) and Forgotten Warden.",
+        "caution": "Flame Breath depends on Power Charges and Rage. If either drops, single-target damage stalls.",
+        "transitionCondition": "Clearing and boss roles are clear."
+      },
+      {
+        "label": "Completed endgame setup",
+        "mainSkill": "The finished build splits three ways: Rend for clear, wide Oil Barrage, and Flame Breath for single target. Charges run through Pounce + Culmination + Ailith's Chimes.",
+        "supports": "Finished candidates: Rend with Heavy Swing, Rage III, Innervate; Oil Barrage with Nova Projectiles, Salvo, Fork, Hit and Run, Elemental Armament II; Flame Breath with Concentrated Area, Burgeon II, Ambrosia II.",
+        "passivePriority": "Fill defence and attribute gaps while growing elemental damage, attack speed and critical damage.",
+        "gearPriority": "Talisman: high flat damage/DPS with attack speed and critical stats. Headhunter is an endgame unique candidate but not required.",
+        "caution": "No fixed price or DPS is guaranteed. Build around empowered Oil Barrage not chaining.",
+        "transitionCondition": "After finishing, improve single-target damage, defence and charge upkeep one at a time."
       }
     ],
-    "mainSkill": "Oil Barrage consumes Power Charges to fire chaining, forking and Nova projectiles. Generate Power Charges by consuming Hollow Focus bells and slain enemies' corpses with Devour. Level with Frozen Locus and Glacial Cascade early on, switch to Storm Wave from Act 2, and change to Oil Barrage in Early Maps.",
+    "mainSkill": "Oil Barrage",
     "path": "/builds/monk/oil-barrage/",
-    "contentRevision": "d0346529be542749"
+    "contentRevision": "0017aa8b3fc1054b"
   },
   {
     "id": "druid-frostbolt-comet-oracle",

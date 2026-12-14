@@ -99,63 +99,81 @@
     ],
     "stages": [
       {
-        "label": "Lv1〜15（Act 1・クォータースタッフ）",
-        "mainSkill": "集団はフローズンローカス（Frozen Locus）＋ヘラルドオブアイス（Herald of Ice）。単体はフォーリングサンダー（Falling Thunder）",
-        "supports": "フォーリングサンダー（Falling Thunder）：元素武装 I（Elemental Armament I）→ ライトニングアチューンメント（Lightning Attunement）。フローズンローカス（Frozen Locus）：元素武装 I → コールドアチューンメント（Cold Attunement）。ウィンドブラスト（Wind Blast）：憤怒 I（Rage I）→ アタックスピード増加 I（Rapid Attacks I）。ヘラルドオブアイス（Herald of Ice）：効果範囲拡大 I（Magnified Area I）。サポート構成は原典プランナーの段階別表を二次要約で裏取りした範囲で、最新の正確な枠は原典参照。",
-        "passivePriority": "原典の「Campaign」段階別ツリーに沿う。Lv10で1回目のリスペックがあるため、ゴールドを少し残しておく。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "クリアフェルのリーグメカニクス報酬で得た変換のオーブを巻き布のクォータースタッフ（Wrapped Quarterstaff）に使う。レッドベールでロングクォータースタッフ（Long Quarterstaff）を探す。防具はライフ／ES、グローブと指輪は攻撃への追加ダメージ、ブーツは移動速度。",
-        "caution": "Act 1は原典でも難所とされる。ボス戦は開始直後5秒間ダメージが軽減されるため、パワーチャージの消費は少し待つ。ボスはウィンドブラスト（Wind Blast）でスタン準備→ウィングブラスト（Wing Blast）でスタンさせてパワーチャージ3つ→レンド（Rend）で1つ消費して雷バフ→フロストボム（Frost Bomb）を足元へ→残り2つでフォーリングサンダー（Falling Thunder）の順。",
-        "transitionCondition": "Lv16到達と、2回目のリスペック費用の確保。ホロウパームテクニック（Hollow Palm Technique）へ移行する。"
+        "label": "Lv1〜10",
+        "mainSkill": "クォータースタッフで進める。集団はフローズンローカス（Frozen Locus）＋ヘラルドオブアイス（Herald of Ice）、単体はフォーリングサンダー（Falling Thunder）。ボスはウィングブラスト（Wing Blast）のヘビースタンでパワーチャージ3つを作り、レンド（Rend）で1つ消費して雷バフを得てから残りでフォーリングサンダーを撃つ。",
+        "supports": "入手可能なサポートで構成する。フォーリングサンダー（Falling Thunder）には元素武装系、フローズンローカス（Frozen Locus）には冷気系のサポートが候補。最初のレッサー・ジュエラーオーブはフォーリングサンダー、2つ目はストームウェーブ（Storm Wave）へ使う（1.0ガイド）。",
+        "passivePriority": "モンク開始付近の雷・スタン系（Flow Like Water、Crashing Wave、Storm Surge）へ進む。Lv10で1回目のリスペックがあるため、ゴールドを少し残しておく。",
+        "gearPriority": "巻き布のクォータースタッフ（Wrapped Quarterstaff）に変換のオーブを使う。兜・胴・ベルトはライフ、グローブ・指輪は攻撃への追加物理ダメージ、ブーツは移動速度。",
+        "caution": "モンク序盤は打たれ弱い。キリングパーム（Killing Palm）のトドメでもパワーチャージを得られるので、集団戦ではトドメを狙う。",
+        "transitionCondition": "Lv11到達。ボスでチャージ3つ→フォーリングサンダーの順が回せる。"
       },
       {
-        "label": "Lv16〜Act 2終了（ホロウパーム移行）",
-        "mainSkill": "ホロウパームテクニック（Hollow Palm Technique）の素手攻撃が主体。単体はフォーリングサンダー（Falling Thunder）",
-        "supports": "ホロウパーム中は武器を使わず、近接スキルレベルで火力を伸ばす。Act 2の単体はストームウェーブ（Storm Wave）で感電→サイフォンストライク（Siphoning Strike）で感電を消費してパワーチャージ→フォーリングサンダー（Falling Thunder）のループ。サポートの正確な枠は原典プランナー参照。",
-        "passivePriority": "Lv16でホロウパームテクニック（Hollow Palm Technique）へリスペック。Lv22でセケマの試練（Trial of the Sekhemas）を終え、最初のアセンダンシーにホロウフォーカス技法（Hollow Focus Technique）を取る。",
-        "gearPriority": "クォータースタッフを外す。グローブとアミュレットの「近接スキルレベル+」が最重要。防具はライフ／回避／ESと耐性。",
-        "caution": "ボス前にホロウフォーカス（Hollow Focus）のベルをデバウアー（Devour）すると、開幕からパワーチャージ3つで戦える。フロストボム（Frost Bomb）の曝露も切らさない。",
-        "transitionCondition": "ホロウパームのままAct 3〜4を進め切ること。"
+        "label": "Lv11〜20",
+        "mainSkill": "Lv11でレンレイのゴシッククォータースタッフ（Gothic Quarterstaff）へ更新し、Lv16でホロウパームテクニック（Hollow Palm Technique）へ移行して素手になる。単体は引き続きフォーリングサンダー（Falling Thunder）。",
+        "supports": "キリングパーム（Killing Palm）にはスリルオブキル I（Thrill of the Kill I）からチャージ追加付与 I（Charge Profusion I）へ。レンド（Rend）にはチャージブースト（Heightened Charges）が候補（1.0ガイド）。",
+        "passivePriority": "Lv16で2回目のリスペックをしてホロウパームテクニック（Hollow Palm Technique）を取る。クォータースタッフ／パワーチャージ系ノータブル（Martial Artistry、Overflowing Power、One with the Storm）へ進む。",
+        "gearPriority": "移行後は武器を外す。グローブとアミュレットの近接スキルレベルが最優先。防具はライフ・回避／エナジーシールドと耐性。",
+        "caution": "ホロウパーム移行直後は装備の近接スキルレベルが足りないと弱く感じる。移行前にグローブとアミュレットを確認する。",
+        "transitionCondition": "Lv21到達。素手のまま安定して進める。"
       },
       {
-        "label": "Act 3〜キャンペーン終了（ホロウパーム継続）",
-        "mainSkill": "ホロウパームの素手攻撃＋フォーリングサンダー（Falling Thunder）",
-        "supports": "キャンペーン構成を継続。デバウアー（Devour）／キリングパーム（Killing Palm）のトドメでスリルオブキル（Thrill of the Kill）のバフを維持し、ボス戦ではレンド（Rend）の雷バフを切らさない。正確なサポート枠は原典プランナー参照。",
-        "passivePriority": "原典の「Campaign」ツリーを継続。2つ目のアセンダンシーは石拳の道（Way of the Stonefist）で、グローブのモッドが攻撃速度→猛攻チャンス、追加ダメージ→追加ダメージとして獲得、防御→回避／ESへ変換されて伸びる。",
-        "gearPriority": "近接スキルレベルのグローブ／アミュレットを更新し続ける。防具は回避・ES寄りに寄せ始め、耐性を上限へ近づける。",
-        "caution": "ホロウパームは終盤に失速し始める。武器更新が不要な期間なので、クラフト通貨は使わずに貯めておく。",
-        "transitionCondition": "Act 5・6到達とLv54（1.0ではInterludesが削除されました）。蝋塗りのクォータースタッフ（Waxing Quarterstaff）のクラフト素材が揃っていること。"
+        "label": "Lv21〜30",
+        "mainSkill": "Act 2以降はチャージ生成が変わる。ホロウフォーカス（Hollow Focus）の鐘をデバウアー（Devour）で食べ、ストームウェーブ（Storm Wave）の感電をサイフォンストライク（Siphoning Strike）で消費してパワーチャージを得る。霧の王（King in the Mists）の後にヘラルドオブアイス（Herald of Ice）を追加する。",
+        "supports": "ストームウェーブ（Storm Wave）は感電付与が役割。フォーリングサンダー（Falling Thunder）のサポートは枠と所持ジェムに合わせて追加する。",
+        "passivePriority": "Act 2・Lv22前後で最初のアセンダンシー、ホロウフォーカス技法（Hollow Focus Technique）を取る。鐘が出るようになり、デバウアー（Devour）のチャージ生成が本格化する。",
+        "gearPriority": "近接スキルレベルのグローブ／アミュレットを更新し続ける。耐性は表示でマイナスが出たら1か所替える。",
+        "caution": "ボス前に鐘をデバウアー（Devour）しておくと、開幕からパワーチャージを持って戦える。",
+        "transitionCondition": "Lv31到達。鐘デバウアーと感電消費のループが回せる。"
       },
       {
-        "label": "Act 5・6（Lv54・クォータースタッフへ帰還）",
-        "mainSkill": "蝋塗りのクォータースタッフ（Waxing Quarterstaff）＋フォーリングサンダー（Falling Thunder）",
-        "supports": "武器へ戻るため、フォーリングサンダー（Falling Thunder）のサポートを武器前提の構成に戻す。正確な枠は原典プランナー参照。",
-        "passivePriority": "ホロウパームテクニック（Hollow Palm Technique）を外し、クォータースタッフ前提のツリーへ組み替える。",
-        "gearPriority": "貯めた通貨で蝋塗りのクォータースタッフ（Waxing Quarterstaff）をクラフトするのが最優先。",
-        "caution": "ホロウパームの失速を放置するとAct 5・6で詰まるおそれがあります。Lv54になったら早めに武器へ戻る（1.0ではInterludesが削除されました）。",
-        "transitionCondition": "キャンペーン終了。マップ用にワーリングアサルト（Whirling Assault）構成のジェムを貯め始める。"
+        "label": "Lv31〜40",
+        "mainSkill": "ホロウパーム継続。Act 3のボグウィッチ後にヘラルドオブサンダー（Herald of Thunder）を追加し、集団処理を底上げする。単体はフォーリングサンダー（Falling Thunder）。",
+        "supports": "ヘラルド2種は集団処理用。フォーリングサンダー（Falling Thunder）にはチャージ温存（Perpetual Charge）など、チャージを切らさない方向のサポートが候補。",
+        "passivePriority": "2つ目のアセンダンシーは石拳の道（Way of the Stonefist）。グローブのモッドが変換されて伸びるが、1.0で変換効果は弱体化しているため、グローブ選びは変換後の数値で比べる。",
+        "gearPriority": "防具は回避／エナジーシールド寄りに寄せ始め、耐性を上限へ近づける。近接スキルレベルの装備は継続して更新する。",
+        "caution": "ホロウパームは終盤に失速し始める。武器帰還用のクラフト素材と通貨を使い切らない。",
+        "transitionCondition": "Lv41到達。Act 4〜6へ進める状態にする。"
       },
       {
-        "label": "Mapping開始（ワーリングアサルト・リスペック）",
-        "mainSkill": "ワーリングアサルト（Whirling Assault）でエネルギーを貯め、リーパーズインボケーション（Reaper's Invocation）→プロファンリチュアル（Profane Ritual）でパワーチャージを生成。消費はチャージドスタッフ（Charged Staff）とフォーリングサンダー（Falling Thunder）",
-        "supports": "ワーリングアサルト（Whirling Assault）はエネルギー蓄積用で、ダメージはフォーリングサンダー（Falling Thunder）側が担う。マントラオブデストラクション（Mantra of Destruction）を挟むと、消費したコンボに応じて混沌ダメージが上乗る。",
-        "passivePriority": "マップ用のツリーへリスペック。ボス前にホロウフォーカス（Hollow Focus）のベルをキリングパーム（Killing Palm）で処理してパワーチャージを貯める運用に切り替える。",
-        "gearPriority": "最初の購入候補はエイリスの鐘（Ailith's Chimes）。ワーリングアサルト（Whirling Assault）には固有の変換がないため、元素ダメージのクォータースタッフが有利と原典は案内する。",
-        "caution": "エイリスの鐘（Ailith's Chimes）が揃うまでは完成形のチャージエンジンにならない。チャージ生成の初動にはテンペストベル（Tempest Bell）を使う場面がある（1.0でテンペストベルは、破壊されるまでのヒット数が+5（旧+10）に減少しました（ジェムリングの品質効果の変更）。鐘の運用手順は1.0で再確認します。なおこの品質効果の変更はジェムリングのAdvanced Thaumaturgyによるもので、マーシャルアーティストに直接適用されるかは未確認です）。",
-        "transitionCondition": "エイリスの鐘（Ailith's Chimes）の入手と、武術の達人（Martial Master）の取得。"
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "Act 4〜Act 6。ホロウパームのまま進み、約Lv54でクラフトした強いクォータースタッフへ帰還する。単体はフォーリングサンダー（Falling Thunder）、集団はヘラルド2種の連鎖。",
+        "supports": "武器へ戻ったらフォーリングサンダー（Falling Thunder）のサポートを武器前提の構成に戻す。殲滅用にノヴァの投射物 I（Nova Projectiles I）、単体用にFist of War系を使い分ける構成が1.0ガイドにある。",
+        "passivePriority": "3つ目のアセンダンシーは武術の達人（Martial Master）。コンボ消費とエイリスの鐘（Ailith's Chimes）でチャージを回す完成形へ近づく。",
+        "gearPriority": "貯めた通貨で強いクォータースタッフをクラフトするのが最優先。高物理＋クリティカル率のスタッフが目標で、クリティカルは装備由来に限る。",
+        "caution": "耐性ペナルティが積み上がる。火・冷気・雷を表示でプラスに保ち、一番低い属性から75%へ近づける。",
+        "transitionCondition": "キャンペーン終了。武器へ帰還し、チャージ生成のループが安定している。"
       },
       {
-        "label": "Endgame完成（CI・チャージエンジン完成）",
-        "mainSkill": "ワーリングアサルト（Whirling Assault）とフォーリングサンダー（Falling Thunder）の交互運用。パワーチャージを6つまで貯めてフォーリングサンダー（Falling Thunder）",
-        "supports": "ワーリングアサルト（Whirling Assault）：究極の一撃 II（Culmination II）＋エイリスの鐘（Ailith's Chimes）で、消費したコンボをパワーチャージへ変換する。フォーリングサンダー（Falling Thunder）：マップ用にノヴァの投射物 I（Nova Projectiles I）。ピナクルボス専用構成ではノヴァの投射物 Iほかのユーティリティを外す。クリティカルはチャージレギュレーション（Charge Regulation）で補う。死角攻撃（Blindside）とクリティカル集中（Pinpoint Critical）は1.0で入手不可のため使いません。代替のクリティカル確保手段は1.0で確認します。",
-        "passivePriority": "カオスイノキュレーション（Chaos Inoculation）へリスペックし、状態異常とスタンの閾値をES基準に組み替える。ルーンの経絡（Runic Meridians）でルーンを追加装着。屈辱（Abasement）と煌めく幻影（Shimmering Mirage）は永久スタン／永久凍結の防止に必須と原典が明記。武術の熟達者（Martial Adept）がコンボ消費でES回復を担う。",
-        "gearPriority": "邪悪なクォータースタッフ（Sinister Quarterstaff）の高物理＋クリティカル率。グローブは石の拳（Fists of Stone）を石拳の道（Way of the Stonefist）で変換（1.0で石の拳の変換効果が弱体化されました。基礎クリティカル率は最大+2%（旧+3%）、攻撃の効果範囲は最大22%増加（旧32%）、エナジーシールドリチャージ開始の高速化は最大33%（旧55%）です。石の拳版マリガロの妙技のクリティカル率は25〜30%（旧25〜40%）になりました）。防具は回避／ES、ブーツは移動速度35%。信仰のプリズム（Prism of Belief）でフォーリングサンダー（Falling Thunder）のレベルを伸ばす。",
-        "caution": "ヘラルドオブアイス（Herald of Ice）の爆発には凍結が必要。井戸の心臓（Heart of the Well）や石の拳（Fists of Stone）の「ダメージを冷気として追加」で冷気ダメージを確保する。一撃がクリティカルしなければチャージの再構築からやり直しになる。",
-        "transitionCondition": "完成形。以後はジュエルの3モッド化と各装備の最大ロール化を詰める。"
+        "label": "Mapping開始",
+        "mainSkill": "序盤マップ。チャージ生成はリーパーズインボケーション（Reaper's Invocation）＋プロファンリチュアル（Profane Ritual）へ移行する。消費はフォーリングサンダー（Falling Thunder）とチャージドスタッフ（Charged Staff）。",
+        "supports": "フォーリングサンダー（Falling Thunder）：チャージ温存（Perpetual Charge）＋Fist of War I が1.0ガイドの構成例。殲滅はノヴァの投射物 I（Nova Projectiles I）へ差し替える。",
+        "passivePriority": "最後のアセンダンシーはルーンの経絡（Runic Meridians）。防御は回避／エナジーシールドを伸ばし、屈辱（Abasement）と煌めく幻影（Shimmering Mirage）でスタン／凍結対策を取る。",
+        "gearPriority": "まず耐性と防御を安定させ、次にクォータースタッフの物理ダメージとクリティカル率を伸ばす。エイリスの鐘（Ailith's Chimes）はエンドゲームの必須候補として購入目標にする。",
+        "caution": "エイリスの鐘（Ailith's Chimes）が揃うまでは完成形のチャージエンジンにならない。鐘と死体のデバウアー（Devour）など、入手済みの生成手段で回す。",
+        "transitionCondition": "低Tierマップでチャージ維持が安定する。"
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "武術の達人（Martial Master）のコンボ＋究極の一撃 II（Culmination II）＋エイリスの鐘（Ailith's Chimes）で、コンボ消費をパワーチャージへ変換する形が完成する。エイリスの鐘は1.0でコンボ消費時にパワーチャージを付与する仕様になった。",
+        "supports": "フォーリングサンダー（Falling Thunder）は殲滅用ノヴァの投射物 I（Nova Projectiles I）と単体用Fist of War IIを使い分ける。死角攻撃（Blindside）とクリティカル集中（Pinpoint Critical）は1.0で入手不可のため使わない。",
+        "passivePriority": "クリティカル系ノータブル（Throatseeker、Cooked、Moment of Truth）へ進む。ツリーにクリティカル率ノードはほぼ無いため、クリティカル率は装備で確保する。",
+        "gearPriority": "近接スキルレベル、回避／エナジーシールド、足りない耐性。指輪の冷気追加ダメージはヘラルドオブアイス（Herald of Ice）の凍結維持に効く。",
+        "caution": "テンペストベル（Tempest Bell）は破壊までのヒット数が+5に減っている。鐘を置く位置と起爆のタイミングを組み直す。",
+        "transitionCondition": "周回とボスの役割分担が明確になる。"
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "完成形はカオスイノキュレーション（Chaos Inoculation）＋エナジーシールド／回避。パワーチャージを貯めてフォーリングサンダー（Falling Thunder）の一撃を繰り返す。",
+        "supports": "完成候補：フォーリングサンダー（Falling Thunder）にチャージ温存（Perpetual Charge）とFist of War II（単体）／ノヴァの投射物 I（Nova Projectiles I、殲滅）。品質20%でチャージ1つにつき30% moreダメージになるため、品質上げの優先度が高い。",
+        "passivePriority": "カオスイノキュレーション（Chaos Inoculation）へ移行し、状態異常とスタンの閾値をエナジーシールド基準に組み替える。屈辱（Abasement）と煌めく幻影（Shimmering Mirage）は永久スタン／永久凍結の防止に使う。",
+        "gearPriority": "高物理＋クリティカル率のクォータースタッフ、ブーツ移動速度35%、指輪の冷気追加ダメージ。有用ユニークとしてLuminous Pace、Bitterbloom、Matsya、Grip of Winter、Fists of Stone、Heart of the Wellが1.0ガイドに挙がる（必須はエイリスの鐘）。",
+        "caution": "固定価格・DPSは保証できないため、数値目標として断定しない。不足へ効く部位だけ更新する。",
+        "transitionCondition": "完成後は単体火力、防御、チャージ維持のボトルネックを1項目ずつ改善する。"
       }
     ],
     "mainSkill": "フォーリングサンダー",
     "path": "/builds/monk/falling-thunder/",
-    "contentRevision": "ab4effbb353b3a5c"
+    "contentRevision": "f68d2cc9d70d7f73"
   },
   {
     "id": "monk-hollow-focus-storm-wave",
@@ -169,36 +187,81 @@
     ],
     "stages": [
       {
-        "label": "Lv1〜キャンペーン終了（ツイスター育成）",
-        "mainSkill": "ワーリングスラッシュ（Whirling Slash）で段階を貯めてツイスター（Twister）を放つコンボ構成。ボスはウォーバナー（War Banner）かヘラルドオブアイス（Herald of Ice）",
-        "supports": "ジェム彫刻の優先順位は原典指定：フロストボム（Frost Bomb）を早めに切り、最初のLv3ジェムでファングオブフロスト（Fangs of Frost）。最初のLv5ジェム2つはバラージ（Barrage）とアイスティップアロー（Ice-Tipped Arrows）。最初のLv7ジェムで凍結の呪印（Freezing Mark）。サポートはワーリングスラッシュ（Whirling Slash）に憤怒 I（Rage I）とアタックスピード増加 I（Rapid Attacks I）、残りはツイスター（Twister）へ。ツイスターにはフロストネクサス（Frost Nexus）を繋いで冷気の地面を作り、後半はサルヴォ（Salvo）も候補。",
-        "passivePriority": "衝撃の一撃（Concussive Attack）へ最速で進みます。キーストーン「ダンスウィズデス（Dance with Death）」は1.0で削除されたため、「急ぐ」という取得順の記述は削除し、ツリー計画は1.0で作り直します。Withering Disintegrationへの自動的な代替はしません。道中で武器セット1用の攻撃速度を取り、武器セット2用に山の精髄（Essence of the Mountain）と雹（Hail）で凍結蓄積と冷気ダメージを補う。最初のアセンダンシーは山の道（Way of the Mountain）で、凍結させている間のスタン・ダメージ・防御を助ける。",
-        "gearPriority": "武器セット1はワーリングスラッシュ（Whirling Slash）の速さ特化：Act 2以降は翼刃のスピア（Winged Spear）を探し、迅速のエッセンス（Essence of Haste）を使う。オフハンドは付けない。通貨があればスカイシルバー（Skysliver）も候補。武器セット2はツイスター（Twister）のダメージ特化：追加元素ダメージを盛り、攻撃速度は不要。序盤はバックラーでパリィ（Parry）→ファングオブフロスト（Fangs of Frost）を使い、後半はスピリットセプターへ替えてスピリットジェムを増やす。防具は序盤アーマー／回避、後に回避／ESへ移行。",
-        "caution": "モンクは全クラス中で最も序盤が弱く、ツイスター育成もAct 1が最弱点と原典が明記する。単体ローテーション中はワーリングスラッシュ（Whirling Slash）の風の雲から出てはいけない。回避ローリングをすると最初からやり直しになる。",
-        "transitionCondition": "キャンペーンを終えてマップに到達すること。"
+        "label": "Lv1〜10",
+        "mainSkill": "事前準備としてハントレスを先に作り、スピア＋ワーリングスラッシュ（Whirling Slash）／ツイスター（Twister）のジェムを倉庫経由でモンクへ渡す。武器セット1はワーリングスラッシュ（速いスピア）、セット2はツイスター（元素追加ダメージ重視）。ボスはウォーバナー（War Banner）かヘラルドオブアイス（Herald of Ice）。",
+        "supports": "ジェム彫刻はフロストボム（Frost Bomb）を早めに、Lv3でファングオブフロスト（Fangs of Frost）。サポートはワーリングスラッシュ（Whirling Slash）に憤怒 I（Rage I）＋アタックスピード増加 I（Rapid Attacks I）、残りはツイスター（Twister）へ。ツイスターにはフロストネクサス（Frost Nexus）で冷気の地面を作る。",
+        "passivePriority": "衝撃の一撃（Concussive Attack）へ最速で進む。武器セット1は攻撃速度、セット2は山の精髄（Essence of the Mountain）と凍結系を取る。ダンスウィズデス（Dance with Death）への急行ルートは1.0で削除済みのため使わない。",
+        "gearPriority": "セット1は速いスピア、セット2は元素追加ダメージのスピア。防具はライフと耐性、ブーツは移動速度。",
+        "caution": "モンク序盤は全クラス最弱。単体ローテーション中はワーリングスラッシュ（Whirling Slash）の風の雲から出ない。回避ローリングをすると手順が崩れる。",
+        "transitionCondition": "Lv11到達。ツイスター育成の手順が固定できる。"
       },
       {
-        "label": "Early Mapping（ストームウェーブ移行）",
-        "mainSkill": "単体はストームウェーブ（Storm Wave）。殲滅はシャタリングパーム（Shattering Palm）＋ヘラルドオブアイス（Herald of Ice）の氷爆発。ホロウフォーカス（Hollow Focus）の鐘とテンペストベル（Tempest Bell）が両方を底上げする",
-        "supports": "ヘラルドオブアイス（Herald of Ice）のアーマー破壊まわりは1.0で構成を見直します。アーマー破壊 III（Armour Break III）は1.0で入手不可になりました（既存ジェムはBreak Endurance相当の効果になります）。アーマー爆発（Armour Explosion）を使った殲滅の手順は1.0で再確認します。シャタリングパーム（Shattering Palm）には効果範囲拡大 II（Magnified Area II）とアンセストラルコール II（Ancestral Call II）、憤怒 III（Rage III）も候補で、アイスバイト II（Ice Bite II）の発動源にもなる。ホロウフォーカス（Hollow Focus）の推奨枠は効果範囲拡大 II・クールダウン解消 IIなど（poe2db）。",
-        "passivePriority": "2つ目のアセンダンシーは石拳の道（Way of the Stonefist）。3つ目は武術の熟達者（Martial Adept）かホロウフォーカス技法（Hollow Focus Technique）。序盤のパワーチャージ生成はレゾナンス（Resonance）＋コンバットフレンジー（Combat Frenzy）でチャージドスタッフ（Charged Staff）に回す（1.0でホロウフォーム（Hollow Form）スキルは「使用中はパワーチャージを得られない」という制限が追加されました。鐘まわりのパワーチャージ生成手順がこの制限に当たるかどうかは1.0で確認します）。激しい霜（Heavy Frost）と厚い氷（Thin Ice）、範囲ノードの眩暈の薙ぎ払い（Dizzying Sweep）系を取る。",
-        "gearPriority": "回避を可能な限り盛るのが主防御（受け流し・ESと併用）。序盤の頭は闇の痕跡（Vestige of Darkness）が優秀で、なければ冬の掌握（Grip of Winter）。武器は物理ダメージ最大のスタッフを探し、攻撃速度・クリティカルダメージボーナス・クリティカル率・近接スキルレベルも好条件。ただし近接スキルレベルはマナを重くする点に注意。グローブは石拳の道（Way of the Stonefist）の変換先として最重要で、攻撃への物理ダメージがヘラルドオブアイス（Herald of Ice）のアーマー破壊を可能にする。（1.0でアーマー破壊 III（Armour Break III）は入手不可になりました。ヘラルドオブアイスでのアーマー破壊→アーマー爆発の連携が1.0でどう成立するかは再確認します）指輪には物理ダメージのライフ／マナリーチを最低1部位。",
-        "caution": "凍結が最大ダメージの前提。闇の痕跡（Vestige of Darkness）がなければ冬の掌握（Grip of Winter）で凍結しやすくする。マナ問題が出やすく、物理ダメージのマナリーチは最低限どこか1部位に必要。チャージドスタッフ（Charged Staff）は武器交換で効果が消える既知の不具合があると原典が注意している。",
-        "transitionCondition": "受け流し（Deflection）付き装備が2部位以上揃い、リネージサポートと完成形の武器に通貨を回せる段階に入ること。"
+        "label": "Lv11〜20",
+        "mainSkill": "ツイスター育成を継続。Lv5でバラージ（Barrage）→アイスティップアロー（Ice-Tipped Arrows）、Lv7で凍結の呪印（Freezing Mark）を追加する。Act 2以降はウィングドスピア（Winged Spear）へ更新し、スカイシルバー（Skysliver）の購入も候補。",
+        "supports": "バラージ（Barrage）とアイスティップアロー（Ice-Tipped Arrows）はボス用の上乗せ。サポートはツイスター（Twister）側を優先して育てる。",
+        "passivePriority": "最初のアセンダンシーは山の道（Way of the Mountain）。凍結でMountain's Teachingsを得て、凍結中のスタン・ダメージ・防御を助ける。",
+        "gearPriority": "防具はアーマー／回避から回避／エナジーシールドへ順次移行する。耐性は表示でマイナスが出たら埋める。",
+        "caution": "スピアスキルの移動速度低下は1.0で50%（旧70%）に緩和された。ツイスターの弱体化分は装備更新で補う。",
+        "transitionCondition": "Lv21到達。ストームウェーブ（Storm Wave）の解禁に備える。"
       },
       {
-        "label": "Endgame完成（リネージサポート・受け流し上限）",
-        "mainSkill": "シャタリングパーム（Shattering Palm）で殲滅し、ストームウェーブ（Storm Wave）の亀裂重なりでボスを溶かす。鐘はホロウフォーカス（Hollow Focus）とテンペストベル（Tempest Bell）の両方から供給される",
-        "supports": "ストームウェーブ（Storm Wave）のリネージサポート：カオムの狂気（Kaom's Madness）で亀裂追加、ガルカーンの決意（Garukhan's Resolve）は1.0でコンボフィニッシャー化され、対象スキルを使うには12コンボが必要になりました（高価）。完成形のサポート構成は1.0で再確認します、ヴォラナの包囲（Vorana's Siege）は範囲と単体を両立。マナ対策はオシーンの誓い（Oisín's Oath）。フラグメントオブパスト（Fragments Of The Past）は重傷（Maim）と冷気の曝露（Cold Exposure）の付与に使うが、ルーンワードを消費する。憤怒 III（Rage III）は装備が整ったらシャタリングパーム（Shattering Palm）側へ移す。",
-        "passivePriority": "リズムのチャクラ（Chakra of Rhythm）＋集大成のルーン（Rune of Culmination）でシャタリングパーム（Shattering Palm）が1攻撃でコンボ2を得られるようになったら、武術の熟達者（Martial Adept）をホロウフォーカス技法（Hollow Focus Technique）へ切り替える。最後のアセンダンシーはルーンの経絡（Runic Meridians）。ホロウキーパー（The Hollowkeeper）はホロウの第一原理（First Principle of the Hollow）と守護者の最初の教え（First Teachings of the Keeper）の取得が前提。",
-        "gearPriority": "最良はクリティカルダメージボーナス・攻撃速度の高いレアスタッフ（1.0で石の拳の道（Way of the Stonefist）の石の拳（Fists of Stone）グローブの変換効果が弱体化されました。基礎クリティカル率は最大+2%（旧+3%）、攻撃の効果範囲は最大22%増加（旧32%）、エナジーシールドリチャージ開始の高速化は最大33%（旧55%）です。石の拳版マリガロの妙技（Maligaro's Virtuosity）のクリティカル率は25〜30%（旧25〜40%）になりました。グローブの優先順位は1.0で再確認します）。強化した二面性（Duality）も候補で、強化はダメージ版を選ぶ。受け流し（Deflection）は2部位以上で最終的に95%上限を目指す。アミュレットは近接スキル+3に全体防御と回避%、スピリットもあると胴で回避を妥協せずに済む。井戸の心臓（Heart of the Well）は二重ダメージの追加ダメージ化＋近接ヒット時の憤怒が理想。タイムロストサファイア（Time-Lost Sapphire）は眩暈の一撃（Dizzying Hits）付近に置く（原典の0.5.5時点の記述）。1.0ではジュエルソケットが移設されたため、装着位置は1.0で再確認します。",
-        "caution": "アタックスピード増加 III（Rapid Attacks III）は1.0で入手不可となりました（攻撃速度サポートの選択は1.0で確認します）（原典FAQの単体火力低下チェック項目）。エレメンタルウィークネス（Elemental Weakness）は高レベル帯ではレベル上げが必要で、知性の要求も重い。ストームウェーブの亀裂の重なりはボスの当たり判定ごとに適正距離が違い、経験で詰める要素が残る。",
-        "transitionCondition": "完成形。以後はジュエルと各装備の最大ロール化、クリティカルダメージの詰めを進める。"
+        "label": "Lv21〜30",
+        "mainSkill": "ストームウェーブ（Storm Wave）はLv21で解禁されるが、本格使用はマップ後。キャンペーンはツイスター育成を継続するのが1.0ガイドの骨格。代替としてLv21からストームウェーブ＋サイフォンストライク（Siphoning Strike）や、フローズンローカス（Frozen Locus）／グレイシャルカスケード（Glacial Cascade）／アイスストライク（Ice Strike）育成も選べるが、ツイスターより遅い。",
+        "supports": "ツイスター構成を継続。ジェムレベルの優先は将来の主力（ストームウェーブ→シャタリングパーム→テンペストベル）を見据えて育てる。",
+        "passivePriority": "2つ目のアセンダンシーは石拳の道（Way of the Stonefist）。グローブのモッドが変換されるが、1.0で変換効果は弱体化している。",
+        "gearPriority": "クォータースタッフは物理ダメージの高いものを探し始める。グローブは攻撃への物理ダメージと近接スキルレベル。",
+        "caution": "ストームウェーブへ早めに乗り換えると育成が遅くなる場合がある。安定しているツイスターを無理に外さない。",
+        "transitionCondition": "Lv31到達。キャンペーン後半へ接続できる。"
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "ツイスター育成を継続し、マップ移行の準備を進める。チャージドスタッフ（Charged Staff）は3チャージで使う。序盤のチャージはレゾナンス（Resonance）＋コンバットフレンジー（Combat Frenzy）で作る。",
+        "supports": "主力3スキル（ストームウェーブ／シャタリングパーム／テンペストベル）のジェムを育てておく。ヘラルドオブアイス（Herald of Ice）のレベルも高く保つ。",
+        "passivePriority": "3つ目のアセンダンシーはホロウフォーカス技法（Hollow Focus Technique）。コンボ生成が弱ければ武術の熟達者（Martial Adept）を先に取り、リズムのチャクラ（Chakra of Rhythm）と集大成のルーン（Rune of Culmination）が揃ってから切り替える。",
+        "gearPriority": "回避を全部位に積み始める。兜はVestige of Darknessが目標で、入手前はGrip of Winterで凍結しやすくする。",
+        "caution": "マナ問題が出やすい。指輪かグローブに物理ダメージのマナリーチを1つ確保する。",
+        "transitionCondition": "Lv41到達。Act 4〜6へ進める状態にする。"
+      },
+      {
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "Act 4〜Act 6。ツイスター育成でキャンペーンを終える。マップ到達後にストームウェーブ＋シャタリングパーム構成へ切り替えるため、ジェムと装備をそろえておく。",
+        "supports": "ツイスター構成を維持しつつ、移行用ジェムのレベルを上げる。チャユラの手（Hand of Chayula）にエレメンタルウィークネス（Elemental Weakness）と凍結の呪印（Freezing Mark）を入れる準備をする。",
+        "passivePriority": "最後のアセンダンシーはルーンの経絡（Runic Meridians）。レゾナンス（Resonance）はエイリスの鐘（Ailith's Chimes）完成後に外す。",
+        "gearPriority": "耐性を75%へ近づけ、回避と受け流し（Deflection）を底上げする。ブーツは移動速度。",
+        "caution": "耐性ペナルティが積み上がる。一番低い属性から埋める。",
+        "transitionCondition": "キャンペーン終了。マップで主力3スキルへ切り替える。"
+      },
+      {
+        "label": "Mapping開始",
+        "mainSkill": "序盤マップ。単体はストームウェーブ（Storm Wave）の亀裂重ね、殲滅はシャタリングパーム（Shattering Palm）＋ヘラルドオブアイス（Herald of Ice）のアーマー爆発連携。補助にテンペストベル（Tempest Bell、コンボ4消費）。ボスはチャユラの手（Hand of Chayula）でエレメンタルウィークネス（Elemental Weakness）と凍結の呪印（Freezing Mark）を入れてから殴る。",
+        "supports": "ジェムレベル優先はストームウェーブ→シャタリングパーム→テンペストベル。アーマー破壊 III（Armour Break III）は1.0で入手不可のため使わない。アーマー爆発（Armour Explosion）自体は強化されている。",
+        "passivePriority": "激しい霜（Heavy Frost）と厚い氷（Thin Ice）など凍結系、範囲ノードを取る。チャージはレゾナンス（Resonance）＋コンバットフレンジー（Combat Frenzy）でチャージドスタッフ（Charged Staff）に回す。",
+        "gearPriority": "クォータースタッフは物理ダメージ＞攻撃速度＞クリティカルダメージボーナス＞クリティカル率。近接スキルレベルは序盤マナを圧迫するため後回し。グローブは攻撃速度＞近接スキルレベル＞攻撃への物理ダメージ＞耐性。",
+        "caution": "凍結が最大ダメージの前提。凍結しにくい場合はGrip of Winterなどで凍結蓄積を補う。",
+        "transitionCondition": "低Tierマップで殲滅と単体の役割分担が安定する。"
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "チャージ生成はチャユラの手（Hand of Chayula）＋究極の一撃 II（Culmination II）＋エイリスの鐘（Ailith's Chimes）へ移行する。エイリスの鐘は1.0でコンボ消費時にパワーチャージを付与する。",
+        "supports": "シャタリングパーム（Shattering Palm）にオシーンの誓い（Oisín's Oath）でマナ対策。ストームウェーブ（Storm Wave）にカオムの狂気（Kaom's Madness）で亀裂+1（安価）。フラグメントオブパスト（Fragments Of The Past）で重傷と冷気曝露を付ける（ルーンワード消費）。",
+        "passivePriority": "リズムのチャクラ（Chakra of Rhythm）＋集大成のルーン（Rune of Culmination）でコンボ生成が安定したら、武術の熟達者（Martial Adept）をホロウフォーカス技法（Hollow Focus Technique）へ切り替える。レゾナンス（Resonance）は外す。",
+        "gearPriority": "アミュレットは近接スキルレベル＞回避／全体防御＞スピリット＞耐性。指輪は冷気／物理追加ダメージとライフ／マナリーチ。受け流し（Deflection）2部位以上を維持する。",
+        "caution": "テンペストベル（Tempest Bell）は破壊までのヒット数が+5に減っている。置き場所と起爆を組み直す。",
+        "transitionCondition": "周回とボスの役割分担が明確になる。"
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "完成形はシャタリングパーム（Shattering Palm）で殲滅し、ストームウェーブ（Storm Wave）の亀裂重なりでボスを倒す。鐘はホロウフォーカス（Hollow Focus）とテンペストベル（Tempest Bell）の両方から供給される。",
+        "supports": "ストームウェーブ（Storm Wave）にカオムの狂気（Kaom's Madness）とヴォラナの包囲（Vorana's Siege）。ガルカーンの決意（Garukhan's Resolve）は1.0で12コンボ必要なフィニッシャー型に変わったため、採用する場合はコンボ生成が回る構成でのみ使う。",
+        "passivePriority": "防御と属性の不足を埋めながら、凍結と範囲・手数を伸ばす。ツリーのクリティカル率ノードはほぼ削除されたため、クリティカルは装備由来に限る。",
+        "gearPriority": "最良は物理ダメージ・攻撃速度・クリティカルダメージボーナスの高いレアスタッフ。強化した二面性（Duality）も候補。チャームはNascent Hope、Rite of Passageが1.0ガイドに挙がる。",
+        "caution": "固定価格・DPSは保証できないため、数値目標として断定しない。亀裂の適正距離はボスの当たり判定ごとに違う。",
+        "transitionCondition": "完成後は単体火力、防御、マナのボトルネックを1項目ずつ改善する。"
       }
     ],
     "mainSkill": "ストームウェーブ",
     "path": "/builds/monk/hollow-focus-storm-wave/",
-    "contentRevision": "40d7fbb7ca4cbc65"
+    "contentRevision": "2db81aafed7f8f70"
   },
   {
     "id": "monk-infernal-legion-chayula",
@@ -282,36 +345,81 @@
     ],
     "stages": [
       {
-        "label": "Lv1〜22（両手メイス育成）",
-        "mainSkill": "ローリングスラム（Rolling Slam）とボーンシャッター（Boneshatter）が主体。単体はパーフェクトストライク（Perfect Strike）",
-        "supports": "通常攻撃：アタックスピード増加 II（Rapid Attacks II）＋効果範囲集中（Concentrated Area）。ローリングスラム（Rolling Slam）：スタン狙い I（Brink I）。ボーンシャッター（Boneshatter）：インパクトショックウェーブ（Impact Shockwave）＋効果範囲拡大 I（Magnified Area I）。パーフェクトストライク（Perfect Strike）：好機の幅 I（Window of Opportunity I）＋アタックスピード増加 I（Rapid Attacks I）。インファーナルクライ（Infernal Cry）：持続のウォークライ（Tireless）。ヘラルドオブアッシュ（Herald of Ash）を併用する。原典プランナー（Level 1-22）の構成。",
-        "passivePriority": "属性は装備とジェムの要求を満たす分を取り、残りは筋力でライフを伸ばす。最初のアセンダンシーは応えられた呼び声（Answered Call）で、トーテムに先祖の霊を宿してバフを得る。",
+        "label": "Lv1〜10",
+        "mainSkill": "ボーンシャッター（Boneshatter）＋ローリングスラム（Rolling Slam）で進める。Act 1でアースクエイク（Earthquake）を追加し、最初のLv6ジェムでショックウェーブトーテム（Shockwave Totem）を取る。トーテムはジャグドグラウンド（Jagged Ground）の中で脈動させる。",
+        "supports": "入手可能なサポートで構成する。ボーンシャッター（Boneshatter）には効果範囲拡大系、ローリングスラム（Rolling Slam）にはスタン系が候補。ヘラルドオブアッシュ（Herald of Ash）を併用する。",
+        "passivePriority": "Lv22まではウォリアー開始地点の近接・スタン系（Brutal、Smash、Singular Purpose、Crushing Verdict）へ進む。属性は要求分のみ取り、残りは筋力。",
         "gearPriority": "両手メイスと、ライフ／耐性／アーマーの防具。Lv22の移行と盾のギャンブルに備えてゴールドを残しておく。",
-        "caution": "1.0でメイス全般の攻撃速度ペナルティが撤廃されました（例：サンダー（Sunder）は攻撃速度100%、旧40%）。「序盤はアニメーションが遅い」という弱点は1.0で再確認しますのが原典の短所。シールドウォール（Shield Wall）はまだ使えないため、両手メイスの火力で押し切る期間になる。",
-        "transitionCondition": "Lv22到達と、レベル7のアンカットスキルジェムの確保。ゴールドで盾をギャンブルし、アーマーの高い盾を用意する。"
+        "caution": "1.0でメイスの攻撃速度ペナルティは撤廃された。序盤の遅さは旧版より緩和されている。",
+        "transitionCondition": "Lv11到達。トーテム補助まで含めて回せる。"
       },
       {
-        "label": "Lv22〜キャンペーン終了（シールドウォール移行）",
-        "mainSkill": "シールドウォール（Shield Wall）の亀裂を、フォティファイイングクライ（Fortifying Cry）やインファーナルクライ（Infernal Cry）で起爆する。ショックウェーブトーテム（Shockwave Totem）が補助火力",
-        "supports": "シールドウォール（Shield Wall）：アタックスピード増加 I（Rapid Attacks I）＋ファイヤーインフュージョン（Fire Infusion）＋効果範囲拡大 I（Magnified Area I）。フォティファイイングクライ（Fortifying Cry）：ブルータリティ II（Brutality II）＋憤怒のクライ（Raging Cry）。インファーナルクライ（Infernal Cry）：持続のウォークライ（Tireless）＋憤怒のクライ（Raging Cry）。ショックウェーブトーテム（Shockwave Totem）：トーテム高速設置 I（Urgent Totems I）。リープスラム（Leap Slam）／シールドチャージ（Shield Charge）：アタックスピード増加 I（Rapid Attacks I）。キャンペーン後半のプランナーでは、シールドウォールに串刺し（Impale）が加わり、効果範囲拡大 II（Magnified Area II）など各サポートが上位級へ更新される。",
-        "passivePriority": "フォティファイイングクライ（Fortifying Cry）が使えるようになったら、応えられた呼び声（Answered Call）からウォーコーラーの叫び（Warcaller's Bellow）へ切り替える。ウォークライのクールダウンがなくなり、任意のタイミングで亀裂を起爆でき、近くの死体も爆発する。ウォークライ専用に武器セット2のパッシブを割り当てる。",
+        "label": "Lv11〜20",
+        "mainSkill": "ボーンシャッター（Boneshatter）中心を継続し、Lv22のシールドウォール（Shield Wall）切替に備える。最初のアセンダンシーは応えられた呼び声（Answered Call）で、トーテム育成期のバフを担う。",
+        "supports": "ショックウェーブトーテム（Shockwave Totem）のサポートを育てる。マナが厳しければ補助スキルのジェムレベルを上げない。",
+        "passivePriority": "近接・スタン系を継続。最初のアセンダンシーで応えられた呼び声（Answered Call）を取る。",
+        "gearPriority": "ライフと耐性を優先。盾のギャンブル用ゴールドを確保する。",
+        "caution": "シールドウォール（Shield Wall）はまだ使えない。両手メイスの火力で押し切る期間。",
+        "transitionCondition": "Lv21到達。Lv22切替の準備ができている。"
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "Lv22（Tier 7ジェム）でゴールドを使って高アーマー盾をギャンブルし、シールドウォール（Shield Wall）へ切り替える。亀裂はフォティファイイングクライ（Fortifying Cry）／インファーナルクライ（Infernal Cry）で起爆する。",
+        "supports": "シールドウォール（Shield Wall）にはアタックスピード増加系と効果範囲拡大系が候補。起爆はフォティファイイングクライ（Fortifying Cry）とインファーナルクライ（Infernal Cry）の交互運用。",
+        "passivePriority": "フォティファイイングクライ（Fortifying Cry）解禁で、応えられた呼び声（Answered Call）からウォーコーラーの叫び（Warcaller's Bellow）へ切り替える。ウォークライ専用に武器セット2のパッシブを割り当てる。切替後はアーマー／盾ノータブル（Sturdy Metal、Polished Iron、Blade Catcher）へ進む。",
         "gearPriority": "盾はアーマーが最も高いものを常に探す。武器のダメージは火力に無関係。胴はライフとアーマー、耐性は75%を目標にする。",
-        "caution": "マナが厳しい場合は、指輪かグローブにマナリーチを1つ付けると解決する。リープスラム（Leap Slam）／インファーナルクライ（Infernal Cry）／シールドチャージ（Shield Charge）のジェムはレベルを上げないのが原典FAQの指示。",
-        "transitionCondition": "キャンペーン終了と、アーンの城塞（Ahn's Citadel）／カオムの狂気（Kaom's Madness）のリネージサポートを揃える見込みが立つこと。"
+        "caution": "マナが厳しい場合は指輪かグローブにマナリーチを1つ付ける。リープスラム（Leap Slam）／インファーナルクライ（Infernal Cry）／シールドチャージ（Shield Charge）のジェムはレベルを上げない。",
+        "transitionCondition": "Lv31到達。設置→起爆のローテーションが固定できる。"
       },
       {
-        "label": "Endgame完成（リネージサポートで亀裂を分岐）",
-        "mainSkill": "アーンの城塞（Ahn's Citadel）とカオムの狂気（Kaom's Madness）で分岐させたシールドウォール（Shield Wall）の亀裂を、フォティファイイングクライ（Fortifying Cry）／インファーナルクライ（Infernal Cry）／サンダー（Sunder）／移動スキルで起爆する",
-        "supports": "シールドウォール（Shield Wall）：アタックスピード増加 II（Rapid Attacks II）＋アーンの城塞（Ahn's Citadel）＋カオムの狂気（Kaom's Madness）＋重撃（Heft）＋レイジフォージド II（Rageforged II）。フォティファイイングクライ（Fortifying Cry）：憤怒のクライ（Raging Cry）＋ヘビースイング（Heavy Swing）＋純粋なブルータリティ（Pure Brutality、旧ブルータリティ III）＋アタルイの血抜き（Atalui's Bloodletting）＋重撃（Heft）。サンダー（Sunder）：リグワルドの獰猛（Rigwald's Ferocity）＋憤怒 III（Rage III）＋持続時間延長 II（Prolonged Duration II）。ウォーバナー（War Banner）：ダレッソの熱情（Daresso's Passion）＋効果範囲拡大 II（Magnified Area II）＋持続時間延長 II（Prolonged Duration II）。スカベンジドプレーティング（Scavenged Plating）とテイムビースト（Tame Beast）も原典プランナーに含まれる。",
-        "passivePriority": "金床の重さ（Anvil's Weight）で全てのダメージでアーマーブレイクできるようにし、内部破裂の衝撃（Imploding Impacts）で敵のアーマーを0未満まで下げる。最後にヒスイの遺産（Jade Heritage）で追加の物理ダメージ軽減と強力なガードスキルを得る。",
-        "gearPriority": "盾のアーマーを詰める。胴はライフ＋アーマー＋「アーマーが元素ダメージにも適用される」。グローブの攻撃速度、ジュエリーの冒涜スキルスピード。ユニークはスリルスティール（Thrillsteel）。",
-        "caution": "単体火力が足りない場合は、アーンの城塞（Ahn's Citadel）とカオムの狂気（Kaom's Madness）を効果範囲集中（Concentrated Area）と近距離戦闘 II（Close Combat II）に入れ替え、アーマーを割り切った相手にサンダー（Sunder）を使うのが原典FAQの解法。最終盤の伸びは控えめなのが原典の短所。",
-        "transitionCondition": "完成形。以後は盾・胴のアーマーと各装備の最大ロール化を詰める。"
+        "label": "Lv31〜40",
+        "mainSkill": "シールドウォール（Shield Wall）＋ウォークライ起爆を継続。起爆手段はサンダー（Sunder）／リープスラム（Leap Slam）／シールドチャージ（Shield Charge）も使える。",
+        "supports": "サポートは上位級へ更新していく。串刺し（Impale）は上限20スタックに減ったため、採用する場合は上限前提で組む。",
+        "passivePriority": "武器セット1に範囲・燃焼（Reverberating Impact、Burning Strikes）、セット2にウォークライ（Admonisher、Vocal Empowerment、Escalation、Cacophony）を割り当てる。",
+        "gearPriority": "盾のアーマー、耐性75%、ライフの順に底上げする。グローブの攻撃速度とジュエリーのスキルスピードで操作感が上がる。",
+        "caution": "トーテム使用スキルのコストはプレイヤーが支払う。マナが枯れる場合は補助スキルのレベルを抑える。",
+        "transitionCondition": "Lv41到達。Act 4〜6へ進める状態にする。"
+      },
+      {
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "Act 3以降〜Act 6は同構成を継続する。ボスはウォーバナー（War Banner）＋ダレッソの熱情（Daresso's Passion）で単体を底上げする。",
+        "supports": "ボス用にリネージサポート2枚を効果範囲集中（Concentrated Area）＋近距離戦闘 II（Close Combat II）へ入れ替える調整を用意する。",
+        "passivePriority": "次のアセンダンシーは金床の重さ（Anvil's Weight）。全てのダメージでアーマーブレイクできるようになり、ツリーから消えたアーマーブレイクの役割を担う。",
+        "gearPriority": "耐性を75%へ近づけ、盾と胴のアーマーを更新し続ける。ブーツは移動速度。",
+        "caution": "耐性ペナルティが積み上がる。一番低い属性から埋める。",
+        "transitionCondition": "キャンペーン終了。設置→起爆が安定している。"
+      },
+      {
+        "label": "Mapping開始",
+        "mainSkill": "序盤マップ。シールドウォール（Shield Wall）の亀裂をウォークライ／サンダー（Sunder）／移動スキルで起爆する。殲滅はウォーコーラーの叫び（Warcaller's Bellow）の死体爆発が連鎖する。",
+        "supports": "シールドウォール（Shield Wall）にアーンの城塞（Ahn's Citadel）＋カオムの狂気（Kaom's Madness）で亀裂を分岐させるのが完成形の柱。入手前はアタックスピード増加 II（Rapid Attacks II）＋効果範囲拡大 II（Magnified Area II）＋Fire Attunement＋近距離戦闘 II（Close Combat II）のような構成でも成立する。",
+        "passivePriority": "次のアセンダンシーは内部破裂の衝撃（Imploding Impacts）。敵のアーマーを0未満まで下げられる。",
+        "gearPriority": "まず耐性75%とライフを安定させ、次に盾のアーマーを伸ばす。胴はライフ＋アーマー＋「アーマーが元素ダメージにも適用される」モッドが耐久に効く。",
+        "caution": "単体が足りない場合はボス用入替（効果範囲集中＋近距離戦闘 II）を先に試す。",
+        "transitionCondition": "低Tierマップで殲滅と単体の役割分担が安定する。"
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "アーンの城塞（Ahn's Citadel）＋カオムの狂気（Kaom's Madness）で分岐させた亀裂を、ウォークライ／サンダー（Sunder）で起爆する形が完成する。ボスはウォーバナー（War Banner）＋ダレッソの熱情（Daresso's Passion）。",
+        "supports": "ボスではリネージ2枚を効果範囲集中（Concentrated Area）＋近距離戦闘 II（Close Combat II）へ入れ替える。武器セット1は攻撃、セット2はウォークライのみ、の割り当てを維持する。",
+        "passivePriority": "最後のアセンダンシーはヒスイの遺産（Jade Heritage）。スリルスティール（Thrillsteel）を使う場合はRenly's Trainingも候補になる。",
+        "gearPriority": "近接スキルレベル（武器・グローブ・アミュレット）とスキルスピードを伸ばす。ユニーク候補はスリルスティール（Thrillsteel、スキルスピード20%・移動速度10%）、代替はコンストリクティングコマンド（Constricting Command）。",
+        "caution": "アーマーブレイク系サポートは入手不可。アーマーを割るのは金床の重さ（Anvil's Weight）と内部破裂の衝撃（Imploding Impacts）の組み合わせ。",
+        "transitionCondition": "周回とボスの役割分担が明確になる。"
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "完成形は分岐亀裂＋ウォークライ起爆。盾のアーマーが火力、胴のアーマーと耐性が耐久の土台になる。",
+        "supports": "完成候補：シールドウォール（Shield Wall）にアーンの城塞（Ahn's Citadel）＋カオムの狂気（Kaom's Madness）。ボス用入替は効果範囲集中（Concentrated Area）＋近距離戦闘 II（Close Combat II）。",
+        "passivePriority": "防御と属性の不足を埋めながら、盾まわりとウォークライを伸ばす。小ブロックノードは1.0で8%（旧6%）に強化されている。",
+        "gearPriority": "優先順位は①盾のアーマー最大②耐性75%③ライフ④胴のライフ＋アーマー⑤「アーマーが元素ダメージにも適用」⑥グローブ攻撃速度・ジュエリーのスキルスピード⑦近接スキルレベル。",
+        "caution": "固定価格・DPSは保証できないため、数値目標として断定しない。最終盤の伸びは控えめなのがこの型の特性。",
+        "transitionCondition": "完成後は単体火力、防御、マナのボトルネックを1項目ずつ改善する。"
       }
     ],
     "mainSkill": "シールドウォール",
     "path": "/builds/warrior/shield-wall-warbringer/",
-    "contentRevision": "6c999f1f7c39c107"
+    "contentRevision": "3c1c3c97c86687e7"
   },
   {
     "id": "mercenary-supporting-fire-tactician",
@@ -693,63 +801,81 @@
     ],
     "stages": [
       {
-        "label": "Lv1〜13（ホロウパーム育成・Act 1前半）",
-        "mainSkill": "クォータースタッフで進め、Lv2でフローズンローカス（Frozen Locus）を設置し、グレイシャルカスケード（Glacial Cascade）の大スパイクで起爆する。Lv6でパウンス（Pounce）を移動用に、Lv10でヘラルドオブアイス（Herald of Ice）を追加。Lv13でホロウパームテクニック（Hollow Palm Technique）を取得し、クォータースタッフ不要になる",
-        "supports": "グレイシャルカスケードに効果範囲集中（Concentrated Area）＋憤怒 I（Rage I）。フローズンローカスにアイスバイト（Ice Bite）。ヘラルドオブアイスに効果範囲拡大（Magnified Area）。",
-        "passivePriority": "ホロウパームテクニックへ最速で進む。道中は効率の良い序盤ダメージノードを取る。装備とジェムの要求を満たす分の属性を取る（原典）。",
-        "gearPriority": "DPSの高いマジック／レアのクォータースタッフ。移動速度10%以上のブーツ。ライフの多い兜・胴・ベルト。職人のオーブで武器にソケットを作り、レッサールーンで補強してもよい（原典）。",
-        "caution": "グレイシャルカスケードのダメージは最後の大スパイクが大半を占める。フローズンローカスを一撃で壊すには大スパイクを当てること。凍結を消費すると250%または345%の追加ダメージ倍率が付く（原典）。",
-        "transitionCondition": "Lv13でホロウパームテクニックを取得し、Act 1を進める。"
+        "label": "Lv1〜10",
+        "mainSkill": "クォータースタッフで進める。グレイシャルカスケード（Glacial Cascade）＋フローズンローカス（Frozen Locus）＋フロストボム（Frost Bomb）が序盤の形。レッドベールでロングクォータースタッフ（Long Quarterstaff）とNettle Talismanを確保する。",
+        "supports": "グレイシャルカスケード（Glacial Cascade）に憤怒 I（Rage I）＋効果範囲集中（Concentrated Area）、フローズンローカス（Frozen Locus）に効果範囲拡大 I（Magnified Area I）が1.0実走ガイドの構成。",
+        "passivePriority": "元素ダメージと攻撃速度につながる経路を先に取る。ツリーのクリティカル率ノードはほぼ削除されたため、クリティカル前提の経路は選ばない。",
+        "gearPriority": "武器は物理ダメージと追加ダメージ、ブーツは移動速度、防具はライフと耐性。",
+        "caution": "モンク序盤は打たれ弱い。フローズンローカス（Frozen Locus）を置いてから起爆する順番を守る。",
+        "transitionCondition": "Lv11到達。タリスマン移行の準備ができる。"
       },
       {
-        "label": "Lv14〜キャンペーン終了（ストームウェーブ育成）",
-        "mainSkill": "Act 2（Lv22前後）でストームウェーブ（Storm Wave）に切り替え、フローズンローカスを起爆してクリアする。単体はウェーブオブフロスト（Wave of Frost）で凍結させ、グレイシャルカスケードの大スパイクで凍結を消費して大ダメージ。Act 3でヘラルドオブサンダー（Herald of Thunder）を追加",
-        "supports": "ストームウェーブに憤怒 II（Rage II）＋元素武装 II（Elemental Armament II）。（枝分かれする亀裂（Branching Fissures）は1.0で入手不可のため外します。代替は1.0で確認します。）グレイシャルカスケードに効果範囲集中＋元素武装 II＋元素ダメージ集中（Elemental Focus）。フローズンローカスにアイスバイト II＋元素武装 II＋電気刺激（Innervate）。フロストボムに曝露ブースト（Potent Exposure）。ヘラルドオブアイスに効果範囲拡大 II＋元素武装 II。チャユラの手（Hand of Chayula）に凍結の呪印（Freezing Mark）＋エレメンタルウィークネス（Elemental Weakness）。ウェーブオブフロストに凍結持続（Deep Freeze）＋アイスバイト II。パウンスにクールダウン解消 II（Cooldown Recovery II）。",
-        "passivePriority": "武器セット2（パウンス用）のポイント配分を始める。最初のアセンダンシーは山の道（Way of the Mountain）→ホロウフォーカス技法（Hollow Focus Technique）。キャンペーン終盤はマップ移行に向けた強力なスケーリング用ノードへ振り直しがある（原典注記）。",
-        "gearPriority": "近接スキルレベル＋のグローブ・アミュレット、攻撃への元素フラットダメージのリング。ライフと耐性を優先。移動速度20〜30%のブーツ。トレードではビンデンの角笛（Horns of Bynden）や輝かしい歩調（Luminous Pace）が序盤の選択肢（原典）。",
-        "caution": "キャンペーン終盤にパッシブの振り直しが数か所ある。ゴールドが足りない場合はレア品を売って貯める（原典）。",
-        "transitionCondition": "キャンペーンをクリアし、Early Mapsに入る。300+元素DPSの棘のタリスマンを用意する。"
+        "label": "Lv11〜20",
+        "mainSkill": "Lv6〜14でタリスマンへ移行する。レンド（Rend）＋パウンス（Pounce）＋ウィングブラスト（Wing Blast）＋ヘラルドオブアッシュ（Herald of Ash）＋デバウアー（Devour）。パワーチャージはLv6〜13はウィングブラストのスタン、Lv14以降はデバウアー（死体／鐘）で作る。Lv14からFerocious Roarを追加し、パウンスに死の呪印（Mark for Death）を付ける。",
+        "supports": "レンド（Rend）は殲滅の柱として育てる。サポートは枠と所持ジェムに合わせて追加する。",
+        "passivePriority": "最初のアセンダンシーは山の道（Way of the Mountain）かホロウフォーカス技法（Hollow Focus Technique）から。鐘が出るようになるとデバウアー（Devour）のチャージ生成が安定する。取得順の詳細は出典ガイドのプランナーで確認する。",
+        "gearPriority": "タリスマンは高フラットダメージ／DPS、攻撃速度とクリティカルを優先。防具はライフと耐性。",
+        "caution": "チャージ生成の手段が段階で変わる。スタン狙いからデバウアー（Devour）へ切り替える時期を逃さない。",
+        "transitionCondition": "Lv21到達。デバウアーでチャージを回せる。"
       },
       {
-        "label": "Early Maps（オイルバラージ切替）",
-        "mainSkill": "オイルバラージ（Oil Barrage）に切り替える。マップ開始時にホロウフォーカスの鐘をデバウアー（Devour）で消費して最初のパワーチャージを得て、オイルバラージでクリアする。鐘と倒した敵の死体をこまめにデバウアーしてパワーチャージを維持する（1.0でホロウフォームは「使用中はパワーチャージを得られない」という制限が追加されました。手順がこの制限に当たるかどうかは1.0で確認します）。ワーリングアサルト（Whirling Assault）でテンペストベル（Tempest Bell）を置き、連鎖・分岐の起点を増やす",
-        "supports": "オイルバラージに跳弾 II（Ricochet II）＋分岐（Fork）＋サルヴォ（Salvo）＋ノヴァの投射物 I（Nova Projectiles I）。レンド（Rend）にチャージブースト（Heightened Charges）＋持続時間延長 II（Prolonged Duration II）＋憤怒 III（Rage III）。ホロウフォーカスにクールダウン解消 II＋効果範囲拡大 II＋上限超過 II（Overabundance II）。デバウアーに灼熱のクリティカル（Blazing Critical）＋スリルオブキル II（Thrill of the Kill II）＋チャージ追加付与 II（Charge Profusion II）＋憤怒 III。テンペストベルにアンセストラルコール II（Ancestral Call II）＋効果範囲拡大 II＋条件の報酬（Delayed Gratification）。ワーリングアサルトに手慣れたコンボ（Practiced Combo）＋憤怒 III。チャユラの手に凍結の呪印＋エレメンタルウィークネス＋吸収の呪印 II（Mark of Siphoning II）。リフュテーション（Refutation）は1.0で入手不可になりました。パリィまわりの手順は1.0で確認します。ウィンドダンサー（Wind Dancer）に効果範囲拡大 II＋スタン III（Stun III）＋断固の一撃 II（Enduring Impact II）。ゴーストダンス（Ghost Dance）にクールダウン解消 II＋クラリティ（Clarity）。チャージレギュレーション（Charge Regulation）を常駐バフとして使う。",
-        "passivePriority": "3つ目のアセンダンシーは石拳の道（Way of the Stonefist）。武器セット1は攻撃ノード、武器セット2はパリィ系ノード（原典）。（リフュテーション（Refutation）は1.0で入手不可のため、リフュテーション強化のノードまわりは1.0で見直します。）",
-        "gearPriority": "300+元素DPSの棘のタリスマン（Spiny Talisman、5〜20エグザルト＋追加投資10〜20エグザルトが目安）。各部位1〜2エグザルトの基本装備。石拳の道の取得後はグローブのMod優先度（クリティカルダメージ→基礎クリティカル率→攻撃速度→ヒット時オンスロート）に沿って選ぶ（原典）。",
-        "caution": "ノヴァの投射物は必ず I を使う。II を付けると他のジェムが全部入らなくなる（原典の強い警告）。クリティカル率が低いうちはブラスファミー＋リパルジョン＋エイリスの鐘の編成でパワーチャージ生成を補う選択肢がある（その代わりチャージレギュレーションとゴーストダンスの枠を使う）。",
-        "transitionCondition": "Lv77以上になり、タリスマンを380+元素DPSへ更新できる。アミュレットにソーマタージー発生装置を刻印する。"
+        "label": "Lv21〜30",
+        "mainSkill": "レンド（Rend）中心で進め、Lv31のオイルバラージ（Oil Barrage）解禁に備える。オイルバラージは必要Lv31・筋力32・知性32で、旧版のEarly Maps切替より大幅に早い。",
+        "supports": "レンド（Rend）のサポートを育てつつ、オイルバラージ（Oil Barrage）用のサポート（効果範囲集中、元素武装 II）を用意する。跳弾（Ricochet）は強化オイルバラージが連鎖しないため使わない。",
+        "passivePriority": "アセンダンシーはホロウフォーカス技法（Hollow Focus Technique）、石拳の道（Way of the Stonefist）、ルーンの経絡（Runic Meridians）へ進める。ルーンの経絡は耐性確保にも効く。",
+        "gearPriority": "能力値要求（筋力32・知性32）を確認する。タリスマンのフラットダメージと攻撃速度を更新する。",
+        "caution": "オイルバラージを早めに使いたくてもLv31までは解禁されない。レンド構成を無理に崩さない。",
+        "transitionCondition": "Lv31到達。オイルバラージへ切り替える。"
       },
       {
-        "label": "Lv77〜Late Maps（タリスマン強化＋防御の底上げ）",
-        "mainSkill": "オイルバラージが主軸のまま。クリティカル集中（Pinpoint Critical）は1.0で入手不可のため、この段階での切替手順は使いません。代替のサポートは1.0で確認します。スピリットヴェセル（Spirit Vessel）にオイルバラージを入れて単体火力を上げる",
-        "supports": "Early Mapsの構成に加え、オイルバラージにクリティカル集中は1.0で入手不可のため使いません（代替は1.0で確認します）。レンドにチャージ温存（Perpetual Charge）を追加。ホロウフォーカスに持続時間延長 IIを追加。チャユラの手に電荷の呪印（Charged Mark）を追加。リフュテーション（Refutation）は1.0で入手不可のため使いません。パリィまわりの手順は1.0で確認します。スピリットヴェセルにオイルバラージ＋曝露ブースト＋ミニオン巨大化（Hulking Minions）＋ロミラの報い（Romira's Requital）＋アマナムの十分の一税（Amanamu's Tithe）。",
-        "passivePriority": "4つ目のアセンダンシーはルーンの経絡（Runic Meridians）。クリティカル率の目標値は1.0では設定しません（ツリーのクリティカル率ノードがほぼ全削除され、100%到達は意図的に困難になりました）。タイムロストジュエルはクリティカルダメージ優先（クリティカル率のModは1.0でジュエルに付かなくなりました）（1〜2Mod、半径はこの段階では不問）（原典）。",
-        "gearPriority": "380+元素DPSで近接／攻撃スキルレベル＋付きのタリスマン（10〜50エグザルト、任意で1〜2ディヴァイン）。スキルジェムをアンカットスキルジェム（Lv17〜18）で更新。アミュレットにソーマタージー発生装置を刻印。忘れられし看守（Forgotten Warden）で生存力を大きく上げる。タイムロストジュエル（クリティカルダメージ優先（クリティカル率のModは1.0でジュエルに付かなくなりました））（原典）。",
-        "caution": "リフュテーション（Refutation）は1.0で入手不可のため使いません。忘れられし看守のスピリットヴェセル構成は1.0で見直します。",
-        "transitionCondition": "タリスマン490+元素DPS、アイテムレアリティ150%に近づき、ジェムLv19〜20・品質20%まで育ったらEndgameへ。"
+        "label": "Lv31〜40",
+        "mainSkill": "Lv31〜45はオイルバラージ（Oil Barrage）＋効果範囲集中（Concentrated Area）＋Burgeon I＋元素武装 II（Elemental Armament II）。殲滅はレンド（Rend）と分担し、単体は近距離でオイルバラージを当てる。",
+        "supports": "オイルバラージ（Oil Barrage）：効果範囲集中（Concentrated Area）、Burgeon I、元素武装 II（Elemental Armament II）。跳弾（Ricochet）は全段階から削除する。",
+        "passivePriority": "防御はエナジーシールド／回避を伸ばす。クリティカルは装備由来に限るため、ツリーは元素ダメージ・攻撃速度・防御を軸に組む。",
+        "gearPriority": "武器とグローブで火力、胴で防御。耐性は表示でマイナスが出たら埋める。",
+        "caution": "強化オイルバラージは連鎖しないため、集団相手はレンド（Rend）側に任せる。1構成で全部やろうとしない。",
+        "transitionCondition": "Lv41到達。Act 4〜6へ進める状態にする。"
       },
       {
-        "label": "Endgame（高IIR）",
-        "mainSkill": "オイルバラージ（Lv20・品質20%）。パワーチャージ生成はソーマタージー発生装置＋石拳の道のグローブ（クリティカル時パワーチャージ）＋ホロウフォーカスのエイリスの鐘で自動化が進む。ボスではワーリングアサルトでテンペストベルを置いて単体火力を上げる",
-        "supports": "オイルバラージに元素武装 II。ホロウフォーカスにリビングライトニング II（Living Lightning II）＋究極の一撃 II（Culmination II）＋エイリスの鐘＋チャージ追加付与 II。レンドにアタックスピード増加 III（Rapid Attacks III）は1.0で入手不可のため使いません。代替の攻撃速度サポートは1.0で確認します。チャユラの手に死の呪印 II（Mark for Death II）を追加。リフュテーション（Refutation）は1.0で入手不可のため使いません。パリィまわりの手順は1.0で確認します。ウィンドダンサーに盲目 II（Blind II）を追加。スピリットヴェセルはLate Mapsと同じ。（注：クリティカル集中（Pinpoint Critical）は1.0で入手不可になりました。アタックスピード増加 III（Rapid Attacks III）も入手不可となり、同系はFrantic Rapid Attacksへ改名されました。代替のサポートは1.0で確認します。）",
-        "passivePriority": "クリティカル率の目標値は1.0では設定しません（ツリーのクリティカル率ノードがほぼ全削除され、100%到達は意図的に困難になりました）。エネルギーシールドと回避・受け流しのバランスを取る。効果範囲を広げるジュエル（クリティカルダメージ優先（クリティカル率のModは1.0でジュエルに付かなくなりました）の3〜4Modタイムロストジュエル、サフィックス効果増加ジュエル）を詰める（原典）。",
-        "gearPriority": "490+元素DPS・スキルレベル＋付きのタリスマン。アイテムレアリティ150%を目指す。移動速度35%以上の回避・受け流し付きブーツ。忘れられし看守はより良いロールへ更新。ジェムLv19〜20・品質20%（原典）。",
-        "caution": "チャネリングの遅延はスキル速度で後半解消される（原典の短所）。「当たらない立ち回り」が前提のビルドで、深淵モンスターなど一部の敵には高火力と範囲が要る（原典FAQ）。",
-        "transitionCondition": "Lv21ジェム・ラキアタの流れ・ザロークの贈り物など長期目標に進む準備ができたらAspirationalへ。"
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "Act 4〜Act 6。殲滅レンド（Rend）／Cross Slash、単体は近距離オイルバラージ（Oil Barrage）。パワーチャージはデバウアー（Devour）で維持する。",
+        "supports": "単体用オイルバラージ（Oil Barrage）にはRetreat III、効果範囲集中（Concentrated Area）、元素武装 II（Elemental Armament II）、Burgeon II、近接戦闘 II（Close Combat II）がマップ期の構成例。枠に合わせて段階的に追加する。",
+        "passivePriority": "最後のアセンダンシーまで取り切る。山の道（Way of the Mountain）、ホロウフォーカス技法（Hollow Focus Technique）、石拳の道（Way of the Stonefist）、ルーンの経絡（Runic Meridians）の4つが軸。",
+        "gearPriority": "耐性を75%へ近づけ、タリスマンとグローブの火力を更新する。ブーツは移動速度。",
+        "caution": "耐性ペナルティが積み上がる。一番低い属性から埋める。",
+        "transitionCondition": "キャンペーン終了。殲滅と単体の分業が安定している。"
       },
       {
-        "label": "Aspirational（Lv21ジェム・長期目標）",
-        "mainSkill": "オイルバラージ Lv21・品質0%（ラキアタの流れ使用時）。チャユラの手からエレメンタルウィークネスを外し、スピリットヴェセルからオイルバラージを外す（ラキアタの流れ構成の原典指示）。パウンスに替えてチャユラの手を使ってもよい。マッピング用にはブラスファミー＋リパルジョン編成へ組み替える選択肢がある（その場合は胴にスピリット＋50が必要）",
-        "supports": "オイルバラージにラキアタの流れ（Rakiata's Flow）。チャユラの手に呪印永続化（Eternal Mark）を追加。チャージレギュレーションにウートレドの大移動（Uhtred's Exodus）を追加。マッピング用はブラスファミーにリパルジョン＋リビングライトニング II＋究極の一撃 II＋エイリスの鐘＋チャージ追加付与 II。",
-        "passivePriority": "5Modジュエルと4〜5Modタイムロストジュエルでクリティカルダメージを詰める（クリティカル率のModは1.0でジュエルに付かなくなりました）。ジュエルの品質の扱いは1.0で再確認します（原典の0.5.5時点の記述）。",
-        "gearPriority": "購入可能な最高元素DPS（または物理DPS）のタリスマン（攻撃速度・スキルレベル＋）。兜にレイヴンタッチシャード（Raven-Touched Shard）を付け、アミュレットの刻印はソーマタージー発生装置からザロークの贈り物（Zarokh's Gift）へ更新する。アイテムレアリティ150%以上を維持。通過儀礼（Rite of Passage）の精霊は移動速度・スキル速度・追加雷ダメージのSpirit of the Stagを最優先、次にクリティカル率と回避のSpirit of the Cat、移動速度・スキル速度・アーマーブレイクのSpirit of the Wolf、エネルギーシールドとダメージのSpirit of the Owl、最大ライフと被ダメージ軽減のSpirit of the Bear（原典の優先順）。",
-        "caution": "Aspirational装備は長期目標で、リーグ中の大半の期間をかけて集めるもの（原典）。精霊の日本語名はpoe2dbで未確認のため英語表記（調査報告を参照）。",
-        "transitionCondition": "完成形。以後はジュエルの多Mod化と各装備の最大ロール化、タイムロストジュエルの厳選を進める。"
+        "label": "Mapping開始",
+        "mainSkill": "序盤マップ。殲滅はレンド（Rend）／Cross Slash、単体は近距離オイルバラージ（Oil Barrage）。パワーチャージはデバウアー（Devour）で維持し、エンドゲームではパウンス（Pounce）＋究極の一撃（Culmination）＋エイリスの鐘（Ailith's Chimes）へ移行する。",
+        "supports": "レンド（Rend）：Heavy Swing、憤怒 III（Rage III）、電気刺激（Innervate）。オイルバラージ（Oil Barrage）：ノヴァの投射物（Nova Projectiles）、サルヴォ（Salvo）、分岐（Fork）、Hit and Run、元素武装 II（Elemental Armament II）が実走ガイドの更新構成。",
+        "passivePriority": "防御と属性の不足を埋めながら、元素ダメージと攻撃速度を伸ばす。",
+        "gearPriority": "まず耐性と防御を安定させ、次にタリスマンのフラットダメージ／DPSを伸ばす。クラフト用ベースはアイテムレベル75以上、理想は82の棘のタリスマン（Spiny Talisman）等。",
+        "caution": "エイリスの鐘（Ailith's Chimes）は1.0でコンボ消費時にパワーチャージを付与する。入手まではデバウアー（Devour）で回す。",
+        "transitionCondition": "低Tierマップで分業とチャージ維持が安定する。"
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "レッドマップではオイルバラージ（Oil Barrage）に分岐（Fork）＋サルヴォ（Salvo）＋ノヴァの投射物 I（Nova Projectiles I）を付け、エイリスの鐘（Ailith's Chimes）を追加する。単体はFlame Breath＋ラキアタの流れ（Rakiata's Flow）。ラキアタの流れは強化スペル／アタックのみをサポートする形に変わり、オイルバラージは強化扱いのため対象になる。",
+        "supports": "Flame Breath：効果範囲集中（Concentrated Area）、Burgeon II、Ambrosia II。Flame Breathにはパワーチャージ1つと憤怒（Rage）が必要。",
+        "passivePriority": "クリティカルダメージと防御を伸ばす。クリティカル率は装備由来に限る。",
+        "gearPriority": "近接スキルレベル、エナジーシールド／回避、足りない耐性。ユニーク候補はSurge of the Tide（ユニークタリスマン）や忘れられし看守（Forgotten Warden）。",
+        "caution": "Flame Breathはパワーチャージと憤怒（Rage）が前提。条件が切れていると単体火力が出ない。",
+        "transitionCondition": "周回とボスの役割分担が明確になる。"
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "完成形は殲滅レンド（Rend）、広範囲オイルバラージ（Oil Barrage）、単体Flame Breathの3分業。パワーチャージはパウンス（Pounce）＋究極の一撃（Culmination）＋エイリスの鐘（Ailith's Chimes）で回す。",
+        "supports": "完成候補：レンド（Rend）にHeavy Swing・憤怒 III（Rage III）・電気刺激（Innervate）、オイルバラージ（Oil Barrage）にノヴァの投射物（Nova Projectiles）・サルヴォ（Salvo）・分岐（Fork）・Hit and Run・元素武装 II（Elemental Armament II）、Flame Breathに効果範囲集中（Concentrated Area）・Burgeon II・Ambrosia II。",
+        "passivePriority": "防御と属性の不足を埋めながら、元素ダメージ・攻撃速度・クリティカルダメージを伸ばす。",
+        "gearPriority": "タリスマンは高フラットダメージ／DPSと攻撃速度・クリティカル。エンドゲームのユニーク候補にヘッドハンター（Headhunter）があるが必須ではない。",
+        "caution": "固定価格・DPSは保証できないため、数値目標として断定しない。強化オイルバラージが連鎖しない前提で構成を組む。",
+        "transitionCondition": "完成後は単体火力、防御、チャージ維持のボトルネックを1項目ずつ改善する。"
       }
     ],
-    "mainSkill": "オイルバラージ— パワーチャージを消費して連鎖・分岐・ノヴァの投射物を放つ。ホロウフォーカスの鐘や倒した敵の死体をデバウアーで消費してパワーチャージを生成する。序盤はフローズンローカス＋グレイシャルカスケード、Act 2からストームウェーブで育成し、Early Mapsでオイルバラージへ切り替える",
+    "mainSkill": "オイルバラージ",
     "path": "/builds/monk/oil-barrage/",
-    "contentRevision": "d0346529be542749"
+    "contentRevision": "0017aa8b3fc1054b"
   },
   {
     "id": "druid-frostbolt-comet-oracle",
