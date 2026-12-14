@@ -13,119 +13,155 @@
       {
         "date": "2026-12-12",
         "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+      },
+      {
+        "date": "2026-12-15",
+        "summary": "Rewritten for 1.0. Swap timing, ascendancy order, Act-by-Act leveling steps and gear priorities were checked against 1.0 overseas guides and the official patch notes. In-game confirmation is still to come, and the status display is unchanged."
       }
     ],
     "className": "Monk",
     "classSlug": "monk",
     "damageRating": 5,
     "defenseRating": 3,
-    "difficulty": "Two respecs during the campaign plus a Hollow Palm transition, and combo and Power Charge management are assumed",
+    "difficulty": "Medium–High (two respecs at Lv10 and Lv16, Hollow Palm swap, Power Charge management)",
     "gearPriorities": [
-      "Weapon: critical strike chance and damage. During the transition, elemental damage; in the finished form, a high-physical + critical Sinister Quarterstaff",
-      "Gloves: added damage to attacks, critical damage, attack speed (converted by Way of the Stonefist). During Hollow Palm, +levels to melee skills",
-      "Armor: Evasion / ES (Chaos Inoculation in the finished form). Boots: 35% movement speed. Amulet: +levels to melee skills and critical"
+      "Quarterstaff (top priority after the Lv54 return): 1) physical damage 2) critical chance 3) attack speed 4) melee skill levels. Critical chance comes from gear only. While unarmed, melee skill levels on gloves and amulet take its place.",
+      "Gloves: important because Way of the Stonefist converts them. Added damage to attacks, critical damage bonus, attack speed. The conversion was nerfed in 1.0, so compare converted values.",
+      "Helmet and body: life, evasion/energy shield, resistances. The finished build moves to Chaos Inoculation, shifting life into energy shield.",
+      "Boots and belt: movement speed first on boots (35% finished). Belt fills life and resistance gaps.",
+      "Rings and amulet: melee skill levels and critical stats on the amulet; added cold damage on rings to keep Herald of Ice freezing, plus resistances. Buying order: staff, movement speed boots, resistances/life, then Ailith's Chimes."
     ],
     "id": "monk-falling-thunder",
     "leagueStarter": true,
     "levelingStages": [
       {
-        "caution": "Act 1 is called a difficult section even in the source. In boss fights, damage is reduced for the first 5 seconds after the fight starts, so wait a little before spending Power Charges. Boss sequence: prepare a stun with Wind Blast → stun with Wing Blast for 3 Power Charges → spend 1 with Rend for the lightning buff → place Frost Bomb at their feet → Falling Thunder with the remaining 2.",
-        "gearPriority": "Use the Orb of Transmutation obtained from Clearfell's league mechanic reward on a Wrapped Quarterstaff. Look for a Long Quarterstaff in Red Vale. Armor: Life / ES. Gloves and rings: added damage to attacks. Boots: movement speed.",
-        "label": "Lv1–15 (Act 1, Quarterstaff)",
-        "mainSkill": "For packs, Frozen Locus + Herald of Ice. For single target, Falling Thunder",
+        "label": "Lv1–10",
+        "mainSkill": "Play with a quarterstaff. Packs: Frozen Locus + Herald of Ice. Single target: Falling Thunder. On bosses, heavy-stun with Wing Blast for 3 Power Charges, spend 1 on Rend for the lightning buff, then spend the rest on Falling Thunder.",
+        "supports": "Use available supports: elemental supports for Falling Thunder, cold supports for Frozen Locus. Put the first Lesser Jeweller's Orb on Falling Thunder and the second on Storm Wave (1.0 guide).",
+        "passivePriority": "Take the lightning/stun nodes near the Monk start (Flow Like Water, Crashing Wave, Storm Surge). Keep some gold for the first respec at Lv10.",
+        "gearPriority": "Use an Orb of Transmutation on a Wrapped Quarterstaff. Life on helmet, body and belt; added physical damage to attacks on gloves and rings; movement speed on boots.",
+        "replaceGear": "Update weapon physical damage and boot movement speed first.",
+        "caution": "The early Monk is fragile. Killing Palm finishing blows also grant Power Charges, so aim for last hits in packs.",
+        "transitionCondition": "Reach Lv11. The boss sequence of 3 charges into Falling Thunder works.",
         "nowActions": [
-          "Place Frozen Locus and break it with Quarterstaff Strike or Wind Blast",
-          "On bosses, make 3 Power Charges with Wing Blast before firing Falling Thunder",
-          "Upgrade to a Gothic Quarterstaff at Lv11"
-        ],
-        "passivePriority": "Follow the source's staged \"Campaign\" tree. There is a first respec at Lv10, so keep some gold in reserve.",
-        "replaceGear": "At Lv11, check Renly's Gothic Quarterstaff, craft it with your currency and upgrade. Open sockets and insert elemental runes.",
-        "supports": "Falling Thunder: Elemental Armament I → Lightning Attunement. Frozen Locus: Elemental Armament I → Cold Attunement. Wind Blast: Rage I → Rapid Attacks I. Herald of Ice: Magnified Area I. The support setup is covered only as far as it was cross-checked through a secondary summary of the source planner's staged table; for the latest exact slots, see the source guide.",
-        "transitionCondition": "Reach Lv16 and have the gold for the second respec saved. Transition to Hollow Palm Technique."
+          "Build 3 Power Charges with stuns before spending on bosses",
+          "Update weapon physical damage",
+          "Keep gold for the respec"
+        ]
       },
       {
-        "caution": "Devour a Hollow Focus bell before a boss and you can start the fight with 3 Power Charges. Also keep Frost Bomb's Exposure up.",
-        "gearPriority": "Remove the Quarterstaff. +levels to melee skills on gloves and amulet is the top priority. Armor: Life / Evasion / ES and resistances.",
-        "label": "Lv16–End of Act 2 (Hollow Palm transition)",
-        "mainSkill": "Unarmed attacks with Hollow Palm Technique are the core. Single target is Falling Thunder",
+        "label": "Lv11–20",
+        "mainSkill": "Upgrade to Renly's Gothic Quarterstaff at Lv11, then swap to unarmed Hollow Palm Technique at Lv16. Single target stays Falling Thunder.",
+        "supports": "Killing Palm: Thrill of the Kill I, later Charge Profusion I. Rend: Heightened Charges is a candidate (1.0 guide).",
+        "passivePriority": "Respec a second time at Lv16 for Hollow Palm Technique. Move toward quarterstaff/Power Charge notables (Martial Artistry, Overflowing Power, One with the Storm).",
+        "gearPriority": "After the swap you drop the weapon. Melee skill levels on gloves and amulet are the top priority. Life, evasion/energy shield and resistances on armour.",
+        "replaceGear": "Update gloves and amulet with melee skill levels first. Save crafting currency while no weapon updates are needed.",
+        "caution": "Right after the Hollow Palm swap the build feels weak without melee skill levels. Check gloves and amulet before swapping.",
+        "transitionCondition": "Reach Lv21. Progress is stable unarmed.",
         "nowActions": [
-          "Respec into Hollow Palm Technique at Lv16",
-          "Secure +levels to melee skills on gloves and amulet",
-          "Finish the Trial of the Sekhemas at Lv22 and take Hollow Focus Technique"
-        ],
-        "passivePriority": "Respec into Hollow Palm Technique at Lv16. At Lv22, finish the Trial of the Sekhemas and take Hollow Focus Technique as your first ascendancy.",
-        "replaceGear": "Prioritize gloves / amulets with +levels to melee skills. You do not need to upgrade a weapon in this period, so save crafting currency.",
-        "supports": "During Hollow Palm you use no weapon and scale damage with melee skill levels. The Act 2 single-target loop: Shock with Storm Wave → consume the Shock with Siphoning Strike for a Power Charge → Falling Thunder. For exact support slots, see the source planner.",
-        "transitionCondition": "Push through Acts 3–4 still on Hollow Palm."
+          "Swap to Hollow Palm at Lv16",
+          "Gear melee skill levels",
+          "Save crafting currency"
+        ]
       },
       {
-        "caution": "Hollow Palm starts to fall off late. You do not need weapon upgrades in this period, so save your crafting currency instead of spending it.",
-        "gearPriority": "Keep updating gloves / amulet with +levels to melee skills. Start leaning armor toward Evasion / ES and bring resistances close to the cap.",
-        "label": "Act 3–Campaign End (Hollow Palm continues)",
-        "mainSkill": "Hollow Palm unarmed attacks + Falling Thunder",
+        "label": "Lv21–30",
+        "mainSkill": "From Act 2, charge generation changes: Devour the Hollow Focus bell and consume Storm Wave shocks with Siphoning Strike for Power Charges. Add Herald of Ice after the King in the Mists.",
+        "supports": "Storm Wave's job is applying shock. Add Falling Thunder supports as sockets and gems allow.",
+        "passivePriority": "Take the first ascendancy, Hollow Focus Technique, around Lv22 in Act 2. Bells appear and Devour charge generation comes online.",
+        "gearPriority": "Keep updating melee skill level gloves and amulet. Fix any negative resistance with one gear swap.",
+        "replaceGear": "Prioritise gloves with added damage and melee skill levels.",
+        "caution": "Devour a bell before bosses so you start the fight holding Power Charges.",
+        "transitionCondition": "Reach Lv31. The bell-Devour and shock-consume loop works.",
         "nowActions": [
-          "Push through the campaign still on Hollow Palm",
-          "Save your crafting currency",
-          "Before bosses, store Power Charges by Devouring a bell"
-        ],
-        "passivePriority": "Continue the source's \"Campaign\" tree. The second ascendancy is Way of the Stonefist: glove mods are converted and scale — attack speed → chance for Onslaught, added damage → gained as added damage, defenses → Evasion / ES.",
-        "replaceGear": "Update gloves with added damage and +levels to melee skills as the top priority.",
-        "supports": "Continue the campaign setup. Maintain the Thrill of the Kill buff with Devour / Killing Palm finishers, and do not let Rend's lightning buff drop in boss fights. For exact support slots, see the source planner.",
-        "transitionCondition": "Reach Acts 5–6 and Lv54, with the crafting materials for a Waxing Quarterstaff ready (the Interludes were removed in 1.0)."
+          "Take the first ascendancy",
+          "Devour bells for charges",
+          "Fix negative resistances"
+        ]
       },
       {
-        "caution": "If you leave Hollow Palm's falloff unaddressed, you may stall in Acts 5–6. Once you hit Lv54, return to a weapon promptly (the Interludes were removed in 1.0).",
-        "gearPriority": "Crafting a Waxing Quarterstaff with your saved currency is the top priority.",
-        "label": "Acts 5–6 (Lv54, return to Quarterstaff)",
-        "mainSkill": "Waxing Quarterstaff + Falling Thunder",
+        "label": "Lv31–40",
+        "mainSkill": "Stay unarmed. Add Herald of Thunder after the Act 3 Bog Witch to lift pack clear. Single target stays Falling Thunder.",
+        "supports": "Both heralds are for pack clear. For Falling Thunder, supports that keep charges flowing, such as Perpetual Charge, are candidates.",
+        "passivePriority": "Second ascendancy: Way of the Stonefist. Glove modifiers convert and scale, but the conversion was nerfed in 1.0, so compare gloves by their converted values.",
+        "gearPriority": "Shift armour toward evasion/energy shield and bring resistances toward the cap. Keep updating melee skill level gear.",
+        "replaceGear": "Start planning to replace unarmed-only gear ahead of the Lv54 weapon return.",
+        "caution": "Hollow Palm starts to fall off late. Do not spend the currency saved for crafting the return weapon.",
+        "transitionCondition": "Reach Lv41, ready for Acts 4–6.",
         "nowActions": [
-          "Craft a Waxing Quarterstaff at Lv54",
-          "Remove Hollow Palm Technique",
-          "Start securing gems for the Whirling Assault setup"
-        ],
-        "passivePriority": "Remove Hollow Palm Technique and rebuild the tree around a Quarterstaff.",
-        "replaceGear": "Replace gear that was all-in on +levels to melee skills for the unarmed setup with regular added damage / critical gear, piece by piece.",
-        "supports": "You are returning to a weapon, so return Falling Thunder's supports to the weapon-based setup. For exact slots, see the source planner.",
-        "transitionCondition": "Finish the campaign. Start stockpiling gems for the Whirling Assault setup for maps."
+          "Add Herald of Thunder",
+          "Take Way of the Stonefist",
+          "Save materials for the weapon return"
+        ]
       },
       {
-        "caution": "Until you have Ailith's Chimes, the charge engine is not in its finished form. The opening charge generation sometimes uses Tempest Bell.",
-        "gearPriority": "The first purchase candidate is Ailith's Chimes. Whirling Assault has no inherent conversion, so the source advises that an elemental damage Quarterstaff is advantageous.",
-        "label": "Start of Mapping (respec to Whirling Assault)",
-        "mainSkill": "Build energy with Whirling Assault, generate Power Charges with Reaper's Invocation → Profane Ritual. Spend them on Charged Staff and Falling Thunder",
+        "label": "Lv41–Campaign End",
+        "mainSkill": "Acts 4–6 unarmed, then return to a crafted strong quarterstaff around Lv54. Single target: Falling Thunder. Packs: the two heralds chaining.",
+        "supports": "Back on a weapon, return Falling Thunder to weapon-based supports. 1.0 guides swap Nova Projectiles I for clear and Fist of War supports for single target.",
+        "passivePriority": "Third ascendancy: Martial Master. Combo spending plus Ailith's Chimes brings the finished charge engine close.",
+        "gearPriority": "Crafting a strong quarterstaff with saved currency is the top priority. Aim for high physical damage plus critical chance; critical chance comes from gear only.",
+        "replaceGear": "Return to a weapon promptly at Lv54. Letting Hollow Palm fall off can stall Acts 5–6.",
+        "caution": "Resistance penalties stack up. Keep fire, cold and lightning positive and push the lowest toward 75%.",
+        "transitionCondition": "Campaign finished, back on a weapon, charge loop stable.",
         "nowActions": [
-          "Respec into the Whirling Assault setup",
-          "Make Ailith's Chimes your first purchase goal",
-          "Do not let the Charged Staff buff drop"
-        ],
-        "passivePriority": "Respec into the mapping tree. Switch to the routine of processing a Hollow Focus bell with Killing Palm before bosses to store Power Charges.",
-        "replaceGear": "Secure Ailith's Chimes as the top priority. After that, grow the weapon's elemental damage and critical.",
-        "supports": "Whirling Assault is for building energy; Falling Thunder carries the damage. Inserting Mantra of Destruction adds chaos damage in proportion to the combo consumed.",
-        "transitionCondition": "Obtain Ailith's Chimes and take Martial Master."
+          "Return to a quarterstaff around Lv54",
+          "Take Martial Master",
+          "Fill resistance holes"
+        ]
       },
       {
-        "caution": "Herald of Ice explosions need Freeze. Secure cold damage through Heart of the Well or the \"gain damage as cold\" on Fists of Stone. If the big hit does not crit, you have to rebuild your charges from scratch.",
-        "gearPriority": "A high-physical + critical strike chance Sinister Quarterstaff. Gloves: Fists of Stone, converted by Way of the Stonefist. Armor: Evasion / ES. Boots: 35% movement speed. Raise Falling Thunder's level with a Prism of Belief.",
-        "label": "Endgame (Finished) (CI, charge engine complete)",
-        "mainSkill": "Alternate Whirling Assault and Falling Thunder. Store up to 6 Power Charges, then Falling Thunder",
+        "label": "Early Maps",
+        "mainSkill": "Early maps. Charge generation moves to Reaper's Invocation + Profane Ritual. Spend with Falling Thunder and Charged Staff.",
+        "supports": "Falling Thunder: Perpetual Charge + Fist of War I is the 1.0 guide setup. Swap in Nova Projectiles I for clear.",
+        "passivePriority": "Final ascendancy: Runic Meridians. Build evasion/energy shield, and take Abasement and Shimmering Mirage against stun and freeze.",
+        "gearPriority": "Stabilise resistances and defence first, then quarterstaff physical damage and critical chance. Make Ailith's Chimes a purchase goal for endgame.",
+        "replaceGear": "If maps melt you, check resistances and life before damage.",
+        "caution": "Until Ailith's Chimes arrives, the finished charge engine is incomplete. Run on the generation methods you have, such as Devour.",
+        "transitionCondition": "Charge upkeep is stable in low-tier maps.",
         "nowActions": [
-          "Maintain the loop: 6 Power Charges → Falling Thunder",
-          "Transition to Chaos Inoculation and stack ES",
-          "Swap to a dedicated setup for pinnacle bosses"
-        ],
-        "passivePriority": "Respec into Chaos Inoculation and rebuild ailment and stun thresholds around ES. Add more runes with Runic Meridians. The source states that Abasement and Shimmering Mirage are required to prevent permanent stun / permanent freeze. Martial Adept recovers ES when you consume combo.",
-        "replaceGear": "Replace all Life mods with Evasion / ES. On the amulet, aim for max rolls of defensive mods and +levels to melee skills. Push gems to Lv20, 20% quality and 6 links.",
-        "supports": "Whirling Assault: Culmination II + Ailith's Chimes converts consumed combo into Power Charges. Falling Thunder: Nova Projectiles I for mapping. In the pinnacle-boss-only setup, remove Nova Projectiles I and other utility. Critical is also supplemented by Charge Regulation. Blindside and Pinpoint Critical cannot be obtained in 1.0, so they are not used.",
-        "transitionCondition": "The finished form. From here, progress with 3-mod jewels and max-rolling each gear piece."
+          "Fix the charge generation order",
+          "Make Ailith's Chimes a purchase goal",
+          "Check resistances and life"
+        ]
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Martial Master's combo + Culmination II + Ailith's Chimes converts combo spending into Power Charges. In 1.0 Ailith's Chimes grants a Power Charge when you consume combo.",
+        "supports": "Swap Falling Thunder between Nova Projectiles I for clear and Fist of War II for single target. Blindside and Pinpoint Critical are unobtainable in 1.0 and are not used.",
+        "passivePriority": "Move into critical notables (Throatseeker, Cooked, Moment of Truth). The tree has almost no critical chance, so cover it with gear.",
+        "gearPriority": "Melee skill levels, evasion/energy shield, missing resistances. Added cold damage on rings keeps Herald of Ice freezing.",
+        "replaceGear": "If hits often fail to crit, check critical chance on weapon and gloves.",
+        "caution": "Tempest Bell now breaks after +5 hits. Rebuild bell placement and detonation timing.",
+        "transitionCondition": "Clear and boss roles are clearly split.",
+        "nowActions": [
+          "Fix the combo-to-charge conversion",
+          "Swap clear and single-target supports",
+          "Cover critical chance with gear"
+        ]
+      },
+      {
+        "label": "Endgame (Finished)",
+        "mainSkill": "The finished build is Chaos Inoculation with energy shield/evasion, repeating big Falling Thunder hits on stored Power Charges.",
+        "supports": "Finished candidates: Perpetual Charge plus Fist of War II (single target) or Nova Projectiles I (clear) on Falling Thunder. Quality is high priority: 20% quality gives 30% more damage per charge.",
+        "passivePriority": "Move to Chaos Inoculation and rebuild ailment and stun thresholds around energy shield. Abasement and Shimmering Mirage prevent permanent stun and freeze.",
+        "gearPriority": "High physical damage plus critical chance quarterstaff, 35% movement speed boots, added cold damage on rings. Useful uniques in the 1.0 guide include Luminous Pace, Bitterbloom, Matsya, Grip of Winter, Fists of Stone and Heart of the Well; Ailith's Chimes is the required one.",
+        "replaceGear": "Replace life modifiers with evasion/energy shield. Swap to uniques only while keeping resistances capped.",
+        "caution": "No fixed price or DPS is guaranteed, so do not treat numbers as targets. Update only the slot that fixes the bottleneck.",
+        "transitionCondition": "After finishing, improve single-target damage, defence and charge upkeep one at a time.",
+        "nowActions": [
+          "Fix the finished rotation",
+          "Compare staff physical damage and critical chance",
+          "Update while keeping resistances"
+        ]
       }
     ],
     "mainSkill": "Falling Thunder",
     "mainSkillTiming": {
-      "available": "Falling Thunder is a Tier 1 gem usable from Lv1 (poe2db). However, it only shows its true value once you have the means to generate Power Charges",
-      "checkedAt": "2026-11-25",
-      "guide": "https://maxroll.gg/poe2/build-guides/falling-thunder-martial-artist-build-guide",
-      "recommendedSwitch": "After the campaign, respec into the Whirling Assault setup. Once you have Ailith's Chimes and Martial Master, the charge engine is complete",
-      "source": "https://maxroll.gg/poe2/build-guides/falling-thunder-martial-artist-build-guide"
+      "available": "Falling Thunder is a Tier 1 gem usable from Lv1 (poe2db). 1.0 guides also run it as the main skill from Lv1 to endgame",
+      "checkedAt": "2026-12-14",
+      "guide": "https://conquestcapped.com/guides/path-of-exile-2/falling-thunder-martial-artist-build/",
+      "recommendedSwitch": "The main skill never swaps. Go unarmed with Hollow Palm Technique at Lv16 and return to a quarterstaff around Lv54. Charge generation swaps methods each Act",
+      "source": "https://conquestcapped.com/guides/path-of-exile-2/falling-thunder-martial-artist-build/"
     },
     "mappingRating": 4,
     "name": "Falling Thunder Martial Artist",
@@ -185,65 +221,56 @@
       }
     },
     "reviewedFacts": {
-      "checkedAt": "2026-11-25",
-      "difficulty": "High (the source's weaknesses are Combo Based / Melee / Rough Act 1. Many buttons, and charge management is needed at all times)",
-      "gearDependence": "Centered on the weapon (Quarterstaff) and gloves (Fists of Stone converted by Way of the Stonefist). The finished form requires the lineage support Ailith's Chimes",
-      "operation": "A lot (keep cycling the loop: generate Power Charges → maintain Rend → Falling Thunder)",
-      "source": "https://maxroll.gg/poe2/build-guides/falling-thunder-martial-artist-build-guide",
-      "ssfNote": "Whether the build works in SSF is not stated in the source (Maxroll). A separate HCSSF-oriented guide of the same name exists (Everseen, Mobalytics), but it is not this entry's source"
+      "difficulty": "Medium–High (two respecs, unarmed phase, charge management)",
+      "operation": "Busy (keep the charge generation and spending loop running)",
+      "gearDependence": "Ailith's Chimes is the key endgame unique; the campaign runs on rares",
+      "source": "https://conquestcapped.com/guides/path-of-exile-2/falling-thunder-martial-artist-build/",
+      "checkedAt": "2026-12-14"
     },
-    "seoDescription": "PoE2 build guide based on 0.5.5 sources: Falling Thunder Martial Artist — the Lv16 Hollow Palm transition, skills, gear and passives from Lv1 to Endgame. Enter your current level to see the three things to do now.",
-    "seoTitle": "PoE2 Falling Thunder Martial Artist Build Guide 0.5.5",
+    "seoDescription": "PoE2 1.0 Falling Thunder Martial Artist leveling guide. Use the main skill from Lv1, swap to Hollow Palm at Lv16 and back to a quarterstaff around Lv54, with ascendancy order and gear priorities from Lv1 to Endgame. Check your next 3 actions by current level.",
+    "seoTitle": "PoE2 Falling Thunder Martial Artist Build Guide 1.0 | Lv16 Hollow Palm Swap, Leveling and Gear",
     "slug": "falling-thunder",
     "sources": [
       {
-        "checkedAt": "2026-11-25",
-        "name": "Maxroll: Falling Thunder Martial Artist Build Guide",
-        "type": "Overseas Endgame guide (patch 0.5.5, by Milkybk_, updated September 3, 2026; text checked directly)",
-        "url": "https://maxroll.gg/poe2/build-guides/falling-thunder-martial-artist-build-guide"
+        "name": "ConquestCapped: Falling Thunder Martial Artist Build",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/falling-thunder-martial-artist-build/",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas 1.0 guide"
       },
       {
-        "checkedAt": "2026-11-25",
-        "name": "Maxroll: League Starter Build Tier List",
-        "type": "Overseas Tier list (0.5.5, updated November 3, 2026; this build is placed in A Tier)",
-        "url": "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list"
+        "name": "Mobalytics: Everseen's Falling Thunder Martial Artist",
+        "url": "https://mobalytics.gg/poe-2/builds/everseens-falling-thunder-martial-artist",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas 1.0 guide (HCSSF)"
       },
       {
-        "checkedAt": "2026-11-25",
-        "name": "PoE2DB (Japanese): Falling Thunder",
-        "type": "Japanese skill data",
-        "url": "https://poe2db.tw/jp/Falling_Thunder"
+        "name": "PoE2DB (JP): Falling Thunder",
+        "url": "https://poe2db.tw/jp/Falling_Thunder",
+        "checkedAt": "2026-12-14",
+        "type": "Japanese database"
       },
       {
-        "checkedAt": "2026-11-25",
-        "name": "poe2db: Falling Thunder",
-        "type": "Game data (gem Tier 1, required level 1, 3 projectiles per Power Charge consumed)",
-        "url": "https://poe2db.tw/us/Falling_Thunder"
-      },
-      {
-        "checkedAt": "2026-11-25",
-        "name": "allthings.how: Path of Exile 2 Falling Thunder Monk Build (Return of the Ancients 0.5)",
-        "type": "Overseas guide summary (a summary of the same guide as of 0.5.0; used only to cross-check the early-campaign support setup)",
-        "url": "https://allthings.how/path-of-exile-2-falling-thunder-monk-build-return-of-the-ancients-0-5/"
+        "name": "Official patch notes: Content Update 1.0.0",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-14",
+        "type": "Official patch notes"
       }
     ],
     "ssf": null,
     "status": "verified",
     "strengths": [
-      "A Power-Charge-spending Falling Thunder hit is huge, and boss damage is high (source strength: High Boss Damage).",
-      "If you freeze enemies with cold damage, Herald of Ice explosions can process packs (source strength: Herald Explosions).",
-      "Designed to push critical strike chance close to 100%, so it keeps growing as your gear improves (source strength: Great Scaling).",
-      "The main gem is Tier 1, so you can start using Falling Thunder from Lv1 (poe2db)."
+      "Falling Thunder is a Tier 1 gem usable from Lv1 through endgame. At 20% quality it gains 30% more damage per Power Charge (1.0 guide).",
+      "The Power Charge spender hits hard, giving strong boss damage. Charge generation swaps methods stage by stage, so the loop starts early in the campaign.",
+      "Freezing enemies lets Herald of Ice explosions clear packs, and Herald of Thunder joins from Act 3.",
+      "1.0 overseas guides rate it among the strongest Martial Artist starters. The key required unique is Ailith's Chimes in endgame; the campaign runs on rares."
     ],
-    "updatedAt": "2026-09-03",
-    "version": "0.5.5",
+    "updatedAt": "2026-12-15",
+    "version": "1.0",
     "weaknesses": [
-      "A melee build, and Act 1 is rough (source weaknesses: Melee / Rough Act 1).",
-      "Combo and Power Charge management are assumed; there are many buttons and operation is complex (source weakness: Combo Based).",
-      "There are two respecs during the campaign, at Lv10 and Lv16, and the Lv16 one transitions you to Hollow Palm Technique.",
-      "The finished form requires Ailith's Chimes; without it, the charge engine does not turn.",
-      "If the big hit does not crit, you have to rebuild your Power Charges from scratch (source gear explanation).",
-      "Re-checking for 1.0: this setup assumed near-100% critical strike chance, so the 'near-100% critical chance design' strength was removed and no critical chance target is set. The single-target routine, including rebuilding charges after a non-critical hit, will be redesigned in 1.0. Fists of Stone conversion was nerfed. Tempest Bell's hits before destruction dropped to +5 (was +10). The Interludes were removed in 1.0; the game proceeds to Acts 5–6. No 1.0 change to Ailith's Chimes itself was found in the patch notes checked (the 'mandatory' note stays, to re-check in 1.0)."
+      "It is a melee build with a rough Act 1. There are two respecs (Lv10 and Lv16), an unarmed Hollow Palm Technique phase from Lv16, and a return to a quarterstaff around Lv54.",
+      "In 1.0 almost all critical chance nodes were removed from the tree and jewels no longer roll critical chance. The old 100% critical chance design no longer works; critical chance comes from gear only.",
+      "Blindside and Pinpoint Critical are unobtainable in 1.0. Endgame supports switch to available options such as Perpetual Charge.",
+      "Way of the Stonefist's Fists of Stone conversion was nerfed in 1.0 (base critical chance up to +2%, attack area up to 22%). Tempest Bell now breaks after +5 hits."
     ]
   },
   "related": [

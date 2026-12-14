@@ -17,123 +17,155 @@
       {
         "date": "2026-12-12",
         "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+      },
+      {
+        "date": "2026-12-15",
+        "summary": "Rewritten for 1.0, including the clear/single-target role split. Swap timing, Act-by-Act leveling steps and gear priorities were checked against a 1.0 overseas played guide and the official patch notes. In-game confirmation is still to come, and the status display is unchanged."
       }
     ],
     "className": "Monk",
     "classSlug": "monk",
     "damageRating": 5,
     "defenseRating": 3,
-    "difficulty": "Medium (level with a different setup through the campaign, switch to Oil Barrage in Early Maps; requires keeping Power Charges up and managing Devour on bells and corpses)",
+    "difficulty": "Medium (main skill swap at Lv31, Power Charge upkeep, clear/single-target split)",
     "gearPriorities": [
-      "Talisman: elemental DPS first. Aim for 300+ in Early Maps, 380+ from Lv77, 490+ in Endgame, with 15%+ critical strike chance and +skill levels (source).",
-      "Power Charge generation: anoint the amulet with Thaumaturgic Generator, Way of the Stonefist gloves (Power Charge on critical strike), and Ailith's Chimes on Hollow Focus (source).",
-      "Defense: a large ES pool + Evasion + Deflect. Prefer ES / Evasion bases, and use the Forgotten Warden's Spirit Vessel to reinforce defense and damage (source).",
-      "Critical: bring Oil Barrage's critical strike chance close to 100%. On Time-Lost Jewels, prioritize critical strike chance and critical damage (source).",
-      "Item rarity: aim for 100% → 150%. The upgrade rate to rare currency rises sharply (source FAQ).",
-      "Gloves (Way of the Stonefist): prioritize mods in the order critical damage → base critical strike chance → attack speed → Onslaught on hit (source).",
-      "Movement speed: boots at 10%+ early, 20–30% during the campaign, 35%+ in Endgame (source)."
+      "Talisman (top priority): 1) flat damage/DPS 2) attack speed 3) critical stats. Crafting bases want item level 75+, ideally an item level 82 Spiny Talisman or similar. The old elemental DPS targets (300+) do not apply to the 1.0 setup.",
+      "Gloves: important because Way of the Stonefist converts them. Added damage to attacks, critical damage bonus, attack speed. The conversion was nerfed in 1.0, so compare converted values.",
+      "Body and helmet: body carries defence. Life, energy shield/evasion, resistances. Forgotten Warden is a defensive candidate, not a requirement.",
+      "Boots and belt: movement speed first on boots. Belt fills life and resistance gaps.",
+      "Rings and amulet: added damage, life, resistances, missing attributes. Buying order: talisman, movement speed boots, resistances/life, then Ailith's Chimes."
     ],
     "id": "monk-oil-barrage",
     "leagueStarter": true,
     "levelingStages": [
       {
-        "caution": "Most of Glacial Cascade's damage is in its final big spike. To break Frozen Locus in one hit, land that spike. Consuming Freeze adds a 250% or 425% extra damage multiplier (source).",
-        "gearPriority": "A high-DPS magic / rare Quarterstaff. Boots with 10%+ movement speed. Helmet, chest and belt with plenty of Life. You may socket the weapon with an Artificer's Orb and reinforce it with Lesser Runes (source).",
-        "label": "Lv1–13 (Hollow Palm leveling, Act 1 first half)",
-        "mainSkill": "Progress with a Quarterstaff, place Frozen Locus from Lv2 and detonate it with the big final spike of Glacial Cascade. Add Pounce at Lv6 for movement and Herald of Ice at Lv10. At Lv13 take Hollow Palm Technique and the Quarterstaff is no longer needed.",
+        "label": "Lv1–10",
+        "mainSkill": "Play with a quarterstaff: Glacial Cascade + Frozen Locus + Frost Bomb. In the Red Vale, secure a Long Quarterstaff and a Nettle Talisman.",
+        "supports": "Glacial Cascade with Rage I + Concentrated Area, Frozen Locus with Magnified Area I, per the 1.0 played guide.",
+        "passivePriority": "Take paths toward elemental damage and attack speed first. The tree has almost no critical chance nodes, so do not plan around them.",
+        "gearPriority": "Weapon physical and added damage, movement speed boots, life and resistances on armour.",
+        "replaceGear": "Update weapon damage and boot movement speed first.",
+        "caution": "The early Monk is fragile. Keep the order of placing Frozen Locus before detonating it.",
+        "transitionCondition": "Reach Lv11, ready to move to a talisman.",
         "nowActions": [
-          "Place Frozen Locus and detonate it with Glacial Cascade's big spike",
-          "Take Hollow Palm Technique at Lv13",
-          "Get boots with 10%+ movement speed and armor pieces with plenty of Life"
-        ],
-        "passivePriority": "Rush Hollow Palm Technique as fast as possible. Take efficient early damage nodes on the way, and enough attributes to meet gear and gem requirements (source).",
-        "replaceGear": "Once you take Hollow Palm Technique at Lv13, the Quarterstaff no longer needs upgrading. Only equip pieces that raise DPS substantially (source).",
-        "supports": "Glacial Cascade: Concentrated Area + Rage I. Frozen Locus: Ice Bite. Herald of Ice: Magnified Area.",
-        "transitionCondition": "Take Hollow Palm Technique at Lv13 and continue through Act 1."
+          "Fix the detonation order",
+          "Update the weapon",
+          "Secure movement speed boots"
+        ]
       },
       {
-        "caution": "There are several passive respecs late in the campaign. If you are short on gold, sell rare items to save up (source).",
-        "gearPriority": "Gloves and amulet with +levels to melee skills, rings with flat elemental damage to attacks. Prioritize Life and resistances. Boots with 20–30% movement speed. On trade, Horns of Bynden and Luminous Pace are early options (source).",
-        "label": "Lv14–Campaign End (Storm Wave leveling)",
-        "mainSkill": "Switch to Storm Wave in Act 2 (around Lv22) and clear by detonating Frozen Locus. For single target, freeze with Wave of Frost and consume the Freeze with Glacial Cascade's big spike for heavy damage. Add Herald of Thunder in Act 3.",
+        "label": "Lv11–20",
+        "mainSkill": "Move to a talisman at Lv6–14: Rend + Pounce + Wing Blast + Herald of Ash + Devour. Power Charges come from Wing Blast stuns at Lv6–13 and from Devour (corpses/bells) from Lv14. Add Ferocious Roar at Lv14 and Mark for Death on Pounce.",
+        "supports": "Grow Rend as the clear pillar. Add supports as sockets and gems allow.",
+        "passivePriority": "Start ascendancies with Way of the Mountain or Hollow Focus Technique. Once bells appear, Devour charge generation stabilises. See the source guide planner for the exact order.",
+        "gearPriority": "Talisman: high flat damage/DPS, attack speed and critical stats. Life and resistances on armour.",
+        "replaceGear": "Update the talisman whenever flat damage rises.",
+        "caution": "Charge generation changes by stage. Do not miss the switch from stuns to Devour.",
+        "transitionCondition": "Reach Lv21. Devour keeps charges running.",
         "nowActions": [
-          "Clear by detonating Frozen Locus with Storm Wave",
-          "Add Herald of Thunder to speed up clearing",
-          "Save the Greater Jeweller's Orb for Oil Barrage"
-        ],
-        "passivePriority": "Start allocating Weapon Set 2 points (for Pounce). First ascendancy: Way of the Mountain → Hollow Focus Technique. Late in the campaign there are respecs into strong scaling nodes for the move to maps (source note).",
-        "replaceGear": "Save the Greater Jeweller's Orb guaranteed in Act 4 for Oil Barrage (strong instruction in the source).",
-        "supports": "Storm Wave: Rage II + Elemental Armament II. (Branching Fissures cannot be obtained in 1.0, so it is removed. A replacement will be checked in 1.0.) Glacial Cascade: Concentrated Area + Elemental Armament II + Elemental Focus. Frozen Locus: Ice Bite II + Elemental Armament II + Innervate. Frost Bomb: Potent Exposure. Herald of Ice: Magnified Area II + Elemental Armament II. Hand of Chayula: Freezing Mark + Elemental Weakness. Wave of Frost: Deep Freeze + Ice Bite II. Pounce: Cooldown Recovery II.",
-        "transitionCondition": "Clear the campaign and enter Early Maps. Prepare a Spiny Talisman with 300+ elemental DPS."
+          "Move to a talisman",
+          "Make charges with Devour",
+          "Take the first ascendancy"
+        ]
       },
       {
-        "caution": "Always use Nova Projectiles I. With II socketed, the other gems no longer all fit (strong warning in the source). While your critical strike chance is low, you can support Power Charge generation with a Blasphemy + Repulsion + Ailith's Chimes setup (at the cost of the Charge Regulation and Ghost Dance slots).",
-        "gearPriority": "A Spiny Talisman with 300+ elemental DPS (guide price: 5–20 Exalted plus 10–20 Exalted of additional investment). Basic gear at 1–2 Exalted per slot. After taking Way of the Stonefist, choose gloves by the mod priority (critical damage → base critical strike chance → attack speed → Onslaught on hit) (source).",
-        "label": "Early Maps (switch to Oil Barrage)",
-        "mainSkill": "Switch to Oil Barrage. At the start of a map, Devour a Hollow Focus bell to gain your first Power Charge, then clear with Oil Barrage. Regularly Devour bells and the corpses of enemies you kill to keep Power Charges up. Place Tempest Bell with Whirling Assault to create more chain / fork starting points.",
+        "label": "Lv21–30",
+        "mainSkill": "Progress on Rend and prepare for the Oil Barrage unlock at Lv31. Oil Barrage requires Lv31, 32 Strength and 32 Intelligence, far earlier than the old Early Maps swap.",
+        "supports": "Grow Rend supports while preparing Oil Barrage supports (Concentrated Area, Elemental Armament II). Ricochet is not used because empowered Oil Barrage does not chain.",
+        "passivePriority": "Advance ascendancies through Hollow Focus Technique, Way of the Stonefist and Runic Meridians. Runic Meridians also helps resistances.",
+        "gearPriority": "Check attribute requirements (32 Strength, 32 Intelligence). Update talisman flat damage and attack speed.",
+        "replaceGear": "Have the talisman and attributes ready before the Lv31 swap.",
+        "caution": "Oil Barrage cannot be used before Lv31. Do not break a stable Rend setup early.",
+        "transitionCondition": "Reach Lv31 and swap to Oil Barrage.",
         "nowActions": [
-          "Devour a bell to gain Power Charges",
-          "Prepare a talisman with 300+ elemental DPS",
-          "Socket Nova Projectiles I into Oil Barrage"
-        ],
-        "passivePriority": "Third ascendancy: Way of the Stonefist. Weapon Set 1 takes attack nodes; Weapon Set 2 takes parry nodes (source). (Refutation cannot be obtained in 1.0, so the nodes around strengthening Refutation will be re-examined in 1.0.)",
-        "replaceGear": "Craft the talisman yourself by identifying rares and using Transmutation / Augmentation / Regal Orbs, or buy it on trade (source). Uncut Skill Gems (Lv14) and Uncut Support Gems (Lv5) drop more often in maps.",
-        "supports": "Oil Barrage: Ricochet II + Fork + Salvo + Nova Projectiles I. Rend: Heightened Charges + Prolonged Duration II + Rage III. Hollow Focus: Cooldown Recovery II + Magnified Area II + Overabundance II. Devour: Blazing Critical + Thrill of the Kill II + Charge Profusion II + Rage III. Tempest Bell: Ancestral Call II + Magnified Area II + Delayed Gratification. Whirling Assault: Practiced Combo + Rage III. Hand of Chayula: Freezing Mark + Elemental Weakness + Mark of Siphoning II. Refutation cannot be obtained in 1.0. The parry-related steps will be checked in 1.0. Wind Dancer: Magnified Area II + Stun III + Enduring Impact II. Ghost Dance: Cooldown Recovery II + Clarity. Use Charge Regulation as a persistent buff.",
-        "transitionCondition": "Reach Lv77+ and be able to upgrade the talisman to 380+ elemental DPS. Anoint the amulet with Thaumaturgic Generator."
+          "Check attribute requirements",
+          "Prepare swap supports",
+          "Update the talisman"
+        ]
       },
       {
-        "caution": "Refutation cannot be obtained in 1.0, so it is not used. The Forgotten Warden's Spirit Vessel setup will be re-examined in 1.0.",
-        "gearPriority": "A talisman with 380+ elemental DPS and +levels to melee / attack skills (10–50 Exalted, optionally 1–2 Divine). Upgrade skill gems with Uncut Skill Gems (Lv17–18). Anoint the amulet with Thaumaturgic Generator. The Forgotten Warden raises survivability substantially. Time-Lost Jewel (critical strike chance and critical damage first) (source).",
-        "label": "Lv77–Late Maps (stronger talisman + defense)",
-        "mainSkill": "Oil Barrage stays the core skill. Pinpoint Critical cannot be obtained in 1.0. This swap step is removed. Put Oil Barrage into Spirit Vessel to raise single-target damage.",
+        "label": "Lv31–40",
+        "mainSkill": "Lv31–45: Oil Barrage + Concentrated Area + Burgeon I + Elemental Armament II. Split clear with Rend and hit single targets with close-range Oil Barrage.",
+        "supports": "Oil Barrage: Concentrated Area, Burgeon I, Elemental Armament II. Ricochet is removed at every stage.",
+        "passivePriority": "Build energy shield/evasion defence. Critical chance comes from gear only, so the tree axes on elemental damage, attack speed and defence.",
+        "gearPriority": "Weapon and gloves for damage, body for defence. Fix negative resistances as they appear.",
+        "replaceGear": "Prioritise talisman flat damage and attack speed updates.",
+        "caution": "Empowered Oil Barrage does not chain, so leave packs to Rend. Do not try to do everything with one setup.",
+        "transitionCondition": "Reach Lv41, ready for Acts 4–6.",
         "nowActions": [
-          "Anoint the amulet with Thaumaturgic Generator",
-          "Pinpoint Critical cannot be obtained in 1.0, so this swap step is removed",
-          "Raise survivability with a chest piece that summons a guardian (Forgotten Warden)"
-        ],
-        "passivePriority": "Fourth ascendancy: Runic Meridians. Fill in critical nodes and raise your critical strike chance. On Time-Lost Jewels prioritize critical strike chance and critical damage (1–2 mods; radius does not matter at this stage) (source).",
-        "replaceGear": "Upgrade each slot to the 5–10 Exalted range. Completing the third and fourth ascendancies is a large power gain, but you may wait until you feel confident (source).",
-        "supports": "On top of the Early Maps setup: Pinpoint Critical cannot be obtained in 1.0, so Oil Barrage does not use it (replacement will be checked in 1.0). Rend adds Perpetual Charge. Hollow Focus adds Prolonged Duration II. Hand of Chayula adds Charged Mark. Refutation cannot be obtained in 1.0, so it is not used. The parry-related steps will be checked in 1.0. Spirit Vessel: Oil Barrage + Potent Exposure + Hulking Minions + Romira's Requital + Amanamu's Tithe.",
-        "transitionCondition": "Move to Endgame once the talisman reaches 490+ elemental DPS with 15%+ critical strike chance, item rarity approaches 150%, and gems are at Lv19–20 with 20% quality."
+          "Swap to Oil Barrage",
+          "Split clear and single target",
+          "Fill resistance holes"
+        ]
       },
       {
-        "caution": "The channeling delay is resolved later by skill speed (source weakness). The build assumes a \"don't get hit\" playstyle, and some enemies such as Abyss monsters need high damage and area coverage (source FAQ).",
-        "gearPriority": "A talisman with 490+ elemental DPS, 15%+ critical strike chance and +skill levels. Aim for 150% item rarity. Boots with 35%+ movement speed, Evasion and Deflect. Upgrade the Forgotten Warden to better rolls. Gems at Lv19–20 with 20% quality (source).",
-        "label": "Endgame (high item rarity)",
-        "mainSkill": "Oil Barrage (Lv20, 20% quality). Power Charge generation becomes increasingly automatic: Thaumaturgic Generator + Way of the Stonefist gloves (Power Charge on critical strike) + Ailith's Chimes on Hollow Focus. On bosses, place Tempest Bell with Whirling Assault to raise single-target damage.",
+        "label": "Lv41–Campaign End",
+        "mainSkill": "Acts 4–6. Clear: Rend / Cross Slash. Single target: close-range Oil Barrage. Keep Power Charges up with Devour.",
+        "supports": "Single-target Oil Barrage map setup: Retreat III, Concentrated Area, Elemental Armament II, Burgeon II, Close Combat II. Add them in stages as sockets allow.",
+        "passivePriority": "Finish all ascendancies. The four axes are Way of the Mountain, Hollow Focus Technique, Way of the Stonefist and Runic Meridians.",
+        "gearPriority": "Bring resistances toward 75% and update talisman and glove damage. Movement speed on boots.",
+        "replaceGear": "Check map gear gaps before finishing the campaign.",
+        "caution": "Resistance penalties stack up. Fill the lowest element first.",
+        "transitionCondition": "Campaign finished; the clear/single-target split is stable.",
         "nowActions": [
-          "Bring critical strike chance close to 100%",
-          "Aim for 150% item rarity",
-          "Upgrade the talisman to 490+ elemental DPS"
-        ],
-        "passivePriority": "Bring critical strike chance close to 100%. Balance Energy Shield with Evasion and Deflect. Fill in area-of-effect jewels (3–4 mod Time-Lost Jewels prioritizing critical strike chance and critical damage, and suffix-effect jewels) (source).",
-        "replaceGear": "Whenever you replace the amulet, always re-anoint Thaumaturgic Generator (strong warning in the source).",
-        "supports": "Oil Barrage: Elemental Armament II. Hollow Focus: Living Lightning II + Culmination II + Ailith's Chimes + Charge Profusion II. Rend adds . Hand of Chayula adds Mark for Death II. Refutation cannot be obtained in 1.0, so it is not used. The parry-related steps will be checked in 1.0. Wind Dancer adds Blind II. Spirit Vessel stays as in Late Maps.",
-        "transitionCondition": "Move to Aspirational once you are ready for long-term goals such as Lv21 gems, Rakiata's Flow and Zarokh's Gift."
+          "Finish the campaign",
+          "Complete single-target supports",
+          "Fill resistance holes"
+        ]
       },
       {
-        "caution": "Aspirational gear is a long-term goal collected over most of a league (source). The spirits are given in English here because their Japanese names could not be confirmed on poe2db.",
-        "gearPriority": "The highest elemental DPS (or physical DPS) talisman you can buy (15%+ critical strike chance, attack speed, +skill levels). Put a Raven-Touched Shard on the helmet and upgrade the amulet anoint from Thaumaturgic Generator to Zarokh's Gift. Keep item rarity at 150%+. Rite of Passage spirits, in priority order: Spirit of the Stag (movement speed, skill speed, added lightning damage) first, then Spirit of the Cat (critical strike chance and evasion), Spirit of the Wolf (movement speed, skill speed, armour break), Spirit of the Owl (Energy Shield and damage), Spirit of the Bear (maximum Life and damage reduction) (source priority order).",
-        "label": "Aspirational (Lv21 gems, long-term goals)",
-        "mainSkill": "Oil Barrage Lv21, 0% quality (when using Rakiata's Flow). Remove Elemental Weakness from Hand of Chayula and remove Oil Barrage from Spirit Vessel (instructions for the Rakiata's Flow setup in the source). You may use Hand of Chayula instead of Pounce. For mapping there is an option to rebuild into a Blasphemy + Repulsion setup.",
+        "label": "Early Maps",
+        "mainSkill": "Early maps. Clear: Rend / Cross Slash. Single target: close-range Oil Barrage. Keep charges with Devour, moving to Pounce + Culmination + Ailith's Chimes in endgame.",
+        "supports": "Rend: Heavy Swing, Rage III, Innervate. Oil Barrage: Nova Projectiles, Salvo, Fork, Hit and Run, Elemental Armament II, per the played guide update.",
+        "passivePriority": "Fill defence and attribute gaps while growing elemental damage and attack speed.",
+        "gearPriority": "Stabilise resistances and defence first, then talisman flat damage/DPS. Crafting bases want item level 75+, ideally an item level 82 Spiny Talisman or similar.",
+        "replaceGear": "If maps melt you, check resistances and life before damage.",
+        "caution": "In 1.0 Ailith's Chimes grants a Power Charge when you consume combo. Until it arrives, run on Devour.",
+        "transitionCondition": "The split and charge upkeep are stable in low-tier maps.",
         "nowActions": [
-          "Raise the main skill to Lv21",
-          "Switch to the Rakiata's Flow setup",
-          "Use separate setups for mapping and for bosses"
-        ],
-        "passivePriority": "Fill critical strike chance and critical damage with 5-mod jewels and 4–5 mod Time-Lost Jewels. Raise jewels to 20% quality (source).",
-        "replaceGear": "Many talismans look higher-DPS because of a Greater Iron Rune; when buying, be careful of numbers that include the rune (source note).",
-        "supports": "Oil Barrage: Rakiata's Flow. Hand of Chayula adds Eternal Mark. Charge Regulation adds Uhtred's Exodus. For mapping, Blasphemy takes Repulsion + Living Lightning II + Culmination II + Ailith's Chimes + Charge Profusion II.",
-        "transitionCondition": "The finished form. From here, progress by adding more mods to jewels, max-rolling each gear piece, and refining the Time-Lost Jewel."
+          "Split clear and single-target setups",
+          "Check resistances and life",
+          "Update the talisman"
+        ]
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "In red maps, add Fork + Salvo + Nova Projectiles I to Oil Barrage and bring in Ailith's Chimes. Single target moves to Flame Breath + Rakiata's Flow. Rakiata's Flow now only supports empowered spells/attacks, and Oil Barrage counts as empowered.",
+        "supports": "Flame Breath: Concentrated Area, Burgeon II, Ambrosia II. Flame Breath needs 1 Power Charge and Rage.",
+        "passivePriority": "Grow critical damage and defence. Critical chance comes from gear only.",
+        "gearPriority": "Melee skill levels, energy shield/evasion, missing resistances. Unique candidates include Surge of the Tide (unique talisman) and Forgotten Warden.",
+        "replaceGear": "If single target lags, review Flame Breath supports and charge upkeep first.",
+        "caution": "Flame Breath depends on Power Charges and Rage. If either drops, single-target damage stalls.",
+        "transitionCondition": "Clear and boss roles are clearly split.",
+        "nowActions": [
+          "Add Ailith's Chimes",
+          "Move single target to Flame Breath",
+          "Check Rage upkeep"
+        ]
+      },
+      {
+        "label": "Endgame (Finished)",
+        "mainSkill": "The finished build splits three ways: Rend for clear, wide Oil Barrage, and Flame Breath for single target. Charges run through Pounce + Culmination + Ailith's Chimes.",
+        "supports": "Finished candidates: Rend with Heavy Swing, Rage III, Innervate; Oil Barrage with Nova Projectiles, Salvo, Fork, Hit and Run, Elemental Armament II; Flame Breath with Concentrated Area, Burgeon II, Ambrosia II.",
+        "passivePriority": "Fill defence and attribute gaps while growing elemental damage, attack speed and critical damage.",
+        "gearPriority": "Talisman: high flat damage/DPS with attack speed and critical stats. Headhunter is an endgame unique candidate but not required.",
+        "replaceGear": "Swap to uniques only while keeping resistances. Update only the slot that fixes the bottleneck.",
+        "caution": "No fixed price or DPS is guaranteed. Build around empowered Oil Barrage not chaining.",
+        "transitionCondition": "After finishing, improve single-target damage, defence and charge upkeep one at a time.",
+        "nowActions": [
+          "Fix the three-way rotation",
+          "Compare talisman flat damage",
+          "Update while keeping resistances"
+        ]
       }
     ],
-    "mainSkill": "Oil Barrage — spends Power Charges to fire chaining, forking Nova projectiles. Generate Power Charges by using Devour on the bells of Hollow Focus or on the corpses of enemies you kill. Level with Frozen Locus + Glacial Cascade early, switch to Storm Wave from Act 2, and swap to Oil Barrage in Early Maps.",
+    "mainSkill": "Oil Barrage",
     "mainSkillTiming": {
-      "available": "Oil Barrage is designed to be switched to in Early Maps (source). Save the Greater Jeweller's Orb guaranteed in Act 4 for Oil Barrage.",
-      "checkedAt": "2026-11-25",
-      "guide": "https://maxroll.gg/poe2/build-guides/oil-barrage-martial-artist-build-guide",
-      "recommendedSwitch": "After finishing the campaign, prepare a Spiny Talisman with 300+ elemental DPS, create Oil Barrage with an Uncut Skill Gem (Lv14), and then switch. The swap needs skill gems and gold for passive / ascendancy respecs (the source notes gold is usually not the bottleneck).",
-      "source": "https://maxroll.gg/poe2/build-guides/oil-barrage-martial-artist-build-guide"
+      "available": "Oil Barrage unlocks at Lv31 with 32 Strength and 32 Intelligence. The 1.0 played guide uses it from Lv31",
+      "checkedAt": "2026-12-14",
+      "guide": "https://mobalytics.gg/poe-2/profile/alohaatft-t1d6tx/builds/26b2ef19-9c8e-4167-9021-20974619f8a7",
+      "recommendedSwitch": "Swap to Oil Barrage at Lv31. The 1.0 shape splits roles: Rend shares clear, while close-range Oil Barrage and Flame Breath handle single target",
+      "source": "https://mobalytics.gg/poe-2/profile/alohaatft-t1d6tx/builds/26b2ef19-9c8e-4167-9021-20974619f8a7"
     },
     "mappingRating": 4,
     "name": "Oil Barrage Martial Artist",
@@ -157,7 +189,7 @@
       "boss": {
         "basis": "Strength",
         "checkedAt": "2026-11-25",
-        "note": "The introduction states \"tremendous single target damage, which is easy to scale.\" Tempest Bell adds another starting point to raise single-target damage. In the 0.5.5 source, Refutation's parry applied a debuff of 50%+ increased damage taken (Refutation cannot be obtained in 1.0). Reaching the Arbiter in about 8 hours is also listed as a strength.",
+        "note": "The introduction calls it tremendous single target damage that is easy to scale. In 1.0 the empowered version no longer chains, so clear and single target are split across setups.",
         "quote": "Oil Barrage also does tremendous single target damage, which is easy to scale.",
         "score": 5,
         "source": "https://maxroll.gg/poe2/build-guides/oil-barrage-martial-artist-build-guide",
@@ -167,7 +199,7 @@
       "damage": {
         "basis": "Strength (emphasized)",
         "checkedAt": "2026-11-25",
-        "note": "The first strength in the source. The introduction also calls it \"tremendous single target damage, which is easy to scale,\" and it grows further with Tempest Bell (the 0.5.5 source also stacked Refutation's debuff, but Refutation cannot be obtained in 1.0).",
+        "note": "Top listed strength. The introduction also calls it tremendous single target damage that is easy to scale. After the 1.0 chain removal, single target is handled at close range and by a separate skill.",
         "quote": "Big Single Target Damage",
         "score": 5,
         "source": "https://maxroll.gg/poe2/build-guides/oil-barrage-martial-artist-build-guide",
@@ -193,84 +225,56 @@
       }
     },
     "reviewedFacts": {
-      "checkedAt": "2026-11-25",
-      "difficulty": "Medium (level with a different setup through the campaign, switch to Oil Barrage in Early Maps; requires keeping Power Charges up and managing Devour on bells and corpses)",
-      "gearDependence": "The talisman's elemental DPS (300+ → 380+ → 490+) and critical strike chance, plus Power Charge generation (Thaumaturgic Generator anoint, Way of the Stonefist gloves, Ailith's Chimes). No unique is mandatory, but the Forgotten Warden is the defensive milestone from Lv77 onward.",
-      "operation": "High (maintain Power Charges by Devouring bells and corpses, place Tempest Bell with Whirling Assault, apply debuffs with Hand of Chayula, Frost Bomb and freeze management on bosses)",
-      "source": "https://maxroll.gg/poe2/build-guides/oil-barrage-martial-artist-build-guide",
-      "ssfNote": "The source's strengths state \"SSF Campaign ~4Hours, Arbiter ~8Hours\" and the leveling guide's strengths list \"SSF Fresh Start Leaguestart Viable.\" Reaching the campaign end in about 4 hours and the Arbiter in about 8 hours is presented as achievable in SSF."
+      "difficulty": "Medium (Lv31 swap, charge upkeep, clear/single-target split)",
+      "operation": "Busy (charge upkeep across a three-skill split)",
+      "gearDependence": "No required unique. Talisman flat damage is the damage base",
+      "source": "https://mobalytics.gg/poe-2/profile/alohaatft-t1d6tx/builds/26b2ef19-9c8e-4167-9021-20974619f8a7",
+      "checkedAt": "2026-12-14"
     },
-    "seoDescription": "PoE2 build guide based on 0.5.5 sources: Oil Barrage Martial Artist skills, supports, gear and passives, from Hollow Palm leveling to Endgame (Rakiata's Flow setup). Enter your current level to see the three things to do now.",
-    "seoTitle": "PoE2 Oil Barrage Martial Artist Build Guide 0.5.5",
+    "seoDescription": "PoE2 1.0 Oil Barrage Martial Artist leveling guide. Swap to Oil Barrage at Lv31, split clear and single-target roles, with ascendancy and talisman/gear priorities from Lv1 to Endgame. Check your next 3 actions by current level.",
+    "seoTitle": "PoE2 Oil Barrage Martial Artist Build Guide 1.0 | Lv31 Swap, Leveling and Gear",
     "slug": "oil-barrage",
     "sources": [
       {
-        "checkedAt": "2026-11-25",
-        "name": "Maxroll: Oil Barrage Martial Artist Build Guide",
-        "type": "Endgame guide (patch 0.5.5, by havoc616, updated September 4, 2026; guide text and embedded planner bl5b6d0w checked directly)",
-        "url": "https://maxroll.gg/poe2/build-guides/oil-barrage-martial-artist-build-guide"
+        "name": "Mobalytics: Alohaa's Oil Barrage Wyvern Martial Artist",
+        "url": "https://mobalytics.gg/poe-2/profile/alohaatft-t1d6tx/builds/26b2ef19-9c8e-4167-9021-20974619f8a7",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas 1.0 played guide (SSF starter)"
       },
       {
-        "checkedAt": "2026-11-25",
-        "name": "Maxroll: Storm Wave Monk Leveling Build Guide",
-        "type": "Leveling source (by havoc616; Hollow Palm route, Lv13 timing and Herald additions checked)",
-        "url": "https://maxroll.gg/poe2/build-guides/storm-wave-monk-leveling-build-guide"
+        "name": "ARPG Central: Alohaa Oil Barrage Wyvern Martial Artist",
+        "url": "https://www.arpgcentral.com/alohaa-path-of-exile-2-oil-barrage-wyvern-martial-artist/",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas 1.0 guide summary"
       },
       {
-        "checkedAt": "2026-11-25",
-        "name": "Maxroll: League Starter Build Tier List (0.5.5, updated November 3, 2026)",
-        "type": "Basis for the A Tier placement (checked directly on 2026-11-25)",
-        "url": "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list"
+        "name": "PoE2DB (JP): Oil Barrage",
+        "url": "https://poe2db.tw/jp/Oil_Barrage",
+        "checkedAt": "2026-12-14",
+        "type": "Japanese database"
       },
       {
-        "checkedAt": "2026-11-25",
-        "name": "poe2db (Japanese): Oil Barrage",
-        "type": "Japanese name and mechanics cross-check (main skill)",
-        "url": "https://poe2db.tw/jp/Oil_Barrage"
-      },
-      {
-        "checkedAt": "2026-11-25",
-        "name": "poe2db (Japanese): Forgotten Warden",
-        "type": "Japanese name and mechanics cross-check (unique chest; the source of Spirit Vessel)",
-        "url": "https://poe2db.tw/jp/Forgotten_Warden"
-      },
-      {
-        "checkedAt": "2026-11-25",
-        "name": "poe2db (Japanese): Spiny Talisman",
-        "type": "Japanese name and mechanics cross-check (talisman base)",
-        "url": "https://poe2db.tw/jp/Spiny_Talisman"
-      },
-      {
-        "checkedAt": "2026-11-25",
-        "name": "poe2db (Japanese): Charge Regulation",
-        "type": "Japanese name and mechanics cross-check (current name of the planner's old Charge Infusion)",
-        "url": "https://poe2db.tw/jp/Charge_Regulation"
-      },
-      {
-        "checkedAt": "2026-11-25",
-        "name": "GGG official: The Third Edict Item Filter Information",
-        "type": "0.3.0 support gem rename list (basis for replacing the planner's old names with the current names)",
-        "url": "https://www.pathofexile.com/forum/view-thread/3828542"
+        "name": "Official patch notes: Content Update 1.0.0",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-14",
+        "type": "Official patch notes"
       }
     ],
     "ssf": true,
     "status": "verified",
     "strengths": [
-      "A league starter that reaches the campaign end in about 4 hours and the Arbiter in about 8 hours even in SSF (listed as a strength in the source).",
-      "Very large single-target damage (source strength: Big Single Target Damage). The source calls Oil Barrage \"tremendous single target damage, which is easy to scale.\"",
-      "Screen-wide clear (source strength: Screen-Wide Clear). Chaining, forking Nova projectiles cover the whole screen.",
-      "Layered defenses (source strength: Layered Defences). A large ES pool + Evasion + Deflect + Wind Dancer + Ghost Dance.",
-      "No unique is mandatory (source). The Forgotten Warden is a useful defensive upgrade while progressing, but it is not required."
+      "Oil Barrage unlocks at Lv31, so the main skill starts during the campaign. The 1.0 played guide is published as an SSF starter.",
+      "In 1.0 Oil Barrage gains 25% of damage as extra lightning damage, and oil exposure improved to -30% (was -20%).",
+      "Clear is Rend / Cross Slash while single target is close-range Oil Barrage and Flame Breath, covering both maps and bosses.",
+      "No unique is required. Weapon and gloves carry damage, body carries defence, and talisman flat damage is the growth path."
     ],
-    "updatedAt": "2026-09-04",
-    "version": "0.5.5",
+    "updatedAt": "2026-12-15",
+    "version": "1.0",
     "weaknesses": [
-      "Built around a \"don't get hit\" playstyle (source weakness: Don't Get Hit Playstyle). You need evasion, positioning and killing from range.",
-      "There is a channeling delay (source weakness). Skill speed resolves it later on.",
-      "The main skill, Oil Barrage, is not usable until Early Maps (source). The campaign is played with a different Frozen Locus + Storm Wave setup.",
-      "The swap needs skill gems, passive / ascendancy respec gold, and a 300+ elemental DPS talisman (source).",
-      "Power Charges must be maintained (source). Damage falls off if you do not regularly Devour bells and corpses. Generation is unstable early while your critical strike chance is low.",
-      "Re-checking for 1.0: this setup assumed 100% critical strike chance, so all critical chance targets were removed and no critical chance target is set in 1.0. Pinpoint Critical cannot be obtained in 1.0. Rakiata's Flow now only supports empowered spells or attacks, and whether Oil Barrage qualifies is unconfirmed. Fists of Stone conversion was nerfed. Hollow Form gained the restriction 'cannot gain Power Charges while active' (whether it hits this build's bell routines is unconfirmed). Tempest Bell's hits before destruction dropped to +5 (was +10)."
+      "Empowered Oil Barrage no longer chains in 1.0 (Cannot Chain). The old one-setup clear plus single target collapses, Ricochet is dropped at every stage, and the played guide reports 15–30% less single-target damage.",
+      "Almost all critical chance nodes were removed from the tree and jewels no longer roll critical chance. The old 100% critical chance design no longer works; rebuild the tree.",
+      "Pinpoint Critical, Rapid Attacks III, Refutation and Branching Fissures are unobtainable in 1.0. Every matching slot in the old setup must be replaced.",
+      "Power Charge upkeep is mandatory: without regularly Devouring bells and corpses, damage stalls. Way of the Stonefist conversion was also nerfed in 1.0."
     ]
   },
   "related": [
