@@ -69,10 +69,10 @@ function assertInlineGuidance(document, build, stageIndex, actionIndex) {
 
   const minion = await openBuild('witch-minion-infernalist', 37);
   const minionGuidance = assertInlineGuidance(minion.document, minion.build, 3, 2);
-  assert.match(minionGuidance.textContent, /Act 3 - Vaal Guard Spectres/);
+  assert.match(minionGuidance.textContent, /起爆仕様/);
   setLevel(minion.page, 42);
   assertInlineGuidance(minion.document, minion.build, 4, 0);
-  assert.match(minionGuidance.textContent, /When do I swap to Vaal Guards/);
+  assert.match(minionGuidance.textContent, /Act4〜キャンペーン終了/);
   setLevel(minion.page, 70);
   assert.equal(minionGuidance.hidden, true);
   assert.equal(minionGuidance.childElementCount, 0);

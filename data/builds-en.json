@@ -3993,173 +3993,166 @@
  },
  "witch-minion-infernalist": {
   "name": "Sniper Minion Infernalist",
-  "seoTitle": "PoE2 Sniper Minion Infernalist Build Guide 0.5.5 | Lv1 to Endgame Leveling",
-  "seoDescription": "PoE2 build guide based on 0.5.5 sources: Sniper Minion Infernalist's summon skills, early leveling, gear and passives from Lv1 to Endgame. Enter your current level to see the three things to do now.",
+  "seoTitle": "PoE2 Sniper Minion Infernalist Build Guide 1.0 | Lv1 to Endgame Leveling",
+  "seoDescription": "PoE2 1.0 Sniper Minion Infernalist leveling guide: the gas-cloud detonator role, ascendancy and passive order, and sceptre and Spirit gear priorities from Lv1 to Endgame. Enter your current level to see the three things to do now.",
   "className": "Witch",
   "ascendancy": "Infernalist",
-  "mainSkill": "Skeletal Sniper / Spectre",
+  "mainSkill": "Skeletal Snipers + Skeletal Arsonist",
   "audience": "Beginners who want to leave attacking to summoned allies and focus on enemy movement and dodging",
-  "difficulty": "Switch summon targets in Act 3 and around Lv67",
+  "difficulty": "Requires switching to a detonator and learning the gas-cloud explosion pattern",
   "budget": "No fixed price",
   "strengths": [
-   "Per-stage sources are published for each Act and Lv67–90 (the Interludes were removed in 1.0).",
-   "Minions handle attacking, so the player can easily focus on watching the boss's movements.",
-   "Gear goals — minion levels, Spirit and defense — are easy to understand.",
-   "PoE Vault's leveling version introduces it as a safe, ranged playstyle that attacks almost automatically.",
-   "About the Endgame Spectre version, PoE Vault introduces it as 'easy to play' with 'very high single-target damage' (a source for 0.5).",
-   "Maxroll (0.5.5 source; re-check needed for 1.0) explicitly states the build works without any unique items.",
-   "Defense specialized in ES can withstand large hits and recover quickly. PoE Vault says it feels 'very durable'."
+   "Minions handle the attacking, so the player can concentrate on boss movement and dodging. Overseas guides describe it as near-automatic attacks with safe ranged positioning.",
+   "No required uniques: a sceptre with minion levels, Spirit, and armour with energy shield and resistances carry the campaign into early maps.",
+   "Gear goals narrow down to minion levels, Spirit and energy shield, which makes upgrade decisions easy.",
+   "In 1.0 Gas Arrow was strengthened (307–876% explosion damage, 4-second cooldown), and pairing it with a detonator is the damage axis."
   ],
   "weaknesses": [
-   "Movement speed is slower than high-speed clearing builds, and minion AI can get stuck in narrow places (PoE Vault also lists minion AI problems as a weakness).",
-   "You need to switch the Spectre setup in Act 3 and around Lv67.",
-   "Later durability depends on gear updates across multiple areas: ES, block and resistances.",
-   "Starting Spectre play requires a certain amount of Spirit (PoE Vault).",
-   "The Lineage support gems used in Endgame are expensive (PoE Vault).",
-   "Re-checking for 1.0: Spectre spell damage is about -55% at gem Lv20. Infernalist was heavily reworked (Pyromantic Pact reworked; Loyal Hellhound's infernal hound is no longer a companion and gained charge/explode commands; Loyal Pack (+2 hounds) and Vassal of K'Tash (Demon Magus summon) added, plus the Infernal Covenant 3-contract multi-choice; Beidat's Gaze/Hand/Will reservation is now 33% of maximum life, was 25%; Bringer of Flame and two other nodes removed). Skeletal Sniper's Gas Arrow cooldown dropped to 4 seconds (was 6s) and Gas Arrow itself was heavily buffed. Bind Spectre's Spirit cost is reduced by up to 35% for low-life, low-damage monsters."
+   "Movement is slower than fast farming builds, and minion AI can jam in narrow places.",
+   "In 1.0 gas clouds explode when hit by a skill with the Detonator tag. Without a detonator in the setup, the damage does not come out.",
+   "Late-game durability depends on updating several stats: energy shield, life and resistances.",
+   "Growing the army needs a certain amount of Spirit, so securing sceptre, chest and amulet drives progress."
   ],
   "gearPriorities": [
-   "Sceptre: increased Spirit, increased minion damage, + levels to all minion skills. Check the Rattling Sceptre from early on (PoE Vault).",
-   "Off-hand: PoE Vault's Endgame Spectre version uses a Focus (ES, + levels to all minion skills). The Maxroll version uses a high-block shield (ES, Life, resistances).",
-   "Helmet and amulet: + levels to all minion skills, ES, Life. Reservation efficiency on the helmet and Spirit on the amulet are also effective (PoE Vault).",
-   "Chest: ES gear with Spirit. Gloves: ES, Life, resistances (PoE Vault). Maxroll also guides getting as much ES as possible on chest, boots, helmet, gloves and amulet.",
-   "Resistances and attributes: do not fix them to specific slots; meet 75% elemental resistances and required attributes with the total across all gear (Maxroll).",
-   "Rings: Life, resistances, minion damage or minion attack / cast speed (PoE Vault).",
-   "No unique is mandatory (Maxroll). The boots Bones of Ullr (reservation efficiency for undead minions) are PoE Vault's top-priority target, and Maxroll also introduces them as useful. If you obtain Exalted / Chaos Orbs during the campaign, there is also a plan to spend them on purchases such as Enfolding Dawn (Maxroll)."
+   "Sceptre: 1) all minion skill levels, 2) Spirit. Choose the Rattling Sceptre base, the only one that grants Skeletal Warriors.",
+   "Helmet and amulet: 1) minion skill levels, 2) energy shield / Spirit, 3) life, 4) resistances. Chest: 1) Spirit, 2) energy shield, 3) life, 4) resistances.",
+   "Gloves, belt, rings: 1) life, 2) energy shield, 3) resistances; judge by totals, not fixed slots. Shield / focus: 1) energy shield, 2) life, 3) resistances.",
+   "Boots: 1) movement speed, 2) energy shield, 3) life, 4) resistances. The candidate unique Bones of Ullr (Lv16) raises reservation efficiency for undead minions and is the top candidate, but keep rare boots if their movement speed and resistance totals are higher.",
+   "Candidate uniques (none required): Enfolding Dawn (shield, defensive), Trenchtimbre (weapon, damage-leaning). Buy in the order minion-level sceptre, Spirit, energy shield and resistances, then unique candidates. Spend spare Spirit on more snipers first."
   ],
   "levelingStages": [
    {
     "label": "Lv1–10",
-    "mainSkill": "Skeletal Sniper + Flame Wall. Use Contagion + Unearth to help with clearing (in 1.0, Skeletal Sniper's Gas Arrow command cooldown dropped to 4 seconds, was 6s, and Gas Arrow itself was heavily buffed, 307–876% explosion, was 147–281%. Sniper-led leveling looks buffed, but the overall rating will be re-checked in 1.0)",
-    "supports": "Skeletal Sniper: Multishot I. Flame Wall: Ignite I. Add Frost Bomb for Exposure.",
-    "passivePriority": "Use the source's per-stage Lvl 5 and Lvl 10 trees in order.",
-    "gearPriority": "Minion skill levels, Spirit, Life, ES, resistances. Also check the Rattling Sceptre.",
-    "replaceGear": "Prioritize comparing sceptres with minion levels or Spirit.",
-    "caution": "Do not miss the Act 1 skill and support reward quests. Do not overspend supports on Contagion and Unearth.",
-    "transitionCondition": "Reach Lv11. You can handle Rares and bosses with the Flame Wall and Sniper combination.",
+    "mainSkill": "Act 1. Progress with Skeletal Snipers, Skeletal Warriors, and Contagion plus Essence Drain. When Skeletal Arsonist arrives at Lv6, give it the gas-cloud detonation job.",
+    "supports": "Multishot I on the snipers. Flame Wall is support: Raging Spirits and added fire damage on arrows.",
+    "passivePriority": "Take the minion-damage base. Guideposts by Lv15: Raw Destruction, Power of the Dead, Emboldening Lead.",
+    "gearPriority": "Minion levels, Spirit, life, energy shield, resistances. Check for a Rattling Sceptre.",
+    "replaceGear": "Compare sceptres with minion levels or Spirit first.",
+    "caution": "A gas cloud does not explode unless a detonator hits it; check that the arsonist warrior is inside the cloud. Killing the King in the Mists grants a Spirit gem.",
+    "transitionCondition": "Reach Lv11 and use the Gas Arrow into detonation pattern.",
     "nowActions": [
-     "Put Multishot I on the Sniper",
-     "Put Ignite I on Flame Wall",
-     "Check the Act 1 reward quests"
+     "Add Skeletal Arsonist at Lv6",
+     "Practice detonating gas clouds",
+     "Look for a sceptre with minion levels"
     ]
    },
    {
     "label": "Lv11–20",
-    "mainSkill": "Continue centered on Skeletal Sniper + Flame Wall",
-    "supports": "Progress to the source's End of Act 1 setup, and keep Frost Bomb for Exposure.",
-    "passivePriority": "Use the End of Act 1 per-stage tree.",
-    "gearPriority": "Minion levels, Spirit, Life, ES, elemental resistances.",
-    "replaceGear": "Check minion levels on sceptre, amulet and helmet, and slots with Spirit.",
-    "caution": "Maintain not only minion count but also the combination with Flame Wall and your own defense.",
-    "transitionCondition": "Reach Lv21. Act 1 rewards collected, and neither minions nor your own resistances are lacking.",
+    "mainSkill": "Keep Skeletal Snipers central. Packs: Gas Arrow, then detonate with the arsonist command. Bosses: refresh Gas Arrow every 4 seconds.",
+    "supports": "Keep Flame Wall as support and prepare Pain Offering to strengthen the minions.",
+    "passivePriority": "Scale minion damage and head toward command strengthening.",
+    "gearPriority": "Minion levels, Spirit, life, energy shield, elemental resistances.",
+    "replaceGear": "Check minion levels on sceptre, amulet and helmet, and the slots that can carry Spirit.",
+    "caution": "The sticking point is Spirit shortage keeping the army small. Hunt Spirit on sceptre, chest and amulet first.",
+    "transitionCondition": "Reach Lv21 with Act 1 rewards collected and resistances not lacking.",
     "nowActions": [
      "Look for gear with minion levels",
-     "Check your total Spirit",
-     "Update Life, ES and resistances"
+     "Check total Spirit",
+     "Upgrade life, energy shield and resistances"
     ]
    },
    {
     "label": "Lv21–30",
-    "mainSkill": "Centered on Skeletal Sniper. Keep the current setup until the Act 3 Spectre switch",
-    "supports": "Use the source's End of Act 2 and Act 3 - Before Spectre Swap setups in order.",
-    "passivePriority": "Progress from the End of Act 2 to the pre-switch Act 3 per-stage tree.",
-    "gearPriority": "Minion levels, Spirit, Life, ES, resistances, movement speed.",
-    "replaceGear": "Before the Spectre switch, avoid exchanges that break the current summon setup.",
-    "caution": "Do not remove the Sniper setup before securing the switch target.",
-    "transitionCondition": "Reach the Vaal Guard Spectre switch point in Act 3, and be able to check the target and the needed gems.",
+    "mainSkill": "Act 2. Take Loyal Hellhound in the first trial to add the Infernal Hound; its command charges and explodes as a single hit on bosses and rare enemies.",
+    "supports": "Pain Offering strengthens minions and raises boss damage. Detonate Dead from Lv22 is detonation insurance where corpses exist.",
+    "passivePriority": "Move into At your Command (command strengthening), Growing Swarm (bigger gas clouds) and Lord of Horrors (less Spirit per minion). Guidepost: about 49 points by Lv40.",
+    "gearPriority": "Minion levels, Spirit, life, energy shield, resistances, movement speed.",
+    "replaceGear": "Avoid swaps that break the current summon setup; update Spirit slots first.",
+    "caution": "In 1.0 the Infernal Hound is no longer a companion; it charges and explodes on command.",
+    "transitionCondition": "Reach Lv31, using detonation and the hound charge in their separate roles.",
     "nowActions": [
-     "Check the End of Act 2 tree",
-     "Prepare for the Act 3 Spectre switch",
-     "Keep the current Sniper setup"
+     "Take Loyal Hellhound in the first trial",
+     "Add Pain Offering",
+     "Upgrade Spirit slots"
     ]
    },
    {
     "label": "Lv31–40",
-    "mainSkill": "Once you reach the Act 3 switch point and have the target and the needed Spirit, gradually switch to Vaal Guard Spectre. If you have not reached it, continue with Skeletal Sniper",
-    "supports": "Use the source's Act 3 - Vaal Guard Spectres setup. For names that cannot be confirmed, the source's display takes priority.",
-    "passivePriority": "Transition to the Act 3 - Vaal Guard Spectres per-stage tree.",
-    "gearPriority": "Minion levels, Spirit, defense, resistances.",
-    "replaceGear": "If you cannot meet the Spectre's needed Spirit, prioritize reviewing Spirit slots.",
-    "caution": "Switch only once the summon target, supports and Spirit are all in place, and do not leave a halfway setup for long.",
-    "transitionCondition": "Reach Lv41. If the Act 3 switch conditions are unmet, keep the Sniper; once met, transition to Vaal Guard Spectre.",
+    "mainSkill": "Act 3. Take Vassal of K'Tash in the second trial so the Demon Magus automatically applies the socketed curse.",
+    "supports": "Socket Elemental Weakness in the Demon Magus. Around Lv33, Sacrificial Lamb II lets the arsonist explode a warrior at any time.",
+    "passivePriority": "Keep scaling command strengthening, gas clouds and Spirit efficiency.",
+    "gearPriority": "Minion levels, Spirit, energy shield, resistances.",
+    "replaceGear": "Securing a Vaal Guard Spectre in Utzaal is also a swap candidate, but move gradually only once the target, Spirit and supports are ready. Staying with snipers also clears the campaign.",
+    "caution": "With curse application automated, stand behind the army and roll only the big attacks.",
+    "transitionCondition": "Reach Lv41 with curse automation and detonation stable.",
     "nowActions": [
-     "Once you reach the Act 3 switch point, secure a Vaal Guard Spectre (if not reached, continue with the Sniper)",
-     "Check the needed Spirit",
-     "Cross-check the post-switch supports against the source"
+     "Take Vassal of K'Tash in the second trial",
+     "Socket a curse in the Demon Magus",
+     "Add Sacrificial Lamb II"
     ],
     "actionGuidance": {
-     "what": "The Vaal Guard Spectre support setup and needed Spirit",
-     "where": "Source guide 'Skill Gems' → 'Act 3 - Vaal Guard Spectres' stage"
+     "what": "A detonator that can explode a warrior at any time with Sacrificial Lamb II",
+     "where": "1.0 guide: detonation rules"
     }
    },
    {
-    "label": "Lv41–Campaign End",
-    "mainSkill": "Continue with Skeletal Sniper until the summon target and needed Spirit are in place in Utzaal, Act 3. After the switch, progress through the campaign with Vaal Guard Spectre as the main minion",
-    "supports": "Before the switch, keep the source's Act 3 - Before Spectre Swap. After the switch, progress in order from Act 3 - Vaal Guard Spectres to End of Act 4 (the Interludes were removed in 1.0).",
-    "passivePriority": "Before the switch use Act 3 - Before Spectre Swap; after the switch use the per-stage trees from Act 3 - Vaal Guard Spectres through End of Act 4 (the Interludes were removed in 1.0).",
-    "gearPriority": "Minion levels, Spirit, Life / ES, gear related to block, resistances.",
-    "replaceGear": "If you die often, check your own armor, shield and resistances before minion damage.",
-    "caution": "If minions lag behind in narrow corridors, change your own position to guide them again.",
-    "transitionCondition": "Campaign finished. You can prepare for the next Spectre switch around Lv67 (the Interludes were removed in 1.0).",
+    "label": "Lv41–Campaign end",
+    "mainSkill": "Act 4 to Act 6. The sniper army is the main force; keep the Infernal Hound charges and Demon Magus curse up. Skeletal Cleric (healing) can join around Lv52.",
+    "supports": "Raging Spirits from Lv10 is extra damage. Add the cleric when Spirit allows.",
+    "passivePriority": "Add Archon of Undeath (army strengthens on command) and thicken energy shield with Pure Energy and Melding. Guidepost: about 82 points by Lv65.",
+    "gearPriority": "Minion levels, Spirit, life and energy shield, resistances, movement speed.",
+    "replaceGear": "If you die often, check your own armour, shield and resistances before minion damage.",
+    "caution": "The sticking point is your own defense. Review energy shield and resistances by slot totals and stay behind the army. Fallen minions revive after 7.5 seconds.",
+    "transitionCondition": "Finish the campaign able to reproduce detonation, curse and hound patterns.",
     "nowActions": [
-     "Keep the Sniper until you secure a Vaal Guard (50 Spirit) in Utzaal, Act 3, and after switching progress Act 4 → Acts 5–6 (the Interludes were removed in 1.0)",
-     "Sort out your own defense and resistances",
-     "Prepare the Lv67 Spectre switch"
+     "Add Skeletal Cleric",
+     "Fix your own defense and resistances",
+     "Upgrade sceptre minion levels"
     ],
     "actionGuidance": {
-     "what": "Reaching Utzaal and a 50 Spirit Vaal Guard. If not reached, continue with Skeletal Sniper",
-     "where": "Source guide 'FAQ' → 'When do I swap to Vaal Guards?' and 'Act 3 - Before Spectre Swap'"
+     "what": "Skeletal Cleric (healing) added around Lv52",
+     "where": "1.0 guide: Act 4 to campaign end"
     }
    },
    {
-    "label": "Early Maps",
-    "mainSkill": "Judge the switch from Vaal Guard Spectre to Powered Zealot around Lv67",
-    "supports": "Use the source's Lvl 67 - Powered Zealot Swap, Lvl 70 and Lvl 75 setups in order.",
-    "passivePriority": "Follow the per-stage trees for Lvl 67, 70 and 75 in order.",
-    "gearPriority": "Minion levels, Spirit, ES, block, elemental resistances, movement speed.",
-    "replaceGear": "If switch conditions are lacking, keep the Vaal Guard setup and update Spirit and defense gear first.",
-    "caution": "Do not release the current summon setup before securing the new Spectre.",
-    "transitionCondition": "Low-Tier maps are stable, and you can decide on the Powered Zealot setup or continuing the current setup.",
+    "label": "Mapping start",
+    "mainSkill": "Early maps. Gas Arrow into detonation is the axis; keep Pain Offering and the curse up.",
+    "supports": "In 1.0 main-gem quality also affects commands, so quality upgrades feed directly into damage.",
+    "passivePriority": "Take Loyal Pack in the third trial to field three Infernal Hounds in total.",
+    "gearPriority": "Minion levels, Spirit, energy shield, resistances, movement speed.",
+    "replaceGear": "Spend spare Spirit on more snipers first.",
+    "caution": "If minions jam in narrow corridors, step back to redraw the army or roll through first to reset positions.",
+    "transitionCondition": "Low-tier maps are stable and damage shortfalls can be split into sceptre, Spirit and detonation refresh.",
     "nowActions": [
-     "Check the Lv67 switch conditions",
-     "Secure the new Spectre first",
-     "Check ES, block and resistances"
+     "Take Loyal Pack",
+     "Raise main-gem quality",
+     "Check energy shield and resistances"
     ]
    },
    {
     "label": "Early Endgame",
-    "mainSkill": "A Spectre setup including Powered Zealot",
-    "supports": "Update in stages to the source's Lvl 80, Lvl 85 and Lvl 90 setups.",
-    "passivePriority": "Use the per-stage trees Lvl 80 → 85 → 90 in order.",
-    "gearPriority": "Minion levels, Spirit, ES, block, resistances, stats that help minions.",
-    "replaceGear": "If defense is lacking, prioritize ES, block and resistances; if clearing is lacking, prioritize minion levels and Spirit.",
-    "caution": "ES Recharge changed in 0.5, so do not assume the old defensive feel.",
-    "transitionCondition": "The per-stage setups around Lv90 are in place, and you can judge damage and defense shortfalls separately.",
+    "mainSkill": "Scale minion damage, minion life and command cooldown recovery while stacking more energy shield.",
+    "supports": "Fix the upkeep of detonator, curse and Pain Offering.",
+    "passivePriority": "Guidepost: about 115 points by Lv90. Scale minion damage and energy shield in order of shortage.",
+    "gearPriority": "Minion levels, Spirit, energy shield, resistances. Adopt candidate uniques such as Bones of Ullr only after comparing totals.",
+    "replaceGear": "If defense is short, prioritize energy shield and resistances; if clear is short, minion levels and Spirit.",
+    "caution": "Setups using Beidat's Will / Hand reserve 33% of life. Judge adoption against Spirit and energy-shield growth.",
+    "transitionCondition": "Damage and defense shortfalls can be judged separately.",
     "nowActions": [
-     "Check in the order Lvl 80 → 85 → 90",
-     "Diagnose defense and minion damage separately",
-     "Check ES Recharge behavior in actual combat"
+     "Scale passives in order of shortage",
+     "Compare candidate uniques by totals",
+     "Diagnose defense and minion damage separately"
     ]
    },
    {
-    "label": "Endgame",
-    "mainSkill": "A Sniper / Spectre army as the main force, with Flame Wall and Exposure support used by situation",
-    "supports": "Compare the source's Day 4, Day 6 and Final Update, and use only the setup that matches your adopted gear stage.",
-    "passivePriority": "Base it on the Final Update for 0.5 tree, adjusted for gear shortfalls.",
-    "gearPriority": "Update minion levels, Spirit, ES, block and resistances in order of shortfall.",
-    "replaceGear": "Do not use fixed prices or DPS; compare one piece at a time that directly addresses your current shortfall.",
-    "caution": "Do not mix the Final Update with mid-stage gear and trees without a plan. Minion AI and visibility remain weaknesses.",
-    "transitionCondition": "After completion, improve the bottlenecks of Spirit, minion damage and your own defense one item at a time.",
+    "label": "Endgame complete",
+    "mainSkill": "The finished form is the sniper army plus detonator plus three Infernal Hounds. The last ascendancy is Infernal Covenant into Covenant of K'Tash.",
+    "supports": "Covenant of K'Tash gives 10–15% more minion damage and energy shield on kill, but drains 5% of energy shield per second while active; use it deliberately before big packs and bosses. Do not pick Covenant of Beidat, which sacrifices all undead minions.",
+    "passivePriority": "Scale minion damage, minion life, command strengthening and energy shield in order of shortage.",
+    "gearPriority": "Update minion levels, Spirit, energy shield and resistances in order of shortage.",
+    "replaceGear": "Compare one slot at a time by what directly fixes the current shortage, not by fixed prices.",
+    "caution": "Mistiming the covenant drains energy shield. Do not build around it being always on.",
+    "transitionCondition": "After completion, improve Spirit, minion damage and your own defense one bottleneck at a time.",
     "nowActions": [
-     "Decide on a single finished stage to adopt",
+     "Take Covenant of K'Tash",
      "Check Spirit and minion levels",
-     "Update ES, block and resistances in order of shortfall"
+     "Upgrade energy shield and resistances in order of shortage"
     ]
    }
   ],
   "ratingEvidence": {
    "beginner": {
-    "note": "Only the conditions that were counted are tied to the sources and per-stage steps. All four conditions could be confirmed in the sources. (0.5.5 evaluation; re-checking for 1.0.)",
+    "note": "Only the conditions that were counted are tied to the sources and per-stage steps. All four conditions could be confirmed in the sources. (an older patch evaluation; re-checking for 1.0.)",
     "verifiedChecks": {
      "earlyMainSkill": {
       "basis": "Referenced the early setup published in the source guide: 'Skeletal Sniper + Flame Wall. Use Contagion + Unearth to help with clearing (in 1.0, Skeletal Sniper's Gas Arrow command cooldown dropped to 4 seconds, was 6s, and Gas Arrow itself was heavily buffed, 307–876% explosion, was 147–281%. Sniper-led leveling looks buffed, but the overall rating will be re-checked in 1.0)'"
@@ -4171,27 +4164,27 @@
       "basis": "PoE Vault (leveling version) Strengths state 'Safe, ranged playstyle.' and 'Allows you to focus on avoiding damage.'"
      },
      "moderateOperation": {
-      "basis": "PoE Vault (Powered Zealot Spectre version, for 0.5) Strengths state 'Easy to play.'"
+      "basis": "PoE Vault (Powered Zealot Spectre version, for an older patch) Strengths state 'Easy to play.'"
      }
     }
    },
    "damage": {
-    "note": "The Strengths list very high single-target damage with an emphasizing word. The source is the Endgame Powered Zealot Spectre version (for 0.5, updated June 24, 2026), and the same statement is also used as the boss basis.",
+    "note": "The Strengths list very high single-target damage with an emphasizing word. The source is the Endgame Powered Zealot Spectre version (for an older patch, updated June 24, 2026), and the same statement is also used as the boss basis.",
     "basis": "Strength (emphasized)",
     "sourceName": "PoE Vault: Infernalist Spectre Build Guide"
    },
    "defense": {
-    "note": "The body text (Build Mechanics and the Ascendancy explanation) explains as a strength that the purely ES-focused defense lets you absorb large hits and recover ES quickly, and that the build feels 'very durable' (a statement in the body text, not the Strengths list). The source is the Endgame Powered Zealot Spectre version, for 0.5.",
+    "note": "The body text (Build Mechanics and the Ascendancy explanation) explains as a strength that the purely ES-focused defense lets you absorb large hits and recover ES quickly, and that the build feels 'very durable' (a statement in the body text, not the Strengths list). The source is the Endgame Powered Zealot Spectre version, for an older patch.",
     "basis": "Strength (emphasized)",
     "sourceName": "PoE Vault: Infernalist Spectre Build Guide"
    },
    "mapping": {
-    "note": "Thy's SSF Minion Infernalist guide (0.5.5, updated September 4, 2026) lists balancing map clearing and bossing as a strength, while listing being slower than most other builds and minions lagging behind as weaknesses. This is the author's evaluation of this leveling / SSF route.",
+    "note": "Thy's SSF Minion Infernalist guide (an older patch, updated September 4, 2026) lists balancing map clearing and bossing as a strength, while listing being slower than most other builds and minions lagging behind as weaknesses. This is the author's evaluation of this leveling / SSF route.",
     "basis": "Both a strength and a weakness",
-    "sourceName": "Mobalytics: Thy's Detailed SSF Minion Infernalist Guide for 0.5.5"
+    "sourceName": "Mobalytics: Thy's Detailed SSF Minion Infernalist Guide for an older patch"
    },
    "boss": {
-    "note": "The Strengths list very high single-target damage with an emphasizing word (the same statement is also used as the damage basis. The source is for 0.5).",
+    "note": "The Strengths list very high single-target damage with an emphasizing word (the same statement is also used as the damage basis. The source is for an older patch).",
     "basis": "Strength (emphasized)",
     "sourceName": "PoE Vault: Infernalist Spectre Build Guide"
    }
@@ -4201,24 +4194,20 @@
   },
   "sources": [
    {
-    "name": "Mobalytics: Detailed SSF Minion Infernalist 0.5.5",
-    "type": "Overseas Lv1–Endgame guide"
-   },
-   {
-    "name": "Mobalytics: Witch Minions Leveling 0.5.5",
+    "name": "Raiddex: Minion Infernalist League Starter (1.0 detonation rules, order, gear priorities)",
     "type": "Overseas leveling guide"
    },
    {
-    "name": "Maxroll: Skeletal Sniper Infernalist Build Guide",
-    "type": "Overseas Endgame guide (patch 0.5.5, updated September 3, 2026)"
+    "name": "Mobalytics: Thy Detailed SSF Minion Infernalist (minion-level and Spirit slots)",
+    "type": "Overseas leveling guide"
    },
    {
-    "name": "PoE Vault: Infernalist Minion Leveling Build",
-    "type": "Overseas leveling guide (for 0.5. Sniper → switch to Vaal Guard Spectre in Utzaal, Act 3)"
+    "name": "Mobalytics: Minion Army Infernalist (unique candidates)",
+    "type": "Overseas Endgame guide"
    },
    {
-    "name": "PoE Vault: Infernalist Spectre Build Guide",
-    "type": "Overseas Endgame guide (Powered Zealot Spectre version, for 0.5, updated June 24, 2026)"
+    "name": "PoE2DB (Japanese): Minions (Japanese names and values)",
+    "type": "Japanese skill data"
    }
   ],
   "changeHistory": [
@@ -4245,23 +4234,26 @@
    },
    {
     "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+   },
+   {
+    "summary": "Rewritten for 1.0: the detonation pattern, order of acquisition, Act-by-Act leveling steps and gear priorities cross-checked against 1.0 overseas guides. Actual-play checking is still to come and the status display is unchanged."
    }
   ],
   "practicalGuide": {
-   "heading": "If you are stuck on minion Spirit shortages or the Spectre switch",
-   "scope": "Cross-checked against the FAQ and gear direction of Thy's 0.5.5 guide. The dynamic support setups for all stages and actual behavior have not been re-verified.",
+   "heading": "If gas clouds do not explode or Spirit runs short",
+   "scope": "Key points cross-checked against 1.0 overseas guides on detonation rules and gear direction.",
    "questions": [
     {
-     "question": "I am Lv37 but cannot switch to Vaal Guard?",
-     "answer": "Level alone does not trigger the switch. The source guide targets the grenade-throwing 50 Spirit Vaal Guard after reaching Utzaal in Act 3. Keep the Skeletal Sniper setup until the target and the needed Spirit are in place."
+     "question": "Why does the gas cloud not explode?",
+     "answer": "In 1.0 a gas cloud explodes when hit by a skill with the Detonator tag. Check that the Skeletal Arsonist warrior is inside the cloud, or that a Detonate Dead corpse is inside it. An ignited enemy touching the cloud is not enough."
     },
     {
      "question": "When minion Spirit is short, which gear should I check?",
-     "answer": "The source guide names the sceptre, amulet and chest as slots that can have Spirit. Compare the needed amount for the summon you want to use against your current gear, and also check minion levels for damage and your own defense."
+     "answer": "The sceptre, amulet and chest are the main slots that can carry Spirit. Compare the needed amount for the summon you want against your current gear, and also check minion levels for damage and your own defense. Bones of Ullr reservation efficiency is another candidate."
     },
     {
-     "question": "Powered Zealot — can I switch as soon as I hit Lv67?",
-     "answer": "The source author gives Lv65–70 as a switch guide, and recommends moving once you have a 5-link and the needed supports. With a 4-link, the author's judgment is to prioritize Vaal Guard. Do not treat level alone as a mandatory condition or a guarantee of the switch."
+     "question": "Must I switch to a Spectre to progress?",
+     "answer": "Staying with snipers also clears the campaign. If switching to a Vaal Guard Spectre, move gradually only once the target, Spirit and supports are ready."
     }
    ]
   }
@@ -4724,8 +4716,8 @@
  },
  "witch-ed-contagion-lich": {
   "name": "ED / Contagion Lich",
-  "seoTitle": "PoE2 ED / Contagion Lich Build Guide 0.5.5 | Lv1 to Endgame Leveling",
-  "seoDescription": "PoE2 build guide based on 0.5.5 sources: ED / Contagion Lich's early leveling, how to use the DoT skills, gear and passives from Lv1 to Endgame. Enter your current level to see the three things to do now.",
+  "seoTitle": "PoE2 ED / Contagion Lich Build Guide 1.0 | Lv1 to Endgame Leveling",
+  "seoDescription": "PoE2 1.0 ED / Contagion Lich leveling guide: the Decay and Withered pattern, ascendancy and passive order, and wand and energy-shield gear priorities from Lv1 to Endgame. Enter your current level to see the three things to do now.",
   "className": "Witch",
   "ascendancy": "Lich",
   "mainSkill": "Essence Drain + Contagion",
@@ -4733,172 +4725,167 @@
   "difficulty": "Low–Medium (with mana management)",
   "budget": "No fixed price",
   "strengths": [
-   "There are per-stage setups from Lv1 to Endgame centered on Contagion and Essence Drain.",
-   "Written guides explain that it easily combines clearing regular enemy packs with safe positioning.",
-   "Setups are presented separately for the campaign, T1–T15, full-life and low-life versions.",
-   "Maxroll (0.5.5 source; re-check needed for 1.0) lists as pros 'SSF campaign in about 5 hours, Arbiter in about 10 hours', 'very strong area clear' and 'a large ES pool'.",
-   "The clear is exhilarating, and you can fight with a safe, ranged playstyle (PoE Vault)."
+   "No required uniques to finish the Acts; buy uniques in the order that makes life easiest.",
+   "Contagion into Essence Drain melts packs while you keep walking, combining area clear with safe positioning.",
+   "The new 1.0 mechanic Decay can be applied and then consumed by Soul Extraction for a boss hit.",
+   "A large energy-shield pool and recharge let recovery continue while packs melt."
   ],
   "weaknesses": [
-   "Using multiple skills makes mana consumption heavy.",
-   "In single-target fights, operations with different roles increase: Bonestorm, Dark Effigy, Despair and more.",
-   "The low-life version has many requirements, so do not partially mix it in from the early game.",
-   "It assumes a playstyle that does not get hit (Maxroll's con: 'Don't Get Hit Playstyle').",
-   "Damage depends heavily on whether you can obtain or craft a decent weapon, and damage over time takes time to take effect (PoE Vault).",
-   "Single-target fights are mediocre, and scaling and burst damage are modest. Damage depends on the performance of the wand and focus (Gamerch).",
-   "Re-checking for 1.0: new mechanic 'Decay' was added. Chaos skills such as Contagion, Essence Drain and Profane Ritual apply Decay, and Soul Extraction and others consume it. 12 Decay passives were added. Contagion now spreads poison to one enemy at a time in range (was: all enemies) and its area is 20% more (was 50%). Ravenous Swarm was buffed (+40% swarm attack speed, no longer expires, adds 3–127 armour break at Lv4–20). Wand/focus spell damage is now multiplicative (wand up to 52–57%, focus up to 20–21%). New suffixes 'of Rot / of Putrification' (raise Decay) are gear candidates. The Withered debuff changed in 1.0 to '5% increased damage taken from damage over time (up to 10 stacks)' (was: 5% increased chaos damage taken). This is a favourable direction for boss fights that use Wither, but how it affects the rotation will be checked in 1.0."
+   "Several skills make mana costs heavy. Zenith only works at 90% mana or above.",
+   "Single-target damage ramps slowly and depends on chaos skill levels on wand and focus.",
+   "In 1.0 Contagion spreads the poison of a killed target to one enemy at a time in range, and its area is 20% more (was 50%). Grouping enemies before casting matters.",
+   "The build assumes not getting hit; short chaos resistance or slow energy-shield recharge causes sudden deaths."
   ],
   "gearPriorities": [
-   "Campaign: + chaos / spell / projectile skill levels on wand, focus and amulet. Gear with Life, ES and resistances, and boots with 20–30% movement speed (Maxroll).",
-   "Weapon importance is high: PoE Vault lists as a weakness that damage depends heavily on whether you can obtain or craft a decent weapon. For the wand: + Chaos Spell Skills, Spell Damage, Cast Speed.",
-   "After the campaign: update weak slots at shops and gambling vendors, and first secure the resistance caps (Maxroll).",
-   "From maps onward: update ES gear, and aim for 100% item rarity early. For jewels, increased maximum ES %, and at least one '% of maximum Mana recovered on Kill' for mana sustain (Maxroll).",
-   "Spirit: the Maxroll-derived condition that using Convalescence and Ravenous Swarm together requires 'a total of +50 Spirit on amulet and chest' could not be re-confirmed, as the source guide could not be obtained.",
-   "Endgame: + levels to all skills, ES, item rarity, high movement speed boots, Lv20–21 gems with 20% quality. The low-life version equips the unique Atziri's Disdain early after taking Eternal Life (Maxroll).",
-   "No unique is mandatory (Maxroll)."
+   "Wand: 1) chaos skill levels, 2) chaos / spell damage (more), 3) cast speed. Weapon physical damage does nothing. Focus: 1) chaos skill levels, 2) chaos / spell damage, 3) high energy shield, 4) cast speed.",
+   "Amulet: 1) chaos skill levels, 2) maximum energy shield, 3) increased maximum energy shield, 4) spell damage / cast speed. Reverberation (spread area) is the standard anointment candidate.",
+   "Chest: 1) high energy shield, 2) resistances, 3) maximum life (Spirit helps auras). The chest is the biggest energy-shield source.",
+   "Rings: 1) chaos damage, 2) cast speed, 3) resistances, 4) maximum life; while mana is tight, prioritize mana regeneration rate and maximum life. Gloves, boots, belt: 1) high energy shield, 2) resistances, 3) maximum life. Secure 20–30% movement speed on boots first.",
+   "Jewels: 1) increased maximum energy shield, 2) spell / chaos damage, 3) cast speed, 4) mana regeneration / stun threshold. At least one \"recover mana on kill\" jewel stabilizes mana. Cap the three elemental resistances and push chaos resistance toward the cap.",
+   "Candidate uniques (none required): Atziri's Disdain (helmet) is the top candidate and comes alive with Eternal Life. A Chiming Staff (Sigil of Power) goes on weapon set 2. Split shopping into wand, focus and amulet for damage and chest energy shield for defense."
   ],
   "levelingStages": [
    {
     "label": "Lv1–10",
-    "mainSkill": "Contagion. For single target, transition from Volcano to Essence Drain",
-    "supports": "Unleash on Contagion. Once you obtain Essence Drain, Swift Affliction I and Zenith I.",
-    "passivePriority": "Use the written guide's ACT 1 stage tree. Check exact node names at the publishing source.",
-    "gearPriority": "+ Chaos Spell Skills, Spell Damage. For armor, maximum Life, cold resistance, movement speed.",
-    "replaceGear": "Compare weapons that do not extend chaos spells and boots with no movement speed.",
-    "caution": "Do not try to kill single targets with Contagion alone; use Volcano or Essence Drain.",
-    "transitionCondition": "Reach Lv11. You can use Contagion and single-target skills by role.",
+    "mainSkill": "Act 1. Spread packs with Contagion, cover single targets with Entangle and Volcano, and hand pack clear to Essence Drain once obtained.",
+    "supports": "Unleash on Contagion. After Essence Drain, head toward Swift Affliction and Zenith.",
+    "passivePriority": "Take chaos damage first. Potent Incantation into Lingering Horror / Void affects all three main skills, so it comes first.",
+    "gearPriority": "Chaos skill levels, spell damage. Armour: maximum life, cold resistance, movement speed.",
+    "replaceGear": "Compare weapons that do not scale chaos spells and boots without movement speed.",
+    "caution": "Contagion is weak against a lone boss with nothing to spread to. Switch to single-target skills.",
+    "transitionCondition": "Reach Lv11 and use Contagion and single-target skills in their separate roles.",
     "nowActions": [
      "Put Unleash on Contagion",
-     "Once you obtain Essence Drain, use it for single target",
-     "Check Life, cold resistance and movement speed"
+     "Use Essence Drain for single targets",
+     "Check life, cold resistance and movement speed"
     ]
    },
    {
     "label": "Lv11–20",
-    "mainSkill": "Essence Drain + Contagion. Add Bonestorm for single target",
-    "supports": "Magnified Area I on Contagion. Burgeon I and Zenith I on Bonestorm.",
-    "passivePriority": "Progress from the late ACT 1 to the ACT 2 per-stage tree. Check proper names in the written sources.",
-    "gearPriority": "+ Chaos Spell Skills, Spell Damage, Cast Speed, Life, resistances.",
-    "replaceGear": "If damage is lacking, prioritize the wand; if defense is lacking, the chest and boots.",
-    "caution": "For regular enemies use Contagion into Essence Drain; for strong enemies also use Bonestorm.",
-    "transitionCondition": "Reach Lv21. You can use skills separately for regular and strong enemies.",
+    "mainSkill": "Essence Drain plus Contagion. Adding Bonestorm around Lv14 stabilizes campaign bosses.",
+    "supports": "Magnified Area and Rapid Casting direction on Contagion. Keeping Contagion and Despair gem levels low reduces mana costs.",
+    "passivePriority": "Take Heavy Buffer partway through Act 2 to set up how damage is taken.",
+    "gearPriority": "Chaos skill levels, spell damage, cast speed, life, resistances.",
+    "replaceGear": "If damage is short, the wand; if defense is short, chest and boots.",
+    "caution": "The sticking point is running out of mana. Upgrade the mana flask and do not over-level Contagion.",
+    "transitionCondition": "Reach Lv21 and switch skills between normal and tough enemies.",
     "nowActions": [
-     "Practice the order of ED and Contagion",
-     "Set Bonestorm for strong enemies",
-     "Compare the wand's chaos spell performance"
+     "Fix the Contagion into Essence Drain order",
+     "Set Bonestorm up for tough enemies",
+     "Compare wand chaos skill levels"
     ]
    },
    {
     "label": "Lv21–30",
-    "mainSkill": "Essence Drain + Contagion + Bonestorm",
-    "supports": "Corrosion on Ravenous Swarm, or Prolonged Duration I on Withering Presence.",
-    "passivePriority": "Use the written guide's ACT 2 to ACT 3 stage tree.",
-    "gearPriority": "Chaos spell levels, spell damage, cast speed, Life, resistances.",
-    "replaceGear": "Update the old wand and resistance-lacking armor one piece at a time.",
-    "caution": "For bosses, a procedure is shown to supplement Wither with Chaos Bolt from a Withered Wand (a 0.5.5 procedure; whether it still applies in 1.0 is unconfirmed).",
-    "transitionCondition": "Reach Lv31. You can use boss debuffs and Bonestorm.",
+    "mainSkill": "Act 2 to Act 3. Take Soulless Form in the first trial; mana regeneration then scales with maximum life.",
+    "supports": "Dark Effigy is basically two copies with Increase Limit. Its mana cost fell 70% in 1.0, making it easier to place.",
+    "passivePriority": "Move through Dark Entries into Pure Chaos / Wither Away. In 1.0 Withered is 5% increased damage over time taken, up to 10 stacks, so stacking it on bosses scales further.",
+    "gearPriority": "Chaos skill levels, spell damage, cast speed, life, resistances.",
+    "replaceGear": "Update the old wand and resistance-short armour one slot at a time. Keeping maximum-life gear is itself mana counterplay.",
+    "caution": "Keep to one curse until Whispers of Doom is taken.",
+    "transitionCondition": "Reach Lv31 and use boss weakening plus Dark Effigy.",
     "nowActions": [
-     "Check your boss Wither method",
-     "Cross-check Bonestorm's supports",
-     "Fix resistance shortfalls one element at a time"
+     "Take Soulless Form in the first trial",
+     "Field two Dark Effigies",
+     "Fix resistance gaps one element at a time"
     ]
    },
    {
     "label": "Lv31–40",
-    "mainSkill": "Essence Drain + Contagion. Prepare Dark Effigy and Despair",
-    "supports": "Use the displayed setups for ACT 3 to ACT 4. Check unconfirmed names in the written guide.",
-    "passivePriority": "Transition to the ACT 3/4 stage tree.",
-    "gearPriority": "Chaos spell levels, cast speed, Life, Energy Shield, resistances.",
-    "replaceGear": "If the main skill does not grow, the wand; if you die often, armor.",
-    "caution": "Dark Effigy and Despair are for strong enemies. You do not need to use everything on every regular enemy.",
-    "transitionCondition": "Reach Lv41. You can separate clearing and strong-enemy operations.",
+    "mainSkill": "Act 3. Dark Effigy, Despair and Blasphemy come together. Take Eternal Life in the second trial.",
+    "supports": "Despair is cast manually on bosses with Cursed Ground and Heightened Curse. Add Blasphemy plus Temporal Chain after securing 60 Spirit.",
+    "passivePriority": "Whispers of Doom (keystone) unlocks two curses; in exchange, curse application becomes slower.",
+    "gearPriority": "Chaos skill levels, cast speed, life, energy shield, resistances.",
+    "replaceGear": "After Eternal Life, buying Atziri's Disdain is the top priority. If Spirit is short, start by casting Temporal Chain manually.",
+    "caution": "Dark Effigy and Despair are for tough enemies; normal enemies do not need everything every time.",
+    "transitionCondition": "Reach Lv41 and separate farming and tough-enemy controls.",
     "nowActions": [
-     "Prepare Dark Effigy for strong enemies",
-     "Check Despair's role",
-     "Separate wand and armor shortfalls"
+     "Take Eternal Life in the second trial",
+     "Take Whispers of Doom",
+     "Look for Atziri's Disdain"
     ]
    },
    {
-    "label": "Lv41–Campaign End",
-    "mainSkill": "Essence Drain + Contagion. Dark Effigy + Despair for strong enemies",
-    "supports": "Use the written guide's ACT 4 to Endgame transition setup.",
-    "passivePriority": "Use the ACT 4 to Endgame stage tree.",
-    "gearPriority": "Chaos spell levels, cast speed, Life / ES, each resistance, movement speed.",
-    "replaceGear": "Prioritize resistance shortfalls at campaign end, then the wand.",
-    "caution": "Do not break the campaign setup before moving to the full-life version.",
-    "transitionCondition": "Campaign finished. You can check the full-life setup for T1 maps.",
+    "label": "Lv41–Campaign end",
+    "mainSkill": "Act 4 to Act 6. Packs: Contagion, Essence Drain, walk to the next pack. Bosses: Despair, Essence Drain, two Dark Effigies, Sigil of Power, Soul Extraction.",
+    "supports": "Essence Drain heads toward Chain, Zenith, Swift Affliction and Chaos Mastery. Soul Extraction consumes Decay, so apply Decay with Essence Drain first.",
+    "passivePriority": "Add Decay notables such as Apostle of Decay, Necrolyte and Crypt Acolyte first. Complete energy-shield recovery with Essence Infusion and Quick Response.",
+    "gearPriority": "Chaos skill levels, cast speed, life / energy shield, resistances, movement speed.",
+    "replaceGear": "At campaign end, fix resistance gaps first, then the wand.",
+    "caution": "If energy shield empties quickly, do not rush Eldritch Empowerment; first build the energy-shield total and recharge (guideposts: about 1 second delay, 1,000+ per second).",
+    "transitionCondition": "Finish the campaign and check the T1 map setup.",
     "nowActions": [
-     "Complete the campaign setup",
-     "Check each resistance and Life / ES",
-     "Open the full-life version for T1"
+     "Add Soul Extraction for bosses",
+     "Check resistances and life / energy shield",
+     "Add Decay passives"
     ]
    },
    {
-    "label": "Early Maps",
-    "mainSkill": "Essence Drain + Contagion + Dark Effigy + Despair",
-    "supports": "Use the written displayed setup for T1–T15.",
-    "passivePriority": "Transition to the T1–T15 full-life stage tree.",
-    "gearPriority": "Life / ES, resistances, chaos spell levels, cast speed, mana sustain.",
-    "replaceGear": "If you get killed, check armor; if clearing is slow, check the wand and supports first.",
-    "caution": "If you feel mana shortages, check the skill rotation and sustain before damage upgrades.",
-    "transitionCondition": "You can stably clear low-Tier maps and reproduce the boss operations.",
+    "label": "Mapping start",
+    "mainSkill": "Early maps. Essence Drain plus Contagion for farming; Dark Effigy plus Despair for tough enemies.",
+    "supports": "Add Withering Presence as a Withered source.",
+    "passivePriority": "Use about 1 second recharge delay and 1,000+ per second as guideposts; if short, Dependable Ward / Refocus direction is also a candidate.",
+    "gearPriority": "Life / energy shield, resistances, chaos skill levels, cast speed, mana sustain.",
+    "replaceGear": "If you get killed, check armour and chaos resistance; if clear is slow, wand and focus chaos skill levels first.",
+    "caution": "Most sudden deaths come from short chaos resistance and slow energy-shield recharge.",
+    "transitionCondition": "Farm low-tier maps stably and reproduce the boss controls.",
     "nowActions": [
-     "Align to the full-life setup for T1",
-     "Check resistances and Life / ES",
+     "Push chaos resistance toward the cap",
+     "Upgrade chest energy shield",
      "Test mana sustain in long fights"
     ]
    },
    {
     "label": "Early Endgame",
-    "mainSkill": "Essence Drain + Contagion for clearing, Dark Effigy + Despair for strong enemies",
-    "supports": "Base it on the T1–T15 full-life version and update only what is lacking.",
-    "passivePriority": "Use the full-life Endgame stage tree.",
-    "gearPriority": "Chaos spell levels, spell damage, cast speed, defense, mana sustain.",
-    "replaceGear": "Update starting from the single most lacking piece among damage, defense and mana.",
-    "caution": "Do not partially transition before the low-life version's requirements are met.",
-    "transitionCondition": "Progression through T1–T15 is stable on the full-life version.",
+    "mainSkill": "Use the full-life form as the base and update only the shortages.",
+    "supports": "Bring Essence Drain and Contagion links toward the finished form. Zenith only works at 90% mana or above, so fix mana first if it drains quickly.",
+    "passivePriority": "Weapon set 1 (everyday) takes chaos damage; set 2 takes curse passives that strengthen Despair. Sigil of Power is used from the Chiming Staff on weapon set 2.",
+    "gearPriority": "Chaos skill levels, spell damage, cast speed, defense, mana sustain.",
+    "replaceGear": "Update the single most lacking slot among damage, defense and mana.",
+    "caution": "Do not half-move to the low-life form before its requirements are ready.",
+    "transitionCondition": "Map progression is stable in the full-life form.",
     "nowActions": [
-     "Check the full-life version's shortfalls",
-     "Evaluate damage, defense and mana separately",
-     "Read the low-life transition conditions first"
+     "Check full-life shortages",
+     "Judge damage, defense and mana separately",
+     "Read the low-life transition requirements first"
     ]
    },
    {
-    "label": "Endgame",
-    "mainSkill": "Essence Drain + Contagion. A strong-enemy set according to the adopted version",
-    "supports": "Align the whole setup to either full-life or low-life.",
-    "passivePriority": "Use only the tree of the Endgame version you adopt.",
-    "gearPriority": "The chaos spell performance, defense, cast speed and mana sustain the adopted version requires.",
-    "replaceGear": "Do not use fixed prices; compare pieces that address your current shortfall under the same conditions.",
-    "caution": "Do not partially mix full-life and low-life.",
-    "transitionCondition": "The adopted version's main skill, defense and mana sustain work as intended.",
+    "label": "Endgame complete",
+    "mainSkill": "Align the whole setup to either the full-life or the low-life form.",
+    "supports": "Align all links of the chosen form. Increased Withered effect is a boss-damage candidate.",
+    "passivePriority": "Use only the chosen finished form passives. Reverberation (spread area) is the standard amulet anointment, with damage and defense candidates also available.",
+    "gearPriority": "The chaos skill levels, energy shield, cast speed and mana sustain the chosen form requires.",
+    "replaceGear": "Compare slots that fix the current shortage under equal conditions, without fixed prices.",
+    "caution": "Do not half-mix full-life and low-life.",
+    "transitionCondition": "The chosen form runs its main skills, defense and mana sustain as intended.",
     "nowActions": [
      "Decide full-life or low-life",
-     "Align gear and tree to the adopted version",
-     "Update mana and defense shortfalls one at a time"
+     "Align gear and passives to the chosen form",
+     "Update mana and defense gaps one at a time"
     ]
    }
   ],
   "ratingEvidence": {
    "beginner": {
-    "note": "The route's source guide DEADRABB1T (0.5.5, updated September 27, 2026) lists simplicity of operation as a strength. Together with the condition of using the main skills from the early game, this is based on the range that could be confirmed. The Maxroll statements about SSF are from the previous confirmation record, and the original text could not be re-obtained in this audit. (0.5.5 evaluation; re-checking for 1.0.)",
+    "note": "The route's source guide DEADRABB1T (an older patch, updated September 27, 2026) lists simplicity of operation as a strength. Together with the condition of using the main skills from the early game, this is based on the range that could be confirmed. The Maxroll statements about SSF are from the previous confirmation record, and the original text could not be re-obtained in this audit. (an older patch evaluation; re-checking for 1.0.)",
     "verifiedChecks": {
      "earlyMainSkill": {
       "basis": "Referenced the early setup published in the source guide: 'Contagion. For single target, transition from Volcano to Essence Drain'"
      },
      "ssfConfirmed": {
-      "basis": "Maxroll (0.5.5 source; re-check needed for 1.0) pros state 'SSF Campaign ~5Hours, Arbiter ~10 Hours', and the leveling guide's pros state 'SSF Fresh Start Leaguestart Viable'"
+      "basis": "Maxroll (an older patch source; re-check needed for 1.0) pros state 'SSF Campaign ~5Hours, Arbiter ~10 Hours', and the leveling guide's pros state 'SSF Fresh Start Leaguestart Viable'"
      },
      "noDodgeRequirement": {
       "basis": "PoE Vault's Strengths state 'Safe, ranged playstyle.'"
      },
      "moderateOperation": {
-      "basis": "DEADRABB1T's ED Contagion Lich guide (0.5.5, updated September 27, 2026) Strengths state 'Simplicity'."
+      "basis": "DEADRABB1T's ED Contagion Lich guide (an older patch, updated September 27, 2026) Strengths state 'Simplicity'."
      }
     }
    },
    "damage": {
-    "note": "The Weaknesses list that damage depends heavily on the weapon and that damage over time needs time to ramp up. No statement of damage as a strength could be confirmed. The source is the leveling version (for 0.5.1).",
+    "note": "The Weaknesses list that damage depends heavily on the weapon and that damage over time needs time to ramp up. No statement of damage as a strength could be confirmed. The source is the leveling version (for an older patch.1).",
     "basis": "Weakness",
     "sourceName": "PoE Vault: Witch Chaos Leveling Build"
    },
@@ -4913,7 +4900,7 @@
     "sourceName": "Maxroll: Essence Drain Lich Build Guide"
    },
    "boss": {
-    "note": "In the rating section, single-target is called 'mediocre' in contrast to its strength against groups (for 0.5.5, updated September 18, 2026). The same page's weaknesses also state 'scaling and burst damage are modest', and the star rating is 'Bossing ★☆☆'.",
+    "note": "In the rating section, single-target is called 'mediocre' in contrast to its strength against groups (for an older patch, updated September 18, 2026). The same page's weaknesses also state 'scaling and burst damage are modest', and the star rating is 'Bossing ★☆☆'.",
     "basis": "Weakness",
     "sourceName": "Gamerch: Chaos Lich gear and tree",
     "quote": "Mediocre against single targets, but very strong against groups"
@@ -4921,24 +4908,20 @@
   },
   "sources": [
    {
-    "name": "Mobalytics: Chaos DoT Lich Starter",
-    "type": "Overseas written leveling / Endgame guide"
+    "name": "Mobalytics: [1.0] ED Contagion Lich League Starter (updated December 14, 2026)",
+    "type": "Overseas leveling and Endgame guide"
    },
    {
-    "name": "Maxroll: Essence Drain Lich Build Guide",
-    "type": "Overseas Endgame guide (patch 0.5.5, updated September 4, 2026. The pros explicitly state SSF times for the campaign and the Arbiter)"
+    "name": "ConquestCapped: Essence Drain Lich Build (1.0)",
+    "type": "Overseas leveling guide"
    },
    {
-    "name": "Maxroll: Essence Drain Lich Leveling Build Guide",
-    "type": "Overseas leveling guide (patch 0.5.5, updated September 4, 2026. The pros state 'SSF Fresh Start Leaguestart Viable')"
+    "name": "Exiled Ascendants: Essence Drain Lich Leveling Guide",
+    "type": "Overseas leveling guide"
    },
    {
-    "name": "PoE Vault: Witch Chaos Leveling Build",
-    "type": "Overseas leveling guide (Essence Drain + Contagion setup. For 0.5.1, updated June 4, 2026)"
-   },
-   {
-    "name": "Gamerch: Chaos Lich gear and tree",
-    "type": "Japanese strategy reference (a Lich centered on Contagion and Essence Drain. For 0.5.5, updated September 18, 2026)"
+    "name": "poe.ninja: Lich character example (keystone and support setup in practice)",
+    "type": "Ladder record"
    }
   ],
   "changeHistory": [
@@ -4956,6 +4939,9 @@
    },
    {
     "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+   },
+   {
+    "summary": "Rewritten for 1.0: the new mechanic and Withered pattern, order of acquisition, Act-by-Act leveling steps and gear priorities cross-checked against 1.0 overseas guides and ladder records. Actual-play checking is still to come and the status display is unchanged."
    }
   ]
  },
@@ -4978,135 +4964,140 @@
    },
    {
     "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+   },
+   {
+    "summary": "Rewritten for 1.0: detonation order, order of acquisition, Act-by-Act leveling steps, and gear and quality priorities cross-checked against 1.0 overseas guides. Actual-play checking is still to come and the status display is unchanged."
    }
   ],
   "className": "Mercenary",
-  "difficulty": "Medium (multiple grenades)",
+  "difficulty": "Medium (detonation order of several grenades)",
   "gearPriorities": [
-   "Crossbow: physical / elemental damage, projectile levels",
-   "Gloves and rings: added damage, Life, resistances",
-   "Armour pieces: Armour, Life, resistances, boot movement speed"
+   "Crossbow: 1) increased physical damage %, 2) flat physical / elemental damage, 3) projectile skill levels, 4) attack speed. Upgrade guideposts: Lv4 Taut, Lv10 Sturdy, Lv33 Bombard, Lv59 Cannonade; the Lv33 and Lv59 bases add one projectile to grenade skills.",
+   "Gloves: 1) flat physical / elemental damage, 2) maximum life, 3) resistances, 4) attack speed. Rings: 1) flat damage, 2) maximum life, 3) resistances, 4) attributes. Amulet: 1) projectile skill levels, 2) Spirit / attributes.",
+   "Boots: 1) movement speed, 2) maximum life, 3) resistances; 20% movement speed while leveling, 30% plus cooldown recovery late. Chest and helmet: 1) maximum life, 2) high armour, 3) resistances. Belt: 1) maximum life, 2) Strength, 3) resistances.",
+   "Quality priority: Explosive Grenade (20% quality gives +2 projectiles), then Cluster Grenade, then Gas Grenade. Spend Gemcutter's Prisms in this order.",
+   "Candidate uniques (none required): Redemption crossbow (cooldown recovery and added projectile), Constricting Command helmet. Completing crossbow upgrades and 20% quality raises damage more than expensive uniques. Buy in the order level-appropriate crossbow, movement-speed boots, resistance and life rares, then quality."
   ],
   "levelingStages": [
    {
-    "caution": "Use Explosive Grenade as the main skill, and use Frost Bomb for Exposure.",
-    "gearPriority": "Crossbow physical / elemental damage, projectile levels. Boot movement speed, added damage on gloves and rings.",
+    "caution": "The sticking points are damage and mana. Update the mana flask often and hunt movement-speed boots and flat-damage gear in shops.",
+    "gearPriority": "Crossbow physical / elemental damage and projectile levels. Boot movement speed; flat damage on gloves and rings.",
     "label": "Lv1–10",
-    "mainSkill": "Explosive Grenade. Frost Bomb and Flash Grenade as support.",
+    "mainSkill": "Act 1. Make Explosive Grenade with the first skill gem and cover cooldowns with Fragmentation Rounds and Crossbow Shot. Frost Bomb exposure helps boss fights.",
     "nowActions": [
-     "Attach supports to Explosive Grenade",
-     "Compare crossbow damage",
-     "Look for boots with movement speed"
+     "Make Explosive Grenade",
+     "Move to the Lv4 crossbow",
+     "Look for movement-speed boots"
     ],
-    "passivePriority": "ACT 1 stage tree. The priority nodes confirmed in writing are Demolitionist and Grenadier.",
-    "replaceGear": "Prioritize the old crossbow and boots without movement speed.",
-    "supports": "Explosive Grenade: Multishot + Elemental Armament. Flash Grenade: Multishot.",
-    "transitionCondition": "Reach Lv11. You can use Explosive Grenade and the support skills by role."
+    "passivePriority": "Head for the grenade notables. Order guidepost: Remorseless, Volatile Catalyst, Grenadier, Repeating Explosives. Grenadier (+1 grenade cooldown use) is top priority class.",
+    "replaceGear": "Move to a Taut Crossbow at Lv4. Do not spend high currency on a weak base.",
+    "supports": "Explosive Grenade toward Multishot plus Elemental Armament.",
+    "transitionCondition": "Reach Lv11 and use Explosive Grenade and supports in their separate roles."
    },
    {
-    "caution": "Do not add new grenades all at once; add them after confirming their roles.",
-    "gearPriority": "Crossbow, added damage on gloves and rings, Life, resistances, movement speed.",
+    "caution": "Do not add new grenades all at once; check each role. Place Gas Grenade where the boss will move to.",
+    "gearPriority": "Crossbow, flat damage on gloves and rings, life, resistances, movement speed.",
     "label": "Lv11–20",
-    "mainSkill": "Explosive Grenade + Flash Grenade. Gas Grenade once obtained.",
+    "mainSkill": "The sluggish Act 2 period. Adding Flash Grenade, Gas Grenade and Herald of Ash stabilizes farming.",
     "nowActions": [
-     "Confirm Flash Grenade's role",
-     "Try Gas Grenade once obtained",
-     "Review the crossbow and resistances"
+     "Check the Flash Grenade role",
+     "Try Gas Grenade",
+     "Move to the Lv10 crossbow"
     ],
-    "passivePriority": "Progress to the ACT 2 stage tree and check the path toward Repeating Explosives.",
-    "replaceGear": "If damage is lacking, the crossbow; if defense is lacking, chest and helmet first.",
-    "supports": "Explosive Grenade: Multishot I, Elemental Armament I. Flash / Gas Grenade: Multishot I. Gas also takes Elemental Armament I. If using Herald of Ash, Magnified Area I and Swift Affliction I (per the source ACT 1 acquisition order).",
-    "transitionCondition": "Reach Lv21. You can distinguish the roles of Flash and Gas."
+    "passivePriority": "Move into Demolitionist (4% of damage as extra fire damage per grenade type thrown in the last 8 seconds) and learn to rotate types.",
+    "replaceGear": "Move to a Sturdy Crossbow at Lv10. Past this point it gets much easier.",
+    "supports": "Gas Grenade toward Multishot, Elemental Armament and Magnified Area. Herald of Ash toward Magnified Area and Swift Affliction.",
+    "transitionCondition": "Reach Lv21 and distinguish the flash and gas roles."
    },
    {
-    "caution": "Check the cooldowns and throwing order of multiple grenades in actual combat.",
-    "gearPriority": "Crossbow, projectile levels, added damage, Life, Armour, resistances.",
+    "caution": "While leveling, taking Implanted Gems plus implants for +2 to all skill levels first is strong.",
+    "gearPriority": "Crossbow, projectile levels, flat damage, life, armour, resistances.",
     "label": "Lv21–30",
-    "mainSkill": "Explosive Grenade + Flash / Gas Grenade",
+    "mainSkill": "The Act 3 jump. Finish the trial to advance the ascendancy, and at Lv33 a Bombard Crossbow adds a projectile and changes how the screen fills.",
     "nowActions": [
-     "Cross-check the per-stage tree against your current position",
-     "Fix the throwing order",
-     "Check Life, Armour and resistances"
+     "Finish the trial and advance the ascendancy",
+     "Move to the Lv33 Bombard Crossbow",
+     "Fix the throwing order"
     ],
-    "passivePriority": "ACT 3 stage tree. Check the acquisition order of Demolitionist, Grenadier and Repeating Explosives in the listed tree.",
-    "replaceGear": "The old crossbow first, then armour pieces short on Life / resistances.",
-    "supports": "Start from the early confirmed Multishot I and Elemental Armament I on Explosive Grenade. For additional slots, check the stage adopted in the source's Skill Gems → ACT 2 / 3.",
-    "transitionCondition": "Reach Lv31. The order of main and support grenades is stable."
+    "passivePriority": "Take Repeating Explosives (15% chance for grenades to detonate a second time) and Volatile Grenades (25% shorter fuse). Prioritize Volatile Grenades if bosses walk out of the blast.",
+    "replaceGear": "Start Explosive Grenade quality upgrades in earnest here.",
+    "supports": "Oil Grenade lowers elemental resistances with exposure and ignites ground; throw it first. Flash Grenade stops bosses with blind and stun.",
+    "transitionCondition": "Reach Lv31 with the main and support grenade order stable."
    },
    {
-    "caution": "Cross-check the ascendancy against the written guide's order and your current gem conditions.",
-    "gearPriority": "Crossbow, added damage, projectile levels, Armour, Life, resistances.",
+    "caution": "Once quality comes together, Advanced Thaumaturgy becomes the ascendancy centre. Check the most common support colour.",
+    "gearPriority": "Crossbow, flat damage, projectile levels, armour, life, resistances.",
     "label": "Lv31–40",
-    "mainSkill": "Add multiple grenades with Explosive Grenade as the main skill.",
+    "mainSkill": "Cluster Grenade joins as the boss volley. Order: oil, stop with flash, detonate with explosive, place gas, cluster on bosses and strong rares.",
     "nowActions": [
-     "Check your ascendancy acquisition status",
-     "Compare the effect of crossbow upgrades",
-     "Use support grenades only when needed"
+     "Add Cluster Grenade for bosses",
+     "Check the most common support colour",
+     "Compare crossbow upgrade gains"
     ],
-    "passivePriority": "Check the ACT 3/4 stage tree and acquisition of the first ascendancy.",
-    "replaceGear": "If damage stalls, the crossbow; if deaths increase, armour pieces.",
-    "supports": "Use the ACT 3/4 displayed setup.",
-    "transitionCondition": "Reach Lv41. You can move to the late-campaign setup."
+    "passivePriority": "Scale cooldown recovery and durability. Cluster Bombs (+1 projectile, 50% longer fuse) is an advanced choice paired with short-fuse supports; no need to rush it early.",
+    "replaceGear": "If damage stalls, the crossbow; if deaths rise, armour.",
+    "supports": "Cluster Grenade toward Multishot plus cooldown recovery. In 1.0 its quality effect became 10% of damage as extra cold and 10% as extra lightning.",
+    "transitionCondition": "Reach Lv41 and move into the late-campaign setup."
    },
    {
-    "caution": "Do not partially adopt Endgame grenades before their requirements are met.",
-    "gearPriority": "Crossbow, projectile levels, added damage, Armour, Life, all resistances.",
-    "label": "Lv41–Campaign End",
-    "mainSkill": "Adopt from Explosive, Flash, Gas, Oil and Cluster Grenade as the stage display shows.",
+    "caution": "The sticking points are resistances and mana. If mana runs dry, keeping blue supports most common and updating the mana flask come first.",
+    "gearPriority": "Crossbow, projectile levels, flat damage, armour, life, resistances.",
+    "label": "Lv41–Campaign end",
+    "mainSkill": "Act 4 to Act 6. Farm with Explosive Grenade plus Herald of Ash; on bosses rotate types in the fixed order.",
     "nowActions": [
-     "Align skills to the ACT 4 setup",
-     "Check all resistances and Armour",
-     "Read the Early Endgame version's conditions"
+     "Cap resistances",
+     "Check support colour balance",
+     "Raise Explosive Grenade quality"
     ],
-    "passivePriority": "In 1.0 the Interludes were removed and the game proceeds to Acts 5–6. The route will be re-checked in 1.0.",
-    "replaceGear": "At campaign end, prioritize resistance shortfalls and the old crossbow.",
-    "supports": "In 1.0 the Interludes were removed and the game proceeds to Acts 5–6. The route will be re-checked in 1.0.",
-    "transitionCondition": "Campaign finished. You can move to the Early Endgame display."
+    "passivePriority": "Continue grenade notables, then cooldown recovery, then durability. Take Dexterity and Intelligence only as gear and supports require; put the rest into Strength for life.",
+    "replaceGear": "At campaign end, resistance gaps and the old crossbow come first.",
+    "supports": "Projected Mirage (formerly Mirage Archer) throws Cluster Grenade for another copy of you. Mortar Cannon is a grenade turret; in 1.0 it lasts 12 seconds with lighter placement and mana costs.",
+    "transitionCondition": "Finish the campaign and move into the early-map setup."
    },
    {
-    "caution": "Even when screen effects are heavy, prioritize dangerous areas and your own position.",
-    "gearPriority": "Crossbow, projectile levels, added damage, Life, Armour, resistances.",
-    "label": "Early Maps",
-    "mainSkill": "Explosive Grenade as the main skill, Flash and Gas Grenade as support. Check adoption of Oil and Cluster Grenade in the source's Early Endgame tab.",
+    "caution": "If bosses escape the blast, keep the order of stopping with flash before throwing and speed the fuse with Volatile Grenades.",
+    "gearPriority": "Crossbow, projectile levels, flat damage, life, armour, resistances.",
+    "label": "Mapping start",
+    "mainSkill": "Early maps. Explosive Grenade is the main skill; use flash, gas, oil and cluster in their roles.",
     "nowActions": [
-     "Align everything to the Early Endgame version",
-     "Check armour pieces and resistances",
-     "Re-check the grenade order"
+     "Raise quality in priority order",
+     "Check armour and resistances",
+     "Review the grenade order"
     ],
-    "passivePriority": "Move to the Early Endgame stage tree.",
-    "replaceGear": "If you get killed, armour pieces; if clear is slow, the crossbow and supports.",
-    "supports": "Cross-check your current grenades and supports in the source's Skill Gems → Early Endgame. The ACT 1 support setup is not necessarily the Endgame finished form as-is.",
-    "transitionCondition": "In low-Tier maps, the main and support grenades work as their roles intend."
+    "passivePriority": "Scale cooldown recovery and durability in order of shortage.",
+    "replaceGear": "If you get killed, armour; if clear is slow, crossbow and quality first.",
+    "supports": "Bring main and support links toward the finished form. Quality priority: explosive, cluster, gas.",
+    "transitionCondition": "Main and support grenades run their roles in low-tier maps."
    },
    {
-    "caution": "Keep the Mid Endgame version until the Uber version's gear prerequisites are in place.",
-    "gearPriority": "Crossbow, added damage, projectile levels, defense, required attributes.",
+    "caution": "After changing a support, always check that the most common colour has not changed.",
+    "gearPriority": "Crossbow, flat damage, projectile levels, defense, required attributes.",
     "label": "Early Endgame",
-    "mainSkill": "Centered on Explosive Grenade, progressing while checking the adoption slots for Flash, Gas, Oil and Cluster Grenade in the source's Mid Endgame version.",
+    "mainSkill": "Moving to a Cannonade Crossbow at Lv59 is the next goal. Having Projected Mirage also throw Cluster Grenade raises single-target damage.",
     "nowActions": [
-     "Align to the Mid Endgame version",
-     "Separate damage and defense shortfalls",
-     "Check the Uber version's conditions first"
+     "Move to the Lv59 Cannonade Crossbow",
+     "Check support colours",
+     "Update shortage slots one at a time"
     ],
-    "passivePriority": "Use the Mid Endgame stage tree.",
-    "replaceGear": "Separate damage and defense shortfalls, and update from the single slot with the highest effect.",
-    "supports": "Check the main and support links in the source's Skill Gems → Mid Endgame. Align Equipment and Passive Tree to the same Mid Endgame version.",
-    "transitionCondition": "Clear and boss operations are stable on the Mid Endgame version."
+    "passivePriority": "Scale durability and cooldown recovery while keeping the Gem Studded colour bonuses: red negates critical bonus against you, blue cuts skill costs 30%, green cuts movement-speed penalty while using skills by 40%.",
+    "replaceGear": "Decide on the candidate unique Redemption only after seeing its price; a good rare Bombard or Cannonade crossbow also progresses fine.",
+    "supports": "Save Cluster Grenade for bosses and strong rares.",
+    "transitionCondition": "Farming and boss controls are stable."
    },
    {
-    "caution": "Do not partially mix Early / Mid / Uber gear and trees. Check the gear numbers required for the next stage in the adopted version of the source, and maintain the currently working setup until they are met.",
-    "gearPriority": "The adopted version's crossbow, projectile levels, added damage, defense, required attributes.",
-    "label": "Endgame",
-    "mainSkill": "The source's Uber Endgame version centered on Explosive Grenade. Check the adoption slots for Flash, Gas, Oil and Cluster Grenade in the Uber Endgame Skill Gems section.",
+    "caution": "When in doubt, check three things: crossbow level, Explosive quality, support colours.",
+    "gearPriority": "The chosen crossbow, projectile levels, flat damage, defense, required attributes.",
+    "label": "Endgame complete",
+    "mainSkill": "The finished form centres on 20% Explosive Grenade quality (+2 projectiles) with a fixed type-rotation order.",
     "nowActions": [
-     "Decide which Endgame stage to adopt",
-     "Align gear and tree to the same stage",
-     "Update shortfall slots one at a time"
+     "Complete 20% quality",
+     "Align gear and passives to the same stage",
+     "Update shortage slots one at a time"
     ],
-    "passivePriority": "Use the Uber Endgame stage tree.",
-    "replaceGear": "Do not use fixed market prices; compare slots that address your current shortfall under the same conditions.",
-    "supports": "Cross-check each grenade's supports in the source's Skill Gems → Uber Endgame. Switch only when attributes, gear and passives can also be aligned to the Uber version.",
-    "transitionCondition": "The adopted stage's main skill, supports and defenses work as their roles intend."
+    "passivePriority": "Scale grenade notables, cooldown recovery and durability in order of shortage.",
+    "replaceGear": "Completing crossbow upgrades and 20% quality raises damage more than spending currency on expensive uniques.",
+    "supports": "Upgrade each grenade support and quality in priority order.",
+    "transitionCondition": "The chosen stage runs its main skill, supports and defense as intended."
    }
   ],
   "mainSkill": "Explosive Grenade",
@@ -5122,7 +5113,7 @@
       "basis": "The separate PoE Vault setup (0.5) describes clearing with Oil Grenade + Explosive Grenade in 1–2 buttons. This is not a basis confirming easy operation across the whole listed DEADRABB1T leveling route or in boss fights."
      },
      "noDodgeRequirement": {
-      "basis": "The listed route's DEADRABB1T source (0.5.5, updated September 22, 2026) states \"Fast and Tanky\" among its strengths. This is the author's evaluation presenting durability as a strength; it does not mean you never take hits or are unkillable."
+      "basis": "The listed route's DEADRABB1T source (an older patch, updated September 22, 2026) states \"Fast and Tanky\" among its strengths. This is the author's evaluation presenting durability as a strength; it does not mean you never take hits or are unkillable."
      }
     }
    },
@@ -5148,40 +5139,39 @@
    }
   },
   "reviewedFacts": {
-   "ssfNote": "An intro article reports SSF results from Act I to the Arbiter. Whether the original measured records match the listed finished gear is unconfirmed."
+   "ssfNote": "An intro article reports SSF results from Act I to the Arbiter. The finished gear is not built around SSF."
   },
-  "seoDescription": "PoE2 build guide based on 0.5.5 sources: Grenade Gemling — early leveling, detonation order, skills, gear and passives, checkable by your current level.",
-  "seoTitle": "PoE2 Grenade Gemling Legionnaire Build Guide 0.5.5 | Lv1 to Endgame Leveling",
+  "seoDescription": "PoE2 1.0 Grenade Gemling leveling guide: Act-by-Act leveling, grenade detonation order, ascendancy and passive order, and crossbow upgrade and quality priorities, checkable by your current level.",
+  "seoTitle": "PoE2 Grenade Gemling Legionnaire Build Guide 1.0 | Leveling and Gear",
   "sources": [
    {
-    "name": "Mobalytics: Grenades Gemling League Starter",
-    "type": "Overseas written leveling and Endgame guide"
+    "name": "Worst Guides Ever: Gemling Grenade Build Guide (passives, gear priorities, throwing order)",
+    "type": "Overseas leveling guide"
    },
    {
-    "name": "Maxroll: Explosive Grenade Gas Grenade Mercenary Leveling Build Guide",
-    "type": "Overseas leveling guide (patch 0.5.5, updated September 4, 2026; its pros list \"SSF Fresh Start Leaguestart Viable\")"
+    "name": "Odealo: Explosive/Cluster Grenade Gemling Legionnaire (unique candidates)",
+    "type": "Overseas explainer article"
    },
    {
-    "name": "PoE Vault: Grenadier Gemling Legionnaire Build Guide",
-    "type": "Overseas Endgame guide (Cluster, Oil and Explosive Grenade setup; for 0.5, updated July 15, 2026)"
+    "name": "PoE2 Wiki: Grenade (dedicated notable values)",
+    "type": "Skill data"
    },
    {
-    "name": "aoeah: PoE 2 0.5.5 Best Gemling Build",
-    "type": "Overseas explainer article (0.5.5; introduces Grenade Gemling as tested in SSF from Act I to the Arbiter of Divinity)"
+    "name": "Mobalytics: Raw-Data Gemling Grenadier (order of acquisition and purchases)",
+    "type": "Overseas leveling guide"
    }
   ],
   "strengths": [
-   "There is a per-stage written guide that keeps grenades as the axis from Lv1 to Endgame.",
-   "Explosive, Flash, Gas, Oil and Cluster Grenade can be used by situation.",
-   "Setups are presented separately from ACT 1 to Uber Endgame.",
-   "The author of the separate PoE Vault setup (0.5) explains that it can clear with the 1–2 buttons of Oil Grenade and Explosive Grenade, and can be started on a low budget."
+   "No required uniques to finish; a cheap build to start.",
+   "Past Act 3, a projectile-adding crossbow and quality let you blow up whole screens.",
+   "A passive grows stronger the more grenade types you rotate, so following the throwing order raises damage.",
+   "In 1.0 crossbows were reworked: each grenade shot consumes one cooldown and fires as a barrage. Explosive Grenade heat cost also fell to 5 (was 15), making the pattern easier to run."
   ],
   "weaknesses": [
-   "Using multiple grenades tends to create many on-screen effects.",
-   "The crossbow and each slot's attack performance need to be updated in stages.",
-   "The Endgame version must not be partially brought into the early game; stages need to be aligned.",
-   "When aiming for a one-shot Cluster Grenade in the separate PoE Vault setup (0.5), sticking close to bosses and high Life regeneration to support Berserk are required. This is not a condition shared by all stages of the listed leveling route.",
-   "Re-checking for 1.0: crossbows were fully reworked. Ammo skills reload in the background while another ammo is in use, and the cost is paid on use rather than on reload. Grenades consume 1 cooldown per shot and become rapid-fire barrage. The step-by-step routine changes, so it will be re-checked in 1.0; the direction is a buff. Gas Grenade was buffed (base radius 1.8m at all gem levels, was 1.4–2m; up to 6 charges at gem Lv20, was 3). Cluster Grenade's quality effect was reworked to 'gain 10% of damage as cold and 10% as lightning' (was: 40% shorter detonation time; Gemling Advanced Thaumaturgy). Trarthan Cannon Crossbow gained a grenade cooldown recovery implicit. New keystone 'Trarthan Ingenuity' was added (use grenade skills with any main-hand melee weapon, consuming 10 mana flask charges instead; adoption to be checked in 1.0)."
+   "Act 1–2 is a sluggish period for damage and mana; neglecting crossbow and flask upgrades stalls progress.",
+   "Grenades explode late, so throws must lead moving enemies. If bosses leave the blast area, shorter fuse time is needed.",
+   "Changing one support can change the most common colour and remove the Gem Studded cost reduction. Check the node description after every swap.",
+   "Several grenades make on-screen effects busy."
   ]
  },
  "huntress-twister-spirit-walker": {
@@ -5404,7 +5394,7 @@
  },
  "sorceress-spark-stormweaver": {
   "ascendancy": "Stormweaver",
-  "audience": "Players who want to keep casting the same spell from Lv1 and raise it to the Comet in Endgame. In 1.0, automatic triggering of Comet through Cast on Critical does not work",
+  "audience": "Players who want to keep casting the same spell from Lv1 and scale it with shock and mana sustain",
   "budget": "No fixed price",
   "changeHistory": [
    {
@@ -5418,138 +5408,143 @@
    },
    {
     "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+   },
+   {
+    "summary": "Rewritten for 1.0: order of acquisition, Act-by-Act leveling steps and gear priorities cross-checked against 1.0 overseas guides and the official patch notes, built around shock and mana sustain. Actual-play checking is still to come and the status display is unchanged."
    }
   ],
   "className": "Sorceress",
-  "difficulty": "The main skill continues from Lv1; Comet is added in Endgame. In 1.0, automatic triggering of Comet through Cast on Critical does not work",
+  "difficulty": "The main skill continues from Lv1; bosses use several support skills in sequence",
   "gearPriorities": [
-   "Staff: lightning / all spell skill levels, added elemental damage, increased spell damage, cast speed",
-   "Armor: Life, resistances, Energy Shield, mana recovery rate (tiara, robe, gloves, sandals)",
-   "Endgame: 121+ Spirit and critical strike chance. The source states the Maligaro's Virtuosity gloves are the key to its damage."
+   "Staff: 1) all-spell / lightning spell skill levels, 2) cast speed, 3) spell damage (more), 4) added elemental damage. A Chiming Staff (Sigil of Power) on weapon swap is convenient.",
+   "Amulet: 1) skill levels, 2) mana regeneration, 3) life, 4) resistances, 5) Spirit. Rings: 1) mana regeneration / maximum mana, 2) life, 3) resistances.",
+   "Helmet, chest, gloves, boots: 1) life, 2) resistances, 3) energy shield, 4) mana regeneration. Do not drop movement speed on boots. In early maps use tiara, robe, gloves and sandals for energy shield and cover resistances with runes.",
+   "Jewels: prioritize critical damage and spell damage; projectile damage, elemental damage and projectile speed are also candidates.",
+   "Candidate uniques (none required): Maligaro's Virtuosity (gloves, crit-leaning variant), Cloak of Defiance (chest, mana-build starting candidate). Kalandra's Touch and Mageblood are high-investment end goals, not early targets. Buy in the order staff, mana sustain, life/resistances/energy shield, then unique candidates."
   ],
   "levelingStages": [
    {
-    "caution": "This level band applies the source's \"Act 1\" content. The correspondence between level and progress is a guideline.",
-    "gearPriority": "Lightning and all spell skill levels on the staff, then cast speed and spell damage. Armor is gear with Energy Shield.",
+    "caution": "The sticking point is mana running dry and stopping the cast chain. Upgrade the mana flask early. After the Act 1 side boss grants 30 Spirit, Mana Remnants stabilizes recovery.",
+    "gearPriority": "Lightning / all-spell skill levels on the staff first. Armour: life, cold resistance, energy shield.",
     "label": "Lv1–10",
-    "mainSkill": "Make Spark, obtained from the gem chest at the starting point, your main skill. Your second skill is Frost Bomb, followed by Flame Wall.",
+    "mainSkill": "Take Spark from the starting gem box as the main skill. Lower resistances with Frost Bomb and place Flame Wall in front of bosses to shoot through it.",
     "nowActions": [
-     "Put Spark on your main attack button",
-     "Create Frost Bomb and use it together with Spark",
-     "Look for a staff with spell skill levels"
+     "Put Spark on the main attack button",
+     "Make Frost Bomb and Flame Wall",
+     "Look for a staff with spell skill levels in shops"
     ],
-    "passivePriority": "Take the route toward elemental damage, and put attribute nodes mainly into Intelligence. Only supplement the Strength and Dexterity needed for gear and gems.",
-    "replaceGear": "Replace staves with spell skill levels as the top priority. Merchant stock changes with level, so check every time you return to town.",
-    "supports": "Strengthen Spark as the top priority. Once you create Orb of Storms, add Overabundance I and Unleash so you can place two at once.",
-    "transitionCondition": "Reach Lv11. You have obtained Spark, Frost Bomb and Flame Wall, and can defeat packs of enemies with Spark."
+    "passivePriority": "Take the route toward elemental damage and put attributes mainly into Intelligence, adding Strength and Dexterity only as gear and gems require.",
+    "replaceGear": "Replace the staff with a spell-level staff first. Shop stock changes with level, so check on every town trip.",
+    "supports": "Upgrade Spark first. Orb of Storms is usable from Lv14, so do not make it yet.",
+    "transitionCondition": "Reach Lv11 and use Spark, Frost Bomb and Flame Wall in their separate roles."
    },
    {
-    "caution": "Orb of Storms fires chaining lightning at enemies when you cast from within its area, so do not stray too far from where you placed it.",
-    "gearPriority": "Skill levels and added damage on the staff, Life and resistances on armor, mana recovery rate.",
+    "caution": "Orb of Storms chains when you cast inside its range, so do not stand too far from where you placed it.",
+    "gearPriority": "Staff skill levels first, then mana regeneration. Armour: life and resistances.",
     "label": "Lv11–20",
-    "mainSkill": "Spark + Frost Bomb. Create Orb of Storms with your first Lv3 Uncut Skill Gem, and cast Spark from within its area.",
+    "mainSkill": "Orb of Storms becomes usable at Lv14, completing the pattern of casting Spark near the orbs.",
     "nowActions": [
-     "Create Orb of Storms and place two of them",
-     "Add Rising Tempest to Spark",
-     "Activate Mana Remnants with 30 Spirit"
+     "Make Orb of Storms at Lv14",
+     "Add Overabundance I and Unleash",
+     "Put Rising Tempest on Spark"
     ],
-    "passivePriority": "While scaling elemental damage, aim for Secrets of the Orb, which lets you place three Orb of Storms.",
-    "replaceGear": "Once you obtain 30 Spirit (defeating The King in the Mists in Act 1), activate Mana Remnants.",
-    "supports": "From Act 2, Lv2 Uncut Support Gems appear. Add Rising Tempest to Spark, then to Orb of Storms.",
-    "transitionCondition": "Reach Lv21. You can place two Orb of Storms and fight in the order Frost Bomb → Orb of Storms → Spark."
+    "passivePriority": "Scale lightning damage, cast speed and mana regeneration. The node that raises the Orb of Storms limit, taken around Act 3, lets you place three.",
+    "replaceGear": "Once you have 30 Spirit, enable Mana Remnants.",
+    "supports": "Put Overabundance I and Unleash on Orb of Storms to place two at once. Rising Tempest goes on Spark first, then Orb of Storms. Also make Elemental Weakness.",
+    "transitionCondition": "Reach Lv21, place two Orbs of Storms and cast Spark near them."
    },
    {
-    "caution": "The source states that the Chiming Staff (damage) and Wolf Form (movement speed) cannot be used at the same time — only one of them.",
-    "gearPriority": "The staff is the top priority. Armor in the order Life, resistances, Energy Shield, mana recovery rate.",
+    "caution": "Zenith scales with remaining mana. Aim to stay above 90% and use the mana flask before it drops below half.",
+    "gearPriority": "Staff first. Armour in the order life, resistances, energy shield, mana regeneration.",
     "label": "Lv21–30",
-    "mainSkill": "Spam Frost Bomb → Orb of Storms → Spark. On bosses, use Elemental Weakness (a Lv7 Uncut Skill Gem).",
+    "mainSkill": "Packs: place Orb of Storms and spam Spark. Bosses: layer Elemental Weakness and Frost Bomb.",
     "nowActions": [
-     "Finish the trial and take Storm's Recollection",
+     "Finish the trial and take Constant Gale",
      "Open Spark's third socket",
      "Use Elemental Weakness on bosses"
     ],
-    "passivePriority": "After finishing Act 2's trial (Trial of the Sekhemas), take the Stormweaver's Storm's Recollection. A single Frost Bomb can create 6 Cold Infusions.",
-    "replaceGear": "Optionally, hold a Chiming Staff (Lv25+) in Weapon Set 2 and use Sigil of Power. Set the other skills to Weapon Set 1 only.",
-    "supports": "With the Lesser Jeweller's Orb dropped by enemies around Lv25, open the third socket of Spark, then of Orb of Storms.",
-    "transitionCondition": "Reach Lv31. You have taken the ascendancy and can use Elemental Weakness and Frost Bomb in boss fights."
+    "passivePriority": "Become a Stormweaver in the first trial and take Constant Gale (permanent Arcane Surge) first; it is the base for cast speed and mana regeneration.",
+    "replaceGear": "A Chiming Staff (usable from Lv25, grants Sigil of Power) on weapon swap raises boss damage. It is not required.",
+    "supports": "Lesser Jeweller's Orbs from enemies around Lv25 go to Spark first, then Orb of Storms.",
+    "transitionCondition": "Reach Lv31 with the ascendancy taken and the boss pattern reproducible."
    },
    {
-    "caution": "The source guides you to keep mana above 90% while using Zenith. Keep your remaining mana up with mana recovery rate on the staff, rings and amulet, and with a mana flask.",
-    "gearPriority": "Skill levels, cast speed and spell damage on the staff. Armor takes resistances and Energy Shield.",
+    "caution": "If mana drops, Zenith weakens too. Sustain it with mana regeneration on staff, rings and amulet.",
+    "gearPriority": "Staff skill levels, cast speed, spell damage. Armour: resistances and energy shield.",
     "label": "Lv31–40",
-    "mainSkill": "Centered on Spark. On bosses, the order is Sigil of Power → Elemental Weakness → Frost Bomb → Orb of Storms → Spark.",
+    "mainSkill": "Spark-led. Boss pattern: Sigil of Power, Elemental Weakness, Frost Bomb, Orb of Storms, then spam Spark.",
     "nowActions": [
-     "Raise Spark's supports to Zenith II",
-     "Switch to Blasphemy at 60 Spirit",
-     "Finish the Trial of Chaos and gain 2 more ascendancy points"
+     "Raise the Spark support to Zenith II",
+     "Take Strike Twice in the second trial",
+     "Upgrade mana regeneration gear"
     ],
-    "passivePriority": "At Act 3's Temple of Chaos, finish Ultimatum (the Trial of Chaos) and obtain 2 ascendancy points.",
-    "replaceGear": "With 60 Spirit (The King in the Mists + Act 3's Ignagduk), replace Mana Remnants with Blasphemy and move Elemental Weakness into that socket.",
-    "supports": "From Act 3, Lv3 Uncut Support Gems appear. Raise Spark's supports to Zenith II.",
-    "transitionCondition": "Reach Lv41. Elemental Weakness is automated through Blasphemy, and you can reproduce the boss rotation."
+    "passivePriority": "Take Strike Twice (stacking shock) in the second trial and scale lightning damage and mana regeneration.",
+    "replaceGear": "At around 60 total Spirit, review the always-on skill combination. Keep Mana Remnants as the axis and add a defensive always-on skill only if you die often.",
+    "supports": "Raise the Spark support to Zenith II. Lv3 support gems appear from Act 3.",
+    "transitionCondition": "Reach Lv41 with the boss pattern fixed and reproducible."
    },
    {
-    "caution": "The Greater Jeweller's Orb rarely drops, so do not count on it. If one drops, use it on Spark, then on Orb of Storms.",
-    "gearPriority": "A Voltaic Staff (item level 36+ gives +3–4 levels to lightning spell skills) has the most room to grow. Maintain resistances and Energy Shield as well.",
-    "label": "Lv41–Campaign End",
-    "mainSkill": "Spark as the main skill, supplementing boss damage with Frost Bomb, Orb of Storms and Flame Wall.",
+    "caution": "Without resistances and energy shield you fall over before damage matters. Do not pour every resource into the staff.",
+    "gearPriority": "A Voltaic Staff (item level 36+ gives +3–4 lightning spell skill levels) has the most headroom. Keep resistances and energy shield up.",
+    "label": "Lv41–Campaign end",
+    "mainSkill": "Act 4 to Act 6. Spark is the main skill, with Frost Bomb, Orb of Storms and Flame Wall supporting boss damage.",
     "nowActions": [
-     "Add Considered Casting to Spark",
-     "Aim to update to a Voltaic Staff",
-     "Add Siphon Elements at 100 Spirit"
+     "Add Considered Casting and Phasing",
+     "Aim for a Voltaic Staff upgrade",
+     "Take Shaper of Storms in the third trial"
     ],
-    "passivePriority": "The second ascendancy is Constant Gale (permanent Arcane Surge). Advance the leveling tree until the campaign ends.",
-    "replaceGear": "With 100 Spirit (the final reward from defeating Lythara; the Interludes were removed in 1.0, so the route to this reward needs re-checking in 1.0), add Siphon Elements and Clarity I.",
-    "supports": "From Act 4, Lv4 Uncut Support Gems appear. Add Considered Casting and Phasing (formerly Projectile Acceleration II) to Spark.",
-    "transitionCondition": "Campaign complete. Resistances are sorted out, and you can defeat regular enemies and bosses centered on Spark."
+    "passivePriority": "Take Shaper of Storms in the third trial (all hit damage contributes to shock chance) to stabilize shock uptime, and thicken the energy shield and mana base.",
+    "replaceGear": "Greater Jeweller's Orbs are rare, so do not count on them. If one drops, use it on Spark first, then Orb of Storms.",
+    "supports": "Lv4 support gems appear from Act 4. Add Considered Casting and Phasing to Spark.",
+    "transitionCondition": "Finish the campaign with resistances in order, killing packs and bosses around Spark."
    },
    {
-    "caution": "If you use Mana Tempest, leave its area as soon as you have gained the effect. Staying inside drains your mana rapidly.",
-    "gearPriority": "Secure Energy Shield on the tiara, robe, gloves and sandals. Prefixes take Life and added Energy Shield, and resistances are supplemented with runes.",
-    "label": "Early Maps",
-    "mainSkill": "Spam Spark against regular enemies. Against strong enemies, use the order Sigil of Power → Frost Bomb → Orb of Storms → Spark.",
+    "caution": "When stuck, check in this order: staff skill levels, mana regeneration and remaining mana, resistances and energy shield, forgotten supports.",
+    "gearPriority": "Secure energy shield with tiara, robe, gloves and sandals. Prefixes: life and added energy shield; cover resistances with runes.",
+    "label": "Mapping start",
+    "mainSkill": "Early maps. Spam Spark on normal enemies; on tough enemies use Sigil of Power, Elemental Weakness, Frost Bomb, Orb of Storms, then Spark.",
     "nowActions": [
-     "Sort out resistances and Energy Shield",
-     "Cover mana shortfalls with Efficiency II",
-     "Secure an amulet with Spirit"
+     "Fix resistances and energy shield",
+     "Upgrade staff skill levels",
+     "Secure gear with Spirit"
     ],
-    "passivePriority": "Move from the leveling tree to the Endgame tree. Check Cold Infusions, elemental damage and Energy Shield.",
-    "replaceGear": "Update one piece at a time in the order: insufficient resistances, insufficient defense, insufficient staff damage. Keep an amulet with Spirit, as you will use it later.",
-    "supports": "Maintain the Spark and Orb of Storms links, and add Efficiency II to mana-hungry skills to cover mana shortfalls.",
-    "transitionCondition": "You can farm centered on Spark while maintaining resistances in low-tier maps."
+    "passivePriority": "Lean into stacking energy shield while scaling lightning damage and mana regeneration.",
+    "replaceGear": "Raise Spirit through staff, amulet and robe prefixes, helmet corruption and side-quest rewards.",
+    "supports": "Keep the Spark and Orb of Storms links. Variant setups also use Unleash, Rapid Casting and Efficiency.",
+    "transitionCondition": "Farm low-tier maps while keeping resistances capped."
    },
    {
-    "caution": "Pinpoint Critical cannot be obtained in 1.0. This note is removed.",
-    "gearPriority": "Spirit (staff and amulet, the robe prefix, a helmet corruption, side quests) and critical strike chance.",
+    "caution": "Pinpoint Critical cannot be obtained in 1.0. No critical-chance target is set.",
+    "gearPriority": "Critical-damage and spell-damage jewels, Spirit, energy shield. Maligaro's Virtuosity is a candidate for the crit-leaning variant.",
     "label": "Early Endgame",
-    "mainSkill": "The trigger method for Comet is being re-examined in 1.0. Switching to Cast on Elemental Ailment or redesigning around direct Spark hits is needed.",
+    "mainSkill": "Extend the direct Spark setup. Automatic Comet triggering through Cast on Critical does not work in 1.0, so it is not used as a trigger.",
     "nowActions": [
-     "Do not raise Spirit to 121+, because the CoC Comet setup does not work in 1.0",
-     "Re-examine the trigger method for Comet (automatic triggering through Cast on Critical does not work in 1.0)",
-     "Pinpoint Critical cannot be obtained in 1.0, so this step is removed"
+     "Spend the last ascendancy points",
+     "Upgrade jewels for critical and spell damage",
+     "Decide between the mana and energy-shield forms"
     ],
-    "passivePriority": "Taking Elemental Equilibrium makes Orb of Storms produce Cold Infusions and Frost Bomb produce Fire Infusions, strengthening Comet.",
-    "replaceGear": "The source states the Maligaro's Virtuosity gloves are the key to its damage. After equipping Call of the Brotherhood, prioritize added cold damage over added lightning damage.",
-    "supports": "In 1.0, Pinpoint Critical cannot be obtained, and Cast on Critical no longer auto-fires Comet. Replacement supports and trigger methods will be checked in 1.0.",
-    "transitionCondition": "The trigger method for Comet is decided, and you have enough Spirit including Convalescence for emergencies."
+    "passivePriority": "Spend the last ascendancy points toward easier remnant recovery. Take Force of Will earlier if you want a thicker defense.",
+    "replaceGear": "If leaning into the mana build with Cloak of Defiance, adopt it only once the mana base is ready and do not half-mix it with energy-shield armour.",
+    "supports": "Spark is built around Zenith II, Rising Tempest, Considered Casting and Phasing; consider Unleash or Rapid Casting as sockets grow.",
+    "transitionCondition": "Shock uptime and remaining mana are stable and the boss pattern is reproducible."
    },
    {
-    "caution": "This is a different author, gear set, passive tree and ascendancy from the preceding setup that uses Maligaro's Virtuosity. You cannot assume you can transition just by adding mana. Cross-check the required respec, gems and gear together. The source explicitly states it includes expensive gear and is not for a low-budget start. Unconfirmed in 1.0.",
-    "gearPriority": "Maximum mana (5,000+ is the guideline), critical damage, spell damage, Spirit. If you do not have an Absent Amulet, supplement Spirit with a sceptre.",
-    "label": "Endgame (finished form)",
-    "mainSkill": "The option of rebuilding into a separate high-budget mana-stacking setup. Farming is Spark; bosses are Frost Bomb → Spark. The trigger method for Comet is being re-examined in 1.0. (Note: in 1.0, Cast on Critical no longer fires Comet in rapid succession or automatically. The trigger method will be re-examined in 1.0.)",
+    "caution": "Another author's high-budget mana-stacking setup differs in gear, passives and ascendancy. Adding mana alone does not convert into it, so do not half-mix the two.",
+    "gearPriority": "Staff skill levels, critical damage, spell damage, Spirit, energy shield. Kalandra's Touch and Mageblood are high-investment end goals.",
+    "label": "Endgame complete",
+    "mainSkill": "The finished form is the direct Spark variant: Orb of Storms plus Spark for farming, layered support skills then spam for bosses.",
     "nowActions": [
-     "Aim for 5,000+ maximum mana",
-     "Keep Spark's critical strike chance at 90%+",
-     "Re-check the supported-version display before moving to 1.0"
+     "Decide on one form",
+     "Upgrade the staff and jewels",
+     "Fill resistance and energy-shield gaps one at a time"
     ],
-    "passivePriority": "The ascendancy is Constant Gale, Force of Will, Tempest Caller and Multiplying Squalls. Jewels prioritize critical strike chance, critical damage and spell damage.",
-    "replaceGear": "Cloak of Defiance is not mandatory. If you use a regular Energy Shield chest instead, take Mind Over Matter in the passives.",
-    "supports": "Keep Spark's critical strike chance at 90% or more. Strengthen supports in the priority order of the source's gem table, and also raise each skill's quality.",
-    "transitionCondition": "The 0.5.5 stage you are using is complete, and you can compare before and after the change in-game."
+    "passivePriority": "Once gear energy shield is high enough, moving to Chaos Inoculation is an option. Move only after the armour numbers are in place; there is no rush.",
+    "replaceGear": "Before expensive uniques, complete the staff, mana sustain, and the life/resistance/energy-shield totals.",
+    "supports": "Upgrade each skill quality and supports in priority order. Spark stays the main skill to the end.",
+    "transitionCondition": "The chosen form (energy shield or mana) runs its main skill, defense and mana sustain as intended."
    }
   ],
-  "mainSkill": "Spark + Comet",
+  "mainSkill": "Spark + Orb of Storms",
   "name": "Spark Stormweaver",
   "ratingEvidence": {
    "beginner": {
@@ -5587,34 +5582,39 @@
   "reviewedFacts": {
    "gearDependence": "High (the source states that damage depends heavily on the staff's performance)",
    "operation": "Few for farming (centered on Spark); multiple skills on bosses (per the source)",
-   "ssfNote": "The campaign leveling guide explicitly states it works in SSF (PoE Vault). SSF viability of the finished Endgame form is unconfirmed."
+   "ssfNote": "The campaign leveling guide explicitly states it works in SSF (PoE Vault). The finished Endgame form is not built around SSF."
   },
-  "seoDescription": "PoE2 build guide based on 0.5.5 sources: the Sorceress Spark Stormweaver, from campaign skills, supports and gear to Comet usage in Endgame. Check the three things to do now from your current level.",
-  "seoTitle": "PoE2 Spark Stormweaver Build Guide 0.5.5 | Lv1 to Endgame Leveling",
+  "seoDescription": "PoE2 1.0 Spark Stormweaver leveling guide: Act-by-Act skills and supports, ascendancy and passive order, and staff and mana gear priorities from Lv1 to Endgame. Enter your current level to see the three things to do now.",
+  "seoTitle": "PoE2 Spark Stormweaver Build Guide 1.0 | Lv1 to Endgame Leveling",
   "sources": [
    {
-    "name": "PoE Vault: Spark Sorceress or Witch Leveling Build",
-    "type": "Overseas written leveling guide (the text is Patch 0.5; its change history has a 0.5.1 tree update on June 4, 2026, and the page's update display is September 3, 2026. The Act-by-Act steps were organized into level-band guidelines)"
+    "name": "Mobalytics: Spark Stormweaver (staff and amulet priorities, staged setups)",
+    "type": "Overseas leveling and Endgame guide"
    },
    {
-    "name": "Path of Exile 2 Guide: Stormweaver - CoC Comet Spark Build",
-    "type": "Overseas written guide (early game, mid-to-late campaign and Endgame stages. Published July 17, 2026)"
+    "name": "Mobalytics: Spark Stormweaver Endgame (variant unique candidates)",
+    "type": "Overseas Endgame guide"
    },
    {
-    "name": "PoE Vault: Spark Comet Stormweaver Mana Stacking Endgame Build",
-    "type": "Overseas Endgame guide (Patch 0.5.5, created September 9, 2026. Strengths / Weaknesses format)"
+    "name": "PoE Vault: Spark Sorceress or Witch Leveling Build (Act-by-Act leveling)",
+    "type": "Overseas leveling guide"
+   },
+   {
+    "name": "Official patch notes: Content Update 1.0.0",
+    "type": "Official patch notes"
    }
   ],
   "strengths": [
-   "The Sorceress can obtain Spark from the gem chest at the starting point and keep using the same main skill from Lv1 through Endgame.",
-   "Normal farming centers on spamming Spark, and the trigger method for Comet is being re-examined in 1.0 (automatic triggering through Cast on Critical does not work in 1.0; the source describes it as \"almost one button\").",
-   "The campaign leveling guide explicitly states that it also works in SSF (no trade)."
+   "The Sorceress gets Spark from the starting gem box and can keep the same main skill from Act 1 to Endgame.",
+   "No required uniques: a rare staff and armour carry the campaign into early maps (1.0 overseas guides).",
+   "Casting near Orb of Storms is the shared pattern for packs and bosses, so positioning is easy to fix in place.",
+   "The campaign leveling guide explicitly states the build works in SSF (no trading)."
   ],
   "weaknesses": [
-   "Damage depends heavily on the staff's performance, according to the leveling guide's weakness column.",
-   "Boss fights require a multi-button rotation using Frost Bomb, Orb of Storms, Flame Wall and more in sequence.",
-   "In 1.0, automatic triggering of Comet through Cast on Critical does not work, so the overseas guide setup that adds CoC Comet is not a current option. The separate mana-stacking finished form sets no critical strike chance target. It requires 5,000+ maximum mana (whether the mana-stacking setup works, including the Endgame setup, will be re-checked in 1.0) and a rebuild of gear and tree, making it hard to assemble on a low budget.",
-   "Re-checking for 1.0: Spark's hit interval on the same target worsened to 1 second (was 0.66s) and additional projectiles dropped to +3 (was +4). Cast on Critical no longer auto-fires Comet. No critical strike chance target is set. Pinpoint Critical cannot be obtained in 1.0. Tempest Caller's Elemental Storm was buffed to 20% more damage at all levels."
+   "Damage depends heavily on the staff skill levels; skipping shop and drop checks creates a damage valley.",
+   "While using Zenith, keeping mana high directly drives damage, so mana regeneration gear and flask use matter.",
+   "In 1.0 Spark hits the same target every 1 second (was 0.66) and gains +3 additional projectiles (was +4). Cast on Critical remains but was weakened and automatic Comet triggering does not work, so this build does not use it.",
+   "Boss fights use a multi-button sequence of curse, exposure and placed skills."
   ]
  },
  "shadow-trap-infiltrator": {
