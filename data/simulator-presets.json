@@ -877,80 +877,80 @@
     "stages": [
       {
         "label": "Lv1〜10",
-        "mainSkill": "ワーリングスラッシュ×3 → ツイスター",
-        "supports": "ワーリングスラッシュ：憤怒（Rage）、アタックスピード増加（Rapid Attacks）。ツイスター：後退（Retreat）、元素武装（Elemental Armament）。",
-        "passivePriority": "原典のCampaign Start段階別ツリーを使用。正確な取得ノードはリンク先ツリーで確認。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "槍・手袋・指輪の追加ダメージ、ブーツの移動速度、ライフ、耐性。",
-        "caution": "ワーリングスラッシュはマナ消費を抑えるためLv1のまま維持する。",
-        "transitionCondition": "Lv11到達。ワーリングスラッシュ3回からツイスターへ安定してつなげられる。"
+        "mainSkill": "ワーリングスラッシュ（Whirling Slash）で渦を作ってツイスター（Twister）を撃つ。マーセナリー開始で弱い場合は、ライトニングアロー（Lightning Arrow）方向でLv10前後まで育ててから切り替えてもよい。",
+        "supports": "ワーリングスラッシュ（Whirling Slash）：憤怒（Rage）、アタックスピード増加（Rapid Attacks）。ツイスター（Twister）：後退（Retreat）、元素武装（Elemental Armament）。",
+        "passivePriority": "Prolonged Assault（英語名、攻撃ダメージとスキル効果時間）を序盤の要として取る。属性ノードはジェムの要求を満たすために必要で、無駄ではない。",
+        "gearPriority": "手袋のフラットダメージ、ブーツの移動速度、ライフ、耐性。武器セット1は速いスピア、セット2はダメージの高いスピアに分け始める。",
+        "caution": "ワーリングスラッシュ（Whirling Slash）はLv1のまま固定する。ボスにはファングオブフロスト（Fangs of Frost）で冷気の地面を作ると火力が安定する。",
+        "transitionCondition": "Lv11到達。ワーリングスラッシュ（Whirling Slash）3回からツイスター（Twister）へ安定してつなげられる。"
       },
       {
         "label": "Lv11〜20",
-        "mainSkill": "ワーリングスラッシュ → ツイスター。単体にはパリィ → ファングオブフロスト（Fangs of Frost）も使用。",
-        "supports": "序盤の憤怒（Rage）、アタックスピード増加（Rapid Attacks）、後退（Retreat）、元素武装（Elemental Armament）を継続。ウォーバナー（War Banner）を最初のSpiritスキルとして追加。",
-        "passivePriority": "原典のEarly Campaign段階別ツリーへ進む。固有ノード名は原典ツリーで確認。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "追加ダメージ付きの槍・手袋・指輪、移動速度付きブーツ、ライフと耐性。",
-        "caution": "ファングオブフロスト（Fangs of Frost）は通常周回の必須操作ではなく、強敵への補助として使う。",
-        "transitionCondition": "Lv21到達。ウォーバナー（War Banner）と単体用の補助操作を使い分けられる。"
+        "mainSkill": "Lv14でバラージ（Barrage）とアイスティップアロー（Ice-Tipped Arrows）がそろい、火力が跳ね上がる。ウォーバナー（War Banner）を最初のスピリットジェムとして追加する。",
+        "supports": "ツイスター（Twister）：後退（Retreat）、元素武装（Elemental Armament）。Act2序盤はフロストネクサス（Frost Nexus）で冷却領域を作る。",
+        "passivePriority": "Catapult（英語名、投射物速度）方向へ進む。竜巻が速いほど敵を通り抜ける回数が増える。",
+        "gearPriority": "武器セット2のスピアの物理ダメージ、手袋のフラットダメージ、移動速度、ライフ、耐性。オフハンドはAct1は盾、Act2以降はセプター。",
+        "caution": "割り当てが逆だと火力が半分以下になる。火力が出ないときは装備より先にここを確認する。",
+        "transitionCondition": "Lv21到達。バラージ（Barrage）とアイスティップアロー（Ice-Tipped Arrows）を回しに組み込める。"
       },
       {
         "label": "Lv21〜30",
-        "mainSkill": "ワーリングスラッシュ×3 → ツイスターを継続。",
-        "supports": "主力4サポートを維持し、追加枠は原典のCampaign Progression構成に合わせる。未確認名は断定しない。",
-        "passivePriority": "Campaign Progression段階別ツリーへ移る。取得順は原典ツリーを優先。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "移動用と攻撃用の槍を分け始める。防具はライフ、耐性、移動速度。",
-        "caution": "武器セット1は速度、武器セット2はツイスターのダメージ用という役割を混同しない。",
-        "transitionCondition": "Lv31到達。スキルごとの武器セット切替が安定している。"
+        "mainSkill": "ワーリングスラッシュ（Whirling Slash）×3→ツイスター（Twister）を継続。Lv22で凍結の呪印（Freezing Mark）とテイムビースト（Tame Beast）を追加する。",
+        "supports": "ツイスター（Twister）：後退（Retreat）、元素武装（Elemental Armament）、サルヴォ（Salvo）。相棒の元素の地面が安定したら、フロストネクサス（Frost Nexus）を投射物加速（Projectile Acceleration）へ替える。",
+        "passivePriority": "Hailとその周辺（英語名）で冷気ダメージ追加と凍結蓄積を伸ばし、凍結の呪印（Freezing Mark）を発動しやすくする。1回目の試練は美徳のエッセンス（Essence of Virtue）からジェムレベルを上げる方向へ進む。",
+        "gearPriority": "武器セット2のスピア（物理ダメージ追加、物理ダメージ増加%、元素ダメージ追加、投射物スキルレベル）、ライフ、耐性。",
+        "caution": "テイムビースト（Tame Beast）は武器セット2に割り当てる。相棒が安定するまではフロストネクサス（Frost Nexus）を外さない。",
+        "transitionCondition": "Lv31到達。相棒の地面とツイスター（Twister）の組み合わせが安定している。"
       },
       {
         "label": "Lv31〜40",
-        "mainSkill": "ワーリングスラッシュ / ファングオブフロスト（Fangs of Frost）は速度用、ツイスターは攻撃用セットで使用。",
-        "supports": "Late Campaignへ向けて既存サポートを維持。変更は原典の段階別構成を確認して1枠ずつ行う。",
-        "passivePriority": "Campaign Progression後半の段階別ツリーを使用。装備条件を満たす能力値も確認。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "攻撃用槍のダメージ、速度用槍の使いやすさ、ブーツ移動速度、ライフ、耐性。",
-        "caution": "火力用の槍で移動操作まで行うと操作感が変わるため、割当を確認する。",
-        "transitionCondition": "Lv41到達。2つの武器セットと主力ローテーションが定着している。"
+        "mainSkill": "雑魚はワーリングスラッシュ（Whirling Slash）で移動しながら渦を作ってツイスター（Twister）。ボスは渦3重→アイスティップアロー（Ice-Tipped Arrows）→バラージ（Barrage）→ツイスター（Twister）を渦の中で撃つ。",
+        "supports": "ツイスター（Twister）：後退（Retreat）、元素武装（Elemental Armament）、サルヴォ（Salvo）、投射物加速（Projectile Acceleration）。補助はヘラルドオブアイス（Herald of Ice）、コンバットフレンジー（Combat Frenzy）。",
+        "passivePriority": "武器セット用パッシブもセット1に攻撃速度、セット2にツイスターのダメージ・投射物・持続時間を振る。防御は回避と受け流し（Deflection）系へ回し始める。",
+        "gearPriority": "武器セット2のスピアに品質を付け、最も強いダメージ系ルーンを入れる。アミュレットは投射物スキルレベル、ベルトはチャーム枠2〜3。",
+        "caution": "ボスは壁を背にした位置へ誘導する。壁で跳ね返った竜巻が戻るため、広い部屋の中央より火力が大きく伸びる。",
+        "transitionCondition": "Lv41到達。ボスの回し順を再現できる。"
       },
       {
         "label": "Lv41〜キャンペーン終了",
-        "mainSkill": "ワーリングスラッシュ×3 → ツイスター。強敵にはパリィ → ファングオブフロスト（Fangs of Frost）を先に使用。",
-        "supports": "原典のLate Campaign構成へ段階的に更新。名称を検証できない枠は原典表示を優先。",
-        "passivePriority": "Late Campaign段階別ツリーを使用し、キャンペーン終了前に耐性と装備条件を整える。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "攻撃用槍のダメージ、ライフ、属性耐性、移動速度。",
-        "caution": "最大火力は複数操作が前提。通常敵には操作を増やしすぎない。",
-        "transitionCondition": "キャンペーン終了。主力ローテーション、武器切替、耐性が安定している。"
+        "mainSkill": "Act4〜Act6。ツイスター（Twister）中心の回しを継続し、ジェムの品質を上げ始める。",
+        "supports": "主力サポートを維持し、宝石細工師のプリズムはツイスター（Twister）→アイスティップアロー（Ice-Tipped Arrows）→ワーリングスラッシュ（Whirling Slash）→バラージ（Barrage）の順で使う。",
+        "passivePriority": "ジェムの品質がそろってきたら、アセンダンシーを上級ソーマタージー（Advanced Thaumaturgy）へ切り替える。ツイスターの品質効果は持続時間、バラージの品質効果はチャージを消費しない確率10%。その後はジェムの嵌め込み（Gem Studded）と統合された効率（Integrated Efficiency）を取る。",
+        "gearPriority": "元素耐性75%、ライフ、移動速度、武器セット2のスピア。指輪はフラットダメージ、耐性、レアリティ。",
+        "caution": "上級ソーマタージー（Advanced Thaumaturgy）は品質が付いて初めて本領を発揮する。品質がそろう前に切り替えない。",
+        "transitionCondition": "キャンペーン終了。品質と耐性の土台ができている。"
       },
       {
         "label": "Mapping開始",
-        "mainSkill": "Early アトラス（Atlas）の掲載構成は、ワーリングスラッシュのジェムLv1を武器セット1、ツイスターのジェムLv16をセット2で使用。バラージ（Barrage）、アイスティップアロー（Ice-Tipped Arrows）、スナイパーの呪印（Sniper’s Mark）、コンバットフレンジー（Combat Frenzy）、チャージレギュレーション（Charge Regulation）、ウィンドダンサー（Wind Dancer）、ゴーストダンス（Ghost Dance）、パリィ（Parry）も掲載。",
-        "supports": "ワーリングスラッシュ：憤怒 III（Rage III）、ノックバック（Knockback）、灼熱のクリティカル（Blazing Critical。1.0での存続は未確認です）。ツイスター：持続時間延長 II（Prolonged Duration II）、サルヴォ（Salvo）。原典の掲載構成であり、マップ開始時の入手を保証しない。枠・所持ジェム・要求能力値を満たしてから採用する。（アタックスピード増加 III（Rapid Attacks III）はFrantic Rapid Attacksへ改名されました。入手方法は1.0で確認します。クリティカル集中（Pinpoint Critical）と投射物加速 III（Projectile Acceleration III）は1.0で入手不可のため外します。代替は1.0で確認します。）",
-        "passivePriority": "Early アトラス（Atlas）段階別ツリーへ移る。キャンペーン用ツリーを一括で推測変更しない。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "防具のライフ・耐性、ブーツ移動速度と攻撃用槍の追加ダメージを比較。速度用／攻撃用の武器セットを分け、移動と攻撃の不足を確認する。",
-        "caution": "Early アトラス（Atlas）の掲載スキル一覧にはウォーバナー（War Banner）・ファングオブフロスト（Fangs of Frost）はない。原典の共通操作説明と段階固有の一覧を区別して参照する。危険床やボス動作を見失わない。",
-        "transitionCondition": "低Tierマップを安定周回でき、強敵への操作順を再現できる。"
+        "mainSkill": "序盤マップ。雑魚は渦を作ってツイスター（Twister）、ボスは渦3重とバラージ（Barrage）の準備を省略しない。",
+        "supports": "ツイスター（Twister）の4サポートを維持する。補助はウォーバナー（War Banner）、ヘラルドオブアイス（Herald of Ice）、コンバットフレンジー（Combat Frenzy）。",
+        "passivePriority": "後半のパッシブは生存（回避・受け流し）へ回すほうが安定する。火力は装備と品質で伸ばす。",
+        "gearPriority": "ブーツは破滅の軌跡（Wake of Destruction）が最優先候補で、移動で元素の地面を自動で作れる。次に武器セット2のスピアと耐性・ライフ。",
+        "caution": "広いボス部屋では竜巻の跳ね返りが減って火力が落ちる。ボスを壁際へ誘導する。",
+        "transitionCondition": "低Tierマップを安定周回でき、強敵への回し順を再現できる。"
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "ツイスターを主力に、原典Early／Mid EndgameのSkill Gemsと操作順を同じ版で確認する。序盤のパリィ・ファングオブフロスト（Fangs of Frost）・ウォーバナー（War Banner）構成を自動的に完成形へ持ち越さない。",
-        "supports": "Atlas ProgressionからEarly Endgameの原典構成へ進む。変更前後のマナ消費を確認。",
-        "passivePriority": "Atlas Progression、Late アトラス（Atlas）、Early Endgameの順で段階別ツリーを追う。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "まずライフと耐性、次に攻撃用槍の追加ダメージと速度用槍・ブーツの移動速度を比較。原典のEarly／Mid Endgame装備タブで採用版と照合。",
-        "caution": "装備依存度が高いため、固定価格やDPSではなく不足項目で比較する。",
+        "mainSkill": "ツイスター（Twister）を主力に、品質と装備で伸ばす段階。",
+        "supports": "主力サポートを維持し、各スキルの品質を優先順に上げる。",
+        "passivePriority": "ジェムの嵌め込み（Gem Studded）でサポート色のバランスを取り、統合された効率（Integrated Efficiency）まで進める。",
+        "gearPriority": "指輪はテイミング（The Taming、プリズムの指輪）が候補。1.0で各元素25〜50%の確率でブーストする形に変わったため、数値の高いものを選ぶ。武器セット1はスカイシルバー（Skysliver）のような速いスピア、セット2は選ばれし者（The Ordained）か良いレアスピアを数値で比べる。",
+        "caution": "オフハンドの目の導きの掌（Guiding Palm of the Eye）は1.0の新規ドロップでスピリット50。スピリット計算は50で組む。まずはスピリット付きレアセプターで十分。",
         "transitionCondition": "周回・単体・防御のどこがボトルネックか判断できる。"
       },
       {
         "label": "Endgame完成",
-        "mainSkill": "原典Endgameの基本順：スナイパーの呪印（Sniper's Mark） → ワーリングスラッシュを3回以上 → アイスティップアロー（Ice-Tipped Arrows）とバラージ（Barrage） → ツイスター。バックラー採用時は攻撃前のパリィを追加候補にする。",
-        "supports": "Mid EndgameからLate Endgameの原典構成を基準に、装備とマナに合わせて調整。",
-        "passivePriority": "Mid Endgame、Late Endgame段階別ツリーを順に完成。正確なノード名は原典を確認。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "①防具のライフ・耐性、②攻撃用槍・手袋・指輪の追加ダメージ、③速度用槍とブーツの移動速度を不足に応じて比較。高投資版固有の装備条件は原典Late Endgameで確認。",
-        "caution": "原典は2026-10-03にLate Endgameのサポートと胴防具のAugmentを更新し、必要Spiritが増えたと記載。必要総量は採用する最新版の全スキルで確認する。序盤のファングオブフロスト（Fangs of Frost）・ウォーバナー（War Banner）構成を完成形へそのまま流用しない。",
+        "mainSkill": "完成形は渦3重・壁際・バラージ（Barrage）を守る型。周回もボスも同じ回し順で進める。",
+        "supports": "各スキルの品質とサポートを優先順に強化する。主力は最後までツイスター（Twister）。",
+        "passivePriority": "防御と属性の不足を埋めながら、投射物と持続時間を伸ばす。",
+        "gearPriority": "武器セット2のスピア、破滅の軌跡（Wake of Destruction）、テイミング（The Taming）、手袋はエッセンシア・サングイス（Essentia Sanguis）も防御候補。ジュエルはダメージ系が付いたEmerald方向。",
+        "caution": "ダンスウィズデス（Dance with Death）は1.0で削除済み。古いツリー画像をそのまま写さない。",
         "transitionCondition": "完成後は火力・防御・操作性の不足を1項目ずつ改善する。"
       }
     ],
-    "mainSkill": "ツイスター",
+    "mainSkill": "ツイスター＋ワーリングスラッシュ",
     "path": "/builds/mercenary/twister-gemling/",
-    "contentRevision": "0bc3dd991f6fc2f1"
+    "contentRevision": "603329b80b9815ad"
   },
   {
     "id": "warrior-shield-wall-smith",
@@ -965,80 +965,80 @@
     "stages": [
       {
         "label": "Lv1〜10",
-        "mainSkill": "ローリングスラム + ボーンシャッター",
-        "supports": "ローリングスラム：アタックスピード増加（Rapid Attacks）。スタン狙い（Brink）はスタン蓄積が不足する場合の任意枠。ボーンシャッター：インパクトショックウェーブ（Impact Shockwave）、効果範囲拡大（Magnified Area）。",
-        "passivePriority": "原典のAct 1段階別ツリーを使用。正確な取得ノードはリンク先で確認。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "メイスと防具を現在レベルに合わせ、ライフと耐性を優先。",
-        "caution": "ローリングスラム1段目から、2段目の前にボーンシャッターへつなぐ。ローリングスラムはLv1で保持。",
-        "transitionCondition": "Lv11到達。ローリングスラムからボーンシャッターへ安定してつなげられる。"
+        "mainSkill": "ローリングスラム（Rolling Slam）＋ボーンシャッター（Boneshatter）が主力。インファーナルクライ（Infernal Cry）、ヘラルドオブアッシュ（Herald of Ash）、フロストボム（Frost Bomb）を補助に使う。",
+        "supports": "ローリングスラム（Rolling Slam）：アタックスピード増加（Rapid Attacks）。ボーンシャッター（Boneshatter）：インパクトショックウェーブ（Impact Shockwave）、効果範囲拡大（Magnified Area）。",
+        "passivePriority": "アーマーと最大ライフを伸ばす方向を先に取る。武器ダメージ系ノードに急いで振る必要はない。",
+        "gearPriority": "物理ダメージの高いメイス、アーマー防具、ライフ、冷気耐性。",
+        "caution": "ローリングスラム（Rolling Slam）1段目からボーンシャッター（Boneshatter）へつなぐ。近接で殴り合うため耐久を先に固める。",
+        "transitionCondition": "Lv11到達。ローリングスラム（Rolling Slam）からボーンシャッター（Boneshatter）へ安定してつなげられる。"
       },
       {
         "label": "Lv11〜20",
-        "mainSkill": "ローリングスラム + ボーンシャッター。Lv14から単体用パーフェクトストライク（Perfect Strike）を追加。",
+        "mainSkill": "ローリングスラム（Rolling Slam）＋ボーンシャッター（Boneshatter）を継続。Lv14から単体用にパーフェクトストライク（Perfect Strike）を追加できる。",
         "supports": "パーフェクトストライク（Perfect Strike）：好機の幅（Window of Opportunity）、効果範囲集中（Concentrated Area）。ヘラルドオブアッシュ（Herald of Ash）：効果範囲拡大（Magnified Area）。",
-        "passivePriority": "原典のAct 2 - Pre Level 22段階別ツリーを使用。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "メイスの火力、アーマー、ライフ、耐性、移動速度。",
-        "caution": "シールドウォールはLv22から。先に現在の主力を外さない。",
-        "transitionCondition": "Lv21到達。Lv22切替用の高アーマー盾を探し始めている。"
+        "passivePriority": "アーマー・ライフ・スタンまわりを伸ばし、鍛冶屋の傑作（Smith's Masterwork）で胴を強化する土台を作る。",
+        "gearPriority": "メイスの物理ダメージ、アーマー、ライフ、耐性、移動速度。Lv22切替用の高アーマー盾も探し始める。",
+        "caution": "シールドウォール（Shield Wall）はLv22から。盾が弱いまま切り替えると火力が落ちるため、先に現在の主力を外さない。",
+        "transitionCondition": "Lv21到達。Lv22切替用の高アーマー盾を用意できている。"
       },
       {
         "label": "Lv21〜30",
-        "mainSkill": "Lv22からシールドウォールへ切替。",
-        "supports": "Lv22まではローリングスラム＋ボーンシャッター（単体はパーフェクトストライク（Perfect Strike））を維持。Act 2 - Shield Wall Swapでは、シールドウォール：アタックスピード増加 I（Rapid Attacks I）、効果範囲拡大 I（Magnified Area I）、ファイヤーアチューンメント（Fire Attunement）。インファーナルクライ（Infernal Cry）：持続のウォークライ（Tireless）、憤怒のクライ（Raging Cry）。凍結の呪印（Freezing Mark）：死の呪印（Mark for Death）、吸収の呪印（Mark of Siphoning）。",
-        "passivePriority": "原典のAct 2 - Shield Wall Swap段階別ツリーへ移行。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "作者はLv22・盾アーマー80以上を切替の目安としている。ゲームの使用条件や実測保証ではない。防具はライフと耐性も確認する。",
-        "caution": "Lv22前に主力を外さず、切替後は壁を起爆する操作を練習する。",
-        "transitionCondition": "シールドウォールを設置して起爆する操作が安定する。"
+        "mainSkill": "Lv22でシールドウォール（Shield Wall）へ切り替える。雑魚は壁を置いてウォークライかシールドチャージ（Shield Charge）で起爆する。",
+        "supports": "シールドウォール（Shield Wall）：アタックスピード増加（Rapid Attacks）、効果範囲拡大（Magnified Area）。インファーナルクライ（Infernal Cry）：持続のウォークライ（Tireless）、憤怒のクライ（Raging Cry）。切替直後は短剣＋ウィスパーオブダムド（Whispers of the Damned）の追加混沌ダメージも便利。",
+        "passivePriority": "ウォークライを強めるノードは武器セット2に振り、ウォークライ自体も武器セット2に割り当てる。シールドウォール（Shield Wall）本体とシールドチャージ（Shield Charge）は武器セット1。1回目の試練では石炭係（Coal Stoker）と耐熱の合金（Tantalum Alloy）で耐性を埋める方向へ進む。",
+        "gearPriority": "盾のアーマーが最優先。次に火耐性、最大ライフ、移動速度。",
+        "caution": "壁は同時に2つまで、6秒で消える。置いたらすぐ起爆する。武器セットの割り当てがずれていないか確認する。",
+        "transitionCondition": "Lv31到達。壁の設置と起爆を安定して繰り返せる。"
       },
       {
         "label": "Lv31〜40",
-        "mainSkill": "シールドウォールを主力として継続。原典は最初のLv9以上ジェムでフォティファイイングクライ（Fortifying Cry）、次にサンダー（Sunder）を追加する案を掲載。",
-        "supports": "Act 3ではシールドウォールの効果範囲拡大（Magnified Area）をIIへ更新。フォティファイイングクライ（Fortifying Cry）：憤怒のクライ（Raging Cry）、ファイヤーアチューンメント（Fire Attunement）、近距離戦闘 I（Close Combat I）。サンダー（Sunder）：持続時間延長 II（Prolonged Duration II）、アタックスピード増加 I（Rapid Attacks I）。所持ジェム・枠・要求能力値を確認する。",
-        "passivePriority": "原典のAct 3段階別ツリーを使用。Smithの防御効果と装備要求を優先。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "盾のアーマー、胴装備の防御、ライフ、不足耐性、移動速度。",
-        "caution": "主力の性能が盾に強く依存するため、武器だけを更新し続けない。原典はスキル枠不足時にリープスラム（Leap Slam）を一時的に外す案を掲載。",
-        "transitionCondition": "Lv41到達。通常敵とボスで壁の置き方を使い分けられる。"
+        "mainSkill": "シールドウォール（Shield Wall）を主力として継続。フォティファイイングクライ（Fortifying Cry）を起爆役に加え、サンダー（Sunder）も追加していく。",
+        "supports": "フォティファイイングクライ（Fortifying Cry）：重撃（Heft）、ブルータリティ（Brutality）方向。インファーナルクライ（Infernal Cry）：持続のウォークライ（Tireless）、憤怒のクライ（Raging Cry）、クールダウン回復方向。シールドウォール（Shield Wall）の効果範囲拡大（Magnified Area）はIIへ更新する。",
+        "passivePriority": "石炭係（Coal Stoker）と耐熱の合金（Tantalum Alloy）で火耐性を積み、冷気・雷も一緒に上限へ届かせる。防御が足りない場合はTempered DefencesやKnight of Tarcus（いずれも英語名）の方向を火力より先に取る。",
+        "gearPriority": "盾のアーマー、火耐性、ライフ、移動速度。胴は鍛冶屋の傑作（Smith's Masterwork）取得後、アーマーの高い白胴にルーンを入れて使う。",
+        "caution": "試練は被弾で名誉が減るセケマの試練が苦手な場合、カオスの試練でアセンダンシーポイントを取る方法もある。",
+        "transitionCondition": "Lv41到達。通常敵とボスで壁の置き方と起爆役を使い分けられる。"
       },
       {
         "label": "Lv41〜キャンペーン終了",
-        "mainSkill": "シールドウォールを周回・単体の中心に使用。",
-        "supports": "原典「Skill Gems」→「Act 4」の順でシールドウォールと補助スキルのサポートを確認する（1.0ではInterludesが削除されました）。段階固有のサポート名は未確認。",
-        "passivePriority": "1.0ではInterludesが削除され、Act 5・6へ進みます。進行ルートは1.0で再確認します。",
-        "gearPriority": "高アーマー盾、アーマー防具、ライフ、属性耐性、移動速度。",
-        "caution": "Smithは耐性を整えやすいが、未確認の上限値や装備不要を前提にしない。",
-        "transitionCondition": "キャンペーン終了。盾の性能と防御が低Tierマップ開始に耐えられる。"
+        "mainSkill": "Act4〜Act6。シールドウォール（Shield Wall）を周回・単体の中心に使う。ボスはショックウェーブトーテム（Shockwave Totem）設置→ウォークライ→壁連打→アーマーが壊れたらサンダー（Sunder）。",
+        "supports": "シールドウォール（Shield Wall）：アタックスピード増加（Rapid Attacks）、効果範囲拡大（Magnified Area）を軸に枠を増やす。補助はヘラルドオブアッシュ（Herald of Ash）、ショックウェーブトーテム（Shockwave Totem）、スカベンジドプレーティング（Scavenged Plating）、シールドチャージ（Shield Charge）。",
+        "passivePriority": "攻撃速度・スキルスピード方向（Lay Siege／Pile On、いずれも英語名）で設置から起爆までのテンポを上げる。耐性とライフの土台も維持する。",
+        "gearPriority": "高アーマー盾、火耐性、ライフ、移動速度30%のブーツ。手袋か指輪にライフ・マナ吸収。",
+        "caution": "近接スキルレベルが上がる時期にマナが苦しくなる。マナ吸収とウォークライの割り当てを確認する。",
+        "transitionCondition": "キャンペーン終了。盾の性能と耐性が低Tierマップ開始に耐えられる。"
       },
       {
         "label": "Mapping開始",
-        "mainSkill": "シールドウォールで進路と敵集団を制御しながら起爆。",
-        "supports": "原典「Skill Gems」→「Maps」でシールドウォールと周回用スキルのサポートを確認する。原典本文では周回時に壁＋ウォークライまたはシールドチャージを使用。段階固有のサポート名は未確認。",
-        "passivePriority": "Maps段階別ツリーを使用し、キャンペーン用から一括で推測変更しない。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "耐性とライフを安定させ、高アーマー盾と胴防具を更新。",
+        "mainSkill": "序盤マップ。シールドチャージ（Shield Charge）で移動しながら壁を置いて起爆する。ボスはトーテム設置→インファーナルクライ（Infernal Cry）＋フォティファイイングクライ（Fortifying Cry）→壁連打→サンダー（Sunder）。",
+        "supports": "シールドウォール（Shield Wall）：アタックスピード増加（Rapid Attacks）、効果範囲拡大（Magnified Area）。アーンの城塞（Ahn's Citadel）とカオムの狂気（Kaom's Madness）のリネージサポートがそろうと、壁が亀裂状に広がって周回火力が変わる。",
+        "passivePriority": "マップに入ったら3回目の試練をすぐ済ませて石炭係（Coal Stoker）を完成させる。その後はキタバの刻印（Kitavan Engraving）、革の拘束具（Leather Bindings）、耐熱処理（Heatproofing）の耐久3点が要になる。",
+        "gearPriority": "盾のアーマー、火耐性、ライフ、移動速度。兜はスリルスティール（Thrillsteel）が最優先候補で、スキルスピードと移動速度が上がる。",
         "caution": "狭い地形と広い地形で壁の当て方が変わる。設置位置を固定しない。",
         "transitionCondition": "低Tierマップを安定周回し、ボスへ壁を継続して当てられる。"
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "シールドウォールを主力に、周回とボスで配置を切り替える。",
-        "supports": "まず原典「Skill Gems」→「Maps」を確認。高投資構成へ移る場合は「Giga Endgame」のスキルとサポート、装備前提を一緒に確認する。段階固有のサポート名は未確認。",
-        "passivePriority": "Mapsツリーを完成させ、装備が揃ってからEndgame側へ移る。",
-        "gearPriority": "盾のアーマー、防具のアーマー、ライフ、耐性、移動速度。",
-        "caution": "高投資時の火力伸びは他構成と同じではない。固定DPS目標を置かない。",
+        "mainSkill": "シールドウォール（Shield Wall）を主力に、周回とボスで配置とサポートを切り替える。",
+        "supports": "周回はアーンの城塞（Ahn's Citadel）＋カオムの狂気（Kaom's Madness）。ボスで単体火力が足りない場合は、この2つを効果範囲集中（Concentrated Area）と近距離戦闘 II（Close Combat II）へ替える。フォティファイイングクライ（Fortifying Cry）は重撃（Heft）＋ブルータリティ（Brutality）＋Enraged Warcry（英語名）方向。",
+        "passivePriority": "兜で分岐する。スリルスティール（Thrillsteel）を使う場合はRenly's Training方向、締め付ける命令（Constricting Command）を使う場合はJade Heritage方向（いずれも英語名）。兜を決めてから振る。",
+        "gearPriority": "盾のアーマー、近接スキルレベル+2以上のメイス（アーマー破壊付き）、吸収、移動速度。耐性が上限に届いたら余った枠はレアリティやライフへ。",
+        "caution": "スピリットに余裕が出たらバーサーク（Berserk）も候補。固定DPS目標は置かない。",
         "transitionCondition": "周回とボスのどちらが不足しているか切り分けられる。"
       },
       {
         "label": "Endgame完成",
-        "mainSkill": "シールドウォールを主力とし、地形・敵サイズに合わせて設置と起爆を反復。",
-        "supports": "原典「Skill Gems」→「Giga Endgame」で完成形のサポートを確認。アバターオブファイヤー（Avatar of Fire）版へ変更する場合は別原典のスキル・装備・ツリーをまとめて照合する。段階固有のサポート名は未確認。",
-        "passivePriority": "Giga Endgame段階別ツリーを基準にする。アバターオブファイヤー（Avatar of Fire）版への変更は原典の装備前提を確認後に行う。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "高性能盾、アーマー、防御、ライフ、耐性を不足順で更新。",
+        "mainSkill": "完成形は盾のアーマーと起爆テンポで伸ばす型。周回は壁を広げて起爆、ボスはウォークライとサンダー（Sunder）を重ねる。",
+        "supports": "各スキルの品質とサポートを優先順に強化する。主力は最後までシールドウォール（Shield Wall）。",
+        "passivePriority": "アバターオブファイヤー（Avatar of Fire、ダメージの75%を火に変換するキーストーン）は火特化の別型で、通常型では必須ではない。取る場合は変換を装備とサポートでそろえる前提で進める。",
+        "gearPriority": "高性能なレア盾、アーマー、ライフ、耐性、スキルスピードのジュエル。盾と武器はユニークよりレアが強い場面がほとんど。",
         "caution": "アバターオブファイヤー（Avatar of Fire）版は自動的な上位互換ではない。装備とツリーを部分的に混ぜない。",
         "transitionCondition": "完成後は盾、防御、操作のボトルネックを1項目ずつ改善する。"
       }
     ],
-    "mainSkill": "シールドウォール",
+    "mainSkill": "シールドウォール＋ウォークライ起爆",
     "path": "/builds/warrior/shield-wall-smith/",
-    "contentRevision": "164d3639de0d0b12"
+    "contentRevision": "c9e4e8c5813ee1b7"
   },
   {
     "id": "sorceress-sand-fire",
@@ -1142,80 +1142,80 @@
     "stages": [
       {
         "label": "Lv1〜10",
-        "mainSkill": "ツイスター + ワーリングスラッシュ",
-        "supports": "ワーリングスラッシュ：憤怒（Rage）、アタックスピード増加（Rapid Attacks）。ツイスター：後退（Retreat）、Chilling Ice。",
-        "passivePriority": "相棒型へ早く寄せず、原典のAct 1段階別ツリーを使用。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "槍・手袋・指輪の追加ダメージ、ライフ、耐性。",
-        "caution": "この段階では相棒型へ切り替えない。",
-        "transitionCondition": "Lv11到達。ツイスターとワーリングスラッシュで安定して進める。"
+        "mainSkill": "ツイスター（Twister）＋ワーリングスラッシュ（Whirling Slash）で進める。相棒はまだ使えない。",
+        "supports": "ワーリングスラッシュ（Whirling Slash）：憤怒（Rage）、アタックスピード増加（Rapid Attacks）。ツイスター（Twister）：後退（Retreat）、元素武装（Elemental Armament）。",
+        "passivePriority": "相棒用パッシブを先取りせず、槍・投射物・元素ダメージなどツイスターが強くなる側を取る。",
+        "gearPriority": "槍・手袋・指輪の追加ダメージ、ライフ、耐性、移動速度。",
+        "caution": "この段階では相棒型へ切り替えない。振り直し用ゴールドを使い切らない。",
+        "transitionCondition": "Lv11到達。ツイスター（Twister）とワーリングスラッシュ（Whirling Slash）で安定して進める。"
       },
       {
         "label": "Lv11〜20",
-        "mainSkill": "ツイスター + ワーリングスラッシュを継続。",
-        "supports": "Act 1構成を継続し、原典のAct 2段階別構成へ進む。未確認枠は原典で確認。",
-        "passivePriority": "原典のAct 2段階別ツリーを使用し、まだ相棒完成形へ振り直さない。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "槍・手袋・指輪の追加ダメージ、移動速度、ライフ、耐性。",
-        "caution": "Act 2〜3でのギャンブル購入は切替資金を失いやすいため控える。",
+        "mainSkill": "ツイスター（Twister）＋ワーリングスラッシュ（Whirling Slash）を継続。未カットのスキルジェムを1つ温存しておくと、テイムビースト（Tame Beast）が使えるようになった瞬間に作れる。",
+        "supports": "Act1構成を継続し、段階に合わせてサポートを付け替える。",
+        "passivePriority": "まだ相棒完成形へ振り直さない。1回目の試練ではワイルドプロテクター（Wild Protector、クマの精霊が相棒の上限に数えられずに追加で戦う）を取る。",
+        "gearPriority": "槍・手袋・指輪の追加ダメージ、移動速度、ライフ、耐性。兜とセプターのミニオンレベル付きはAct2から探しておく。",
+        "caution": "Act2〜3でのギャンブル購入は切替資金を失いやすいため控える。",
         "transitionCondition": "Lv21到達。Tier 7ジェムと2回目の試練を目標に進める。"
       },
       {
         "label": "Lv21〜30",
-        "mainSkill": "Act 3で2回目の試練を終えるまではツイスター＋ワーリングスラッシュ。テイムビースト（Tame Beast）のレベル7ジェムと再振り分けの準備後、Act 3 SWAPへ移行。候補はAct 3のマイティ・シルバーフィスト（Mighty Silverfist）。",
-        "supports": "相棒用サポートは原典のAct 3 SWAP段階を確認。安全に抽出できない名称は断定しない。",
-        "passivePriority": "2回目の試練後、原典のAct 3 SWAP段階別ツリーへまとめて振り直す。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "相棒ダメージ、ミニオンスキルレベル、ライフ、回避・ディフレクション、耐性。",
-        "caution": "原典はAct 3・2回目の試練後の切替を推奨。Lvだけで切り替えず、テイムビースト（Tame Beast）のレベル7ジェムとパッシブ再振り分け用の資金を確認する。",
-        "transitionCondition": "Tier 7ジェム、2回目の試練、振り直し資金が揃う。"
+        "mainSkill": "Act3で2回目の試練を終え、自然の秩序（The Natural Order）を取ったら、ジャングルの遺跡でマイティ・シルバーフィスト（Mighty Silverfist）を捕まえて相棒型へ切り替える。",
+        "supports": "テイムビースト（Tame Beast）：狂乱の餌付け（Feeding Frenzy）、スーパークリティカル（Supercritical）、ミニオン巨大化（Hulking Minions）、ミニオンマスタリー（Minion Mastery）が定番。",
+        "passivePriority": "切り替え時にパッシブをミニオン／コンパニオン側へ大きく振り直す。ミニオンダメージ、ミニオンの攻撃速度、相棒のダメージ、ライフを優先する。",
+        "gearPriority": "ミニオンスキルレベルの兜・セプター、ライフ、耐性、移動速度。ためておいたミニオンレベル装備がここで効く。",
+        "caution": "捕獲はアズメリのウィスプで包まれている間に倒すことが条件。Lvだけで切り替えず、Tier 7ジェムと振り直し資金を確認する。",
+        "transitionCondition": "Tier 7ジェム、2回目の試練、振り直し資金がそろい、相棒を捕まえている。"
       },
       {
         "label": "Lv31〜40",
-        "mainSkill": "原典が単体火力の候補に挙げるAct 3のジャングルの遺跡（Jungle Ruins）にいるマイティ・シルバーフィスト（Mighty Silverfist）など、取得できた固有相棒を主力にする。他の固有相棒でも進行できると原典は説明する。",
-        "supports": "原典のSkill Gems → Act 3 SWAPで選んだ相棒の構成を確認。槍育成のサポートをそのまま相棒用に流用しない。",
-        "passivePriority": "Act 3 SWAP後の相棒用段階別ツリーを使用。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "相棒ダメージ、ミニオン攻撃速度、ミニオンのジェムレベル、ライフ、回避、耐性。",
-        "caution": "相棒の種類には差があるが、未確認の個体を必須・最強と断定しない。",
+        "mainSkill": "マイティ・シルバーフィスト（Mighty Silverfist）を主力にし、ワイルドプロテクター（Wild Protector）のクマも常に出す。自分は呪印と位置取りに集中する。",
+        "supports": "ワイルドプロテクター（Wild Protector）：ミニオン巨大化（Hulking Minions）、ミニオンマスタリー（Minion Mastery）など相棒と同じ方向。呪印はスナイパーの呪印（Sniper's Mark）やディスペア（Despair）に呪印永続化（Eternal Mark）。ペインオファリング（Pain Offering）はボス戦の開幕と立て直しで使う。",
+        "passivePriority": "ミニオンダメージとライフを伸ばす。スピリットが足りるかを常に確認し、足りない場合は装備のスピリットか予約効率のノードで補う。",
+        "gearPriority": "相棒ダメージ、ミニオン攻撃速度、ミニオンレベル、ライフ、回避・偏向（Deflection）、耐性。",
+        "caution": "相棒が通路をふさいだら、武器セットの切り替えや移動スキルで相棒の位置を自分の近くへ寄せ直す。テイムビースト（Tame Beast）を片方の武器セットだけに置くと切り替えで呼び直せる。",
         "transitionCondition": "Lv41到達。相棒が主力として通常敵と強敵を処理できる。"
       },
       {
         "label": "Lv41〜キャンペーン終了",
-        "mainSkill": "相棒を主力として継続し、自身は敵の誘導と安全な位置取りを行う。",
-        "supports": "原典のAct 4段階別構成を使用。1.0ではInterludesが削除され、Act 5・6へ進みます。進行ルートは1.0で再確認します。",
-        "passivePriority": "1.0ではInterludesが削除され、Act 5・6へ進みます。進行ルートは1.0で再確認します。",
-        "gearPriority": "ライフ、回避・ディフレクション、属性耐性、相棒ダメージ、ミニオン攻撃速度。",
-        "caution": "相棒は通路で詰まる場合がある。狭い場所では自分の位置を変えて誘導する。",
+        "mainSkill": "Act4〜Act6。相棒を主力として継続し、自身は敵の誘導と安全な位置取りを行う。",
+        "supports": "主力サポートを維持する。ボスは呪印→ペインオファリング（Pain Offering）→相棒に任せて自分は避ける順で回す。",
+        "passivePriority": "3回目の試練でモリガンのバランス（The Mórrigan's Balance、相棒がメインハンド武器ダメージの60%と同量の追加アタックダメージを得る）を取る。ここから武器の物理ダメージが相棒の火力になる。",
+        "gearPriority": "物理ダメージの高いレア武器（槍でもメイスでも可）、ライフ、耐性75%、移動速度ブーツ。",
+        "caution": "相棒の火力は十分でも、あなたの防御が追いつかずに倒れる時期。耐性・ライフ・移動速度を先に固める。",
         "transitionCondition": "キャンペーン終了。相棒の維持、自身の防御、位置取りが安定している。"
       },
       {
         "label": "Mapping開始",
-        "mainSkill": "取得済みの固有相棒を主力にする。単体を重視するならマイティ・シルバーフィスト（Mighty Silverfist）が原典の候補。マップではAIと通路での動きも確認する。",
-        "supports": "原典のRed Maps前段階へ進む。相棒固有サポートはテイム対象と現行ガイドを照合。",
-        "passivePriority": "マップ開始用の相棒・防御ツリーへ移る。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "属性・混沌耐性、ライフ、回避・ディフレクション、相棒ダメージ、ミニオンのジェムレベル。",
-        "caution": "相棒の種類と付与効果を確認する。原典は単体向けにマイティ・シルバーフィスト（Mighty Silverfist）、希少な個体の例としてTemporal Bubbleなど防御効果を持つPlague Harvesterを挙げる。後者の効果は固定ではなく個体ごとに確認。",
+        "mainSkill": "序盤マップ。取得済みの相棒を主力にし、自分は歩いてついていく。移動速度がそのまま周回速度になる。",
+        "supports": "主力サポートを維持する。呪印を付けた敵への相棒ダメージが増える構成では、ボスに必ず呪印を付ける。",
+        "passivePriority": "ライフを厚くし、回避・偏向（Deflection）やアーマーで受けるダメージを減らす。「一撃で倒れない」ことを目標にする。",
+        "gearPriority": "元素耐性75%、ライフ、回避・偏向（Deflection）、相棒ダメージ、ミニオンレベル、移動速度。",
+        "caution": "相棒の種類と付与効果を確認する。個体のMODがそのまま強さになるため、良いMODの個体を探す作業は周回が必要になる。",
         "transitionCondition": "低Tierマップで相棒の生存と自身の防御が安定する。"
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "単体を重視するなら原典のマイティ・シルバーフィスト（Mighty Silverfist）。別の固有相棒も成立するため、実際の入手状況とAIの扱いやすさで選ぶ。",
-        "supports": "Red MapsからEndgame段階別構成へ進む。テイム対象に合わないサポートを混在させない。",
-        "passivePriority": "Red Maps、Endgameの順に段階別ツリーを追う。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "相棒ダメージ、ミニオン攻撃速度、ミニオンのジェムレベル、ES、回避、防御、耐性。",
-        "caution": "Hasteを持つRare Werewolfなどは候補だが、入手した個体の能力を確認して採用する。",
-        "transitionCondition": "相棒の役割、サポート、防御移行の目的が明確になる。"
+        "mainSkill": "相棒を伸ばす段階。もっと強い個体（強いMOD付きのユニーク獣）を狙い始める。",
+        "supports": "主力サポートを維持し、テイム対象に合わないサポートを混在させない。",
+        "passivePriority": "防御とスピリットの土台を厚くする。偶像崇拝（Idolatry）はまだ取らない。",
+        "gearPriority": "オフハンドはシルヴァンの人形（Sylvan's Effigy）が本命候補で、装備レベルはLv78前後が目安、器用さと知性が両方必要。買う前に能力値が足りるか確認する。それまではミニオンレベルとスピリット付きレアセプターで十分。",
+        "caution": "シルヴァンの人形（Sylvan's Effigy）は種類の違う相棒を複数連れられるようになる。能力値が足りてから解禁する。",
+        "transitionCondition": "相棒の役割、サポート、防御の目的が明確になる。"
       },
       {
         "label": "Endgame完成",
-        "mainSkill": "原典Endgame版では単体向けにマイティ・シルバーフィスト（Mighty Silverfist）を候補とする。Zoo版など別構成では採用した相棒に合わせて補助・防御・位置取りを整える。",
-        "supports": "EndgameまたはZoo段階の原典構成を選び、テイム対象と装備前提に合わせる。",
-        "passivePriority": "EndgameとZooを混ぜず、選んだ段階別ツリーを基準に不足防御を調整。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "相棒ダメージ、ミニオン攻撃速度、ミニオンのジェムレベル、ES、回避・ディフレクション、耐性。",
-        "caution": "マイティ・シルバーフィスト（Mighty Silverfist）を全場面の唯一の正解とは扱わない。相棒のボディブロックとAIは残る弱点。単体火力と周回時の扱いやすさを別に確認する。",
+        "mainSkill": "完成形は強い個体の相棒＋クマ＋呪印の型。マップ版の強いユニーク獣も狙う段階。",
+        "supports": "各スキルの品質とサポートを優先順に強化する。主力は最後までテイムビースト（Tame Beast）。",
+        "passivePriority": "4回目の試練の偶像崇拝（Idolatry）は、装備のソケットにアイドルを入れ終わってから取る。Primate Idol（存在範囲の味方ダメージ増加）やHawk Idol（相棒の攻撃速度）など相棒を強くするアイドルが候補。",
+        "gearPriority": "物理ダメージの高いメインハンド武器、シルヴァンの人形（Sylvan's Effigy）、ミニオンレベル、ライフ、耐性、移動速度。ジュエルはミニオンダメージ、相棒ダメージ、ライフ、耐性。",
+        "caution": "ルーンが残った状態で偶像崇拝（Idolatry）を取ると耐性が崩れて急に倒れる。アイドルがそろうまでは取らない。",
         "transitionCondition": "完成後は相棒火力、自身の防御、AI対策を1項目ずつ改善する。"
       }
     ],
-    "mainSkill": "テイムビースト",
+    "mainSkill": "テイムビースト＋ワイルドプロテクター",
     "path": "/builds/huntress/companion/",
-    "contentRevision": "9a7acdb783ca463e"
+    "contentRevision": "26f25b899fa7860d"
   },
   {
     "id": "huntress-minion-spirit-walker",
@@ -1301,80 +1301,80 @@
     "stages": [
       {
         "label": "Lv1〜10",
-        "mainSkill": "ライトニングアロー + ライトニングロッド",
-        "supports": "ライトニングアロー：アタックスピード増加 I（Rapid Attacks I） → 元素武装 I（Elemental Armament I）。ライトニングロッド：効果範囲集中（Concentrated Area）。",
-        "passivePriority": "原典のlvl 1-14段階別ツリーを使用。正確なノード名はリンク先ツリーで確認。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "弓と矢筒の追加アタックダメージ、ライフ、耐性、移動速度。",
-        "caution": "アイスショットはまだ使えない。弓と矢筒を入手したら通常品のまま放置せず、序盤クラフトで確認する。",
-        "transitionCondition": "Lv11到達。ライトニングロッドを置いてライトニングアローで攻撃する流れが安定している。"
+        "mainSkill": "ライトニングアロー（Lightning Arrow）＋ライトニングロッド（Lightning Rod）で進める。アイスショット（Ice Shot）はまだ使えない。",
+        "supports": "ライトニングアロー（Lightning Arrow）：アタックスピード増加 I（Rapid Attacks I）→元素武装 I（Elemental Armament I）。ライトニングロッド（Lightning Rod）：効果範囲集中（Concentrated Area）。",
+        "passivePriority": "レンジャー開始地点付近の投射物・元素ダメージを先に取る（Honed Instincts、Clean Shot、Primal Sunderingあたりが序盤の軸。いずれも英語名）。",
+        "gearPriority": "弓と矢筒の追加アタックダメージ、手袋の追加ダメージ、移動速度付きブーツ、ライフ、耐性。",
+        "caution": "序盤の弓に高価な通貨を使い切らず、次の弓更新へ残す。",
+        "transitionCondition": "Lv11到達。ライトニングロッド（Lightning Rod）を置いてライトニングアロー（Lightning Arrow）で攻撃する流れが安定している。"
       },
       {
         "label": "Lv11〜20",
-        "mainSkill": "Lv14まではライトニングアロー + ライトニングロッド。Act 2入場時（Lv14）にアイスショットへ切り替える。",
-        "supports": "序盤サポートを継続し、原典のlvl 15-23構成へ進む。",
-        "passivePriority": "lvl 1-14からlvl 15-23の段階別ツリーへ進む。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "Lv11の弓更新、Lv16以降の弓とソケット、矢筒のスキルレベル・追加ダメージ。",
-        "caution": "原典では序盤の弓に高価な通貨を使い切らず、次の弓更新へ残す方針。",
-        "transitionCondition": "Lv21到達。アイスショットへの切替が済み、弓更新用の素材を残し、火力と耐性が維持できている。"
+        "mainSkill": "Lv14（Act2入場時）でアイスショット（Ice Shot）へ切り替える。強い弓を引いたら替える形でよく、弓のDPSを落としてまで替える必要はない。",
+        "supports": "アイスショット（Ice Shot）：元素武装（Elemental Armament）、アイスバイト（Ice Bite）方向へ進める。序盤サポートは段階に合わせて付け替える。",
+        "passivePriority": "投射物・元素ダメージを伸ばし、1回目の試練で接近射撃専門化（Projectile Proximity Specialisation、近い敵への投射物ダメージ最大20%増）を取る。",
+        "gearPriority": "Lv11ごろのWarden Bow、Lv16ごろのRecurve Bowへの乗り換えが目安（いずれも英語名）。矢筒の追加ダメージ、ライフ、耐性。",
+        "caution": "切替直後は耐性と投射物スキルのレベルが不足して弱く感じやすい。弓の更新を止めない。",
+        "transitionCondition": "Lv21到達。アイスショット（Ice Shot）への切替が済み、火力と耐性が維持できている。"
       },
       {
         "label": "Lv21〜30",
-        "mainSkill": "アイスショットを主力に進める。原典のlvl 24-30では凍結の呪印（Freezing Mark）・フリージングサルヴォ（Freezing Salvo）・アイスティップアロー（Ice-Tipped Arrows）などを追加する。",
-        "supports": "原典は切替用にLv7スキルジェム1個、Lv5または6を2個、サポート4〜5個を案内。Lv7は凍結の呪印（Freezing Mark）を優先し、次のLv7でスナイプを追加。スナイプ：効果範囲集中（Concentrated Area）、好機の幅 I（Window of Opportunity I）、元素武装 II（Elemental Armament II）。",
-        "passivePriority": "lvl 24-30段階別ツリーを使用する。アイスショットへの切替はLv14（Act 2入場時）に済ませている。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "弓、矢筒、ライフ、耐性、移動速度。必要な知性も確認。",
-        "caution": "Lv24の切替先ジェムと必要条件が揃うまでは、現在成立している主力を残す。原典のジェム準備案であり、Lv14のアイスショット切替とは分けて確認する。",
-        "transitionCondition": "Lv31到達。アイスショットと切替後のサポートを用意できている。"
+        "mainSkill": "アイスショット（Ice Shot）を主力に進める。凍結の呪印（Freezing Mark）とスナイプ（Snipe）を追加していく。",
+        "supports": "スナイプ（Snipe）：効果範囲集中（Concentrated Area）、好機の幅 I（Window of Opportunity I）、元素武装 II（Elemental Armament II）。凍結の呪印（Freezing Mark）は武器セット2に割り当てる。",
+        "passivePriority": "凍結まわりの凍結持続（Deep Freeze）、山の精髄（Essence of the Mountain）と、ヘラルドオブアイス（Herald of Ice）を強くするComing Calamityを優先する（いずれも英語名）。武器セット2には呪印を強くするノード（Marked for Sickness、Marked Agility）と感電の効果を上げるノードを寄せる。",
+        "gearPriority": "弓のDPS、矢筒の弓スキルダメージと追加冷気ダメージ、ライフ、耐性、移動速度。",
+        "caution": "凍結の呪印（Freezing Mark）に電荷の呪印（Charged Mark）を付けると、呪印を付けたボスを感電させられる。",
+        "transitionCondition": "Lv31到達。アイスショット（Ice Shot）と切替後のサポートを用意できている。"
       },
       {
         "label": "Lv31〜40",
-        "mainSkill": "アイスショットを主力に進める。単体にはスナイプを使用",
-        "supports": "原典のlvl 31-41では、アイスショットにアタックスピード増加 I（Rapid Attacks I）、元素武装 II（Elemental Armament II）、アイスバイト I（Ice Bite I）を掲載。ヘラルドオブサンダー（Herald of Thunder）をヘラルドオブアイス（Herald of Ice）へ交換する。所持ジェム・Spirit・能力値を確認して移行する。",
-        "passivePriority": "lvl 31-41段階別ツリーへ移る。完成ツリーへ一括変更しない。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "冷気または物理の追加アタックダメージ、弓DPS、矢筒、ライフ、耐性。",
-        "caution": "原典は凍結の呪印（Freezing Mark）を武器セット2、それ以外をセット1に割り当てる。操作を減らしたい場合、フリージングサルヴォ（Freezing Salvo）は省略可能。日本語プレイ記録のLv36まで待つ案は0.4環境の記録であり、現在の取得条件は現行ガイドとゲーム内で確認する。",
-        "transitionCondition": "Lv41到達。アイスショットで周回し、スナイプを単体用に使い分けられる。"
+        "mainSkill": "アイスショット（Ice Shot）で周回し、単体にはスナイプ（Snipe）を使う。ヘラルドオブアイス（Herald of Ice）の爆発で雑魚を連鎖させる。",
+        "supports": "アイスショット（Ice Shot）：アタックスピード増加 I（Rapid Attacks I）、元素武装 II（Elemental Armament II）、アイスバイト I（Ice Bite I）。ヘラルドオブアイス（Herald of Ice）へ交換する場合はSpiritと能力値を確認する。",
+        "passivePriority": "2回目の試練で尽きない弾薬（Endless Munitions、投射物追加1発）を取る。武器セット1には弓ダメージと攻撃速度のノードを寄せる。",
+        "gearPriority": "冷気または物理の追加アタックダメージ、弓DPS、矢筒、ライフ、耐性。アミュレットのスピリット30以上が目安。",
+        "caution": "ボスは凍結の呪印（Freezing Mark）→アイスショット（Ice Shot）で凍結→バラージ（Barrage）→スナイプ（Snipe）の順で回す。",
+        "transitionCondition": "Lv41到達。アイスショット（Ice Shot）で周回し、スナイプ（Snipe）を単体用に使い分けられる。"
       },
       {
         "label": "Lv41〜キャンペーン終了",
-        "mainSkill": "アイスショット + スナイプ",
-        "supports": "原典のlvl 42-59、lvl 60+構成を順に使用。未確認枠は原典表示を優先。",
-        "passivePriority": "lvl 42-59からlvl 60+の段階別ツリーへ進む。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "弓、矢筒、ライフ、回避、属性耐性、移動速度、必要能力値。",
-        "caution": "スナイプがマナ不足で途中終了しないよう、ボス前にマナと消費量を確認する。",
-        "transitionCondition": "キャンペーン終了。アイスショットの周回とスナイプの単体戦が安定している。"
+        "mainSkill": "Act4〜Act6。アイスショット（Ice Shot）＋スナイプ（Snipe）を継続し、耐性を75%へ寄せる。",
+        "supports": "アイスショット（Ice Shot）：元素武装 II（Elemental Armament II）、アイスバイト II（Ice Bite II）、アタックスピード増加 II（Rapid Attacks II）、分岐（Fork）が基本形。凍結の呪印（Freezing Mark）：電荷の呪印（Charged Mark）、呪印永続化（Eternal Mark）、持続時間延長 II（Prolonged Duration II）。",
+        "passivePriority": "3回目の試練で風集め（Gathering Winds、Tailwindで移動速度・スキル速度・回避が上がる）を取る。Beastial Skin（英語名）で胴装備の回避を大きく伸ばす。",
+        "gearPriority": "弓、矢筒、回避の高い胴、ライフ、属性耐性75%、移動速度。",
+        "caution": "敵の火力が上がり、耐性不足がそのまま死亡につながる時期。指輪・ベルト・胴で耐性を埋める。",
+        "transitionCondition": "キャンペーン終了。アイスショット（Ice Shot）の周回とスナイプ（Snipe）の単体戦が安定している。"
       },
       {
         "label": "Mapping開始",
-        "mainSkill": "アイスショットを周回主力、スナイプを強敵用に使用",
-        "supports": "EndgameガイドのEarly構成へ移行。",
-        "passivePriority": "Earlyの非クリティカル・ライフ/回避型ツリーを使用。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "三属性耐性、ライフ、回避、冷気・物理の追加アタックダメージ、弓と矢筒。",
-        "caution": "マップ開始時は原典のEarly非クリティカル型を使う（1.0ではクリティカル型への移行は成立しないため、Endgame構成は1.0で再設計中です）。",
+        "mainSkill": "序盤マップ（Lv60〜65ごろが目安）。アイスショット（Ice Shot）を周回主力、スナイプ（Snipe）を強敵用に使う。",
+        "supports": "バラージ（Barrage）：クールダウン回復 II（Cooldown Recovery II）など回転を上げるサポート。コンバットフレンジー（Combat Frenzy）：チャージプロフュージョン II（Charge Profusion II）。ヘラルドオブアイス（Herald of Ice）：効果範囲拡大 II（Magnified Area II）、元素武装 II（Elemental Armament II）。",
+        "passivePriority": "パッシブはダメージ側から埋め、きつければ回避・偏向（Deflection）側を先に取る。矢筒に投射物速度が付いていればFeathered Fletching（英語名）も合わせる。",
+        "gearPriority": "三属性耐性75%、ライフ、回避、弓と矢筒。胴はハイリの怒り（Hyrri's Ire）が候補で、ダメージの一部を追加冷気ダメージとして獲得でき回避も伸びる。",
+        "caution": "死ぬ場合は火力不足ではなく、耐性・ライフ・胴の回避のどれかが欠けていることがほとんど。",
         "transitionCondition": "低Tierマップを安定して周回でき、三属性耐性とライフ・回避が不足していない。"
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "アイスショット + スナイプ",
-        "supports": "non-crit Midgameからnon-crit Hybrid swapの順で進める。",
-        "passivePriority": "原典のnon-crit Midgameを完成させ、装備条件を満たしてからHybrid swapを検討。",
-        "gearPriority": "弓、矢筒、追加アタックダメージ、耐性、ライフ・回避。Hybrid移行時はESも確認。",
-        "caution": "Hybridは自動的な上位互換ではない。装備とパッシブを半端に混ぜない。",
-        "transitionCondition": "非クリティカル型が安定し、Hybrid移行に必要な装備が揃う。"
+        "mainSkill": "アイスショット（Ice Shot）＋スナイプ（Snipe）を伸ばす段階。ミラージュ系も加えていく。",
+        "supports": "ミラージュアーチャー（Mirage Archer）にアイスショット（Ice Shot）をセットし、元素武装 II（Elemental Armament II）、アタックスピード増加 II（Rapid Attacks II）などを付ける。",
+        "passivePriority": "4回目の試練で幻影の射手（Mirage Deadeye）を取る。投射物アタックを撃つと、セットした弓スキルを撃つミラージュが出る完成形の取得。",
+        "gearPriority": "弓（Obliterator Bowベースが定番、ルーンはGreater Iron Rune方向）、矢筒はカディロの賭け（Cadiro's Gambit）も候補だが良いレア矢筒でも十分。アミュレットはパンデモニアス（The Pandemonius）がボス火力候補で、スピリット確保と両立するか先に確認する。",
+        "caution": "能力値は足りない分を補うのが基本で、余ったら器用さ、器用さが161を超えたら筋力に寄せてライフを増やすのが海外ガイドの標準。",
+        "transitionCondition": "幻影の射手（Mirage Deadeye）を取得し、周回と単体の役割が固定している。"
       },
       {
         "label": "Endgame完成",
-        "mainSkill": "アイスショットを主力に、装備が揃うまではスナイプを単体用として維持",
-        "supports": "Uber Endgameへの移行は1.0で再設計中です。装備前提を満たす場合のみ、原典の装備条件を確認後に採用を検討します。",
-        "passivePriority": "1.0ではクリティカル型（Crit Hybrid）への移行は成立しないため、Endgame構成は1.0で再設計中です、Uber版は原典の装備条件を確認後に採用。",
-        "gearPriority": "高性能な弓と矢筒、追加ダメージ、会心ダメージ、防御、耐性、必要能力値。",
-        "caution": "装備が十分ならスナイプを外す選択肢もあるが、固定DPSや一撃条件は断定しない。",
+        "mainSkill": "完成形はアイスショット（Ice Shot）主力にミラージュを重ねる型。スナイプ（Snipe）は単体用として維持する。",
+        "supports": "終盤はGarukhan's ResolveやRakiata's Flowなど高額サポートへの置き換えが伸ばしどころ（いずれも英語名）。",
+        "passivePriority": "良いエナジーシールド兜が手に入ったら、Subterfuge Mask、Mindful Awareness、Shimmering（いずれも英語名）でエナジーシールドも使う形へ移る。急ぐ必要はない。",
+        "gearPriority": "高性能な弓と矢筒、追加冷気ダメージ、会心ダメージ、防御、耐性。ヘッドハンター（Headhunter）は周回速度を上げる贅沢品で、弓・矢筒・防御がそろった後。",
+        "caution": "ヘッドハンター（Headhunter）はボス単独戦の火力を上げる装備ではない。買う順番を間違えない。",
         "transitionCondition": "完成後は弓、単体火力、防御のボトルネックを1項目ずつ改善する。"
       }
     ],
-    "mainSkill": "アイスショット",
+    "mainSkill": "アイスショット＋スナイプ",
     "path": "/builds/ranger/ice-shot-deadeye/",
-    "contentRevision": "0904388286a8fbe1"
+    "contentRevision": "3e7d40094df1774b"
   },
   {
     "id": "witch-minion-infernalist",

@@ -94,7 +94,7 @@ function select(dom,id,level) {
   const gd = gemling.window.document;
   assert.equal(gd.getElementById('gear-result-title').textContent, 'ツイスター・ジェムリング / Lv79');
   assert.match(gd.getElementById('gear-context').textContent, /Early Endgame・悩み：すぐ死ぬ・予算：拾った装備だけ/);
-  assert.match(gd.getElementById('gear-actions').textContent, /槍/);
+  assert.match(gd.getElementById('gear-actions').textContent, /スピア/);
   assert(!gd.querySelector('.diagnosis-result').textContent.includes('デッドアイ'));
   toggleWithoutChangingDiagnosis(gemling);
   select(gemling, deadeyeId, 37);

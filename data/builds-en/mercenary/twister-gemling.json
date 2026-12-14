@@ -4,194 +4,198 @@
     "slug": "twister-gemling",
     "classSlug": "mercenary",
     "name": "Twister Gemling",
-    "seoTitle": "PoE2 Twister Gemling Legionnaire Build Guide 0.5.5",
-    "seoDescription": "PoE2 build guide based on 0.5.5 sources: Twister Gemling — weapon sets, skill order, gear and passives from Lv1 to Endgame. Enter your current level to see the next three actions.",
+    "seoTitle": "PoE2 Twister Gemling Legionnaire Build Guide 1.0 | Weapon Sets, Lv1 to Endgame Leveling",
+    "seoDescription": "PoE2 1.0 Twister Gemling leveling guide: weapon-set assignment, the Lv14 power spike, securing a companion, ascendancy order and gear priorities from Lv1 to Endgame. Check your next 3 actions from your current level.",
     "className": "Mercenary",
     "ascendancy": "Gemling Legionnaire",
-    "version": "0.5.5",
-    "updatedAt": "2026-09-07",
-    "mainSkill": "Twister",
+    "version": "1.0",
+    "updatedAt": "2026-12-14",
+    "mainSkill": "Twister + Whirling Slash",
     "beginnerRating": 2,
     "damageRating": 5,
     "defenseRating": 3,
     "mappingRating": 5,
     "bossRating": 2,
-    "difficulty": "Managing the order of multiple skills",
+    "difficulty": "Weapon-set assignment and triple-vortex order management",
     "reviewedFacts": {
-      "difficulty": "Multiple operations (per the source)",
-      "operation": "Frequent (coordination of multiple skills)",
-      "gearDependence": "High (later damage and effect strengthening)",
-      "source": "https://mobalytics.gg/poe-2/builds/twister-gemling-legionnaire",
-      "checkedAt": "2026-09-26"
+      "difficulty": "Multiple actions (per the source)",
+      "operation": "Many (weapon sets and multi-skill combinations)",
+      "gearDependence": "High (late damage and quality scaling)",
+      "source": "https://mobalytics.gg/poe-2/builds/animeprincess-twister-gemling-league-starter",
+      "checkedAt": "2026-12-14"
     },
     "budget": "No fixed price",
     "leagueStarter": true,
     "ssf": null,
     "strengths": [
-      "Once you obtain the needed gems in Act 1, the Whirling Slash and Twister combination can be your main setup.",
-      "Per-stage gear, skill and passive setups are published.",
-      "Its clear power is so high that you hardly ever get hit at all (Maxroll)."
+      "No required uniques for the campaign and early maps (1.0 overseas guides). With the weapon-set assignment right, the Acts progress smoothly to the end.",
+      "At Lv14, Barrage and Ice-Tipped Arrows come together and damage spikes. The turning point is clear.",
+      "In 1.0, Twister duration is 20% more, which pairs with Advanced Thaumaturgy's quality effect. Raising gem quality scales the build.",
+      "Combined with a companion's (Tame Beast) elemental ground, Twister can carry elemental damage."
     ],
     "weaknesses": [
-      "Whirling Slash is recommended to be kept at Lv1 to hold down mana consumption, so you need to be careful not to level it by mistake.",
-      "You need to learn the per-weapon-set skill assignments and the rotation.",
-      "Whether the build works in SSF is not stated in the sources. Maxroll's guide also presents an optimization route that assumes uniques, so substitute gear may need consideration in SSF.",
-      "If it feels squishy, you need to reduce damage passives and take Evasion / Evasion-ES passives (Maxroll FAQ).",
-      "Re-checking for 1.0: Twister damage dropped to 65–171% (was 80–232%, about -26%) and the hit interval on the same target worsened to 1 second (was 0.66s). The Taming was rebalanced in 1.0 (each of the three ground boosts now applies at 25–50% chance, was guaranteed). The Gemling's Advanced Thaumaturgy quality effects were fully rewritten (Twister: '20% more duration'; Barrage: '10% chance to not consume a charge'). Pinpoint Critical and Rapid Attacks III cannot be obtained in 1.0."
+      "If the weapon-set assignment is reversed, both vortex creation speed and Twister damage drop. When damage is missing, check the assignment before gear.",
+      "A Mercenary start is weak in Act 1. If it is hard, level with a Lightning Arrow direction to around Lv10, then swap.",
+      "In 1.0, Twister was adjusted to 65–171% (from 80–232%, about -26%) and its hit interval on the same target is 1 second (from 0.66 seconds). Bosses must be led to a wall so tornadoes bounce back.",
+      "The Dance with Death keystone was removed in 1.0. Do not follow the old empty-offhand plan; equip a shield or sceptre. Whirling Slash stays at Lv1; leveling it only raises mana cost."
     ],
     "levelingStages": [
       {
         "label": "Lv1–10",
-        "mainSkill": "Whirling Slash ×3 → Twister",
+        "mainSkill": "Make vortices with Whirling Slash and fire Twister. If the Mercenary start feels weak, leveling with a Lightning Arrow direction to around Lv10 before swapping is fine.",
         "supports": "Whirling Slash: Rage, Rapid Attacks. Twister: Retreat, Elemental Armament.",
-        "passivePriority": "Use the source's Campaign Start per-stage tree. Check the exact nodes taken in the linked tree.",
-        "gearPriority": "Added damage on spear, gloves and rings, movement speed on boots, Life, resistances.",
-        "replaceGear": "Prioritize updating a spear that lacks added damage.",
-        "caution": "Keep Whirling Slash at Lv1 to hold down its mana cost.",
-        "transitionCondition": "Reach Lv11. You can reliably chain from 3 Whirling Slashes into Twister.",
+        "passivePriority": "Take Prolonged Assault (attack damage and skill effect duration) as the early core. Attribute nodes are required for gem requirements, not wasted.",
+        "gearPriority": "Flat damage on gloves, movement speed boots, Life, resistances. Start splitting set 1 (fast spear) and set 2 (high-damage spear).",
+        "replaceGear": "Update the spear and gloves lacking added damage first.",
+        "caution": "Keep Whirling Slash fixed at Lv1. On bosses, Fangs of Frost for chilled ground stabilizes damage.",
+        "transitionCondition": "Reach Lv11. Three Whirling Slash uses into Twister is stable.",
         "nowActions": [
           "Keep Whirling Slash at Lv1",
-          "Use it 3 times, then chain into Twister",
-          "Check the added damage on spear, gloves and rings"
+          "Put a fast spear on set 1 and a damage spear on set 2",
+          "Look for gloves with flat damage"
         ]
       },
       {
         "label": "Lv11–20",
-        "mainSkill": "Whirling Slash → Twister. For single target, also use Parry → Fangs of Frost.",
-        "supports": "Continue the early Rage, Rapid Attacks, Retreat and Elemental Armament. Add War Banner as the first Spirit skill.",
-        "passivePriority": "Progress to the source's Early Campaign per-stage tree. Check specific node names in the source tree.",
-        "gearPriority": "Spear, gloves and rings with added damage, boots with movement speed, Life and resistances.",
-        "replaceGear": "If the weapon's base performance has fallen behind your current level, update the spear first.",
-        "caution": "Fangs of Frost is not a required operation for normal mapping; use it as support against strong enemies.",
-        "transitionCondition": "Reach Lv21. You can switch between War Banner and the single-target support operations.",
+        "mainSkill": "At Lv14, Barrage and Ice-Tipped Arrows come together and damage spikes. Add War Banner as the first Spirit gem.",
+        "supports": "Twister: Retreat, Elemental Armament. In early Act 2, Frost Nexus makes chilled ground.",
+        "passivePriority": "Head toward Catapult (projectile speed). Faster tornadoes pass through enemies more often.",
+        "gearPriority": "Set 2 spear physical damage, glove flat damage, movement speed, Life, resistances. Offhand is a shield in Act 1, a sceptre from Act 2.",
+        "replaceGear": "Complete the weapon-set assignment at this point: Whirling Slash and Barrage on set 1, Twister and Ice-Tipped Arrows on set 2.",
+        "caution": "A reversed assignment halves your damage. When damage is missing, check this before gear.",
+        "transitionCondition": "Reach Lv21. Barrage and Ice-Tipped Arrows are part of the rotation.",
         "nowActions": [
-          "Set up War Banner",
-          "Add Fangs of Frost against strong enemies",
-          "Secure boots with movement speed"
+          "Complete Barrage and Ice-Tipped Arrows at Lv14",
+          "Finish the weapon-set assignment",
+          "Set up War Banner"
         ]
       },
       {
         "label": "Lv21–30",
-        "mainSkill": "Continue Whirling Slash ×3 → Twister.",
-        "supports": "Maintain the 4 main supports, and match additional slots to the source's Campaign Progression setup. Do not assert unconfirmed names.",
-        "passivePriority": "Move to the Campaign Progression per-stage tree. Prioritize the source tree for the order of acquisition.",
-        "gearPriority": "Start separating spears for movement and for attacks. Armour pieces: Life, resistances, movement speed.",
-        "replaceGear": "If both movement and attacks stall on the same single spear, split into two weapon sets.",
-        "caution": "Do not confuse the roles: Weapon Set 1 is for speed, Weapon Set 2 is for Twister's damage.",
-        "transitionCondition": "Reach Lv31. Weapon set switching per skill is stable.",
+        "mainSkill": "Keep Whirling Slash x3 into Twister. At Lv22, add Freezing Mark and Tame Beast.",
+        "supports": "Twister: Retreat, Elemental Armament, Salvo. Once the companion's elemental ground is stable, swap Frost Nexus for Projectile Acceleration.",
+        "passivePriority": "Hail and its surroundings raise added cold damage and freeze buildup, making Freezing Mark easier to trigger. First trial: Essence of Virtue toward raising gem levels.",
+        "gearPriority": "Set 2 spear (added physical damage, increased physical damage %, added elemental damage, projectile skill levels), Life, resistances.",
+        "replaceGear": "Catch a beast that makes Trail-type ground. Lightning trail is ideal; fire or cold also works. If none appears, re-enter the area to refresh beasts.",
+        "caution": "Assign Tame Beast to weapon set 2. Do not drop Frost Nexus until the companion is stable.",
+        "transitionCondition": "Reach Lv31. The companion ground and Twister combination is stable.",
         "nowActions": [
-          "Separate spears for movement and for attacks",
-          "Assign Twister to the attack set",
-          "Fill in Life and missing resistances"
+          "Add Freezing Mark and Tame Beast at Lv22",
+          "Catch a Trail-type beast",
+          "Take Essence of Virtue"
         ]
       },
       {
         "label": "Lv31–40",
-        "mainSkill": "Whirling Slash / Fangs of Frost are used on the speed set, Twister on the attack set.",
-        "supports": "Maintain the existing supports toward Late Campaign. Make changes one slot at a time after checking the source's per-stage setup.",
-        "passivePriority": "Use the late Campaign Progression per-stage tree. Also check the attributes needed to meet gear conditions.",
-        "gearPriority": "Damage on the attack spear, usability of the speed spear, boot movement speed, Life, resistances.",
-        "replaceGear": "If damage is lacking, the attack spear; if defense is lacking, armour pieces with low resistances or Life.",
-        "caution": "Doing movement operations with the damage spear changes the feel, so check the assignments.",
-        "transitionCondition": "Reach Lv41. Both weapon sets and the main rotation are established.",
+        "mainSkill": "For packs, move with Whirling Slash making vortices, then Twister. On bosses: triple vortex, Ice-Tipped Arrows, Barrage, then Twister inside the vortex.",
+        "supports": "Twister: Retreat, Elemental Armament, Salvo, Projectile Acceleration. Support: Herald of Ice, Combat Frenzy.",
+        "passivePriority": "Weapon-set passives follow the same idea: attack speed on set 1, Twister damage, projectiles and duration on set 2. Start moving defense toward evasion and Deflection.",
+        "gearPriority": "Put quality on the set 2 spear and socket the strongest damage rune. Amulet: projectile skill levels. Belt: 2–3 charm slots.",
+        "replaceGear": "If damage is short, the set 2 spear; if defense is short, armour with low resistances and Life.",
+        "caution": "Lead bosses to a position with a wall behind them. Tornadoes bounce back off the wall, giving much more damage than the center of a wide room.",
+        "transitionCondition": "Reach Lv41. The boss rotation is reproducible.",
         "nowActions": [
-          "Check the weapon set assignments",
-          "Prioritize updating the attack spear",
-          "Prepare War Banner before bosses"
+          "Lead bosses to a wall",
+          "Put quality on the set 2 spear",
+          "Push elemental resistances toward 75%"
         ]
       },
       {
         "label": "Lv41–Campaign End",
-        "mainSkill": "Whirling Slash ×3 → Twister. Against strong enemies, use Parry → Fangs of Frost first.",
-        "supports": "Update gradually to the source's Late Campaign setup. For slots whose names cannot be verified, prioritize the source's display.",
-        "passivePriority": "Use the Late Campaign per-stage tree, and sort out resistances and gear conditions before the campaign ends.",
-        "gearPriority": "Damage on the attack spear, Life, elemental resistances, movement speed.",
-        "replaceGear": "Slots that fall short on resistances at campaign end, and the attack spear whose damage has stalled.",
-        "caution": "Maximum damage assumes multiple operations. Do not add too many operations against regular enemies.",
-        "transitionCondition": "Campaign finished. The main rotation, weapon switching and resistances are stable.",
+        "mainSkill": "Acts 4–6. Keep the Twister-centered rotation and start raising gem quality.",
+        "supports": "Keep the main supports. Use Jeweller's Prisms in the order Twister, Ice-Tipped Arrows, Whirling Slash, Barrage.",
+        "passivePriority": "Once gem quality comes together, switch the ascendancy to Advanced Thaumaturgy. Twister's quality effect is duration; Barrage's is 10% chance not to consume a charge. Then take Gem Studded and Integrated Efficiency.",
+        "gearPriority": "Elemental resistances 75%, Life, movement speed, set 2 spear. Rings: flat damage, resistances, rarity.",
+        "replaceGear": "At campaign end, prioritize slots that would leave resistances short and a stalled set 2 spear.",
+        "caution": "Advanced Thaumaturgy only shines once quality is in place. Do not switch before quality is ready.",
+        "transitionCondition": "Campaign finished. The quality and resistance base is in place.",
         "nowActions": [
-          "Update to the Late Campaign setup",
-          "Fill in missing resistances before the campaign ends",
-          "Practice the operation order for strong enemies"
+          "Start raising gem quality",
+          "Switch to Advanced Thaumaturgy once quality is ready",
+          "Fill missing resistances before campaign end"
         ]
       },
       {
-        "label": "Early Maps",
-        "mainSkill": "The listed Early Atlas setup uses a Lv1 Whirling Slash gem on Weapon Set 1 and a Lv16 Twister gem on Set 2. Barrage, Ice-Tipped Arrows, Sniper's Mark, Combat Frenzy, Charge Regulation, Wind Dancer, Ghost Dance and Parry are also listed.",
-        "supports": "Whirling Slash: Rage III, Knockback, Blazing Critical. Twister: Prolonged Duration II, Salvo (Projectile Acceleration III cannot be obtained in 1.0, so it is removed). This is the source's listed setup and does not guarantee availability at map start. Adopt it after meeting slots, owned gems and attribute requirements.",
-        "passivePriority": "Move to the Early Atlas per-stage tree. Do not bulk-change the campaign tree by guessing.",
-        "gearPriority": "Compare Life and resistances on armour pieces, boot movement speed, and added damage on the attack spear. Keep the speed / attack weapon sets separate and check where movement and attacks fall short.",
-        "replaceGear": "If you get killed in maps, update slots with missing resistances or Life before damage gear.",
-        "caution": "The Early Atlas listed skill list does not include War Banner or Fangs of Frost. Refer to the source's shared operation explanation and the stage-specific list separately. Do not lose sight of dangerous ground or boss actions.",
-        "transitionCondition": "You can stably run low-Tier maps and reproduce the operation order for strong enemies.",
+        "label": "Mapping Start",
+        "mainSkill": "Early maps. Packs: make vortices and Twister. On bosses, do not skip the triple vortex and Barrage setup.",
+        "supports": "Keep Twister's four supports. Support: War Banner, Herald of Ice, Combat Frenzy.",
+        "passivePriority": "Later passives are better spent on survival (evasion and Deflection). Damage comes from gear and quality.",
+        "gearPriority": "Wake of Destruction boots are the top candidate, automatically creating elemental ground as you move. Next, the set 2 spear, resistances and Life.",
+        "replaceGear": "Prioritize the set 2 spear and Wake of Destruction for gear updates.",
+        "caution": "In wide boss rooms, tornadoes bounce less and damage drops. Lead the boss to a wall.",
+        "transitionCondition": "Low-tier maps clear stably and the rotation against strong enemies is reproducible.",
         "nowActions": [
-          "Move to the Early Atlas tree",
-          "Stabilize Life and resistances first",
-          "Prioritize settings that keep dangerous ground visible"
+          "Aim for boots that create elemental ground as you move",
+          "Update the set 2 spear",
+          "Lead bosses to a wall"
         ]
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "Keep Twister as the main skill, and check the source Early / Mid Endgame Skill Gems and operation order in the same version. Do not automatically carry the early Parry, Fangs of Frost and War Banner setup into the finished form.",
-        "supports": "Progress from Atlas Progression to the source's Early Endgame setup. Check mana consumption before and after changes.",
-        "passivePriority": "Follow the per-stage trees in the order Atlas Progression, Late Atlas, Early Endgame.",
-        "gearPriority": "First Life and resistances, then compare added damage on the attack spear and movement speed on the speed spear and boots. Cross-check against the adopted version in the source's Early / Mid Endgame gear tabs.",
-        "replaceGear": "If single-target damage is lacking, the attack spear; if you die often, armour pieces.",
-        "caution": "Gear dependence is high, so compare by missing items rather than fixed prices or DPS.",
-        "transitionCondition": "You can judge whether clear, single target or defense is the bottleneck.",
+        "mainSkill": "Twister stays the main skill, scaling with quality and gear.",
+        "supports": "Keep the main supports and raise each skill's quality in priority order.",
+        "passivePriority": "Gem Studded balances support colors; proceed to Integrated Efficiency.",
+        "gearPriority": "The Taming (Prismatic Ring) is a ring candidate. In 1.0 each element boosts with 25–50% chance, so pick high rolls. Set 1 wants a fast spear like Skysliver; set 2 compares The Ordained against a good rare spear by the numbers.",
+        "replaceGear": "For single-target damage, the set 2 spear; if you die often, armour first.",
+        "caution": "Guiding Palm of the Eye newly dropped in 1.0 has 50 Spirit. Build Spirit calculations around 50. A rare sceptre with Spirit is enough at first.",
+        "transitionCondition": "You can tell whether clearing, single target or defense is the bottleneck.",
         "nowActions": [
-          "Work out whether the shortfall is damage or defense",
-          "Follow the source's Atlas stages in order",
-          "Compare gear one slot at a time"
+          "Compare ring rolls before choosing",
+          "Secure a fast spear for set 1",
+          "Rebuild Spirit calculations around 50"
         ]
       },
       {
-        "label": "Endgame",
-        "mainSkill": "The source Endgame's basic order: Sniper's Mark → Whirling Slash 3 or more times → Ice-Tipped Arrows and Barrage → Twister. With a buckler setup, adding a Parry before attacking is another candidate.",
-        "supports": "Base it on the source setup from Mid Endgame to Late Endgame, adjusting to your gear and mana.",
-        "passivePriority": "Complete the Mid Endgame and Late Endgame per-stage trees in order. Check the source for exact node names.",
-        "gearPriority": "Compare, by shortfall: ① Life and resistances on armour pieces, ② added damage on the attack spear, gloves and rings, ③ movement speed on the speed set and boots. Check high-investment-version-specific gear conditions in the source's Late Endgame.",
-        "replaceGear": "If you die often, Life and resistances on armour pieces; if damage is lacking, the attack spear and gloves / rings with added damage; if movement is slow, compare from the speed set and boots.",
-        "caution": "The source states that on October 3, 2026 it updated the Late Endgame supports and the body armour Augment, increasing the required Spirit. Check the required total across all skills in the latest version you adopt. Do not carry the early Fangs of Frost / War Banner setup into the finished form as-is.",
-        "transitionCondition": "Once finished, improve shortcomings in damage, defense and operability one item at a time.",
+        "label": "Endgame Complete",
+        "mainSkill": "The finished form keeps weapon sets, triple vortex and wall positioning. Clearing and bosses use the same rotation.",
+        "supports": "Raise quality and supports in priority order. The main skill stays Twister to the end.",
+        "passivePriority": "Fill defense and attribute gaps while extending projectiles and duration.",
+        "gearPriority": "Set 2 spear, Wake of Destruction, The Taming, and Essentia Sanguis gloves as a defense candidate. Jewels go Emerald direction with damage mods.",
+        "replaceGear": "Compare one slot at a time by what is lacking, not fixed prices or DPS.",
+        "caution": "Dance with Death was removed in 1.0. Do not copy old tree images as-is.",
+        "transitionCondition": "After completion, improve damage, defense and execution bottlenecks one at a time.",
         "nowActions": [
-          "Check the order from Sniper's Mark through Barrage and Twister",
-          "Cross-check the Late Endgame version's supports, body armour and required Spirit together",
-          "Update one slot at a time while maintaining missing attributes and defenses"
+          "Check weapon sets, triple vortex and wall positioning",
+          "Raise quality in priority order",
+          "Fill missing resistances and Life"
         ]
       }
     ],
     "gearPriorities": [
-      "Early: added damage on spear, gloves and rings",
-      "Boots: movement speed",
-      "Armour pieces: maximum Life and resistances",
-      "Weapon Set 1 (movement): prioritize attack speed, and focus on positioning with Whirling Slash.",
-      "Weapon Set 2 (damage): prioritize base damage, and grow Twister's power.",
-      "For defense, secure Evasion in addition to Life.",
-      "The unique The Taming is a Prismatic Ring, not an amulet. When adopting it, check what you trade off against the ring slot's resistances and attributes. Follow the adopted source's stage for acquisition order; acquisition in SSF is not guaranteed."
+      "Set 2 spear (damage): 1) added physical damage 2) increased physical damage % 3) added elemental damage 4) projectile skill levels. Add quality and the strongest damage rune. The Ordained is a candidate, but a good rare spear can be stronger, so compare numbers.",
+      "Set 1 spear (speed): 1) attack speed 2) a fast base (Winged Spear type). Damage numbers are secondary. Skysliver is a candidate, but a fast rare spear with a speed essence is enough.",
+      "Boots: Wake of Destruction is the top candidate, automatically creating elemental ground as you move. Rares want movement speed, maximum Life and resistances. Gloves: 1) flat attack damage 2) resistances 3) attack speed; the most effective early damage upgrade.",
+      "Amulet: 1) projectile skill levels 2) resistances 3) maximum Life. Rings: 1) flat damage 2) resistances 3) rarity. The Taming became chance-based in 1.0, so pick high rolls. Belt: 2–3 charm slots, resistances, maximum Life, Strength.",
+      "Helmet and chest: defense values, resistances, attributes. Fill all three elemental resistances to 75%, covering gaps with runes. Start the offhand with a rare sceptre with Spirit; calculate Guiding Palm of the Eye at 50 Spirit. Buying order: set 2 spear, gloves, Wake of Destruction, resistances."
     ],
     "sources": [
       {
-        "name": "Mobalytics: 0.5.5 Twister Gemling Legionnaire",
-        "url": "https://mobalytics.gg/poe-2/builds/twister-gemling-legionnaire",
-        "checkedAt": "2026-09-27",
+        "name": "Mobalytics: Twister Gemling Legionnaire Comprehensive League Starter Guide (1.0)",
+        "url": "https://mobalytics.gg/poe-2/builds/animeprincess-twister-gemling-league-starter?weaponSet=set2&ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId%2C3",
+        "checkedAt": "2026-12-14",
         "type": "Overseas leveling and Endgame guide"
       },
       {
-        "name": "Maxroll: Gemling Legionnaire Twister Build Guide",
-        "url": "https://maxroll.gg/poe2/build-guides/gemling-legionnaire-twister-build-guide",
-        "checkedAt": "2026-11-23",
-        "type": "Overseas Endgame guide (patch 0.5.5, updated November 4, 2026)"
+        "name": "Mobalytics: Resurrect Twister Gemling build guide (per-slot priorities)",
+        "url": "https://mobalytics.gg/poe-2/profile/cool-gun-9anl5k/builds/112f0992-e04e-4072-b6b9-582c4429e37d",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas setup guide"
       },
       {
-        "name": "poe2db: The Taming",
-        "url": "https://poe2db.tw/us/The_Taming",
-        "checkedAt": "2026-11-23",
-        "type": "Item type (Prismatic Ring)"
+        "name": "PoE Vault: Path of Exile 2 1.0 Patch Notes (numeric changes summary)",
+        "url": "https://www.poe-vault.com/poe2/news/path-of-exile-2-1-0-patch-notes-the-biggest-changes",
+        "checkedAt": "2026-12-14",
+        "type": "1.0 changes explainer"
+      },
+      {
+        "name": "Official patch notes: Content Update 1.0.0",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-14",
+        "type": "Official patch notes"
       }
     ],
     "status": "verified",
-    "audience": "Players who want to use Twister from early on, switching weapon sets as they progress.",
+    "audience": "Players who want to clear with tornadoes while switching weapon sets",
     "ratingEvidence": {
       "checkedAt": "2026-09-28",
       "beginner": {
@@ -201,7 +205,7 @@
           "ssfConfirmed": false,
           "noDodgeRequirement": false
         },
-        "note": "Only the counted conditions are tied to the source and per-stage procedures. Unconfirmed operation, defense and SSF conditions are not counted.",
+        "note": "Only the counted conditions are tied to the source and per-stage procedures. Operation, defense and SSF conditions not stated in the sources are not counted.",
         "score": 2,
         "verifiedChecks": {
           "earlyMainSkill": {
@@ -226,7 +230,7 @@
         "source": "https://maxroll.gg/poe2/build-guides/gemling-legionnaire-twister-build-guide",
         "sourceName": "Maxroll: Gemling Legionnaire Twister Build Guide",
         "checkedAt": "2026-09-28",
-        "note": "The summary text lists as a strength that its clear power means it rarely gets hit at all, while the FAQ covers \"if you feel squishy\" and guides you to cut damage and take Evasion (text and FAQ descriptions; 0.5.5, updated September 19, 2026)."
+        "note": "The summary text lists as a strength that its clear power means it rarely gets hit at all, while the FAQ covers \"if you feel squishy\" and guides you to cut damage and take Evasion (text and FAQ descriptions; previous patch, updated September 19, 2026)."
       },
       "mapping": {
         "score": 5,
@@ -275,6 +279,10 @@
       {
         "date": "2026-12-12",
         "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+      },
+      {
+        "date": "2026-12-14",
+        "summary": "Rewritten for 1.0: order of acquisition, Act-by-Act leveling steps and gear priorities cross-checked against 1.0 overseas guides and the official patch notes, built around weapon-set assignment and quality. Actual-play checking is still to come and the status display is unchanged."
       }
     ]
   },

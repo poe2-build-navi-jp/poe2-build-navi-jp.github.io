@@ -28,13 +28,13 @@ w.HTMLElement.prototype.scrollIntoView=function(){};
 w.eval(read('assets/catalog-static.js'));
 const buttons=[...d.querySelectorAll('[data-compare]')];
 const shieldButton=buttons.find(b=>b.dataset.compare===shield.id);
-shieldButton.click();buttons.find(b=>b!==shieldButton).click();
+shieldButton.click();buttons.find(b=>b.dataset.compare==='sorceress-spark-stormweaver').click();
 for(const card of d.querySelectorAll('.ux-compare-card')){
  assert.deepEqual([...card.querySelectorAll('.comparison-priority dt')].map(n=>n.textContent),['切替時期','操作','装備・使用条件','SSF','弱点']);
  assert.equal(card.querySelector('details').open,false);
  assert(!card.querySelector('.comparison-priority').textContent.includes('対応パッチ'));
 }
-assert.match(d.querySelector('#comparison-shared').textContent,/対応パッチ.*0\.5\.5/);
+assert.match(d.querySelector('#comparison-shared').textContent,/対応パッチ.*1\.0/);
 assert(d.querySelectorAll('.comparison-difference').length>0);
 const shieldCard=[...d.querySelectorAll('.ux-compare-card')].find(c=>c.textContent.includes(shield.name));
 assert.match(shieldCard.querySelector('.comparison-priority').textContent,/Lv22.*筋力41.*盾/);
@@ -45,5 +45,5 @@ for(const path of ['builds/index.html','classes/warrior/index.html','beginner-gu
  assert(!read(path).includes('Lv22で装備できる'),path);
  assert(read(path).includes('筋力41'),path);
 }
-assert.equal(shield.updatedAt,'2026-09-07','Do not change the full leveling review date');
+assert.equal(shield.updatedAt,'2026-12-14','1.0 rewrite review date');
 console.log('PASS: compact five choices, collapsed sources, five comparison priorities, shared facts, distinct Shield Wall requirements, real latest change reasons');

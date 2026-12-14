@@ -4,223 +4,211 @@
     "slug": "shield-wall-smith",
     "classSlug": "warrior",
     "name": "Shield Wall Smith",
-    "seoTitle": "PoE2 Shield Wall Smith Build Guide 0.5.5",
-    "seoDescription": "PoE2 build guide based on 0.5.5 sources: Shield Wall Smith — early skills, the Lv22 switch, durable gear and passives from Lv1 to Endgame. Enter your current level to see the three things to do now.",
+    "seoTitle": "PoE2 Shield Wall Smith Build Guide 1.0 | Lv22 Swap, Lv1 to Endgame Leveling",
+    "seoDescription": "PoE2 1.0 Shield Wall Smith leveling guide: the Lv22 swap, wall detonation, shield Armour and fire resistance gear priorities, and ascendancy order from Lv1 to Endgame. Check your next 3 actions from your current level.",
     "className": "Warrior",
     "ascendancy": "Smith of Kitava",
-    "version": "0.5.5",
-    "updatedAt": "2026-09-07",
-    "mainSkill": "Shield Wall",
+    "version": "1.0",
+    "updatedAt": "2026-12-14",
+    "mainSkill": "Shield Wall + warcry detonation",
     "beginnerRating": 3,
     "damageRating": 3,
     "defenseRating": 4,
     "mappingRating": 4,
     "bossRating": 3,
-    "difficulty": "Switch the main skill at Lv22",
+    "difficulty": "Swap main skill at Lv22; place the wall and detonate it",
     "reviewedFacts": {
       "gearDependence": "Gear is easy to put together in early maps",
-      "ssfNote": "A separate setup by Lexd explicitly marks its Tier 1–5 and Tier 5–10 map stages as SSF-oriented. Whether the listed Lundburgerr version works in SSF through its finished form is unconfirmed.",
+      "ssfNote": "A separate setup by Lexd explicitly marks its Tier 1–5 and Tier 5–10 map stages as SSF-oriented. The listed Lundburgerr version is organized as a no-required-uniques form.",
       "source": "https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr",
-      "checkedAt": "2026-09-27",
+      "checkedAt": "2026-12-14",
       "ssfSource": "https://mobalytics.gg/poe-2/builds/avatar-of-fire-smith-of-kitava-lexd"
     },
     "budget": "No fixed price",
     "leagueStarter": true,
     "ssf": null,
     "strengths": [
-      "After obtaining the first ascendancy, durability is easy to get in the campaign.",
-      "Per-stage Act, Maps and Endgame setups are published.",
-      "Smith of Kitava's resistance support assumes the nodes taken and gear resistances. The ascendancy's general potential does not guarantee this build's durability in its finished form.",
-      "The build works with little gear investment, and from early maps it is easy to divert gear slots to item rarity (Kami-labs)."
+      "No required uniques: the campaign and early maps work on rare gear (1.0 overseas guides). Damage comes from shield Armour, so upgrade decisions are simple.",
+      "Coal Stoker adds part of your fire resistance modifiers to cold and lightning resistance too, making resistances easy to cap. Spare gear slots can go to Life or item rarity.",
+      "In 1.0, Shield Wall's base attack time was shortened to 1 second (from 1.25 seconds), speeding up the place-and-detonate tempo (official patch notes).",
+      "With Smith's Masterwork, the chest slot only needs a normal (white) item, so there is no need to buy an expensive rare chest."
     ],
     "weaknesses": [
-      "Shield Wall's Tier 7, gem Lv7 version requires character Lv22, 41 Strength and a shield with Armour. In the source, you switch in Act 2 at Lv22 once the gem and shield conditions are met.",
-      "At high gear budgets, damage and clear do not scale as much as other setups, per the source.",
-      "In 0.5, Fortifying Cry's behavior changed, and single-target damage from Act 3 onward drops by 30% in the worst case (Kami-labs).",
-      "The Act 1 Rolling Slam → Boneshatter sequence requires practicing animation cancelling. Perfect Strike at Lv14 deals no damage if you miss the timing (Kami-labs).",
-      "Re-checking for 1.0: the attack speed penalty on all maces was removed. Smith of Kitava was buffed (Living Weapon's manifested weapons deal 50% more damage; Heat of the Forge's fire spells were reworked to grant 20–400% increased damage to socketed skills at Lv1–20). Shield Wall's base attack time was shortened from 1.25 seconds to 1 second in 1.0 (official patch notes). A change in the direction of faster placement and detonation tempo. The Interludes were removed in 1.0; the game proceeds to Acts 5–6. No 1.0 change to Fortifying Cry was found in the patch notes checked (to re-check in 1.0)."
+      "Shield Wall needs Lv22, 41 Strength and a shield with Armour, so Act 1 and early Act 2 use Rolling Slam + Boneshatter. Swapping without a high-Armour shield ready lowers your damage.",
+      "The wall does not attack on its own: detonate it with a warcry or Shield Charge. If the warcry weapon-set assignment is wrong, only the detonation damage falls behind.",
+      "Mana cost rises with melee skill levels. Without Life and Mana leech on gloves or a ring, you will be pressing the mana flask constantly.",
+      "The source notes that at high investment this setup scales less than other builds. Do not chase the old unique-weapon gear plan in 1.0."
     ],
     "levelingStages": [
       {
         "label": "Lv1–10",
-        "mainSkill": "Rolling Slam + Boneshatter",
-        "supports": "Rolling Slam: Rapid Attacks. Brink is an optional slot for when stun buildup is insufficient. Boneshatter: Impact Shockwave, Magnified Area.",
-        "passivePriority": "Use the source's Act 1 per-stage tree. Check the exact nodes taken at the linked tree.",
-        "gearPriority": "Keep the mace and armour pieces at your current level, prioritizing Life and resistances.",
-        "replaceGear": "If stun buildup or damage is lacking, update the mace.",
-        "caution": "Chain from Rolling Slam's first hit into Boneshatter before the second hit. Keep Rolling Slam at Lv1.",
-        "transitionCondition": "Reach Lv11. You can reliably chain from Rolling Slam into Boneshatter.",
+        "mainSkill": "Rolling Slam + Boneshatter is the main setup, with Infernal Cry, Herald of Ash and Frost Bomb as support.",
+        "supports": "Rolling Slam: Rapid Attacks. Boneshatter: Impact Shockwave, Magnified Area.",
+        "passivePriority": "Take Armour and maximum Life first. There is no rush into weapon-damage nodes.",
+        "gearPriority": "A mace with high physical damage, Armour gear, Life, cold resistance.",
+        "replaceGear": "Swapping to a mace with higher physical damage is a direct damage upgrade.",
+        "caution": "Chain Boneshatter from the first Rolling Slam hit. You fight in melee, so build durability first.",
+        "transitionCondition": "Reach Lv11. Rolling Slam into Boneshatter is stable.",
         "nowActions": [
-          "Chain from Rolling Slam's first hit into Boneshatter",
-          "Keep Rolling Slam at Lv1",
-          "Check the level of your mace and armour pieces"
+          "Chain Boneshatter from the first Rolling Slam hit",
+          "Look for a mace with high physical damage",
+          "Take Armour and Life passives"
         ]
       },
       {
         "label": "Lv11–20",
-        "mainSkill": "Rolling Slam + Boneshatter. From Lv14, add Perfect Strike for single target.",
+        "mainSkill": "Keep Rolling Slam + Boneshatter. From Lv14 you can add Perfect Strike for single targets.",
         "supports": "Perfect Strike: Window of Opportunity, Concentrated Area. Herald of Ash: Magnified Area.",
-        "passivePriority": "Use the source's Act 2 - Pre Level 22 per-stage tree.",
-        "gearPriority": "Mace damage, Armour, Life, resistances, movement speed.",
-        "replaceGear": "If single-target damage is still lacking after adding Perfect Strike, check the mace first.",
-        "caution": "Shield Wall is from Lv22. Do not remove your current main skills first.",
-        "transitionCondition": "Reach Lv21. You have started looking for a high-Armour shield for the Lv22 switch.",
+        "passivePriority": "Grow Armour, Life and stun-related nodes, building the base for Smith's Masterwork to strengthen the chest.",
+        "gearPriority": "Mace physical damage, Armour, Life, resistances, movement speed. Start looking for a high-Armour shield for the Lv22 swap.",
+        "replaceGear": "If single-target damage is short, check the mace first. Keep comparing shield Armour values in shops and drops.",
+        "caution": "Shield Wall starts at Lv22. Swapping with a weak shield lowers damage, so do not drop the current main skill early.",
+        "transitionCondition": "Reach Lv21. A high-Armour shield for the Lv22 swap is ready.",
         "nowActions": [
           "Add Perfect Strike at Lv14",
-          "Use Perfect Strike in single-target fights",
-          "Start looking for a high-Armour shield for Lv22"
+          "Look for a high-Armour shield for Lv22",
+          "Grow Armour and Life"
         ]
       },
       {
         "label": "Lv21–30",
-        "mainSkill": "Switch to Shield Wall from Lv22.",
-        "supports": "Until Lv22, keep Rolling Slam + Boneshatter (Perfect Strike for single target). In Act 2 - Shield Wall Swap, Shield Wall: Rapid Attacks I, Magnified Area I, Fire Attunement. Infernal Cry: Tireless, Raging Cry. Freezing Mark: Mark for Death, Mark of Siphoning.",
-        "supportSourceStage": "Act 2 - Shield Wall Swap",
-        "passivePriority": "Move to the source's Act 2 - Shield Wall Swap per-stage tree.",
-        "gearPriority": "The author gives Lv22 and shield Armour of 80+ as the guideline for switching. This is not a game usage requirement or a measured guarantee. Also check Life and resistances on armour pieces.",
-        "replaceGear": "At the Shield Wall switch, update the shield with top priority.",
-        "caution": "Do not remove your main skills before Lv22, and after switching, practice the operation of detonating the wall.",
-        "transitionCondition": "Placing Shield Wall and detonating it becomes stable.",
+        "mainSkill": "Swap to Shield Wall at Lv22. For packs, place the wall and detonate it with a warcry or Shield Charge.",
+        "supports": "Shield Wall: Rapid Attacks, Magnified Area. Infernal Cry: Tireless, Raging Cry. Right after the swap, a dagger with Whispers of the Damned for added chaos damage is also handy.",
+        "passivePriority": "Allocate warcry-strengthening nodes to weapon set 2 and assign the warcries themselves to set 2. Shield Wall and Shield Charge go on set 1. In the first trial, head toward Coal Stoker and Tantalum Alloy to fill resistances.",
+        "gearPriority": "Shield Armour first, then fire resistance, maximum Life and movement speed.",
+        "replaceGear": "Update the shield first at the swap. Every 15 shield Armour adds physical damage, so a shield upgrade is a damage upgrade.",
+        "caution": "At most 2 walls at once, and they vanish after 6 seconds: detonate right after placing. Check the weapon-set assignment.",
+        "transitionCondition": "Reach Lv31. Placing and detonating walls is stable.",
         "nowActions": [
-          "Switch to Shield Wall at Lv22",
-          "Equip a shield with a high Armour value",
-          "Practice placing and detonating the wall"
+          "Swap to Shield Wall at Lv22",
+          "Assign warcries to weapon set 2",
+          "Equip a high-Armour shield"
         ]
       },
       {
         "label": "Lv31–40",
-        "mainSkill": "Continue with Shield Wall as the main skill. The source presents a plan to add Fortifying Cry with the first Lv9+ gem, then Sunder next.",
-        "supports": "In Act 3, upgrade Shield Wall's Magnified Area to II. Fortifying Cry: Raging Cry, Fire Attunement, Close Combat I. Sunder: Prolonged Duration II, Rapid Attacks I. Check the gems you own, slots and attribute requirements.",
-        "supportSourceStage": "Act 3",
-        "passivePriority": "Use the source's Act 3 per-stage tree. Prioritize Smith's defensive effects and gear requirements.",
-        "gearPriority": "Shield Armour, chest defense, Life, missing resistances, movement speed.",
-        "replaceGear": "Compare the shield first, since it directly affects damage and wall performance; if defense is lacking, update the chest piece.",
-        "caution": "The main skill's performance depends heavily on the shield, so do not keep updating only the weapon. The source presents an option to temporarily remove Leap Slam when skill slots are short.",
-        "transitionCondition": "Reach Lv41. You can vary wall placement between regular enemies and bosses.",
+        "mainSkill": "Keep Shield Wall as the main skill. Add Fortifying Cry as a detonator and work Sunder in as well.",
+        "supports": "Fortifying Cry: Heft and Brutality direction. Infernal Cry: Tireless, Raging Cry, cooldown recovery direction. Upgrade Shield Wall's Magnified Area to II.",
+        "passivePriority": "Stack fire resistance with Coal Stoker and Tantalum Alloy so cold and lightning reach the cap together. If defense is short, take the Tempered Defences / Knight of Tarcus direction before damage nodes.",
+        "gearPriority": "Shield Armour, fire resistance, Life, movement speed. After Smith's Masterwork, the chest is a high-Armour white item with runes.",
+        "replaceGear": "Compare the shield first, since it drives damage and wall performance. Spend the saved currency on the shield and helmet.",
+        "caution": "If the Sekhemas trial (honour loss on hit) is hard in melee, the Trial of Chaos is another way to earn ascendancy points.",
+        "transitionCondition": "Reach Lv41. Wall placement and detonators differ by enemy type.",
         "nowActions": [
-          "Compare shield Armour values",
-          "Check the Act 3 per-stage tree",
-          "Vary how you place the wall by enemy type"
+          "Add Fortifying Cry as a detonator",
+          "Check the Act 3 acquisition order in the source",
+          "Stack fire resistance to fill resistances"
         ],
+        "supportSourceStage": "Act 3",
         "actionGuidance": {
           "actionIndex": 1,
-          "what": "The Act 3 passive tree",
-          "where": "The \"Act 3\" per-stage tree in the source guide",
-          "url": "https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr"
+          "what": "The Act 3 ascendancy acquisition order",
+          "where": "The Act 3 section of the source guide",
+          "url": "https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr?ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId,7"
         }
       },
       {
         "label": "Lv41–Campaign End",
-        "mainSkill": "Use Shield Wall as the center of both clear and single target.",
-        "supports": "Check the supports for Shield Wall and its supporting skills in the source's \"Skill Gems\" → \"Act 4\" order (the Interludes were removed in 1.0). Stage-specific support names are unconfirmed.",
-        "supportSourceStage": "Act 4 → Acts 5–6 (the Interludes were removed in 1.0)",
-        "passivePriority": "In 1.0 the Interludes were removed and the game proceeds to Acts 5–6. The route will be re-checked in 1.0.",
-        "gearPriority": "High-Armour shield, Armour armour pieces, Life, elemental resistances, movement speed.",
-        "replaceGear": "Prioritize resistances that are short at campaign end and a shield whose performance has stalled.",
-        "caution": "Smith makes resistances easier to arrange, but do not assume unconfirmed caps or that gear is unnecessary.",
-        "transitionCondition": "Campaign finished. The shield's performance and your defenses can withstand the start of low-Tier maps.",
+        "mainSkill": "Acts 4–6. Shield Wall is the core for clearing and single targets. On bosses: place Shockwave Totem, warcries, spam walls, then Sunder once Armour is broken.",
+        "supports": "Shield Wall: Rapid Attacks and Magnified Area as the core, adding sockets. Support: Herald of Ash, Shockwave Totem, Scavenged Plating, Shield Charge.",
+        "passivePriority": "Attack speed / skill speed direction (Lay Siege / Pile On) speeds up the place-to-detonate tempo. Keep the resistance and Life base.",
+        "gearPriority": "High-Armour shield, fire resistance, Life, 30% movement speed boots. Life and Mana leech on gloves or a ring.",
+        "replaceGear": "At campaign end, prioritize missing resistances and a stalled shield.",
+        "caution": "Mana gets tight as melee skill levels rise. Check Mana leech and the warcry assignment.",
+        "transitionCondition": "Campaign finished. Shield performance and resistances can handle early maps.",
         "nowActions": [
-          "Progress in the order Act 4 → Acts 5–6 (the Interludes were removed in 1.0)",
-          "Check the Armour of your shield and chest piece",
-          "Sort out resistances before the campaign ends"
+          "Fix the boss rotation",
+          "Put Mana leech on gloves or a ring",
+          "Finish resistances before campaign end"
         ]
       },
       {
-        "label": "Early Maps",
-        "mainSkill": "Advance while controlling your path and enemy packs with Shield Wall, then detonate it.",
-        "supports": "Check the supports for Shield Wall and clear skills in the source's \"Skill Gems\" → \"Maps\". The source text uses wall + warcry or Shield Charge when clearing. Stage-specific support names are unconfirmed.",
-        "supportSourceStage": "Maps",
-        "passivePriority": "Use the Maps per-stage tree; do not bulk-change the campaign tree by guessing.",
-        "gearPriority": "Stabilize resistances and Life, and update the high-Armour shield and chest armour piece.",
-        "replaceGear": "If you die often, armour pieces first; if wall damage is lacking, the shield takes top priority.",
-        "caution": "How you land the wall changes between narrow and open terrain. Do not fix the placement position.",
-        "transitionCondition": "You can stably run low-Tier maps and keep landing the wall on bosses.",
+        "label": "Mapping Start",
+        "mainSkill": "Early maps. Move with Shield Charge, place walls and detonate. On bosses: totem, Infernal Cry + Fortifying Cry, spam walls, Sunder.",
+        "supports": "Shield Wall: Rapid Attacks, Magnified Area. Once Ahn's Citadel and Kaom's Madness lineage supports are in, the wall spreads in a fissure shape and clear damage changes.",
+        "passivePriority": "In maps, finish the third trial right away to complete Coal Stoker. After that, Kitavan Engraving, Leather Bindings and Heatproofing are the durability core.",
+        "gearPriority": "Shield Armour, fire resistance, Life, movement speed. Thrillsteel is the top helmet candidate, raising skill speed and movement speed.",
+        "replaceGear": "If damage is short, update the shield; if you die suddenly, fire resistance and Life first. Buy Thrillsteel early.",
+        "caution": "Wall placement changes with narrow and wide terrain. Do not fix the placement spot.",
+        "transitionCondition": "Low-tier maps clear stably and walls keep hitting bosses.",
         "nowActions": [
-          "Move to the Maps per-stage tree",
-          "Stabilize resistances and Life first",
-          "Vary the wall's position to match the terrain"
+          "Finish the third trial to complete Coal Stoker",
+          "Stack fire resistance to cap resistances",
+          "Update shield Armour and aim for Thrillsteel"
         ]
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "Keep Shield Wall as the main skill, switching placement between clear and bosses.",
-        "supports": "First check the source's \"Skill Gems\" → \"Maps\". If moving to the high-investment setup, also check the skills, supports and gear prerequisites of \"Giga Endgame\" together. Stage-specific support names are unconfirmed.",
-        "supportSourceStage": "Maps → Giga Endgame",
-        "passivePriority": "Complete the Maps tree, and move to the Endgame side once gear is in place.",
-        "gearPriority": "Shield Armour, armour piece Armour, Life, resistances, movement speed.",
-        "replaceGear": "For single-target damage, the shield; for insufficient defense, the chest and the slots with missing resistances.",
-        "caution": "Damage scaling at high investment is not the same as other setups. Do not set a fixed DPS target.",
-        "transitionCondition": "You can tell whether clear or bosses are the shortfall.",
+        "mainSkill": "Shield Wall stays the main skill; switch placement and supports between clearing and bosses.",
+        "supports": "Clearing uses Ahn's Citadel + Kaom's Madness. If boss damage is short, swap those two for Concentrated Area and Close Combat II. Fortifying Cry goes Heft + Brutality + Enraged Warcry direction.",
+        "passivePriority": "The helmet decides the branch: Thrillsteel goes Renly's Training direction, Constricting Command goes Jade Heritage direction. Decide the helmet before allocating.",
+        "gearPriority": "Shield Armour, a mace with +2 or more melee skill levels and Armour Break, leech, movement speed. Once resistances are capped, spare slots go to rarity or Life.",
+        "replaceGear": "For single-target damage, the shield and mace; for defense, resistance and Life slots.",
+        "caution": "With spare Spirit, Berserk is also a candidate. Do not set a fixed DPS target.",
+        "transitionCondition": "You can tell whether clearing or bosses are the bottleneck.",
         "nowActions": [
-          "Work out whether the shortfall is damage or defense",
-          "Compare the shield and chest separately",
-          "Move to the Endgame setup only once gear is in place"
+          "Switch supports between clearing and bosses",
+          "Decide the helmet and passive branch",
+          "Look for a mace with Armour Break"
         ]
       },
       {
-        "label": "Endgame",
-        "mainSkill": "Keep Shield Wall as the main skill, repeating placement and detonation to match terrain and enemy size.",
-        "supports": "Check the finished form's supports in the source's \"Skill Gems\" → \"Giga Endgame\". If changing to the Avatar of Fire version, cross-check the skills, gear and tree of the separate source together. Stage-specific support names are unconfirmed.",
-        "supportSourceStage": "Giga Endgame (the Avatar of Fire version is a separate source)",
-        "passivePriority": "Use the Giga Endgame per-stage tree as the baseline. When changing to the Avatar of Fire version, do so after checking the source's gear prerequisites.",
-        "gearPriority": "Update the high-performance shield, Armour, defense, Life and resistances in order of shortfall.",
-        "replaceGear": "Do not use fixed prices; judge by the performance difference against listings under the same conditions as your current shield and armour pieces.",
-        "caution": "The Avatar of Fire version is not an automatic upgrade. Do not partially mix gear and trees.",
-        "transitionCondition": "Once finished, improve the bottlenecks among shield, defense and operation one item at a time.",
+        "label": "Endgame Complete",
+        "mainSkill": "The finished form scales with shield Armour and detonation tempo. Clearing spreads the wall; bosses stack warcries and Sunder.",
+        "supports": "Raise quality and supports in priority order. The main skill stays Shield Wall to the end.",
+        "passivePriority": "Avatar of Fire (75% of damage converted to fire) is a separate fire-focused variant, not required for the standard form. Take it only with conversion covered by gear and supports.",
+        "gearPriority": "A high-performance rare shield, Armour, Life, resistances, skill-speed jewels. For shield and weapon, rares beat uniques in most cases.",
+        "replaceGear": "Judge by performance difference against comparable listings, not fixed prices.",
+        "caution": "The Avatar of Fire version is not an automatic upgrade. Do not partially mix gear and tree.",
+        "transitionCondition": "After completion, improve shield, defense and execution bottlenecks one at a time.",
         "nowActions": [
-          "Settle on one finished form",
-          "Check the source's gear prerequisites",
-          "Update the shield and defenses in order of shortfall"
+          "Decide on one finished form",
+          "Update shield Armour in order of need",
+          "Check fire resistance and leech"
         ]
       }
     ],
     "gearPriorities": [
-      "Shield (most important): Armour value and increased Armour %. Shield Wall adds 5–7 physical damage per 15 shield Armour, so damage is also decided by the shield (poe2db; changed from 6–8 in 0.5.0). An Armour-based shield is required to use it.",
-      "At the Lv22 switch: prepare a high-Armour shield in advance.",
-      "Resistances: if your setup takes Coal Stoker, 50% of your Fire Resistance modifiers also apply to Cold and Lightning Resistance (current effect text on poe2db). Check the actual nodes taken in the source's per-stage trees, and do not build gear around this effect if the node is not taken.",
-      "Once the required resistances are secured, spare suffixes can go to damage or item rarity (Maxroll / Kami-labs).",
-      "Early maps: there is an option to use the unique Thrillsteel for permanent Onslaught to speed up mapping (Kami-labs).",
-      "Armour pieces: Life and missing resistances. Use armour pieces that match your current level."
+      "Shield (most important): 1) flat Armour 2) increased Armour % 3) fire resistance 4) maximum Life. Every 15 shield Armour adds physical damage, so pick a rare shield with higher Armour over a named unique. Compare Armour values in every shop and drop.",
+      "Helmet: Thrillsteel is the top candidate; skill speed and movement speed improve both detonation tempo and clear speed. The alternative is Constricting Command, used with its passive branch.",
+      "Weapon: mace with 1) +2 or more melee skill levels 2) Armour Break 3) added physical damage. Right after the Lv22 swap, a dagger with Whispers of the Damned is also handy. After Smith's Masterwork, the chest is a high-Armour white item with runes.",
+      "Boots: 1) 30% movement speed 2) Life 3) resistances. Gloves and rings: 1) Life leech / Mana leech (secure both) 2) attack speed 3) Life 4) resistances.",
+      "Amulet, belt and other armour: 1) fire resistance 2) maximum Life 3) Strength. After Coal Stoker, stacking fire resistance also raises cold and lightning, so once capped, spare slots go to rarity or Life. Jewels: attack speed / skill speed, Life, Armour. Buying order: shield, fire resistance, leech, helmet."
     ],
     "sources": [
       {
-        "name": "Mobalytics: Shield Wall Smith Leaguestarter 0.5.5",
-        "url": "https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr",
-        "checkedAt": "2026-09-07",
-        "type": "Overseas verified leveling guide"
+        "name": "Mobalytics: Lundburgerr's Shield Wall Smith Leaguestarter (1.0, updated 2026-12-13)",
+        "url": "https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr?ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId,7",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas leveling and Endgame guide"
       },
       {
-        "name": "Mobalytics: Shield Wall + Avatar of Fire 0.5.5",
-        "url": "https://mobalytics.gg/poe-2/builds/avatar-of-fire-smith-of-kitava-lexd",
-        "checkedAt": "2026-09-07",
+        "name": "Mobalytics: Shield Wall + Avatar of Fire Smith of Kitava (1.0)",
+        "url": "https://mobalytics.gg/poe-2/builds/avatar-of-fire-smith-of-kitava-lexd?ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId,6",
+        "checkedAt": "2026-12-14",
         "type": "Overseas Endgame guide"
       },
       {
-        "name": "Maxroll: Smith of Kitava Ascendancy Overview",
-        "url": "https://maxroll.gg/poe2/resources/smith-of-kitava-ascendancy-overview",
-        "checkedAt": "2026-11-23",
-        "type": "Shared ascendancy reference material. Not used as the basis for nodes taken or durability performance in the listed Shield Wall setup."
+        "name": "ConquestCapped: Shield Wall Warbringer Build (helmet and branch nodes)",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/shield-wall-warbringer-build/",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas setup summary"
       },
       {
-        "name": "Kami-labs: Build Guerrier Shieldwall Smith Kitava (Saison 5)",
-        "url": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-guerrier-shieldwall-smith-kitava-saison-5/",
-        "checkedAt": "2026-11-23",
-        "type": "Overseas explainer article (explains the same 8-stage setup as the original Mobalytics guide. 0.5, published May 28, 2026)"
-      },
-      {
-        "name": "poe2db: Shield Wall",
+        "name": "PoE2DB: Shield Wall (requirements and shield Armour scaling)",
         "url": "https://poe2db.tw/us/Shield_Wall",
-        "checkedAt": "2026-11-23",
-        "type": "Game data (gem Tier, added damage from shield Armour, change history)"
+        "checkedAt": "2026-12-14",
+        "type": "Game data"
       },
       {
-        "name": "poe2db: Coal Stoker of Smith of Kitava (Fire Resistance modifiers)",
-        "url": "https://poe2db.tw/us/Smith_of_Kitava",
-        "checkedAt": "2026-11-23"
+        "name": "Official patch notes: Content Update 1.0.0",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-14",
+        "type": "Official patch notes"
       }
     ],
     "status": "verified",
-    "audience": "Players looking for a durable league starter whose gear is easy to put together.",
+    "audience": "Players who want a durable league starter that gets stronger with a single shield upgrade",
     "changeHistory": [
       {
         "date": "2026-10-02",
@@ -257,6 +245,10 @@
       {
         "date": "2026-12-12",
         "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+      },
+      {
+        "date": "2026-12-14",
+        "summary": "Rewritten for 1.0: order of acquisition, Act-by-Act leveling steps and gear priorities cross-checked against 1.0 overseas guides and the official patch notes, built around shield Armour and fire resistance. Actual-play checking is still to come and the status display is unchanged."
       }
     ],
     "ratingEvidence": {
@@ -268,7 +260,7 @@
           "ssfConfirmed": false,
           "noDodgeRequirement": true
         },
-        "note": "Only the confirmed conditions are tied to the source and per-stage procedures. SSF is unconfirmed. Kami-labs lists the early combo and Perfect Strike as needing practice among the weaknesses, so ease of operation is not counted as a confirmed condition.",
+        "note": "Only the confirmed conditions are tied to the source and per-stage procedures. The SSF condition is not stated in the sources. Kami-labs lists the early combo and Perfect Strike as needing practice among the weaknesses, so ease of operation is not counted as a confirmed condition.",
         "score": 3,
         "verifiedChecks": {
           "earlyMainSkill": {
@@ -286,16 +278,16 @@
         "basis": "Both a strength and a weakness",
         "quote": "Boss obliteration : Shield Wall was already destroying bosses in 0.4 with very little investment ／ Nerf to Fortifying Cry in 0.5 : -30% single target damage in the worst case after Act 3",
         "source": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-guerrier-shieldwall-smith-kitava-saison-5/",
-        "sourceName": "Kami-labs: Shieldwall Smith Kitava (article explaining the original Mobalytics guide, 0.5)",
+        "sourceName": "Kami-labs: Shieldwall Smith Kitava (article explaining the original Mobalytics guide, previous patch)",
         "checkedAt": "2026-09-28",
-        "note": "The same source lists high boss-killing damage in its Strengths section and the 0.5 single-target damage reduction (30% in the worst case) in its Weaknesses section. The same text is also used as the basis for boss."
+        "note": "The same source lists high boss-killing damage in its Strengths section and the previous-patch single-target damage reduction (30% in the worst case) in its Weaknesses section. The same text is also used as the basis for boss."
       },
       "defense": {
         "score": 4,
         "basis": "Strength",
         "quote": "Very tanky in campaign after you ascend the first time",
         "source": "https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr",
-        "sourceName": "Mobalytics: Shield Wall Smith Leaguestarter 0.5.5",
+        "sourceName": "Mobalytics: Shield Wall Smith Leaguestarter (previous patch)",
         "checkedAt": "2026-09-29",
         "note": "The listed build's source lists the campaign durability after obtaining the first ascendancy as a strength. It does not assert the same durability before ascending or from maps onward. The general ascendancy elemental-resistance potential is not included in this judgment."
       },
@@ -305,7 +297,7 @@
         "note": "The source lists the endgame setup's screen-wide clear as a strength. This is not a numerical comparison of clear speed.",
         "quote": "Screen wide clear with the endgame setup",
         "source": "https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr",
-        "sourceName": "Mobalytics: Shield Wall Smith Leaguestarter 0.5.5",
+        "sourceName": "Mobalytics: Shield Wall Smith Leaguestarter (previous patch)",
         "checkedAt": "2026-09-27"
       },
       "boss": {
@@ -313,9 +305,9 @@
         "basis": "Both a strength and a weakness",
         "quote": "Boss obliteration : Shield Wall was already destroying bosses in 0.4 with very little investment ／ Nerf to Fortifying Cry in 0.5 : -30% single target damage in the worst case after Act 3",
         "source": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-guerrier-shieldwall-smith-kitava-saison-5/",
-        "sourceName": "Kami-labs: Shieldwall Smith Kitava (article explaining the original Mobalytics guide, 0.5)",
+        "sourceName": "Kami-labs: Shieldwall Smith Kitava (article explaining the original Mobalytics guide, previous patch)",
         "checkedAt": "2026-09-28",
-        "note": "The same source lists high boss-killing damage in its Strengths and the 0.5 single-target damage reduction (30% in the worst case) in its Weaknesses. The same text is also used as the basis for damage."
+        "note": "The same source lists high boss-killing damage in its Strengths and the previous-patch single-target damage reduction (30% in the worst case) in its Weaknesses. The same text is also used as the basis for damage."
       }
     },
     "mainSkillTiming": {
@@ -326,21 +318,21 @@
       "checkedAt": "2026-10-02"
     },
     "practicalGuide": {
-      "checkedAt": "2026-10-08",
+      "checkedAt": "2026-12-14",
       "heading": "When you're unsure about Shield Wall's usage requirements, detonation, or boss fights",
-      "scope": "Cross-checked Lundburgerr's leveling guide text (title 0.5, tags 0.5.5 FR) against poe2db's usage requirements. The full support names for the later stages and actual in-game behavior have not been re-verified.",
+      "scope": "Key points cross-checked against 1.0 overseas guides and game data.",
       "questions": [
         {
-          "answer": "The Tier 7, gem Lv7 version requires character Lv22, 41 Strength and a shield with Armour. Higher-tier gems have different requirements. Check the equipped shield and the in-game gem display, and if a requirement is unmet, keep the previous stage's setup.",
-          "question": "What if Shield Wall still can't be used at Lv22?"
+          "question": "What if Shield Wall still can't be used at Lv22?",
+          "answer": "The Tier 7, gem Lv7 version requires character Lv22, 41 Strength and a shield with Armour. Higher-tier gems have different requirements. Check the equipped shield and the in-game gem display, and if a requirement is unmet, keep the previous stage's setup."
         },
         {
-          "answer": "The source's clear procedure is to place the wall and use a warcry or Shield Charge. The game data also explains destruction by your own corresponding skills. Separate placing the wall from detonating it, and check which skills your current stage uses.",
-          "question": "Does Shield Wall attack just by placing it?"
+          "question": "Does Shield Wall attack just by placing it?",
+          "answer": "The wall does not attack on its own: detonate it with a warcry or Shield Charge. Assign warcries to weapon set 2 and the wall and Shield Charge to set 1. At most 2 walls at once, vanishing after 6 seconds, so detonate right after placing."
         },
         {
-          "answer": "The source guides you to use Sunder after Armour Break. If you have not taken it, do not copy the finished form as-is; check your current stage's setup. Fortifying Cry is also a support added after you obtain it.",
-          "question": "When should I use Sunder in boss fights?"
+          "question": "When do I use Sunder in boss fights?",
+          "answer": "Rotate totem, Infernal Cry + Fortifying Cry, then spam walls, and hit the enemy with Sunder once its Armour is fully broken to apply Armour Rupture. If you don't have it yet, don't copy the finished form; check your current stage's setup."
         }
       ]
     }

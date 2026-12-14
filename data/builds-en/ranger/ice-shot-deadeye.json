@@ -4,212 +4,196 @@
     "slug": "ice-shot-deadeye",
     "classSlug": "ranger",
     "name": "Ice Shot Deadeye",
-    "seoTitle": "PoE2 Ice Shot Deadeye Build Guide 0.5.5",
-    "seoDescription": "PoE2 build guide based on 0.5.5 sources: Ice Shot Deadeye — early skills, the Lv14 switch, supports, gear and passives from Lv1 to Endgame. Enter your current level to see the three things to do now.",
+    "seoTitle": "PoE2 Ice Shot Deadeye Build Guide 1.0 | Lv14 Swap, Lv1 to Endgame Leveling",
+    "seoDescription": "PoE2 1.0 Ice Shot Deadeye leveling guide: the Lv14 swap, Freezing Mark and Snipe rotation, ascendancy order, and bow and quiver gear priorities from Lv1 to Endgame. Check your next 3 actions from your current level.",
     "className": "Ranger",
     "ascendancy": "Deadeye",
-    "version": "0.5.5",
-    "updatedAt": "2026-09-07",
+    "version": "1.0",
+    "updatedAt": "2026-12-14",
     "status": "verified",
-    "mainSkill": "Ice Shot",
+    "mainSkill": "Ice Shot + Snipe",
     "beginnerRating": 2,
     "damageRating": 4,
     "defenseRating": 3,
     "mappingRating": 5,
     "bossRating": 4,
-    "difficulty": "Switch the main skill at Lv14 (on entering Act 2)",
+    "difficulty": "Swap main skill at Lv14; freeze, then shoot from close range",
     "budget": "No fixed price",
     "leagueStarter": true,
     "ssf": null,
     "reviewedFacts": {
-      "ssfNote": "The source explains that early-mapping gear is obtainable in SSF (the finished form is unconfirmed).",
+      "ssfNote": "The source describes early-mapping gear as obtainable in SSF. The finished form is organized as a rare-gear form with no required uniques.",
       "source": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye",
-      "checkedAt": "2026-09-27"
+      "checkedAt": "2026-12-14"
     },
     "strengths": [
-      "The Lv1–13 Lightning Arrow setup and the Lv14-onward Ice Shot setup are published per stage.",
-      "Clear-oriented Ice Shot and single-target Snipe can be given separate roles.",
-      "Endgame can start from a non-crit form and transition later to match your gear."
+      "No required uniques: rare gear alone reaches Endgame (1.0 overseas guides). Currency goes to the bow first, a simple decision.",
+      "The Lv14 (entering Act 2) swap to Ice Shot is a clear turning point. In 1.0 it became a Tier 5 skill gem and its movement speed penalty eased to 20% less (from 40%).",
+      "Freezing stops enemies while you fight, so defense and the explosion chain stabilize together. Herald of Ice explosions clear packs quickly.",
+      "The ascendancy order (Projectile Proximity Specialisation, Endless Munitions, Gathering Winds, Mirage Deadeye) pays off stage by stage, and late-Act movement gets easier."
     ],
     "weaknesses": [
-      "Ice Shot is usable from Lv14 (on entering Act 2), so you clear Act 1 with Lightning Arrow and Lightning Rod.",
-      "Later defense and the crit transition depend on gear, and switching to the finished form too early tends to make it unstable.",
-      "Single-target fights require Snipe's charge and mana management.",
-      "Boss-oriented Snipe requires getting used to the release timing (Maxroll: \"Snipe can be tricky\"; Gamerch).",
-      "Re-checking for 1.0: Ice Shot became a Tier 5 skill gem, usable from Lv14 (on entering Act 2), and Shards are now fixed at 7 per cast at all levels (was 8–11 at gem Lv9–20). Snipe's Icy Blast explosion dropped to 484–2337% (was 764–3067%) and its 33–50% more damage against unique enemies was removed. In return, its base mana cost is 50% lower, it does not break stealth until released, and it can consume freezes on rare and unique enemies multiple times. Moving to a critical (Crit Hybrid) Endgame setup no longer works. Lightning Arrow's attack speed was buffed to 100% (was 90%)."
+      "Ice Shot is usable from Lv14, so Act 1 uses Lightning Arrow and Lightning Rod. Most stalls come from lacking added damage on bow and gloves.",
+      "In 1.0, shard count is fixed at 7 at all levels (from 8–11 at gem Lv9–20) and cannot be changed.",
+      "Single target needs Snipe charging and mana management. In 1.0, Icy Blast explosion was adjusted to 484–2337% (from 764–3067%) and its more damage against unique enemies was removed, in exchange for 50% less base mana cost and consuming freeze multiple times.",
+      "Late defense is gear-dependent: without 75% resistances and chest evasion, deaths spike in late Acts. The energy shield transition can wait for a good helmet."
     ],
     "levelingStages": [
       {
         "label": "Lv1–10",
-        "mainSkill": "Lightning Arrow + Lightning Rod",
-        "supports": "Lightning Arrow: Rapid Attacks I → Elemental Armament I. Lightning Rod: Concentrated Area.",
-        "passivePriority": "Use the source's lvl 1-14 per-stage tree. Check exact node names in the linked tree.",
-        "gearPriority": "Added attack damage on bow and quiver, Life, resistances, movement speed.",
-        "replaceGear": "Prioritize reviewing a bow whose damage has stalled and boots without movement speed.",
-        "caution": "Ice Shot cannot be used yet. Once you obtain a bow and quiver, do not leave them as plain items; check them with early crafting.",
-        "transitionCondition": "Reach Lv11. The flow of placing Lightning Rod and attacking with Lightning Arrow is stable.",
+        "mainSkill": "Progress with Lightning Arrow + Lightning Rod. Ice Shot is not usable yet.",
+        "supports": "Lightning Arrow: Rapid Attacks I into Elemental Armament I. Lightning Rod: Concentrated Area.",
+        "passivePriority": "Take projectile and elemental damage near the Ranger start first (Honed Instincts, Clean Shot, Primal Sundering are the early core).",
+        "gearPriority": "Added attack damage on bow and quiver, added damage on gloves, movement speed boots, Life, resistances.",
+        "replaceGear": "Check shops every time you return to town for a bow and gloves with added damage and movement speed boots. Magic boots with movement speed beat rare boots without it.",
+        "caution": "Do not spend expensive currency on the early bow; save it for the next bow upgrade.",
+        "transitionCondition": "Reach Lv11. Placing Lightning Rod and attacking with Lightning Arrow is stable.",
         "nowActions": [
           "Place Lightning Rod first",
-          "Attach early supports to Lightning Arrow",
-          "Check the added damage on bow and quiver"
+          "Look in shops for a bow and gloves with added damage",
+          "Secure movement speed boots"
         ]
       },
       {
         "label": "Lv11–20",
-        "mainSkill": "Lightning Arrow + Lightning Rod until Lv14. Switch to Ice Shot on entering Act 2 (Lv14).",
-        "supports": "Continue the early supports and progress to the source's lvl 15-23 setup.",
-        "passivePriority": "Progress from the lvl 1-14 to the lvl 15-23 per-stage tree.",
-        "gearPriority": "Bow upgrade at Lv11, bows and sockets from Lv16, skill levels and added damage on the quiver.",
-        "replaceGear": "Check the bow around Lv11, and do not use up the upgrade materials for Lv16 onward.",
-        "caution": "In the source, the policy is not to use up expensive currency on early bows, but to save it for the next bow upgrade.",
-        "transitionCondition": "Reach Lv21. The switch to Ice Shot is done, upgrade materials for the bow are saved, and damage and resistances are maintained.",
+        "mainSkill": "Swap to Ice Shot at Lv14 (entering Act 2). Swapping when you find a strong bow is fine; do not lower bow DPS just to swap.",
+        "supports": "Ice Shot: head toward Elemental Armament and Ice Bite. Refit early supports by stage.",
+        "passivePriority": "Grow projectile and elemental damage; in the first trial take Projectile Proximity Specialisation (up to 20% more projectile damage to close enemies).",
+        "gearPriority": "Bow swaps around Lv11 (Warden Bow) and Lv16 (Recurve Bow) are the guideline. Quiver added damage, Life, resistances.",
+        "replaceGear": "Replace Life and Mana flasks when you reach their usable levels (10, 16, 23, 30, 40, 50, 60).",
+        "caution": "Right after the swap, resistances and projectile skill levels may feel short. Keep updating the bow.",
+        "transitionCondition": "Reach Lv21. The Ice Shot swap is done and damage and resistances hold.",
         "nowActions": [
-          "Compare bows around Lv11 and switch to Ice Shot at Lv14 (on entering Act 2)",
-          "Save materials for bow upgrades from Lv16 onward",
-          "Update Life and mana flasks"
+          "Swap to Ice Shot at Lv14",
+          "Check bow swap timing",
+          "Replace flasks"
         ]
       },
       {
         "label": "Lv21–30",
-        "mainSkill": "Progress with Ice Shot as the main skill. In the source's lvl 24-30, Freezing Mark, Freezing Salvo, Ice-Tipped Arrows and others are added.",
-        "supports": "The source guides you to prepare 1 Lv7 skill gem, 2 Lv5 or 6 gems, and 4–5 supports for the switch. Use the Lv7 for Freezing Mark first, and add Snipe with the next Lv7. Snipe: Concentrated Area, Window of Opportunity I, Elemental Armament II.",
-        "passivePriority": "Use the lvl 24-30 per-stage tree. The switch to Ice Shot was already done at Lv14 (on entering Act 2).",
-        "gearPriority": "Bow, quiver, Life, resistances, movement speed. Also check the required Intelligence.",
-        "replaceGear": "Prioritize armour pieces that remain usable after the switch, and do not over-invest in short-lived gear.",
-        "caution": "Until the switch gems and requirements at Lv24 are in place, keep the currently working main skills. This is the source's gem preparation plan, and should be checked separately from the Lv14 Ice Shot switch.",
-        "transitionCondition": "Reach Lv31. Ice Shot and the post-switch supports are in place.",
+        "mainSkill": "Ice Shot is the main skill. Add Freezing Mark and Snipe along the way.",
+        "supports": "Snipe: Concentrated Area, Window of Opportunity I, Elemental Armament II. Assign Freezing Mark to weapon set 2.",
+        "passivePriority": "Prioritize freeze nodes Deep Freeze and Essence of the Mountain, plus Coming Calamity to strengthen Herald of Ice. On weapon set 2, gather mark nodes (Marked for Sickness, Marked Agility) and shock-effect nodes.",
+        "gearPriority": "Bow DPS, quiver bow-skill damage and added cold damage, Life, resistances, movement speed.",
+        "replaceGear": "Prefer armour that stays useful after the swap; do not over-invest in short-lived gear.",
+        "caution": "Freezing Mark with Charged Mark lets you shock a marked boss.",
+        "transitionCondition": "Reach Lv31. Ice Shot and its post-swap supports are ready.",
         "nowActions": [
-          "Save 1 Lv7 skill gem and 2 Lv5 or 6 gems for the switch",
-          "Prioritize Freezing Mark, and add Snipe with the next Lv7",
-          "Check the conditions for Ice Shot and Herald of Ice"
+          "Put Freezing Mark on weapon set 2",
+          "Add Snipe",
+          "Check added damage on bow and quiver"
         ]
       },
       {
         "label": "Lv31–40",
-        "mainSkill": "Progress with Ice Shot as the main skill. Use Snipe for single target.",
-        "supports": "In the source's lvl 31-41, Ice Shot is listed with Rapid Attacks I, Elemental Armament II and Ice Bite I. Swap Herald of Thunder to Herald of Ice. Check owned gems, Spirit and attributes before transitioning.",
-        "passivePriority": "Move to the lvl 31-41 per-stage tree. Do not bulk-change to the finished tree.",
-        "gearPriority": "Added cold or physical attack damage, bow DPS, quiver, Life, resistances.",
-        "replaceGear": "If regular enemies cannot be cleared after the switch, compare the bow and quiver before the supports.",
-        "caution": "In the source, Freezing Mark is assigned to Weapon Set 2 and everything else to Set 1. If you want fewer operations, Freezing Salvo can be omitted. The Japanese play record's suggestion to wait until Lv36 is a record from the 0.4 environment; check current acquisition conditions in the current guide and in-game.",
-        "transitionCondition": "Reach Lv41. You can clear with Ice Shot and use Snipe for single target.",
+        "mainSkill": "Clear with Ice Shot and use Snipe for single targets. Herald of Ice explosions chain through packs.",
+        "supports": "Ice Shot: Rapid Attacks I, Elemental Armament II, Ice Bite I. When swapping to Herald of Ice, check Spirit and attributes.",
+        "passivePriority": "In the second trial take Endless Munitions (one additional projectile). On weapon set 1, gather bow damage and attack speed nodes.",
+        "gearPriority": "Added cold or physical attack damage, bow DPS, quiver, Life, resistances. Around 30 or more Spirit on the amulet is the guideline.",
+        "replaceGear": "If packs stop dying, compare bow and quiver before supports.",
+        "caution": "Boss rotation: Freezing Mark, freeze with Ice Shot, Barrage, then Snipe.",
+        "transitionCondition": "Reach Lv41. Ice Shot clears and Snipe handles single targets.",
         "nowActions": [
-          "Check whether the gear and supports for Ice Shot are in place",
-          "Set up Snipe for single target",
-          "Check the added damage on bow and quiver"
+          "Take Endless Munitions",
+          "Check amulet Spirit",
+          "Fix the boss rotation"
         ]
       },
       {
         "label": "Lv41–Campaign End",
-        "mainSkill": "Ice Shot + Snipe",
-        "supports": "Use the source's lvl 42-59, then lvl 60+ setups in order. For unconfirmed slots, prioritize the source's display.",
-        "passivePriority": "Progress from the lvl 42-59 to the lvl 60+ per-stage tree.",
-        "gearPriority": "Bow, quiver, Life, Evasion, elemental resistances, movement speed, required attributes.",
-        "replaceGear": "If damage is lacking, bow and quiver; if you die often, armour pieces with low resistances and Life.",
-        "caution": "Check mana and consumption before bosses so Snipe does not stop midway from lack of mana.",
-        "transitionCondition": "Campaign finished. Ice Shot clear and Snipe single-target fights are stable.",
+        "mainSkill": "Acts 4–6. Keep Ice Shot + Snipe and push resistances toward 75%.",
+        "supports": "Ice Shot core: Elemental Armament II, Ice Bite II, Rapid Attacks II, Fork. Freezing Mark: Charged Mark, Eternal Mark, Prolonged Duration II.",
+        "passivePriority": "In the third trial take Gathering Winds (Tailwind raises movement speed, skill speed and evasion). Beastial Skin greatly scales chest evasion.",
+        "gearPriority": "Bow, quiver, a high-evasion chest, Life, elemental resistances 75%, movement speed.",
+        "replaceGear": "If damage is short, bow and quiver; if you die often, resistances and chest evasion.",
+        "caution": "Enemy damage rises and missing resistances turn directly into deaths. Fill them with rings, belt and chest.",
+        "transitionCondition": "Campaign finished. Ice Shot clearing and Snipe single target are stable.",
         "nowActions": [
-          "Update in the order lvl 42-59 → 60+",
-          "Sort out resistances and Evasion",
-          "Check Snipe for mana shortfalls"
+          "Take Gathering Winds",
+          "Push resistances toward 75%",
+          "Look for a high-evasion chest"
         ]
       },
       {
-        "label": "Early Maps",
-        "mainSkill": "Ice Shot as the clear main skill, Snipe for strong enemies.",
-        "supports": "Transition to the Endgame guide's Early setup.",
-        "passivePriority": "Use the Early non-crit, Life / Evasion tree.",
-        "gearPriority": "All three elemental resistances, Life, Evasion, added cold and physical attack damage, bow and quiver.",
-        "replaceGear": "Fix armour pieces with resistance shortfalls first, then update bow and quiver.",
-        "caution": "At map start, use the source's Early non-crit form, and do not move to the crit form before gear is in place.",
-        "transitionCondition": "Low-Tier maps can be run stably, with no shortfalls in the three elemental resistances, Life or Evasion.",
+        "label": "Mapping Start",
+        "mainSkill": "Early maps (around Lv60–65 is the guideline). Ice Shot clears; Snipe handles strong enemies.",
+        "supports": "Barrage: Cooldown Recovery II and other rotation supports. Combat Frenzy: Charge Profusion II. Herald of Ice: Magnified Area II, Elemental Armament II.",
+        "passivePriority": "Fill damage passives first; if it feels hard, take evasion and Deflection first. If the quiver has projectile speed, pair it with Feathered Fletching.",
+        "gearPriority": "All elemental resistances 75%, Life, evasion, bow and quiver. Hyrri's Ire is a chest candidate, gaining part of damage as added cold damage with high evasion.",
+        "replaceGear": "Fix armour lacking resistances first, then update bow and quiver.",
+        "caution": "Deaths usually mean missing resistances, Life or chest evasion, not missing damage.",
+        "transitionCondition": "Low-tier maps clear stably with resistances, Life and evasion in place.",
         "nowActions": [
-          "Move to the Early non-crit form",
-          "Check all three elemental resistances",
-          "Compare bow and quiver one slot at a time"
+          "Check all elemental resistances at 75%",
+          "Compare bow and quiver one slot at a time",
+          "Add Hyrri's Ire as a candidate"
         ]
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "Ice Shot + Snipe",
-        "supports": "Progress in the order non-crit Midgame → non-crit Hybrid swap.",
-        "passivePriority": "Complete the source's non-crit Midgame, and consider the Hybrid swap only after meeting the gear conditions.",
-        "gearPriority": "Bow, quiver, added attack damage, resistances, Life and Evasion. When transitioning to Hybrid, also check ES.",
-        "replaceGear": "If defense is unstable, stop the Hybrid transition and improve the current Life and Evasion gear first.",
-        "caution": "The Hybrid is not an automatic upgrade. Do not half-mix gear and passives.",
-        "transitionCondition": "The non-crit form is stable and the gear needed for the Hybrid transition is in place.",
+        "mainSkill": "Scale Ice Shot + Snipe and add the mirage setup.",
+        "supports": "Set Ice Shot on Mirage Archer with Elemental Armament II, Rapid Attacks II and similar supports.",
+        "passivePriority": "In the fourth trial take Mirage Deadeye: firing a projectile attack summons a mirage that fires the set bow skill. This completes the form.",
+        "gearPriority": "Bow (Obliterator Bow base is standard; Greater Iron Rune direction for runes). Cadiro's Gambit is a quiver candidate, but a good rare quiver is enough. The Pandemonius amulet is a boss-damage candidate; check it against Spirit needs first.",
+        "replaceGear": "If defense is unstable, stop the energy shield transition and improve Life and evasion gear first.",
+        "caution": "Attributes: cover what is missing, then Dexterity; past 161 Dexterity, shift to Strength for Life, per overseas guides.",
+        "transitionCondition": "Mirage Deadeye is taken and clearing and single-target roles are fixed.",
         "nowActions": [
-          "Stabilize the non-crit form first",
-          "Check the gear for the Hybrid transition",
-          "Think about damage and defense shortfalls separately"
+          "Progress the mirage acquisition in the fourth trial",
+          "Review bow base and runes",
+          "Balance Spirit and the amulet"
         ]
       },
       {
-        "label": "Endgame",
-        "mainSkill": "Ice Shot as the main skill, keeping Snipe for single target until gear is in place.",
-        "supports": "Transition from Crit Hybrid to Uber Endgame only when the gear prerequisites are met.",
-        "passivePriority": "Use the Crit Hybrid per-stage tree as the baseline, and adopt the Uber version only after checking the source's gear conditions.",
-        "gearPriority": "High-performance bow and quiver, added damage, critical, defense, resistances, required attributes.",
-        "replaceGear": "Not by fixed price; update one slot at a time by the performance difference against listings under the same conditions as your current gear.",
-        "caution": "If gear is sufficient, removing Snipe is also an option, but do not assert fixed DPS or one-shot conditions.",
-        "transitionCondition": "Once finished, improve the bottlenecks among bow, single-target damage and defense one item at a time.",
+        "label": "Endgame Complete",
+        "mainSkill": "The finished form layers mirages over Ice Shot. Snipe stays for single targets.",
+        "supports": "Late scaling replaces supports with expensive ones such as Garukhan's Resolve and Rakiata's Flow.",
+        "passivePriority": "Once a good energy shield helmet drops, move to an energy shield form with Subterfuge Mask, Mindful Awareness and Shimmering. There is no rush.",
+        "gearPriority": "A high-performance bow and quiver, added cold damage, critical damage, defense, resistances. Headhunter raises clear speed but is a luxury after bow, quiver and defense are set.",
+        "replaceGear": "Update one slot at a time by performance difference against comparable listings, not fixed prices.",
+        "caution": "Headhunter does not raise boss-only damage. Do not buy it out of order.",
+        "transitionCondition": "After completion, improve bow, single-target and defense bottlenecks one at a time.",
         "nowActions": [
-          "Check the gear conditions for the Crit transition",
-          "Judge in actual combat whether to keep Snipe",
-          "Update one slot at a time without using fixed market prices"
+          "Consider expensive support replacements",
+          "Transition when an energy shield helmet drops",
+          "Update one slot at a time without fixed prices"
         ]
       }
     ],
     "gearPriorities": [
-      "Bow and quiver: added attack damage and actual attack performance",
-      "Armour pieces: Life, Evasion, elemental resistances",
-      "Boots: movement speed. Later, also check required attributes and the ES transition conditions."
+      "Bow (top priority): 1) the bow's own DPS (physical damage %, added physical, added elemental) 2) attack speed 3) critical chance 4) projectile / cold skill levels. Obliterator Bow is the standard base; concentrate currency on the bow first.",
+      "Quiver: 1) bow skill damage % 2) added cold damage to attacks 3) attack speed 4) critical chance. Cadiro's Gambit is a candidate, but a good rare quiver fights well enough.",
+      "Chest: 1) the evasion value itself 2) Life 3) resistances. Until Hyrri's Ire, pick the highest-evasion chest you can afford. Helmet starts with Life, evasion and resistances; late game moves to a high energy shield helmet.",
+      "Gloves: 1) added attack damage 2) attack speed 3) critical damage bonus 4) Life and resistances. Boots put movement speed first, then Life, resistances and evasion.",
+      "Rings and amulet: 1) added cold damage / cold damage % 2) Life 3) resistances 4) attribute fixes. Around 30 or more Spirit on the amulet is the guideline; check The Pandemonius against Spirit before buying. Belt: Life, Strength, resistances; Headhunter last. Jewels: projectile damage, cold damage, critical mods, plus one with mana on kill."
     ],
     "sources": [
       {
-        "name": "Mobalytics: Ice Shot Deadeye Leveling 0.5.5",
-        "url": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide",
-        "checkedAt": "2026-09-07",
-        "type": "Overseas verified leveling guide"
+        "name": "Mobalytics: Fubgun Ice Shot Deadeye Leveling Guide (1.0)",
+        "url": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide?ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId,default-variant",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas leveling guide"
       },
       {
-        "name": "Mobalytics: Ice Shot Deadeye Endgame 0.5.5",
+        "name": "Mobalytics: Fubgun Ice Shot Deadeye (1.0)",
         "url": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye",
-        "checkedAt": "2026-09-07",
-        "type": "Overseas verified Endgame guide"
+        "checkedAt": "2026-12-14",
+        "type": "Overseas Endgame guide"
       },
       {
-        "name": "note: 0.5 Ice Shot Deadeye Act test",
-        "url": "https://note.com/dybotiam/n/n20fcbdab59e4",
-        "checkedAt": "2026-11-23",
-        "type": "Japanese play record"
+        "name": "ConquestCapped: Ice Shot Deadeye Build (setup summary)",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/ice-shot-deadeye-build/",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas setup summary"
       },
       {
-        "name": "Maxroll: Ice Shot Deadeye Build Guide",
-        "url": "https://maxroll.gg/poe2/build-guides/ice-shot-deadeye-build-guide",
-        "checkedAt": "2026-11-23",
-        "type": "Overseas Endgame guide (patch 0.5.5, updated September 4, 2026; referenced as the basis for the ratings)"
-      },
-      {
-        "name": "Gamerch: Ice Shot build gems and recommended classes",
-        "url": "https://gamerch.com/poe2/955377",
-        "checkedAt": "2026-11-23",
-        "type": "Japanese strategy material (source is for 0.5.0, updated September 14, 2026 at 14:39; referenced for strengths, weaknesses and gear priorities. Distinct from the site-wide navigation's 0.5.5 notation)"
-      },
-      {
-        "name": "Poexile：Ice Shot 1.0 changes（1.0変更の解説）",
-        "url": "https://poexile.com/news/what-1-0-changes/skills/ice-shot/",
-        "checkedAt": "2026-12-12",
-        "type": "1.0変更の解説（Tier 5・Lv14での解禁）"
-      },
-      {
-        "name": "ARPG Central：Fubgun Ice Shot Deadeye 1.0",
-        "url": "https://www.arpgcentral.com/fubgun-path-of-exile-2-ice-shot-deadeye/",
-        "checkedAt": "2026-12-12",
-        "type": "海外1.0向けガイド（1.0未プレイの事前ガイド。切替時期の根拠）"
+        "name": "Official patch notes: Content Update 1.0.0",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-14",
+        "type": "Official patch notes"
       }
     ],
-    "audience": "Beginners who want to fight at range with a bow, switching between clear and single-target attacks.",
+    "audience": "Players who want to freeze and shatter with a bow, splitting clearing and single-target roles",
     "ratingEvidence": {
       "checkedAt": "2026-09-28",
       "beginner": {
@@ -223,7 +207,7 @@
         "score": 2,
         "verifiedChecks": {
           "noDodgeRequirement": {
-            "basis": "Maxroll (0.5.5, updated September 4, 2026) states \"Avoids most damage\" in its pros.",
+            "basis": "Maxroll (previous patch, updated September 4, 2026) states \"Avoids most damage\" in its pros.",
             "source": "https://maxroll.gg/poe2/build-guides/ice-shot-deadeye-build-guide"
           }
         }
@@ -266,11 +250,11 @@
       }
     },
     "mainSkillTiming": {
-      "available": "Lv14 (the required character level of a Tier 5 skill gem)",
-      "recommendedSwitch": "From Lv14 onward (on entering Act 2), after preparing the gems, required Spirit and gear.",
-      "source": "https://poexile.com/news/what-1-0-changes/skills/ice-shot/",
+      "available": "Lv14 (required character level of the Tier 5 skill gem)",
+      "recommendedSwitch": "From Lv14 (entering Act 2), after preparing a strong bow and the needed gems",
+      "source": "https://pathofexile2.com/community/post/683",
       "guide": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide",
-      "checkedAt": "2026-12-12"
+      "checkedAt": "2026-12-14"
     },
     "changeHistory": [
       {
@@ -300,24 +284,28 @@
       {
         "date": "2026-12-12",
         "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+      },
+      {
+        "date": "2026-12-14",
+        "summary": "Rewritten for 1.0: order of acquisition, Act-by-Act leveling steps and gear priorities cross-checked against 1.0 overseas guides and the official patch notes, built around freezing and close-range shooting. Actual-play checking is still to come and the status display is unchanged."
       }
     ],
     "practicalGuide": {
-      "checkedAt": "2026-10-08",
-      "heading": "When you're unsure about the Ice Shot switch or early damage",
-      "scope": "Fubgun's leveling guide text (title 0.5, tags 0.5.5 FR). The full dynamic support setups and actual in-game behavior have not been re-verified.",
+      "checkedAt": "2026-12-14",
+      "heading": "When you're unsure about the Ice Shot swap or early damage",
+      "scope": "Key points cross-checked against 1.0 overseas guides.",
       "questions": [
         {
-          "answer": "Lv14 (on entering Act 2) is the guideline for starting to use it. Check reaching the level separately from having the required gems, Spirit and gear in place. If something is missing, keep the pre-switch Lightning Arrow + Lightning Rod setup. The switch timing is based on Fubgun's 1.0 guide, which was written before playing 1.0, so the final check in actual play after 1.0 launched is still to come.",
-          "question": "Must I always switch to Ice Shot at Lv14?"
+          "question": "Must I always switch to Ice Shot at Lv14?",
+          "answer": "Lv14 (entering Act 2) is the guideline for starting to use it. There is no need to lower bow DPS just to swap; swapping when you find a strong bow is fine. If something is missing, keep the pre-swap Lightning Arrow + Lightning Rod setup."
         },
         {
-          "answer": "The source emphasizes added attack damage on early bows, quivers and the like. First compare your current weapon, and if supports are lacking, check moving them to the boss-oriented Lightning Rod side. Do not use early DPS judgments as proof of the finished form's optimal gear.",
-          "question": "What if damage is low before the Ice Shot switch?"
+          "question": "What if damage is missing before the Ice Shot swap?",
+          "answer": "Most stalls come from lacking added damage on bow and gloves. Check shops every time you return to town for a bow and gloves with added damage and movement speed boots. Do not spend expensive currency on the early bow; save it for the next bow upgrade."
         },
         {
-          "answer": "The leveling source guides you to the Endgame guide after the campaign. Do not keep using early gear as the finished form; check the current stage's supports, gear and transition conditions together.",
-          "question": "Where do I separate the leveling and Endgame setups?"
+          "question": "Where do leveling and Endgame setups split?",
+          "answer": "After the campaign, secure 75% resistances and chest evasion before maps. The energy shield transition can wait for a good helmet; during the Acts, progress with Life and evasion."
         }
       ]
     }
