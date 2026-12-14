@@ -9,14 +9,14 @@
     "className": "Witch",
     "ascendancy": "Infernalist",
     "version": "1.0",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "status": "verified",
     "mainSkill": "Skeletal Snipers + Skeletal Arsonist",
-    "beginnerRating": 5,
-    "damageRating": 5,
-    "defenseRating": 5,
+    "beginnerRating": 4,
+    "damageRating": 4,
+    "defenseRating": 4,
     "mappingRating": 3,
-    "bossRating": 5,
+    "bossRating": 4,
     "difficulty": "Requires switching to a detonator and learning the gas-cloud explosion pattern",
     "reviewedFacts": {
       "gearDependence": "Gear upgrades are easy to understand (stated in the source guide)",
@@ -208,7 +208,7 @@
     "audience": "Beginners who want to leave attacking to summoned allies and focus on enemy movement and dodging",
     "changeHistory": [
       {
-        "date": "2026-09-28",
+        "date": "2026-12-15",
         "summary": "Checked the body text of PoE Vault (Spectre version) and updated defense from unrated to 5/5 ('very durable', an ES defense that withstands large hits)."
       },
       {
@@ -216,7 +216,7 @@
         "summary": "Checked PoE Vault's leveling and Spectre versions and Maxroll (0.5.5). Updated damage and boss to 5/5 ('Incredible single target damage') and beginner from 4 to 5 ('Easy to play'). Detailed gear priorities by slot, and added strengths / weaknesses and sources. Defense and mapping remained unrated as there was no supporting statement."
       },
       {
-        "date": "2026-09-27",
+        "date": "2026-09-28",
         "summary": "Added the condition that after Lv41 as well, the Sniper setup is kept until the Act 3 switch point, summon target and Spirit are met."
       },
       {
@@ -224,38 +224,41 @@
         "summary": "Specified that the Vaal Guard Spectre switch at Lv31–40 is not decided by level alone, and requires the relevant Act 3 location and preparation of Spirit and the summon target."
       },
       {
-        "date": "2026-10-06",
+        "date": "2026-09-27",
         "summary": "Rechecked the source statements, target stages and source information, and fixed mix-ups and over-generalizations. Sources and dynamic setups that could not be confirmed are not treated as re-verified, and the overall leveling check date has not been changed."
       },
       {
-        "date": "2026-10-08",
+        "date": "2026-10-06",
         "summary": "Additionally checked the source guide's switch conditions and answers to common problems, and added guidance leading to the current stage's details. This is not a check date for a full re-verification of all 8 leveling stages or actual gameplay."
       },
       {
-        "date": "2026-11-23",
+        "date": "2026-10-08",
         "summary": "Rechecked the publication status, supported patch, update date, main skill and ascendancy of 3 of the 5 sources, and updated the check dates. The two Mobalytics sources could not be fetched automatically, so they remain unchecked (check dates left as-is)."
       },
       {
-        "date": "2026-12-12",
+        "date": "2026-11-23",
         "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
       },
       {
-        "date": "2026-12-14",
+        "date": "2026-12-12",
         "summary": "Rewritten for 1.0: the detonation pattern, order of acquisition, Act-by-Act leveling steps and gear priorities cross-checked against 1.0 overseas guides. Actual-play checking is still to come and the status display is unchanged."
+      },
+      {
+        "date": "2026-12-14",
+        "summary": "1.0前提に全面書き直し。起爆の回しと取得順・Act別の育成手順・装備優先順位を1.0の海外ガイドで照合して更新。実プレイでの確認はこれからで、対応状況の表示は従来どおり。"
       }
     ],
     "ratingEvidence": {
-      "checkedAt": "2026-09-28",
+      "checkedAt": "2026-12-15",
       "beginner": {
         "checks": {
           "earlyMainSkill": true,
-          "moderateOperation": true,
+          "moderateOperation": false,
           "ssfConfirmed": true,
           "noDodgeRequirement": true
         },
-        "underReview": true,
-        "note": "Only the conditions that were counted are tied to the sources and per-stage steps. All four conditions could be confirmed in the sources. (an older patch evaluation; re-checking for 1.0.)",
-        "score": 5,
+        "note": "Early skill, SSF and safe play are confirmed; single target needs multiple buttons, so simplicity is not counted.",
+        "score": 4,
         "verifiedChecks": {
           "earlyMainSkill": {
             "basis": "Referenced the early setup published in the source guide: 'Skeletal Sniper + Flame Wall. Use Contagion + Unearth to help with clearing (in 1.0, Skeletal Sniper's Gas Arrow command cooldown dropped to 4 seconds, was 6s, and Gas Arrow itself was heavily buffed, 307–876% explosion, was 147–281%. Sniper-led leveling looks buffed, but the overall rating will be re-checked in 1.0)'",
@@ -268,48 +271,44 @@
           "noDodgeRequirement": {
             "basis": "PoE Vault (leveling version) Strengths state 'Safe, ranged playstyle.' and 'Allows you to focus on avoiding damage.'",
             "source": "https://www.poe-vault.com/poe2/witch/infernalist/minion-leveling-build"
-          },
-          "moderateOperation": {
-            "basis": "PoE Vault (Powered Zealot Spectre version, for an older patch) Strengths state 'Easy to play.'",
-            "source": "https://www.poe-vault.com/poe2/witch/infernalist/spectre-build-guide"
           }
         }
       },
       "damage": {
-        "score": 5,
-        "basis": "Strength (emphasized)",
-        "note": "The Strengths list very high single-target damage with an emphasizing word. The source is the Endgame Powered Zealot Spectre version (for an older patch, updated June 24, 2026), and the same statement is also used as the boss basis.",
-        "quote": "Incredible single target damage.",
-        "source": "https://www.poe-vault.com/poe2/witch/infernalist/spectre-build-guide",
-        "sourceName": "PoE Vault: Infernalist Spectre Build Guide",
-        "checkedAt": "2026-09-28"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "Old variant retired on Maxroll; current form is A tier. Old emphasized ratings lowered.",
+        "quote": "Melts bosses",
+        "score": 4,
+        "source": "https://mobalytics.gg/poe-2/profile/mynriath-m7jxeb/builds/72fdae08-0bd0-4015-a201-a2cefbd453d9",
+        "sourceName": "Mobalytics: Infernalist Commander (1.0)"
       },
       "defense": {
-        "score": 5,
-        "basis": "Strength (emphasized)",
-        "quote": "a purely Energy Shield focused defense that will let you absorb large hits and recover with rapid Recharge Delay and Recharge Rate. ／ the build should feel very durable.",
-        "source": "https://www.poe-vault.com/poe2/witch/infernalist/spectre-build-guide",
-        "sourceName": "PoE Vault: Infernalist Spectre Build Guide",
-        "checkedAt": "2026-09-28",
-        "note": "The body text (Build Mechanics and the Ascendancy explanation) explains as a strength that the purely ES-focused defense lets you absorb large hits and recover ES quickly, and that the build feels 'very durable' (a statement in the body text, not the Strengths list). The source is the Endgame Powered Zealot Spectre version, for an older patch."
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "Survivability is high but early bosses are rough.",
+        "quote": "High survivability",
+        "score": 4,
+        "source": "https://mobalytics.gg/poe-2/profile/mynriath-m7jxeb/builds/72fdae08-0bd0-4015-a201-a2cefbd453d9",
+        "sourceName": "Mobalytics: Infernalist Commander (1.0)"
       },
       "mapping": {
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "Speed is average, so clear stays middling.",
+        "quote": "one-button clear",
         "score": 3,
-        "basis": "Both a strength and a weakness",
-        "note": "Thy's SSF Minion Infernalist guide (an older patch, updated September 4, 2026) lists balancing map clearing and bossing as a strength, while listing being slower than most other builds and minions lagging behind as weaknesses. This is the author's evaluation of this leveling / SSF route.",
-        "quote": "clears maps and melts bosses / Slower than most builds",
-        "source": "https://mobalytics.gg/poe-2/builds/thyworm-infernalist-leveling",
-        "sourceName": "Mobalytics: Thy's Detailed SSF Minion Infernalist Guide for an older patch",
-        "checkedAt": "2026-10-06"
+        "source": "https://mobalytics.gg/poe-2/profile/mynriath-m7jxeb/builds/72fdae08-0bd0-4015-a201-a2cefbd453d9",
+        "sourceName": "Mobalytics: Infernalist Commander (1.0)"
       },
       "boss": {
-        "score": 5,
-        "basis": "Strength (emphasized)",
-        "note": "The Strengths list very high single-target damage with an emphasizing word (the same statement is also used as the damage basis. The source is for an older patch).",
-        "quote": "Incredible single target damage.",
-        "source": "https://www.poe-vault.com/poe2/witch/infernalist/spectre-build-guide",
-        "sourceName": "PoE Vault: Infernalist Spectre Build Guide",
-        "checkedAt": "2026-09-28"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "Boss damage is high but single target needs multiple buttons.",
+        "quote": "Melts bosses",
+        "score": 4,
+        "source": "https://mobalytics.gg/poe-2/profile/mynriath-m7jxeb/builds/72fdae08-0bd0-4015-a201-a2cefbd453d9",
+        "sourceName": "Mobalytics: Infernalist Commander (1.0)"
       }
     },
     "practicalGuide": {

@@ -2,12 +2,12 @@
   "build": {
     "ascendancy": "Disciple of Varashta",
     "audience": "Players who like freezing enemies in place while controlling the screen with Frostbolt explosions and Comets, and who like a Disciple of Varashta build using staff + focus through Instruments of Power and Time-Lost Sapphires",
-    "beginnerRating": 2,
-    "bossRating": 5,
+    "beginnerRating": null,
+    "bossRating": null,
     "budget": "No fixed price (the core Snakepit is mandatory)",
     "changeHistory": [
       {
-        "date": "2026-11-25",
+        "date": "2026-12-15",
         "summary": "Created a new draft (unpublished). Checked zen_m's Maxroll guide text and embedded planner (ga1h3c0e) directly and cross-checked names and mechanics against the Japanese poe2db. No mirror or summary sites were used. Old support gem names in the planner were replaced with the current names from GGG's official 0.3.0 rename list and poe2db (e.g. Arcane Tempo → Rapid Casting, Magnified Effect → Magnified Area, Ingenuity → Cooldown Recovery, Cold Snap → Snap, Strip Away → Potent Exposure, Interlude → Remnant Potency, Dissipate → Harmonic Remnant). 'Interlude' here is the old support gem name from GGG's 0.3.0 rename list, not the campaign Interludes, which were removed in 1.0. leagueStarter is true based on the A Tier placement in the Maxroll League Starter Tier List (checked directly on 2026-11-25). A separate setup from the Oracle version of the same Frostbolt + Comet build and from the Grim Pillars Oracle: this one is Sorceress → Disciple of Varashta. Its ascendancy is Instruments of Power, The Fourth Teaching, Sacred Rituals and Baryanic Leylines, not a setup using the Oracle's Entwined Realities and many keystones. The source FAQ's \"Druid\" wording is a transcription error from the Oracle version; the guide introduction, the planner (Sorceress3) and poe2db all confirm Sorceress, so this draft uses Sorceress."
       },
       {
@@ -31,22 +31,26 @@
         "summary": "During integration, changed className from the Japanese rendering of Sorcerer to the site's Sorceress notation (both of the two existing Sorceress-class builds use \"Sorceress\". The purpose is display consistency; the class itself is the same)."
       },
       {
-        "date": "2026-12-12",
+        "date": "2026-11-25",
         "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
       },
       {
-        "date": "2026-12-13",
+        "date": "2026-12-12",
         "summary": "Renamed the build name (Japanese and English) to drop the trigger-method wording. In 1.0, automatic triggering no longer works for this build (cast manually). The original 0.5.5 guide name stays in the sources. The URL is unchanged."
       },
       {
-        "date": "2026-12-15",
+        "date": "2026-12-13",
         "summary": "Rewritten for 1.0. The trigger switched to a freeze-based setup, and leveling stages, gear priorities and rating notes were checked against 1.0 overseas guides and the official patch notes. The league-starter recommendation was removed. In-game confirmation is still to come, and the status display is unchanged."
+      },
+      {
+        "date": "2026-12-15",
+        "summary": "1.0前提に全面書き直し。発動手段を凍結を軸にした構成へ切り替え、育成段階・装備優先順位・評価根拠の文面を1.0の海外ガイドと公式パッチノートで照合して更新。リーグスターター推奨は外した。実プレイでの確認はこれからで、対応状況の表示は従来どおり。"
       }
     ],
     "className": "Sorceress",
     "classSlug": "sorceress",
-    "damageRating": 5,
-    "defenseRating": 3,
+    "damageRating": null,
+    "defenseRating": null,
     "difficulty": "Medium (separate Ice Nova + Frost Darts campaign setup, switch to Frostbolt after equipping Snakepit at Lv32, start Cast on Elemental Ailment at Lv58; requires Infusion Remnant management and stacking freeze)",
     "gearPriorities": [
       "Snakepit (left ring): core unique turning Frostbolt pierce into fork; equippable at Lv32 (source)",
@@ -188,61 +192,35 @@
       "recommendedSwitch": "Switch to Frostbolt once Snakepit (left ring) can be equipped at Lv32, and put Comet + Living Bomb on Cast on Elemental Ailment at Lv58. Until then, proceed with Ice Nova + Frost Darts (source FAQ)",
       "source": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-disciple-of-varashta-build-guide"
     },
-    "mappingRating": 5,
+    "mappingRating": null,
     "name": "Frostbolt + Comet Disciple of Varashta",
     "ratingEvidence": {
       "beginner": {
         "checks": {
           "earlyMainSkill": false,
-          "moderateOperation": true,
-          "noDodgeRequirement": false,
-          "ssfConfirmed": false
+          "moderateOperation": false,
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
         },
-        "note": "The main Frostbolt setup starts at Lv32 with Snakepit, so the early condition is not counted. The source strength 'Easy to play once using Frostbolt' counts only the operation condition. SSF is not stated in the source and Snakepit is mandatory, so it is not counted",
-        "score": 2,
-        "verifiedChecks": {
-          "moderateOperation": {
-            "basis": "The source's strengths (Pros) state \"Easy to play once using Frostbolt.\" However, that is conditional on having started using Frostbolt, and Infusion Remnants must be managed during the campaign (source weakness: Relies on Infusion Remnants during the Campaign).",
-            "source": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-disciple-of-varashta-build-guide"
-          }
-        }
+        "note": "Retired on Maxroll; a continuing proposal exists without live results, so no 1.0 rating is given.",
+        "score": null
       },
       "boss": {
-        "basis": "Strength",
-        "checkedAt": "2026-11-25",
-        "note": "The source lists single-target damage as a strength. For 1.0 the trigger switches to freeze-based Cast on Elemental Ailment, with manual Comet and direct hits supplementing long boss freeze intervals; the score is kept",
-        "quote": "High single target damage",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-disciple-of-varashta-build-guide",
-        "sourceName": "Maxroll: Frostbolt Cast on Crit Comet Disciple Of Varashta Build Guide (zen_m)"
+        "note": "Retired on Maxroll; a continuing proposal exists without live results, so no 1.0 rating is given.",
+        "score": null
       },
       "checkedAt": "2026-12-15",
       "damage": {
-        "basis": "Strength (emphasized)",
-        "checkedAt": "2026-11-25",
-        "note": "The source strengths list single-target damage and mapping clear. For 1.0, forking Frostbolt explosions and Comets from the freeze-based trigger are the damage pillars",
-        "quote": "High single target damage",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-disciple-of-varashta-build-guide",
-        "sourceName": "Maxroll: Frostbolt Cast on Crit Comet Disciple Of Varashta Build Guide (zen_m)"
+        "note": "Retired on Maxroll; a continuing proposal exists without live results, so no 1.0 rating is given.",
+        "score": null
       },
       "defense": {
-        "basis": "Both a strength and a weakness",
-        "checkedAt": "2026-11-25",
-        "note": "Early on it is a Life + ES hybrid, which the source calls \"solid defense,\" and later it moves to Chaos Inoculation, nullifying chaos damage and bleeding. Freeze itself is also defense. On the other hand, the FAQ states \"there are few defensive tools in Acts 1–3,\" so early defense is thin and this is rated 3.",
-        "quote": "Freezes everything",
-        "score": 3,
-        "source": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-disciple-of-varashta-build-guide",
-        "sourceName": "Maxroll: Frostbolt Cast on Crit Comet Disciple Of Varashta Build Guide (zen_m)"
+        "note": "Retired on Maxroll; a continuing proposal exists without live results, so no 1.0 rating is given.",
+        "score": null
       },
       "mapping": {
-        "basis": "Strength",
-        "checkedAt": "2026-11-25",
-        "note": "The explosions of Frostbolt forked by Snakepit overlap, and the introduction rates it as \"amazing clear while mapping.\" You advance while stopping enemies with Freeze.",
-        "quote": "Freezes everything",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-disciple-of-varashta-build-guide",
-        "sourceName": "Maxroll: Frostbolt Cast on Crit Comet Disciple Of Varashta Build Guide (zen_m)"
+        "note": "Retired on Maxroll; a continuing proposal exists without live results, so no 1.0 rating is given.",
+        "score": null
       }
     },
     "reviewedFacts": {

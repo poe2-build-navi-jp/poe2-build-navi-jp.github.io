@@ -45,5 +45,5 @@ for(const path of ['builds/index.html','classes/warrior/index.html','beginner-gu
  assert(!read(path).includes('Lv22で装備できる'),path);
  assert(read(path).includes('筋力41'),path);
 }
-assert.equal(shield.updatedAt,'2026-12-14','1.0 rewrite review date');
+assert.equal(shield.updatedAt,'2026-12-15','rating review date');
 console.log('PASS: compact five choices, collapsed sources, five comparison priorities, shared facts, distinct Shield Wall requirements, real latest change reasons');

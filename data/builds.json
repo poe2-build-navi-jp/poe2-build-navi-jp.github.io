@@ -9,14 +9,14 @@
     "className": "モンク",
     "ascendancy": "マーシャルアーティスト",
     "version": "1.0",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "status": "verified",
     "mainSkill": "ワーリングアサルト（Whirling Assault）",
     "beginnerRating": 2,
-    "damageRating": 5,
+    "damageRating": 4,
     "defenseRating": 3,
-    "mappingRating": 4,
-    "bossRating": 5,
+    "mappingRating": 5,
+    "bossRating": 4,
     "difficulty": "中（Lv41で構成切替、敵の真ん中で回る近接運用）",
     "budget": "固定価格なし",
     "leagueStarter": true,
@@ -190,7 +190,7 @@
     ],
     "audience": "近接で移動しながら戦い、Lv1からEndgameまで同じページで進めたい人",
     "ratingEvidence": {
-      "checkedAt": "2026-09-28",
+      "checkedAt": "2026-12-15",
       "beginner": {
         "checks": {
           "earlyMainSkill": false,
@@ -208,43 +208,47 @@
         }
       },
       "damage": {
-        "score": 5,
-        "basis": "長所（強調）",
-        "quote": "Spin to Win ONE-Shot Bosses",
-        "source": "https://mobalytics.gg/poe-2/builds/martial-artist-league-starter-scorpius",
-        "sourceName": "Mobalytics: Spin to Win ONE-Shot Bosses 0.5.5",
-        "checkedAt": "2026-09-07",
-        "note": "ガイド題名で「ボスを一撃」と強調されている。"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "1.0ガイド複数で殲滅とボス火力は高評価だが、攻撃時間1.5秒化と「1.0で少し遅い」という記述、Maxroll AとConquestCapped Sの食い違いを踏まえ保守的に評価。",
+        "quote": "HUGE Clear / Melts Bosses",
+        "score": 4,
+        "source": "https://mobalytics.gg/poe-2/builds/martial-artist-monk-build-league-starter-to-endgame",
+        "sourceName": "Mobalytics: Martial Artist Monk (1.0)"
       },
       "defense": {
-        "score": 3,
         "basis": "長所と短所が両方",
-        "quote": "Large ES Pool / Don't Get Hit Playstyle",
-        "source": "https://maxroll.gg/poe2/build-guides/whirling-assault-martial-artist-build-guide",
-        "sourceName": "Maxroll: Whirling Assault Martial Artist Build Guide",
-        "checkedAt": "2026-09-26",
-        "note": "長所に大きなES、短所に「被弾しない立ち回りが前提」とある。"
+        "checkedAt": "2026-12-15",
+        "note": "キャンペーンは柔らかくマップでは硬いと複数ガイドで一致。",
+        "quote": "A bit squishy throughout the campaign / Very Tanky once we move into maps",
+        "score": 3,
+        "source": "https://mobalytics.gg/poe-2/builds/martial-artist-monk-build-league-starter-to-endgame",
+        "sourceName": "Mobalytics: Martial Artist Monk (1.0)"
       },
       "mapping": {
-        "score": 4,
-        "basis": "長所",
-        "quote": "Strong AoE Clear",
-        "source": "https://maxroll.gg/poe2/build-guides/whirling-assault-martial-artist-build-guide",
-        "sourceName": "Maxroll: Whirling Assault Martial Artist Build Guide",
-        "checkedAt": "2026-09-26",
-        "note": "長所に範囲殲滅の強さが挙げられている。"
+        "basis": "長所（強調）",
+        "checkedAt": "2026-12-15",
+        "note": "殲滅は複数ガイドで最上級評価が一致。",
+        "quote": "One-button mapping, huge area with Herald of Ash explosions",
+        "score": 5,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/whirling-assault-martial-artist-build/",
+        "sourceName": "ConquestCapped: Whirling Assault (1.0)"
       },
       "boss": {
-        "score": 5,
-        "basis": "長所（強調）",
-        "quote": "Spin to Win ONE-Shot Bosses",
-        "source": "https://mobalytics.gg/poe-2/builds/martial-artist-league-starter-scorpius",
-        "sourceName": "Mobalytics: Spin to Win ONE-Shot Bosses 0.5.5",
-        "checkedAt": "2026-09-07",
-        "note": "ガイド題名で「ボスを一撃」と強調されている。"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "ボス火力は高いがパワーチャージの事前準備が前提で、旧評価の強調表現は1.0材料では弱まる。",
+        "quote": "strong boss burst with Hollow Form",
+        "score": 4,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/whirling-assault-martial-artist-build/",
+        "sourceName": "ConquestCapped: Whirling Assault (1.0)"
       }
     },
     "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
       {
         "date": "2026-09-28",
         "summary": "Maxroll（0.5.5）のメリット欄にSSFでの成立（キャンペーン約4時間・Arbiterまで約8時間）が明記されていたためSSF可に変更し、初心者向けを未評価→2/5に更新。poe2dbでワーリングアサルトの解禁Lv41を確認。"
@@ -286,9 +290,13 @@
     "ascendancy": "マーシャルアーティスト",
     "audience": "コンボとパワーチャージを回して、近接の一撃で大きな数字を出したい人",
     "beginnerRating": 2,
-    "bossRating": 5,
+    "bossRating": 4,
     "budget": "固定価格なし",
     "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
       {
         "date": "2026-11-25",
         "summary": "新規下書きを作成（未公開）。Milkybk_氏のMaxrollガイド本文を直接確認し、poe2db日本語版の名称・数値で裏取りした。同名の別ビルド（Everseen氏のHCSSF向け、Kevlar Peterson氏のフリッカー型）とは別構成であることを確認。"
@@ -304,7 +312,7 @@
     ],
     "className": "モンク",
     "classSlug": "monk",
-    "damageRating": 5,
+    "damageRating": 4,
     "defenseRating": 3,
     "difficulty": "中〜高（Lv10・Lv16の2回リスペックとホロウパーム移行、パワーチャージ管理が前提）",
     "gearPriorities": [
@@ -453,8 +461,8 @@
         "checks": {
           "earlyMainSkill": true,
           "moderateOperation": false,
-          "noDodgeRequirement": false,
-          "ssfConfirmed": false
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
         },
         "note": "主力ジェムはTier 1でLv1から使えるため序盤条件のみ加点。原典の短所に「Combo Based」「Melee」「Rough Act 1」とあり、コンボとパワーチャージの管理、近接での回避操作が前提になるため、操作と回避の条件は加点しない。SSFでの成立は原典に明記されていない。",
         "score": 2,
@@ -466,41 +474,41 @@
         }
       },
       "boss": {
-        "basis": "長所（強調）",
-        "checkedAt": "2026-11-25",
-        "note": "ピナクルボス専用にサポートを組み替える構成が用意されており、単体火力が看板のビルド。",
-        "quote": "High Boss Damage",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/falling-thunder-martial-artist-build-guide",
-        "sourceName": "Maxroll: Falling Thunder Martial Artist Build Guide"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "スタンループ成立時のボス火力は高いが、コンボ練習が前提で旧評価の強調は弱まる。",
+        "quote": "Bosses are a guaranteed kill once the stun loop is running",
+        "score": 4,
+        "source": "https://mobalytics.gg/poe-2/builds/p4wnyhof-monk-martial-artist",
+        "sourceName": "Mobalytics: Martial Artist (1.0)"
       },
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-15",
       "damage": {
-        "basis": "長所（強調）",
-        "checkedAt": "2026-11-25",
-        "note": "長所に高いボスダメージ。総括でもピナクルボスへの大きな一撃（nukes）と表現され、1.0ではクリティカル率100%は意図的に到達困難になったため、クリティカル率の目標値は設定しません。",
-        "quote": "High Boss Damage",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/falling-thunder-martial-artist-build-guide",
-        "sourceName": "Maxroll: Falling Thunder Martial Artist Build Guide"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "Maxroll A・実走ガイドあり。ただしクリティカル率100%前提は崩壊し、ラダー上位スキルに不在のため保守的に評価。",
+        "quote": "one of the strongest Monk starters in 1.0",
+        "score": 4,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/falling-thunder-martial-artist-build/",
+        "sourceName": "ConquestCapped: Falling Thunder (1.0)"
       },
       "defense": {
         "basis": "長所と短所が両方",
-        "checkedAt": "2026-11-25",
-        "note": "ES・回避・受け流し（Deflection）に加えカオスイノキュレーションの選択肢がある一方、近接で序盤が厳しい。",
-        "quote": "Melee / Rough Act 1",
+        "checkedAt": "2026-12-15",
+        "note": "コンボと近接回避が前提で、防御の長所記述は限定的。",
+        "quote": "Combo heavy - the boss rotation needs some practice",
         "score": 3,
-        "source": "https://maxroll.gg/poe2/build-guides/falling-thunder-martial-artist-build-guide",
-        "sourceName": "Maxroll: Falling Thunder Martial Artist Build Guide"
+        "source": "https://mobalytics.gg/poe-2/builds/p4wnyhof-monk-martial-artist",
+        "sourceName": "Mobalytics: Martial Artist (1.0)"
       },
       "mapping": {
         "basis": "長所",
-        "checkedAt": "2026-11-25",
-        "note": "凍結からのヘラルドオブアイス（Herald of Ice）爆発で集団を処理する設計。長所にGreat Scalingも挙がっている。",
-        "quote": "Herald Explosions",
+        "checkedAt": "2026-12-15",
+        "note": "殲滅は実走ガイドで高評価だが単体寄りの構成。",
+        "quote": "one of the strongest Monk starters in 1.0",
         "score": 4,
-        "source": "https://maxroll.gg/poe2/build-guides/falling-thunder-martial-artist-build-guide",
-        "sourceName": "Maxroll: Falling Thunder Martial Artist Build Guide"
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/falling-thunder-martial-artist-build/",
+        "sourceName": "ConquestCapped: Falling Thunder (1.0)"
       }
     },
     "reviewedFacts": {
@@ -560,9 +568,13 @@
     "ascendancy": "マーシャルアーティスト",
     "audience": "鐘の爆発でマップを更地にし、亀裂の重なりでボスを溶かす、速いテンポの近接ビルドを回したい人",
     "beginnerRating": 2,
-    "bossRating": 5,
+    "bossRating": 4,
     "budget": "固定価格なし",
     "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
       {
         "date": "2026-11-25",
         "summary": "新規下書きを作成（未公開）。Goratha氏のMaxrollガイド本文を直接確認し、poe2db日本語版の名称で裏取りした。ビルド名の「ホロウ」はホロウフォーカス（鐘）のことで、ホロウパームテクニック（素手）を使うビルドではない点に注意（原典は終始クォータースタッフを使う）。"
@@ -578,8 +590,8 @@
     ],
     "className": "モンク",
     "classSlug": "monk",
-    "damageRating": 5,
-    "defenseRating": 4,
+    "damageRating": 4,
+    "defenseRating": 3,
     "difficulty": "高（別キャラ経由の育成スタート、武器セットの使い分け、コンボ管理、亀裂を重ねる位置取り）",
     "gearPriorities": [
       "クォータースタッフ（最優先）：①物理ダメージ②攻撃速度③クリティカルダメージボーナス④クリティカル率。近接スキルレベルは序盤マナを圧迫するため後回し。二面性（Duality）の強化（ダメージ版）も候補。",
@@ -720,15 +732,15 @@
       "recommendedSwitch": "キャンペーンはツイスターで駆け抜け、マップ到達後にストームウェーブ＋シャタリングパーム構成へ切り替える。鐘（ホロウフォーカス）はホロウフォーカス技法のアセンダンシー取得で本格化する",
       "source": "https://conquestcapped.com/guides/path-of-exile-2/storm-wave-martial-artist-build/"
     },
-    "mappingRating": 5,
+    "mappingRating": 4,
     "name": "ホロウフォーカス＋ストームウェーブ・マーシャルアーティスト",
     "ratingEvidence": {
       "beginner": {
         "checks": {
           "earlyMainSkill": true,
           "moderateOperation": false,
-          "noDodgeRequirement": false,
-          "ssfConfirmed": false
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
         },
         "note": "主力のストームウェーブはティア7ジェムでLv21から使えるため、初心者基準（Lv22以下）の序盤条件は1件だけ確認できる。ただし育成の実態はツイスター構成で、ハントレスを先に作る下準備、武器セットの使い分け、コンボ管理、亀裂を重ねる位置取りが前提となり、操作・回避・SSFの条件は確認できない。SSFでの成立は原典に明記されていない（原典はユニークやリネージサポートの価格に触れており、トレード前提の記述が多い）。",
         "score": 2,
@@ -740,41 +752,41 @@
         }
       },
       "boss": {
-        "basis": "長所（強調）",
-        "checkedAt": "2026-11-25",
-        "note": "亀裂の重なりによる単体火力が看板。位置取りの習熟が前提だが、原典はボスを破壊すると明言する。",
-        "quote": "It destroys bosses with overlapping Storm Wave fissures",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/hollow-focus-storm-wave-martial-artist-build-guide",
-        "sourceName": "Maxroll: Hollow Focus Storm Wave Martial Artist Build Guide"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "ボス火力の記述はあるが複数材料の裏付けが薄い。",
+        "quote": "overlapping Storm Wave fissures melt bosses",
+        "score": 4,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/storm-wave-martial-artist-build/",
+        "sourceName": "ConquestCapped: Storm Wave (1.0)"
       },
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-15",
       "damage": {
-        "basis": "長所（強調）",
-        "checkedAt": "2026-11-25",
-        "note": "ストームウェーブの亀裂重なりが単体の核で、リネージサポート（カオムの狂気で亀裂追加、ガルカーンの決意でクリティカル特化）でさらに伸びる。",
-        "quote": "It destroys bosses with overlapping Storm Wave fissures",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/hollow-focus-storm-wave-martial-artist-build-guide",
-        "sourceName": "Maxroll: Hollow Focus Storm Wave Martial Artist Build Guide"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "S評価はFubgun系1系統のみで、Maxroll 1.0一覧に単体掲載が確認できないため保守的に評価。ダンスウィズデス削除も反映。",
+        "quote": "overlapping Storm Wave fissures melt bosses",
+        "score": 4,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/storm-wave-martial-artist-build/",
+        "sourceName": "ConquestCapped: Storm Wave (1.0)"
       },
       "defense": {
         "basis": "長所と短所が両方",
-        "checkedAt": "2026-11-25",
-        "note": "回避・受け流し・ゴーストダンスの回復で「非常に硬い」と原典が評価する一方、序盤のモンクは柔らかく、受け流しの上限到達には装備2部位以上の確保が要る。",
-        "quote": "This build becomes extremely tanky through high Evasion, Deflection, and good recovery through Ghost Dance",
-        "score": 4,
-        "source": "https://maxroll.gg/poe2/build-guides/hollow-focus-storm-wave-martial-artist-build-guide",
-        "sourceName": "Maxroll: Hollow Focus Storm Wave Martial Artist Build Guide"
+        "checkedAt": "2026-12-15",
+        "note": "防御の長所記述は限定的で、育成の下準備も必要。",
+        "quote": "Shattering Palm and Herald of Ice chain ice explosions through packs",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/storm-wave-martial-artist-build/",
+        "sourceName": "ConquestCapped: Storm Wave (1.0)"
       },
       "mapping": {
-        "basis": "長所（強調）",
-        "checkedAt": "2026-11-25",
-        "note": "ホロウフォーカスの鐘の爆発と、シャタリングパーム＋ヘラルドオブアイスのアーマー爆発の連鎖が殲滅の核。",
-        "quote": "obliterates maps by exploding the bells it generates with Hollow Focus",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/hollow-focus-storm-wave-martial-artist-build-guide",
-        "sourceName": "Maxroll: Hollow Focus Storm Wave Martial Artist Build Guide"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "殲滅は高評価だが材料が1系統に寄るため保守的に評価。",
+        "quote": "chain ice explosions through packs",
+        "score": 4,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/storm-wave-martial-artist-build/",
+        "sourceName": "ConquestCapped: Storm Wave (1.0)"
       }
     },
     "reviewedFacts": {
@@ -833,10 +845,14 @@
   {
     "ascendancy": "チャユラの門弟",
     "audience": "相棒の周りが燃え続けるDoTの「ゼロボタン」プレイが好きで、引退した構成の記録と移行先を知りたい人",
-    "beginnerRating": 2,
-    "bossRating": 5,
+    "beginnerRating": null,
+    "bossRating": null,
     "budget": "固定価格なし",
     "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
       {
         "date": "2026-11-25",
         "summary": "新規下書きを作成（未公開）。Shayd氏のMaxrollガイド本文を直接確認し、poe2db日本語版の名称・仕様で裏取りした。ミラー・要約サイトは不使用。アセンダンシーの公式日本語名は「チャユラの門弟」。leagueStarter は既存エントリ全件が true のサイト慣例に合わせたが、原典はリーグスターター専用ガイドではないため公開時に要確認。"
@@ -852,8 +868,8 @@
     ],
     "className": "モンク",
     "classSlug": "monk",
-    "damageRating": 5,
-    "defenseRating": 4,
+    "damageRating": null,
+    "defenseRating": null,
     "difficulty": "高（1.0では原典ガイドが引退し、実走ガイドが見つかっていない。新規開始はミニオン軍団ビルドへの移行を推奨）",
     "gearPriorities": [
       "移行先（推奨）：ミニオン軍団ビルドではラトリングセプター（Rattling Sceptre）が最重要で、全ミニオンスキルレベルとスピリットをセプター・兜・アミュレットで確保します。Lv50前後に約70,000ゴールドでスケルトン軍団へ振り直す構成です。",
@@ -995,61 +1011,35 @@
       "recommendedSwitch": "新規開始はミニオン軍団ビルド（minion-chayula、Lv50前後でスケルトン軍団へ切替）への移行を推奨。そのまま進める場合は、献身のレムナント（Tier 5）入手後、相棒2体を先に捕獲してから振り直す",
       "source": "https://metaroad.gg/poe2/meta/poe2-1-0-league-starter-tier-list"
     },
-    "mappingRating": 4,
+    "mappingRating": null,
     "name": "インファーナルリージョン・チャユラの門弟",
     "ratingEvidence": {
       "beginner": {
         "checks": {
           "earlyMainSkill": false,
-          "moderateOperation": true,
-          "noDodgeRequirement": false,
-          "ssfConfirmed": false
+          "moderateOperation": false,
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
         },
-        "note": "主力はLv56前後のリスペック後に移行する旧手順のため、earlyMainSkill は加点しない。1.0では原典ガイドが引退し実走ガイドが見つかっていないため、新規開始は推奨しない。SSFでの成立は出典に明記されていない。",
-        "score": 2,
-        "verifiedChecks": {
-          "moderateOperation": {
-            "basis": "原典の長所に「Zero Button Playstyle」と明記され、要約でも「Infernal Legion II combined with Companion provides a \"Zero-Button\" Playstyle when it comes to Mapping」とされる。相棒の範囲DoTが処理を担い、本人はフロストボムとデバフ維持が中心。",
-            "source": "https://maxroll.gg/poe2/build-guides/infernal-legion-acolyte-of-chayula"
-          }
-        }
+        "note": "Maxroll引退、1.0実走ガイドが見つからず、ラダー上位にも本構成がないため、1.0の評価は付けていません。引退明記と移行先の案内を本文に記載しています。",
+        "score": null
       },
       "boss": {
-        "basis": "長所（強調）",
-        "checkedAt": "2026-11-25",
-        "note": "0.5.5原典の要約の記述。1.0では原典が引退し、同じボス処理速度の実走例は見つかっていない。スコアは旧評価の記録として保持する。",
-        "quote": "Frost Bomb and Saitha's Spear lets you delete Bosses in mere seconds",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/infernal-legion-acolyte-of-chayula",
-        "sourceName": "Maxroll: Infernal Legion Acolyte of Chayula Build Guide（Shayd）"
+        "note": "Maxroll引退、1.0実走ガイドが見つからず、ラダー上位にも本構成がないため、1.0の評価は付けていません。引退明記と移行先の案内を本文に記載しています。",
+        "score": null
       },
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-15",
       "damage": {
-        "basis": "長所（強調）",
-        "checkedAt": "2026-11-25",
-        "note": "0.5.5原典の長所筆頭。1.0ではブラックフレイムの衰弱が火ヒットのみに効くようになり、発火DoTへの上乗りが消えた。スコアは旧評価の記録として保持する。",
-        "quote": "High Damage",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/infernal-legion-acolyte-of-chayula",
-        "sourceName": "Maxroll: Infernal Legion Acolyte of Chayula Build Guide（Shayd）"
+        "note": "Maxroll引退、1.0実走ガイドが見つからず、ラダー上位にも本構成がないため、1.0の評価は付けていません。引退明記と移行先の案内を本文に記載しています。",
+        "score": null
       },
       "defense": {
-        "basis": "長所と短所が両方",
-        "checkedAt": "2026-11-25",
-        "note": "0.5.5原典の完成形はES約10,000＋回避50%超＋カオスイノキュレーションで非常に硬い一方、序盤のキャンペーンは脆い。1.0での完成形の実走例は見つかっていない。",
-        "quote": "Very Tanky Endgame",
-        "score": 4,
-        "source": "https://maxroll.gg/poe2/build-guides/infernal-legion-acolyte-of-chayula",
-        "sourceName": "Maxroll: Infernal Legion Acolyte of Chayula Build Guide（Shayd）"
+        "note": "Maxroll引退、1.0実走ガイドが見つからず、ラダー上位にも本構成がないため、1.0の評価は付けていません。引退明記と移行先の案内を本文に記載しています。",
+        "score": null
       },
       "mapping": {
-        "basis": "長所",
-        "checkedAt": "2026-11-25",
-        "note": "0.5.5時点では相棒の周囲に常時範囲DoTが発生し、ゼロボタンで処理できた。1.0では献身のレムナントのTier 5化で成立が遅れ、実走ガイドも見つかっていない。",
-        "quote": "Constant Radial DoT DPS",
-        "score": 4,
-        "source": "https://maxroll.gg/poe2/build-guides/infernal-legion-acolyte-of-chayula",
-        "sourceName": "Maxroll: Infernal Legion Acolyte of Chayula Build Guide（Shayd）"
+        "note": "Maxroll引退、1.0実走ガイドが見つからず、ラダー上位にも本構成がないため、1.0の評価は付けていません。引退明記と移行先の案内を本文に記載しています。",
+        "score": null
       }
     },
     "reviewedFacts": {
@@ -1316,7 +1306,7 @@
         "source": "https://maxroll.gg/poe2/build-guides/shield-wall-warbringer-build-guide",
         "sourceName": "Maxroll: Shield Wall Warbringer Build Guide"
       },
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-15",
       "damage": {
         "basis": "長所と短所が両方",
         "checkedAt": "2026-11-25",
@@ -1402,9 +1392,13 @@
     "ascendancy": "タクティシャン",
     "audience": "敵に近づかれる前に足止めして何もさせずに倒し、ボスは準備して一斉起爆で消したい人",
     "beginnerRating": 3,
-    "bossRating": 4,
+    "bossRating": 3,
     "budget": "固定価格なし",
     "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
       {
         "date": "2026-11-25",
         "summary": "新規下書きを作成（未公開）。Shayd氏のMaxrollガイド本文を直接確認し、poe2db日本語版の名称で裏取りした。"
@@ -1424,8 +1418,8 @@
     ],
     "className": "マーセナリー",
     "classSlug": "mercenary",
-    "damageRating": 4,
-    "defenseRating": 5,
+    "damageRating": 3,
+    "defenseRating": 3,
     "difficulty": "中（雑魚は連鎖と足止めで処理できるが、ボス前の準備手順と薄い防御への対処が要る）",
     "gearPriorities": [
       "クロスボウ（最優先）：物理ダメージ増加／追加物理ダメージ、追加雷ダメージ、攻撃速度／リロード速度、攻撃スキルレベル、クリティカル率（終盤）の順で、合計の火力で比較する。特定ユニークに固定しない。",
@@ -1566,15 +1560,15 @@
       "recommendedSwitch": "Act 1の終わりにガルヴァニックラウンド（Galvanic Rounds）へ切り替え、感電を広げられる形を作ってからショックバーストシャード（Shockburst Shards）を加える。単体はストームブラストボルト（Stormblast Bolts）の起爆が担う",
       "source": "https://conquestcapped.com/guides/path-of-exile-2/crossbow-tactician-build/"
     },
-    "mappingRating": 5,
+    "mappingRating": 4,
     "name": "ショックバーストシャード・タクティシャン",
     "ratingEvidence": {
       "beginner": {
         "checks": {
           "earlyMainSkill": false,
           "moderateOperation": true,
-          "noDodgeRequirement": true,
-          "ssfConfirmed": false
+          "ssfConfirmed": false,
+          "noDodgeRequirement": true
         },
         "note": "看板のショックバーストシャード（Shockburst Shards）はTier 9でLv31前後から加えるため、序盤条件は加点しない。雑魚は連鎖と足止めが自動で回り、遠隔攻撃と相棒・トーテムの前衛で近接の回避要求は低いため2条件を加点。ボス前の準備手順は別途覚える必要がある。",
         "score": 3,
@@ -1590,41 +1584,41 @@
         }
       },
       "boss": {
-        "basis": "長所",
-        "checkedAt": "2026-12-14",
-        "note": "バナー2本とストームブラストボルト（Stormblast Bolts）15〜20本の一斉起爆で、準備が決まれば単体火力が大きい。海外の1.0評価でもボス火力の候補として挙げられている。準備手順の固定が前提のため4に留める。",
-        "quote": "Best Boss Damage Potential",
-        "score": 4,
-        "source": "https://www.mmoexp.com/News/path-of-exile-2-1-0-best-endgame-builds-tier-list-top-12-s-tier-builds-for-bossing-fast-mapping-endgame-progression.html",
-        "sourceName": "MMOEXP: PoE 2 1.0 Best Endgame Builds Tier List"
-      },
-      "checkedAt": "2026-12-14",
-      "damage": {
-        "basis": "長所",
+        "basis": "長所と短所が両方",
         "checkedAt": "2026-12-15",
-        "note": "連鎖と感電、感電した敵へのパルス、足止めした敵へのダメージ増加が重なる設計。海外ガイドは単体火力の強さを長所に挙げている。",
-        "quote": "strong single target",
-        "score": 4,
+        "note": "ボス火力は準備手順依存で、材料の食い違いが大きいため保守的に評価。",
+        "quote": "does little for Shockburst",
+        "score": 3,
+        "source": "https://mobalytics.gg/poe-2/tier-list",
+        "sourceName": "Mobalytics Tier List (1.0)"
+      },
+      "checkedAt": "2026-12-15",
+      "damage": {
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "クロスボウ・タクティシャン全体はS評価だが、本型単体の評価は食い違いが大きく、ラダー上位にも不在のため保守的に評価。",
+        "quote": "one of the strongest league starters in 1.0",
+        "score": 3,
         "source": "https://conquestcapped.com/guides/path-of-exile-2/crossbow-tactician-build/",
-        "sourceName": "ConquestCapped: Crossbow Tactician Build (1.0)"
+        "sourceName": "ConquestCapped: Crossbow Tactician (1.0)"
       },
       "defense": {
         "basis": "長所と短所が両方",
         "checkedAt": "2026-12-15",
-        "note": "防御の軸は足止めによる行動阻害で、敵が動く前に止める形。素の防御は薄く、ライフ・耐性・移動速度の下限を装備で作ることが前提になる。",
-        "quote": "Everything dies before it can move due to the tacticians pin mechanic.",
-        "score": 5,
-        "source": "https://www.poe-vault.com/poe2/mercenary/tactician/stormblast-bolts-build-guide",
-        "sourceName": "PoE Vault: Stormblast Bolts Tactician Endgame Guide"
+        "note": "足止めは行動阻害であり被ダメージ軽減ではない。現行データの短所「守りは薄め」と整合させる。",
+        "quote": "Crossbow Tactician S Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/crossbow-tactician-build/",
+        "sourceName": "ConquestCapped: Crossbow Tactician (1.0)"
       },
       "mapping": {
-        "basis": "長所（強調）",
+        "basis": "長所",
         "checkedAt": "2026-12-15",
-        "note": "連鎖とヘラルドの爆発で画面を掃除し、当たった敵を足止めする。海外ガイドは集団とボスの両方を足止めできると説明している。",
-        "quote": "pins packs and bosses",
-        "score": 5,
+        "note": "殲滅は足止めと連鎖で強いが、本型単体の裏付けは限定的。",
+        "quote": "one of the strongest league starters in 1.0",
+        "score": 4,
         "source": "https://conquestcapped.com/guides/path-of-exile-2/crossbow-tactician-build/",
-        "sourceName": "ConquestCapped: Crossbow Tactician Build (1.0)"
+        "sourceName": "ConquestCapped: Crossbow Tactician (1.0)"
       }
     },
     "reviewedFacts": {
@@ -1691,9 +1685,13 @@
     "ascendancy": "デッドアイ",
     "audience": "画面全体を凍結させながら、ミラージュと一緒に高速で周回したい人",
     "beginnerRating": 3,
-    "bossRating": 4,
+    "bossRating": 3,
     "budget": "固定価格なし",
     "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
       {
         "date": "2026-11-25",
         "summary": "新規下書きを作成（未公開）。aer0氏のMaxrollガイド本文を直接確認し、poe2db日本語版の名称・数値で裏取りした。MaxrollのリーグスターターTier表でA Tier掲載を確認。"
@@ -1709,7 +1707,7 @@
     ],
     "className": "レンジャー",
     "classSlug": "ranger",
-    "damageRating": 4,
+    "damageRating": 3,
     "defenseRating": 3,
     "difficulty": "中（Lv22で主軸へ切替、ミラージュ2種とバラージのタイミング管理。クリティカル投資は良いスピアができてから）",
     "gearPriorities": [
@@ -1851,15 +1849,15 @@
       "recommendedSwitch": "Act 2の最初の試練でアセンダンシー（ミラージュデッドアイ）を取得してから切り替える。Projected Mirage（旧ミラージュアーチャー）の有効化にはティア8のSpiritジェムが必要（poe2db）",
       "source": "https://maxroll.gg/poe2/build-guides/glacial-lance-deadeye"
     },
-    "mappingRating": 5,
+    "mappingRating": 4,
     "name": "グレイシャルランス・デッドアイ",
     "ratingEvidence": {
       "beginner": {
         "checks": {
           "earlyMainSkill": true,
           "moderateOperation": true,
-          "noDodgeRequirement": false,
-          "ssfConfirmed": false
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
         },
         "note": "主力のグレイシャルランスはティア7ジェムでLv22から使えるため、初心者基準（Lv22以下）の序盤条件を加点。原典の総括に「ボタンは数個だけ。マッピングは1ボタンで滑らかで簡単」と明記があるため操作も加点する。ただしProjected Mirage（旧ミラージュアーチャー）は回避ロールで召喚する仕様で、回避操作がローテーションに組み込まれているため回避の条件は加点しない。SSFでの成立は原典に明記されていない（「ユニークなしでも機能する」はSSF明記ではない）。",
         "score": 3,
@@ -1875,41 +1873,41 @@
         }
       },
       "boss": {
-        "basis": "長所",
-        "checkedAt": "2026-11-25",
-        "note": "長所に良好なボス火力。総括でもバラージの連射で大型ボスを落とせるとしている。",
-        "quote": "Good Boss Damage",
-        "score": 4,
-        "source": "https://maxroll.gg/poe2/build-guides/glacial-lance-deadeye",
-        "sourceName": "Maxroll: Glacial Lance Deadeye Build Guide"
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "単体は並という評価で一致。",
+        "quote": "middling single target",
+        "score": 3,
+        "source": "https://exiledascendants.com/poe2/tier-list",
+        "sourceName": "Exiled Ascendants Tier List (1.0)"
       },
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-15",
       "damage": {
-        "basis": "長所",
-        "checkedAt": "2026-11-25",
-        "note": "長所に良好なボス火力。導入でも大きな冷気ダメージを掲げている。",
-        "quote": "Good Boss Damage",
-        "score": 4,
-        "source": "https://maxroll.gg/poe2/build-guides/glacial-lance-deadeye",
-        "sourceName": "Maxroll: Glacial Lance Deadeye Build Guide"
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "爆発強化とA評価はあるが単体は並と複数材料で一致。ラダーはアイスショット主流で本型は上位に不在。",
+        "quote": "excellent clear, middling single target",
+        "score": 3,
+        "source": "https://exiledascendants.com/poe2/tier-list",
+        "sourceName": "Exiled Ascendants Tier List (1.0)"
       },
       "defense": {
         "basis": "長所と短所が両方",
-        "checkedAt": "2026-11-25",
-        "note": "画面全体の凍結に回避・受け流し・ESの層がある一方、ボスの攻撃を受け続ける設計ではないと短所に明記されている。",
-        "quote": "Full Screen Freezes / Not Made To Facetank Bosses",
+        "checkedAt": "2026-12-15",
+        "note": "防御の長所記述は限定的。",
+        "quote": "excellent clear, middling single target",
         "score": 3,
-        "source": "https://maxroll.gg/poe2/build-guides/glacial-lance-deadeye",
-        "sourceName": "Maxroll: Glacial Lance Deadeye Build Guide"
+        "source": "https://exiledascendants.com/poe2/tier-list",
+        "sourceName": "Exiled Ascendants Tier List (1.0)"
       },
       "mapping": {
-        "basis": "長所（強調）",
-        "checkedAt": "2026-11-25",
-        "note": "長所で殲滅速度と画面全体の凍結が強調されている。",
-        "quote": "Great Clear Speed / Full Screen Freezes",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/glacial-lance-deadeye",
-        "sourceName": "Maxroll: Glacial Lance Deadeye Build Guide"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "殲滅は優秀と複数材料で一致するが最上級評価ではない。",
+        "quote": "excellent clear",
+        "score": 4,
+        "source": "https://exiledascendants.com/poe2/tier-list",
+        "sourceName": "Exiled Ascendants Tier List (1.0)"
       }
     },
     "reviewedFacts": {
@@ -1970,10 +1968,14 @@
   {
     "ascendancy": "チャユラの門弟",
     "audience": "ミニオン軍団に戦わせ、本人はデバフと支援に徹するプレイが好きな人。軍団完成後は少ボタンで回せる",
-    "beginnerRating": 3,
-    "bossRating": 4,
+    "beginnerRating": 2,
+    "bossRating": 3,
     "budget": "固定価格なし",
     "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
       {
         "date": "2026-11-25",
         "summary": "新規下書きを作成（未公開）。Helm Breaker氏のMaxrollガイド本文を直接確認し、poe2db日本語版の名称・仕様で裏取りした。ミラー・要約サイトは不使用。アセンダンシーの公式日本語名は「チャユラの門弟」。leagueStarter はMaxrollのリーグスターターTier表でA Tier掲載を直接確認したため true とした。"
@@ -1989,8 +1991,8 @@
     ],
     "className": "モンク",
     "classSlug": "monk",
-    "damageRating": 5,
-    "defenseRating": 4,
+    "damageRating": 4,
+    "defenseRating": 3,
     "difficulty": "中〜高（Act 1〜3はクロスボウ・グレネード育成、Act 3終盤でミニオンへ移行。炎をミニオンへ移すエンジンはTier 5サポート入手後、Lv50前後で完成）",
     "gearPriorities": [
       "全ミニオンスキルレベル：セプター・兜・アミュレットで確保する。ミニオンの火力と耐久の両方が伸びる最優先ステータス。",
@@ -2138,58 +2140,54 @@
         "checks": {
           "earlyMainSkill": false,
           "moderateOperation": true,
-          "noDodgeRequirement": true,
-          "ssfConfirmed": false
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
         },
-        "note": "主力のミニオン構成はAct 3終盤（Lv41〜43前後）の移行後からで、Act 1〜3はクロスボウ・グレネード育成のため earlyMainSkill は加点しない。Mid構成以降は原典の長所に「Few buttons」とあり、ミニオン軍団が前線を担って本人は後方で支援に回るため、操作と回避の2条件を加点する。SSFでの成立は出典に明記されていない。",
-        "score": 3,
+        "note": "エンジン成立がLv50前後へ後退し、完成前は脆いため、安全な立ち回りの条件は確認済みに含めません。",
+        "score": 2,
         "verifiedChecks": {
           "moderateOperation": {
             "basis": "原典の長所に「Few buttons in the Mid setup」と明記。Mid構成以降、本人はペインオファリング（Pain Offering）、ディスペア（Despair）の維持が中心で、処理はミニオン軍団が担う。（リフュテーション（Refutation）は1.0で入手不可のため使いません。）",
-            "source": "https://maxroll.gg/poe2/build-guides/lightning-minion-acolyte-of-chayula-build-guide"
-          },
-          "noDodgeRequirement": {
-            "basis": "防御はESと回避の積み上げに、忠誠（Loyalty）とウルフパック（Wolf Pack）の被ダメージ軽減で構成され、回避ロールを前提にする記述は原典にない。ミニオンが前線を担い、本人は後方から支援する構成。（リフュテーション（Refutation）は1.0で入手不可のため使いません。）",
             "source": "https://maxroll.gg/poe2/build-guides/lightning-minion-acolyte-of-chayula-build-guide"
           }
         }
       },
       "boss": {
-        "basis": "長所",
-        "checkedAt": "2026-11-25",
-        "note": "ボス戦はペインオファリング（Pain Offering）、ディスペア（Despair）で支援し、FAQにはピナクルボス向けにブラスファミー（Blasphemy）を外してディスペアを自己詠唱する最適化まである。ただし単体火力を看板にする明記はないため4に留める。（リフュテーション（Refutation）は1.0で入手不可のため使いません。）",
-        "quote": "Very high damage",
-        "score": 4,
-        "source": "https://maxroll.gg/poe2/build-guides/lightning-minion-acolyte-of-chayula-build-guide",
-        "sourceName": "Maxroll: Lightning Minion Acolyte of Chayula Build Guide（Helm Breaker）"
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "ボス火力は弱体化と成立時期の後退を踏まえて下げる。",
+        "quote": "A Tier",
+        "score": 3,
+        "source": "https://www.gamesnews.gg/guides/poe-2-league-starter-builds-1-0-tier-list-budget",
+        "sourceName": "GamesNews: Maxroll 1.0 Tier List"
       },
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-15",
       "damage": {
-        "basis": "長所（強調）",
-        "checkedAt": "2026-11-25",
-        "note": "原典の長所筆頭。スパークを放つスペクター軍団に、目覚めた夢（Waking Dream）の追加カオスダメージが乗り、献身のレムナント（Selfless Remnants）でミニオンへ移る。（選択の力は1.0で削除されました。追加カオスダメージの乗り方は1.0で確認します）",
-        "quote": "Very high damage",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/lightning-minion-acolyte-of-chayula-build-guide",
-        "sourceName": "Maxroll: Lightning Minion Acolyte of Chayula Build Guide（Helm Breaker）"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "Maxroll Aへ上昇したが、スペクター呪文ダメージ約55%減が直撃するため保守的に評価。",
+        "quote": "A Tier",
+        "score": 4,
+        "source": "https://www.gamesnews.gg/guides/poe-2-league-starter-builds-1-0-tier-list-budget",
+        "sourceName": "GamesNews: Maxroll 1.0 Tier List"
       },
       "defense": {
         "basis": "長所と短所が両方",
-        "checkedAt": "2026-11-25",
-        "note": "Mid構成以降はES／回避の積み上げに、忠誠（Loyalty）とウルフパック（Wolf Pack）の被ダメージ軽減で硬い（原典の長所）。一方で短所に「Can be squishy until Mid setup」「Not recommended for HC」とあり、完成までは脆い。（リフュテーション（Refutation）は1.0で入手不可のため使いません。）",
-        "quote": "Tanky (In the Mid setup)",
-        "score": 4,
-        "source": "https://maxroll.gg/poe2/build-guides/lightning-minion-acolyte-of-chayula-build-guide",
-        "sourceName": "Maxroll: Lightning Minion Acolyte of Chayula Build Guide（Helm Breaker）"
+        "checkedAt": "2026-12-15",
+        "note": "完成前は脆く、エンジン成立はLv50前後へ後退。",
+        "quote": "A Tier",
+        "score": 3,
+        "source": "https://www.gamesnews.gg/guides/poe-2-league-starter-builds-1-0-tier-list-budget",
+        "sourceName": "GamesNews: Maxroll 1.0 Tier List"
       },
       "mapping": {
         "basis": "長所",
-        "checkedAt": "2026-11-25",
-        "note": "スパーク（Spark）を放つ電気の狂信者／カオスゼロットのスペクターを中心にした軍団がマップを処理し、本人は支援に回る。ただし殲滅速度を看板にする明記は原典にないため4に留める。",
-        "quote": "Few buttons in the Mid setup",
+        "checkedAt": "2026-12-15",
+        "note": "殲滅はA評価とガイド更新継続を根拠に維持。ラダー上位にミニオン系は不在で食い違いあり。",
+        "quote": "A Tier",
         "score": 4,
-        "source": "https://maxroll.gg/poe2/build-guides/lightning-minion-acolyte-of-chayula-build-guide",
-        "sourceName": "Maxroll: Lightning Minion Acolyte of Chayula Build Guide（Helm Breaker）"
+        "source": "https://www.gamesnews.gg/guides/poe-2-league-starter-builds-1-0-tier-list-budget",
+        "sourceName": "GamesNews: Maxroll 1.0 Tier List"
       }
     },
     "reviewedFacts": {
@@ -2256,10 +2254,14 @@
   {
     "ascendancy": "デッドアイ",
     "audience": "画面いっぱいに竜巻を放つ旧構成が好きで、大幅弱体化を承知でそのまま進めたい人",
-    "beginnerRating": 2,
-    "bossRating": 4,
+    "beginnerRating": null,
+    "bossRating": null,
     "budget": "固定価格なし",
     "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
       {
         "date": "2026-11-25",
         "summary": "新規下書きを作成（未公開）。Legi氏のMaxrollガイド本文と埋め込みプランナーを直接確認し、poe2db日本語版の名称・数値で裏取りした。既存のツイスター・ジェムリング（マーセナリー）やツイスター・スピリットウォーカー（ハントレス）とはアセンダンシーの異なる別構成。0.3.0で改名されたサポートジェムは現在の公式名に置き換えた。"
@@ -2275,8 +2277,8 @@
     ],
     "className": "レンジャー",
     "classSlug": "ranger",
-    "damageRating": 4,
-    "defenseRating": 3,
+    "damageRating": null,
+    "defenseRating": null,
     "difficulty": "中〜高（1.0で大幅弱体化しRIP Tier入り。武器セットの使い分け、ワーリングスラッシュLv1維持、パリィ、呪印とサルヴォの管理が前提）",
     "gearPriorities": [
       "武器：武器セット1は攻撃速度最優先のスピア（翼刃のスピア（Winged Spear）／飛翔のスピア（Soaring Spear）、攻撃速度サフィックス付き。スカイシルバー（Skysliver）も候補）。武器セット2は物理ダメージ・投射物スキルレベル+のスピア。オフハンドはお告げのセプター（Omen Sceptre）が基本で、聖なる炎（Sacred Flame）が最大ダメージの選択肢でした（0.5.5原典）。キーストーン「ダンスウィズデス（Dance with Death）」は1.0で削除されたため、オフハンドを空ける前提は使いません。",
@@ -2416,61 +2418,35 @@
       "recommendedSwitch": "リーグスターターとしては推奨しません。そのまま進める場合は、Act 2でフロストネクサスへ、4つ目のアセンダンシーでコールショット→スナイパーの呪印へ、オルロスの信念入手でツイスターからサルヴォを外す段階強化です",
       "source": "https://www.gamesnews.gg/guides/poe-2-league-starter-builds-1-0-tier-list-budget"
     },
-    "mappingRating": 5,
+    "mappingRating": null,
     "name": "ツイスター・デッドアイ",
     "ratingEvidence": {
       "beginner": {
         "checks": {
-          "earlyMainSkill": true,
+          "earlyMainSkill": false,
           "moderateOperation": false,
-          "noDodgeRequirement": false,
-          "ssfConfirmed": false
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
         },
-        "note": "主力のツイスターはティア1でLv1から使えるため序盤条件のみ加点。ただし1.0で大幅弱体化しRIP Tier入りとなったため、リーグスターターとしては推奨しない。操作と防御の条件は加点しない。SSFでの成立は原典に明記されていない。",
-        "score": 2,
-        "verifiedChecks": {
-          "earlyMainSkill": {
-            "basis": "ツイスター（Twister）はティア1ジェムで必要レベル1（poe2db）。原典も「Lv1から始めてEndgameまで遊べる」と明記",
-            "source": "https://poe2db.tw/jp/Twister"
-          }
-        }
+        "note": "MaxrollでRIP Tier・引退扱いとなり、弱体化の重なりと継続実例の不在のため、1.0の評価は付けていません。弱体化の内容は本文に記載しています。",
+        "score": null
       },
       "boss": {
-        "basis": "長所と短所が両方",
-        "checkedAt": "2026-11-25",
-        "note": "0.5.5原典ではボスとマップの両方に対応できるとされたが、1.0で単体へのヒット間隔が悪化し、ボス処理は旧来より大きく落ちる。スコアは旧評価の記録として保持する。",
-        "quote": "Versatile for both bossing and Mapping",
-        "score": 4,
-        "source": "https://maxroll.gg/poe2/build-guides/twister-deadeye-build-guide",
-        "sourceName": "Maxroll: Twister Deadeye Build Guide"
+        "note": "MaxrollでRIP Tier・引退扱いとなり、弱体化の重なりと継続実例の不在のため、1.0の評価は付けていません。弱体化の内容は本文に記載しています。",
+        "score": null
       },
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-15",
       "damage": {
-        "basis": "長所",
-        "checkedAt": "2026-11-25",
-        "note": "0.5.5原典の評価。1.0でツイスターのダメージは約-26%に弱体化され、テイミングの地面ブーストも確率化した。スコアは旧評価の記録として保持する。",
-        "quote": "Big Coverage",
-        "score": 4,
-        "source": "https://maxroll.gg/poe2/build-guides/twister-deadeye-build-guide",
-        "sourceName": "Maxroll: Twister Deadeye Build Guide"
+        "note": "MaxrollでRIP Tier・引退扱いとなり、弱体化の重なりと継続実例の不在のため、1.0の評価は付けていません。弱体化の内容は本文に記載しています。",
+        "score": null
       },
       "defense": {
-        "basis": "長所と短所が両方",
-        "checkedAt": "2026-11-25",
-        "note": "回避・受け流し・ESの層がある一方、序盤は柔らかく、ボス戦ではクールダウン待ちの間は脆いと原典の短所にある。",
-        "quote": "Squishy Early",
-        "score": 3,
-        "source": "https://maxroll.gg/poe2/build-guides/twister-deadeye-build-guide",
-        "sourceName": "Maxroll: Twister Deadeye Build Guide"
+        "note": "MaxrollでRIP Tier・引退扱いとなり、弱体化の重なりと継続実例の不在のため、1.0の評価は付けていません。弱体化の内容は本文に記載しています。",
+        "score": null
       },
       "mapping": {
-        "basis": "長所（強調）",
-        "checkedAt": "2026-11-25",
-        "note": "0.5.5時点では画面全体の殲滅と凍結が看板だった。1.0弱体化後の周回速度の実走例は見つかっていない。スコアは旧評価の記録として保持する。",
-        "quote": "Big Coverage / Satisfying Freezes and Shatters",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/twister-deadeye-build-guide",
-        "sourceName": "Maxroll: Twister Deadeye Build Guide"
+        "note": "MaxrollでRIP Tier・引退扱いとなり、弱体化の重なりと継続実例の不在のため、1.0の評価は付けていません。弱体化の内容は本文に記載しています。",
+        "score": null
       }
     },
     "reviewedFacts": {
@@ -2549,6 +2525,10 @@
     "budget": "固定価格なし",
     "changeHistory": [
       {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
+      {
         "date": "2026-11-25",
         "summary": "新規下書きを作成（未公開）。Helm Breaker氏のMaxrollガイド本文と埋め込みプランナーを直接確認し、poe2db日本語版の名称・仕様で裏取りした。ミラー・要約サイトは不使用。プランナーの旧サポートジェム名はGGG公式の0.3.0改名一覧で現行名に置き換えた（例：Scattershot→Multishot、Primal Armament→Elemental Armament、Figurehead→Selfless Remnants）。leagueStarter は Maxroll League Starter Tier List の A Tier 掲載（サイトのTier表が2026-11-24に確認）を根拠に true。依頼文の「Minion Disciple of Chayula」は実際のガイド名「Minion Army Acolyte of Chayula」に訂正した。"
       },
@@ -2563,8 +2543,8 @@
     ],
     "className": "モンク",
     "classSlug": "monk",
-    "damageRating": 5,
-    "defenseRating": 4,
+    "damageRating": 4,
+    "defenseRating": 3,
     "difficulty": "中〜高（Lv50前後までアイスショット＋弓で育成し、約70,000ゴールドでスケルトン軍団へ振り直す）",
     "gearPriorities": [
       "ラトリングセプター（Rattling Sceptre、最重要）：スケルトンウォリアー付与＋スピリット100。全ミニオンスキルレベル、スピリット増加、プレゼンス内味方ダメージ増加が良Mod。",
@@ -2712,8 +2692,8 @@
         "checks": {
           "earlyMainSkill": false,
           "moderateOperation": true,
-          "noDodgeRequirement": false,
-          "ssfConfirmed": false
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
         },
         "note": "主力のミニオンアーミーはAct 3終盤（Lv41〜43前後）の切替後からで、Lv1から使える主力スキルではないため序盤条件は加点しない。Mid構成は原典が「ボタンが少ない」と明記するため操作の条件のみ加点。防御はES＋回避が土台で、Midまでは脆いため回避の条件は加点しない。（リフュテーション（Refutation）は1.0で入手不可のため使いません。）SSFでの成立は原典に明記されていない。",
         "score": 2,
@@ -2726,40 +2706,40 @@
       },
       "boss": {
         "basis": "長所と短所が両方",
-        "checkedAt": "2026-11-25",
-        "note": "原典にボス火力を褒める記述はない。FAQではピナクルボス向けに「ブラスファミーを外してディスペアを自前詠唱に替える」調整が推奨されており、完成形そのままではピナクル向けの工夫が要るため3とした。",
-        "quote": "You can remove Blasphemy and self cast Despair instead.",
+        "checkedAt": "2026-12-15",
+        "note": "ボスは並の評価で維持。",
+        "quote": "Minion Army Acolyte of Chayula A Tier",
         "score": 3,
-        "source": "https://maxroll.gg/poe2/build-guides/minion-army-acolyte-of-chayula-build-guide",
-        "sourceName": "Maxroll: Minion Army Acolyte of Chayula Build Guide（Helm Breaker）"
+        "source": "https://www.gamesnews.gg/guides/poe-2-league-starter-builds-1-0-tier-list-budget",
+        "sourceName": "GamesNews: Maxroll 1.0 Tier List"
       },
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-15",
       "damage": {
-        "basis": "長所（強調）",
-        "checkedAt": "2026-11-25",
-        "note": "原典の長所筆頭。プレゼンス内の味方への追加ダメージは選択の力（Choice of Power）と目覚めた夢（Waking Dream）で乗算され、レムナントのスナップショット（任意）でさらに約20〜30%伸びる。（選択の力は1.0のツリーに存在しないため、この根拠は1.0で再確認中です。確認が済むまで、目覚めた夢のみでの運用を既定とします）",
-        "quote": "Very high damage",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/minion-army-acolyte-of-chayula-build-guide",
-        "sourceName": "Maxroll: Minion Army Acolyte of Chayula Build Guide（Helm Breaker）"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "Maxroll Aとスケルトン型再構築ガイドがある。旧根拠の一部は1.0有効性が確認できないため保守的に評価。",
+        "quote": "You only get this support around level 50. That is why you level with a bow first",
+        "score": 4,
+        "source": "https://raiddex.com/en/path-of-exile-2/builds/minion-army-acolyte-of-chayula",
+        "sourceName": "RaidDex: Minion Army Acolyte (1.0)"
       },
       "defense": {
         "basis": "長所と短所が両方",
-        "checkedAt": "2026-11-25",
-        "note": "Mid構成ではES＋回避＋ロイヤルティ／ウルフパックの被ダメージ軽減で硬い（原典の長所「Tanky (In the Mid setup)」）。（リフュテーション（Refutation）は1.0で入手不可のため使いません。）一方でMidまでは脆いのが原典の短所（「Can be squishy until Mid setup」）。",
-        "quote": "Tanky (In the Mid setup)",
-        "score": 4,
-        "source": "https://maxroll.gg/poe2/build-guides/minion-army-acolyte-of-chayula-build-guide",
-        "sourceName": "Maxroll: Minion Army Acolyte of Chayula Build Guide（Helm Breaker）"
+        "checkedAt": "2026-12-15",
+        "note": "Lv50切替と約70,000ゴールドの振り直しが前提で、完成前の防御は限定的。",
+        "quote": "You only get this support around level 50",
+        "score": 3,
+        "source": "https://raiddex.com/en/path-of-exile-2/builds/minion-army-acolyte-of-chayula",
+        "sourceName": "RaidDex: Minion Army Acolyte (1.0)"
       },
       "mapping": {
         "basis": "長所",
-        "checkedAt": "2026-11-25",
-        "note": "ミニオンの大群が処理を担い、Mid構成ではボタンが少ない。プレイグハーヴェスターは移動が速く障害物を飛び越えるため詰まりにくい。ただしヴァールガード・スペクターはパフォーマンス問題を起こすことがあり、Midまでの育成はグレネード頼みのため5にはしない。",
-        "quote": "Few buttons in the Mid setup",
+        "checkedAt": "2026-12-15",
+        "note": "殲滅はA評価を根拠に維持。ラダー上位不在との食い違いあり。",
+        "quote": "Minion Army Acolyte of Chayula A Tier",
         "score": 4,
-        "source": "https://maxroll.gg/poe2/build-guides/minion-army-acolyte-of-chayula-build-guide",
-        "sourceName": "Maxroll: Minion Army Acolyte of Chayula Build Guide（Helm Breaker）"
+        "source": "https://www.gamesnews.gg/guides/poe-2-league-starter-builds-1-0-tier-list-budget",
+        "sourceName": "GamesNews: Maxroll 1.0 Tier List"
       }
     },
     "reviewedFacts": {
@@ -2821,9 +2801,13 @@
     "ascendancy": "マーシャルアーティスト",
     "audience": "画面全体を覆う投射物で敵を薙ぎ払い、鐘と死体からパワーチャージを回収するリズムが好きな人。ホロウフォーカスの鐘を活かすモンクが好きな人",
     "beginnerRating": 2,
-    "bossRating": 5,
+    "bossRating": 4,
     "budget": "固定価格なし",
     "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
       {
         "date": "2026-11-25",
         "summary": "新規下書きを作成（未公開）。havoc616氏のMaxrollガイド本文と埋め込みプランナー（bl5b6d0w）を直接確認し、poe2db日本語版の名称・仕様で裏取りした。ミラー・要約サイトは不使用。プランナーの旧サポートジェム名はGGG公式の0.3.0改名一覧で現行名に置き換えた（例：Twofold→Heightened Charges、Single Out→Mark for Death、Ingenuity→Cooldown Recovery、Charge Infusion→Charge Regulation）。leagueStarter は Maxroll League Starter Tier List の A Tier 掲載（2026-11-25に直接確認）を根拠に true。既存のモンクビルド（フォーリングサンダー、ホロウフォーカス＋ストームウェーブ、インファーナルリージョン、雷ミニオン、ミニオン）とは別構成で、ホロウフォーカスの鐘をデバウアーで消費してパワーチャージを回すオイルバラージ主体のビルド。"
@@ -2843,8 +2827,8 @@
     ],
     "className": "モンク",
     "classSlug": "monk",
-    "damageRating": 5,
-    "defenseRating": 3,
+    "damageRating": 4,
+    "defenseRating": 2,
     "difficulty": "中（Lv31で主力へ切替、パワーチャージ維持と殲滅／単体の使い分けが必要）",
     "gearPriorities": [
       "タリスマン（最優先）：①フラットダメージ／DPS②攻撃速度③クリティカル。クラフト用ベースはアイテムレベル75以上、理想は82の棘のタリスマン（Spiny Talisman）等。旧版の元素DPS目安（300+など）は1.0構成では使わない。",
@@ -2992,8 +2976,8 @@
         "checks": {
           "earlyMainSkill": false,
           "moderateOperation": false,
-          "noDodgeRequirement": false,
-          "ssfConfirmed": true
+          "ssfConfirmed": true,
+          "noDodgeRequirement": false
         },
         "note": "主力のオイルバラージはEarly Mapsでの切替後からで、Lv22以下から使える主力スキルではないため序盤条件は確認済みに含めない。原典の長所に操作の簡単さの明記はなく、鐘・死体のデバウアー管理やテンペストベル設置など回す要素が多い。防御は多層的だが短所に「当たらない立ち回り」があり、回避・位置取りが前提のため回避の条件は確認済みに含めない。SSFは原典の長所に「SSF Campaign ~4Hours, Arbiter ~8Hours」と明記され、育成ガイドにも「SSF Fresh Start Leaguestart Viable」とあるため確認済みとした。",
         "score": 2,
@@ -3006,40 +2990,40 @@
       },
       "boss": {
         "basis": "長所",
-        "checkedAt": "2026-11-25",
-        "note": "導入文で「凄まじい単体ダメージで、伸ばしやすい」と述べる。1.0では強化版が連鎖しなくなったため、殲滅と単体を分担する構成に組み替えた。",
-        "quote": "Oil Barrage also does tremendous single target damage, which is easy to scale.",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/oil-barrage-martial-artist-build-guide",
-        "sourceName": "Maxroll: Oil Barrage Martial Artist Build Guide（havoc616）"
+        "checkedAt": "2026-12-15",
+        "note": "ボス火力は高いが連鎖削除後の低下を反映。",
+        "quote": "Oil barrage deletes bosses in a few seconds",
+        "score": 4,
+        "source": "https://mobalytics.gg/poe-2/profile/alohaatft-t1d6tx/builds/26b2ef19-9c8e-4167-9021-20974619f8a7",
+        "sourceName": "Mobalytics: Oil Barrage (1.0 live)"
       },
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-15",
       "damage": {
-        "basis": "長所（強調）",
-        "checkedAt": "2026-11-25",
-        "note": "原典の長所筆頭。導入文でも「凄まじい単体ダメージで、伸ばしやすい」と述べる。1.0の連鎖削除後は単体を近距離運用と別スキルで担う。",
-        "quote": "Big Single Target Damage",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/oil-barrage-martial-artist-build-guide",
-        "sourceName": "Maxroll: Oil Barrage Martial Artist Build Guide（havoc616）"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "強さは複数材料一致だが、連鎖削除で単体15〜30%減と同ガイドに明記。",
+        "quote": "Absurd single target and damage",
+        "score": 4,
+        "source": "https://mobalytics.gg/poe-2/profile/alohaatft-t1d6tx/builds/26b2ef19-9c8e-4167-9021-20974619f8a7",
+        "sourceName": "Mobalytics: Oil Barrage (1.0 live)"
       },
       "defense": {
-        "basis": "長所と短所が両方",
-        "checkedAt": "2026-11-25",
-        "note": "大きなESプール＋回避＋受け流し＋ウィンドダンサー＋ゴーストダンスの多層防御が長所。一方で短所は「当たらない立ち回り」で、深淵モンスターなど一部には高火力と範囲が要るとFAQが述べるため3とした。",
-        "quote": "Layered Defences",
-        "score": 3,
-        "source": "https://maxroll.gg/poe2/build-guides/oil-barrage-martial-artist-build-guide",
-        "sourceName": "Maxroll: Oil Barrage Martial Artist Build Guide（havoc616）"
+        "basis": "短所",
+        "checkedAt": "2026-12-15",
+        "note": "チャネル中は無防備という弱点が複数材料で一致。",
+        "quote": "Vulnerable because of stationary channeling",
+        "score": 2,
+        "source": "https://mobalytics.gg/poe-2/profile/alohaatft-t1d6tx/builds/26b2ef19-9c8e-4167-9021-20974619f8a7",
+        "sourceName": "Mobalytics: Oil Barrage (1.0 live)"
       },
       "mapping": {
         "basis": "長所",
-        "checkedAt": "2026-11-25",
-        "note": "連鎖・分岐・ノヴァの投射物で画面全体を覆う。ただしチャネリングの遅延があり、スキル速度で解消されるのは後半のため5にはしない。",
-        "quote": "Screen-Wide Clear",
+        "checkedAt": "2026-12-15",
+        "note": "殲滅と単体の分業化後も強い。ラダー使用25%と実使用の裏付けあり。",
+        "quote": "One of the strongest and safest leaguestarters",
         "score": 4,
-        "source": "https://maxroll.gg/poe2/build-guides/oil-barrage-martial-artist-build-guide",
-        "sourceName": "Maxroll: Oil Barrage Martial Artist Build Guide（havoc616）"
+        "source": "https://mobalytics.gg/poe-2/profile/alohaatft-t1d6tx/builds/26b2ef19-9c8e-4167-9021-20974619f8a7",
+        "sourceName": "Mobalytics: Oil Barrage (1.0 live)"
       }
     },
     "reviewedFacts": {
@@ -3098,10 +3082,14 @@
   {
     "ascendancy": "オラクル",
     "audience": "凍結で敵を止めながら、フロストボルトの爆発とコメットで画面を制圧するのが好きな人。オラクルの交錯する現実で多数のキーストーンを活かすビルドが好きな人",
-    "beginnerRating": 2,
-    "bossRating": 5,
+    "beginnerRating": null,
+    "bossRating": null,
     "budget": "固定価格なし（中核のスネークピットは必須）",
     "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
       {
         "date": "2026-11-25",
         "summary": "新規下書きを作成（未公開）。zen_m氏のMaxrollガイド本文と埋め込みプランナー（pm39d0py）を直接確認し、poe2db日本語版の名称・仕様で裏取りした。ミラー・要約サイトは不使用。プランナーの旧サポートジェム名はGGG公式の0.3.0改名一覧とpoe2dbで現行名に置き換えた（例：Arcane Tempo→Rapid Casting、Magnified Effect→Magnified Area、Ingenuity→Cooldown Recovery、Cold Snap→Snap、Impetus→Boundless Energy）。leagueStarter は Maxroll League Starter Tier List の A Tier 掲載（2026-11-25に直接確認）を根拠に true。同じフロストボルト＋コメット構成のヴァラシュタの弟子版、グリムピラー・オラクルとは別構成で、オラクルの交錯する現実（Entwined Realities）と多数のキーストーンを活かすドルイド版。"
@@ -3133,8 +3121,8 @@
     ],
     "className": "ドルイド",
     "classSlug": "druid",
-    "damageRating": 5,
-    "defenseRating": 3,
+    "damageRating": null,
+    "defenseRating": null,
     "difficulty": "中（キャンペーンはアイスノヴァ＋フロストダーツの別構成→Lv32でスネークピット装備後にフロストボルトへ切替、Lv58で元素系状態異常時キャストを始動。インフュージョンレムナント管理と凍結の重ね方が要る）",
     "gearPriorities": [
       "スネークピット（左リング）：中核ユニーク。フロストボルトの貫通を分岐に変える。Lv32で装備可能（原典）",
@@ -3276,61 +3264,35 @@
       "recommendedSwitch": "Lv32でスネークピット（左リング）を装備できたらフロストボルトへ切り替え、Lv58で元素系状態異常時キャストにコメットとリビングボムを入れる。装備できない間はアイスノヴァ＋フロストダーツで進める（原典FAQ）",
       "source": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-oracle"
     },
-    "mappingRating": 5,
+    "mappingRating": null,
     "name": "フロストボルト＋コメット・オラクル",
     "ratingEvidence": {
       "beginner": {
         "checks": {
           "earlyMainSkill": false,
-          "moderateOperation": true,
-          "noDodgeRequirement": false,
-          "ssfConfirmed": false
+          "moderateOperation": false,
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
         },
-        "note": "主力のフロストボルトはLv32でスネークピットを装備できてからで、序盤から使える主力ではないため序盤条件は加点しない。操作は原典の長所に「Easy to play once using Frostbolt」とあるため操作の条件のみ加点する。SSFは原典に明記がなく、スネークピット必須のため加点しない",
-        "score": 2,
-        "verifiedChecks": {
-          "moderateOperation": {
-            "basis": "原典の長所（Pros）に「Easy to play once using Frostbolt」と明記されている。ただし「フロストボルトを使い始めてから」の条件付きで、キャンペーン中はインフュージョンレムナントの管理が必要（原典の短所：Relies on Infusion Remnants during the Campaign）。",
-            "source": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-oracle"
-          }
-        }
+        "note": "C Tier評価と代替構成の未実証のため、1.0の評価は付けていません。代替構成の手順は本文に記載しています。",
+        "score": null
       },
       "boss": {
-        "basis": "長所",
-        "checkedAt": "2026-11-25",
-        "note": "原典は単体火力を長所に挙げる。1.0では凍結を軸にした元素系状態異常時キャストでコメットを落とす構成に切り替え、ボスでは凍結間隔の長さから手動コメットと直撃で補う前提で評価を維持する",
-        "quote": "High single target damage",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-oracle",
-        "sourceName": "Maxroll: Frostbolt Cast On Crit Comet Oracle Build Guide（zen_m）"
+        "note": "C Tier評価と代替構成の未実証のため、1.0の評価は付けていません。代替構成の手順は本文に記載しています。",
+        "score": null
       },
       "checkedAt": "2026-12-15",
       "damage": {
-        "basis": "長所（強調）",
-        "checkedAt": "2026-11-25",
-        "note": "原典の長所に単体火力とマッピングのクリアが挙がる。1.0では発動手段を凍結軸に切り替えた構成で、フロストボルトの分岐爆発とコメットが火力の柱になる",
-        "quote": "High single target damage",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-oracle",
-        "sourceName": "Maxroll: Frostbolt Cast On Crit Comet Oracle Build Guide（zen_m）"
+        "note": "C Tier評価と代替構成の未実証のため、1.0の評価は付けていません。代替構成の手順は本文に記載しています。",
+        "score": null
       },
       "defense": {
-        "basis": "長所と短所が両方",
-        "checkedAt": "2026-11-25",
-        "note": "序盤はライフ＋ESハイブリッドで「solid defense」と原典が述べ、後にカオスイノキュレーションへ移行して混沌ダメージと出血を無効化する（1.0で出血はヒットの被軽減前物理ダメージの30%/秒（旧15%）、毒の基礎持続時間は4秒（旧2秒）になりました。CIによる無効化そのものは残ります）。凍結そのものも防御になる。一方でFAQは「Act 1〜3は防御手段が少ない」と述べており、序盤の防御は薄いため3とした。",
-        "quote": "Freezes everything",
-        "score": 3,
-        "source": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-oracle",
-        "sourceName": "Maxroll: Frostbolt Cast On Crit Comet Oracle Build Guide（zen_m）"
+        "note": "C Tier評価と代替構成の未実証のため、1.0の評価は付けていません。代替構成の手順は本文に記載しています。",
+        "score": null
       },
       "mapping": {
-        "basis": "長所",
-        "checkedAt": "2026-11-25",
-        "note": "スネークピットで分岐したフロストボルトの爆発が重なり、導入文で「amazing clear while mapping」と評価されている。凍結で敵を止めながら進める。",
-        "quote": "Freezes everything",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-oracle",
-        "sourceName": "Maxroll: Frostbolt Cast On Crit Comet Oracle Build Guide（zen_m）"
+        "note": "C Tier評価と代替構成の未実証のため、1.0の評価は付けていません。代替構成の手順は本文に記載しています。",
+        "score": null
       }
     },
     "reviewedFacts": {
@@ -3409,10 +3371,14 @@
   {
     "ascendancy": "ディサイプル・オブ・ヴァラシュタ",
     "audience": "凍結で敵を止めながら、フロストボルトの爆発とコメットで画面を制圧するのが好きな人。ヴァラシュタの弟子の力の装具でスタッフ＋フォーカスを使い、タイムロストサファイアを活かすビルドが好きな人",
-    "beginnerRating": 2,
-    "bossRating": 5,
+    "beginnerRating": null,
+    "bossRating": null,
     "budget": "固定価格なし（中核のスネークピットは必須）",
     "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
       {
         "date": "2026-11-25",
         "summary": "新規下書きを作成（未公開）。zen_m氏のMaxrollガイド本文と埋め込みプランナー（ga1h3c0e）を直接確認し、poe2db日本語版の名称・仕様で裏取りした。ミラー・要約サイトは不使用。プランナーの旧サポートジェム名はGGG公式の0.3.0改名一覧とpoe2dbで現行名に置き換えた（例：Arcane Tempo→Rapid Casting、Magnified Effect→Magnified Area、Ingenuity→Cooldown Recovery、Cold Snap→Snap、Strip Away→Potent Exposure、Interlude→Remnant Potency、Dissipate→Harmonic Remnant）。leagueStarter は Maxroll League Starter Tier List の A Tier 掲載（2026-11-25に直接確認）を根拠に true。同じフロストボルト＋コメット構成のオラクル版、グリムピラー・オラクルとは別構成で、こちらはソーサラー → ヴァラシュタの弟子。アセンダンシーは力の装具・第4の教え・神聖な儀式・バリャのレイラインで、オラクルの交錯する現実と多数のキーストーンを使う構成ではない。原典FAQの「Druid」という記述はオラクル版からの転記ミスで、ガイド導入文・プランナー（Sorceress3）・poe2dbのいずれもソーサラーと確認済みのため下書きではソーサラーとした。"
@@ -3452,8 +3418,8 @@
     ],
     "className": "ソーサレス",
     "classSlug": "sorceress",
-    "damageRating": 5,
-    "defenseRating": 3,
+    "damageRating": null,
+    "defenseRating": null,
     "difficulty": "中（キャンペーンはアイスノヴァ＋フロストダーツの別構成→Lv32でスネークピット装備後にフロストボルトへ切替、Lv58で元素系状態異常時キャストを始動。インフュージョンレムナント管理と凍結の重ね方が要る）",
     "gearPriorities": [
       "スネークピット（左リング）：中核ユニーク。フロストボルトの貫通を分岐に変える。Lv32で装備可能（原典）",
@@ -3595,61 +3561,35 @@
       "recommendedSwitch": "Lv32でスネークピット（左リング）を装備できたらフロストボルトへ切り替え、Lv58で元素系状態異常時キャストにコメットとリビングボムを入れる。装備できない間はアイスノヴァ＋フロストダーツで進める（原典FAQ）",
       "source": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-disciple-of-varashta-build-guide"
     },
-    "mappingRating": 5,
+    "mappingRating": null,
     "name": "フロストボルト＋コメット・ヴァラシュタの弟子",
     "ratingEvidence": {
       "beginner": {
         "checks": {
           "earlyMainSkill": false,
-          "moderateOperation": true,
-          "noDodgeRequirement": false,
-          "ssfConfirmed": false
+          "moderateOperation": false,
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
         },
-        "note": "主力のフロストボルトはLv32でスネークピットを装備できてからで、序盤から使える主力ではないため序盤条件は加点しない。操作は原典の長所に「Easy to play once using Frostbolt」とあるため操作の条件のみ加点する。SSFは原典に明記がなく、スネークピット必須のため加点しない",
-        "score": 2,
-        "verifiedChecks": {
-          "moderateOperation": {
-            "basis": "原典の長所（Pros）に「Easy to play once using Frostbolt」と明記されている。ただし「フロストボルトを使い始めてから」の条件付きで、キャンペーン中はインフュージョンレムナントの管理が必要（原典の短所：Relies on Infusion Remnants during the Campaign）。",
-            "source": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-disciple-of-varashta-build-guide"
-          }
-        }
+        "note": "Maxroll引退で、継続提案はあるものの実走結果がないため、1.0の評価は付けていません。代替構成と継続提案は本文に記載しています。",
+        "score": null
       },
       "boss": {
-        "basis": "長所",
-        "checkedAt": "2026-11-25",
-        "note": "原典は単体火力を長所に挙げる。1.0では凍結を軸にした元素系状態異常時キャストでコメットを落とす構成に切り替え、ボスでは凍結間隔の長さから手動コメットと直撃で補う前提で評価を維持する",
-        "quote": "High single target damage",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-disciple-of-varashta-build-guide",
-        "sourceName": "Maxroll: Frostbolt Cast on Crit Comet Disciple Of Varashta Build Guide（zen_m）"
+        "note": "Maxroll引退で、継続提案はあるものの実走結果がないため、1.0の評価は付けていません。代替構成と継続提案は本文に記載しています。",
+        "score": null
       },
       "checkedAt": "2026-12-15",
       "damage": {
-        "basis": "長所（強調）",
-        "checkedAt": "2026-11-25",
-        "note": "原典の長所に単体火力とマッピングのクリアが挙がる。1.0では発動手段を凍結軸に切り替えた構成で、フロストボルトの分岐爆発とコメットが火力の柱になる",
-        "quote": "High single target damage",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-disciple-of-varashta-build-guide",
-        "sourceName": "Maxroll: Frostbolt Cast on Crit Comet Disciple Of Varashta Build Guide（zen_m）"
+        "note": "Maxroll引退で、継続提案はあるものの実走結果がないため、1.0の評価は付けていません。代替構成と継続提案は本文に記載しています。",
+        "score": null
       },
       "defense": {
-        "basis": "長所と短所が両方",
-        "checkedAt": "2026-11-25",
-        "note": "序盤はライフ＋ESハイブリッドで「solid defense」と原典が述べ、後にカオスイノキュレーションへ移行して混沌ダメージと出血を無効化する（1.0で出血はヒットの被軽減前物理ダメージの30%/秒（旧15%）、毒の基礎持続時間は4秒（旧2秒）になりました。CIによる無効化そのものは残ります）。凍結そのものも防御になる。一方でFAQは「Act 1〜3は防御手段が少ない」と述べており、序盤の防御は薄いため3とした。",
-        "quote": "Freezes everything",
-        "score": 3,
-        "source": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-disciple-of-varashta-build-guide",
-        "sourceName": "Maxroll: Frostbolt Cast on Crit Comet Disciple Of Varashta Build Guide（zen_m）"
+        "note": "Maxroll引退で、継続提案はあるものの実走結果がないため、1.0の評価は付けていません。代替構成と継続提案は本文に記載しています。",
+        "score": null
       },
       "mapping": {
-        "basis": "長所",
-        "checkedAt": "2026-11-25",
-        "note": "スネークピットで分岐したフロストボルトの爆発が重なり、導入文で「amazing clear while mapping」と評価されている。凍結で敵を止めながら進める。",
-        "quote": "Freezes everything",
-        "score": 5,
-        "source": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-disciple-of-varashta-build-guide",
-        "sourceName": "Maxroll: Frostbolt Cast on Crit Comet Disciple Of Varashta Build Guide（zen_m）"
+        "note": "Maxroll引退で、継続提案はあるものの実走結果がないため、1.0の評価は付けていません。代替構成と継続提案は本文に記載しています。",
+        "score": null
       }
     },
     "reviewedFacts": {
@@ -3741,12 +3681,12 @@
     "className": "マーセナリー",
     "ascendancy": "ジェムリング・リージョネア",
     "version": "1.0",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "mainSkill": "ツイスター（Twister）＋ワーリングスラッシュ（Whirling Slash）",
     "beginnerRating": 2,
-    "damageRating": 5,
-    "defenseRating": 3,
-    "mappingRating": 5,
+    "damageRating": 3,
+    "defenseRating": 2,
+    "mappingRating": 4,
     "bossRating": 2,
     "difficulty": "武器セット割り当てと渦3重の順番管理",
     "reviewedFacts": {
@@ -3929,7 +3869,7 @@
     "status": "verified",
     "audience": "武器セットを切り替えながら竜巻で周回したい人",
     "ratingEvidence": {
-      "checkedAt": "2026-09-28",
+      "checkedAt": "2026-12-15",
       "beginner": {
         "checks": {
           "earlyMainSkill": true,
@@ -3947,43 +3887,47 @@
         }
       },
       "damage": {
-        "score": 5,
-        "basis": "長所（強調）",
-        "quote": "Insane DPS",
-        "source": "https://maxroll.gg/poe2/build-guides/gemling-legionnaire-twister-build-guide",
-        "sourceName": "Maxroll: Gemling Legionnaire Twister Build Guide",
-        "checkedAt": "2026-09-26",
-        "note": "長所で火力が強調されている。"
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "Maxroll引退、弱体化7重。ガイド継続はあるため未評価にはせず保守的に下げる。",
+        "quote": "Twister players: plan a rebuild, because seven separate changes hit the build",
+        "score": 3,
+        "source": "https://www.arpgcentral.com/path-of-exile-2-1-0-patch-breakdown/",
+        "sourceName": "ARPG Central: 1.0 Patch Breakdown"
       },
       "defense": {
-        "score": 3,
-        "basis": "長所と短所が両方",
-        "quote": "Defensively the build goes for Evasion and Deflection, but with the screen clear potential rarely ever gets hit at all. ／ I feel squishy, what can I do?",
-        "source": "https://maxroll.gg/poe2/build-guides/gemling-legionnaire-twister-build-guide",
-        "sourceName": "Maxroll: Gemling Legionnaire Twister Build Guide",
-        "checkedAt": "2026-09-28",
-        "note": "まとめの本文で、殲滅力が高いため被弾がほとんどないことを長所としている一方、FAQで「柔らかく感じる場合」を取り上げ、火力を削って回避を取るよう案内している（本文とFAQの記述。旧パッチ・2026年9月19日更新）。"
+        "basis": "短所",
+        "checkedAt": "2026-12-15",
+        "note": "旧根拠の「殲滅力で被弾しない」前提が弱体化で崩れた。",
+        "quote": "seven separate changes hit the build",
+        "score": 2,
+        "source": "https://www.arpgcentral.com/path-of-exile-2-1-0-patch-breakdown/",
+        "sourceName": "ARPG Central: 1.0 Patch Breakdown"
       },
       "mapping": {
-        "score": 5,
-        "basis": "長所（強調）",
-        "quote": "Very Fast Mobility",
-        "source": "https://maxroll.gg/poe2/build-guides/gemling-legionnaire-twister-build-guide",
-        "sourceName": "Maxroll: Gemling Legionnaire Twister Build Guide",
-        "checkedAt": "2026-09-26",
-        "note": "長所で移動の速さが強調されている。"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "殲滅はガイド継続と持続時間強化を根拠に残すが最上級ではない。",
+        "quote": "seven separate changes hit the build",
+        "score": 4,
+        "source": "https://www.arpgcentral.com/path-of-exile-2-1-0-patch-breakdown/",
+        "sourceName": "ARPG Central: 1.0 Patch Breakdown"
       },
       "boss": {
-        "score": 2,
         "basis": "短所",
-        "quote": "No Walls Hurts Single Target",
-        "source": "https://maxroll.gg/poe2/build-guides/gemling-legionnaire-twister-build-guide",
-        "sourceName": "Maxroll: Gemling Legionnaire Twister Build Guide",
-        "checkedAt": "2026-09-26",
-        "note": "短所に「壁がない場所では単体火力が落ちる」とある。"
+        "checkedAt": "2026-12-15",
+        "note": "ボスは壁依存で弱点のまま。",
+        "quote": "plan a rebuild",
+        "score": 2,
+        "source": "https://www.arpgcentral.com/path-of-exile-2-1-0-patch-breakdown/",
+        "sourceName": "ARPG Central: 1.0 Patch Breakdown"
       }
     },
     "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
       {
         "date": "2026-09-28",
         "summary": "Maxroll（0.5.5、9月19日更新）の本文とFAQを確認し、耐久を未評価→3/5（被弾がほとんどない長所と、柔らかさへの対処を案内するFAQの両方）に更新。"
@@ -4028,13 +3972,13 @@
     "className": "ウォリアー",
     "ascendancy": "スミス・オブ・キタヴァ",
     "version": "1.0",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "mainSkill": "シールドウォール（Shield Wall）＋ウォークライ起爆",
-    "beginnerRating": 3,
+    "beginnerRating": 4,
     "damageRating": 3,
-    "defenseRating": 4,
+    "defenseRating": 5,
     "mappingRating": 4,
-    "bossRating": 3,
+    "bossRating": 4,
     "difficulty": "Lv22で主力を切替・壁を置いて起爆する操作",
     "reviewedFacts": {
       "gearDependence": "マップ序盤は装備を整えやすい",
@@ -4045,7 +3989,7 @@
     },
     "budget": "固定価格なし",
     "leagueStarter": true,
-    "ssf": null,
+    "ssf": true,
     "strengths": [
       "必須ユニークなしでキャンペーンからマップ序盤まで進められる（1.0の海外ガイド）。火力は盾のアーマーで決まるため、更新の判断が分かりやすい。",
       "石炭係（Coal Stoker）を取ると火耐性の修正値の50%が冷気・雷耐性にも加わり、耐性を埋めやすい。余った装備枠をライフやアイテムレアリティへ回せる。",
@@ -4230,6 +4174,10 @@
     "audience": "盾1枚の更新で強くなる耐久型のリーグスターターを探している人",
     "changeHistory": [
       {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
+      {
         "date": "2026-10-02",
         "summary": "使用条件と育成上の切替目安の混同を解消。PoE2DBのTier 7・ジェムLv7行（キャラクターLv22・筋力41・アーマーを持つ盾）と原典のAct 2切替を別項目に統一。Lv37の行動直下にAct 3ツリーの原典導線を追加。育成8段階の再検証ではない。"
       },
@@ -4271,20 +4219,24 @@
       }
     ],
     "ratingEvidence": {
-      "checkedAt": "2026-09-29",
+      "checkedAt": "2026-12-15",
       "beginner": {
         "checks": {
           "earlyMainSkill": true,
           "moderateOperation": false,
-          "ssfConfirmed": false,
+          "ssfConfirmed": true,
           "noDodgeRequirement": true
         },
-        "note": "確認した条件だけを原典・段階別手順と結び付けています。SSF条件は資料で示されていません。Kami-labsは序盤のコンボとPerfect Strikeに練習が必要と短所に挙げているため、操作の簡単さは確認済み条件に含めません。",
-        "score": 3,
+        "note": "Lv22切替、SSF段階の記載、耐久の長所記述を確認しました。操作の簡単さは原典の明記が確認できないため含めません。",
+        "score": 4,
         "verifiedChecks": {
           "earlyMainSkill": {
             "basis": "掲載ビルドの主力シールドウォールはLv22で使用可能。元ガイドはAct 2のLv22切替までローリングスラム＋ボーンシャッターを代替として使うと明記",
             "source": "https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr"
+          },
+          "ssfConfirmed": {
+            "basis": "Avatar of Fire版ガイドにSSF Friendly段階の記載",
+            "source": "https://mobalytics.gg/poe-2/builds/avatar-of-fire-smith-of-kitava-lexd"
           },
           "noDodgeRequirement": {
             "basis": "原典の長所に最初の昇華後のキャンペーン耐久を明記",
@@ -4293,40 +4245,40 @@
         }
       },
       "damage": {
-        "score": 3,
         "basis": "長所と短所が両方",
-        "quote": "Boss obliteration : Shield Wall was already destroying bosses in 0.4 with very little investment ／ Nerf to Fortifying Cry in 0.5 : -30% single target damage in the worst case after Act 3",
-        "source": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-guerrier-shieldwall-smith-kitava-saison-5/",
-        "sourceName": "Kami-labs: Shieldwall Smith Kitava（Mobalyticsの元ガイドを解説した記事、旧パッチ）",
-        "checkedAt": "2026-09-28",
-        "note": "同じ資料のStrengths欄にボスを倒す火力の高さ、Weaknesses欄に旧パッチでの単体火力の低下（最悪30%）が挙げられている。同じ記述はボスの根拠にも使用。"
+        "checkedAt": "2026-12-15",
+        "note": "火力は並のまま。S評価はウォーブリンガー版であり混同しない。",
+        "quote": "Can do all content and bosses very early",
+        "score": 3,
+        "source": "https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr",
+        "sourceName": "Mobalytics: Warrior League Start (1.0)"
       },
       "defense": {
-        "score": 4,
-        "basis": "長所",
-        "quote": "Very tanky in campaign after you ascend the first time",
+        "basis": "長所（強調）",
+        "checkedAt": "2026-12-15",
+        "note": "耐久は複数ガイドで最上級評価が一致。",
+        "quote": "Very tanky",
+        "score": 5,
         "source": "https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr",
-        "sourceName": "Mobalytics: Shield Wall Smith Leaguestarter（旧パッチ）",
-        "checkedAt": "2026-09-29",
-        "note": "掲載ビルドの原典が、最初のアセンダンシー取得後のキャンペーン耐久を長所としている。取得前やマップ以降にも同じ耐久があるとの断定ではない。アセンダンシー共通の属性耐性の可能性はこの判定に含めない。"
+        "sourceName": "Mobalytics: Warrior League Start (1.0)"
       },
       "mapping": {
-        "score": 4,
         "basis": "長所",
-        "note": "原典がEndgame構成の画面全域の殲滅を長所として記載。周回速度の数値比較ではありません。",
-        "quote": "Screen wide clear with the endgame setup",
+        "checkedAt": "2026-12-15",
+        "note": "殲滅は画面全体級と複数ガイドで一致。",
+        "quote": "Screen wide clear",
+        "score": 4,
         "source": "https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr",
-        "sourceName": "Mobalytics: Shield Wall Smith Leaguestarter（旧パッチ）",
-        "checkedAt": "2026-09-27"
+        "sourceName": "Mobalytics: Warrior League Start (1.0)"
       },
       "boss": {
-        "score": 3,
-        "basis": "長所と短所が両方",
-        "quote": "Boss obliteration : Shield Wall was already destroying bosses in 0.4 with very little investment ／ Nerf to Fortifying Cry in 0.5 : -30% single target damage in the worst case after Act 3",
-        "source": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-guerrier-shieldwall-smith-kitava-saison-5/",
-        "sourceName": "Kami-labs: Shieldwall Smith Kitava（Mobalyticsの元ガイドを解説した記事、旧パッチ）",
-        "checkedAt": "2026-09-28",
-        "note": "同じ資料に、ボス火力の長所と、旧パッチでの単体火力低下の短所が両方挙げられている（同じ記述は火力の根拠にも使用）。"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "序盤から全ボス対応という記述を根拠に上げる。Lv90以降の伸びは弱点。",
+        "quote": "Can do all content and bosses very early",
+        "score": 4,
+        "source": "https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr",
+        "sourceName": "Mobalytics: Warrior League Start (1.0)"
       }
     },
     "mainSkillTiming": {
@@ -4375,13 +4327,13 @@
     "className": "ソーサレス",
     "ascendancy": "ディサイプル・オブ・ヴァラシュタ",
     "version": "1.0",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "mainSkill": "ケラリの幻惑（Kelari's Malediction）＋ルザンの策略（Ruzhan's Gambit）",
     "beginnerRating": 3,
-    "damageRating": 5,
+    "damageRating": 3,
     "defenseRating": 5,
     "mappingRating": 3,
-    "bossRating": 4,
+    "bossRating": 3,
     "difficulty": "最初のアセンダンシーで構成切替、命令スキルのクールダウン管理",
     "budget": "固定価格なし",
     "leagueStarter": true,
@@ -4557,6 +4509,10 @@
     "audience": "召喚型でも、自分で指示スキルを使う術師風の操作を楽しみたい人",
     "changeHistory": [
       {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
+      {
         "date": "2026-09-28",
         "summary": "Gamerch（ミニオンヴァラシュタ、0.5.5対応）を確認。ボスを未評価→4/5（ボスを連打で簡単に倒せるとの本文記述）に更新。"
       },
@@ -4582,7 +4538,7 @@
       }
     ],
     "ratingEvidence": {
-      "checkedAt": "2026-09-28",
+      "checkedAt": "2026-12-15",
       "beginner": {
         "checks": {
           "earlyMainSkill": true,
@@ -4604,40 +4560,40 @@
         }
       },
       "damage": {
-        "score": 5,
-        "basis": "長所（強調）",
-        "quote": "Very high damage",
-        "source": "https://maxroll.gg/poe2/build-guides/disciple-of-varashta-minion-build-guide",
-        "sourceName": "Maxroll: Disciple of Varashta Minion Build Guide",
-        "checkedAt": "2026-09-28",
-        "note": "長所で火力の高さが強調されている（Maxroll、0.5.5・2026年9月27日更新）。"
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "Maxroll Aと他4リストBで食い違い大。火力低下の指摘を採り保守的に下げる。",
+        "quote": "damage is gone",
+        "score": 3,
+        "source": "https://metaroad.gg/poe2/meta/poe2-1-0-league-starter-tier-list",
+        "sourceName": "MetaRoad: 1.0 Tier List Aggregate"
       },
       "defense": {
-        "score": 5,
         "basis": "長所（強調）",
-        "quote": "Very tanky",
-        "source": "https://maxroll.gg/poe2/build-guides/disciple-of-varashta-minion-build-guide",
-        "sourceName": "Maxroll: Disciple of Varashta Minion Build Guide",
-        "checkedAt": "2026-09-28",
-        "note": "長所で耐久の高さが強調されている（Maxroll、0.5.5・2026年9月27日更新）。"
+        "checkedAt": "2026-12-15",
+        "note": "耐久は複数材料で最上級評価が一致するため維持。",
+        "quote": "tankiest Sorceress starter",
+        "score": 5,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/minion-disciple-of-varashta-build/",
+        "sourceName": "ConquestCapped: Disciple of Varashta (1.0)"
       },
       "mapping": {
-        "score": 3,
         "basis": "長所と短所が両方",
-        "quote": "Djinn attacks don’t have great AoE coverage. Enemies that are spread out may require more effort to kill than a traditional spellcaster build.",
-        "source": "https://www.poe-vault.com/poe2/sorceress/disciple-of-varashta/djinn-commander-leveling-build",
-        "sourceName": "PoE Vault: Djinn Commander Disciple of Varashta Leveling Build",
-        "checkedAt": "2026-09-28",
-        "note": "引用はPoE Vaultの育成用ガイド（0.5.5）の短所で、散らばった敵の処理に手間がかかるとの評価です。一方、PhazePlaysのEndgameガイドは周回の快適さを長所としています。育成とEndgame、作者の構成ごとに評価の範囲が異なります。"
+        "checkedAt": "2026-12-15",
+        "note": "殲滅はボタン多と視認性の弱点を踏まえ並のまま。",
+        "quote": "tankiest Sorceress starter",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/minion-disciple-of-varashta-build/",
+        "sourceName": "ConquestCapped: Disciple of Varashta (1.0)"
       },
       "boss": {
-        "score": 4,
-        "basis": "長所",
-        "quote": "パッシブ「不死のアルコン」でCT解消レートを爆上げできるので、ボスを欺き連打で簡単に倒せるのが強い。",
-        "source": "https://gamerch.com/poe2/954611",
-        "sourceName": "Gamerch: ミニオンヴァラシュタの装備とツリー",
-        "checkedAt": "2026-09-28",
-        "note": "主力スキル「ケラリの欺き」の解説本文で、ボスを簡単に倒せることを長所として説明している（長所欄ではなく本文の記述。強調語はないため4）。資料は0.5.5対応（2026年9月18日更新）で、星評価も「ボス攻略★★★」。"
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "エンドゲームで落ちるという指摘を踏まえ下げる。",
+        "quote": "damage is gone",
+        "score": 3,
+        "source": "https://metaroad.gg/poe2/meta/poe2-1-0-league-starter-tier-list",
+        "sourceName": "MetaRoad: 1.0 Tier List Aggregate"
       }
     },
     "reviewedFacts": {
@@ -4658,12 +4614,12 @@
     "className": "ハントレス",
     "ascendancy": "スピリットウォーカー",
     "version": "1.0",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "mainSkill": "テイムビースト（Tame Beast）＋ワイルドプロテクター（Wild Protector）",
     "beginnerRating": 3,
-    "damageRating": 5,
+    "damageRating": 4,
     "defenseRating": 3,
-    "mappingRating": 2,
+    "mappingRating": 3,
     "bossRating": 4,
     "difficulty": "Act3で大きく構成切替・相棒に任せて位置取りする操作",
     "budget": "固定価格なし",
@@ -4844,7 +4800,7 @@
     "status": "verified",
     "audience": "相棒を主力にし、育成途中の大きな構成変更も楽しめる人",
     "ratingEvidence": {
-      "checkedAt": "2026-09-28",
+      "checkedAt": "2026-12-15",
       "beginner": {
         "checks": {
           "earlyMainSkill": false,
@@ -4866,43 +4822,47 @@
         }
       },
       "damage": {
-        "score": 5,
-        "basis": "長所（強調）",
-        "quote": "Great Damage",
-        "source": "https://odealo.com/articles/tame-unique-beast-spirit-walker-poe-2-build",
-        "sourceName": "Odealo: Tame Unique Beast Spirit Walker POE 2 Build",
-        "checkedAt": "2026-09-28",
-        "note": "PROS欄に、強調語付きで火力の高さが挙げられている。資料は旧パッチ向け（2026年6月4日作成）で、Mighty Silverfistを主力にする構成。"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "火力は高いがMaxroll引退と基礎クリティカル率低下等の弱体化を踏まえ保守的に評価。",
+        "quote": "HUGE damage",
+        "score": 4,
+        "source": "https://mobalytics.gg/poe-2/builds/aoelena-s-spiritwalker-boss-tamer",
+        "sourceName": "Mobalytics: Spiritwalker Boss Tamer (1.0)"
       },
       "defense": {
-        "score": 3,
         "basis": "長所と短所が両方",
-        "quote": "Starts off a little weak defensively, so requires more defensive positioning",
-        "source": "https://www.poe-vault.com/poe2/huntress/spirit-walker/tamed-boss-beast-build-guide",
-        "sourceName": "PoE Vault: Spiritwalker Boss Companion Endgame Build",
-        "checkedAt": "2026-09-27",
-        "note": "引用はPoE VaultのEndgame開始時の防御の弱さについての記述。装備完成後まで一律に耐久が低いという意味ではない。引用済みのCaptainLance9ガイドは耐久を長所に、Odealoも生存力を長所に挙げているため、育成・装備段階と構成を分けて読む必要がある。"
+        "checkedAt": "2026-12-15",
+        "note": "序盤の脆さと復活時間の弱体化を踏まえ並のまま。",
+        "quote": "Speedy",
+        "score": 3,
+        "source": "https://mobalytics.gg/poe-2/builds/aoelena-s-spiritwalker-boss-tamer",
+        "sourceName": "Mobalytics: Spiritwalker Boss Tamer (1.0)"
       },
       "mapping": {
-        "score": 2,
-        "basis": "短所",
-        "quote": "Will be a bit slower than the Twister playstyle that you start with",
-        "source": "https://www.poe-vault.com/poe2/huntress/spirit-walker/companion-leveling-build",
-        "sourceName": "PoE Vault: Spiritwalker Companion Leveling Build",
-        "checkedAt": "2026-09-27",
-        "note": "Weaknesses欄に、序盤のツイスター運用より周回が遅くなるとの記述がある。"
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "旧根拠の「遅い」は1.0材料と食い違うため上げる。",
+        "quote": "Speedy",
+        "score": 3,
+        "source": "https://mobalytics.gg/poe-2/builds/aoelena-s-spiritwalker-boss-tamer",
+        "sourceName": "Mobalytics: Spiritwalker Boss Tamer (1.0)"
       },
       "boss": {
-        "score": 4,
         "basis": "長所",
-        "quote": "Your Unique Companion solves any problems with your Damage against other Bosses, but it struggles with clearing hordes of weaker enemies.",
-        "source": "https://odealo.com/articles/tame-unique-beast-spirit-walker-poe-2-build",
-        "sourceName": "Odealo: Tame Unique Beast Spirit Walker POE 2 Build",
-        "checkedAt": "2026-09-28",
-        "note": "ビルド概要の本文で、雑魚処理の短所と対比してボス戦の火力を長所として説明している（PROS欄ではなく本文の記述。強調語はないため4）。Gamerchの星評価は「ボス攻略★★☆」だが、文章の長所・短所ではないため採点には使わない。"
+        "checkedAt": "2026-12-15",
+        "note": "ボス火力は複数材料で高評価のため維持。",
+        "quote": "HUGE damage",
+        "score": 4,
+        "source": "https://mobalytics.gg/poe-2/builds/aoelena-s-spiritwalker-boss-tamer",
+        "sourceName": "Mobalytics: Spiritwalker Boss Tamer (1.0)"
       }
     },
     "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
       {
         "date": "2026-09-28",
         "summary": "Odealo（0.5.0）とGamerch（9月18日更新）を確認。火力を未評価→5/5（PROSの「Great Damage」）、ボスを未評価→4/5（ボス戦の火力不足を解決するとの本文記述）に更新。長所・短所と出典を追加。"
@@ -5129,7 +5089,7 @@
         "source": "https://exile.codex-wiki.com/builds/my-strongest-starter-ever-spirit-walker-summoner-guide/",
         "sourceName": "Exile Codex: My STRONGEST Starter Ever! Spirit Walker Summoner Guide（Zizaran）"
       },
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-15",
       "damage": {
         "basis": "長所",
         "checkedAt": "2026-11-25",
@@ -5229,18 +5189,18 @@
     "className": "レンジャー",
     "ascendancy": "デッドアイ",
     "version": "1.0",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "status": "verified",
     "mainSkill": "アイスショット（Ice Shot）＋スナイプ（Snipe）",
-    "beginnerRating": 2,
+    "beginnerRating": 3,
     "damageRating": 4,
     "defenseRating": 3,
     "mappingRating": 5,
-    "bossRating": 4,
+    "bossRating": 5,
     "difficulty": "Lv14で主力を切替・凍結してから近距離で撃つ操作",
     "budget": "固定価格なし",
     "leagueStarter": true,
-    "ssf": null,
+    "ssf": true,
     "reviewedFacts": {
       "ssfNote": "原典はMapping序盤の装備をSSFで入手可能と説明。完成形は必須ユニークなしのレア装備型として整理しています",
       "source": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye",
@@ -5415,58 +5375,62 @@
     ],
     "audience": "弓で凍らせて砕く周回と単体攻撃を使い分けたい人",
     "ratingEvidence": {
-      "checkedAt": "2026-09-28",
+      "checkedAt": "2026-12-15",
       "beginner": {
         "checks": {
-          "earlyMainSkill": false,
+          "earlyMainSkill": true,
           "moderateOperation": false,
-          "ssfConfirmed": false,
-          "noDodgeRequirement": true
+          "ssfConfirmed": true,
+          "noDodgeRequirement": false
         },
-        "note": "加点した条件だけを原典と結び付けています。主力のアイスショットはLv14から（Tier 5ジェム）のため序盤条件は加点しません。Maxrollがデメリットに「Snipe can be tricky」、Gamerchが短所に「スナイプのタイミングに慣れる必要がある」を挙げているため、操作の簡単さも加点しません。SSFは元ガイドがMapping序盤の装備までしか言及しておらず、加点しません。",
-        "score": 2,
+        "note": "Lv14切替とSSF入手の容易さは確認できました。操作の簡単さと回避必須でない条件は材料が食い違うため含めません。",
+        "score": 3,
         "verifiedChecks": {
-          "noDodgeRequirement": {
-            "basis": "Maxroll（旧パッチ、2026年9月4日更新）のメリット欄に「Avoids most damage」と明記",
-            "source": "https://maxroll.gg/poe2/build-guides/ice-shot-deadeye-build-guide"
+          "earlyMainSkill": {
+            "basis": "主力はLv14で切替（Fubgun 1.0ガイド）",
+            "source": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye"
+          },
+          "ssfConfirmed": {
+            "basis": "序盤はSSFでも入手容易とガイドに明記",
+            "source": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye"
           }
         }
       },
       "damage": {
-        "score": 4,
         "basis": "長所",
-        "quote": "Chunky Single Target",
-        "source": "https://maxroll.gg/poe2/build-guides/ice-shot-deadeye-build-guide",
-        "sourceName": "Maxroll: Ice Shot Deadeye Build Guide",
-        "checkedAt": "2026-09-26",
-        "note": "長所に単体火力の高さが挙げられている。"
+        "checkedAt": "2026-12-15",
+        "note": "5リスト全てA。火力は高評価で維持。",
+        "quote": "amazing clear, very strong boss damage",
+        "score": 4,
+        "source": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye",
+        "sourceName": "Mobalytics: Ice Shot Deadeye (1.0)"
       },
       "defense": {
-        "score": 3,
         "basis": "長所と短所が両方",
-        "quote": "Avoids most damage / Weak to Damage Over Time",
-        "source": "https://maxroll.gg/poe2/build-guides/ice-shot-deadeye-build-guide",
-        "sourceName": "Maxroll: Ice Shot Deadeye Build Guide",
-        "checkedAt": "2026-09-26",
-        "note": "長所に「多くの攻撃を避ける」、短所に「継続ダメージに弱い」とある。"
+        "checkedAt": "2026-12-15",
+        "note": "序盤の脆さが弱点のため並のまま。",
+        "quote": "序盤は脆い",
+        "score": 3,
+        "source": "https://www.arpgcentral.com/fubgun-path-of-exile-2-ice-shot-deadeye/",
+        "sourceName": "ARPG Central: Ice Shot Deadeye (1.0)"
       },
       "mapping": {
-        "score": 5,
         "basis": "長所（強調）",
-        "quote": "Fast / Great Clear",
-        "source": "https://maxroll.gg/poe2/build-guides/ice-shot-deadeye-build-guide",
-        "sourceName": "Maxroll: Ice Shot Deadeye Build Guide",
-        "checkedAt": "2026-09-26",
-        "note": "長所で速さと殲滅力が強調されている。"
+        "checkedAt": "2026-12-15",
+        "note": "殲滅は複数材料で最上級評価が一致。ラダーでもデッドアイ主流。",
+        "quote": "amazing clear",
+        "score": 5,
+        "source": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye",
+        "sourceName": "Mobalytics: Ice Shot Deadeye (1.0)"
       },
       "boss": {
-        "score": 4,
-        "basis": "長所",
-        "quote": "Chunky Single Target",
-        "source": "https://maxroll.gg/poe2/build-guides/ice-shot-deadeye-build-guide",
-        "sourceName": "Maxroll: Ice Shot Deadeye Build Guide",
-        "checkedAt": "2026-09-26",
-        "note": "長所に単体火力の高さが挙げられている。"
+        "basis": "長所（強調）",
+        "checkedAt": "2026-12-15",
+        "note": "装備が揃えば全ボス対応という記述を根拠に上げる。装備条件付き。",
+        "quote": "very strong boss damage",
+        "score": 5,
+        "source": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye",
+        "sourceName": "Mobalytics: Ice Shot Deadeye (1.0)"
       }
     },
     "mainSkillTiming": {
@@ -5477,6 +5441,10 @@
       "checkedAt": "2026-12-14"
     },
     "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
       {
         "date": "2026-09-28",
         "summary": "Maxroll（0.5.5）とGamerch（9月18日更新）を確認。Maxrollのメリット「Avoids most damage」で安全な立ち回りを加点し、初心者向けを未評価→2/5に更新。"
@@ -5549,14 +5517,14 @@
     "className": "ウィッチ",
     "ascendancy": "インファーナリスト",
     "version": "1.0",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "status": "verified",
     "mainSkill": "スケルトンスナイパー（Skeletal Snipers）＋スケルトンアーソニスト（Skeletal Arsonist）",
-    "beginnerRating": 5,
-    "damageRating": 5,
-    "defenseRating": 5,
+    "beginnerRating": 4,
+    "damageRating": 4,
+    "defenseRating": 4,
     "mappingRating": 3,
-    "bossRating": 5,
+    "bossRating": 4,
     "difficulty": "起爆役への切替と、ガス雲を爆発させる回しの習得が要る",
     "reviewedFacts": {
       "gearDependence": "装備更新が分かりやすい（原典記載）",
@@ -5748,6 +5716,10 @@
     "audience": "召喚した仲間に攻撃を任せ、敵の動きと回避へ集中したい初心者",
     "changeHistory": [
       {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
+      {
         "date": "2026-09-28",
         "summary": "PoE Vault（スペクター版）の本文を確認し、耐久を未評価→5/5（「very durable」、大きな被弾に耐えるESの防御）に更新。"
       },
@@ -5785,17 +5757,16 @@
       }
     ],
     "ratingEvidence": {
-      "checkedAt": "2026-09-28",
+      "checkedAt": "2026-12-15",
       "beginner": {
         "checks": {
           "earlyMainSkill": true,
-          "moderateOperation": true,
+          "moderateOperation": false,
           "ssfConfirmed": true,
           "noDodgeRequirement": true
         },
-        "underReview": true,
-        "note": "加点した条件だけを原典・段階別手順と結び付けています。4条件すべてを資料で確認できたため5/5です。（旧パッチ時点の評価）",
-        "score": 5,
+        "note": "序盤主力、SSF、安全な立ち回りは確認できました。単体は複数ボタンのため操作の簡単さは含めません。",
+        "score": 4,
         "verifiedChecks": {
           "earlyMainSkill": {
             "basis": "元ガイドの序盤構成に掲載された「スケルタルスナイパー + Flame Wall。Contagion + Unearthを周回補助に使用」を参照",
@@ -5808,48 +5779,44 @@
           "noDodgeRequirement": {
             "basis": "PoE Vault（育成版）のStrengths欄に「Safe, ranged playstyle.」「Allows you to focus on avoiding damage.」と明記",
             "source": "https://www.poe-vault.com/poe2/witch/infernalist/minion-leveling-build"
-          },
-          "moderateOperation": {
-            "basis": "PoE Vault（Powered Zealotスペクター版、旧パッチ対応）のStrengths欄に「Easy to play.」と明記",
-            "source": "https://www.poe-vault.com/poe2/witch/infernalist/spectre-build-guide"
           }
         }
       },
       "damage": {
-        "score": 5,
-        "basis": "長所（強調）",
-        "note": "Strengths欄に、強調語付きで単体火力の高さが挙げられている。資料はEndgameのPowered Zealotスペクター版（旧パッチ対応・2026年6月24日更新）で、同じ記述はボスの根拠にも使用。",
-        "quote": "Incredible single target damage.",
-        "source": "https://www.poe-vault.com/poe2/witch/infernalist/spectre-build-guide",
-        "sourceName": "PoE Vault: Infernalist Spectre Build Guide",
-        "checkedAt": "2026-09-28"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "旧型はMaxroll引退、現行型はA評価。強調表現の旧評価は保守的に下げる。",
+        "quote": "Melts bosses",
+        "score": 4,
+        "source": "https://mobalytics.gg/poe-2/profile/mynriath-m7jxeb/builds/72fdae08-0bd0-4015-a201-a2cefbd453d9",
+        "sourceName": "Mobalytics: Infernalist Commander (1.0)"
       },
       "defense": {
-        "score": 5,
-        "basis": "長所（強調）",
-        "quote": "a purely Energy Shield focused defense that will let you absorb large hits and recover with rapid Recharge Delay and Recharge Rate. ／ the build should feel very durable.",
-        "source": "https://www.poe-vault.com/poe2/witch/infernalist/spectre-build-guide",
-        "sourceName": "PoE Vault: Infernalist Spectre Build Guide",
-        "checkedAt": "2026-09-28",
-        "note": "本文（Build MechanicsとAscendancyの説明）で、大きな被弾に耐えてESを素早く回復できること、ビルドが「very durable」に感じられることを長所として説明している（長所欄ではなく本文の記述）。資料はEndgameのPowered Zealotスペクター版で旧パッチ対応。"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "生存力は高いがAct3までボスが荒いという弱点もあり保守的に評価。",
+        "quote": "High survivability",
+        "score": 4,
+        "source": "https://mobalytics.gg/poe-2/profile/mynriath-m7jxeb/builds/72fdae08-0bd0-4015-a201-a2cefbd453d9",
+        "sourceName": "Mobalytics: Infernalist Commander (1.0)"
       },
       "mapping": {
-        "score": 3,
         "basis": "長所と短所が両方",
-        "note": "ThyのSSF Minion Infernalistガイド（旧パッチ、2026年9月4日更新）は、マップ処理とボス戦を両立することを長所に挙げる一方、他の多くのビルドより遅いこととミニオンの追従の遅れを短所としています。この育成・SSFルートについての作者の評価です。",
-        "quote": "clears maps and melts bosses / Slower than most builds",
-        "source": "https://mobalytics.gg/poe-2/builds/thyworm-infernalist-leveling",
-        "sourceName": "Mobalytics: Thy's Detailed SSF Minion Infernalist Guide for 旧パッチ",
-        "checkedAt": "2026-10-06"
+        "checkedAt": "2026-12-15",
+        "note": "速度は平均という記述のため並のまま。",
+        "quote": "one-button clear",
+        "score": 3,
+        "source": "https://mobalytics.gg/poe-2/profile/mynriath-m7jxeb/builds/72fdae08-0bd0-4015-a201-a2cefbd453d9",
+        "sourceName": "Mobalytics: Infernalist Commander (1.0)"
       },
       "boss": {
-        "score": 5,
-        "basis": "長所（強調）",
-        "note": "Strengths欄に、強調語付きで単体火力の高さが挙げられている（同じ記述は火力の根拠にも使用。資料は旧パッチ対応）。",
-        "quote": "Incredible single target damage.",
-        "source": "https://www.poe-vault.com/poe2/witch/infernalist/spectre-build-guide",
-        "sourceName": "PoE Vault: Infernalist Spectre Build Guide",
-        "checkedAt": "2026-09-28"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "ボス火力は高いが単体は複数ボタンのため保守的に評価。",
+        "quote": "Melts bosses",
+        "score": 4,
+        "source": "https://mobalytics.gg/poe-2/profile/mynriath-m7jxeb/builds/72fdae08-0bd0-4015-a201-a2cefbd453d9",
+        "sourceName": "Mobalytics: Infernalist Commander (1.0)"
       }
     },
     "practicalGuide": {
@@ -5891,14 +5858,14 @@
     "className": "ドルイド",
     "ascendancy": "オラクル",
     "version": "1.0",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "status": "verified",
     "mainSkill": "エンタングル（Entangle） / スラッシングヴァイン（Thrashing Vines）",
     "beginnerRating": 3,
-    "damageRating": 2,
+    "damageRating": 3,
     "defenseRating": 3,
     "mappingRating": 4,
-    "bossRating": 2,
+    "bossRating": 3,
     "difficulty": "主力はLv1から継続、サンダーストームは手動で植物に重ねる運用",
     "budget": "固定価格なし",
     "leagueStarter": true,
@@ -6079,7 +6046,7 @@
     ],
     "audience": "Lv1から同じ主力を使い、少ない基本操作で植物ビルドを育てたい初心者",
     "ratingEvidence": {
-      "checkedAt": "2026-10-04",
+      "checkedAt": "2026-12-15",
       "beginner": {
         "checks": {
           "earlyMainSkill": true,
@@ -6101,43 +6068,47 @@
         }
       },
       "damage": {
-        "score": 2,
-        "basis": "短所",
-        "quote": "瞬間火力は低め",
-        "source": "https://gamerch.com/poe2/954990",
-        "sourceName": "Gamerch: プラントオラクルビルドの評価と解説",
-        "checkedAt": "2026-09-28",
-        "note": "短所欄に瞬間火力の低さが挙げられている（同じ欄に「動き回るボスにダメージが入りづらい」もある）。火力の長所としての記述は確認できなかった。"
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "4リストA。旧根拠の低評価は1.0材料より低すぎるため上げるが最上級にはしない。",
+        "quote": "one-button mapping",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/plants-oracle-build/",
+        "sourceName": "ConquestCapped: Plants Oracle (1.0)"
       },
       "defense": {
-        "score": 3,
         "basis": "長所と短所が両方",
-        "quote": "Energy Shield Defense ／ Defense is Gear Dependent",
-        "source": "https://mobalytics.gg/poe-2/builds/plant-druid-oracle-endgame-guide",
-        "sourceName": "Mobalytics: Raxx's 0.5.5 Plant Oracle Druid Endgame Build Guide",
-        "checkedAt": "2026-10-04",
-        "note": "Raxx氏のEndgameガイド（0.5.5・2026年9月3日更新）の長所欄にエナジーシールドによる防御、短所欄に「防御は装備次第」と「混沌耐性が必要」が挙げられている。"
+        "checkedAt": "2026-12-15",
+        "note": "防御は装備依存で並のまま。",
+        "quote": "one-button mapping",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/plants-oracle-build/",
+        "sourceName": "ConquestCapped: Plants Oracle (1.0)"
       },
       "mapping": {
-        "score": 4,
         "basis": "長所",
-        "quote": "Easy Map Clear",
-        "source": "https://maxroll.gg/poe2/build-guides/entangle-oracle-build-guide",
-        "sourceName": "Maxroll: Entangle Oracle Build Guide",
-        "checkedAt": "2026-09-28",
-        "note": "長所にマップ殲滅の容易さが挙げられている。Gamerchも長所に「パック処理能力が高い」を挙げている。"
+        "checkedAt": "2026-12-15",
+        "note": "Lv1から周回できる殲滅を根拠に維持。",
+        "quote": "one-button mapping",
+        "score": 4,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/plants-oracle-build/",
+        "sourceName": "ConquestCapped: Plants Oracle (1.0)"
       },
       "boss": {
-        "score": 2,
-        "basis": "短所",
-        "quote": "Pinnacles Require Investment",
-        "source": "https://maxroll.gg/poe2/build-guides/entangle-oracle-build-guide",
-        "sourceName": "Maxroll: Entangle Oracle Build Guide",
-        "checkedAt": "2026-09-28",
-        "note": "短所に「最上位ボスには装備投資が必要」とある。Gamerchも短所に「動き回るボスにダメージが入りづらい」を挙げている。"
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "ボス対応の記述を根拠に上げる。マナとチャネル中の無防備が弱点。",
+        "quote": "one-button mapping",
+        "score": 3,
+        "source": "https://exiledascendants.com/poe2/leveling-guides/druid-oracle-plants",
+        "sourceName": "Exiled Ascendants: Plants Oracle (1.0)"
       }
     },
     "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
       {
         "date": "2026-09-28",
         "summary": "Maxroll（0.5.5）とGamerch（9月18日更新）を確認。火力を未評価→2/5（瞬間火力は低め）、初心者向けを2→3（操作が少ない）に更新。装備優先度を部位別に具体化し、長所・短所を追加。「Atalui's Bloodlettingはユニークアイテム」という誤記を修正（サポートジェム）。耐久は根拠となる記述がなく未評価のまま。"
@@ -6182,10 +6153,10 @@
     "status": "verified",
     "mainSkill": "グリムピラー（Grim Pillars）をスペルトーテム（Spell Totem）で詠唱",
     "beginnerRating": 3,
-    "damageRating": 4,
+    "damageRating": 2,
     "defenseRating": 3,
-    "mappingRating": 4,
-    "bossRating": 4,
+    "mappingRating": 2,
+    "bossRating": 2,
     "difficulty": "中（植物育成からトーテムへ移行し、スピリット・マナ・ジェムレベルを管理する。1.0の弱体化でリーグスタートとしての推奨度は下がった）",
     "budget": "固定価格なし",
     "leagueStarter": true,
@@ -6397,8 +6368,8 @@
         "checks": {
           "earlyMainSkill": false,
           "moderateOperation": true,
-          "noDodgeRequirement": true,
-          "ssfConfirmed": false
+          "ssfConfirmed": false,
+          "noDodgeRequirement": true
         },
         "note": "植物での育成とトーテムへの移行、スピリット・マナ・ジェムレベルの管理が必要なため earlyMainSkill は加点しない。1.0の弱体化でリーグスタートとしての推奨度は下がった。",
         "score": 3,
@@ -6414,41 +6385,41 @@
         }
       },
       "boss": {
-        "basis": "長所",
-        "checkedAt": "2026-11-25",
-        "note": "単体火力は長所として明記されていたが、1.0で柱の本数・詠唱時間・ダメージが弱体化されたため、0.5.5時点の評価どおりにはならない。最上位帯はヴォラナの包囲（Vorana's Siege）やES移行などの投資が前提になる。",
-        "quote": "BIG single target damage",
-        "score": 4,
-        "source": "https://odealo.com/articles/grim-pillars-totem-oracle-poe-2-build",
-        "sourceName": "Odealo: Grim Pillars Spell Totem Oracle Build"
+        "basis": "短所",
+        "checkedAt": "2026-12-15",
+        "note": "ボス火力の長所記述が確認できない。",
+        "quote": "Retired",
+        "score": 2,
+        "source": "https://gearpoint.pro/guides/path-of-exile-2/grim-pillars-oracle-league-starter",
+        "sourceName": "GearPoint: Grim Pillars Oracle (1.0)"
       },
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-12-15",
       "damage": {
-        "basis": "長所",
-        "checkedAt": "2026-11-25",
-        "note": "Odealoの長所欄に単体火力の大きさが挙げられていたが、1.0の弱体化（柱8→5本、詠唱0.70→1.00秒、ダメージ減）で火力は下がった。補填としてスペルトーテム（Spell Totem）のパワーチャージ消費あたり20% moreと、ハーモニーウィズイン（Harmony Within）のコスト効率+50%がある。",
-        "quote": "BIG single target damage",
-        "score": 4,
-        "source": "https://odealo.com/articles/grim-pillars-totem-oracle-poe-2-build",
-        "sourceName": "Odealo: Grim Pillars Spell Totem Oracle Build"
+        "basis": "短所",
+        "checkedAt": "2026-12-15",
+        "note": "Maxroll引退。柱の本数・詠唱・噴出の弱体化で火力の長所記述が確認できない。",
+        "quote": "Retired",
+        "score": 2,
+        "source": "https://gearpoint.pro/guides/path-of-exile-2/grim-pillars-oracle-league-starter",
+        "sourceName": "GearPoint: Grim Pillars Oracle (1.0)"
       },
       "defense": {
         "basis": "長所と短所が両方",
-        "checkedAt": "2026-11-25",
-        "note": "トーテム任せで安全に戦える一方、ライフ型は後半に一撃死があり、防御の完成にはES／カオスイノキュレーション（Chaos Inoculation）への移行と装備投資が必要（ミラー）。防御は装備依存。",
-        "quote": "Safe totem playstyle",
+        "checkedAt": "2026-12-15",
+        "note": "防御と安さは1.0でも長所として残るため並を維持。",
+        "quote": "SSF viable",
         "score": 3,
-        "source": "https://odealo.com/articles/grim-pillars-totem-oracle-poe-2-build",
-        "sourceName": "Odealo: Grim Pillars Spell Totem Oracle Build"
+        "source": "https://gearpoint.pro/guides/path-of-exile-2/grim-pillars-oracle-league-starter",
+        "sourceName": "GearPoint: Grim Pillars Oracle (1.0)"
       },
       "mapping": {
-        "basis": "長所",
-        "checkedAt": "2026-11-25",
-        "note": "Odealoの長所欄に殲滅力の高さが挙げられている。1.0では柱が5本になり詠唱も遅くなったため、殲滅の体感は0.5.5時点より落ちる。",
-        "quote": "Great clear",
-        "score": 4,
-        "source": "https://odealo.com/articles/grim-pillars-totem-oracle-poe-2-build",
-        "sourceName": "Odealo: Grim Pillars Spell Totem Oracle Build"
+        "basis": "短所",
+        "checkedAt": "2026-12-15",
+        "note": "周回の長所記述が1.0材料で確認できない。",
+        "quote": "Retired",
+        "score": 2,
+        "source": "https://poe2.mgn.gg/grim-pillars-oracle-build",
+        "sourceName": "poe2.mgn.gg: Grim Pillars Oracle"
       }
     },
     "mainSkillTiming": {
@@ -6459,6 +6430,10 @@
       "source": "https://gearpoint.pro/guides/path-of-exile-2/grim-pillars-oracle-league-starter"
     },
     "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
       {
         "date": "2026-11-25",
         "summary": "新規下書きを作成（未公開）。Palsteron氏のMaxrollガイドをミラー（kami-labs）経由で確認し、Odealoの長所・短所、poe2db日本語版の名称・数値で裏取りした。Maxroll本文はHTTP 403で直接確認できていないため、その旨を出典に明記している。"
@@ -6483,14 +6458,14 @@
     "className": "ウィッチ",
     "ascendancy": "リッチ",
     "version": "1.0",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "status": "verified",
     "mainSkill": "エッセンスドレイン（Essence Drain）＋コンテージョン（Contagion）",
     "beginnerRating": 5,
-    "damageRating": 2,
-    "defenseRating": 3,
+    "damageRating": 3,
+    "defenseRating": 4,
     "mappingRating": 5,
-    "bossRating": 2,
+    "bossRating": 3,
     "difficulty": "低〜中（マナ管理あり）",
     "budget": "固定価格なし",
     "leagueStarter": true,
@@ -6666,6 +6641,10 @@
     "audience": "遠距離から継続ダメージを広げ、段階別にEndgameへ進みたい初心者",
     "changeHistory": [
       {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
+      {
         "date": "2026-09-28",
         "summary": "Gamerch（混沌リッチ、0.5.5対応）を確認。ボスを未評価→2/5（「対単体は微妙」）に更新。"
       },
@@ -6691,7 +6670,7 @@
       }
     ],
     "ratingEvidence": {
-      "checkedAt": "2026-09-28",
+      "checkedAt": "2026-12-15",
       "beginner": {
         "checks": {
           "earlyMainSkill": true,
@@ -6699,12 +6678,15 @@
           "ssfConfirmed": true,
           "noDodgeRequirement": true
         },
-        "underReview": true,
         "note": "掲載ルートの原典DEADRABB1T（旧パッチ、2026年9月27日更新）は操作の簡潔さを長所に挙げています。序盤から主力を使う条件とあわせ、確認できた範囲を根拠にしています。SSFに関するMaxrollの記述は従来の確認記録であり、今回の監査では原文を再取得できていません。（旧パッチ時点の評価）",
         "score": 5,
         "verifiedChecks": {
           "earlyMainSkill": {
             "basis": "元ガイドの序盤構成に掲載された「Contagion。単体はVolcanoからEssence Drainへ移行」を参照",
+            "source": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit"
+          },
+          "moderateOperation": {
+            "basis": "DEADRABB1TのED Contagion Lichガイド（旧パッチ、2026年9月27日更新）のStrengths欄に「Simplicity」と明記。",
             "source": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit"
           },
           "ssfConfirmed": {
@@ -6714,48 +6696,44 @@
           "noDodgeRequirement": {
             "basis": "PoE VaultのStrengths欄に「Safe, ranged playstyle.」と明記",
             "source": "https://www.poe-vault.com/poe2/witch/lich/chaos-leveling-build"
-          },
-          "moderateOperation": {
-            "basis": "DEADRABB1TのED Contagion Lichガイド（旧パッチ、2026年9月27日更新）のStrengths欄に「Simplicity」と明記。",
-            "source": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit"
           }
         }
       },
       "damage": {
-        "score": 2,
-        "basis": "短所",
-        "quote": "Damage output is highly dependent on obtaining/crafting a decent weapon. / Damage Over Time needs to ramp up.",
-        "source": "https://www.poe-vault.com/poe2/witch/lich/chaos-leveling-build",
-        "sourceName": "PoE Vault: Witch Chaos Leveling Build",
-        "checkedAt": "2026-09-28",
-        "note": "Weaknesses欄に、火力が武器に大きく依存することと、継続ダメージの立ち上がりに時間がかかることが挙げられている。火力の長所としての記述は確認できなかった。資料は育成用（0.5.1対応）。"
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "持続火力は高いが瞬間火力型ではないため並へ上げる。",
+        "quote": "amazing clearing",
+        "score": 3,
+        "source": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit",
+        "sourceName": "Mobalytics: Chaos DoT Lich (1.0)"
       },
       "defense": {
-        "score": 3,
-        "basis": "長所と短所が両方",
-        "quote": "Large ES Pool / Don't Get Hit Playstyle",
-        "source": "https://maxroll.gg/poe2/build-guides/essence-drain-lich-build-guide",
-        "sourceName": "Maxroll: Essence Drain Lich Build Guide",
-        "checkedAt": "2026-09-28",
-        "note": "長所に大きなES、短所に「被弾しない立ち回りが前提」とある。"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "耐久は高いが序盤の脆さの報告と食い違うため最上級にはしない。",
+        "quote": "extremely Tanky",
+        "score": 4,
+        "source": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit",
+        "sourceName": "Mobalytics: Chaos DoT Lich (1.0)"
       },
       "mapping": {
-        "score": 5,
         "basis": "長所（強調）",
-        "quote": "Amazing AoE Clear",
-        "source": "https://maxroll.gg/poe2/build-guides/essence-drain-lich-build-guide",
-        "sourceName": "Maxroll: Essence Drain Lich Build Guide",
-        "checkedAt": "2026-09-28",
-        "note": "長所で範囲殲滅が強調されている。PoE Vaultも長所に「Fantastic and satisfying clear」を挙げている。"
+        "checkedAt": "2026-12-15",
+        "note": "殲滅は複数材料で最上級評価。ラダーでも構成一致率が高い。",
+        "quote": "amazing clearing",
+        "score": 5,
+        "source": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit",
+        "sourceName": "Mobalytics: Chaos DoT Lich (1.0)"
       },
       "boss": {
-        "score": 2,
-        "basis": "短所",
-        "quote": "対単体は微妙だが、集団にはかなり強い",
-        "source": "https://gamerch.com/poe2/914451",
-        "sourceName": "Gamerch: 混沌リッチの装備とツリー",
-        "checkedAt": "2026-09-28",
-        "note": "評価欄で、集団戦の強さと対比して単体戦が「微妙」とされている（旧パッチ対応、2026年9月18日更新）。同じページの短所に「スケーリングと瞬間火力は控えめ」、星評価も「ボス攻略★☆☆」。"
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "ボスは持続火力で対応できるが最上級評価ではない。",
+        "quote": "extremely Tanky",
+        "score": 3,
+        "source": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit",
+        "sourceName": "Mobalytics: Chaos DoT Lich (1.0)"
       }
     }
   },
@@ -6769,14 +6747,14 @@
     "className": "マーセナリー",
     "ascendancy": "ジェムリング・リージョネア",
     "version": "1.0",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "status": "verified",
     "mainSkill": "エクスプローシブグレネード（Explosive Grenade）",
     "beginnerRating": 3,
-    "damageRating": 4,
+    "damageRating": 3,
     "defenseRating": 3,
-    "mappingRating": 4,
-    "bossRating": 4,
+    "mappingRating": 3,
+    "bossRating": 3,
     "difficulty": "中（複数グレネードの起爆順）",
     "budget": "固定価格なし",
     "leagueStarter": true,
@@ -6950,7 +6928,7 @@
     ],
     "audience": "遠距離からグレネードを使い、同じ攻撃軸でLv1から進めたい初心者",
     "ratingEvidence": {
-      "checkedAt": "2026-09-28",
+      "checkedAt": "2026-12-15",
       "beginner": {
         "checks": {
           "earlyMainSkill": true,
@@ -6965,10 +6943,6 @@
             "basis": "元ガイドの序盤構成に掲載された「Explosive Grenade。補助にFrost BombとFlash Grenade」を参照",
             "source": "https://mobalytics.gg/poe-2/builds/deadrabbit-grenades-gemling-league-starter"
           },
-          "moderateOperation": {
-            "basis": "PoE Vaultの別構成（0.5）はOil Grenade＋Explosive Grenadeの周回が1〜2ボタンと説明。掲載するDEADRABB1Tの育成ルート全体やボス操作の簡単さを確認した根拠ではない。",
-            "source": "https://www.poe-vault.com/poe2/mercenary/gemling-legionnaire/grenadier-build-guide"
-          },
           "noDodgeRequirement": {
             "basis": "掲載ルートのDEADRABB1T原典（旧パッチ、2026年9月22日更新）が長所に「Fast and Tanky」と明記。防御の長所を紹介した作者の評価で、被弾不要・不死身という意味ではない。",
             "source": "https://mobalytics.gg/poe-2/builds/deadrabbit-grenades-gemling-league-starter"
@@ -6976,43 +6950,47 @@
         }
       },
       "damage": {
-        "score": 4,
-        "basis": "長所",
-        "quote": "High Single Target Damage",
-        "source": "https://maxroll.gg/poe2/build-guides/explosive-grenade-gas-grenade-mercenary-leveling-build-guide",
-        "sourceName": "Maxroll: Explosive Grenade Gas Grenade Mercenary Leveling Build Guide",
-        "checkedAt": "2026-09-26",
-        "note": "長所に単体火力の高さが挙げられている（短所の「Delayed Damage」は火力の量ではなく発生の遅れ）。"
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "ジェムリングS評価は別型のもので、本型の1.0実走裏付けは薄いため保守的に評価。",
+        "quote": "enormous damage",
+        "score": 3,
+        "source": "https://guides-factory.com/guides/poe2-gemling-grenade-build",
+        "sourceName": "Guides Factory: Grenade Gemling"
       },
       "defense": {
-        "score": 3,
         "basis": "長所と短所が両方",
-        "quote": "Don't Get Hit Playstyle",
-        "source": "https://maxroll.gg/poe2/build-guides/explosive-grenade-gas-grenade-mercenary-leveling-build-guide",
-        "sourceName": "Maxroll: Explosive Grenade Gas Grenade Mercenary Leveling Build Guide",
-        "checkedAt": "2026-09-26",
-        "note": "引用はMaxrollの育成ガイドの短所です。一方、掲載ルートの原典DEADRABB1Tは耐久を長所に挙げ、別構成のPoE Vaultも防御上の長所を記載しています。段階・構成で評価が異なり、掲載ルート全体の耐久が低いと断定する根拠にはなりません。Maxroll原文は今回再取得できていません。"
+        "checkedAt": "2026-12-15",
+        "note": "長所記述は開始前寄りの材料のため保守的に評価。",
+        "quote": "enormous damage, tanky, fast, easy",
+        "score": 3,
+        "source": "https://mobalytics.gg/poe-2/builds/grenade-gemling-leveling-and-endgame",
+        "sourceName": "Mobalytics: Grenade Gemling"
       },
       "mapping": {
-        "score": 4,
-        "basis": "長所",
-        "quote": "Easy 1/2 button clear with Oil Grenade and Explosive Grenade.",
-        "source": "https://www.poe-vault.com/poe2/mercenary/gemling-legionnaire/grenadier-build-guide",
-        "sourceName": "PoE Vault: Grenadier Gemling Legionnaire Build Guide",
-        "checkedAt": "2026-09-28",
-        "note": "PoE Vaultの別構成（KingdomTwelve、0.5、2026年7月15日更新）の周回操作についての記述。掲載するDEADRABB1Tの各育成段階へ、そのまま適用する根拠にはしていません。"
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "殲滅の1.0実走裏付けが薄いため保守的に評価。",
+        "quote": "fast",
+        "score": 3,
+        "source": "https://mobalytics.gg/poe-2/builds/grenade-gemling-leveling-and-endgame",
+        "sourceName": "Mobalytics: Grenade Gemling"
       },
       "boss": {
-        "score": 4,
-        "basis": "長所",
-        "quote": "High Single Target Damage",
-        "source": "https://maxroll.gg/poe2/build-guides/explosive-grenade-gas-grenade-mercenary-leveling-build-guide",
-        "sourceName": "Maxroll: Explosive Grenade Gas Grenade Mercenary Leveling Build Guide",
-        "checkedAt": "2026-09-26",
-        "note": "長所に単体火力の高さが挙げられている。"
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "旧評価は1.0更新待ち警告付きガイドのもので、そのまま使えないため保守的に評価。",
+        "quote": "one-shot bosses",
+        "score": 3,
+        "source": "https://www.poe-vault.com/poe2/mercenary/gemling-legionnaire/grenadier-build-guide",
+        "sourceName": "PoE Vault: Grenadier (1.0 update pending)"
       }
     },
     "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
       {
         "date": "2026-09-28",
         "summary": "PoE Vault（Grenadier、0.5）・aoeah（0.5.5）・Maxroll（0.5.5）を確認。周回を未評価→4/5（1〜2ボタンで簡単に殲滅）に更新。SSFでArbiterまでテスト済みと明記されていたためSSF可に変更し、初心者向けを2→4（操作が簡単・SSF）に更新。"
@@ -7052,14 +7030,14 @@
     "className": "ハントレス",
     "ascendancy": "スピリットウォーカー",
     "version": "1.0",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "status": "verified",
     "mainSkill": "ツイスター（Twister）",
     "beginnerRating": 2,
-    "damageRating": 4,
+    "damageRating": 2,
     "defenseRating": 2,
-    "mappingRating": 5,
-    "bossRating": 4,
+    "mappingRating": 3,
+    "bossRating": 2,
     "difficulty": "中（武器セット2種の役割分担と連携操作）",
     "budget": "固定価格なし",
     "leagueStarter": true,
@@ -7233,7 +7211,7 @@
     ],
     "audience": "必須ユニークなしで始め、ツイスターによる範囲周回を段階的に育てたい人",
     "ratingEvidence": {
-      "checkedAt": "2026-09-28",
+      "checkedAt": "2026-12-15",
       "beginner": {
         "checks": {
           "earlyMainSkill": true,
@@ -7251,40 +7229,40 @@
         }
       },
       "damage": {
-        "score": 4,
-        "basis": "長所",
-        "quote": "Big Single Target",
-        "source": "https://maxroll.gg/poe2/build-guides/spirit-walker-twisters",
-        "sourceName": "Maxroll: Spirit Walker Twisters Build Guide",
-        "checkedAt": "2026-09-27",
-        "note": "Pros欄に単体火力の高さが挙げられている（同じ記述はボスの根拠にも使用）。"
+        "basis": "短所",
+        "checkedAt": "2026-12-15",
+        "note": "Maxroll引退。数値弱体化とヒット間隔悪化で火力の長所記述が確認できない。",
+        "quote": "65-171%",
+        "score": 2,
+        "source": "https://www.gamesnews.gg/guides/poe-2-league-starter-builds-1-0-tier-list-budget",
+        "sourceName": "GamesNews: Maxroll 1.0 Tier List"
       },
       "defense": {
-        "score": 2,
         "basis": "短所",
-        "quote": "Can be vulnerable due to long setup time for damage",
-        "source": "https://maxroll.gg/poe2/build-guides/spirit-walker-twisters",
-        "sourceName": "Maxroll: Spirit Walker Twisters Build Guide",
-        "checkedAt": "2026-09-27",
-        "note": "Cons欄に、火力を出すまでの準備時間が長く隙が生まれるとの記述がある。"
+        "checkedAt": "2026-12-15",
+        "note": "防御の長所記述が確認できない。",
+        "quote": "Retired",
+        "score": 2,
+        "source": "https://metaroad.gg/poe2/meta/poe2-1-0-league-starter-tier-list",
+        "sourceName": "MetaRoad: 1.0 Tier List Aggregate"
       },
       "mapping": {
-        "score": 5,
-        "basis": "長所（強調）",
-        "quote": "This build can clear maps incredibly fast",
-        "source": "https://pathofexile.gg/spirit-walker-elemental-twister-build/",
-        "sourceName": "Path of Exile 2 Guide: Spirit Walker Elemental Twister Build",
-        "checkedAt": "2026-09-26",
-        "note": "マップ周回の速さが強調されている（資料は0.5時点・2026-07-17公開）。"
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "周回が完全に死んだ証拠もないため並寄りに残す。",
+        "quote": "65-171%",
+        "score": 3,
+        "source": "https://www.gamesnews.gg/guides/poe-2-league-starter-builds-1-0-tier-list-budget",
+        "sourceName": "GamesNews: Maxroll 1.0 Tier List"
       },
       "boss": {
-        "score": 4,
-        "basis": "長所",
-        "quote": "Big Single Target",
-        "source": "https://maxroll.gg/poe2/build-guides/spirit-walker-twisters",
-        "sourceName": "Maxroll: Spirit Walker Twisters Build Guide",
-        "checkedAt": "2026-09-27",
-        "note": "Pros欄に単体火力の高さが挙げられている（同じ記述は火力の根拠にも使用）。"
+        "basis": "短所",
+        "checkedAt": "2026-12-15",
+        "note": "ボス火力の長所記述が確認できない。",
+        "quote": "65-171%",
+        "score": 2,
+        "source": "https://www.gamesnews.gg/guides/poe-2-league-starter-builds-1-0-tier-list-budget",
+        "sourceName": "GamesNews: Maxroll 1.0 Tier List"
       }
     },
     "reviewedFacts": {
@@ -7293,6 +7271,10 @@
       "checkedAt": "2026-12-14"
     },
     "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
       {
         "date": "2026-09-28",
         "summary": "SSF可の基準を「資料がSSF向けと明記している場合」に統一。Maxrollの「ユニーク不要」だけではSSF可としないため、SSF可を外し初心者向け評価を3→2に変更。"
@@ -7325,14 +7307,14 @@
     "className": "ソーサレス",
     "ascendancy": "ストームウィーバー",
     "version": "1.0",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "status": "verified",
     "mainSkill": "スパーク（Spark）＋オーブオブストーム（Orb of Storms）",
     "beginnerRating": 3,
     "damageRating": 3,
-    "defenseRating": 4,
+    "defenseRating": 3,
     "mappingRating": 4,
-    "bossRating": 4,
+    "bossRating": 3,
     "difficulty": "主力はLv1から継続。ボスは補助スキルを順に使う複数ボタン",
     "budget": "固定価格なし",
     "leagueStarter": true,
@@ -7506,7 +7488,7 @@
     ],
     "audience": "Lv1から同じ魔法を撃ち続け、感電とマナ維持で伸ばしたい人",
     "ratingEvidence": {
-      "checkedAt": "2026-10-03",
+      "checkedAt": "2026-12-15",
       "beginner": {
         "checks": {
           "earlyMainSkill": true,
@@ -7528,40 +7510,40 @@
         }
       },
       "damage": {
-        "score": 3,
         "basis": "長所と短所が両方",
-        "quote": "Spark bounces off walls to deal high single-target damage to quickly kill bosses. ／ Less damage output than Ice Nova or Arc builds.",
-        "source": "https://www.poe-vault.com/poe2/sorceress/stormweaver/spark-leveling-build",
-        "sourceName": "PoE Vault: Spark Sorceress or Witch Leveling Build",
-        "checkedAt": "2026-10-03",
-        "note": "育成ガイドのStrengths欄に壁で跳ね返るSparkの高い単体火力、Weaknesses欄にIce NovaやArcのビルドより火力が低いことが挙げられている（キャンペーン中の記述。同じ長所の記述はボスの根拠にも使用）。"
+        "checkedAt": "2026-12-15",
+        "note": "5リスト全てB。火力は並のまま。",
+        "quote": "B Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/spark-comet-stormweaver-build/",
+        "sourceName": "ConquestCapped: Spark Stormweaver (1.0)"
       },
       "defense": {
-        "score": 4,
-        "basis": "長所",
-        "quote": "This Mana Stacking Stormweaver can easily reach 5,000+ Mana, scaling all the way to 8,000–10,000 Mana with higher investment, making the build incredibly tanky.",
-        "source": "https://www.poe-vault.com/poe2/sorceress/stormweaver/spark-comet-stormweaver-mana-stacking-endgame-build",
-        "sourceName": "PoE Vault: Spark Comet Stormweaver Mana Stacking Endgame Build",
-        "checkedAt": "2026-10-03",
-        "note": "Endgameガイドの導入で、最大マナを積むことで非常に硬くなると説明されている。最大マナ5,000以上（Endgame構成は下の段階別手順を参照）の完成形が前提で、キャンペーン中の耐久を示す記述ではない。"
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "旧根拠の完成形前提は1.0材料で裏付けが弱いため下げる。",
+        "quote": "B Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/spark-comet-stormweaver-build/",
+        "sourceName": "ConquestCapped: Spark Stormweaver (1.0)"
       },
       "mapping": {
-        "score": 4,
         "basis": "長所",
-        "quote": "Despite its simple skill set, it clears maps very quickly without requiring perfect aim.",
-        "source": "https://pathofexile.gg/stormweaver-coc-comet-spark-build/",
-        "sourceName": "Path of Exile 2 Guide: Stormweaver - CoC Comet Spark Build",
-        "checkedAt": "2026-10-03",
-        "note": "スキル構成が簡単なうえ、狙いを正確に付けなくてもマップを素早く殲滅できると説明されている（資料は2026-07-17公開）。"
+        "checkedAt": "2026-12-15",
+        "note": "殲滅は複数材料で高評価のため維持。",
+        "quote": "B Tier",
+        "score": 4,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/spark-comet-stormweaver-build/",
+        "sourceName": "ConquestCapped: Spark Stormweaver (1.0)"
       },
       "boss": {
-        "score": 4,
-        "basis": "長所",
-        "quote": "Spark bounces off walls to deal high single-target damage to quickly kill bosses.",
-        "source": "https://www.poe-vault.com/poe2/sorceress/stormweaver/spark-leveling-build",
-        "sourceName": "PoE Vault: Spark Sorceress or Witch Leveling Build",
-        "checkedAt": "2026-10-03",
-        "note": "育成ガイドのStrengths欄に、壁で跳ね返るSparkの単体火力でボスを素早く倒せるとある。同じ資料のWeaknesses欄には、ボス戦が複数ボタンの手順になることも挙げられている。"
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "単体はヒット間隔で低下。別構成の評価は流用しない。",
+        "quote": "B Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/spark-comet-stormweaver-build/",
+        "sourceName": "ConquestCapped: Spark Stormweaver (1.0)"
       }
     },
     "reviewedFacts": {
@@ -7572,6 +7554,10 @@
       "checkedAt": "2026-10-03"
     },
     "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "評価の根拠を1.0の材料で見直しました。"
+      },
       {
         "date": "2026-10-03",
         "summary": "新規掲載。PoE Vault（0.5の育成・0.5.5のEndgame）とpathofexile.ggの段階別資料で、Lv1〜Endgameの手順を確認。"
@@ -7604,14 +7590,14 @@
     "className": "シャドウ",
     "ascendancy": "インフィルトレーター",
     "version": "1.0",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "status": "verified",
     "mainSkill": "シュラプネルトラップ（Shrapnel Trap）＋フリージングトラップ（Freezing Trap）",
-    "beginnerRating": null,
-    "damageRating": null,
-    "defenseRating": null,
-    "mappingRating": null,
-    "bossRating": null,
+    "beginnerRating": 2,
+    "damageRating": 4,
+    "defenseRating": 2,
+    "mappingRating": 3,
+    "bossRating": 4,
     "difficulty": "中〜高（操作ボタン多め・実プレイ未確認）",
     "budget": "固定価格なし",
     "leagueStarter": true,
@@ -7628,78 +7614,123 @@
     ],
     "levelingStages": [
       {
-        "label": "Lv1〜5",
-        "mainSkill": "シュラプネルトラップ（Shrapnel Trap）＋ヴァイパーストライク（Viper Strike）",
-        "supports": "原典のスキル一覧の並びによる整理で、段階ごとの全サポート対応は原典テキストからは読み取れていません。",
-        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみで、ノード名は読み取れていません。必要な能力値を取り、不要なら器用さを既定で取る案が原典にあります。",
-        "gearPriority": "攻撃への固定ダメージ（物理・属性のどちらでもDPSが高いもの）を最優先。ブーツは移動速度付きを最優先。",
+        "label": "Lv1〜10",
+        "mainSkill": "シュラプネルトラップ（Shrapnel Trap）＋フリージングトラップ（Freezing Trap）＋エセリアルナイフ（Ethereal Knives）",
+        "supports": "ブルータリティ I（Brutality I）→アイスバイト I（Ice Bite I）→コンセントレイテッドエリア（Concentrated Area）→エレメンタルアーマメント I（Elemental Armament I）の順が目安。余ったジェムでフロストボム（Frost Bomb）も作ります。",
+        "passivePriority": "Flow Like Water、Essence of the Stormから素直に伸ばし、Lv6以降はConcussive Attack、Flow Stateへ。能力値は装備の要求値に合わせ、迷ったら器用さ。",
+        "gearPriority": "攻撃への固定ダメージ（物理・属性のどちらでもDPSが高いもの）を最優先。ブーツは移動速度付き。Lv5で赤の谷の武器ラックからクレイ・トラップを拾い、変転・増強のオーブで強化する案があります。",
         "replaceGear": "固定ダメージの低い武器と、移動速度のないブーツを優先して交換。",
-        "caution": "序盤の主力は原典と開始後実走で表記が揺れるため、ゲーム内のジェム表示で確認してください。",
-        "transitionCondition": "Lv6到達。トラップを置いて戦う基本の形ができていること。",
+        "caution": "Lv6でコンカッシブトラップ（Concussive Trap）が入るまでは連携が未完成で、序盤ボスは置き罠とダガーの通常攻撃で削る形になります。遅く感じても異常ではありません。",
+        "transitionCondition": "Lv11到達。串刺し→凍結→凍結消費の順番でボス戦の型が使えていること。",
         "nowActions": [
+          "串刺し・凍結・凍結消費の順番を覚える",
           "攻撃への固定ダメージ付き装備を集める",
-          "移動速度付きブーツを探す",
-          "トラップを置く位置取りに慣れる"
+          "移動速度付きブーツを探す"
         ]
       },
       {
-        "label": "Lv6〜14",
-        "mainSkill": "フリージングトラップ（Freezing Trap）＋エセリアルナイフ（Ethereal Knives）＋ヴァイパーストライク（Viper Strike）",
-        "supports": "原典のスキル一覧の並びによる整理です。対応が読み取れない箇所は断定しません。",
-        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみです。必要な能力値を優先し、残りは器用さ寄りの案です。",
-        "gearPriority": "トラップ武器は物理ダメージ増加と固定物理ダメージを優先。手袋・指輪は攻撃への固定ダメージ、ブーツは移動速度を維持。",
-        "replaceGear": "Lv16の武器更新に向けて、資源（オーブ類）は温存する案が原典にあります。",
-        "caution": "ボタン数が増える区間です。無理に全スキルを使い分けず、主力2つに絞っても進められます。",
-        "transitionCondition": "Lv15到達。フリージングトラップで凍結させる連携が使えていること。",
+        "label": "Lv11〜20",
+        "mainSkill": "フリージングトラップ（Freezing Trap）＋コンカッシブトラップ（Concussive Trap）＋シュラプネルトラップ（Shrapnel Trap）",
+        "supports": "フリージングトラップにアイスバイト I、エレメンタルアーマメント I。コンカッシブトラップにコンセントレイテッドエリア。Lv14でサンダーストーム（Thunderstorm）を入れるとボスを濡らして凍結が速くなります。",
+        "passivePriority": "Concussive Attack、Flow Stateを土台に、Killer Instinct、Engineering Enigma、Specialty Sapperへ。Specialty Sapperは凍結の消費回数を1回増やす必須ノードです。",
+        "gearPriority": "Lv11で店売り・ドロップで最もDPSの高いクランピング・トラップへ乗り換え、ここには資源を使いません。Lv16が最初の大きな武器更新点で、アーン・トラップを6オプション・2ソケットまで仕上げる案があります。",
+        "replaceGear": "Lv16付近でトラップ武器を見直す。手袋・指輪は攻撃への固定ダメージ、ブーツは移動速度を維持。",
+        "caution": "凍結を確認する前にコンカッシブトラップを投げると本命の爆発が出ず、クールダウンだけが無駄になります。フリージングトラップ2つで凍らなければ串刺しを追加してください。",
+        "transitionCondition": "Lv21到達。Lv16の武器更新を済ませ、凍結してから投げる連携が安定していること。",
         "nowActions": [
-          "フリージングトラップの凍結連携を身につける",
-          "武器更新用の資源を温存する",
-          "ブーツの移動速度を維持する"
+          "Lv11で武器を乗り換え資源を温存する",
+          "Lv16でトラップ武器を大きく更新する",
+          "凍結を確認してから投げる癖を付ける"
         ]
       },
       {
-        "label": "Lv15〜30",
-        "mainSkill": "フロストボム（Frost Bomb）＋フリージングトラップ（Freezing Trap）＋エセリアルナイフ（Ethereal Knives）",
-        "supports": "原典のスキル一覧の並びによる整理です。",
-        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみです。アセンダンシーは原典案と実走主流で順序が分かれるため、本文の注意書きを確認してください。",
-        "gearPriority": "Lv16付近が武器の大きな更新点とされています。防具はライフと耐性を優先。",
-        "replaceGear": "Lv16付近でトラップ武器を見直す。耐性・ライフの不足する防具を交換。",
-        "caution": "アセンダンシー取得順は確定していません。原典案はExpert Planning先行、開始後実走の主流はTarget: The Lord's Labyrinth先行と報じられています。",
+        "label": "Lv21〜30",
+        "mainSkill": "フリージングトラップ（Freezing Trap）＋コンカッシブトラップ（Concussive Trap）＋フロストボム（Frost Bomb）",
+        "supports": "Lv22でサンダーストームをフリージングマーク（Freezing Mark）に替え、エレメンタルウィークネス（Elemental Weakness）を追加。雑魚補助にファイアトラップ（Fire Trap）＋ワイルドファイア（Wildfire）。エセリアルナイフは外して構いません。",
+        "passivePriority": "Catalytic Trigger、Essence of the Mountain、Mystic Stance、Step Like Mist。武器セットIは攻撃側、武器セットIIはシュラウド側へ振り分ける案があります。アセンダンシーはExpert Planning先行が実走の主流ですが、Target: The Lord's Labyrinth先行の案も報じられています。",
+        "gearPriority": "トラップ武器は物理ダメージ増加と固定物理ダメージを優先。防具はライフと耐性、ブーツは移動速度。フロストボムのジェムレベルは今いるエリア以上に保ちます。",
+        "replaceGear": "耐性・ライフの不足する防具を交換。店は1〜2レベルごとに確認し、固定ダメージ付き手袋・指輪を探します。",
+        "caution": "アセンダンシー取得順はガイドで分かれています。Expert Planningは全ての罠とシュラウドの使用回数を増やすため、最初に取る案が実走では主流です。",
         "transitionCondition": "Lv31到達。キャンペーン中盤を安定して進められていること。",
         "nowActions": [
-          "Lv16付近でトラップ武器を更新する",
+          "Lv22で補助スキルを入れ替える",
           "アセンダンシー取得順の両案を確認する",
           "ライフと耐性を整える"
         ]
       },
       {
-        "label": "Lv31〜51",
-        "mainSkill": "シュラプネルトラップ（Shrapnel Trap）＋フリージングトラップ（Freezing Trap）＋コンカッシブトラップ（Concussive Trap）",
-        "supports": "原典のスキル一覧の並びによる整理です。後半は弱体・マーク系やファイアトラップ、シュラウド、ダートトラップ等を加える構成とされています。",
-        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみです。ノード名は断定しません。",
-        "gearPriority": "トラップ武器は物理ダメージ増加、固定物理ダメージ、トラップスキルレベル、固定元素ダメージの順で優先。武器更新の目安はLv33・46付近とされています。",
-        "replaceGear": "武器はLv33・46付近で見直す。移動速度のないブーツ、耐性の不足する防具を交換。",
-        "caution": "串刺し→凍結・抽出→凍結消費の連携が軸です。操作が忙しくなるため、ボタン配置を先に決めてください。",
-        "transitionCondition": "Lv52到達。キャンペーン後半の連携が安定していること。",
+        "label": "Lv31〜40",
+        "mainSkill": "シュラプネルトラップ（Shrapnel Trap）＋フリージングトラップ（Freezing Trap）＋コンカッシブトラップ（Concussive Trap）＋デトネート（Detonate）",
+        "supports": "Lv31でデトネートを追加し、シュラウドにコンシール（Conceal）、フリージングトラップにディープフリーズ（Deep Freeze）。2回目の試練後はダートトラップにリビングライトニング II（Living Lightning II）、チェーン II（Chain II）、フォーク（Fork）。",
+        "passivePriority": "Dizzying Sweep、Devastating Devices、Clever Construction、Frantic Reach、Blighted Barbs。Clever Constructionはトラップスキルレベルと罠の上限を上げる必須ノードです。",
+        "gearPriority": "トラップ武器は物理ダメージ増加、固定物理ダメージ、トラップスキルレベル、固定元素ダメージの順。武器更新の目安はLv33付近で、鉄のルーンと品質まで仕上げます。",
+        "replaceGear": "Lv33付近で武器を見直す。移動速度のないブーツ、耐性の不足する防具を交換。",
+        "caution": "ボタンが増えて手が止まる区間です。雑魚はシュラウド＋フリージングトラップに絞り、デトネート連携はボスとレア敵だけに使うと操作量が半分になります。",
+        "transitionCondition": "Lv41到達。デトネート連携がボス戦で使えていること。",
         "nowActions": [
-          "串刺しと凍結の連携を安定させる",
-          "Lv33・46付近で武器を更新する",
+          "デトネート連携をボス戦で使う",
+          "Lv33付近で武器を更新する",
           "ボタン配置を決める"
         ]
       },
       {
-        "label": "Lv52〜序盤マップ",
+        "label": "Lv41〜キャンペーン終了",
         "mainSkill": "シュラプネルトラップ（Shrapnel Trap）＋フリージングトラップ（Freezing Trap）＋コンカッシブトラップ（Concussive Trap）＋ダートトラップ（Dart Trap）",
-        "supports": "原典のスキル一覧の並びによる整理です。クラスタートラップ等へ移る例も報じられています。",
-        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみです。エンドゲームのツリーは固まっていません。",
-        "gearPriority": "トラップ武器の物理ダメージとスキルレベルを優先。防具はライフ・耐性、ブーツは移動速度。",
-        "replaceGear": "火力が伸びない場合は武器を最優先で見直す。",
-        "caution": "エンドゲーム完成形ではありません。マップ周回速度への不満が報じられており、周回性能は未確認です。",
-        "transitionCondition": "序盤マップを回せること。ここから先は原典とラダーの更新を確認してください。",
+        "supports": "コンカッシブトラップにエレメンタルアーマメント II、エレメンタルフォーカス。Lv52でコールドアチューンメント（Cold Attunement）を追加し、ファイアトラップをナルトラップ（Null Trap）に替える形が安定します。",
+        "passivePriority": "Tenfold Attacks、Thin Ice、Heavy Frost、Blinding Strike、Stripped Defences、Overexposureへ伸ばし、凍結と曝露を底上げします。",
+        "gearPriority": "武器更新の目安はLv46付近。防具はライフ・耐性、ブーツは移動速度。耐性はキャンペーン中に75%へ無理に揃えず、ライフと火力を優先する案があります。",
+        "replaceGear": "Lv46付近で武器を見直す。火力が伸びない場合は武器を最優先で確認します。",
+        "caution": "エレクトロキューショントラップ等の追加は任意です。ボタン数が増えるため、余裕がある場合だけ入れてください。",
+        "transitionCondition": "キャンペーン終了。序盤マップへ入れる装備と連携が揃っていること。",
+        "nowActions": [
+          "Lv46付近で武器を更新する",
+          "Lv52でサポートを入れ替える",
+          "ライフと耐性を確認する"
+        ]
+      },
+      {
+        "label": "Mapping開始",
+        "mainSkill": "シュラプネルトラップ（Shrapnel Trap）＋フリージングトラップ（Freezing Trap）＋コンカッシブトラップ（Concussive Trap）＋ダートトラップ（Dart Trap）",
+        "supports": "キャンペーンの構成のままマップを回せます。クラスタートラップ（Cluster Trap）型は爆弾で串刺しを大量に重ねる発展形で、移行は串刺し型の装備が揃ったタイミングで構いません。",
+        "passivePriority": "3回目の試練はThe Grand Heist（串刺しの追加抽出と罠起動トーテム）がクラスタートラップ型と相性が良い選択です。クエスト報酬は武器セットパッシブポイントを常に取ります。",
+        "gearPriority": "トラップ武器の物理ダメージとスキルレベルを優先。防具はライフ・耐性、ブーツは移動速度。必須ユニークはありません。",
+        "replaceGear": "火力が伸びない場合は武器を最優先で見直す。耐性の種類が違う指輪を持ち、属性ボスで付け替える運用もあります。",
+        "caution": "マップ周回速度への不満が報じられており、周回性能はガイドの更新を確認してください。",
+        "transitionCondition": "序盤マップを回せること。クラスタートラップ型へ移るか判断できること。",
         "nowActions": [
           "序盤マップで連携の安定を確認する",
           "武器の物理ダメージを伸ばす",
+          "発展形への移行時期を判断する"
+        ]
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "クラスタートラップ（Cluster Trap）＋ダートトラップ（Dart Trap）＋フリージングトラップ（Freezing Trap）",
+        "supports": "クラスタートラップで串刺しを重ね、ダートトラップとリビングライトニング IIで抽出する回しが発展形です。コンカッシブトラップ型のまま進める形も報じられています。",
+        "passivePriority": "4回目の試練はTarget: Maligaro's Workshop（串刺しのスペクトラル化と神経毒）。3回目と入れ替える形も実走で使われています。防御を厚くしたい場合はStolen Sightも候補です。",
+        "gearPriority": "レア装備の合計値で判断し、ユニークは必須ではありません。Nightwalker、Goldrim、Foxshade等は拾えた場合の候補としてガイドに挙がっています。",
+        "replaceGear": "ライフ・耐性・移動速度の合計が下回るユニークへは替えない。武器は物理ダメージ増加の数値を最優先で見比べます。",
+        "caution": "発展形の構成はガイドの更新が続いています。移行前に原典の最新構成を確認してください。",
+        "transitionCondition": "マップ周回とボス連携が安定し、装備更新の優先順位が判断できること。",
+        "nowActions": [
+          "発展形の回しを安定させる",
+          "装備は合計値で判断する",
           "原典ガイドの更新を確認する"
+        ]
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "クラスタートラップ（Cluster Trap）＋ダートトラップ（Dart Trap）＋コンカッシブトラップ（Concussive Trap）",
+        "supports": "串刺し→凍結・抽出→凍結消費の連携を軸に、補助スキル（フロストボム、フリージングマーク、エレメンタルウィークネス）をボスへ重ねる形です。",
+        "passivePriority": "罠の輪を中心に凍結と曝露を伸ばした完成形です。アセンダンシーはExpert Planning、Target: The Lord's Labyrinth、The Grand Heist、Target: Maligaro's Workshopの順が基準で、後半2つは入れ替え可能です。",
+        "gearPriority": "トラップ武器は物理ダメージ増加、固定物理ダメージ、全トラップスキルレベル、固定元素ダメージ。手袋・指輪は固定ダメージ、ブーツは移動速度、防具はライフと耐性。",
+        "replaceGear": "武器の物理ダメージ増加が高いものが出たら最優先で買い、ルーンと品質まで仕上げます。",
+        "caution": "エンドゲーム完成形の構成は1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認です。原典とラダーの更新を確認してください。",
+        "transitionCondition": "ここから先は原典とラダーの更新を確認しながら装備を伸ばす段階です。",
+        "nowActions": [
+          "連携の順番を守ってボスを倒す",
+          "武器を最優先で伸ばす",
+          "原典とラダーの更新を確認する"
         ]
       }
     ],
@@ -7733,42 +7764,84 @@
         "url": "https://poe2db.tw/jp/Shrapnel_Trap",
         "checkedAt": "2026-12-14",
         "type": "日本語スキルデータ"
+      },
+      {
+        "name": "ConquestCapped: Trap Infiltrator Build (1.0)",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/trap-infiltrator-build/",
+        "checkedAt": "2026-12-15",
+        "type": "海外ビルドガイド"
+      },
+      {
+        "name": "poe2.mgn.gg: Infiltrator Ascendancy",
+        "url": "https://poe2.mgn.gg/infiltrator",
+        "checkedAt": "2026-12-15",
+        "type": "アセンダンシー解説"
       }
     ],
     "audience": "1.0の新クラス、シャドウをトラップ型で始めたい人。実プレイ未確認の整理であることを理解したうえで、原典の更新を追える人",
     "ratingEvidence": {
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "beginner": {
         "checks": {
-          "earlyMainSkill": false,
+          "earlyMainSkill": true,
           "moderateOperation": false,
           "ssfConfirmed": false,
           "noDodgeRequirement": false
         },
-        "note": "1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認のため、評価は付けていません。",
-        "score": null
+        "note": "主力の連携は序盤から使えますが、操作ボタンが多く、装備が揃うまで脆いため、確認できた条件は序盤主力のみです。",
+        "score": 2,
+        "verifiedChecks": {
+          "earlyMainSkill": {
+            "basis": "主力の罠連携はLv6のコンカッシブトラップ追加で完成する",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/trap-infiltrator-build/"
+          }
+        }
       },
       "damage": {
-        "score": null,
-        "note": "1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認のため、評価は付けていません。"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "5リスト全てS、最新ラダーで全体2位級、実走報告あり。火力は高評価。",
+        "quote": "S Tier",
+        "score": 4,
+        "source": "https://www.arpgcentral.com/fubgun-path-of-exile-2-concussive-trap-infiltrator-leveling/",
+        "sourceName": "ARPG Central: Concussive Trap Infiltrator (1.0)"
       },
       "defense": {
-        "score": null,
-        "note": "1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認のため、評価は付けていません。"
+        "basis": "短所",
+        "checkedAt": "2026-12-15",
+        "note": "装備が揃うまで脆いという弱点が材料で一致。",
+        "quote": "S Tier",
+        "score": 2,
+        "source": "https://www.vietrpg.com/en/guides/path-of-exile-2/builds/trap-infiltrator-shadow-build",
+        "sourceName": "VietRPG: Trap Infiltrator (1.0)"
       },
       "mapping": {
-        "score": null,
-        "note": "1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認のため、評価は付けていません。"
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "周回は平均、Act1は遅いという実走報告を根拠にする。",
+        "quote": "S Tier",
+        "score": 3,
+        "source": "https://www.arpgcentral.com/fubgun-path-of-exile-2-concussive-trap-infiltrator-leveling/",
+        "sourceName": "ARPG Central: Concussive Trap Infiltrator (1.0)"
       },
       "boss": {
-        "score": null,
-        "note": "1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認のため、評価は付けていません。"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "ボス火力は実走報告で高評価。動くボスは苦手という弱点もあり保守的に評価。",
+        "quote": "S Tier",
+        "score": 4,
+        "source": "https://www.arpgcentral.com/fubgun-path-of-exile-2-concussive-trap-infiltrator-leveling/",
+        "sourceName": "ARPG Central: Concussive Trap Infiltrator (1.0)"
       }
     },
     "changeHistory": [
       {
         "date": "2026-12-14",
         "summary": "1.0の新クラス、シャドウのトラップ型を新規掲載。開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認。キャンペーンから序盤マップ向けで、エンドゲーム完成形ではありません。"
+      },
+      {
+        "date": "2026-12-15",
+        "summary": "育成段階を他ビルドと同じ8段階へ拡張し、評価の根拠を1.0の材料で見直しました。"
       }
     ]
   },
@@ -7782,18 +7855,18 @@
     "className": "デュエリスト",
     "ascendancy": "武具マスター",
     "version": "1.0",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "status": "verified",
     "mainSkill": "サイクロン（Cyclone）＋ヘラルドオブブラッド（Herald of Blood）",
-    "beginnerRating": null,
-    "damageRating": null,
-    "defenseRating": null,
-    "mappingRating": null,
-    "bossRating": null,
+    "beginnerRating": 2,
+    "damageRating": 3,
+    "defenseRating": 3,
+    "mappingRating": 4,
+    "bossRating": 3,
     "difficulty": "中（2ボタン型・実プレイ未確認）",
     "budget": "固定価格なし",
     "leagueStarter": true,
-    "ssf": null,
+    "ssf": true,
     "strengths": [
       "1.0開始直後のラダー集計（2026年12月12日、115,230キャラ）で武具マスターは15.6％と全体1位と報じられています。",
       "必須ユニークがなく、雑魚処理はサイクロンとヘラルドオブブラッドの2ボタン型として複数のガイドで骨格が一致しています。",
@@ -7806,14 +7879,14 @@
     ],
     "levelingStages": [
       {
-        "label": "Lv1〜21",
+        "label": "Lv1〜10",
         "mainSkill": "ブラッディドブレード（Bloodied Blade）＋チャージスラッシュ（Charged Slash）",
-        "supports": "原典ガイドの記載による整理です。Act 1でエンゲイジ、ヘモレージ、Intimidate（日本語名は英語名併記）を追加する案があります。",
-        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみで、ノード名は読み取れていません。物理ダメージとライフ寄りの案です。",
+        "supports": "ブラッディドブレードにレイジ I（Rage I）とラピッドアタック I（Rapid Attacks I）。エンゲイジ（Engage）にはマグニファイドエリア I（Magnified Area I）。Tier3ジェムでヘモレージ（Haemorrhage）とインティミデート（Intimidate）を追加する案があります。",
+        "passivePriority": "開始地点から下側へ進み、攻撃ダメージの小ノード、両手剣の範囲ノード、Overwhelmへ。能力値は装備の要求値に合わせます。",
         "gearPriority": "片手剣2本。物理ダメージを最優先し、武器更新を止めない。ブーツは移動速度。",
         "replaceGear": "物理ダメージの低い剣と、移動速度のないブーツを優先して交換。",
-        "caution": "ブラッディドブレードは長押しで構え（Ready Stance）に入る操作です。ゲーム内の説明で確認してください。",
-        "transitionCondition": "Lv22到達。サイクロンのジェムと能力値の条件を満たしていること。",
+        "caution": "ブラッディドブレードはパリィせずに使うと構え（Ready Stance）に入り、その状態のチャージスラッシュが強くなります。ゲーム内の説明で確認してください。",
+        "transitionCondition": "Lv11到達。構えからの回しが使えていること。",
         "nowActions": [
           "物理ダメージの高い剣へ更新し続ける",
           "移動速度付きブーツを探す",
@@ -7821,13 +7894,28 @@
         ]
       },
       {
-        "label": "Lv22〜30",
+        "label": "Lv11〜20",
+        "mainSkill": "ブラッディドブレード（Bloodied Blade）＋チャージスラッシュ（Charged Slash）＋パーフォレイト（Perforate）",
+        "supports": "Tier5ジェムでパーフォレイトとレンディングダッシュ（Rending Dash）が入ります。パーフォレイトにクレッシェンド I（Crescendo I）とマグニファイドエリア I、レンディングダッシュにコンセントレイテッドエリア（Concentrated Area）とブルータリティ I（Brutality I）。",
+        "passivePriority": "左側へ伸ばして近接ヒットでレイジを得るノードと、大きな両手武器ダメージのノードを取ります。1回目の試練はFormative YearsからPit Fighterを選び、Blood of the Arenaを得る案が主流です。",
+        "gearPriority": "片手剣2本の物理ダメージ更新を続け、サイクロン移行用の両手剣も探し始めます。ブーツは移動速度。",
+        "replaceGear": "弱い剣を持ち続けない。店とドロップで常に剣を見比べます。",
+        "caution": "サイクロンはLv22前後で使えるようになります。移行条件はレベルではなく剣の強さです。",
+        "transitionCondition": "Lv21到達。1回目の試練を済ませ、出血の仕組みが使えていること。",
+        "nowActions": [
+          "剣の更新を止めない",
+          "1回目の試練で出血の核を取る",
+          "移行用の両手剣を探す"
+        ]
+      },
+      {
+        "label": "Lv21〜30",
         "mainSkill": "サイクロン（Cyclone）＋ヘラルドオブブラッド（Herald of Blood）",
-        "supports": "サイクロンにBurgeon I、Magnified Area I等がガイドに挙がっています。日本語名が確認できないサポートは英語名で書いています。",
-        "passivePriority": "初回試練でBlood of the Arena（英語名併記）を取得する案が原典にあります。物理ヒットが出血（Blood Loss）を起こす仕組みです。",
-        "gearPriority": "両手剣へ移行。物理ダメージ、ライフ、耐性、筋力・器用さを優先。",
-        "replaceGear": "サイクロン移行時は両手剣の物理ダメージで見直す。",
-        "caution": "武器が弱いうちに無理にサイクロンへ移らないでください。多段・低単発のため、武器の強さが移行条件です。",
+        "supports": "サイクロンにバージョン I（Burgeon I）とマグニファイドエリア I。ヘラルドオブブラッドにデッドリーヘラルド（Deadly Herald）またはマグニファイドエリア。",
+        "passivePriority": "中央を下へ伸ばしてレイジ関連を厚くします。物理ヒットの20%が出血になる仕組みが核です。",
+        "gearPriority": "両手剣へ移行。物理ダメージ、ライフ、耐性、筋力・器用さを優先。ブーツは移動速度。",
+        "replaceGear": "サイクロン移行時は両手剣の物理ダメージで見直す。火力が落ちたら前の構成に戻して剣を拾い直します。",
+        "caution": "武器が弱いうちに無理にサイクロンへ移らないでください。多段・低単発のため、武器の強さが移行条件です。サイクロン中は移動が遅くなるため移動速度付きブーツが重要です。",
         "transitionCondition": "Lv31到達。サイクロンで雑魚処理が安定していること。",
         "nowActions": [
           "武器の強さを見てサイクロンへ移行する",
@@ -7837,47 +7925,77 @@
       },
       {
         "label": "Lv31〜40",
-        "mainSkill": "サイクロン（Cyclone）＋エコーイングストライク（Echoing Strikes）",
-        "supports": "ボス用にパーフォレイト（Perforate）へCrescendo I、Rapid Attacks I等がガイドに挙がっています。",
-        "passivePriority": "2回目の試練でManifold Master（英語名併記）を取得する案が原典にあります。武器セット追加と武器マスタリー選択が核です。",
+        "mainSkill": "サイクロン（Cyclone）＋エコーイングストライク（Echoing Strikes）＋パーフォレイト（Perforate）",
+        "supports": "エコーイングストライク、ブレードコンジット（Blade Conduit）、ブラッドレイジ（Blood Rage）を追加。パーフォレイトにクレッシェンド I、ラピッドアタック I。",
+        "passivePriority": "2回目の試練でManifold Masterを取り、武器セット追加と武器マスタリー選択を得ます。サイクロン用にRuin、パーフォレイト用にConvictionが実走の組み合わせです。",
         "gearPriority": "剣は物理ダメージ、近接スキルレベル、攻撃速度の順で優先。防具はライフと耐性。",
         "replaceGear": "耐性・ライフの不足する防具を交換。剣は物理ダメージで見直す。",
-        "caution": "Blade Conduit（英語名併記）等の追加はガイドにより差があります。断定しません。",
+        "caution": "武器セットが増えると今どのセットか分からなくなります。サイクロンとヘラルドオブブラッドは同じセットに固定してください。",
         "transitionCondition": "Lv41到達。ボス用の回しが使えていること。",
         "nowActions": [
           "ボス用の回しを身につける",
-          "剣の物理ダメージを伸ばす",
-          "ライフと耐性を整える"
+          "武器セットの役割を固定する",
+          "剣の物理ダメージを伸ばす"
         ]
       },
       {
-        "label": "Lv41〜65",
-        "mainSkill": "サイクロン（Cyclone）＋ワールドカッター（Worldcutter）",
-        "supports": "ワールドカッターにHeavy Swing、Concentrated Area等、レンディングダッシュにConcentrated Area、Brutality I等がガイドに挙がっています。",
-        "passivePriority": "アセンダンシー後半（Traditions of Combat、Defensive Styles、Lessons in War等）はガイドでも未確定です。取得順は断定しません。",
-        "gearPriority": "物理ダメージ、近接スキルレベル、攻撃速度。ブーツは移動速度、ライフ、耐性。",
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "サイクロン（Cyclone）＋ワールドカッター（Worldcutter）＋ヘラルドオブブラッド（Herald of Blood）",
+        "supports": "ワールドカッターにヘビースイング（Heavy Swing）、コンセントレイテッドエリア。レンディングダッシュにコンセントレイテッドエリア、ブルータリティ I。ボスの隙に構え→エコーイングストライク→ワールドカッターと叩き込みます。",
+        "passivePriority": "物理ダメージ、剣の攻撃速度、構えから反響する剣スキル、スキル使用中の減速を軽くするノードを優先。出血の大きさと最大レイジも優先テーマです。",
+        "gearPriority": "剣の更新が火力の全てです。実走ではAct4でエッセンスを使った300DPS超の剣、Act5〜6で500DPS近い剣が使われています。良い剣のベースはエッセンス候補として取っておきます。",
         "replaceGear": "剣は物理ダメージで見直す。移動速度のないブーツを交換。",
-        "caution": "ボスはIntimidate、エコーイングストライク、ワールドカッター、サイクロンの回しが案として挙がっています。実プレイ未確認です。",
-        "transitionCondition": "Lv66到達。キャンペーンを終えてマップに入れていること。",
+        "caution": "Act5〜6で硬く感じたら、まず剣の物理ダメージ、次にライフと耐性を見直します。スキル構成を変える前に装備更新が鉄則です。",
+        "transitionCondition": "キャンペーン終了。マップに入れる剣と防御が揃っていること。",
         "nowActions": [
           "ワールドカッターをボス用に追加する",
-          "剣の物理ダメージを伸ばす",
-          "原典ガイドの更新を確認する"
+          "剣を作り直し続ける",
+          "ライフと耐性を確認する"
         ]
       },
       {
-        "label": "エンドゲーム序盤",
-        "mainSkill": "サイクロン（Cyclone）＋ヘラルドオブブラッド（Herald of Blood）",
-        "supports": "ボス用にパーフォレイト、レンディングダッシュ、ワールドカッターを併用する案です。",
-        "passivePriority": "アセンダンシー後半と防御設計は未確定です。ここから先は原典とラダーの更新を確認してください。",
-        "gearPriority": "剣の物理ダメージが最優先。防具はライフ・耐性、ブーツは移動速度。",
-        "replaceGear": "火力が伸びない場合は剣を最優先で見直す。",
-        "caution": "エンドゲーム完成形ではありません。防御設計と周回性能は未確認です。",
-        "transitionCondition": "序盤マップを回せること。ここから先は検証範囲です。",
+        "label": "Mapping開始",
+        "mainSkill": "サイクロン（Cyclone）＋ヘラルドオブブラッド（Herald of Blood）＋パーフォレイト（Perforate）",
+        "supports": "雑魚はヘラルドオブブラッドを付けたままサイクロンで群れを抜け、爆発の連鎖で処理します。ボスはインティミデート、エコーイングストライク、パーフォレイト、レンディングダッシュ、ワールドカッターの回しです。",
+        "passivePriority": "Traditions of CombatからVaal Artefacts（出血の悪化と武器の能力値要求低下）が相性の良い選択です。ライフを厚くしたい場合はKarui Artefactsも候補です。",
+        "gearPriority": "剣の物理ダメージが最優先。防具はライフ・耐性、ブーツは移動速度。必須ユニークはありません。",
+        "replaceGear": "火力が伸びない場合は剣を最優先で見直す。死ぬ場合はライフ・耐性・ブーツの移動速度の順で見直します。",
+        "caution": "ボスの大きな攻撃はサイクロンの移動で避け、止まって殴るのはパーフォレイトとワールドカッターの場面だけに絞ると被弾が減ります。",
+        "transitionCondition": "序盤マップを回せること。ボスの回しが安定していること。",
         "nowActions": [
           "序盤マップで安定を確認する",
           "剣の物理ダメージを伸ばす",
+          "防御の選択肢を決める"
+        ]
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "サイクロン（Cyclone）＋ヘラルドオブブラッド（Herald of Blood）＋ワールドカッター（Worldcutter）",
+        "supports": "後半はバーサーク（Berserk）やコンバットフレンジー（Combat Frenzy）も候補です。発展形としてTrinity（3属性）やWake of Destruction等のユニーク候補がガイドに挙がっています。",
+        "passivePriority": "Defensive StylesはRestraint、Abundance、Bait and Switchの3択です。レイジを厚く取っている場合はRestraint、リーチ装備が揃っている場合はAbundanceが合います。",
+        "gearPriority": "Hiltless、Greentusk、The Taming、Berek's Grip等は候補ユニークで、必須ではありません。レア装備の合計値が上回る場合はレアを優先します。",
+        "replaceGear": "ユニークの名前ではなく合計値で判断する。剣は物理DPSで比べ続けます。",
+        "caution": "発展形の構成はガイドの更新が続いています。移行前に原典の最新構成を確認してください。",
+        "transitionCondition": "マップ周回とボス火力が安定し、防御の選択が固まっていること。",
+        "nowActions": [
+          "防御の選択を固める",
+          "装備は合計値で判断する",
           "原典ガイドの更新を確認する"
+        ]
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "サイクロン（Cyclone）＋ヘラルドオブブラッド（Herald of Blood）＋パーフォレイト（Perforate）",
+        "supports": "出血と爆発の連鎖を軸に、ボスでは出血を重ねて回収する回しが完成形です。Blood PriceやTrinityを使う発展形もガイドに挙がっています。",
+        "passivePriority": "Lessons in Warは武器を投げて設置するスキルを3つから選びます。出血サイクロンの型はこの選択に依存しないため、見た目と手触りで選んで構いません。",
+        "gearPriority": "剣は物理ダメージ、近接スキルレベル、攻撃速度。ブーツは移動速度、ライフ、耐性。指輪・アミュレットは固定物理ダメージ、ライフ、耐性。",
+        "replaceGear": "剣の物理ダメージが高いものが出たら最優先で更新します。",
+        "caution": "エンドゲーム完成形の構成は1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認です。原典とラダーの更新を確認してください。",
+        "transitionCondition": "ここから先は原典とラダーの更新を確認しながら装備を伸ばす段階です。",
+        "nowActions": [
+          "出血と爆発の連鎖を安定させる",
+          "剣を最優先で伸ばす",
+          "原典とラダーの更新を確認する"
         ]
       }
     ],
@@ -7911,42 +8029,84 @@
         "url": "https://poe2db.tw/jp/Cyclone",
         "checkedAt": "2026-12-14",
         "type": "日本語スキルデータ"
+      },
+      {
+        "name": "ConquestCapped: Cyclone Build (1.0) Master at Arms Duelist Starter",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/cyclone-master-at-arms-build/",
+        "checkedAt": "2026-12-15",
+        "type": "海外ビルドガイド"
+      },
+      {
+        "name": "Mobalytics: Trinity Cyclone / Charged Slash - Master At Arms Duelist",
+        "url": "https://mobalytics.gg/poe-2/builds/cyclone-duelist-build-leveling-starter",
+        "checkedAt": "2026-12-15",
+        "type": "海外ビルドガイド"
       }
     ],
     "audience": "1.0の新クラス、デュエリストを剣のサイクロン型で始めたい人。実プレイ未確認の整理であることを理解したうえで、原典の更新を追える人",
     "ratingEvidence": {
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "beginner": {
         "checks": {
           "earlyMainSkill": false,
           "moderateOperation": false,
-          "ssfConfirmed": false,
+          "ssfConfirmed": true,
           "noDodgeRequirement": false
         },
-        "note": "1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認のため、評価は付けていません。",
-        "score": null
+        "note": "低予算・SSF向きの記述は確認できましたが、サイクロン移行は武器依存で、防御計画も固まっていないため、確認できた条件はSSFのみです。",
+        "score": 2,
+        "verifiedChecks": {
+          "ssfConfirmed": {
+            "basis": "出血版は低予算・SSF向きとガイドに明記",
+            "source": "https://frostyboost.com/blog/guides/poe-2-duelist-builds"
+          }
+        }
       },
       "damage": {
-        "score": null,
-        "note": "1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認のため、評価は付けていません。"
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "Tier評価が割れ、実走数値の食い違いも大きいため保守的に評価。最新ラダーでは全体1位の人気。",
+        "quote": "Cyclone Master at Arms",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/cyclone-master-at-arms-build/",
+        "sourceName": "ConquestCapped: Cyclone Master at Arms (1.0)"
       },
       "defense": {
-        "score": null,
-        "note": "1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認のため、評価は付けていません。"
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "防御計画が未公表という材料もあり保守的に評価。",
+        "quote": "Cyclone Master at Arms",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/cyclone-master-at-arms-build/",
+        "sourceName": "ConquestCapped: Cyclone Master at Arms (1.0)"
       },
       "mapping": {
-        "score": null,
-        "note": "1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認のため、評価は付けていません。"
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "周回は複数材料で高評価。T15周回実走報告あり。",
+        "quote": "Cyclone Master at Arms",
+        "score": 4,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/cyclone-master-at-arms-build/",
+        "sourceName": "ConquestCapped: Cyclone Master at Arms (1.0)"
       },
       "boss": {
-        "score": null,
-        "note": "1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認のため、評価は付けていません。"
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "ボス火力は材料の食い違いが大きいため保守的に評価。",
+        "quote": "Cyclone Master at Arms",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/cyclone-master-at-arms-build/",
+        "sourceName": "ConquestCapped: Cyclone Master at Arms (1.0)"
       }
     },
     "changeHistory": [
       {
         "date": "2026-12-14",
         "summary": "1.0の新クラス、デュエリストの出血型を新規掲載。開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認。アセンダンシー後半の取得順と防御設計は未確定です。"
+      },
+      {
+        "date": "2026-12-15",
+        "summary": "育成段階を他ビルドと同じ8段階へ拡張し、評価の根拠を1.0の材料で見直しました。"
       }
     ]
   }
