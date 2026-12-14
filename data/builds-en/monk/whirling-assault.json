@@ -4,12 +4,12 @@
     "slug": "whirling-assault",
     "classSlug": "monk",
     "name": "Whirling Assault Martial Artist",
-    "seoTitle": "PoE2 Whirling Assault Martial Artist Build Guide 0.5.5",
-    "seoDescription": "PoE2 build guide based on 0.5.5 sources: Whirling Assault Martial Artist — the Lv41 switch, skills, gear and passives from Lv1 to Endgame. Enter your current level to see the three things to do now.",
+    "seoTitle": "PoE2 Whirling Assault Martial Artist Build Guide 1.0 | Lv41 Swap, Leveling and Gear",
+    "seoDescription": "PoE2 1.0 Whirling Assault Martial Artist leveling guide: the Lv41 swap, the Glacial Cascade phase, ascendancy order, and quarterstaff and gear priorities from Lv1 to Endgame. Check your next 3 actions from your current level.",
     "className": "Monk",
     "ascendancy": "Martial Artist",
-    "version": "0.5.5",
-    "updatedAt": "2026-09-07",
+    "version": "1.0",
+    "updatedAt": "2026-12-14",
     "status": "verified",
     "mainSkill": "Whirling Assault",
     "beginnerRating": 2,
@@ -17,180 +17,175 @@
     "defenseRating": 3,
     "mappingRating": 4,
     "bossRating": 5,
-    "difficulty": "Medium (switch setups at Lv41)",
+    "difficulty": "Medium (setup swap at Lv41, melee play spinning in the middle of enemies)",
     "budget": "No fixed price",
     "leagueStarter": true,
     "ssf": true,
     "strengths": [
-      "Whirling Assault lets you attack while moving, so maps flow smoothly.",
-      "Combined with Falling Thunder, you can convert charges into single-target damage or wide-area attacks.",
-      "A leveling route from Lv1 to Lv41 is provided.",
-      "Maxroll (0.5.5 source; re-check needed for 1.0) lists \"SSF Campaign ~4 hours, Arbiter ~8 hours\" among its strengths."
+      "Whirling Assault attacks while moving, making maps easy to push through. Spinning forward continuously is the core of the fun.",
+      "No required uniques to finish the Acts; uniques are candidates that make things easier if found.",
+      "Hits on Tempest Bell combined with Falling Thunder convert charges into single-target and wide-area damage.",
+      "In 1.0, Glacial Cascade and Storm Wave gained 20% more area, easing the leveling phase before Lv41 (official patch notes)."
     ],
     "weaknesses": [
-      "Whirling Assault cannot be used until Lv41, so you have to switch skills partway through the campaign.",
-      "The early Glacial Cascade route is described as having low durability, so keeping gear updated and dodging matter.",
-      "In Endgame you need to generate the first Power Charge and keep Charged Staff up, so it is not a complete one-button setup.",
-      "The main skill, Whirling Assault, is a Tier 11 gem usable only from Lv41 (poe2db). Until then you progress with other skills.",
-      "Re-checking for 1.0: Whirling Assault changed in 1.0. Its attack time grew from 1 second to 1.5 seconds, its quality effect changed from increased attack speed to Stun Buildup (30% more Stun Buildup), and the per-level area increase was removed (official patch notes). How the attack tempo and area feel will be re-checked in 1.0. Almost all critical strike chance nodes were removed from the tree, so 'critical' in the gear list now means equipment-sourced only. The 1.0 tree JSON confirms Hollow Palm Technique grants '+0.1% critical strike chance for unarmed attacks per 10 ES'. How critical chance works with Hollow Palm will be re-checked in 1.0. Glacial Cascade and Storm Wave had their area buffed by 20% more in 1.0 (Glacial Cascade was 20% more attack speed, Storm Wave was +4m radius). Glacial Cascade's final explosion now deals 250% at Lv1 and 345% at Lv20 when consuming Freeze (was 250% against non-unique / 425% against unique) (official patch notes). Tempest Bell's hits before destruction dropped to +5 (was +10). The impact on the boss rotation will be re-checked in 1.0."
+      "Whirling Assault is a Tier 11 gem unusable until Lv41, so skills swap mid-campaign. The early Monk is fragile.",
+      "In 1.0, Whirling Assault's attack time rose from 1s to 1.5s, its quality effect changed from attack speed to 30% more stun buildup, and per-level area growth was removed (official patch notes). Cover the lost tempo with attack speed and area nodes and gear.",
+      "Tempest Bell now takes +5 hits before breaking (from +10). Rebuild the boss rotation including bell placement.",
+      "Endgame needs first Power Charge generation and Charged Staff upkeep, so it is not a full one-button build. Almost all critical chance nodes were removed from the tree, so critical chance comes from gear only."
     ],
     "levelingStages": [
       {
         "label": "Lv1–10",
-        "mainSkill": "Glacial Cascade + Frozen Locus",
-        "supports": "Glacial Cascade: Concentrated Area → Cold Attunement. Frozen Locus: Ice Bite I → Cold Attunement.",
-        "passivePriority": "Follow the staged \"Glacial 1-22\" tree. Individual node names cannot be extracted safely, so check the pickup order in the source tree below.",
-        "gearPriority": "On the weapon, prioritize increased physical damage and added damage. Boots: movement speed. Armor: resistances, Life, Evasion.",
-        "replaceGear": "Prioritize replacing a weapon whose damage is not growing, and boots without movement speed.",
-        "caution": "Place Frozen Locus on enemy packs and break it with Glacial Cascade from behind. Add Herald of Ice at Lv10.",
-        "transitionCondition": "Reach Lv11, with the basic Frozen Locus + Glacial Cascade combo stable.",
+        "mainSkill": "Progress with Glacial Cascade plus Frozen Locus. Land the wave's tip and detonate after placing Frozen Locus.",
+        "supports": "Glacial Cascade: Concentrated Area into Cold Attunement. Frozen Locus: Ice Bite I into Cold Attunement.",
+        "passivePriority": "Take nearby Life and evasion / energy shield and paths toward movement speed first. Build a body that survives one hit before damage.",
+        "gearPriority": "Weapon physical damage increase and added damage, movement speed boots, resistances, Life and evasion on armour. Updating weapon physical damage and boot movement speed alone changes the feel.",
+        "replaceGear": "Update low physical damage weapons and boots without movement speed first.",
+        "caution": "The early Monk phase is rough. Do not miss the +10% cold resistance permanent reward (Clearfell Beira) and +20 Life (Ogham Manor Candlemass).",
+        "transitionCondition": "Reach Lv11. Glacial Cascade progresses stably.",
         "nowActions": [
-          "Upgrade Glacial Cascade as the top priority",
-          "Place Frozen Locus, then break it with Glacial Cascade",
-          "Look for boots with movement speed"
+          "Land the wave tip and detonate",
+          "Update weapon physical damage",
+          "Secure movement speed boots"
         ]
       },
       {
         "label": "Lv11–20",
-        "mainSkill": "Glacial Cascade + Frozen Locus. From Lv14, add Tempest Flurry (once its requirements are met) to apply Shock on bosses.",
-        "supports": "Continue the early setup. Put Shock on Tempest Flurry and use it to apply Shock to bosses.",
-        "passivePriority": "Continue the staged \"Glacial 1-22\" tree. Do not stray from the cold / attack pathing.",
-        "gearPriority": "Weapon: increased physical and added damage. Boots: movement speed. Everything else: resistances, Life, Evasion.",
-        "replaceGear": "Replace weapons that are far below your current level, and armor pieces lacking defenses or resistances.",
-        "caution": "Tempest Flurry is not the main skill for regular clearing; use it to apply Shock to bosses.",
-        "transitionCondition": "Reach Lv21, and be able to reproduce the Frozen Locus + Glacial Cascade combo in boss fights.",
+        "mainSkill": "Continue Glacial Cascade plus Frozen Locus. From Lv14, add Tempest Flurry to apply Shock to bosses.",
+        "supports": "Keep the early setup and put Shock on Tempest Flurry. It is for bosses, not normal clearing.",
+        "passivePriority": "Move toward cold and elemental damage and notables such as Flow Like Water that combine attack speed and evasion. More attack speed means more hits and stable detonations.",
+        "gearPriority": "Weapon physical increase and added damage, movement speed, resistances, Life, evasion.",
+        "replaceGear": "Resistance penalties begin; if a resistance shows negative, swap one gear slot.",
+        "caution": "Take the first ascendancy at the Trial of the Sekhemas. Do not forget the +10% lightning resistance shrine (Deshar spire).",
+        "transitionCondition": "Reach Lv21. The loop including boss Shock works.",
         "nowActions": [
-          "Keep updating Glacial Cascade first",
-          "Apply Shock with Tempest Flurry only in boss fights",
-          "Secure armor with resistances and Life"
+          "Take the first ascendancy",
+          "Add Tempest Flurry for bosses",
+          "Fill negative resistances"
         ]
       },
       {
         "label": "Lv21–30",
-        "mainSkill": "Glacial Cascade until Lv22. From Lv22 you can move to the Storm Wave route.",
-        "supports": "For Storm Wave's support setup, use the \"Stormwave 22+\" stage of the 0.5.5 guide. For slots whose names cannot be confirmed, see the source guide.",
-        "passivePriority": "Switch to the staged \"Stormwave 22+\" tree. Take Hollow Palm Technique only if you understand its gear requirements.",
-        "gearPriority": "If you adopt Hollow Palm, remove the weapon. Otherwise keep using a strong Quarterstaff.",
-        "replaceGear": "Before switching to Hollow Palm, assemble Evasion / Energy Shield gear that keeps your damage working without a weapon.",
-        "caution": "Hollow Palm is not automatically optimal; a good Quarterstaff can deal more damage.",
-        "transitionCondition": "Reach Lv31, and decide between the Storm Wave setup and continuing with Glacial Cascade.",
+        "mainSkill": "Glacial Cascade until Lv22; from Lv22 you can move to the Storm Wave route. Continuing Glacial Cascade is fine if it is stable.",
+        "supports": "Swap Storm Wave supports by stage. Build from obtainable supports and check slots you cannot name in the source guide.",
+        "passivePriority": "Stay on the cold and attack path. Choose the Hollow Palm Technique unarmed route only if you understand its no-weapon gear requirements; beginners are stabler holding a quarterstaff.",
+        "gearPriority": "Remove the weapon if taking Hollow Palm; otherwise keep a strong quarterstaff.",
+        "replaceGear": "Prepare a staff and boots ahead of the swap.",
+        "caution": "Hollow Palm is not automatically optimal. In the 1.0 tree it grants +0.1% unarmed critical chance per 10 energy shield; judge including that.",
+        "transitionCondition": "Reach Lv31. Ready to connect into the Lv41 swap.",
         "nowActions": [
-          "Decide at Lv22 whether to move to Storm Wave",
-          "Check the gear requirements before adopting Hollow Palm",
-          "Do not sell your weapon right after switching"
+          "Decide the leveling route",
+          "Prepare a swap staff",
+          "Check resistances and Life"
         ]
       },
       {
         "label": "Lv31–40",
-        "mainSkill": "Storm Wave, or keep Glacial Cascade if it is stable.",
-        "supports": "Maintain the staged setup of your chosen leveling route, and prepare the gems for Lv41.",
-        "passivePriority": "Progress so you can connect into the staged \"Lv41+ Whirling\" tree. Check individual nodes in the source tree.",
-        "gearPriority": "Prioritize resistances, Life and Evasion, and also check the Dexterity / Intelligence requirements after the Lv41 switch.",
-        "replaceGear": "Replace in advance any slots that would not meet gear requirements after the Lv41 switch.",
-        "caution": "Whirling Assault unlocks at Lv41. Do not remove your current main skill early.",
-        "transitionCondition": "Reach Lv41, have Whirling Assault ready, and meet the required attributes.",
+        "mainSkill": "Continue Storm Wave, or Glacial Cascade if stable, and prepare Lv41 gems.",
+        "supports": "Keep the chosen leveling route's setup. If mana is short, prepare Efficiency or a mana-leech ring first.",
+        "passivePriority": "Solidify defense notables such as Step Like Mist, Mindful Awareness and Enhanced Reflexes for evasion and energy shield first. Whirling Assault spins in the middle of enemies, so leaving defense behind makes the swap moment deadly.",
+        "gearPriority": "Prioritize resistances, Life and evasion, and check Dexterity and Intelligence requirements after the Lv41 swap. Secure +10% fire resistance (Blackjaw in Jiquani's Machinarium) and +30 Spirit.",
+        "replaceGear": "Before swapping, check staff physical damage and attack speed.",
+        "caution": "Whirling Assault unlocks at Lv41. Do not remove the current main skill early. Enemy density rises, so practice dodge-rolling out of packs.",
+        "transitionCondition": "Reach Lv41. Swap gems and gear are ready.",
         "nowActions": [
-          "Prepare Whirling Assault for Lv41",
-          "Check the required Dexterity and Intelligence",
-          "Keep your pre-switch main skill in place"
+          "Solidify defense notables",
+          "Prepare Lv41 gems",
+          "Check attribute requirements"
         ]
       },
       {
         "label": "Lv41–Campaign End",
-        "mainSkill": "Whirling Assault as the main skill, combined with Staggering Palm, Tempest Bell and Mantra of Destruction.",
-        "supports": "The source's leveling tab lists Magnified Area II, Rage II, Heavy Swing and Pursuit II. Adding Pursuit II is presented as the priority use for a Greater Jeweller's Orb. Add supports only once slots, owned gems and attribute requirements are met.",
-        "passivePriority": "Switch to the \"Leveling Whirling 41+\" tree of the 0.5.5 guide.",
-        "gearPriority": "Quarterstaff: added damage, increased damage, +levels to melee / attack skills, critical, attack speed. Armor: resistances, Life, Evasion.",
-        "replaceGear": "If a good Quarterstaff outperforms Hollow Palm, go back to the weapon setup.",
-        "caution": "The leveling tab presents mana options: Conservative Casting, Mana Leech, or Pounce with Mark of Siphoning. Choose after checking your owned gems and attribute requirements.",
-        "transitionCondition": "Finish the campaign. You can clear with Whirling Assault and use Staggering Palm, Tempest Bell and Mantra of Destruction as the situation calls for.",
+        "mainSkill": "Acts 4–6. Whirling Assault is the main skill, combined with Staggering Palm, Tempest Bell and Mantra of Destruction.",
+        "supports": "Whirling Assault leveling candidates: Magnified Area II, Rage II, Heavy Swing, Pursuit II. Add them only when sockets, owned gems and attribute requirements are met. Herald of Ice / Herald of Thunder chaining from killed enemies speeds clearing.",
+        "passivePriority": "Move into critical chance and damage such as True Strike, For the Jugular, Heartbreaking / Heartstopping and Killer Instinct. Bell hits are the damage base. The mainstream ascendancy flow centers on Way of the Stonefist, brings out the bell with Hollow Focus technique, grows boss damage with Hollow Form technique, and finishes with Runic Meridians.",
+        "gearPriority": "Staff physical damage, attack speed and critical chance, resistances, Life, evasion / energy shield, movement speed.",
+        "replaceGear": "If it feels weak right after swapping, the cause is low staff physical damage or attack speed. Lean supports toward area and tempo.",
+        "caution": "Resistance penalties stack up. Keep fire, cold and lightning positive on the sheet and bring the lowest toward 75% first. Mana measures include Conservative Casting, mana leech, or Pounce with Mark of Siphoning; choose based on owned gems and attribute requirements.",
+        "transitionCondition": "Campaign finished. Spinning and bell combination are stable.",
         "nowActions": [
-          "Switch to Whirling Assault",
-          "Check mana and support requirements in the leveling setup",
-          "Set up Tempest Bell and Mantra of Destruction for bosses"
+          "Swap to Whirling Assault",
+          "Practice placing the bell beside bosses",
+          "Fill resistance holes"
         ]
       },
       {
-        "label": "Start of Mapping",
-        "mainSkill": "Killing Palm → Charged Staff → Whirling Assault → Falling Thunder.",
-        "supports": "In the source's \"Early Endgame Whirling\", check the supports that fit your owned gems and slot count. Do not assume the Late Endgame 5-link setup or the high-tier Falling Thunder supports are available at the start of mapping.",
-        "passivePriority": "Move to the \"Early Endgame Whirling\" tree. For the ascendancy, check the current guide, which includes Way of the Stonefist.",
-        "gearPriority": "First stabilize resistances and defenses, then grow the Quarterstaff's damage, melee skill levels, critical and attack speed.",
-        "replaceGear": "Check in order: armor lacking resistances, boots lacking movement speed, a Quarterstaff whose damage has stalled.",
-        "caution": "At the start of a map, make your first Power Charge with Killing Palm before activating Charged Staff.",
-        "transitionCondition": "You can keep Charged Staff from dropping, and chain into Falling Thunder after roughly two Whirling Assaults.",
+        "label": "Early Maps",
+        "mainSkill": "Early maps. Rotate Killing Palm into Charged Staff into Whirling Assault into Falling Thunder.",
+        "supports": "Check supports that fit your owned gems and socket count. Do not assume the finished five sockets or high-tier supports are ready at map start.",
+        "passivePriority": "Grow area and attack speed with Crashing Wave, Frantic Reach, Tenfold Attacks and Manifold Method. With the 1.5s attack time in 1.0, tempo nodes gained value.",
+        "gearPriority": "Stabilize resistances and defense first, then grow quarterstaff damage, melee skill levels, critical stats and attack speed.",
+        "replaceGear": "If you melt in maps, check resistances and Life, not damage.",
+        "caution": "If bosses take long, review bell placement and Charged Staff upkeep first. Correct action order alone changes kill speed on the same gear.",
+        "transitionCondition": "Spinning and charge upkeep are stable in low-tier maps.",
         "nowActions": [
-          "Make the first charge with Killing Palm",
-          "Keep Charged Staff up",
-          "Use Falling Thunder after Whirling Assault"
+          "Fix the charge generation order",
+          "Check resistances and Life",
+          "Update staff physical damage"
         ]
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "Whirling Assault as the clearing main skill, Falling Thunder as charge spender and single-target damage.",
-        "supports": "For Whirling Assault, swap between Efficiency II and critical supports depending on your mana situation. Add reflection / area supports to Falling Thunder in stages.",
-        "passivePriority": "Complete the Early Endgame tree before moving to Late Endgame. Avoid changing all passives at once.",
-        "gearPriority": "Melee skill levels, critical strike chance, Evasion, maximum ES, global defenses, and any missing resistances.",
-        "replaceGear": "If defenses are unstable, prioritize Evasion, ES and resistances over damage gear.",
-        "caution": "There are other charge methods such as Hollow Focus, but the current guide treats the Charged Staff approach as the stable option.",
-        "transitionCondition": "Charge generation and mana sustain are stable, and your upgrade goals toward Late Endgame gear are clear.",
+        "mainSkill": "Whirling Assault for clearing, Falling Thunder for charge spending and single-target damage.",
+        "supports": "Swap Whirling Assault between Efficiency II and critical supports depending on mana. Add reflection and area supports to Falling Thunder in stages.",
+        "passivePriority": "Stun and combo nodes such as Dizzying Hits, Stupefy, Chakra of Impact / Chakra of Rhythm and Patient Barrier are candidates. They pair well with Whirling Assault's 30% more stun buildup quality effect.",
+        "gearPriority": "Melee skill levels, evasion, maximum energy shield, overall defense, missing resistances. Critical chance comes from gear only.",
+        "replaceGear": "If spinning feels slow, check attack speed nodes and gear before changing the weapon.",
+        "caution": "Other charge methods such as Hollow Focus exist, but the Charged Staff method is the stable plan.",
+        "transitionCondition": "Clearing and boss roles are clear.",
         "nowActions": [
-          "Find out why your charges are dropping",
-          "Swap supports depending on whether you have mana problems",
-          "Stabilize Evasion, ES and resistances first"
+          "Decide mana measures",
+          "Consider stun nodes",
+          "Separate defense shortages"
         ]
       },
       {
         "label": "Endgame (Finished)",
-        "mainSkill": "Repeat the basic rotation: Whirling Assault ×2 → Falling Thunder.",
-        "supports": "Finished candidates: Whirling Assault with Magnified Area II, Elemental Armament II, Rage III, Ancestral Call II, Efficiency II. If you have no mana problems, swap Efficiency II for a critical support.",
-        "passivePriority": "Base it on the Late Endgame Whirling tree, adjusted to cover your gear's critical, Evasion, ES and resistance gaps.",
-        "gearPriority": "Compare in order: a strong Quarterstaff, melee skill levels, critical strike chance / damage, Evasion, ES, global defenses.",
-        "replaceGear": "Update one slot at a time, comparing not the price but your current gaps against actual listed performance.",
-        "caution": "Fixed prices and DPS cannot be guaranteed as of publication, so do not state them as numeric targets.",
-        "transitionCondition": "Once finished, update the critical, defense and mana bottlenecks one item at a time.",
+        "mainSkill": "The finished form repeats Whirling Assault twice into Falling Thunder as the base rotation.",
+        "supports": "Finished candidates: Whirling Assault with Magnified Area II, Elemental Armament II, Rage III, Ancestral Call II, Efficiency II. If mana is fine, swap Efficiency for a critical support.",
+        "passivePriority": "Fill defense and attribute shortages while growing critical stats, area and tempo.",
+        "gearPriority": "A quarterstaff with all three elements plus critical-growing helmet and gloves form the pillar. A high physical damage staff (around 400+ physical DPS as a guide) stabilizes spinning, but check attack speed and critical chance together. Lochtonial Caress gloves are an early-to-mid candidate; reread glove handling after Way of the Stonefist.",
+        "replaceGear": "Fixed prices and DPS cannot be guaranteed, so do not treat them as targets. Update only slots that fix a shortage.",
+        "caution": "If a unique breaks resistances, rare gear is often stronger. Swap only when resistances hold.",
+        "transitionCondition": "After finishing, improve single-target damage, defense and mana one item at a time.",
         "nowActions": [
-          "Stabilize the basic rotation",
-          "Check your critical, Evasion and ES gaps",
-          "Compare upgrade gains one slot at a time"
+          "Fix the finished rotation",
+          "Compare staff physical damage and speed",
+          "Update while holding resistances"
         ]
       }
     ],
     "gearPriorities": [
-      "Weapon: added damage, increased damage, +levels to melee / attack skills, critical, attack speed",
-      "Boots: movement speed → resistances, Life, Evasion",
-      "Armor: resistances, Life, Evasion. In Endgame, also value ES and global defenses"
+      "Quarterstaff (top priority): 1) physical damage increase / added physical damage 2) attack speed 3) critical chance 4) melee skill levels 5) added elemental damage. High critical chance bases such as Sinister Quarterstaff suit the late game. Critical chance comes from gear only.",
+      "Helmet and chest: Life, evasion / energy shield, resistances, chaos resistance. The chest is the defense base; secure numbers that keep you alive before damage modifiers. Filling resistances on the helmet frees rings for damage.",
+      "Gloves and boots: movement speed first on boots, then Life, resistances, evasion / energy shield. Gloves: attack speed, Life, resistances, added damage. Lochtonial Caress is a candidate, not a requirement.",
+      "Belt and rings: Life, resistances, missing attributes, added damage. Late on, one mana-leech ring keeps spinning from stopping.",
+      "Amulet: 1) melee skill levels 2) Life 3) resistances 4) critical damage 5) Spirit. Buying order: staff physical damage, movement speed boots, resistances and Life, then melee skill levels."
     ],
     "sources": [
       {
-        "name": "Mobalytics: Spin to Win ONE-Shot Bosses 0.5.5",
-        "url": "https://mobalytics.gg/poe-2/builds/martial-artist-league-starter-scorpius",
-        "checkedAt": "2026-09-07",
-        "type": "Overseas build guide"
+        "name": "ConquestCapped: Whirling Assault Martial Artist Build",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/whirling-assault-martial-artist-build/",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas 1.0 guide"
       },
       {
-        "name": "Mobalytics: Martial Artist League Starter",
-        "url": "https://mobalytics.gg/poe-2/builds/martial-artist-leveling-and-early-mapping-nicktew",
-        "checkedAt": "2026-09-07",
-        "type": "Overseas leveling guide"
+        "name": "Mobalytics: Whirling Assault Martial Artist (setup example)",
+        "url": "https://mobalytics.gg/poe-2/profile/grim-key-9npusx/builds/c3b0c6b6-6198-4a4c-bc4a-429ed103ce53",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas setup guide"
       },
       {
-        "name": "PoE2DB (Japanese): Whirling Assault",
+        "name": "PoE2DB: Whirling Assault",
         "url": "https://poe2db.tw/jp/Whirling_Assault",
-        "checkedAt": "2026-11-23",
-        "type": "Japanese skill data"
+        "checkedAt": "2026-12-14",
+        "type": "Japanese database"
       },
       {
-        "name": "Maxroll: Whirling Assault Martial Artist Build Guide",
-        "url": "https://maxroll.gg/poe2/build-guides/whirling-assault-martial-artist-build-guide",
-        "checkedAt": "2026-11-23",
-        "type": "Overseas Endgame guide (patch 0.5.5, updated September 4, 2026; its strengths state the SSF times to finish the campaign and reach the Arbiter)"
-      },
-      {
-        "name": "poe2db: Whirling Assault",
-        "url": "https://poe2db.tw/us/Whirling_Assault",
-        "checkedAt": "2026-11-23",
-        "type": "Game data (gem Tier 11 and the required character level at each level)"
+        "name": "Official Patch Notes: Content Update 1.0.0",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-14",
+        "type": "Official patch notes"
       }
     ],
     "audience": "Players who want to fight in melee while moving, and progress from Lv1 to Endgame on a single page",
@@ -273,8 +268,19 @@
       {
         "date": "2026-12-12",
         "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+      },
+      {
+        "date": "2026-12-14",
+        "summary": "Rewritten for 1.0. Ascendancy order, Act-by-Act leveling steps and gear priorities were checked against 1.0 overseas guides and the official patch notes. In-game confirmation is still to come, and the status display is unchanged."
       }
-    ]
+    ],
+    "reviewedFacts": {
+      "difficulty": "Medium (Lv41 swap and melee play)",
+      "operation": "Medium (bell and charge management)",
+      "gearDependence": "No required uniques (staff physical damage is the base)",
+      "source": "https://conquestcapped.com/guides/path-of-exile-2/whirling-assault-martial-artist-build/",
+      "checkedAt": "2026-12-14"
+    }
   },
   "related": [
     {

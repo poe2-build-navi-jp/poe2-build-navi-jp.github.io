@@ -31,19 +31,20 @@
       },
       "current": {
         "label": "Lv41〜キャンペーン終了",
-        "mainSkill": "ワーリングアサルトを主力に、Staggering Palm・Tempest Bell・Mantra of Destructionを組み合わせる。",
-        "supports": "原典の育成タブはMagnified Area II、Rage II、Heavy Swing、Pursuit IIを掲載。Pursuit IIの追加はGreater Jeweller’s Orbの優先先として案内されている。枠・所持ジェム・要求能力値を満たしてから追加する。",
-        "passivePriority": "「Leveling Whirling 41+」ツリーは0.5.5時点のガイドのものです。0.5.5時点のツリーのため、1.0ではそのまま使えません。1.0のツリーで段階別ツリーを作り直す必要があります。",
-        "gearPriority": "クォータースタッフは追加ダメージ、ダメージ増加、近接/アタックスキルレベル、クリティカル、攻撃速度。防具は耐性・ライフ・回避。",
-        "replaceGear": "良いクォータースタッフがHollow Palmを上回る場合は武器型へ戻す。",
-        "caution": "育成タブはマナ対策にConservative Casting、マナリーチ、またはPounceとMark of Siphoningを使う案を掲載。手持ちジェムと要求能力値を確認して選ぶ。",
-        "transitionCondition": "キャンペーン終了。ワーリングアサルトで周回し、Staggering Palm・Tempest Bell・Mantra of Destructionを使い分けられる。",
+        "mainSkill": "Act4〜Act6。ワーリングアサルト（Whirling Assault）を主力に、スタッガリングパーム（Staggering Palm）・テンペストベル（Tempest Bell）・マントラオブデストラクション（Mantra of Destruction）を組み合わせる。",
+        "supports": "ワーリングアサルト（Whirling Assault）：効果範囲拡大 II（Magnified Area II）、憤怒 II（Rage II）、ヘビースイング（Heavy Swing）、追撃 II（Pursuit II）が育成期の候補。枠・所持ジェム・要求能力値を満たしてから追加する。ヘラルドオブアイス／ヘラルドオブサンダーで倒した敵から連鎖させると掃除が速くなる。",
+        "passivePriority": "True Strike、For the Jugular、Heartbreaking／Heartstopping、殺人者の本能（Killer Instinct）などクリティカル率・クリティカルダメージ系へ進む。鐘へのヒットが火力の土台になる。アセンダンシーは石拳の道（Way of the Stonefist）を軸に、ホロウフォーカス技法で鐘を出し、ホロウフォーム技法でボス火力を伸ばし、ルーンの経絡（Runic Meridians）で仕上げる流れが主流。",
+        "gearPriority": "スタッフの物理ダメージ・攻撃速度・クリティカル率、耐性、ライフ、回避／エナジーシールド、移動速度。",
+        "replaceGear": "乗り換え直後に弱く感じる場合は、武器の物理ダメージ不足か攻撃速度不足が原因。サポートを範囲と手数に寄せる。",
+        "caution": "耐性ペナルティが積み上がる。火・冷気・雷を表示でプラスに保ち、一番低い属性から75%へ近づける。マナ対策は控えめな詠唱（Conservative Casting）、マナリーチ、またはパウンス（Pounce）と吸収の呪印（Mark of Siphoning）を使う案がある。手持ちジェムと要求能力値を確認して選ぶ。",
+        "transitionCondition": "キャンペーン終了。回転と鐘の組み合わせが安定している。",
         "nowActions": [
-          "ワーリングアサルトへ切り替える",
-          "育成用構成でマナとサポート要求を確認する",
-          "ボス用のTempest BellとMantra of Destructionを設定する"
+          "ワーリングアサルト（Whirling Assault）へ乗り換える",
+          "鐘をボスの横に置く練習をする",
+          "耐性の穴を埋める"
         ]
-      }
+      },
+      "supersededBy": "2026-12-14 1.0書き直し（バッチ3）で段階文を更新"
     },
     {
       "sourceFile": "data/builds/ranger/ice-shot-deadeye.json",

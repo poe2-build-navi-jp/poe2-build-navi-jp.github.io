@@ -12,80 +12,80 @@
     "stages": [
       {
         "label": "Lv1〜10",
-        "mainSkill": "グレイシャルカスケード（Glacial Cascade） + フローズンローカス（Frozen Locus）",
-        "supports": "グレイシャルカスケード（Glacial Cascade）：効果範囲集中（Concentrated Area） → コールドアチューンメント（Cold Attunement）。フローズンローカス（Frozen Locus）：アイスバイト I（Ice Bite I） → コールドアチューンメント（Cold Attunement）。",
-        "passivePriority": "「Glacial 1-22」段階別ツリーに沿う。固有ノード名は安全に抽出できないため、下記の原典ツリーで取得順を確認。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "武器は物理ダメージ増加・追加ダメージを優先。ブーツは移動速度、防具は耐性・ライフ・回避。",
-        "caution": "フローズンローカス（Frozen Locus）を敵集団へ置き、後方からグレイシャルカスケード（Glacial Cascade）で破壊する。Lv10でヘラルドオブアイス（Herald of Ice）を追加。",
-        "transitionCondition": "Lv11到達。グレイシャルカスケード（Glacial Cascade）とフローズンローカス（Frozen Locus）の基本連携が安定していること。"
+        "mainSkill": "グレイシャルカスケード（Glacial Cascade）＋フローズンローカス（Frozen Locus）で進める。波の先端を当て、フローズンローカスを置いてから起爆する。",
+        "supports": "グレイシャルカスケード（Glacial Cascade）：効果範囲集中（Concentrated Area）→コールドアチューンメント（Cold Attunement）。フローズンローカス（Frozen Locus）：アイスバイト I（Ice Bite I）→コールドアチューンメント（Cold Attunement）。",
+        "passivePriority": "近くのライフ・回避／エナジーシールド系と移動速度につながる経路を先に取る。火力より先に「1発もらっても倒れない体」を作る。",
+        "gearPriority": "武器は物理ダメージ増加・追加ダメージ、ブーツは移動速度、防具は耐性・ライフ・回避。武器の物理ダメージとブーツの移動速度を更新するだけで体感が変わる。",
+        "caution": "モンク序盤は苦しい時期。冷気耐性+10%の永続報酬（クリアフェルのベイラ）とライフ+20（オガム邸宅のキャンドルマス）は取り忘れない。",
+        "transitionCondition": "Lv11到達。グレイシャルカスケード（Glacial Cascade）で安定して進める。"
       },
       {
         "label": "Lv11〜20",
-        "mainSkill": "グレイシャルカスケード（Glacial Cascade） + フローズンローカス（Frozen Locus）。Lv14以降、必要条件を満たしたテンペストフラリィ（Tempest Flurry）をボスのショック付与に追加。",
-        "supports": "序盤構成を継続。テンペストフラリィ（Tempest Flurry）には感電（Shock）を付け、ボスへのショック付与用として使う。",
-        "passivePriority": "「Glacial 1-22」段階別ツリーを継続。冷気・アタック系の導線から外れない。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "武器：物理増加・追加ダメージ。ブーツ：移動速度。その他：耐性・ライフ・回避。",
-        "caution": "テンペストフラリィ（Tempest Flurry）は通常周回の主力ではなく、ボスへのショック付与に使う。",
-        "transitionCondition": "Lv21到達。ボス戦でフローズンローカス（Frozen Locus）とグレイシャルカスケード（Glacial Cascade）の連携を再現できること。"
+        "mainSkill": "グレイシャルカスケード（Glacial Cascade）＋フローズンローカス（Frozen Locus）を継続。Lv14以降はテンペストフラリィ（Tempest Flurry）をボスへのショック付与に追加する。",
+        "supports": "序盤構成を継続し、テンペストフラリィ（Tempest Flurry）には感電（Shock）を付ける。通常周回の主力ではなくボス用。",
+        "passivePriority": "冷気・元素ダメージと、Flow Like Water（流れのような水）など攻撃速度・回避を両立させるノータブルへ進む。攻撃速度が上がるほど手数が増え、起爆も安定する。",
+        "gearPriority": "武器の物理増加・追加ダメージ、移動速度、耐性・ライフ・回避。",
+        "caution": "セケマの試練で最初のアセンダンシーを取る。雷耐性+10%の祠（デシャールの尖塔）も忘れずに。",
+        "transitionCondition": "Lv21到達。ボスへのショック付与まで含めて回せる。"
       },
       {
         "label": "Lv21〜30",
-        "mainSkill": "Lv22まではグレイシャルカスケード（Glacial Cascade）。Lv22以降はストームウェーブ（Storm Wave）ルートへ移行可能。",
-        "supports": "ストームウェーブ（Storm Wave）のサポート構成は、原典の「Stormwave 22+」段階を使用します。1.0で入手不可になったサポートは外して、入手可能なもので置き換えてください。名称を確認できない枠は原典参照。",
-        "passivePriority": "「Stormwave 22+」段階別ツリーへ切り替える。ホロウパームテクニック（Hollow Palm Technique）は装備条件を理解した場合のみ選択。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "Hollow Palm採用時は武器を外す。採用しない場合は高性能クォータースタッフを継続。",
-        "caution": "Hollow Palmは自動的に最適になるわけではなく、良いクォータースタッフの方が高火力になる場合がある。",
-        "transitionCondition": "Lv31到達。ストームウェーブ（Storm Wave）構成またはグレイシャルカスケード（Glacial Cascade）継続構成のどちらかを決める。"
+        "mainSkill": "Lv22まではグレイシャルカスケード（Glacial Cascade）、Lv22以降はストームウェーブ（Storm Wave）ルートへ移行できる。安定している場合はグレイシャルカスケード継続でもよい。",
+        "supports": "ストームウェーブ（Storm Wave）のサポートは段階に合わせて付け替える。入手可能なサポートで構成し、名称を確認できない枠は出典のガイドで確認する。",
+        "passivePriority": "冷気・アタック系の導線から外れない。ホロウパームテクニック（Hollow Palm Technique）の素手ルートは、武器を外す前提の装備要求を理解した場合のみ選択する。初心者はクォータースタッフを持ったままが安定する。",
+        "gearPriority": "Hollow Palm採用時は武器を外す。採用しない場合は高性能クォータースタッフを継続する。",
+        "caution": "Hollow Palmは自動的に最適になるわけではない。1.0のツリーでは「ES 10ごとに素手攻撃のクリティカル率+0.1%」を付与する点も含めて判断する。",
+        "transitionCondition": "Lv31到達。Lv41の乗り換えへ接続できる状態にする。"
       },
       {
         "label": "Lv31〜40",
-        "mainSkill": "ストームウェーブ（Storm Wave）、または安定している場合はグレイシャルカスケード（Glacial Cascade）を継続。",
-        "supports": "選択した育成ルートの0.5.5段階別構成を維持し、Lv41用ジェムを準備。",
-        "passivePriority": "Lv41+ Whirlingの段階別ツリーへ接続できるように進める。固有ノードは原典ツリーで確認。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "耐性・ライフ・回避を優先し、Lv41切替後の器用さ・知性要求も確認。",
-        "caution": "ワーリングアサルトはLv41で解禁。早い段階で既存の主力スキルを外さない。",
-        "transitionCondition": "Lv41到達、ワーリングアサルトを用意し、必要能力値を満たす。"
+        "mainSkill": "ストームウェーブ（Storm Wave）、または安定している場合はグレイシャルカスケード（Glacial Cascade）を継続し、Lv41用ジェムを準備する。",
+        "supports": "選択した育成ルートの構成を維持する。マナが足りない場合はコスト軽減（Efficiency）やマナ吸収付き指輪を先に用意する。",
+        "passivePriority": "Step Like Mist、Mindful Awareness、Enhanced Reflexesなど回避とエナジーシールドを伸ばす防御ノータブルを先に固める。ワーリングアサルトは敵の真ん中で回るため、防御を後回しにすると乗り換えた瞬間に倒れやすくなる。",
+        "gearPriority": "耐性・ライフ・回避を優先し、Lv41切替後の器用さ・知性要求も確認する。火耐性+10%（ジクアニのマシナリウムのブラックジョー）とスピリット+30を確保する。",
+        "caution": "ワーリングアサルト（Whirling Assault）はLv41で解禁。早い段階で既存の主力スキルを外さない。敵密度が上がるため、回避ロールで群れの外へ出る動きを意識する。",
+        "transitionCondition": "Lv41到達。乗り換え用ジェムと装備がそろっている。"
       },
       {
         "label": "Lv41〜キャンペーン終了",
-        "mainSkill": "ワーリングアサルトを主力に、スタッガリングパーム（Staggering Palm）・テンペストベル（Tempest Bell）・マントラオブデストラクション（Mantra of Destruction）を組み合わせる。",
-        "supports": "原典の育成タブは効果範囲拡大 II（Magnified Area II）、憤怒 II（Rage II）、ヘビースイング（Heavy Swing）、追撃 II（Pursuit II）を掲載。追撃 II（Pursuit II）の追加は宝飾職人のオーブ (上級)（Greater Jeweller’s Orb）の優先先として案内されている。枠・所持ジェム・要求能力値を満たしてから追加する。",
-        "passivePriority": "「Leveling Whirling 41+」ツリーは0.5.5時点のガイドのものです。0.5.5時点のツリーのため、1.0ではそのまま使えません。1.0のツリーで段階別ツリーを作り直す必要があります。",
-        "gearPriority": "クォータースタッフは追加ダメージ、ダメージ増加、近接/アタックスキルレベル、クリティカル、攻撃速度。防具は耐性・ライフ・回避。",
-        "caution": "育成タブはマナ対策に控えめな詠唱（Conservative Casting）、マナリーチ、またはパウンス（Pounce）と吸収の呪印（Mark of Siphoning）を使う案を掲載。手持ちジェムと要求能力値を確認して選ぶ。",
-        "transitionCondition": "キャンペーン終了。ワーリングアサルトで周回し、スタッガリングパーム（Staggering Palm）・テンペストベル（Tempest Bell）・マントラオブデストラクション（Mantra of Destruction）を使い分けられる。"
+        "mainSkill": "Act4〜Act6。ワーリングアサルト（Whirling Assault）を主力に、スタッガリングパーム（Staggering Palm）・テンペストベル（Tempest Bell）・マントラオブデストラクション（Mantra of Destruction）を組み合わせる。",
+        "supports": "ワーリングアサルト（Whirling Assault）：効果範囲拡大 II（Magnified Area II）、憤怒 II（Rage II）、ヘビースイング（Heavy Swing）、追撃 II（Pursuit II）が育成期の候補。枠・所持ジェム・要求能力値を満たしてから追加する。ヘラルドオブアイス／ヘラルドオブサンダーで倒した敵から連鎖させると掃除が速くなる。",
+        "passivePriority": "True Strike、For the Jugular、Heartbreaking／Heartstopping、殺人者の本能（Killer Instinct）などクリティカル率・クリティカルダメージ系へ進む。鐘へのヒットが火力の土台になる。アセンダンシーは石拳の道（Way of the Stonefist）を軸に、ホロウフォーカス技法で鐘を出し、ホロウフォーム技法でボス火力を伸ばし、ルーンの経絡（Runic Meridians）で仕上げる流れが主流。",
+        "gearPriority": "スタッフの物理ダメージ・攻撃速度・クリティカル率、耐性、ライフ、回避／エナジーシールド、移動速度。",
+        "caution": "耐性ペナルティが積み上がる。火・冷気・雷を表示でプラスに保ち、一番低い属性から75%へ近づける。マナ対策は控えめな詠唱（Conservative Casting）、マナリーチ、またはパウンス（Pounce）と吸収の呪印（Mark of Siphoning）を使う案がある。手持ちジェムと要求能力値を確認して選ぶ。",
+        "transitionCondition": "キャンペーン終了。回転と鐘の組み合わせが安定している。"
       },
       {
         "label": "Mapping開始",
-        "mainSkill": "キリングパーム（Killing Palm） → チャージドスタッフ（Charged Staff） → ワーリングアサルト → フォーリングサンダー。",
-        "supports": "原典の「Early Endgame Whirling」で、所持ジェムと枠数に合うサポートを確認する。Late Endgameの5枠やフォーリングサンダー（Falling Thunder）用の高Tierサポートが、マップ開始時に揃うとは扱わない。",
-        "passivePriority": "「Early Endgame Whirling」ツリーへ移行。アセンダンシーは石拳の道（Way of the Stonefist）を含む現行ガイドを確認。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
+        "mainSkill": "序盤マップ。キリングパーム（Killing Palm）→チャージドスタッフ（Charged Staff）→ワーリングアサルト（Whirling Assault）→フォーリングサンダー（Falling Thunder）の順で回す。",
+        "supports": "所持ジェムと枠数に合うサポートを確認する。完成形の5枠や高Tierサポートがマップ開始時に揃うとは扱わない。",
+        "passivePriority": "Crashing Wave、Frantic Reach、Tenfold Attacks、Manifold Methodなど効果範囲と攻撃速度を伸ばす。1.0で追加攻撃時間が1.5秒になったため、手数を補うノードの価値が上がっている。",
         "gearPriority": "まず耐性と防御を安定させ、次にクォータースタッフの火力、近接スキルレベル、クリティカル、攻撃速度を伸ばす。",
-        "caution": "マップ開始時はキリングパーム（Killing Palm）で最初のパワーチャージを作ってからチャージドスタッフ（Charged Staff）を起動する。",
-        "transitionCondition": "チャージドスタッフ（Charged Staff）を切らさず、ワーリングアサルト2回前後からフォーリングサンダーへつなげられる。"
+        "caution": "ボスで時間がかかる場合は、鐘を置く位置とチャージドスタッフ（Charged Staff）の維持を先に見直す。操作の順番が合うだけで同じ装備でも倒す速さが変わる。",
+        "transitionCondition": "低Tierマップで回転とチャージ維持が安定する。"
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "ワーリングアサルトを周回主力、フォーリングサンダーをチャージ消費・単体火力として使用。",
-        "supports": "ワーリングアサルトはマナ状況でコスト軽減 II（Efficiency II）とクリティカル系を切替。フォーリングサンダーは反射・範囲用サポートを段階的に追加。",
-        "passivePriority": "Early Endgameツリーを完成させてからLate Endgameへ移る。パッシブの一括変更は避ける。",
-        "gearPriority": "近接スキルレベル、回避、最大ES（「クリティカル率」は装備由来のものに限ります）、全体防御、足りない耐性。",
-        "caution": "ホロウフォーカス（Hollow Focus）など別のチャージ手段もあるが、現行ガイドではチャージドスタッフ（Charged Staff）方式を安定案としている。",
-        "transitionCondition": "チャージ生成とマナ維持が安定し、Late Endgame用装備への更新目的が明確になる。"
+        "mainSkill": "ワーリングアサルト（Whirling Assault）を周回主力、フォーリングサンダー（Falling Thunder）をチャージ消費・単体火力として使う。",
+        "supports": "ワーリングアサルト（Whirling Assault）はマナ状況でコスト軽減 II（Efficiency II）とクリティカル系を切り替える。フォーリングサンダー（Falling Thunder）は反射・範囲用サポートを段階的に追加する。",
+        "passivePriority": "Dizzying Hits、Stupefy、Chakra of Impact／Chakra of Rhythm、Patient Barrierなど気絶・コンボ周りも候補。品質効果が気絶蓄積30% moreに変わったワーリングアサルトと相性がよい。",
+        "gearPriority": "近接スキルレベル、回避、最大エナジーシールド、全体防御、足りない耐性。クリティカル率は装備由来のものに限る。",
+        "caution": "ホロウフォーカス（Hollow Focus）など別のチャージ手段もあるが、チャージドスタッフ（Charged Staff）方式を安定案とする。",
+        "transitionCondition": "周回とボスの役割分担が明確になる。"
       },
       {
         "label": "Endgame完成",
-        "mainSkill": "ワーリングアサルト×2 → フォーリングサンダーを基本ローテーションとして反復。",
-        "supports": "完成候補：ワーリングアサルトに効果範囲拡大 II（Magnified Area II）、元素武装 II（Elemental Armament II）、憤怒 III（Rage III）、アンセストラルコール II（Ancestral Call II）、コスト軽減 II（Efficiency II）。マナ問題がなければコスト軽減 II（Efficiency II）をクリティカル系へ。",
-        "passivePriority": "Late Endgame Whirlingツリーを基準に、装備のクリティカル・回避・ES・耐性不足へ合わせて調整。",
-        "gearPriority": "高性能クォータースタッフ、近接スキルレベル、クリティカル率/ダメージ、回避、ES、全体防御を順に比較。",
-        "caution": "固定価格・DPSは掲載時点で保証できないため、数値目標として断定しない。",
-        "transitionCondition": "完成後はクリティカル、防御、マナのボトルネックを1項目ずつ更新。"
+        "mainSkill": "完成形はワーリングアサルト（Whirling Assault）×2→フォーリングサンダー（Falling Thunder）を基本ローテーションとして反復する型。",
+        "supports": "完成候補：ワーリングアサルト（Whirling Assault）に効果範囲拡大 II（Magnified Area II）、元素武装 II（Elemental Armament II）、憤怒 III（Rage III）、アンセストラルコール II（Ancestral Call II）、コスト軽減 II（Efficiency II）。マナ問題がなければコスト軽減をクリティカル系へ替える。",
+        "passivePriority": "防御と属性の不足を埋めながら、クリティカルと範囲・手数を伸ばす。",
+        "gearPriority": "三属性が乗ったクォータースタッフと、クリティカルを伸ばす頭・手袋の組み合わせが柱。物理ダメージの高いスタッフ（目安として400以上の物理DPS級）で回転が安定すると紹介されているが、攻撃速度とクリティカル率も一緒に見る。手袋ロクトニアルの愛撫（Lochtonial Caress）は序盤〜中盤の候補で、石拳の道（Way of the Stonefist）取得後は手袋の扱いを読み直す。",
+        "caution": "ユニークで耐性が崩れるならレアのほうが強い場面が多い。耐性を維持できる場合だけ替える。",
+        "transitionCondition": "完成後は単体火力、防御、マナのボトルネックを1項目ずつ改善する。"
       }
     ],
     "mainSkill": "ワーリングアサルト",
     "path": "/builds/monk/whirling-assault/",
-    "contentRevision": "1721d9f702a51a10"
+    "contentRevision": "c44264ed14b7a681"
   },
   {
     "id": "monk-falling-thunder",
@@ -325,54 +325,81 @@
     ],
     "stages": [
       {
-        "label": "Lv1〜Act 2中盤（クロスボウ育成）",
-        "mainSkill": "集団はパーマフロストボルト（Permafrost Bolts）。単体は凍結させてからフラグメンテーション弾（Fragmentation Rounds）（1.0でクロスボウは全面リワークされました。育成の回し方は1.0で再確認します。ニス塗りのクロスボウ（Varnished Crossbow）には12月11日改訂で新インプリシット「Loads an additional bolt」が追加されました）",
-        "supports": "パーマフロストボルト（Permafrost Bolts）を主力に、フロストボム（Frost Bomb）で元素耐性を下げ、ヘラルドオブアイス（Herald of Ice）で処理速度を上げる。ボスは凍結の呪印（Freezing Mark）を付けてからフラグメンテーション弾（Fragmentation Rounds）。正確なサポート枠は原典プランナー参照。",
+        "label": "Lv1〜10",
+        "mainSkill": "集団はパーマフロストボルト（Permafrost Bolts）、単体は凍結させてからフラグメンテーション弾（Fragmentation Rounds）で進める。武器セットの設定（パーマフロストボルトをセットI、フラグメンテーション弾をセットII、クロスボウショットは両セット共通）が序盤の快適さを左右する。",
+        "supports": "パーマフロストボルト（Permafrost Bolts）を主力に、フロストボム（Frost Bomb）で元素耐性を下げ、ヘラルドオブアイス（Herald of Ice）で処理速度を上げる。ボスは凍結の呪印（Freezing Mark）を付けてからフラグメンテーション弾（Fragmentation Rounds）。",
         "passivePriority": "クロスボウ系ノードを効率よく取る範囲に留め、リスペック費用を抑える。高速リロード（Rapid Reload）とアドレナリンラッシュ（Adrenaline Rush）が序盤の助けになる。",
-        "gearPriority": "商人のクロスボウとセプターを数レベルごとに確認し、Act 1で鉄の指輪（Iron Ring）を買う。ブーツの移動速度は必須。Lv16でニス塗りのクロスボウ（Varnished Crossbow）を氷のレッサーエッセンス（Lesser Essence of Ice）か錬金術のオーブ（Orb of Alchemy）で作り、氷河のルーン（Glacial Rune）を入れる（これでクロスボウ育成は最後まで持つ）。グローブ・指輪・クロスボウの「攻撃にダメージ追加」（冷気と物理が理想）が最優先で、残りはライフと元素耐性。後で使う「全ミニオンスキルレベル+」のヘルムとセプターも拾っておく。",
-        "caution": "武器セットの設定（パーマフロストボルトをセットI、フラグメンテーション弾をセットII、クロスボウショットは両セット共通）が序盤の快適さを左右する。Actやゾーンを移動すると、まれに再装填が必要になる。リスペック費用を確保するため、キャンペーン中はギャンブルや高額なレア購入を避ける。",
-        "transitionCondition": "Act 2中盤で地獄を解き放て！（Unleash Hell!）を取り、サポーティングファイヤー（Supporting Fire）が解禁されること。ただし本格移行はLv36まで待つ。"
+        "gearPriority": "商人のクロスボウとセプターを数レベルごとに確認し、Act 1で鉄の指輪（Iron Ring）を買う。ブーツの移動速度は必須。グローブ・指輪・クロスボウの「攻撃にダメージ追加」（冷気と物理が理想）が最優先。",
+        "caution": "リスペック費用を確保するため、キャンペーン中はギャンブルや高額なレア購入を避ける。冷気耐性+10%とライフ+20の永続報酬を取り忘れない。",
+        "transitionCondition": "Lv11到達。クロスボウの武器セット運用が安定している。"
       },
       {
-        "label": "Lv36〜キャンペーン終了（サポーティングファイヤー移行）",
-        "mainSkill": "サポーティングファイヤー（Supporting Fire）をクールダウンごとに使用。招集（Muster）のためにミニオンを各種1体ずつ並べる",
-        "supports": "サポーティングファイヤー（Supporting Fire）：ファイヤーアチューンメント（Fire Attunement）、マルチショット II（Multishot II）、命令 I（Bidding I）、招集（Muster）が移行時の必須枠（原典のジェム刻印優先度）。単体はスケルトンスナイパー（Skeletal Sniper）の指揮スキル（ガスアロー（Gas Arrow））を、ファイヤーアチューンメントで点火して使う。セプターのオーラはクラリティ II（Clarity II）が優先。（溢れる魔力の加護 II（Upwelling II）は1.0で入手不可のため外します。代替は1.0で再検討中です。）デバフはエレメンタルウィークネス（Elemental Weakness）とフロストボム（Frost Bomb）。",
-        "passivePriority": "Lv36でリスペック。成長する群れ（Growing Swarm）と指揮スキルのクールダウン回復が最優先。不死のアルコン（Archon of Undeath）、恐怖の君主（Lord of Horrors）、あなたの命ずるがままに（At Your Command）、パペットマスター（Puppet Master）、巨大な一団（Gigantic Following）を取る。余った能力値は筋力を優先。",
-        "gearPriority": "「全ミニオンスキルレベル+」が最優先で、セプター・ヘルム・アミュレットで確保する（ミニオンの火力と耐久の両方が伸びる）。筋力も火力とライフに直結する。神殿のセプター（Shrine Sceptre）はピュリティオブファイヤー（Purity of Fire）を付与するため、クラリティ I（Clarity I）を無料で使える。（溢れる魔力の加護 I（Upwelling I）は1.0で入手不可のため外します。代替は1.0で再検討中です。）",
-        "caution": "ミニオンは各種1体ずつが原則で、スケルトンスナイパー（Skeletal Sniper）だけは単体火力の補助としてスピリット次第で2〜3体使う。ミニオン自身のダメージは（序盤のスナイパーを除き）重要ではなく、死んでも招集（Muster）のボーナスは得られる。",
-        "transitionCondition": "キャンペーン終了と、包み込む夜明け（Enfolding Dawn）の購入資金（高貴なオーブ（Exalted Orb））の確保。"
+        "label": "Lv11〜20",
+        "mainSkill": "パーマフロストボルト（Permafrost Bolts）とフラグメンテーション弾（Fragmentation Rounds）を継続する。Lv16でニス塗りのクロスボウ（Varnished Crossbow）を作ると、クロスボウ育成は最後まで持つ。",
+        "supports": "序盤構成を継続する。1.0で弾薬スキルのコストはリロード時ではなく使用時に支払う形に変わり、他の弾薬使用中もバックグラウンドでリロードされる。",
+        "passivePriority": "クロスボウ系を効率よく取り、リスペック費用を抑える範囲に留める。",
+        "gearPriority": "Lv16でニス塗りのクロスボウ（Varnished Crossbow）を氷のレッサーエッセンス（Lesser Essence of Ice）か錬金術のオーブ（Orb of Alchemy）で作り、氷河のルーン（Glacial Rune）を入れる。1.0では新インプリシット「Loads an additional bolt」が追加された。",
+        "caution": "Actやゾーンを移動すると、まれに再装填が必要になる。雷耐性+10%の祠を確保する。",
+        "transitionCondition": "Lv21到達。Act 2中盤の解禁を目標に進める。"
       },
       {
-        "label": "Mapping開始（Early）",
-        "mainSkill": "サポーティングファイヤー（Supporting Fire）が殲滅を担い、スケルトンアーソニスト（Skeletal Arsonist）の指揮スキルで不死のアルコン（Archon of Undeath）とパペットマスター（Puppet Master）を回す",
-        "supports": "サポーティングファイヤー（Supporting Fire）の命令（Bidding）は、単体寄りの命令 II（Bidding II）か、殲滅が安定する主人の意志（Master's Will、旧命令 III）かを好みで選ぶ。スケルトンブルート（Skeletal Brute）はボスへの威嚇も担う。（アーマー破壊 III（Armour Break III）は1.0で入手不可のため外します。代替は1.0で再検討中です。）",
-        "passivePriority": "不死のアルコン（Archon of Undeath）関連のノードを揃えていく。揃うと単体火力がサポーティングファイヤー側に寄り、スケルトンスナイパー（Skeletal Sniper）を減らせるようになる。",
-        "gearPriority": "最初の購入は包み込む夜明け（Enfolding Dawn）で、高貴なオーブ（Exalted Orb）を貯めてすぐに買う（鍛造で強化するとアーマーとESが大きく伸びる）。次にメギノルドのベルト（Meginord's Girdle）で大量の筋力と冷気耐性を得る。",
-        "caution": "不死のアルコン（Archon of Undeath）を得た時点でサポーティングファイヤーがクールダウン中だと、クールダウンは後付けで短縮されない。先にスケルトンアーソニスト（Skeletal Arsonist）の指揮でアルコンを発動させてから撃つこと。",
-        "transitionCondition": "Red Maps到達と、トレンチティンバー（Trenchtimbre）やお告げのセプター（Omen Sceptre）への更新資金。"
+        "label": "Lv21〜30",
+        "mainSkill": "Act 2中盤で地獄を解き放て！（Unleash Hell!）を取り、サポーティングファイヤー（Supporting Fire）が解禁される。ただし本格移行はLv36まで待ち、クロスボウ育成を継続する。",
+        "supports": "クロスボウ構成を維持し、移行時の必須サポート（ファイヤーアチューンメント／マルチショット II／命令 I／招集）の刻印準備を進める。",
+        "passivePriority": "移行後の指揮スキル周りへ接続できるよう進める。確かな計画（A Solid Plan、永続バフのリザーブ50%低下）を取るとスピリットの配分が楽になる。",
+        "gearPriority": "ライフ、耐性、移動速度。移行後に使うミニオンレベル装備と筋力装備をためておく。火耐性+10%とスピリット+30を確保する。",
+        "caution": "解禁直後に無理に移行しない。Lv36で第3サポートソケットが開き、指揮スキルのクールダウン回復ノードも揃ってから移る。",
+        "transitionCondition": "Lv31到達。Lv36のリスペック費用と必須サポートの準備を進める。"
       },
       {
-        "label": "Red Maps",
-        "mainSkill": "サポーティングファイヤー（Supporting Fire）が殲滅とボスの両方を担当。パウンス（Pounce）でプレデターの呪印（Predator's Mark）と冷気の曝露（Cold Exposure）を付ける（1.0でCold Exposureサポートは「凍結時にExposureを8秒間付与」へ仕様変更されました）",
-        "supports": "クルガルの鎖（Kurgal's Leash）でサポーティングファイヤー（Supporting Fire）にアンホーリーマイト（Unholy Might）（物理ダメージの30%を混沌として追加）を付ける。衰弱の存在感（Withering Presence）で混沌ダメージを伸ばし、防御面はブラスファミー（Blasphemy）＋テンポラルチェーン（Temporal Chains）、後にはディスペア（Despair）も重ねる。マナ回復はウルフパック（Wolf Pack）のインファーナルリージョン I（Infernal Legion I）＋魂の収穫（Essence Harvest）。",
-        "passivePriority": "再び起きるアルコン（Resurging Archon）でスケルトンスナイパー（Skeletal Sniper）を完全に外し、殲滅も単体もサポーティングファイヤーに一本化する。ウィスパーオブドゥーム（Whispers of Doom）でディスペア（Despair）を追加。屍霊術の手触り（Necrotic Touch）と悪の掌握（Grip of Evil）はマリス（Malice）と好相性。傷舐め（Licking Wounds）でライフとマナの回復を底上げする。",
-        "gearPriority": "トレンチティンバー（Trenchtimbre）の+2品（盾の耐性が不要になったら）。お告げのセプター（Omen Sceptre）が最適ベースで、マリス（Malice）が単体火力を大きく伸ばす。発現する本能（Emergent Instinct）で再生を確保し、ラヴィアンガの心（Lavianga's Spirits）でマナ回復を安定させる。ベルトは「ミニオンの効果範囲拡大」と「ミニオンが指揮スキルで与えるダメージ増加」が必須クラス。",
-        "caution": "ウルフパック（Wolf Pack）のインファーナルリージョンは II ではなく I を使うこと。また、魂の収穫（Essence Harvest）の組み合わせに死に際（Last Gasp）を付けると収穫が働かなくなるので付けない。",
-        "transitionCondition": "支配（Dominion）をインスタレーションできるアミュレットと、英雄の悲劇（Heroic Tragedy、Vorana銘）の確保。"
+        "label": "Lv31〜40",
+        "mainSkill": "Lv36で約21,700ゴールドを使ってリスペックし、サポーティングファイヤー（Supporting Fire）をクールダウンごとに使う形へ移行する。招集（Muster）のためにミニオンを各種1体ずつ並べる。",
+        "supports": "サポーティングファイヤー（Supporting Fire）：ファイヤーアチューンメント（Fire Attunement）、マルチショット II（Multishot II）、命令 I（Bidding I）、招集（Muster）が移行時の必須枠。単体はスケルトンスナイパー（Skeletal Sniper）の指揮スキル（ガスアロー（Gas Arrow））をファイヤーアチューンメントで点火して使う。セプターのオーラはクラリティ II（Clarity II）が優先で、溢れる魔力の加護（Upwelling）は1.0で入手不可のため使わない。",
+        "passivePriority": "成長する群れ（Growing Swarm）と指揮スキルのクールダウン回復が最優先。不死のアルコン（Archon of Undeath）、恐怖の君主（Lord of Horrors）、あなたの命ずるがままに（At Your Command）、パペットマスター（Puppet Master）、巨大な一団（Gigantic Following）を取る。余った能力値は筋力を優先する。",
+        "gearPriority": "「全ミニオンスキルレベル+」が最優先で、セプター・ヘルム・アミュレットで確保する。筋力も火力とライフに直結する。神殿のセプター（Shrine Sceptre）はピュリティオブファイヤー（Purity of Fire）を付与するため、クラリティ I（Clarity I）を無料で使える。",
+        "caution": "ミニオンは各種1体ずつが原則で、スケルトンスナイパー（Skeletal Sniper）だけは単体火力の補助としてスピリット次第で2〜3体使う。ミニオン自身のダメージは重要ではなく、死んでも招集（Muster）のボーナスは得られる。",
+        "transitionCondition": "Lv41到達。移行後の1ボタン運用が安定している。"
       },
       {
-        "label": "Endgame完成（CI・支配取得）",
-        "mainSkill": "サポーティングファイヤー（Supporting Fire）の重ね撃ち。不死のアルコン（Archon of Undeath）をほぼ常時維持し、殲滅もボスもこれ1つで処理する",
-        "supports": "ヴォラナの包囲（Vorana's Siege）で範囲と孤立した敵へのダメージを伸ばす。ウール・ネトルの抱擁（Uul-Netol's Embrace）は物理ダメージの40%を混沌として追加する強力なリネージサポート（高額なMin-Max枠）。ミニオン側はアマナムの十分の一税（Amanamu's Tithe）、テクロッドの復讐（Tecrod's Revenge）、彼女の宣言（Her Declaration）で詰める。（ブルータスの脳（Brutus' Brain）は1.0で入手不可のため外します。代替は1.0で再検討中です。）",
-        "passivePriority": "支配（Dominion）のインスタレーションが最優先（不死のアルコン（Archon of Undeath）の回復期間が消え、ほぼ常時維持できる）。英雄の悲劇（Heroic Tragedy）のブラックサイストレーニング（Black Scythe Training）で筋力がESに変換され、カオスイノキュレーション（Chaos Inoculation）と組み合わせてES 10,000超を狙う。ジャイアンズブラッド（Giant's Blood）でチョーバー・チェバー（Chober Chaber）を片手で持つ。",
-        "gearPriority": "ヘルム・グローブ・ブーツでESを最大化する。チョーバー・チェバー（Chober Chaber）はトレンチティンバー（Trenchtimbre）の厳密な上位互換で、全ミニオンスキル+4のコラプト品・知力要求80〜85のものを狙う。不屈なる者として死す（Morior Invictus）は全元素耐性と全能力値が必須で、3枠目は被クリティカルダメージ軽減が最適。レイヴンタッチシャード（Raven-Touched Shard）でヘルムに巨大な一団（Gigantic Following）を、カディガンの啓示（Cadigan's Epiphany）でグローブにもう1つのインスタレーションを入れる。",
-        "caution": "英雄の悲劇（Heroic Tragedy）は「Vorana」銘であることが必須（数値は不問）。成長する群れ（Growing Swarm）入りのメガロマニアック（Megalomaniac）がない場合は、通常の経路で成長する群れ（Growing Swarm）を取りに行く。",
-        "transitionCondition": "完成形。以後はジュエルのモッド（ES最大値、ESリチャージ開始速度）と各装備の最大ロール化を詰める（ジュエルにクリティカル率は付かなくなりました）。"
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "Act4〜Act6。サポーティングファイヤー（Supporting Fire）を主力として継続し、ミニオン軍団を維持する。",
+        "supports": "主力サポートを維持する。デバフはエレメンタルウィークネス（Elemental Weakness）とフロストボム（Frost Bomb）。",
+        "passivePriority": "不死のアルコン（Archon of Undeath）関連のノードを揃えていく。筋力を伸ばすと火力と防御が同時に上がる。",
+        "gearPriority": "ミニオンレベル、筋力、ライフ、耐性75%、移動速度。包み込む夜明け（Enfolding Dawn）の購入資金（高貴なオーブ（Exalted Orb））を確保する。",
+        "caution": "耐性ペナルティが積み上がる。表示でマイナスの属性を先に埋め、ライフの下限を確認する。",
+        "transitionCondition": "キャンペーン終了。軍団の維持と自身の防御が安定している。"
+      },
+      {
+        "label": "Mapping開始",
+        "mainSkill": "序盤マップ。サポーティングファイヤー（Supporting Fire）が殲滅を担い、スケルトンアーソニスト（Skeletal Arsonist）の指揮スキルで不死のアルコン（Archon of Undeath）とパペットマスター（Puppet Master）を回す。",
+        "supports": "サポーティングファイヤー（Supporting Fire）の命令（Bidding）は、単体寄りの命令 II（Bidding II）か、殲滅が安定する主人の意志（Master's Will、旧命令 III）かを好みで選ぶ。スケルトンブルート（Skeletal Brute）はボスへの威嚇も担う。アーマー破壊 III（Armour Break III）は1.0で入手不可のため使わない。",
+        "passivePriority": "不死のアルコン（Archon of Undeath）関連を揃えると単体火力がサポーティングファイヤー側に寄り、スケルトンスナイパー（Skeletal Sniper）を減らせる。",
+        "gearPriority": "最初の購入は包み込む夜明け（Enfolding Dawn）で、高貴なオーブ（Exalted Orb）を貯めてすぐに買う。次にメギノルドのベルト（Meginord's Girdle）で大量の筋力と冷気耐性を得る。",
+        "caution": "不死のアルコン（Archon of Undeath）を得た時点でサポーティングファイヤーがクールダウン中だと、クールダウンは後付けで短縮されない。先に指揮でアルコンを発動させてから撃つ。",
+        "transitionCondition": "低Tierマップで殲滅とボスの回しが安定する。"
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Red Maps帯。サポーティングファイヤー（Supporting Fire）が殲滅とボスの両方を担当する。パウンス（Pounce）でプレデターの呪印（Predator's Mark）と冷気の曝露（Cold Exposure）を付ける。",
+        "supports": "クルガルの鎖（Kurgal's Leash）でアンホーリーマイト（Unholy Might、物理ダメージの30%を混沌として追加）を付ける。衰弱の存在感（Withering Presence）で混沌ダメージを伸ばし、防御はブラスファミー（Blasphemy）＋テンポラルチェーン（Temporal Chains）、後にはディスペア（Despair）も重ねる。マナ回復はウルフパック（Wolf Pack）のインファーナルリージョン I（Infernal Legion I）＋魂の収穫（Essence Harvest）。1.0でCold Exposureサポートは「凍結時にExposureを8秒間付与」へ仕様変更された。",
+        "passivePriority": "再び起きるアルコン（Resurging Archon）でスケルトンスナイパー（Skeletal Sniper）を完全に外し、一本化する。ウィスパーオブドゥーム（Whispers of Doom）でディスペア（Despair）を追加する。",
+        "gearPriority": "トレンチティンバー（Trenchtimbre）の+2品、お告げのセプター（Omen Sceptre）とマリス（Malice）が単体火力を伸ばす。ベルトは「ミニオンの効果範囲拡大」と「ミニオンが指揮スキルで与えるダメージ増加」が必須クラス。",
+        "caution": "ウルフパック（Wolf Pack）のインファーナルリージョンは II ではなく I を使う。魂の収穫（Essence Harvest）に死に際（Last Gasp）を付けると収穫が働かなくなるので付けない。",
+        "transitionCondition": "支配（Dominion）をインスタレーションできるアミュレットと、英雄の悲劇（Heroic Tragedy、Vorana銘）の確保を目標にする。"
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "完成形はサポーティングファイヤー（Supporting Fire）の重ね撃ち。不死のアルコン（Archon of Undeath）をほぼ常時維持し、殲滅もボスもこれ1つで処理する。",
+        "supports": "ヴォラナの包囲（Vorana's Siege）で範囲と孤立した敵へのダメージを伸ばす。ウール・ネトルの抱擁（Uul-Netol's Embrace）は物理ダメージの40%を混沌として追加する高額なMin-Max枠。ブルータスの脳（Brutus' Brain）は1.0で入手不可のため使わない。",
+        "passivePriority": "支配（Dominion）のインスタレーションが最優先で、不死のアルコン（Archon of Undeath）の回復期間が消えてほぼ常時維持できる。英雄の悲劇（Heroic Tragedy）のブラックサイストレーニング（Black Scythe Training）で筋力がエナジーシールドに変換され、カオスイノキュレーション（Chaos Inoculation）と組み合わせてES 10,000超を狙う。ジャイアンズブラッド（Giant's Blood）でチョーバー・チェバー（Chober Chaber）を片手で持つ。",
+        "gearPriority": "ヘルム・グローブ・ブーツでエナジーシールドを最大化する。チョーバー・チェバー（Chober Chaber）は全ミニオンスキル+4のコラプト品・知力要求80〜85のものを狙う。不屈なる者として死す（Morior Invictus）は全元素耐性と全能力値が必須で、3枠目は被クリティカルダメージ軽減が最適。",
+        "caution": "英雄の悲劇（Heroic Tragedy）は「Vorana」銘であることが必須（数値は不問）。成長する群れ（Growing Swarm）入りのメガロマニアック（Megalomaniac）がない場合は通常の経路で取りに行く。",
+        "transitionCondition": "完成形。以後はジュエルのモッド（ES最大値、ESリチャージ開始速度）と各装備の最大ロール化を詰める。"
       }
     ],
     "mainSkill": "サポーティングファイヤー",
     "path": "/builds/mercenary/supporting-fire-tactician/",
-    "contentRevision": "d5022f34c9c510d5"
+    "contentRevision": "6f787a0c3702216c"
   },
   {
     "id": "ranger-glacial-lance-deadeye",
@@ -1054,80 +1081,80 @@
     "stages": [
       {
         "label": "Lv1〜10",
-        "mainSkill": "Lv1〜5：エンタングル（Entangle） + コンテージョン（Contagion）。Lv6以降：エッセンスドレイン（Essence Drain） + コンテージョン（Contagion）。",
+        "mainSkill": "ジンはまだ使えない。Lv1〜5はエンタングル（Entangle）＋コンテージョン（Contagion）、Lv6以降はエッセンスドレイン（Essence Drain）＋コンテージョン（Contagion）で進める。ボルケーノ（Volcano）とフロストボム（Frost Bomb）も補助に使う。",
         "supports": "コンテージョン（Contagion）：アンリーシュ（Unleash）、効果範囲拡大（Magnified Area）。エッセンスドレイン（Essence Drain）：連鎖（Chain）、スウィフトアフリクション（Swift Affliction）。",
-        "passivePriority": "原典のAct 1段階別ツリーを使用。正確な取得ノードはリンク先で確認。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "キャンペーン中はアーマー、ライフ、不足耐性を優先。",
-        "caution": "フロストボム（Frost Bomb）とボルケーノ（Volcano）を補助に使用。レイジングスピリット（Raging Spirits）はTier 4のSpiritジェムと予約用Spiritを確保してから追加する。ジェムLv4版にはキャラクターLv10・知性21、基礎予約30 Spiritが必要で、Lv6到達だけでは追加できない。",
-        "transitionCondition": "Lv11到達。エッセンスドレイン（Essence Drain）とコンテージョン（Contagion）の連携が安定している。"
+        "passivePriority": "その時点で使えるスキルの側を取りつつ、ミニオンダメージとエナジーシールドに寄せておくと切り替え時の振り直しが少なくて済む。",
+        "gearPriority": "アーマー、ライフ、不足耐性。ミニオンレベル付きのセプターと兜を見つけたら、使えなくても倉庫にためておく。",
+        "caution": "レイジングスピリット（Raging Spirits）はTier 4のSpiritジェムと予約用Spiritを確保してから追加する。ジェムLv4版にはキャラクターLv10・知性21、基礎予約30 Spiritが必要。",
+        "transitionCondition": "Lv11到達。序盤スキルで安定して進める。"
       },
       {
         "label": "Lv11〜20",
-        "mainSkill": "エッセンスドレイン（Essence Drain） + コンテージョン（Contagion）。フロストボム（Frost Bomb）、ボルケーノ（Volcano）、レイジングスピリット（Raging Spirits）を補助に使用。",
-        "supports": "序盤サポートを継続し、原典のAct 2構成へ進む。未確認枠は原典で確認。",
-        "passivePriority": "最初のアセンダンシーまでは原典のスペル育成ツリーを継続。",
-        "gearPriority": "アーマー、ライフ、不足耐性。構成切替用の能力値とゴールドも確保。",
+        "mainSkill": "エッセンスドレイン（Essence Drain）＋コンテージョン（Contagion）を継続し、フロストボム（Frost Bomb）、ボルケーノ（Volcano）、レイジングスピリット（Raging Spirits）を補助に使う。",
+        "supports": "序盤サポートを継続する。1.0でコンテージョン（Contagion）の拡散は範囲内の敵1体ずつへ拡散する仕様に変わり、効果範囲は20% more（旧50%）になった点に注意する。",
+        "passivePriority": "最初のアセンダンシーまではスペル育成側を継続し、Lv21前後の取得を目標にする。",
+        "gearPriority": "アーマー、ライフ、不足耐性。構成切替用の能力値とゴールドも確保する。",
         "caution": "Lv22前後でミニオン型へ切り替えるため、スペル用ツリーを完成形と思わない。",
-        "transitionCondition": "最初のアセンダンシーへ進め、切替用ゴールドを残している。"
+        "transitionCondition": "Lv21到達。最初のアセンダンシー取得を目標に進める。"
       },
       {
         "label": "Lv21〜30",
-        "mainSkill": "最初のアセンダンシー後、ケラリの幻惑 + ケラリの残虐へ切替。",
-        "supports": "範囲は効果範囲拡大 II（Magnified Area II）、単体は効果範囲集中（Concentrated Area）を切替候補にする。",
-        "passivePriority": "最初のアセンダンシー後にスペル系からミニオン系の段階別ツリーへ振り直す。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "アーマーを保ちつつ、ミニオン系の必要能力と防御を確認。",
-        "caution": "指示スキルとサポートを用意してから切り替え、途中状態を長く残さない。",
-        "transitionCondition": "ケラリの指示スキルで通常敵と単体を処理できる。"
+        "mainSkill": "最初のアセンダンシーでケラリ（汚染された砂、ケラリ）を取り、ケラリの幻惑（Kelari's Malediction）とケラリの残虐へ切り替える。ここからビルドの形が始まる。",
+        "supports": "ケラリの幻惑（Kelari's Malediction）には命令（Bidding）を最優先で付ける。連続使用でダメージが50%ずつ上がるため、3回分をためて一気に畳みかけるのが基本。範囲は効果範囲拡大 II（Magnified Area II）、単体は効果範囲集中（Concentrated Area）が切替候補。",
+        "passivePriority": "切り替え時にパッシブをミニオン側へ振り直す。ミニオンダメージ、ミニオンの攻撃・キャスト速度、命令スキルのクールダウン回復を優先する。クールダウンが短いほどボス火力と雑魚処理の両方が上がる。",
+        "gearPriority": "セプターのミニオンレベル、ライフ、耐性、必要能力値。",
+        "caution": "指示スキルとサポートを用意してから切り替え、途中状態を長く残さない。ボスは曝露と呪いで耐性を下げてから幻惑を3連打する。",
+        "transitionCondition": "ケラリの指示スキルで通常敵と強敵を処理できる。"
       },
       {
         "label": "Lv31〜40",
-        "mainSkill": "ケラリの幻惑 + ケラリの残虐。Lv40以降はルザンの策略（Ruzhan's Gambit）を追加。",
-        "supports": "Lv36で招集（Muster）を追加候補（招集は1.0でアンデッドのミニオン限定に変わったため、ジンへの適用はゲーム内で確認してください）。ルザン用サポートは切替時に原典を確認。",
-        "passivePriority": "原典のAct 3〜Act 4段階別ツリーを継続。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "アーマー、ライフ、耐性、必要能力値。",
-        "caution": "ルザンの策略（Ruzhan's Gambit）はLv40以降。先に既存の処理手段を外さない。",
-        "transitionCondition": "Lv40到達。ルザンの策略（Ruzhan's Gambit）を戦闘開始時に使える。"
+        "mainSkill": "ケラリの指示を主力として継続する。Lv40以降は2体目のジン、ルザン（灼熱の剣、ルザン）とルザンの策略（Ruzhan's Gambit）を追加する。",
+        "supports": "ルザンの策略（Ruzhan's Gambit）：効果範囲拡大 II（Magnified Area II）、遅延起爆 II（Long Fuse II）などで炎のルーンの範囲と持続を伸ばす。招集（Muster）はアンデッドミニオン側の強化として、スケルトン等と組み合わせる。",
+        "passivePriority": "2回目の試練でルザンを取る。命令スキルのクールダウン回復とミニオンダメージを伸ばし、スピリットが足りるかを常に確認する。",
+        "gearPriority": "セプターと兜のミニオンレベル、エナジーシールド、耐性、スピリット。",
+        "caution": "ルザンの策略（Ruzhan's Gambit）はLv40以降。先に既存の処理手段を外さない。ルザンが元素曝露を付けるようになったら、フロストボム（Frost Bomb）の役割は小さくなる。",
+        "transitionCondition": "Lv41到達。ケラリとルザンの役割分担ができている。"
       },
       {
         "label": "Lv41〜キャンペーン終了",
-        "mainSkill": "ルザンの策略（Ruzhan's Gambit）を開始時に置き、ケラリの幻惑・残虐を合間に指示。",
-        "supports": "ルザンの策略（Ruzhan's Gambit）は原典のAct 4+構成へ。ケラリ用サポートも同段階を確認。",
-        "passivePriority": "Act 4+のミニオン段階別ツリーを使用し、キャンペーン後の防御型へ接続。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "アーマー、ライフ、属性耐性、ミニオン系の有効能力。",
-        "caution": "通常敵とボスでは指示順が異なる。通常は罠を優先し、強敵では残虐から幻惑を重ねる。",
-        "transitionCondition": "キャンペーン終了。ルザンとケラリの指示をクールダウンごとに使える。"
+        "mainSkill": "Act4〜Act6。ルザンの策略（Ruzhan's Gambit）で雑魚を処理し、ケラリの幻惑（Kelari's Malediction）を強敵へ重ねる。スケルトンクレリックやウルフパック（Wolf Pack）を足して軍団を完成させていく。",
+        "supports": "主力サポートを維持する。ペインオファリング（Pain Offering）で軍団全体の攻撃速度とダメージを上げる。種類の違う蘇生可能なミニオンを複数連れるほど、招集（Muster）の恩恵で軍団全体が強くなる。",
+        "passivePriority": "3回目の試練で第4の教え（The Fourth Teaching）（エナジーシールドの再充電開始が1秒早くなり、低い間は再充電速度40%増）を取る。防御はエナジーシールド最大値と再充電、ブロック、ライフを積む。",
+        "gearPriority": "エナジーシールド、耐性75%、ミニオンレベル、スピリット、移動速度ブーツ。",
+        "caution": "詰まる原因は火力不足より耐性不足とエナジーシールド不足。セプターと兜のミニオンレベル更新で軍団全体が一段強くなる。",
+        "transitionCondition": "キャンペーン終了。軍団の維持と自身の防御が安定している。"
       },
       {
         "label": "Mapping開始",
-        "mainSkill": "ルザンの策略（Ruzhan's Gambit） + ケラリの指示。マッピング用Spectreは条件を満たした場合のみ追加。",
-        "supports": "ケラリ：命令 II（Bidding II）、招集（Muster）、ミニオン巨大化（Hulking Minions）を軸に、残りは原典の現行構成を確認。ルザンも原典のMapping構成へ。",
-        "passivePriority": "Mapping開始用のミニオン・防御ツリーへ移行。装備が揃う前に完成形へ一括変更しない。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "まず耐性と防御。次にミニオンのジェムレベル、ダメージ、攻撃速度。",
-        "caution": "Spectre候補は入手場所と能力を原典で確認し、未入手なら無理に完成扱いしない。",
-        "transitionCondition": "低Tierマップで指示順と防御が安定し、Spectre枠の目的が明確になる。"
+        "mainSkill": "序盤マップ。ルザンの策略（Ruzhan's Gambit）とケラリの指示を基本にし、スケルトン各種とレイジングスピリット（Raging Spirits）で軍団を維持する。",
+        "supports": "ケラリ：命令 II（Bidding II）、ミニオン巨大化（Hulking Minions）が軸。ルザンは主人の意志（Master's Will、旧命令 III）、遅延起爆 II（Long Fuse II）、効果範囲拡大 II（Magnified Area II）などが候補。招集（Muster）はアンデッド側に効かせる。",
+        "passivePriority": "エナジーシールドとブロックを厚くし、命令スキルのクールダウン回復を伸ばす。装備が揃う前に完成形へ一括変更しない。",
+        "gearPriority": "耐性、エナジーシールド、ミニオンレベル、スピリット、移動速度。胴の包み込む夜明け（Enfolding Dawn、全耐性10〜20%）はスピリットと耐性を同時に埋める候補。",
+        "caution": "マッピング用スペクターは呪文ダメージが大きく下がっているため、無理に完成扱いしない。入手場所と能力を確認してから採用する。",
+        "transitionCondition": "低Tierマップで軍団と自身の防御が安定する。"
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "ルザンの策略（Ruzhan's Gambit）を軸にケラリの指示を重ね、バインドスペクター（Bind Spectre）を周回補助として運用。",
-        "supports": "ケラリは命令 II（Bidding II）、招集（Muster）、ミニオン巨大化（Hulking Minions）など、ルザンは主人の意志（Master's Will、旧命令 III）、招集（Muster）、遅延起爆 II（Long Fuse II）、ミニオン巨大化（Hulking Minions）、効果範囲拡大 II（Magnified Area II）が原典候補。",
-        "passivePriority": "Endgameのミニオン・ES段階へ進む。防御切替は装備が揃ってから行う。",
-        "gearPriority": "最大ES、Focus由来ES、ミニオンのクリティカル・ダメージ（1.0でジュエルにクリティカル率は付かなくなり、特定の武器・スキル種のクリティカルダメージボーナスもジュエルに付かなくなりました。ミニオンのクリティカル・ダメージの入手先は1.0で確認します）、リチャージ、耐性。",
-        "caution": "1.0でExposureは-30%（旧-20%）に強化されました。ルザンの策略（Ruzhan's Gambit）とExposureの相互作用は、改名と合わせて1.0で再確認します。",
-        "transitionCondition": "ESと耐性が安定し、各ミニオンの役割とSpirit配分を説明できる。"
+        "mainSkill": "ルザンの策略（Ruzhan's Gambit）を軸にケラリの指示を重ねる形を完成させる。コンバレッセンス（Convalescence）はエナジーシールド再充電を即座に始める防御ボタンとして用意する。",
+        "supports": "主力サポートを維持する。高額なラインアージュサポート（Kurgal's LeashやVorana's Siegeなど）は終盤の伸ばしどころ。",
+        "passivePriority": "4回目の試練で神聖な儀式（Sacred Rituals）（現在のエナジーシールドの60%が物理ダメージ軽減の計算でアーマーに加算）を取る。エナジーシールドを積むほど物理にも硬くなる。",
+        "gearPriority": "セプターと兜のミニオンレベル、エナジーシールド、耐性、スピリット。胴は魂の外套（Soul Mantle、Lv36目安）やWaveshaper（Lv51目安）も候補で、レア胴と比べて選ぶ。",
+        "caution": "混沌無効化（Chaos Inoculation）へ移る場合は、エナジーシールド総量と再充電手段をそろえてから移る。混沌耐性が不要になる代わりに、エナジーシールドがそのまま命になる。",
+        "transitionCondition": "軍団の役割、サポート、防御の目的が明確になる。"
       },
       {
         "label": "Endgame完成",
-        "mainSkill": "ルザンの策略（Ruzhan's Gambit）とケラリの指示を基本に、用途を確認したSpectreを組み合わせる。",
-        "supports": "ケラリとルザンの完成候補を原典に合わせ、装備とSpirit配分に応じて調整。",
-        "passivePriority": "現行Endgame段階別ツリーを基準に、ES・ミニオン・耐性の不足へ合わせて調整。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "ミニオンのジェムレベル、最大ES、Focus由来ES、ミニオン火力、リチャージ、耐性。",
-        "caution": "指示スキルが多い構成。周回とボスで操作順を分け、未確認の数値DPSを目標にしない。",
-        "transitionCondition": "完成後はミニオン火力、ES、防御操作の不足を1項目ずつ改善する。"
+        "mainSkill": "完成形は倒れないジン2体＋アンデッド軍団の型。命令ひとつでボスを削りながら進める。",
+        "supports": "各スキルの品質とサポートを優先順に強化する。主力は最後までケラリとルザンの指示スキル。",
+        "passivePriority": "防御とスピリットの不足を埋めながら、命令スキルのクールダウン回復を伸ばす。",
+        "gearPriority": "セプターのミニオンレベル、兜のミニオンレベル、エナジーシールド、耐性。胴の不屈なる者として死す（Morior Invictus）はソケットごとに全耐性とスピリットが増える完成形候補で、ベルトのメイジブラッド（Mageblood）は最後の伸ばしどころ。買うまではレア装備で十分。",
+        "caution": "高額ユニークより先にセプターと兜のミニオンレベルをそろえる。",
+        "transitionCondition": "完成後は軍団火力、自身の防御、操作の順番を1項目ずつ改善する。"
       }
     ],
-    "mainSkill": "ケラリの幻惑 / Ruzhan's Gambit",
+    "mainSkill": "ケラリの幻惑＋ルザンの策略",
     "path": "/builds/sorceress/sand-and-fire/",
-    "contentRevision": "afa3f8b34a7d3557"
+    "contentRevision": "d0dbe1c62ac46949"
   },
   {
     "id": "huntress-companion",
@@ -1478,80 +1505,80 @@
     "stages": [
       {
         "label": "Lv1〜10",
-        "mainSkill": "エンタングル（Entangle）。ボスには手持ちの単体補助スペルも使用",
-        "supports": "エンタングル（Entangle）はLv1から使用。原典のSkill Gems欄はLv20ジェムの構成例で、掲載サポートをキャラクターLv1で全取得できる意味ではない。序盤の入手枠は原典の育成手順で確認。",
-        "passivePriority": "原典の序盤段階別ツリーを使用。正確なノード名はリンク先で確認。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "+物理/全スペルレベル、スペル/物理スペル威力、ライフ、ESまたはアーマー、耐性、移動速度。",
-        "caution": "エンタングル（Entangle）はダメージ発生まで時間差がある。敵の足元へ置いてから距離を取る。",
+        "mainSkill": "エンタングル（Entangle）を主力にする。ボスにはボルケーノ（Volcano）やフロストボム（Frost Bomb）など手持ちの単体補助も使う。",
+        "supports": "エンタングル（Entangle）：アンリーシュ（Unleash）、ブルータリティ I（Brutality I）から始める。コンテージョン（Contagion）は序盤の雑魚処理の助けになる。",
+        "passivePriority": "物理スペルダメージ、スペルダメージ、キャスト速度、ライフ・マナを優先する。",
+        "gearPriority": "+物理／全スペルレベルの杖、ライフ、耐性、移動速度。スペルレベル付き武器を店とドロップで探し続ける。",
+        "caution": "エンタングル（Entangle）は着弾まで少し間がある。敵の足元へ置いてから距離を取る。",
         "transitionCondition": "Lv11到達。エンタングル（Entangle）で通常敵を処理し、強敵に補助スキルを使える。"
       },
       {
         "label": "Lv11〜20",
-        "mainSkill": "エンタングル（Entangle）を主力として継続。処刑人撃破後にサンダーストーム（Thunderstorm）を取得できたら、植物に手動で重ねて過成長と感電（Shock）を付与する。",
-        "supports": "原典の育成構成を段階的に追加。未確認のサポート名は原典を優先。",
-        "passivePriority": "レベリングガイドの現在レベルに近い段階別ツリーを使用。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "+物理/全スペルレベル、スペル威力、キャスト速度、防御、耐性。",
-        "caution": "序盤から完成装備を探さず、現在レベルで効果のある武器と防具を優先。",
-        "transitionCondition": "Lv21到達。エンタングル（Entangle）の設置と移動を繰り返して安定して進める。"
+        "mainSkill": "エンタングル（Entangle）を継続し、サンダーストーム（Thunderstorm）が使えるようになったら植物の上に手動で重ねる。Lv14ごろからはボーンストーム（Bonestorm）のフルチャネルが序盤ボスの単体火力になる。",
+        "supports": "エンタングル（Entangle）に成長の加速（Explosive Growth）を足す。サンダーストーム（Thunderstorm）は感電（Shock）と効果範囲拡大（Magnified Area）で、植物の過成長と感電を担う。",
+        "passivePriority": "物理スペルダメージとキャスト速度を伸ばしつつ、ライフ・マナを落とさない。1回目の試練では小さき害（The Lesser Harm、敵のクリティカル率と被ダメージが不運になる）を取る。",
+        "gearPriority": "スペルレベル、物理スペル威力、キャスト速度、ライフ、耐性。",
+        "caution": "「エンタングル→サンダーストームを重ねる→植物が爆発」の形をここで覚える。マナがきつい場合はサンダーストーム（Thunderstorm）のジェムレベルを下げてコストを抑える。",
+        "transitionCondition": "Lv21到達。植物とサンダーストーム（Thunderstorm）の重ね掛けが安定している。"
       },
       {
         "label": "Lv21〜30",
-        "mainSkill": "エンタングル（Entangle） + 手動サンダーストーム（Thunderstorm）。強敵にはサンダーストーム（Thunderstorm）を植物に重ね、単体補助手段も準備する。",
-        "supports": "原典の育成用Skill Gemsではエンタングル（Entangle）にゼニス II（Zenith II）・成長の加速 II（Explosive Growth II）・熟考詠唱（Considered Casting）を掲載。（枝分かれする亀裂 II（Branching Fissures II）は1.0で入手不可のため外します。代替は1.0で再検討します。）ただしLv20ジェムの構成例で、キャラクターLv21での全枠解禁を意味しない。",
-        "passivePriority": "中盤の段階別ツリーへ進み、アセンダンシー取得後の導線へ接続。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
+        "mainSkill": "エンタングル（Entangle）＋手動サンダーストーム（Thunderstorm）を継続する。",
+        "supports": "エンタングル（Entangle）：ゼニス II（Zenith II）、成長の加速 II（Explosive Growth II）、熟考詠唱（Considered Casting）などが定番。枝分かれする亀裂 II（Branching Fissures II）は1.0で入手不可のため使わない。",
+        "passivePriority": "Act3の2回目の試練で強制された結果（Forced Outcome）を取る準備を進める。取得後はクリティカル率よりクリティカルダメージボーナスとスペルレベルの価値が上がる。",
         "gearPriority": "スペルレベル、物理スペル威力、追加雷ダメージ、キャスト速度、ライフ、耐性。",
-        "caution": "追加雷ダメージは感電（Shock）用の候補だが、装備に付けば必ず最優先とは断定しない。",
-        "transitionCondition": "Lv31到達。最初のアセンダンシー段階と主力の装備条件を確認できる。"
+        "caution": "追加雷ダメージは感電（Shock）を助けるが、スペルレベル付き武器を優先する。",
+        "transitionCondition": "Lv31到達。スラッシングヴァイン（Thrashing Vines）の追加と2回目の試練を目標に進める。"
       },
       {
         "label": "Lv31〜40",
-        "mainSkill": "エンタングル（Entangle）を周回主力、スラッシングヴァイン（Thrashing Vines）を強敵用に追加。自動化まではサンダーストーム（Thunderstorm）を手動で植物に重ねる。",
-        "supports": "原典の育成用構成ではエンタングル（Entangle）にゼニス II（Zenith II）・成長の加速 II（Explosive Growth II）・熟考詠唱（Considered Casting）、スラッシングヴァイン（Thrashing Vines）に効果範囲集中（Concentrated Area）・成長の加速 II（Explosive Growth II）・キャストスピード増加 II（Rapid Casting II）を掲載。（枝分かれする亀裂 II（Branching Fissures II）は1.0で入手不可のため外します。代替は1.0で再検討します。）入手と枠数に応じて採用。",
-        "passivePriority": "中盤のオラクル段階別ツリーを使用。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "スペルレベル、キャスト速度、ライフ、ES/アーマー、耐性、移動速度。",
-        "caution": "周回用と単体用の植物を混同せず、強敵でだけ操作を増やす。",
-        "transitionCondition": "Lv41到達。エンタングル（Entangle）とスラッシングヴァイン（Thrashing Vines）を役割別に使える。"
+        "mainSkill": "Lv31ごろにスラッシングヴァイン（Thrashing Vines）をボス主力として追加する。ボスはエンタングルで減速→サンダーストーム→スラッシングヴァインの順で回す。",
+        "supports": "スラッシングヴァイン（Thrashing Vines）：効果範囲集中（Concentrated Area）、成長の加速 II（Explosive Growth II）、物理マスタリー（Physical Mastery）、キャストスピード増加 II（Rapid Casting II）。エンタングル（Entangle）は重撃（Heft）などを足していく。",
+        "passivePriority": "強制された結果（Forced Outcome）取得後はクリティカルダメージボーナスとスペルレベルを伸ばす。植物・嵐スペルを強くするWildsurge Incantationは持続時間が短くなる代償とセットで検討する。",
+        "gearPriority": "スペルレベル、キャスト速度、ライフ、エナジーシールド／アーマー、耐性、移動速度。",
+        "caution": "スラッシングヴァイン（Thrashing Vines）の連打はマナを大きく使う。マナ回復とマナ最大値を装備で補う。",
+        "transitionCondition": "Lv41到達。周回とボスで植物スキルを使い分けられる。"
       },
       {
         "label": "Lv41〜キャンペーン終了",
-        "mainSkill": "エンタングル（Entangle） + スラッシングヴァイン（Thrashing Vines） + 手動サンダーストーム（Thunderstorm）。サンダーストームは手動で植物に重ねる運用へ戻します。自動発動の代替手段は1.0で確認します。",
-        "supports": "レベリングガイド後半の構成を使用します。サンダーストームは手動で植物に重ねる運用へ戻します。自動発動の代替手段は1.0で確認します。",
-        "passivePriority": "キャンペーン後半の段階別ツリーを使用。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "スペルレベル、キャスト速度、ライフ、ES/アーマー、三属性耐性、移動速度。",
-        "caution": "サンダーストーム（Thunderstorm）は手動で植物に重ねる運用へ戻します。自動発動の代替手段は1.0で確認します。",
-        "transitionCondition": "キャンペーン終了。第二アセンダンシーの取得を確認する。"
+        "mainSkill": "Act4〜Act6。エンタングル（Entangle）＋スラッシングヴァイン（Thrashing Vines）＋手動サンダーストーム（Thunderstorm）を継続する。",
+        "supports": "主力サポートを維持する。シギルオブパワー（Sigil of Power）はボス戦の火力底上げ、マナレムナント（Mana Remnants）はマナ回復の助けになる。",
+        "passivePriority": "敵を拘束するPinまわりのノード、効果範囲、マナ回復を足す。防御はライフ・アーマーからエナジーシールドと混沌耐性へ寄せていく。",
+        "gearPriority": "スペルレベル、キャスト速度、ライフ、エナジーシールド、三属性耐性75%、混沌耐性、移動速度。",
+        "caution": "詰まりの二大原因はマナ不足と混沌耐性不足。火力装備より先にこの2つを確認する。",
+        "transitionCondition": "キャンペーン終了。手動の重ね掛けとマナ維持が安定している。"
       },
       {
         "label": "Mapping開始",
-        "mainSkill": "エンタングル（Entangle） + スラッシングヴァイン（Thrashing Vines）。サンダーストームは手動で植物に重ねる運用へ戻します。自動発動の代替手段は1.0で確認します。",
-        "supports": "強制された結果（Forced Outcome）取得後も、サンダーストーム（Thunderstorm）は手動で植物に重ねる運用へ戻します。自動発動の代替手段は1.0で確認します。原典の育成用構成には感電（Shock）・効果範囲拡大 II（Magnified Area II）も掲載。",
-        "passivePriority": "マップ開始用のオラクル段階別ツリーへ移行。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "耐性、ライフ/ES、混沌耐性、スペルレベル、Spirit、キャスト速度。",
-        "caution": "第二アセンダンシーを取得しても、サンダーストームの自動発動は1.0では成立しません。手動で植物に重ねる運用へ戻します。",
-        "transitionCondition": "低Tierマップでエンタングル（Entangle）、スラッシングヴァイン（Thrashing Vines）、手動サンダーストーム（Thunderstorm）が役割どおり動く。"
+        "mainSkill": "序盤マップ。エンタングル（Entangle）で周回し、強敵にはサンダーストーム（Thunderstorm）とスラッシングヴァイン（Thrashing Vines）を重ねる。",
+        "supports": "エンタングル（Entangle）：ゼニス II（Zenith II）、成長の加速 II（Explosive Growth II）、重撃（Heft）、物理マスタリー（Physical Mastery）が軸。サンダーストーム（Thunderstorm）は感電（Shock）・効果範囲拡大 II（Magnified Area II）を手動で使う。",
+        "passivePriority": "残りのアセンダンシーは宿命の幻視（Fateful Vision）／内なるハーモニー／Entwined Realitiesなど構成に合わせて選ぶ。Entwined Realitiesは遠くの強いノードを拾う伸ばしどころ。",
+        "gearPriority": "耐性、ライフ／エナジーシールド、混沌耐性、スペルレベル、スピリット、キャスト速度。",
+        "caution": "サンダーストーム（Thunderstorm）の自動発動は1.0では成立しない。手動運用を前提に操作を組む。",
+        "transitionCondition": "低Tierマップで周回とボスの役割分担が安定する。"
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "エンタングル（Entangle）を周回主力、スラッシングヴァイン（Thrashing Vines）を単体用、サンダーストーム（Thunderstorm）は手動で植物に重ねる",
-        "supports": "原典Cheap版ではエンタングル（Entangle）にゼニス II（Zenith II）・成長の加速 II（Explosive Growth II）・重撃（Heft）・物理マスタリー（Physical Mastery）、スラッシングヴァイン（Thrashing Vines）にキャストスピード増加 II（Rapid Casting II）・物理マスタリー（Physical Mastery）・熟考詠唱（Considered Casting）・効果範囲集中（Concentrated Area）・重撃（Heft）を掲載。（枝分かれする亀裂 II（Branching Fissures II）は1.0で入手不可のため外します。代替は1.0で再検討します。）枠数・能力値を確認。",
-        "passivePriority": "Cheap段階のEndgameツリーを使用し、装備が揃う前に高額版へ移らない。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "ES、混沌耐性、スペルレベル、会心ダメージ、キャスト速度、Spirit、マナ維持。",
-        "caution": "防御は装備依存。火力だけを伸ばしてESと混沌耐性を後回しにしない。",
-        "transitionCondition": "Cheap構成で周回とボスが安定し、マナと防御の不足を判断できる。"
+        "mainSkill": "エンタングル（Entangle）を周回主力、スラッシングヴァイン（Thrashing Vines）を単体用、サンダーストーム（Thunderstorm）は手動で重ねる形を完成させる。",
+        "supports": "スラッシングヴァイン（Thrashing Vines）：キャストスピード増加 II（Rapid Casting II）、物理マスタリー（Physical Mastery）、熟考詠唱（Considered Casting）、効果範囲集中（Concentrated Area）、重撃（Heft）。枠数と能力値に合わせて採用する。",
+        "passivePriority": "クリティカルダメージボーナス、スペルレベル、エナジーシールド、混沌耐性を伸ばす。ブラスファミー（Blasphemy）＋エンフィーブル（Enfeeble）やテンポラルチェインズで近づく敵を弱く・遅くする構成もある。",
+        "gearPriority": "エナジーシールド、混沌耐性、スペルレベル、クリティカルダメージ、キャスト速度、スピリット、マナ維持。武器セット2にシギルオブパワー（Sigil of Power）付与のChiming Staffを置く運用もある。",
+        "caution": "防御は装備依存。火力だけを伸ばしてエナジーシールドと混沌耐性を後回しにしない。",
+        "transitionCondition": "周回とボスが安定し、マナと防御の不足を判断できる。"
       },
       {
         "label": "Endgame完成",
-        "mainSkill": "エンタングル（Entangle） + スラッシングヴァイン（Thrashing Vines） + 手動サンダーストーム（Thunderstorm）",
-        "supports": "原典Cheap版ではエンタングル（Entangle）にゼニス II（Zenith II）・成長の加速 II（Explosive Growth II）・重撃（Heft）・物理マスタリー（Physical Mastery）。（枝分かれする亀裂 II（Branching Fissures II）は1.0で入手不可のため外します。代替は1.0で再検討します。）サンダーストーム（Thunderstorm）は手動で植物に重ねる運用へ戻します。自動発動の代替手段は1.0で確認します。高投資版と混在させない。",
-        "passivePriority": "Endgameガイドの採用段階を1つ選び、装備とツリーを同じ段階へ揃える。",
-        "gearPriority": "ES、混沌耐性、スペルレベル、会心ダメージ、キャスト速度、Spirit、マナ維持。",
-        "caution": "サンダーストーム（Thunderstorm）は手動で植物に重ねる運用へ戻します。自動発動の代替手段は1.0で確認します。Expensive／Mirror Tierと混ぜず、長期戦のマナ・混沌耐性を確認。",
-        "transitionCondition": "完成後は単体火力、ES/混沌耐性、マナのボトルネックを1項目ずつ改善する。"
+        "mainSkill": "完成形はエンタングル（Entangle）＋スラッシングヴァイン（Thrashing Vines）＋手動サンダーストーム（Thunderstorm）。動き回るボスにはツタの減速とシギルオブパワー（Sigil of Power）の置き場所を工夫する。",
+        "supports": "主力サポートを維持し、各スキルの品質を優先順に上げる。",
+        "passivePriority": "Entwined Realitiesで遠くの強いノードを拾うなど、装備に合わせて最終調整する。",
+        "gearPriority": "杖とアミュレットのスペルレベル、スピリット、エナジーシールド、混沌耐性の完成が伸ばしどころ。手袋ナイトスケール（Nightscale）はクリティカル後の回復が大きく、強制された結果（Forced Outcome）と噛み合う候補だが、スペルを撃っていない間のマナ回復が止まる点に注意する。指輪の効果を増幅するIngenuityは良い指輪がそろった後の候補。",
+        "caution": "高投資構成と混在させず、長期戦のマナと混沌耐性を確認する。",
+        "transitionCondition": "完成後は単体火力、エナジーシールド／混沌耐性、マナのボトルネックを1項目ずつ改善する。"
       }
     ],
     "mainSkill": "エンタングル / スラッシングヴァイン",
     "path": "/builds/druid/plant-oracle/",
-    "contentRevision": "e7909e2002ee3a5d"
+    "contentRevision": "d1a4505f63e6ec2c"
   },
   {
     "id": "druid-grim-pillars-oracle",
@@ -1822,80 +1849,80 @@
     "stages": [
       {
         "label": "Lv1〜10",
-        "mainSkill": "槍と必要ジェムを入手後、ワーリングスラッシュ（Whirling Slash）で旋風を作りツイスター（Twister）へつなぐ。パウンス（Pounce）は移動、シュレッド（Shred）は人狼化の補助候補で、掲載ルートの主力としては扱わない。",
-        "supports": "序盤は物理ダメージと攻撃速度を伸ばすサポートを優先し、未入手の名称は原典の段階表で確認。",
-        "passivePriority": "原典のEarly Game段階。投射物・攻撃速度・冷気へつながるルートを確認する。",
-        "gearPriority": "槍の物理ダメージ、ブーツの移動速度、防具のライフと耐性。",
-        "caution": "ワーリングスラッシュ（Whirling Slash）はダメージ目的ではなく旋風生成に使うため、原典ではLv1維持が案内されている。",
-        "transitionCondition": "Lv11付近の進行目安。槍の更新とワーリングスラッシュ（Whirling Slash）・ツイスター（Twister）の基本連携を確認する。"
+        "mainSkill": "槍と必要ジェムを入手後、ワーリングスラッシュ（Whirling Slash）で旋風を作りツイスター（Twister）へつなぐ。Lv6前後までは苦しい時期で、ツイスターのジェム強化を最優先にする。",
+        "supports": "ツイスター（Twister）：後退（Retreat）、元素武装（Elemental Armament）。ワーリングスラッシュ（Whirling Slash）：憤怒（Rage）、アタックスピード増加（Rapid Attacks）で手数を上げる。",
+        "passivePriority": "ライフと回避／アーマーの防御、移動につながる経路を先に取る。ワーリングスラッシュを3回振る間に倒れない体を作る。",
+        "gearPriority": "武器セット1用に攻撃速度の槍、セット2用に追加ダメージの槍と分けて拾うと迷わない。ブーツは移動速度、防具はライフと耐性。",
+        "caution": "ワーリングスラッシュ（Whirling Slash）はダメージ目的ではなく旋風生成に使うためLv1維持が案内されている。上げるとマナ消費だけが増える。冷気耐性+10%とライフ+20の永続報酬を取り忘れない。",
+        "transitionCondition": "Lv11到達。旋風を作ってツイスター（Twister）を撃つ基本が安定している。"
       },
       {
         "label": "Lv11〜20",
-        "mainSkill": "ワーリングスラッシュ（Whirling Slash）で旋風を作り、ツイスター（Twister）で敵集団へ飛ばす。",
-        "supports": "ツイスター（Twister）のダメージと範囲を優先。ウォーバナー（War Banner）は入手後に補助として使う。",
-        "passivePriority": "原典のEarly Game段階を継続し、投射物・攻撃速度・冷気の順で確認する。",
-        "gearPriority": "槍の物理ダメージ、ライフ、耐性、回避。ブーツは移動速度を維持。",
-        "caution": "ワーリングスラッシュ（Whirling Slash）をレベルアップしすぎず、ツイスター（Twister）側の更新を優先する。",
-        "transitionCondition": "Lv21到達。旋風を作ってツイスター（Twister）で飛ばす基本連携を再現できること。"
+        "mainSkill": "ワーリングスラッシュ（Whirling Slash）で旋風を作り、ツイスター（Twister）で敵集団へ飛ばす。Lv14でバラージ（Barrage）とアイスティップアロー（Ice-Tipped Arrows）がそろうと火力が跳ね上がる。",
+        "supports": "ツイスター（Twister）のダメージと範囲を優先する。ウォーバナー（War Banner）は入手後に補助として使う。",
+        "passivePriority": "投射物・攻撃速度・冷気へつながるルートを進む。キャンペーン中はMultitaskingなどスキル効果持続時間を伸ばすノータブルが強い。",
+        "gearPriority": "槍の物理ダメージ、ライフ、耐性、回避。ブーツは移動速度を維持する。",
+        "caution": "ワールウィンドの外に出てからツイスター（Twister）を撃つとボーナスが消える。旋風の中で撃つことが一番多い失敗の回避になる。",
+        "transitionCondition": "Lv21到達。バラージ（Barrage）とアイスティップアロー（Ice-Tipped Arrows）の準備ができている。"
       },
       {
         "label": "Lv21〜30",
-        "mainSkill": "ワーリングスラッシュ（Whirling Slash） → アイスティップアロー（Ice-Tipped Arrows） → ツイスター。バラージ（Barrage）を採用する場合は、強化したいツイスターを撃つ前に使用する。",
-        "supports": "ツイスター（Twister）とアイスティップアロー（Ice-Tipped Arrows）を優先し、バラージ（Barrage）は単体戦用として段階的に追加。",
-        "passivePriority": "原典のMid Campaign段階。スピリットウォーカー（Spirit Walker）取得後はプライマルバウンティ（Primal Bounty）を含む現行ルートを確認。",
-        "gearPriority": "武器セット2種を用意し、槍の物理ダメージ、冷気追加、ライフ、耐性を確認。",
-        "caution": "アセンダンシー取得時期は進行状況で変わるため、取得前に名称だけを先行して適用しない。",
-        "transitionCondition": "Lv31到達。武器セット切替と3スキルの連携が安定していること。"
+        "mainSkill": "ワーリングスラッシュ（Whirling Slash）→アイスティップアロー（Ice-Tipped Arrows）→ツイスター（Twister）。ボスにはバラージ（Barrage）で投射物を増やしてから畳みかける。",
+        "supports": "ツイスター（Twister）とアイスティップアロー（Ice-Tipped Arrows）を優先し、バラージ（Barrage）は単体戦用として段階的に追加する。アイスティップアローはツイスターと同じ武器セット（セット2）に入れる。セットを分けると冷気変換が発動しない。",
+        "passivePriority": "1回目の試練でプライマルバウンティ（Primal Bounty、ドッジロール直後のツイスターを強くする柱）を取る。羽がたまったらロールしてから撃つ動きを体に入れる。",
+        "gearPriority": "武器セット2種を用意し、槍の物理ダメージ、冷気追加、ライフ、耐性を確認する。",
+        "caution": "アセンダンシー取得時期は進行状況で変わるため、取得前に名称だけを先行して適用しない。雷耐性+10%の祠を確保する。",
+        "transitionCondition": "Lv31到達。プライマルバウンティ（Primal Bounty）のタイミングを含めて回せる。"
       },
       {
         "label": "Lv31〜40",
-        "mainSkill": "ワーリングスラッシュ（Whirling Slash）を3回以上使い、アイスティップアロー（Ice-Tipped Arrows）とバラージ（Barrage）で準備してからツイスターを撃つ。",
-        "supports": "ツイスター（Twister）、バラージ（Barrage）、アイスティップアロー（Ice-Tipped Arrows）を優先して更新し、旋風生成用ワーリングスラッシュ（Whirling Slash）はLv1を維持。",
-        "passivePriority": "原典のMid Campaign段階。投射物・冷気・攻撃速度を伸ばし、防御は回避とDeflectを確認。",
-        "gearPriority": "高物理ダメージの槍、移動速度、ライフ、耐性、回避。",
-        "caution": "旋風生成数とスキル順が崩れると火力が落ちるため、単体戦で操作を確認する。",
-        "transitionCondition": "Lv41到達。周回と単体戦の両方で連携を再現できること。"
+        "mainSkill": "ワーリングスラッシュ（Whirling Slash）を3回使い、アイスティップアロー（Ice-Tipped Arrows）とバラージ（Barrage）で準備してからツイスター（Twister）を撃つ。竜巻を置いて歩く動きを意識し、棒立ちで殴り合わない。",
+        "supports": "ツイスター（Twister）には元素武装（Elemental Armament）、投射物加速（Projectile Acceleration）、持続時間延長、効果範囲拡大など、竜巻の数・速さ・残る時間を伸ばすものを優先する。",
+        "passivePriority": "2回目の試練でビビッドスタンピード（Vivid Stampede）へ進む。投射物ダメージ、投射物速度、元素ダメージを伸ばす。",
+        "gearPriority": "高物理ダメージの槍、移動速度、ライフ、耐性、回避。火耐性+10%とスピリット+30を確保する。",
+        "caution": "ボスを壁際に誘導すると、跳ね返った竜巻が何度も戻ってくる。広い部屋の真ん中で撃つより壁を背にさせる位置取りが火力になる。",
+        "transitionCondition": "Lv41到達。単体戦の操作が安定している。"
       },
       {
         "label": "Lv41〜キャンペーン終了",
-        "mainSkill": "ワーリングスラッシュ（Whirling Slash） → アイスティップアロー（Ice-Tipped Arrows） → バラージ（Barrage） → ツイスター。移動・補助は原典の武器セット割当を確認する。",
-        "supports": "原典のMid/Late Campaign構成に合わせ、主力3種のリンクを優先して完成させる。",
-        "passivePriority": "原典のMid/Late Campaign段階。ダンスウィズデス（Dance with Death）は1.0で削除されたため、採用の記述は削除し、ツリー計画は1.0で作り直します。武器セット割当は1.0で再確認します。",
-        "gearPriority": "槍の物理ダメージ、ライフ、耐性、回避、移動速度。Spiritは必要スキル分を確保。",
-        "caution": "武器セットごとのスキル割り当てを崩さず、任意ユニークより基礎防御を優先する。",
-        "transitionCondition": "キャンペーン終了。耐性を整え、基本連携で通常敵とボスへ対応できること。"
+        "mainSkill": "Act4〜Act6。ワーリングスラッシュ（Whirling Slash）→アイスティップアロー（Ice-Tipped Arrows）→バラージ（Barrage）→ツイスター（Twister）を継続する。",
+        "supports": "主力3種のリンクを優先して完成させる。凍結の呪印（Freezing Mark）とフロストボム（Frost Bomb）をボスに重ねる。",
+        "passivePriority": "マハチャの贈り物（The Mhacha's Gift）、ワイルドプロテクター（Wild Protector）へ進み、聖なる団結（Sacred Unity）で仕上げる流れが主流。武器セット用パッシブもセット1に攻撃速度、セット2にダメージ・投射物・持続時間を振る。",
+        "gearPriority": "槍の物理ダメージ、ライフ、耐性、回避、移動速度。スピリットは必要スキル分を確保する。キャンペーン中は純回避よりアーマー／回避の混成ベースのほうが安定する。",
+        "caution": "ダンスウィズデス（Dance with Death）は1.0で削除されたため採用しない。耐性ペナルティが積み上がるため、表示でマイナスの属性を先に埋める。",
+        "transitionCondition": "キャンペーン終了。武器セットの割り当てと回し順が安定している。"
       },
       {
         "label": "Mapping開始",
-        "mainSkill": "ワーリングスラッシュ（Whirling Slash）を3回以上使い、アイスティップアロー（Ice-Tipped Arrows）とバラージ（Barrage）を使用してからツイスターへつなぐ。",
-        "supports": "主力スキルのリンクを優先し、Spirit不足がない状態で補助スキルを維持する。",
-        "passivePriority": "原典のEarly Endgame段階へ移行。攻撃速度・冷気と回避系防御を確認。",
-        "gearPriority": "属性耐性、ライフ、回避、槍の物理・追加ダメージ、移動速度。",
-        "caution": "マップ開始直後からEndgame用ユニークを前提にせず、レア装備で耐性と防御を先に整える。",
-        "transitionCondition": "低Tierマップで連携が安定し、耐性と防御を維持できること。"
+        "mainSkill": "序盤マップ。ワーリングスラッシュ（Whirling Slash）を3回使い、アイスティップアロー（Ice-Tipped Arrows）とバラージ（Barrage）を使用してからツイスター（Twister）へつなぐ。",
+        "supports": "主力スキルのリンクを優先し、スピリット不足がない状態で補助スキルを維持する。",
+        "passivePriority": "後半のパッシブは生存（回避・受け流し）へ回すほうが安定する。火力は装備と品質で伸ばす。",
+        "gearPriority": "属性耐性75%、ライフ、回避、槍の物理・追加ダメージ、移動速度。オフハンドはスピリット付きレアセプターから始める。",
+        "caution": "マップで倒れる場合は耐性・ライフ・移動速度の順に確認する。",
+        "transitionCondition": "低Tierマップで周回とボスの回しが安定する。"
       },
       {
         "label": "Early Endgame",
         "mainSkill": "ツイスター（Twister）を主力に、バラージ（Barrage）とアイスティップアロー（Ice-Tipped Arrows）で単体火力を補う。",
-        "supports": "主力リンクを完成させ、必要Spiritを確保して補助効果を維持する。",
-        "passivePriority": "原典のEndgame段階。冷気、攻撃速度を伸ばし、回避・エナジーシールドとの両立を確認。",
-        "gearPriority": "槍の高い物理・追加ダメージ、Spirit、ライフまたはエナジーシールド、回避、耐性。",
-        "caution": "掲載資料のEndgame装備は目標例であり、同一アイテムが必須とは限らない。",
-        "transitionCondition": "Endgame構成のスキルとSpiritを維持しながら、防御と火力を両立できること。"
+        "supports": "主力リンクを完成させ、必要スピリットを確保して補助効果を維持する。各スキルの品質を優先順に上げる。",
+        "passivePriority": "終盤にクリティカル型へ移る段階でLingering Horror側へ寄せる考え方がある。クリティカルは装備由来のものに限る。",
+        "gearPriority": "槍の高い物理・追加ダメージ、スピリット、ライフまたはエナジーシールド、回避、耐性。胴ハイリの怒り（Hyrri's Ire）は回避と冷気追加ダメージの終盤候補で、耐性が崩れる場合はレア胴で埋めてから替える。",
+        "caution": "クリティカル型への移行は、クリティカル率の高いスピアが手に入ってから（目安としてLv85前後が海外ガイドの推奨）。早い段階で寄せるとライフと耐性が薄くなる。",
+        "transitionCondition": "単体火力と防御の目的が明確になる。"
       },
       {
         "label": "Endgame完成",
-        "mainSkill": "ワーリングスラッシュ（Whirling Slash）で旋風を準備し、アイスティップアロー（Ice-Tipped Arrows）とバラージ（Barrage）で次の攻撃を強化してからツイスターを撃つ。",
-        "supports": "採用中のEndgame段階と同じサポート構成へ揃え、入手状況に応じて順次更新する。",
-        "passivePriority": "原典のEndgameツリーは1.0では使えません。冷気・攻撃速度を伸ばし、回避系防御を確認する構成へ1.0で作り直します。クリティカル率の目標値は設定しません",
-        "gearPriority": "高性能の槍、必要Spirit、耐性、回避、ライフまたはエナジーシールド。任意ユニークは基礎装備完成後に検討。",
-        "caution": "ツイスター本体の1.0変更（持続時間20% more・槍の移動速度ペナルティ50%・ダメージ65〜171%・ヒット間隔1秒）はパッチノートで確認済みです。段階別構成の1.0での再確認は別途必要です。",
-        "transitionCondition": "使用中の0.5.5段階が揃い、変更前後をゲーム内で比較できる状態。"
+        "mainSkill": "完成形は旋風3重・壁際・バラージ（Barrage）を守る型。周回もボスも同じ回し順で進める。",
+        "supports": "各スキルの品質とサポートを優先順に強化する。主力は最後までツイスター（Twister）。",
+        "passivePriority": "防御と属性の不足を埋めながら、投射物と持続時間を伸ばす。装備とジェムの要求を満たす分だけ筋力・知性を取り、残りはライフにつながる筋力へ寄せる。",
+        "gearPriority": "高性能の槍、必要スピリット、耐性、回避、ライフまたはエナジーシールド。指輪テイミング（The Taming）は三属性の状態異常で竜巻を伸ばす候補で、もう一方の指輪と他部位で耐性とライフを埋める。武器スカイシルバー（Skysliver）はセット2の火力用候補、オフハンド目の導きの掌（Guiding Palm of the Eye）はスピリット50で計算する。",
+        "caution": "ボスが硬い場合は、壁際への誘導、バラージ（Barrage）の有無、プライマルバウンティ（Primal Bounty）のタイミングを先に見直す。",
+        "transitionCondition": "完成後は周回速度、単体火力、防御を1項目ずつ改善する。"
       }
     ],
     "mainSkill": "ツイスター",
     "path": "/builds/huntress/twister-spirit-walker/",
-    "contentRevision": "dec74c74c0aa102d"
+    "contentRevision": "db1be2b7631c84cb"
   },
   {
     "id": "sorceress-spark-stormweaver",

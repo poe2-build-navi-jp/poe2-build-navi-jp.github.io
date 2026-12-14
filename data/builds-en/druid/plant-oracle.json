@@ -4,12 +4,12 @@
     "slug": "plant-oracle",
     "classSlug": "druid",
     "name": "Plant Oracle",
-    "seoTitle": "PoE2 Plant Oracle Build Guide 0.5.5",
-    "seoDescription": "PoE2 build guide based on 0.5.5 sources: Plant Oracle skills, supports, gear and passives from Lv1 to Endgame. Enter your current level to see the three things to do now.",
+    "seoTitle": "PoE2 Plant Oracle Build Guide 1.0 | Entangle Leveling and Gear",
+    "seoDescription": "PoE2 1.0 Plant Oracle leveling guide: Entangle from Lv1, taking Forced Outcome in Act 3, manual Thunderstorm play, ascendancy order and staff and gear priorities from Lv1 to Endgame. Check your next 3 actions from your current level.",
     "className": "Druid",
     "ascendancy": "Oracle",
-    "version": "0.5.5",
-    "updatedAt": "2026-09-07",
+    "version": "1.0",
+    "updatedAt": "2026-12-14",
     "status": "verified",
     "mainSkill": "Entangle / Thrashing Vines",
     "beginnerRating": 3,
@@ -17,193 +17,182 @@
     "defenseRating": 3,
     "mappingRating": 4,
     "bossRating": 2,
-    "difficulty": "The main skill continues from Lv1; triggered setups are added later",
+    "difficulty": "Main skill continues from Lv1; Thunderstorm is layered manually onto plants",
     "budget": "No fixed price",
     "leagueStarter": true,
     "ssf": null,
     "reviewedFacts": {
       "difficulty": "Low (normal clearing centers on the main skill)",
-      "operation": "Few (centered on the main skill)",
-      "gearDependence": "Defense is gear-dependent (a low-budget setup exists)",
-      "source": "https://mobalytics.gg/poe-2/builds/plant-druid-oracle-endgame-guide",
-      "checkedAt": "2026-09-26"
+      "operation": "Few (main skill centered, manual layering on tough enemies)",
+      "gearDependence": "Defense is gear-dependent (no required uniques)",
+      "source": "https://conquestcapped.com/guides/path-of-exile-2/plants-oracle-build/",
+      "checkedAt": "2026-12-14"
     },
     "strengths": [
-      "Entangle can be kept as the main skill from Lv1 through Endgame.",
-      "The basic clearing actions are easy to keep few, and plant-based rooting can also be used.",
-      "A leveling guide and an Endgame guide are published by the same author.",
-      "Maxroll (0.5.5 source; re-check needed for 1.0) lists \"easy map clear,\" \"auto-targeting\" and \"cheap to start at league start\" as strengths.",
-      "High pack-clearing ability and few actions to perform (Gamerch)."
+      "Entangle stays the main skill from Lv1 to Endgame, so there is no setup-swap hurdle.",
+      "No required uniques; the build progresses on stacked rare gear, and plant pinning keeps enemies from closing in.",
+      "Taking Forced Outcome at the second trial in Act 3 rerolls non-critical hits, so plant skills crit reliably.",
+      "Few basic actions while clearing, with high pack-clearing ability."
     ],
     "weaknesses": [
-      "Defense is gear-dependent, and ES and chaos resistance must be sorted out later on.",
-      "Watch out for running out of mana in long boss fights.",
-      "The triggered setup from the second ascendancy onward must only be switched to once the required gems and Spirit are ready.",
-      "Damage is hard to land on bosses that keep moving, and burst damage is on the low side (Gamerch). Maxroll also says top-tier bosses require gear investment.",
-      "The screen tends to become hard to read (Maxroll weakness: Visual Clutter).",
-      "Whether it works in SSF is not stated in the sources. Maxroll lists being cheap to start as a strength, while listing that top-tier bosses require gear investment as a weakness.",
-      "Re-checking for 1.0: Cast on Critical's hidden energy generation multiplier was removed and almost all critical strike chance nodes were removed from the tree, so Thunderstorm automation was removed. Thunderstorm goes back to manual use over plants. A replacement for auto-casting will be checked in 1.0. The Legacy of Lifesprig rune was reworked ('after spending 200 mana, your next plant skill becomes Overgrown'; the old '+2 to Level of all Spell Skills' was removed). No 1.0 change to Entangle / Thrashing Vines itself was found in the patch notes checked (to re-check in 1.0)."
+      "In 1.0, Cast on Critical lost its hidden energy generation multiplier and almost all critical chance nodes were removed from the tree, so automated Thunderstorm no longer works. Layer it manually onto plants.",
+      "Defense is gear-dependent; later on, energy shield and chaos resistance must be filled. Mana shortage is a common wall in long boss fights.",
+      "Thrashing Vines struggles to hit mobile bosses and burst damage is low. Slow the boss with Entangle vines before layering.",
+      "Branching Fissures II is unobtainable in 1.0, so do not use it. The Legacy of Lifesprig rune now makes the next plant skill Overgrown after spending 200 mana, and its old spell-level bonus was removed."
     ],
     "levelingStages": [
       {
         "label": "Lv1–10",
-        "mainSkill": "Entangle. On bosses, also use whatever single-target support spell you have.",
-        "supports": "Entangle is usable from Lv1. The source's Skill Gems section shows a Lv20 gem setup example; it does not mean all listed supports can be obtained at character Lv1. Check the early acquisition slots in the source's leveling steps.",
-        "passivePriority": "Use the source's early stage-by-stage tree. Check the exact node names at the linked source.",
-        "gearPriority": "+physical / all spell levels, spell / physical spell power, Life, ES or Armour, resistances, movement speed.",
-        "replaceGear": "Prioritize comparing weapons without +spell levels or spell power.",
-        "caution": "Entangle has a time lag before its damage occurs. Place it at the enemy's feet, then take distance.",
-        "transitionCondition": "Reach Lv11. You can handle regular enemies with Entangle and use a support skill on strong enemies.",
+        "mainSkill": "Entangle is the main skill. Use single-target helpers you have, such as Volcano and Frost Bomb, on bosses.",
+        "supports": "Entangle: start with Unleash and Brutality I. Contagion helps with early pack clearing.",
+        "passivePriority": "Prioritize physical spell damage, spell damage, cast speed, Life and mana.",
+        "gearPriority": "A staff with +physical / all spell levels, Life, resistances, movement speed. Keep checking shops and drops for spell-level weapons.",
+        "replaceGear": "Compare weapons with neither spell levels nor spell damage first.",
+        "caution": "Entangle lands after a short delay. Place it at the enemy's feet, then create distance.",
+        "transitionCondition": "Reach Lv11. Entangle handles normal enemies and helpers cover tough ones.",
         "nowActions": [
           "Place Entangle in the enemy's path",
-          "Look for a weapon with +spell levels",
+          "Look for a +spell level weapon",
           "Check Life, resistances and movement speed"
         ]
       },
       {
         "label": "Lv11–20",
-        "mainSkill": "Continue with Entangle as the main skill. After defeating the Executioner, once you can obtain Thunderstorm, manually layer it over the plants to grant Overgrowth and Shock.",
-        "supports": "Add the source's leveling setup in stages. For unconfirmed support names, the source takes priority.",
-        "passivePriority": "Use the leveling guide's stage-by-stage tree closest to your current level.",
-        "gearPriority": "+physical / all spell levels, spell power, cast speed, defense, resistances.",
-        "replaceGear": "If the main skill's growth stalls, update the weapon; if defense is lacking, update the chest and resistance pieces.",
-        "caution": "Do not hunt for finished gear from the early game; prioritize weapons and armor that work at your current level.",
-        "transitionCondition": "Reach Lv21. You can steadily advance by repeating Entangle placement and movement.",
+        "mainSkill": "Keep Entangle, and once Thunderstorm is available, layer it manually onto plants. From around Lv14, a full Bonestorm channel is early boss damage.",
+        "supports": "Add Explosive Growth to Entangle. Thunderstorm takes Shock and Magnified Area to overgrow plants and apply Shock.",
+        "passivePriority": "Grow physical spell damage and cast speed without dropping Life and mana. At the first trial, take The Lesser Harm (enemy critical chance and damage taken become Unlucky).",
+        "gearPriority": "Spell levels, physical spell damage, cast speed, Life, resistances.",
+        "replaceGear": "If damage stalls, update the weapon; if you die, update armour and resistances one slot at a time.",
+        "caution": "Learn the loop here: Entangle, layer Thunderstorm, plants explode. If mana is tight, lower the Thunderstorm gem level to cut its cost.",
+        "transitionCondition": "Reach Lv21. Layering plants and Thunderstorm is stable.",
         "nowActions": [
-          "Cross-check Entangle's supports against the source",
-          "Compare your weapon's spell performance",
-          "Sort out resistances and movement speed"
+          "Take The Lesser Harm",
+          "Practice layering Entangle and Thunderstorm",
+          "Compare weapon spell stats"
         ]
       },
       {
         "label": "Lv21–30",
-        "mainSkill": "Entangle + manual Thunderstorm. On strong enemies, layer Thunderstorm over the plants, and prepare a single-target support tool as well.",
-        "supports": "The source's leveling Skill Gems list Entangle with Zenith II, Explosive Growth II and Considered Casting. (Branching Fissures II cannot be obtained in 1.0, so it is removed. A replacement will be re-examined in 1.0.) However, this is a Lv20 gem setup example and does not mean all slots unlock at character Lv21.",
-        "passivePriority": "Advance to the mid-game stage-by-stage tree and connect to the route after taking the ascendancy.",
-        "gearPriority": "Spell levels, physical spell power, added lightning damage, cast speed, Life, resistances.",
-        "replaceGear": "If damage is lacking, update the weapon; if you die often, update armor one piece at a time.",
-        "caution": "Added lightning damage is a candidate for Shock, but even if it rolls on gear, that does not mean it is always the top priority.",
-        "transitionCondition": "Reach Lv31. You can check the first ascendancy stage and the main skill's gear conditions.",
+        "mainSkill": "Continue Entangle plus manual Thunderstorm.",
+        "supports": "Entangle staples include Zenith II, Explosive Growth II and Considered Casting. Branching Fissures II is unobtainable in 1.0, so do not use it.",
+        "passivePriority": "Prepare to take Forced Outcome at the second trial in Act 3. After taking it, critical damage bonus and spell levels gain more value than critical chance.",
+        "gearPriority": "Spell levels, physical spell damage, added lightning damage, cast speed, Life, resistances.",
+        "replaceGear": "Separate damage shortages from defense shortages and update only the slot that helps.",
+        "caution": "Added lightning damage helps Shock, but spell-level weapons come first.",
+        "transitionCondition": "Reach Lv31. Aim to add Thrashing Vines and finish the second trial.",
         "nowActions": [
-          "Progress the ascendancy acquisition",
+          "Progress the second trial",
           "Check Entangle's damage sources",
-          "Separate damage and defense shortfalls"
+          "Check resistances and mana"
         ]
       },
       {
         "label": "Lv31–40",
-        "mainSkill": "Entangle as the clearing main skill, adding Thrashing Vines for strong enemies. Until automation, manually layer Thunderstorm over the plants.",
-        "supports": "The source's leveling setup lists Entangle with Zenith II, Explosive Growth II and Considered Casting, and Thrashing Vines with Concentrated Area, Explosive Growth II and Rapid Casting II. (Branching Fissures II cannot be obtained in 1.0, so it is removed. A replacement will be re-examined in 1.0.) Adopt them according to availability and slot count.",
-        "passivePriority": "Use the mid-game Oracle stage-by-stage tree.",
-        "gearPriority": "Spell levels, cast speed, Life, ES / Armour, resistances, movement speed.",
-        "replaceGear": "First adjust any pieces where required attributes fall short after adding Thrashing Vines.",
-        "caution": "Do not confuse the clearing and single-target plants; only add actions on strong enemies.",
-        "transitionCondition": "Reach Lv41. You can use Entangle and Thrashing Vines by role.",
+        "mainSkill": "Add Thrashing Vines as the boss skill around Lv31. On bosses, slow with Entangle, then Thunderstorm, then Thrashing Vines.",
+        "supports": "Thrashing Vines: Concentrated Area, Explosive Growth II, Physical Mastery, Rapid Casting II. Entangle adds Heft and similar supports.",
+        "passivePriority": "After Forced Outcome, grow critical damage bonus and spell levels. Wildsurge Incantation strengthens plant and storm spells at the cost of shorter duration; weigh it with that trade-off.",
+        "gearPriority": "Spell levels, cast speed, Life, energy shield / armour, resistances, movement speed.",
+        "replaceGear": "Fix slots that leave attribute requirements short after adding Thrashing Vines first.",
+        "caution": "Spamming Thrashing Vines costs a lot of mana. Cover mana recovery and maximum mana with gear.",
+        "transitionCondition": "Reach Lv41. Plant skills are split by role between clearing and bosses.",
         "nowActions": [
-          "Set Thrashing Vines for strong enemies",
-          "Check required attributes",
-          "Separate your actions for clearing and for bosses"
+          "Take Forced Outcome",
+          "Set Thrashing Vines for bosses",
+          "Check mana sustain"
         ]
       },
       {
         "label": "Lv41–Campaign End",
-        "mainSkill": "Entangle + Thrashing Vines + manual Thunderstorm. Thunderstorm goes back to manual use over plants. A replacement for auto-casting will be checked in 1.0.",
-        "supports": "Use the setup from the second half of the leveling guide and prepare the triggered setup after the second ascendancy.",
-        "passivePriority": "Use the late-campaign stage-by-stage tree.",
-        "gearPriority": "Spell levels, cast speed, Life, ES / Armour, all three elemental resistances, movement speed.",
-        "replaceGear": "Prioritize the resistances that fall short at the end of the campaign and any weapon whose damage has stalled.",
-        "caution": "Thunderstorm goes back to manual use over plants. A replacement for auto-casting will be checked in 1.0.",
-        "transitionCondition": "Campaign complete. The second ascendancy and the triggered setup can be prepared.",
+        "mainSkill": "Acts 4–6. Continue Entangle plus Thrashing Vines plus manual Thunderstorm.",
+        "supports": "Keep the main supports. Sigil of Power raises boss damage and Mana Remnants helps mana recovery.",
+        "passivePriority": "Add Pin-related nodes, area of effect and mana recovery. Shift defense from Life and armour toward energy shield and chaos resistance.",
+        "gearPriority": "Spell levels, cast speed, Life, energy shield, elemental resistances at 75%, chaos resistance, movement speed.",
+        "replaceGear": "At campaign end, prioritize missing resistances and a stalled weapon.",
+        "caution": "The two big walls are mana shortage and low chaos resistance. Check both before damage gear.",
+        "transitionCondition": "Campaign finished. Manual layering and mana sustain are stable.",
         "nowActions": [
-          "Check the late-campaign tree",
-          "Sort out all three elemental resistances",
-          "Prepare the gems and Spirit for the triggered setup"
+          "Fill elemental resistances to 75%",
+          "Check chaos resistance",
+          "Cover mana recovery and maximum mana"
         ]
       },
       {
         "label": "Early Maps",
-        "mainSkill": "Entangle + Thrashing Vines. Thunderstorm goes back to manual use over plants. A replacement for auto-casting will be checked in 1.0.",
-        "supports": "Even after obtaining Forced Outcome, Thunderstorm goes back to manual use over plants. A replacement for auto-casting will be checked in 1.0. The source's leveling setup also lists Shock and Magnified Area II.",
-        "passivePriority": "Move to the Oracle stage-by-stage tree for the start of maps.",
-        "gearPriority": "Resistances, Life / ES, chaos resistance, spell levels, Spirit, cast speed.",
-        "replaceGear": "If you die in maps, check armor and resistances before the weapon; if the trigger does not fire, check Spirit and the gem conditions.",
-        "caution": "Do not treat the triggered setup as complete before meeting the second ascendancy and the required conditions.",
-        "transitionCondition": "In low-tier maps, Entangle, Thrashing Vines and the manually layered Thunderstorm each work as intended.",
+        "mainSkill": "Early maps. Clear with Entangle and layer Thunderstorm and Thrashing Vines on tough enemies.",
+        "supports": "Entangle core: Zenith II, Explosive Growth II, Heft, Physical Mastery. Thunderstorm is used manually with Shock and Magnified Area II.",
+        "passivePriority": "Choose remaining ascendancy points to fit the setup, such as Fateful Vision, Inner Harmony or Entwined Realities. Entwined Realities is a way to pick up distant strong nodes.",
+        "gearPriority": "Resistances, Life / energy shield, chaos resistance, spell levels, Spirit, cast speed.",
+        "replaceGear": "If you die in maps, prioritize armour and resistances over the weapon.",
+        "caution": "Automated Thunderstorm does not work in 1.0. Build your actions around manual play.",
+        "transitionCondition": "Clearing and boss roles are stable in low-tier maps.",
         "nowActions": [
-          "Check whether you have obtained Forced Outcome",
-          "Check the manual use of Thunderstorm",
-          "Check resistances, ES and chaos resistance"
+          "Confirm manual Thunderstorm play",
+          "Check resistances, energy shield and chaos resistance",
+          "Separate damage and defense shortages"
         ]
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "Entangle as the clearing main skill, Thrashing Vines for single target, Thunderstorm layered manually over plants.",
-        "supports": "In the source's Cheap version, Entangle has Zenith II, Explosive Growth II, Heft and Physical Mastery, and Thrashing Vines has Rapid Casting II, Physical Mastery, Considered Casting, Concentrated Area and Heft. (Branching Fissures II cannot be obtained in 1.0, so it is removed. A replacement will be re-examined in 1.0.) Check slot counts and attributes.",
-        "passivePriority": "Use the Cheap-stage Endgame tree, and do not move to the expensive version before your gear is ready.",
-        "gearPriority": "ES, chaos resistance, spell levels, critical strikes, cast speed, Spirit, mana sustain.",
-        "replaceGear": "If mana runs out in long fights, check mana sustain and defense shortfalls before damage gear.",
-        "caution": "Defense is gear-dependent. Do not scale only damage and put ES and chaos resistance off until later.",
-        "transitionCondition": "Clearing and bosses are stable on the Cheap setup, and you can judge mana and defense shortfalls.",
+        "mainSkill": "Finish the form: Entangle for clearing, Thrashing Vines for single target, Thunderstorm layered manually.",
+        "supports": "Thrashing Vines: Rapid Casting II, Physical Mastery, Considered Casting, Concentrated Area, Heft. Adopt according to sockets and attributes.",
+        "passivePriority": "Grow critical damage bonus, spell levels, energy shield and chaos resistance. Blasphemy with Enfeeble or Temporal Chains can weaken and slow approaching enemies.",
+        "gearPriority": "Energy shield, chaos resistance, spell levels, critical damage, cast speed, Spirit, mana sustain. A Chiming Staff in weapon set 2 for Sigil of Power is also used.",
+        "replaceGear": "If long fights run you out of mana, check mana sustain and defense before damage gear.",
+        "caution": "Defense is gear-dependent. Do not grow only damage and leave energy shield and chaos resistance behind.",
+        "transitionCondition": "Clearing and bosses are stable, and mana and defense shortages can be judged.",
         "nowActions": [
-          "Complete the Cheap setup first",
-          "Check ES and chaos resistance",
-          "Test mana sustain in long fights"
+          "Check energy shield and chaos resistance",
+          "Test mana sustain in long fights",
+          "Decide weapon set 2 usage"
         ]
       },
       {
         "label": "Endgame (finished form)",
-        "mainSkill": "Entangle + Thrashing Vines + manual Thunderstorm",
-        "supports": "In the source's Cheap version, Entangle has Zenith II, Explosive Growth II, Heft and Physical Mastery. (Branching Fissures II cannot be obtained in 1.0, so it is removed. A replacement will be re-examined in 1.0.) Thunderstorm goes back to manual use over plants. A replacement for auto-casting will be checked in 1.0. Do not mix with the high-investment version.",
-        "passivePriority": "Choose one stage from the Endgame guide to adopt, and align gear and tree to the same stage.",
-        "gearPriority": "ES, chaos resistance, spell levels, critical strikes, cast speed, Spirit, mana sustain.",
-        "replaceGear": "Rather than a fixed price, compare against listings under the same conditions for gear that addresses your current shortfall.",
-        "caution": "Thunderstorm goes back to manual use over plants. A replacement for auto-casting will be checked in 1.0. Do not mix it with the Expensive / Mirror Tier versions, and check mana and chaos resistance in long fights.",
-        "transitionCondition": "Once complete, improve the bottlenecks — single-target damage, ES / chaos resistance, mana — one item at a time.",
+        "mainSkill": "The finished form is Entangle plus Thrashing Vines plus manual Thunderstorm. Against mobile bosses, use vine slows and Sigil of Power placement.",
+        "supports": "Keep the main supports and raise skill quality in priority order.",
+        "passivePriority": "Final adjustments to fit gear, such as picking up distant strong nodes with Entwined Realities.",
+        "gearPriority": "Spell levels on staff and amulet, Spirit, energy shield and finished chaos resistance are the growth points. Nightscale gloves give large recovery after recent crits and pair with Forced Outcome, but mana recovery stops while not casting. Ingenuity amplifies ring effects once good rings are in place.",
+        "replaceGear": "Do not use fixed prices; compare gear that fixes your current shortage against similar listings.",
+        "caution": "Do not mix in high-investment setups; check mana and chaos resistance in long fights.",
+        "transitionCondition": "After finishing, improve single-target damage, energy shield / chaos resistance and mana one item at a time.",
         "nowActions": [
-          "Decide which Endgame stage to adopt",
-          "Check ES, chaos resistance and mana",
-          "Update one piece at a time without using fixed market prices"
+          "Decide the finished form",
+          "Check energy shield, chaos resistance and mana",
+          "Update one slot at a time"
         ]
       }
     ],
     "gearPriorities": [
-      "Weapon (staff): among suffixes, +levels to physical spell skills is the top priority, followed by critical strike chance, critical damage bonus and cast speed. Prefixes: increased physical spell damage, \"gain damage as extra damage,\" and increased spell damage (Gamerch).",
-      "Campaign: check shops for weapons with +physical spell / +spell skill levels. Maxroll uses a Life-based setup that reduces damage taken with Armour and \"Armour also applies to elemental damage.\"",
-      "Armor: ES, movement speed on boots, Spirit on the chest, maximum mana. Gloves take critical damage. Secure resistances including chaos resistance (Gamerch).",
-      "Amulet: ES, +spell skill levels, critical damage, resistances (Gamerch).",
-      "Cheap uniques: the Nightscale gloves supplement critical strike chance and mana recovery and can be used from leveling onward. The Waveshaper chest can be used from leveling through Endgame (Gamerch).",
-      "Endgame: ES, chaos resistance, Spirit, mana sustain. Maxroll's Endgame setup casts spells using Life (with the Atalui's Bloodletting and Lifetap support gems) and runs Mind Over Matter together with Eldritch Battery."
+      "Staff (top priority): 1) physical spell / all spell levels 2) spell damage % and physical spell damage 3) cast speed 4) gain part of damage as extra elemental damage (extra lightning also grows Thunderstorm). In 1.0 spell-level modifiers moved to prefixes, so they compete with damage prefixes; look for a staff with levels first. A wand plus focus with the same conditions also works.",
+      "Amulet: 1) all spell levels 2) Spirit 3) Life and mana 4) resistances. High Spirit lets Thunderstorm run alongside other Spirit gems. Zarokh's Gift, which adds a jewel socket, is an anoint candidate.",
+      "Helmet and chest: Life and mana, energy shield / armour, resistances and chaos resistance. A Conjurer's Mantle base with a Spirit implicit is a chest candidate. Shift toward high energy shield slots later.",
+      "Gloves and boots: movement speed first on boots. Rare gloves with cast speed, Life, mana and resistances are enough; Nightscale is a growth candidate.",
+      "Rings, belt and jewels: Life and mana, resistances and chaos resistance (realistically earned on rings and belt), cast speed. A belt with two charm slots eases ailment preparation. Jewels: spell damage, physical damage, critical damage bonus, Life and mana. Buying order: staff spell levels, resistances and chaos resistance, amulet, then growth uniques."
     ],
     "sources": [
       {
-        "name": "Mobalytics: Plant Oracle Druid Leveling 0.5.5",
-        "url": "https://mobalytics.gg/poe-2/builds/plant-oracle-druid-leveling-build-guide",
-        "checkedAt": "2026-09-27",
-        "type": "Overseas verified leveling guide"
+        "name": "Exiled Ascendants: Entangle Oracle Leveling Build Guide",
+        "url": "https://exiledascendants.com/poe2/leveling-guides/druid-oracle-plants",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas leveling guide"
       },
       {
-        "name": "Mobalytics: Plant Oracle Druid Endgame 0.5.5",
-        "url": "https://mobalytics.gg/poe-2/builds/plant-druid-oracle-endgame-guide",
-        "checkedAt": "2026-10-04",
-        "type": "Overseas verified Endgame guide (by Raxx, 0.5.5, updated September 3, 2026; has a strengths and weaknesses list)"
+        "name": "ConquestCapped: Plant Oracle Build (1.0)",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/plants-oracle-build/",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas 1.0 guide"
       },
       {
-        "name": "note: 0.5 Entangle GP Totem Oracle notes",
-        "url": "https://note.com/cosine1016/n/n76a4972476a0",
-        "checkedAt": "2026-11-23",
-        "type": "Japanese play record"
+        "name": "GuildOrder: Oracle Druid Guide",
+        "url": "https://guildorder.com/games/poe2/guides/druid-class-guide",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas ascendancy and gear guide"
       },
       {
-        "name": "Gamerch: Plant Oracle review and explanation",
-        "url": "https://gamerch.com/poe2/954990",
-        "checkedAt": "2026-11-23",
-        "type": "Japanese strategy resource (updated September 1, 2026, 12:17; referenced for strengths, weaknesses and gear mod priorities. The article's own supported-patch notation is unconfirmed)"
-      },
-      {
-        "name": "Maxroll: Entangle Oracle Build Guide",
-        "url": "https://maxroll.gg/poe2/build-guides/entangle-oracle-build-guide",
-        "checkedAt": "2026-11-23",
-        "type": "Overseas Endgame guide (patch 0.5.5, updated September 2, 2026)"
+        "name": "Official Patch Notes: Content Update 1.0.0",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-14",
+        "type": "Official patch notes"
       }
     ],
     "audience": "Beginners who want to keep using the same main skill from Lv1 and raise a plant build with few basic actions",
@@ -216,7 +205,7 @@
           "ssfConfirmed": false,
           "noDodgeRequirement": false
         },
-        "note": "Only the conditions counted as confirmed are tied to the source and the stage-by-stage steps. Unconfirmed defense and SSF conditions are not counted as confirmed conditions.",
+        "note": "Only the conditions counted as confirmed are tied to the source and the stage-by-stage steps. Defense and SSF conditions not shown in the sources are not counted.",
         "score": 3,
         "verifiedChecks": {
           "earlyMainSkill": {
@@ -290,6 +279,10 @@
       {
         "date": "2026-12-12",
         "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+      },
+      {
+        "date": "2026-12-14",
+        "summary": "Rewritten for 1.0. Ascendancy order, Act-by-Act leveling steps and gear priorities were checked against 1.0 overseas guides and the official patch notes. In-game confirmation is still to come, and the status display is unchanged."
       }
     ]
   },
