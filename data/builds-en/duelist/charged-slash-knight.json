@@ -1,0 +1,268 @@
+{
+  "build": {
+    "id": "duelist-charged-slash-knight",
+    "slug": "charged-slash-knight",
+    "classSlug": "duelist",
+    "name": "Charged Slash Knight",
+    "seoTitle": "PoE2 Duelist Charged Slash Build | Knight Leveling & Squire Gear",
+    "seoDescription": "PoE2 1.0 Duelist Charged Slash Knight. Squire and banner support, Lv1-Endgame leveling and gear priorities from overseas live guides and ladder aggregates. Cyclone variant included.",
+    "className": "Duelist",
+    "ascendancy": "Knight",
+    "version": "1.0",
+    "updatedAt": "2026-12-15",
+    "status": "verified",
+    "mainSkill": "Bloodied Blade + Charged Slash",
+    "beginnerRating": 4,
+    "damageRating": 3,
+    "defenseRating": 3,
+    "mappingRating": 4,
+    "bossRating": 3,
+    "difficulty": "Low-Medium (two-button play, Squire management)",
+    "budget": "No fixed price",
+    "leagueStarter": true,
+    "ssf": true,
+    "strengths": [
+      "In the 2026-12-14 aggregate, Knight had 5,317 characters; Charged Slash usage 65%, Bloodied Blade 50%, Cyclone 31%. SSF top-1000 share was 7.5%.",
+      "Simple two-button play from the start, high campaign damage and SSF viable per live guides.",
+      "Unlike Bleed Cyclone Master at Arms, this build uses Squire and banner support with a defensive lean."
+    ],
+    "weaknesses": [
+      "Squire AI is weak and can get stuck on walls; tier consensus is C.",
+      "Giant's Blood strength requirement is heavy and durability is not hardcore-grade.",
+      "The Cyclone variant has many buttons, plain single-target damage and no confirmed complete form."
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1-10",
+        "mainSkill": "Bloodied Blade into Charged Slash",
+        "supports": "Rage I and Rapid Attacks I on Bloodied Blade; Elemental Armament I and Lightning Attunement on Charged Slash. Place 4-5 Earthrend before slashing bosses. Prioritize Charged Slash quality.",
+        "passivePriority": "Remorseless, Ricochet and Colossal Weapon direction.",
+        "gearPriority": "Sword: physical damage, flat physical, melee skill levels, attack speed. Boots with movement speed.",
+        "replaceGear": "Replace low physical-damage swords.",
+        "caution": "Two-button form from the start. Charged Slash follows the official Japanese name; PoE2DB Japanese uses a different spelling.",
+        "transitionCondition": "Reach Lv11 with the two-button form stable.",
+        "nowActions": [
+          "Learn the two-button form",
+          "Raise Charged Slash quality",
+          "Upgrade sword"
+        ]
+      },
+      {
+        "label": "Lv11-20",
+        "mainSkill": "Bloodied Blade into Charged Slash + Squire",
+        "supports": "First trial in Act 2: Esteemed Mentor into Summon Squire. Squire uses Earthrend + Galvanising Blades I (15% more for allies). Add Volt to Charged Slash.",
+        "passivePriority": "Overwhelm, Prolonged Fury and Mass Hysteria direction.",
+        "gearPriority": "Sword physical damage first; gloves and rings flat physical.",
+        "replaceGear": "Replace gloves/rings without flat physical.",
+        "caution": "Squire AI is weak and can get stuck on walls; one reason tier consensus is C-B.",
+        "transitionCondition": "Reach Lv21 with the Squire summoned.",
+        "nowActions": [
+          "Clear the trial",
+          "Give Squire Earthrend",
+          "Upgrade sword"
+        ]
+      },
+      {
+        "label": "Lv21-30",
+        "mainSkill": "Bloodied Blade into Charged Slash + Squire",
+        "supports": "Cyclone unlocks at Lv22, but several guides recommend staying on Charged Slash. Act 3: Bannerlord (Kalguur) with Kalguuran Standard as War Banner.",
+        "passivePriority": "Battle Trance and Blood Rush direction.",
+        "gearPriority": "Amulet melee skill levels + Spirit; otherwise life, resistances, armour and strength.",
+        "replaceGear": "Review gear if Spirit is short.",
+        "caution": "Unlike Bleed Cyclone Master at Arms, this build uses Squire and banner support with a defensive lean. For Cyclone-first play, Master at Arms is mainstream.",
+        "transitionCondition": "Reach Lv31 with banner use stable.",
+        "nowActions": [
+          "Use banner",
+          "Upgrade amulet",
+          "Secure strength"
+        ]
+      },
+      {
+        "label": "Lv31-40",
+        "mainSkill": "Bloodied Blade into Charged Slash + Squire",
+        "supports": "Socket Ancestral Call II as soon as possible for a large gain. The Cyclone variant switches after first ascendancy + Gladiator's Prowess to Blood/Sand stance Cyclone.",
+        "passivePriority": "Singular Purpose, Smash and Shockwaves direction.",
+        "gearPriority": "Push sword physical damage and melee skill levels.",
+        "replaceGear": "Replace amulet without melee skill levels.",
+        "caution": "The Cyclone variant has many buttons and plain single-target damage; Charged Slash remains mainstream.",
+        "transitionCondition": "Reach Lv41 with Ancestral Call II socketed.",
+        "nowActions": [
+          "Socket Ancestral Call II",
+          "Upgrade sword",
+          "Decide on variant"
+        ]
+      },
+      {
+        "label": "Lv41-Campaign End",
+        "mainSkill": "Bloodied Blade into Charged Slash + Squire",
+        "supports": "Secure a high-physical two-handed sword around Lv48 (Greater Essence of Abrasion). Movement via talisman Pounce on weapon set 2. Cyclone variant switches after buying Greentusk in Act 4.",
+        "passivePriority": "Greatsword, For Battle and For Justice direction for early maps.",
+        "gearPriority": "Two-handed sword physical damage first; large strength needed for Giant's Blood.",
+        "replaceGear": "Replace swords below Lv48.",
+        "caution": "Giant's Blood strength requirement is heavy and durability is not hardcore-grade.",
+        "transitionCondition": "Finish the campaign with a high-physical two-handed sword.",
+        "nowActions": [
+          "Secure two-handed sword",
+          "Push strength",
+          "Finish the campaign"
+        ]
+      },
+      {
+        "label": "Mapping Start",
+        "mainSkill": "Charged Slash + Squire + Banner",
+        "supports": "Charged Slash stays main into red maps, supported by Squire, banner and Glory skills such as Shock and Awe. Cyclone variant goes tri-elemental.",
+        "passivePriority": "Extend early-map notables.",
+        "gearPriority": "Unique candidates: Jarngreipr, Meginord's Girdle, Chernobog's Pillar; Squire uses Leer Cast and The Coming Calamity.",
+        "replaceGear": "Replace low life/resistance armour.",
+        "caution": "Making the Squire useful costs gear investment.",
+        "transitionCondition": "Clear early maps stably.",
+        "nowActions": [
+          "Run early maps",
+          "Gear the Squire",
+          "Push sword"
+        ]
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Charged Slash + Squire + Banner",
+        "supports": "Squire with one Greentusk + Lochtonial Caress supplies frenzy charges for Eviscerate / Slicing Winds. Giant's Blood enables two-handed sword + shield.",
+        "passivePriority": "Beef and Giant's Blood direction around Lv90.",
+        "gearPriority": "Greentusk and Lochtonial Caress for the Squire; push sword and strength on the character.",
+        "replaceGear": "Replace Squire gear first.",
+        "caution": "Give the Squire only one Greentusk; two worsens behavior and causes wall sticking.",
+        "transitionCondition": "Clear red maps.",
+        "nowActions": [
+          "Give Squire Greentusk",
+          "Move to Giant's Blood",
+          "Secure strength"
+        ]
+      },
+      {
+        "label": "Endgame Complete",
+        "mainSkill": "Charged Slash + Squire + Banner",
+        "supports": "Complete-form targets: Svalinn, Constricting Command, Heart of the Well jewel. Squire gear: Elysium, Greentusk, Lochtonial Caress, Blood Price, The Coming Calamity. Cyclone complete form is unconfirmed.",
+        "passivePriority": "Extend Lv90+ notables.",
+        "gearPriority": "Aim for complete-form uniques while pushing sword physical damage and strength.",
+        "replaceGear": "Replace the lowest-value gear first.",
+        "caution": "Tier consensus is C, so do not expect top-tier performance; value is two-button simplicity and SSF fit.",
+        "transitionCondition": "Update this page once complete-form gear is assembled.",
+        "nowActions": [
+          "Aim for complete-form uniques",
+          "Complete Squire gear",
+          "Follow source updates"
+        ]
+      }
+    ],
+    "gearPriorities": [
+      "Sword: physical damage, flat physical, melee skill levels, attack speed",
+      "Gloves/rings: flat physical, life, resistances",
+      "Amulet: melee skill levels, Spirit, life",
+      "Boots: movement speed, life, resistances",
+      "Other: life, resistances, armour, strength (for Giant's Blood)"
+    ],
+    "sources": [
+      {
+        "name": "ConquestCapped: Charged Slash Knight Build (Zizaran live)",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/charged-slash-knight-build/",
+        "checkedAt": "2026-12-15",
+        "type": "Overseas live guide"
+      },
+      {
+        "name": "Mobalytics: Tesdey Cyclone Knight (updated 2026-12-14)",
+        "url": "https://mobalytics.gg/poe-2/builds/tesdey-cyclone-knight-duelist-starter",
+        "checkedAt": "2026-12-15",
+        "type": "Overseas live guide"
+      },
+      {
+        "name": "poe2.mgn.gg: Most popular builds for each ascendancy as of Dec 14, 2026 (ladder aggregate)",
+        "url": "https://poe2.mgn.gg/most-popular-builds-for-each-ascendancy-as-of-dec-14-2026",
+        "checkedAt": "2026-12-15",
+        "type": "Ladder aggregate"
+      },
+      {
+        "name": "ConquestCapped: Class Tier List (C tier consensus)",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/class-tier-list/",
+        "checkedAt": "2026-12-15",
+        "type": "Tier aggregate"
+      }
+    ],
+    "audience": "Players starting Duelist with simple two-button play who enjoy Squire and banner support.",
+    "ratingEvidence": {
+      "checkedAt": "2026-12-15",
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": true,
+          "moderateOperation": true,
+          "ssfConfirmed": true,
+          "noDodgeRequirement": false
+        },
+        "verifiedChecks": {
+          "earlyMainSkill": {
+            "basis": "Confirmed in 1.0 live guides (see Japanese page for details).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/charged-slash-knight-build/"
+          },
+          "moderateOperation": {
+            "basis": "Confirmed in 1.0 live guides (see Japanese page for details).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/charged-slash-knight-build/"
+          },
+          "ssfConfirmed": {
+            "basis": "Confirmed in 1.0 live guides (see Japanese page for details).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/charged-slash-knight-build/"
+          }
+        },
+        "note": "Lv1 main skill, two-button play and SSF fit are confirmed; durability is not hardcore-grade, so safe play is not counted.",
+        "score": 4
+      },
+      "damage": {
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "High campaign damage but C tier consensus, so conservative.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/class-tier-list/",
+        "sourceName": "ConquestCapped: Class Tier List"
+      },
+      "defense": {
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "Banner and Squire support help, but durability is not top-rated.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/class-tier-list/",
+        "sourceName": "ConquestCapped: Class Tier List"
+      },
+      "mapping": {
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "Two-button clear and ladder adoption support a higher rating.",
+        "quote": "Charged Slash Knight",
+        "score": 4,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/charged-slash-knight-build/",
+        "sourceName": "ConquestCapped: Charged Slash Knight"
+      },
+      "boss": {
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "Boss damage rated conservatively on tier consensus.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/class-tier-list/",
+        "sourceName": "ConquestCapped: Class Tier List"
+      }
+    },
+    "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "Added from overseas live guides and ladder aggregates; Cyclone is listed as a variant."
+      }
+    ]
+  },
+  "related": [
+    {
+      "id": "duelist-cyclone-bleed-master-at-arms",
+      "name": "Bleed Cyclone Master at Arms",
+      "classSlug": "duelist",
+      "slug": "cyclone-bleed-master-at-arms"
+    }
+  ]
+}
