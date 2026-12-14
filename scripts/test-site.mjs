@@ -62,10 +62,10 @@ const shownTitle055 = (title) => `<title>${site.gameVersion === "0.5.5" ? title 
 const beginnerLanding = await read("beginner-builds/index.html");
 const stageLabels = ["Lv1〜10", "Lv11〜20", "Lv21〜30", "Lv31〜40", "Lv41〜キャンペーン終了", "Mapping開始", "Early Endgame", "Endgame完成"];
 const stageFields = ["mainSkill", "supports", "passivePriority", "gearPriority", "replaceGear", "caution", "transitionCondition"];
-assert(builds.length === 26, "build count must be 26");
-assert(new Set(builds.map((build) => build.className)).size === 8, "each playable class must have a build");
-assert(classes.length === 8, "class count must be 8");
-assert(new Set(classes.map((item) => item.slug)).size === 8, "class slugs must be unique");
+assert(builds.length === 28, "build count must be 28");
+assert(new Set(builds.map((build) => build.className)).size === 10, "each playable class must have a build");
+assert(classes.length === 10, "class count must be 10");
+assert(new Set(classes.map((item) => item.slug)).size === 10, "class slugs must be unique");
 assert(index.includes('id="class-grid"'), "homepage class cards container missing");
 const beginnerCta = index.match(/<section id="purpose-picks"[^>]*>([\s\S]*?)<\/section>/)?.[1] || "";
 assert(beginnerCta.includes('id="featured-builds"') && beginnerCta.includes('href="/beginner-builds/#featured-builds"'), "homepage must retain both legacy anchors and link to the beginner comparison page");
@@ -178,7 +178,7 @@ assert(sitemap.includes('xmlns:image="http://www.google.com/schemas/sitemap-imag
 // Displayed hub/class/build images (home has no figure) plus strategy visuals.
 const strategyGuidesForImages = JSON.parse(await read("data/strategy-guides.json"));
 const strategyImageCount = strategyGuidesForImages.filter(guide => sitemap.includes(`${baseUrl}/guides/${guide.slug}/</loc>`)).reduce((total, guide) => total + new Set([guide.heroVisual, ...guide.sections.map(section => section.visual)].filter(Boolean).map(visual => visual.src)).size, 0);
-const expectedSitemapImages = 12 + builds.filter((build) => build.status === "verified").length + strategyImageCount;
+const expectedSitemapImages = 4 + classes.length + builds.filter((build) => build.status === "verified").length + strategyImageCount;
 assert((sitemap.match(/<image:image>/g) || []).length === expectedSitemapImages, `image sitemap must contain ${expectedSitemapImages} images`);
 assert(sitemap.includes("https://poe2-build-navi-jp.github.io/"), "sitemap root missing");
 assert(sitemap.includes("https://poe2-build-navi-jp.github.io/builds/monk/whirling-assault/"), "reviewed build missing from sitemap");

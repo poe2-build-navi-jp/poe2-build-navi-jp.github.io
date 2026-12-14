@@ -1985,5 +1985,128 @@
     "mainSkill": "スパーク＋コメット",
     "path": "/builds/sorceress/spark-stormweaver/",
     "contentRevision": "dcc7595601967a93"
+  },
+  {
+    "id": "shadow-trap-infiltrator",
+    "name": "トラップ・インフィルトレーター",
+    "class": "Shadow",
+    "className": "シャドウ",
+    "ascendancy": "Infiltrator",
+    "ascendancyName": "インフィルトレーター",
+    "skills": [
+      "Shrapnel Trap",
+      "Freezing Trap"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜5",
+        "mainSkill": "シュラプネルトラップ（Shrapnel Trap）＋ヴァイパーストライク（Viper Strike）",
+        "supports": "原典のスキル一覧の並びによる整理で、段階ごとの全サポート対応は原典テキストからは読み取れていません。",
+        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみで、ノード名は読み取れていません。必要な能力値を取り、不要なら器用さを既定で取る案が原典にあります。",
+        "gearPriority": "攻撃への固定ダメージ（物理・属性のどちらでもDPSが高いもの）を最優先。ブーツは移動速度付きを最優先。",
+        "caution": "序盤の主力は原典と開始後実走で表記が揺れるため、ゲーム内のジェム表示で確認してください。",
+        "transitionCondition": "Lv6到達。トラップを置いて戦う基本の形ができていること。"
+      },
+      {
+        "label": "Lv6〜14",
+        "mainSkill": "フリージングトラップ（Freezing Trap）＋エセリアルナイフ（Ethereal Knives）＋ヴァイパーストライク（Viper Strike）",
+        "supports": "原典のスキル一覧の並びによる整理です。対応が読み取れない箇所は断定しません。",
+        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみです。必要な能力値を優先し、残りは器用さ寄りの案です。",
+        "gearPriority": "トラップ武器は物理ダメージ増加と固定物理ダメージを優先。手袋・指輪は攻撃への固定ダメージ、ブーツは移動速度を維持。",
+        "caution": "ボタン数が増える区間です。無理に全スキルを使い分けず、主力2つに絞っても進められます。",
+        "transitionCondition": "Lv15到達。フリージングトラップで凍結させる連携が使えていること。"
+      },
+      {
+        "label": "Lv15〜30",
+        "mainSkill": "フロストボム（Frost Bomb）＋フリージングトラップ（Freezing Trap）＋エセリアルナイフ（Ethereal Knives）",
+        "supports": "原典のスキル一覧の並びによる整理です。",
+        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみです。アセンダンシーは原典案と実走主流で順序が分かれるため、本文の注意書きを確認してください。",
+        "gearPriority": "Lv16付近が武器の大きな更新点とされています。防具はライフと耐性を優先。",
+        "caution": "アセンダンシー取得順は確定していません。原典案はExpert Planning先行、開始後実走の主流はTarget: The Lord's Labyrinth先行と報じられています。",
+        "transitionCondition": "Lv31到達。キャンペーン中盤を安定して進められていること。"
+      },
+      {
+        "label": "Lv31〜51",
+        "mainSkill": "シュラプネルトラップ（Shrapnel Trap）＋フリージングトラップ（Freezing Trap）＋コンカッシブトラップ（Concussive Trap）",
+        "supports": "原典のスキル一覧の並びによる整理です。後半は弱体・マーク系やファイアトラップ、シュラウド、ダートトラップ等を加える構成とされています。",
+        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみです。ノード名は断定しません。",
+        "gearPriority": "トラップ武器は物理ダメージ増加、固定物理ダメージ、トラップスキルレベル、固定元素ダメージの順で優先。武器更新の目安はLv33・46付近とされています。",
+        "caution": "串刺し→凍結・抽出→凍結消費の連携が軸です。操作が忙しくなるため、ボタン配置を先に決めてください。",
+        "transitionCondition": "Lv52到達。キャンペーン後半の連携が安定していること。"
+      },
+      {
+        "label": "Lv52〜序盤マップ",
+        "mainSkill": "シュラプネルトラップ（Shrapnel Trap）＋フリージングトラップ（Freezing Trap）＋コンカッシブトラップ（Concussive Trap）＋ダートトラップ（Dart Trap）",
+        "supports": "原典のスキル一覧の並びによる整理です。クラスタートラップ等へ移る例も報じられています。",
+        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみです。エンドゲームのツリーは固まっていません。",
+        "gearPriority": "トラップ武器の物理ダメージとスキルレベルを優先。防具はライフ・耐性、ブーツは移動速度。",
+        "caution": "エンドゲーム完成形ではありません。マップ周回速度への不満が報じられており、周回性能は未確認です。",
+        "transitionCondition": "序盤マップを回せること。ここから先は原典とラダーの更新を確認してください。"
+      }
+    ],
+    "mainSkill": "シュラプネルトラップ＋フリージングトラップ",
+    "path": "/builds/shadow/trap-infiltrator/",
+    "contentRevision": "8101961e92c3b53b"
+  },
+  {
+    "id": "duelist-cyclone-bleed-master-at-arms",
+    "name": "出血サイクロン・武具マスター",
+    "class": "Duelist",
+    "className": "デュエリスト",
+    "ascendancy": "Master at Arms",
+    "ascendancyName": "武具マスター",
+    "skills": [
+      "Cyclone"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜21",
+        "mainSkill": "ブラッディドブレード（Bloodied Blade）＋チャージスラッシュ（Charged Slash）",
+        "supports": "原典ガイドの記載による整理です。Act 1でエンゲイジ、ヘモレージ、Intimidate（日本語名は英語名併記）を追加する案があります。",
+        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみで、ノード名は読み取れていません。物理ダメージとライフ寄りの案です。",
+        "gearPriority": "片手剣2本。物理ダメージを最優先し、武器更新を止めない。ブーツは移動速度。",
+        "caution": "ブラッディドブレードは長押しで構え（Ready Stance）に入る操作です。ゲーム内の説明で確認してください。",
+        "transitionCondition": "Lv22到達。サイクロンのジェムと能力値の条件を満たしていること。"
+      },
+      {
+        "label": "Lv22〜30",
+        "mainSkill": "サイクロン（Cyclone）＋ヘラルドオブブラッド（Herald of Blood）",
+        "supports": "サイクロンにBurgeon I、Magnified Area I等がガイドに挙がっています。日本語名が確認できないサポートは英語名で書いています。",
+        "passivePriority": "初回試練でBlood of the Arena（英語名併記）を取得する案が原典にあります。物理ヒットが出血（Blood Loss）を起こす仕組みです。",
+        "gearPriority": "両手剣へ移行。物理ダメージ、ライフ、耐性、筋力・器用さを優先。",
+        "caution": "武器が弱いうちに無理にサイクロンへ移らないでください。多段・低単発のため、武器の強さが移行条件です。",
+        "transitionCondition": "Lv31到達。サイクロンで雑魚処理が安定していること。"
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "サイクロン（Cyclone）＋エコーイングストライク（Echoing Strikes）",
+        "supports": "ボス用にパーフォレイト（Perforate）へCrescendo I、Rapid Attacks I等がガイドに挙がっています。",
+        "passivePriority": "2回目の試練でManifold Master（英語名併記）を取得する案が原典にあります。武器セット追加と武器マスタリー選択が核です。",
+        "gearPriority": "剣は物理ダメージ、近接スキルレベル、攻撃速度の順で優先。防具はライフと耐性。",
+        "caution": "Blade Conduit（英語名併記）等の追加はガイドにより差があります。断定しません。",
+        "transitionCondition": "Lv41到達。ボス用の回しが使えていること。"
+      },
+      {
+        "label": "Lv41〜65",
+        "mainSkill": "サイクロン（Cyclone）＋ワールドカッター（Worldcutter）",
+        "supports": "ワールドカッターにHeavy Swing、Concentrated Area等、レンディングダッシュにConcentrated Area、Brutality I等がガイドに挙がっています。",
+        "passivePriority": "アセンダンシー後半（Traditions of Combat、Defensive Styles、Lessons in War等）はガイドでも未確定です。取得順は断定しません。",
+        "gearPriority": "物理ダメージ、近接スキルレベル、攻撃速度。ブーツは移動速度、ライフ、耐性。",
+        "caution": "ボスはIntimidate、エコーイングストライク、ワールドカッター、サイクロンの回しが案として挙がっています。実プレイ未確認です。",
+        "transitionCondition": "Lv66到達。キャンペーンを終えてマップに入れていること。"
+      },
+      {
+        "label": "エンドゲーム序盤",
+        "mainSkill": "サイクロン（Cyclone）＋ヘラルドオブブラッド（Herald of Blood）",
+        "supports": "ボス用にパーフォレイト、レンディングダッシュ、ワールドカッターを併用する案です。",
+        "passivePriority": "アセンダンシー後半と防御設計は未確定です。ここから先は原典とラダーの更新を確認してください。",
+        "gearPriority": "剣の物理ダメージが最優先。防具はライフ・耐性、ブーツは移動速度。",
+        "caution": "エンドゲーム完成形ではありません。防御設計と周回性能は未確認です。",
+        "transitionCondition": "序盤マップを回せること。ここから先は検証範囲です。"
+      }
+    ],
+    "mainSkill": "サイクロン＋ヘラルドオブブラッド",
+    "path": "/builds/duelist/cyclone-bleed-master-at-arms/",
+    "contentRevision": "989467b5c444d785"
   }
 ]

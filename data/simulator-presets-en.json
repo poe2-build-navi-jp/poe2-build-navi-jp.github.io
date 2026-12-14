@@ -1985,5 +1985,128 @@
     "mainSkill": "Spark + Comet",
     "path": "/builds/sorceress/spark-stormweaver/",
     "contentRevision": "dcc7595601967a93"
+  },
+  {
+    "id": "shadow-trap-infiltrator",
+    "name": "Trap Infiltrator",
+    "class": "Shadow",
+    "className": "Shadow",
+    "ascendancy": "Infiltrator",
+    "ascendancyName": "Infiltrator",
+    "skills": [
+      "Shrapnel Trap",
+      "Freezing Trap"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜5",
+        "mainSkill": "Shrapnel Trap + Viper Strike",
+        "supports": "Compiled from the order of the source skill list; full support mapping per stage could not be read from the source text.",
+        "passivePriority": "The source tree only shows point counts per stage. Take required attributes, otherwise default to Dexterity.",
+        "gearPriority": "Prioritize flat damage to attacks (physical or elemental, whichever gives more DPS). Boots with movement speed first.",
+        "caution": "Early main skills differ in naming between the source and early live runs; check the in-game gem display.",
+        "transitionCondition": "Reach Lv6 with the basic trap playstyle in place."
+      },
+      {
+        "label": "Lv6〜14",
+        "mainSkill": "Freezing Trap + Ethereal Knives + Viper Strike",
+        "supports": "Compiled from the order of the source skill list; unreadable mappings are not asserted.",
+        "passivePriority": "The source tree only shows point counts per stage. Prioritize required attributes, then Dexterity.",
+        "gearPriority": "Trap weapon: increased physical damage and flat physical damage. Gloves and rings: flat damage to attacks. Keep movement speed on boots.",
+        "caution": "Button count grows here. It is fine to focus on two main skills.",
+        "transitionCondition": "Reach Lv15 and use the Freezing Trap freeze combo."
+      },
+      {
+        "label": "Lv15〜30",
+        "mainSkill": "Frost Bomb + Freezing Trap + Ethereal Knives",
+        "supports": "Compiled from the order of the source skill list.",
+        "passivePriority": "The source tree only shows point counts per stage. Ascendancy order differs between the source plan and early live runs; see the caution.",
+        "gearPriority": "Around Lv16 is a major weapon upgrade point. Armor: Life and resistances.",
+        "caution": "Ascendancy order is not settled: the source takes Expert Planning first, while early live runs reportedly take Target: The Lord's Labyrinth first.",
+        "transitionCondition": "Reach Lv31 with stable mid-campaign progress."
+      },
+      {
+        "label": "Lv31〜51",
+        "mainSkill": "Shrapnel Trap + Freezing Trap + Concussive Trap",
+        "supports": "Compiled from the order of the source skill list. Later stages add debuffs, marks, Fire Trap, Shroud, Dart Trap and similar skills.",
+        "passivePriority": "The source tree only shows point counts per stage; node names are not asserted.",
+        "gearPriority": "Trap weapon: increased physical damage, flat physical damage, trap skill levels, flat elemental damage. Weapon upgrades around Lv33 and Lv46.",
+        "caution": "The core is impale, freeze and extract, then consume freeze. Decide your button layout early.",
+        "transitionCondition": "Reach Lv52 with the late-campaign combo stable."
+      },
+      {
+        "label": "Lv52-Early Maps",
+        "mainSkill": "Shrapnel Trap + Freezing Trap + Concussive Trap + Dart Trap",
+        "supports": "Compiled from the order of the source skill list. Some runs move to Cluster Trap and similar skills.",
+        "passivePriority": "The source tree only shows point counts per stage. The endgame tree is not settled.",
+        "gearPriority": "Trap weapon physical damage and skill levels first. Armor: Life and resistances. Boots: movement speed.",
+        "caution": "This is not an endgame build. Map clear speed complaints have been reported; mapping performance is unverified.",
+        "transitionCondition": "Clear early maps. Beyond this, check source and ladder updates."
+      }
+    ],
+    "mainSkill": "Shrapnel Trap + Freezing Trap",
+    "path": "/builds/shadow/trap-infiltrator/",
+    "contentRevision": "8101961e92c3b53b"
+  },
+  {
+    "id": "duelist-cyclone-bleed-master-at-arms",
+    "name": "Bleed Cyclone Master at Arms",
+    "class": "Duelist",
+    "className": "Duelist",
+    "ascendancy": "Master at Arms",
+    "ascendancyName": "Master at Arms",
+    "skills": [
+      "Cyclone"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜21",
+        "mainSkill": "Bloodied Blade + Charged Slash",
+        "supports": "Per source guides. Act 1 adds Engage, Haemorrhage and Intimidate in one plan.",
+        "passivePriority": "The source tree only shows point counts per stage; node names could not be read. Physical damage and Life leaning.",
+        "gearPriority": "Two one-handed swords. Physical damage first; never stop upgrading the weapon. Boots: movement speed.",
+        "caution": "Bloodied Blade enters Ready Stance by holding the button; check the in-game description.",
+        "transitionCondition": "Reach Lv22 meeting Cyclone gem and attribute requirements."
+      },
+      {
+        "label": "Lv22〜30",
+        "mainSkill": "Cyclone + Herald of Blood",
+        "supports": "Guides list Burgeon I and Magnified Area I for Cyclone.",
+        "passivePriority": "One source plan takes Blood of the Arena at the first trial; physical hits cause Blood Loss.",
+        "gearPriority": "Move to a two-handed sword. Physical damage, Life, resistances, Strength and Dexterity.",
+        "caution": "Do not force the Cyclone switch while the weapon is weak; its many small hits need weapon strength.",
+        "transitionCondition": "Reach Lv31 with stable Cyclone clear."
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "Cyclone + Echoing Strikes",
+        "supports": "Guides list Crescendo I and Rapid Attacks I for boss Perforate.",
+        "passivePriority": "One source plan takes Manifold Master at the second trial: extra weapon set and Weapon Mastery choices.",
+        "gearPriority": "Sword: physical damage, melee skill levels, attack speed. Armor: Life and resistances.",
+        "caution": "Additions such as Blade Conduit differ by guide; not asserted.",
+        "transitionCondition": "Reach Lv41 with a working boss rotation."
+      },
+      {
+        "label": "Lv41〜65",
+        "mainSkill": "Cyclone + Worldcutter",
+        "supports": "Guides list Heavy Swing and Concentrated Area for Worldcutter, Concentrated Area and Brutality I for Rending Dash.",
+        "passivePriority": "Late ascendancy (Traditions of Combat, Defensive Styles, Lessons in War and similar) is unsettled in guides; order is not asserted.",
+        "gearPriority": "Physical damage, melee skill levels, attack speed. Boots: movement speed, Life, resistances.",
+        "caution": "Boss rotation of Intimidate, Echoing Strikes, Worldcutter and Cyclone is a guide plan; not verified in actual play.",
+        "transitionCondition": "Reach Lv66 and enter maps after the campaign."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Cyclone + Herald of Blood",
+        "supports": "Boss plan uses Perforate, Rending Dash and Worldcutter together.",
+        "passivePriority": "Late ascendancy and defensive design are unsettled. Beyond this, check source and ladder updates.",
+        "gearPriority": "Sword physical damage first. Armor: Life and resistances. Boots: movement speed.",
+        "caution": "This is not an endgame build. Defensive design and mapping performance are unverified.",
+        "transitionCondition": "Clear early maps. Beyond this is verification scope."
+      }
+    ],
+    "mainSkill": "Cyclone + Herald of Blood",
+    "path": "/builds/duelist/cyclone-bleed-master-at-arms/",
+    "contentRevision": "989467b5c444d785"
   }
 ]

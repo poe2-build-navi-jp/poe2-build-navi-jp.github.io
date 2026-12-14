@@ -1,0 +1,181 @@
+{
+  "build": {
+    "id": "duelist-cyclone-bleed-master-at-arms",
+    "slug": "cyclone-bleed-master-at-arms",
+    "classSlug": "duelist",
+    "name": "Bleed Cyclone Master at Arms",
+    "seoTitle": "PoE2 Duelist Cyclone Build | Master at Arms Leveling and Gear",
+    "seoDescription": "PoE2 1.0 Duelist bleed Cyclone Master at Arms: switching from Bloodied Blade to Cyclone, leveling from Lv1 to early endgame and gear priorities, compiled from early guides and ladder aggregates. Not verified in actual play.",
+    "className": "Duelist",
+    "ascendancy": "Master at Arms",
+    "version": "1.0",
+    "updatedAt": "2026-12-14",
+    "status": "verified",
+    "mainSkill": "Cyclone + Herald of Blood",
+    "beginnerRating": null,
+    "damageRating": null,
+    "defenseRating": null,
+    "mappingRating": null,
+    "bossRating": null,
+    "difficulty": "Medium (two-button style; not verified in actual play)",
+    "budget": "No fixed price",
+    "leagueStarter": true,
+    "ssf": null,
+    "strengths": [
+      "In an early 1.0 ladder aggregate (2026-12-12, 115,230 characters), Master at Arms was 15.6% and first overall.",
+      "No required uniques, and the two-button Cyclone plus Herald of Blood clear is shared across several guides.",
+      "The flow from early Bloodied Blade and Charged Slash to Cyclone around Lv22 is common across guides."
+    ],
+    "weaknesses": [
+      "Not verified in actual play. Compiled from early guides and ladder aggregates; correctness of the steps and completion are not guaranteed.",
+      "Late ascendancy order and defensive design are not settled, and guides mark them as undecided.",
+      "Switching to Cyclone while the weapon is weak reportedly lacks damage; judge the switch by weapon strength."
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1-21",
+        "mainSkill": "Bloodied Blade + Charged Slash",
+        "supports": "Per source guides. Act 1 adds Engage, Haemorrhage and Intimidate in one plan.",
+        "passivePriority": "The source tree only shows point counts per stage; node names could not be read. Physical damage and Life leaning.",
+        "gearPriority": "Two one-handed swords. Physical damage first; never stop upgrading the weapon. Boots: movement speed.",
+        "replaceGear": "Replace swords with low physical damage and boots without movement speed first.",
+        "caution": "Bloodied Blade enters Ready Stance by holding the button; check the in-game description.",
+        "transitionCondition": "Reach Lv22 meeting Cyclone gem and attribute requirements.",
+        "nowActions": [
+          "Keep upgrading to higher physical damage swords",
+          "Find boots with movement speed",
+          "Get used to stance operation"
+        ]
+      },
+      {
+        "label": "Lv22-30",
+        "mainSkill": "Cyclone + Herald of Blood",
+        "supports": "Guides list Burgeon I and Magnified Area I for Cyclone.",
+        "passivePriority": "One source plan takes Blood of the Arena at the first trial; physical hits cause Blood Loss.",
+        "gearPriority": "Move to a two-handed sword. Physical damage, Life, resistances, Strength and Dexterity.",
+        "replaceGear": "Review two-handed sword physical damage when switching to Cyclone.",
+        "caution": "Do not force the Cyclone switch while the weapon is weak; its many small hits need weapon strength.",
+        "transitionCondition": "Reach Lv31 with stable Cyclone clear.",
+        "nowActions": [
+          "Switch to Cyclone based on weapon strength",
+          "Raise two-handed sword physical damage",
+          "Build up Life and resistances"
+        ]
+      },
+      {
+        "label": "Lv31-40",
+        "mainSkill": "Cyclone + Echoing Strikes",
+        "supports": "Guides list Crescendo I and Rapid Attacks I for boss Perforate.",
+        "passivePriority": "One source plan takes Manifold Master at the second trial: extra weapon set and Weapon Mastery choices.",
+        "gearPriority": "Sword: physical damage, melee skill levels, attack speed. Armor: Life and resistances.",
+        "replaceGear": "Replace armor lacking resistances or Life. Review sword physical damage.",
+        "caution": "Additions such as Blade Conduit differ by guide; not asserted.",
+        "transitionCondition": "Reach Lv41 with a working boss rotation.",
+        "nowActions": [
+          "Learn the boss rotation",
+          "Raise sword physical damage",
+          "Build up Life and resistances"
+        ]
+      },
+      {
+        "label": "Lv41-65",
+        "mainSkill": "Cyclone + Worldcutter",
+        "supports": "Guides list Heavy Swing and Concentrated Area for Worldcutter, Concentrated Area and Brutality I for Rending Dash.",
+        "passivePriority": "Late ascendancy (Traditions of Combat, Defensive Styles, Lessons in War and similar) is unsettled in guides; order is not asserted.",
+        "gearPriority": "Physical damage, melee skill levels, attack speed. Boots: movement speed, Life, resistances.",
+        "replaceGear": "Review sword physical damage. Replace boots without movement speed.",
+        "caution": "Boss rotation of Intimidate, Echoing Strikes, Worldcutter and Cyclone is a guide plan; not verified in actual play.",
+        "transitionCondition": "Reach Lv66 and enter maps after the campaign.",
+        "nowActions": [
+          "Add Worldcutter for bosses",
+          "Raise sword physical damage",
+          "Check source guide updates"
+        ]
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Cyclone + Herald of Blood",
+        "supports": "Boss plan uses Perforate, Rending Dash and Worldcutter together.",
+        "passivePriority": "Late ascendancy and defensive design are unsettled. Beyond this, check source and ladder updates.",
+        "gearPriority": "Sword physical damage first. Armor: Life and resistances. Boots: movement speed.",
+        "replaceGear": "If damage stalls, review the sword first.",
+        "caution": "This is not an endgame build. Defensive design and mapping performance are unverified.",
+        "transitionCondition": "Clear early maps. Beyond this is verification scope.",
+        "nowActions": [
+          "Confirm stability in early maps",
+          "Raise sword physical damage",
+          "Check source guide updates"
+        ]
+      }
+    ],
+    "gearPriorities": [
+      "Sword: physical damage, melee skill levels, attack speed",
+      "Boots: movement speed, Life, resistances",
+      "Armor: Life, resistances, Strength and Dexterity for requirements",
+      "Rings and gloves: physical damage, Life, resistances"
+    ],
+    "sources": [
+      {
+        "name": "poe2fix: Master at Arms 2-Button Cyclone Bleed Starter (updated 2026-12-12)",
+        "url": "https://www.poe2fix.com/2026/12/poe-2-master-at-arms-cyclone-bleed-build.html",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas build guide"
+      },
+      {
+        "name": "poe2.mgn.gg: Meta Movers (poe.ninja ladder aggregate)",
+        "url": "https://poe2.mgn.gg/meta-movers",
+        "checkedAt": "2026-12-14",
+        "type": "Ladder aggregate, secondary source"
+      },
+      {
+        "name": "Official patch notes: Content Update 1.0.0",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-14",
+        "type": "Official patch notes"
+      },
+      {
+        "name": "PoE2DB日本語版: サイクロン",
+        "url": "https://poe2db.tw/jp/Cyclone",
+        "checkedAt": "2026-12-14",
+        "type": "日本語スキルデータ"
+      }
+    ],
+    "audience": "Players who want to start the new Duelist class with a sword Cyclone build, and can follow source updates knowing this is not verified in actual play",
+    "ratingEvidence": {
+      "checkedAt": "2026-12-14",
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": false,
+          "moderateOperation": false,
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
+        },
+        "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given.",
+        "score": null
+      },
+      "damage": {
+        "score": null,
+        "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given."
+      },
+      "defense": {
+        "score": null,
+        "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given."
+      },
+      "mapping": {
+        "score": null,
+        "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given."
+      },
+      "boss": {
+        "score": null,
+        "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given."
+      }
+    },
+    "changeHistory": [
+      {
+        "date": "2026-12-14",
+        "summary": "Added the new 1.0 Duelist bleed build. Compiled from early guides and ladder aggregates; not verified in actual play. Late ascendancy order and defensive design are not settled."
+      }
+    ]
+  },
+  "related": []
+}

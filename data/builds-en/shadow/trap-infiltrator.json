@@ -1,0 +1,181 @@
+{
+  "build": {
+    "id": "shadow-trap-infiltrator",
+    "slug": "trap-infiltrator",
+    "classSlug": "shadow",
+    "name": "Trap Infiltrator",
+    "seoTitle": "PoE2 Shadow Trap Build | Infiltrator Leveling and Gear",
+    "seoDescription": "PoE2 1.0 Shadow trap Infiltrator: Shrapnel Trap and Freezing Trap combo, leveling from Lv1 to early maps and gear priorities, compiled from early guides and ladder aggregates. Not verified in actual play.",
+    "className": "Shadow",
+    "ascendancy": "Infiltrator",
+    "version": "1.0",
+    "updatedAt": "2026-12-14",
+    "status": "verified",
+    "mainSkill": "Shrapnel Trap + Freezing Trap",
+    "beginnerRating": null,
+    "damageRating": null,
+    "defenseRating": null,
+    "mappingRating": null,
+    "bossRating": null,
+    "difficulty": "Medium to high (many buttons; not verified in actual play)",
+    "budget": "No fixed price",
+    "leagueStarter": true,
+    "ssf": null,
+    "strengths": [
+      "In an early 1.0 ladder aggregate (2026-12-12, 115,230 characters), Infiltrator was 12.4% and second overall, with trap builds reported as the mainstream.",
+      "The main weapon is a single trap, with a dagger for Shroud on the other set, so gear upgrades are lighter than dagger builds that must upgrade two good daggers at once.",
+      "The combo of Shrapnel Trap impale, Freezing Trap freeze and extract, and Concussive Trap freeze consumption is shared across several early live runs."
+    ],
+    "weaknesses": [
+      "Not verified in actual play. Compiled from early guides and ladder aggregates; correctness of the steps and completion are not guaranteed.",
+      "Many buttons and busy operation. Map clear speed complaints have been reported, and the source guide author reportedly moved to a Gas Arrow build. This is not an endgame build.",
+      "Ascendancy order differs between the source plan (Expert Planning first) and early live runs (Target: The Lord's Labyrinth first); neither is asserted as correct."
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1-5",
+        "mainSkill": "Shrapnel Trap + Viper Strike",
+        "supports": "Compiled from the order of the source skill list; full support mapping per stage could not be read from the source text.",
+        "passivePriority": "The source tree only shows point counts per stage. Take required attributes, otherwise default to Dexterity.",
+        "gearPriority": "Prioritize flat damage to attacks (physical or elemental, whichever gives more DPS). Boots with movement speed first.",
+        "replaceGear": "Replace low flat-damage weapons and boots without movement speed first.",
+        "caution": "Early main skills differ in naming between the source and early live runs; check the in-game gem display.",
+        "transitionCondition": "Reach Lv6 with the basic trap playstyle in place.",
+        "nowActions": [
+          "Collect gear with flat damage to attacks",
+          "Find boots with movement speed",
+          "Get used to trap placement"
+        ]
+      },
+      {
+        "label": "Lv6-14",
+        "mainSkill": "Freezing Trap + Ethereal Knives + Viper Strike",
+        "supports": "Compiled from the order of the source skill list; unreadable mappings are not asserted.",
+        "passivePriority": "The source tree only shows point counts per stage. Prioritize required attributes, then Dexterity.",
+        "gearPriority": "Trap weapon: increased physical damage and flat physical damage. Gloves and rings: flat damage to attacks. Keep movement speed on boots.",
+        "replaceGear": "Save resources for the Lv16 weapon upgrade, per the source.",
+        "caution": "Button count grows here. It is fine to focus on two main skills.",
+        "transitionCondition": "Reach Lv15 and use the Freezing Trap freeze combo.",
+        "nowActions": [
+          "Learn the Freezing Trap freeze combo",
+          "Save resources for the weapon upgrade",
+          "Keep movement speed on boots"
+        ]
+      },
+      {
+        "label": "Lv15-30",
+        "mainSkill": "Frost Bomb + Freezing Trap + Ethereal Knives",
+        "supports": "Compiled from the order of the source skill list.",
+        "passivePriority": "The source tree only shows point counts per stage. Ascendancy order differs between the source plan and early live runs; see the caution.",
+        "gearPriority": "Around Lv16 is a major weapon upgrade point. Armor: Life and resistances.",
+        "replaceGear": "Review the trap weapon around Lv16. Replace armor lacking resistances or Life.",
+        "caution": "Ascendancy order is not settled: the source takes Expert Planning first, while early live runs reportedly take Target: The Lord's Labyrinth first.",
+        "transitionCondition": "Reach Lv31 with stable mid-campaign progress.",
+        "nowActions": [
+          "Upgrade the trap weapon around Lv16",
+          "Compare both ascendancy order plans",
+          "Build up Life and resistances"
+        ]
+      },
+      {
+        "label": "Lv31-51",
+        "mainSkill": "Shrapnel Trap + Freezing Trap + Concussive Trap",
+        "supports": "Compiled from the order of the source skill list. Later stages add debuffs, marks, Fire Trap, Shroud, Dart Trap and similar skills.",
+        "passivePriority": "The source tree only shows point counts per stage; node names are not asserted.",
+        "gearPriority": "Trap weapon: increased physical damage, flat physical damage, trap skill levels, flat elemental damage. Weapon upgrades around Lv33 and Lv46.",
+        "replaceGear": "Review the weapon around Lv33 and Lv46. Replace boots without movement speed and armor lacking resistances.",
+        "caution": "The core is impale, freeze and extract, then consume freeze. Decide your button layout early.",
+        "transitionCondition": "Reach Lv52 with the late-campaign combo stable.",
+        "nowActions": [
+          "Stabilize the impale and freeze combo",
+          "Upgrade the weapon around Lv33 and Lv46",
+          "Decide your button layout"
+        ]
+      },
+      {
+        "label": "Lv52-Early Maps",
+        "mainSkill": "Shrapnel Trap + Freezing Trap + Concussive Trap + Dart Trap",
+        "supports": "Compiled from the order of the source skill list. Some runs move to Cluster Trap and similar skills.",
+        "passivePriority": "The source tree only shows point counts per stage. The endgame tree is not settled.",
+        "gearPriority": "Trap weapon physical damage and skill levels first. Armor: Life and resistances. Boots: movement speed.",
+        "replaceGear": "If damage stalls, review the weapon first.",
+        "caution": "This is not an endgame build. Map clear speed complaints have been reported; mapping performance is unverified.",
+        "transitionCondition": "Clear early maps. Beyond this, check source and ladder updates.",
+        "nowActions": [
+          "Confirm stability in early maps",
+          "Raise weapon physical damage",
+          "Check source guide updates"
+        ]
+      }
+    ],
+    "gearPriorities": [
+      "Trap weapon: increased physical damage, flat physical damage, trap skill levels, flat elemental damage",
+      "Boots: movement speed, resistances, Life",
+      "Gloves and rings: flat damage to attacks, Life, resistances",
+      "Helmet, body armor, belt: Life, resistances, Evasion / Energy Shield"
+    ],
+    "sources": [
+      {
+        "name": "Mobalytics: Fubgun [1.0] Shadow leveling Guide (updated 2026-12-12)",
+        "url": "https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas leveling guide"
+      },
+      {
+        "name": "poe2.mgn.gg: Shadow builds for 1.0 (ladder aggregate and early live runs)",
+        "url": "https://poe2.mgn.gg/shadow-builds-for-1-0",
+        "checkedAt": "2026-12-14",
+        "type": "Ladder aggregate, secondary source"
+      },
+      {
+        "name": "Official patch notes: Content Update 1.0.0",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-14",
+        "type": "Official patch notes"
+      },
+      {
+        "name": "PoE2DB日本語版: シュラプネルトラップ",
+        "url": "https://poe2db.tw/jp/Shrapnel_Trap",
+        "checkedAt": "2026-12-14",
+        "type": "日本語スキルデータ"
+      }
+    ],
+    "audience": "Players who want to start the new Shadow class with a trap build, and can follow source updates knowing this is not verified in actual play",
+    "ratingEvidence": {
+      "checkedAt": "2026-12-14",
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": false,
+          "moderateOperation": false,
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
+        },
+        "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given.",
+        "score": null
+      },
+      "damage": {
+        "score": null,
+        "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given."
+      },
+      "defense": {
+        "score": null,
+        "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given."
+      },
+      "mapping": {
+        "score": null,
+        "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given."
+      },
+      "boss": {
+        "score": null,
+        "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given."
+      }
+    },
+    "changeHistory": [
+      {
+        "date": "2026-12-14",
+        "summary": "Added the new 1.0 Shadow trap build. Compiled from early guides and ladder aggregates; not verified in actual play. Aimed at the campaign through early maps, not an endgame build."
+      }
+    ]
+  },
+  "related": []
+}
