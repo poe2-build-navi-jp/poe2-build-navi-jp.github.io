@@ -68,19 +68,20 @@
       },
       "current": {
         "label": "Lv21〜30",
-        "mainSkill": "アイスショットを主力に進める。原典のlvl 24-30ではFreezing Mark・Freezing Salvo・Ice-Tipped Arrowsなどを追加する。",
-        "supports": "原典は切替用にLv7スキルジェム1個、Lv5または6を2個、サポート4〜5個を案内。Lv7はFreezing Markを優先し、次のLv7でスナイプを追加。スナイプ：Concentrated Area、Window of Opportunity I、Elemental Armament II。",
-        "passivePriority": "lvl 24-30段階別ツリーを使用する。アイスショットへの切替はLv14（Act 2入場時）に済ませている。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "弓、矢筒、ライフ、耐性、移動速度。必要な知性も確認。",
+        "mainSkill": "アイスショット（Ice Shot）を主力に進める。凍結の呪印（Freezing Mark）とスナイプ（Snipe）を追加していく。",
+        "supports": "スナイプ（Snipe）：効果範囲集中（Concentrated Area）、好機の幅 I（Window of Opportunity I）、元素武装 II（Elemental Armament II）。凍結の呪印（Freezing Mark）は武器セット2に割り当てる。",
+        "passivePriority": "凍結まわりの凍結持続（Deep Freeze）、山の精髄（Essence of the Mountain）と、ヘラルドオブアイス（Herald of Ice）を強くするComing Calamityを優先する（いずれも英語名）。武器セット2には呪印を強くするノード（Marked for Sickness、Marked Agility）と感電の効果を上げるノードを寄せる。",
+        "gearPriority": "弓のDPS、矢筒の弓スキルダメージと追加冷気ダメージ、ライフ、耐性、移動速度。",
         "replaceGear": "切替後も使える防具を優先し、短期間だけの装備へ過剰投資しない。",
-        "caution": "Lv24の切替先ジェムと必要条件が揃うまでは、現在成立している主力を残す。原典のジェム準備案であり、Lv14のアイスショット切替とは分けて確認する。",
-        "transitionCondition": "Lv31到達。アイスショットと切替後のサポートを用意できている。",
+        "caution": "凍結の呪印（Freezing Mark）に電荷の呪印（Charged Mark）を付けると、呪印を付けたボスを感電させられる。",
+        "transitionCondition": "Lv31到達。アイスショット（Ice Shot）と切替後のサポートを用意できている。",
         "nowActions": [
-          "切替用のLv7ジェム1個とLv5または6ジェム2個を残す",
-          "Freezing Markを優先し、次のLv7でスナイプを追加する",
-          "Ice ShotとHerald of Iceの条件を確認する"
+          "凍結の呪印（Freezing Mark）を武器セット2に置く",
+          "スナイプ（Snipe）を追加する",
+          "弓と矢筒の追加ダメージを確認する"
         ]
-      }
+      },
+      "supersededBy": "2026-12-14 1.0書き直し（バッチ2）で段階文を更新"
     },
     {
       "sourceFile": "data/builds/ranger/ice-shot-deadeye.json",
@@ -105,19 +106,20 @@
       },
       "current": {
         "label": "Lv31〜40",
-        "mainSkill": "アイスショットを主力に進める。単体にはスナイプを使用",
-        "supports": "原典のlvl 31-41では、アイスショットにRapid Attacks I、Elemental Armament II、Ice Bite Iを掲載。Herald of ThunderをHerald of Iceへ交換する。所持ジェム・Spirit・能力値を確認して移行する。",
-        "passivePriority": "lvl 31-41段階別ツリーへ移る。完成ツリーへ一括変更しない。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "冷気または物理の追加アタックダメージ、弓DPS、矢筒、ライフ、耐性。",
-        "replaceGear": "切替後に通常敵を処理できない場合は、サポートより先に弓と矢筒を比較する。",
-        "caution": "原典はFreezing Markを武器セット2、それ以外をセット1に割り当てる。操作を減らしたい場合、Freezing Salvoは省略可能。日本語プレイ記録のLv36まで待つ案は0.4環境の記録であり、現在の取得条件は現行ガイドとゲーム内で確認する。",
-        "transitionCondition": "Lv41到達。アイスショットで周回し、スナイプを単体用に使い分けられる。",
+        "mainSkill": "アイスショット（Ice Shot）で周回し、単体にはスナイプ（Snipe）を使う。ヘラルドオブアイス（Herald of Ice）の爆発で雑魚を連鎖させる。",
+        "supports": "アイスショット（Ice Shot）：アタックスピード増加 I（Rapid Attacks I）、元素武装 II（Elemental Armament II）、アイスバイト I（Ice Bite I）。ヘラルドオブアイス（Herald of Ice）へ交換する場合はSpiritと能力値を確認する。",
+        "passivePriority": "2回目の試練で尽きない弾薬（Endless Munitions、投射物追加1発）を取る。武器セット1には弓ダメージと攻撃速度のノードを寄せる。",
+        "gearPriority": "冷気または物理の追加アタックダメージ、弓DPS、矢筒、ライフ、耐性。アミュレットのスピリット30以上が目安。",
+        "replaceGear": "通常敵を処理できない場合は、サポートより先に弓と矢筒を比較する。",
+        "caution": "ボスは凍結の呪印（Freezing Mark）→アイスショット（Ice Shot）で凍結→バラージ（Barrage）→スナイプ（Snipe）の順で回す。",
+        "transitionCondition": "Lv41到達。アイスショット（Ice Shot）で周回し、スナイプ（Snipe）を単体用に使い分けられる。",
         "nowActions": [
-          "アイスショットの装備・サポートが整っているか確認する",
-          "単体用にスナイプを設定する",
-          "弓と矢筒の追加ダメージを確認する"
+          "尽きない弾薬（Endless Munitions）を取る",
+          "アミュレットのスピリットを確認する",
+          "ボスの回し順を固定する"
         ]
-      }
+      },
+      "supersededBy": "2026-12-14 1.0書き直し（バッチ2）で段階文を更新"
     },
     {
       "sourceFile": "data/builds/warrior/shield-wall-smith.json",
@@ -143,20 +145,20 @@
       },
       "current": {
         "label": "Lv21〜30",
-        "mainSkill": "Lv22からシールドウォールへ切替。",
-        "supports": "Lv22まではローリングスラム＋ボーンシャッター（単体はPerfect Strike）を維持。Act 2 - Shield Wall Swapでは、シールドウォール：Rapid Attacks I、Magnified Area I、Fire Attunement。Infernal Cry：Tireless、Raging Cry。Freezing Mark：Mark for Death、Mark of Siphoning。",
-        "supportSourceStage": "Act 2 - Shield Wall Swap",
-        "passivePriority": "原典のAct 2 - Shield Wall Swap段階別ツリーへ移行。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "作者はLv22・盾アーマー80以上を切替の目安としている。ゲームの使用条件や実測保証ではない。防具はライフと耐性も確認する。",
-        "replaceGear": "シールドウォール切替時に盾を最優先で更新。",
-        "caution": "Lv22前に主力を外さず、切替後は壁を起爆する操作を練習する。",
-        "transitionCondition": "シールドウォールを設置して起爆する操作が安定する。",
+        "mainSkill": "Lv22でシールドウォール（Shield Wall）へ切り替える。雑魚は壁を置いてウォークライかシールドチャージ（Shield Charge）で起爆する。",
+        "supports": "シールドウォール（Shield Wall）：アタックスピード増加（Rapid Attacks）、効果範囲拡大（Magnified Area）。インファーナルクライ（Infernal Cry）：持続のウォークライ（Tireless）、憤怒のクライ（Raging Cry）。切替直後は短剣＋ウィスパーオブダムド（Whispers of the Damned）の追加混沌ダメージも便利。",
+        "passivePriority": "ウォークライを強めるノードは武器セット2に振り、ウォークライ自体も武器セット2に割り当てる。シールドウォール（Shield Wall）本体とシールドチャージ（Shield Charge）は武器セット1。1回目の試練では石炭係（Coal Stoker）と耐熱の合金（Tantalum Alloy）で耐性を埋める方向へ進む。",
+        "gearPriority": "盾のアーマーが最優先。次に火耐性、最大ライフ、移動速度。",
+        "replaceGear": "切替時に盾を最優先で更新する。盾のアーマー15ごとに追加の物理ダメージが付くため、盾の更新がそのまま火力の更新になる。",
+        "caution": "壁は同時に2つまで、6秒で消える。置いたらすぐ起爆する。武器セットの割り当てがずれていないか確認する。",
+        "transitionCondition": "Lv31到達。壁の設置と起爆を安定して繰り返せる。",
         "nowActions": [
-          "Lv22でシールドウォールへ切り替える",
-          "アーマー値の高い盾を装備する",
-          "壁の設置と起爆を練習する"
+          "Lv22でシールドウォール（Shield Wall）へ切り替える",
+          "ウォークライを武器セット2に割り当てる",
+          "アーマー値の高い盾を装備する"
         ]
-      }
+      },
+      "supersededBy": "2026-12-14 1.0書き直し（バッチ2）で段階文を更新"
     },
     {
       "sourceFile": "data/builds/warrior/shield-wall-smith.json",
@@ -188,26 +190,27 @@
       },
       "current": {
         "label": "Lv31〜40",
-        "mainSkill": "シールドウォールを主力として継続。原典は最初のLv9以上ジェムでFortifying Cry、次にSunderを追加する案を掲載。",
-        "supports": "Act 3ではシールドウォールのMagnified AreaをIIへ更新。Fortifying Cry：Raging Cry、Fire Attunement、Close Combat I。Sunder：Prolonged Duration II、Rapid Attacks I。所持ジェム・枠・要求能力値を確認する。",
-        "supportSourceStage": "Act 3",
-        "passivePriority": "原典のAct 3段階別ツリーを使用。Smithの防御効果と装備要求を優先。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "盾のアーマー、胴装備の防御、ライフ、不足耐性、移動速度。",
-        "replaceGear": "火力と壁の性能に直結する盾を先に比較し、防御不足なら胴装備を更新。",
-        "caution": "主力の性能が盾に強く依存するため、武器だけを更新し続けない。原典はスキル枠不足時にLeap Slamを一時的に外す案を掲載。",
-        "transitionCondition": "Lv41到達。通常敵とボスで壁の置き方を使い分けられる。",
+        "mainSkill": "シールドウォール（Shield Wall）を主力として継続。フォティファイイングクライ（Fortifying Cry）を起爆役に加え、サンダー（Sunder）も追加していく。",
+        "supports": "フォティファイイングクライ（Fortifying Cry）：重撃（Heft）、ブルータリティ（Brutality）方向。インファーナルクライ（Infernal Cry）：持続のウォークライ（Tireless）、憤怒のクライ（Raging Cry）、クールダウン回復方向。シールドウォール（Shield Wall）の効果範囲拡大（Magnified Area）はIIへ更新する。",
+        "passivePriority": "石炭係（Coal Stoker）と耐熱の合金（Tantalum Alloy）で火耐性を積み、冷気・雷も一緒に上限へ届かせる。防御が足りない場合はTempered DefencesやKnight of Tarcus（いずれも英語名）の方向を火力より先に取る。",
+        "gearPriority": "盾のアーマー、火耐性、ライフ、移動速度。胴は鍛冶屋の傑作（Smith's Masterwork）取得後、アーマーの高い白胴にルーンを入れて使う。",
+        "replaceGear": "火力と壁の性能に直結する盾を先に比較する。浮いたカレンシーは盾と兜に回す。",
+        "caution": "試練は被弾で名誉が減るセケマの試練が苦手な場合、カオスの試練でアセンダンシーポイントを取る方法もある。",
+        "transitionCondition": "Lv41到達。通常敵とボスで壁の置き方と起爆役を使い分けられる。",
         "nowActions": [
-          "盾のアーマー値を比較する",
-          "Act 3段階別ツリーを確認する（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-          "壁の置き方を敵ごとに変える"
+          "フォティファイイングクライ（Fortifying Cry）を起爆役に加える",
+          "Act3の取得順を原典で確認する",
+          "火耐性を積んで耐性を埋める"
         ],
+        "supportSourceStage": "Act3",
         "actionGuidance": {
           "actionIndex": 1,
-          "what": "Act 3のパッシブツリー",
-          "where": "元ガイドの「Act 3」段階別ツリー",
-          "url": "https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr"
+          "what": "Act3のアセンダンシー取得順",
+          "where": "元ガイドのAct3段階の説明",
+          "url": "https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr?ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId,7"
         }
-      }
+      },
+      "supersededBy": "2026-12-14 1.0書き直し（バッチ2）で段階文を更新"
     },
     {
       "sourceFile": "data/builds/mercenary/twister-gemling.json",
@@ -232,19 +235,20 @@
       },
       "current": {
         "label": "Mapping開始",
-        "mainSkill": "Early Atlasの掲載構成は、ワーリングスラッシュのジェムLv1を武器セット1、ツイスターのジェムLv16をセット2で使用。Barrage、Ice-Tipped Arrows、Sniper’s Mark、Combat Frenzy、Charge Regulation、Wind Dancer、Ghost Dance、Parryも掲載。",
-        "supports": "ワーリングスラッシュ：憤怒 III（Rage III）、ノックバック（Knockback）、灼熱のクリティカル（Blazing Critical。1.0での存続は未確認です）。ツイスター：持続時間延長 II（Prolonged Duration II）、サルヴォ（Salvo）。原典の掲載構成であり、マップ開始時の入手を保証しない。枠・所持ジェム・要求能力値を満たしてから採用する。（アタックスピード増加 III（Rapid Attacks III）はFrantic Rapid Attacksへ改名されました。入手方法は1.0で確認します。クリティカル集中（Pinpoint Critical）と投射物加速 III（Projectile Acceleration III）は1.0で入手不可のため外します。代替は1.0で確認します。）",
-        "passivePriority": "Early アトラス（Atlas）段階別ツリーへ移る。キャンペーン用ツリーを一括で推測変更しない。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "防具のライフ・耐性、ブーツ移動速度と攻撃用槍の追加ダメージを比較。速度用／攻撃用の武器セットを分け、移動と攻撃の不足を確認する。",
-        "replaceGear": "マップで倒される場合は火力装備より不足耐性・ライフの部位を先に更新。",
-        "caution": "Early Atlasの掲載スキル一覧にはWar Banner・Fangs of Frostはない。原典の共通操作説明と段階固有の一覧を区別して参照する。危険床やボス動作を見失わない。",
-        "transitionCondition": "低Tierマップを安定周回でき、強敵への操作順を再現できる。",
+        "mainSkill": "序盤マップ。雑魚は渦を作ってツイスター（Twister）、ボスは渦3重とバラージ（Barrage）の準備を省略しない。",
+        "supports": "ツイスター（Twister）の4サポートを維持する。補助はウォーバナー（War Banner）、ヘラルドオブアイス（Herald of Ice）、コンバットフレンジー（Combat Frenzy）。",
+        "passivePriority": "後半のパッシブは生存（回避・受け流し）へ回すほうが安定する。火力は装備と品質で伸ばす。",
+        "gearPriority": "ブーツは破滅の軌跡（Wake of Destruction）が最優先候補で、移動で元素の地面を自動で作れる。次に武器セット2のスピアと耐性・ライフ。",
+        "replaceGear": "装備更新は武器セット2のスピアと破滅の軌跡（Wake of Destruction）を優先する。",
+        "caution": "広いボス部屋では竜巻の跳ね返りが減って火力が落ちる。ボスを壁際へ誘導する。",
+        "transitionCondition": "低Tierマップを安定周回でき、強敵への回し順を再現できる。",
         "nowActions": [
-          "Early アトラス（Atlas）ツリーへ移る（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-          "ライフと耐性を先に安定させる",
-          "危険床が見える設定を優先する"
+          "移動で元素の地面を作れるブーツを狙う",
+          "武器セット2のスピアを更新する",
+          "ボスを壁際へ誘導する"
         ]
-      }
+      },
+      "supersededBy": "2026-12-14 1.0書き直し（バッチ2）で段階文を更新"
     }
   ],
   "latestPatch": {

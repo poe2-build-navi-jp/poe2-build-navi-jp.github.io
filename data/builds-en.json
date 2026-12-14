@@ -2546,7 +2546,7 @@
  },
  "mercenary-twister-gemling": {
   "ascendancy": "Gemling Legionnaire",
-  "audience": "Players who want to use Twister from early on, switching weapon sets as they progress.",
+  "audience": "Players who want to clear with tornadoes while switching weapon sets",
   "budget": "No fixed price",
   "changeHistory": [
    {
@@ -2569,146 +2569,147 @@
    },
    {
     "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+   },
+   {
+    "summary": "Rewritten for 1.0: order of acquisition, Act-by-Act leveling steps and gear priorities cross-checked against 1.0 overseas guides and the official patch notes, built around weapon-set assignment and quality. Actual-play checking is still to come and the status display is unchanged."
    }
   ],
   "className": "Mercenary",
-  "difficulty": "Managing the order of multiple skills",
+  "difficulty": "Weapon-set assignment and triple-vortex order management",
   "gearPriorities": [
-   "Early: added damage on spear, gloves and rings",
-   "Boots: movement speed",
-   "Armour pieces: maximum Life and resistances",
-   "Weapon Set 1 (movement): prioritize attack speed, and focus on positioning with Whirling Slash.",
-   "Weapon Set 2 (damage): prioritize base damage, and grow Twister's power.",
-   "For defense, secure Evasion in addition to Life.",
-   "The unique The Taming is a Prismatic Ring, not an amulet. When adopting it, check what you trade off against the ring slot's resistances and attributes. Follow the adopted source's stage for acquisition order; acquisition in SSF is not guaranteed."
+   "Set 2 spear (damage): 1) added physical damage 2) increased physical damage % 3) added elemental damage 4) projectile skill levels. Add quality and the strongest damage rune. The Ordained is a candidate, but a good rare spear can be stronger, so compare numbers.",
+   "Set 1 spear (speed): 1) attack speed 2) a fast base (Winged Spear type). Damage numbers are secondary. Skysliver is a candidate, but a fast rare spear with a speed essence is enough.",
+   "Boots: Wake of Destruction is the top candidate, automatically creating elemental ground as you move. Rares want movement speed, maximum Life and resistances. Gloves: 1) flat attack damage 2) resistances 3) attack speed; the most effective early damage upgrade.",
+   "Amulet: 1) projectile skill levels 2) resistances 3) maximum Life. Rings: 1) flat damage 2) resistances 3) rarity. The Taming became chance-based in 1.0, so pick high rolls. Belt: 2–3 charm slots, resistances, maximum Life, Strength.",
+   "Helmet and chest: defense values, resistances, attributes. Fill all three elemental resistances to 75%, covering gaps with runes. Start the offhand with a rare sceptre with Spirit; calculate Guiding Palm of the Eye at 50 Spirit. Buying order: set 2 spear, gloves, Wake of Destruction, resistances."
   ],
   "levelingStages": [
    {
-    "caution": "Keep Whirling Slash at Lv1 to hold down its mana cost.",
-    "gearPriority": "Added damage on spear, gloves and rings, movement speed on boots, Life, resistances.",
     "label": "Lv1–10",
-    "mainSkill": "Whirling Slash ×3 → Twister",
+    "mainSkill": "Make vortices with Whirling Slash and fire Twister. If the Mercenary start feels weak, leveling with a Lightning Arrow direction to around Lv10 before swapping is fine.",
+    "supports": "Whirling Slash: Rage, Rapid Attacks. Twister: Retreat, Elemental Armament.",
+    "passivePriority": "Take Prolonged Assault (attack damage and skill effect duration) as the early core. Attribute nodes are required for gem requirements, not wasted.",
+    "gearPriority": "Flat damage on gloves, movement speed boots, Life, resistances. Start splitting set 1 (fast spear) and set 2 (high-damage spear).",
+    "replaceGear": "Update the spear and gloves lacking added damage first.",
+    "caution": "Keep Whirling Slash fixed at Lv1. On bosses, Fangs of Frost for chilled ground stabilizes damage.",
+    "transitionCondition": "Reach Lv11. Three Whirling Slash uses into Twister is stable.",
     "nowActions": [
      "Keep Whirling Slash at Lv1",
-     "Use it 3 times, then chain into Twister",
-     "Check the added damage on spear, gloves and rings"
-    ],
-    "passivePriority": "Use the source's Campaign Start per-stage tree. Check the exact nodes taken in the linked tree.",
-    "replaceGear": "Prioritize updating a spear that lacks added damage.",
-    "supports": "Whirling Slash: Rage, Rapid Attacks. Twister: Retreat, Elemental Armament.",
-    "transitionCondition": "Reach Lv11. You can reliably chain from 3 Whirling Slashes into Twister."
+     "Put a fast spear on set 1 and a damage spear on set 2",
+     "Look for gloves with flat damage"
+    ]
    },
    {
-    "caution": "Fangs of Frost is not a required operation for normal mapping; use it as support against strong enemies.",
-    "gearPriority": "Spear, gloves and rings with added damage, boots with movement speed, Life and resistances.",
     "label": "Lv11–20",
-    "mainSkill": "Whirling Slash → Twister. For single target, also use Parry → Fangs of Frost.",
+    "mainSkill": "At Lv14, Barrage and Ice-Tipped Arrows come together and damage spikes. Add War Banner as the first Spirit gem.",
+    "supports": "Twister: Retreat, Elemental Armament. In early Act 2, Frost Nexus makes chilled ground.",
+    "passivePriority": "Head toward Catapult (projectile speed). Faster tornadoes pass through enemies more often.",
+    "gearPriority": "Set 2 spear physical damage, glove flat damage, movement speed, Life, resistances. Offhand is a shield in Act 1, a sceptre from Act 2.",
+    "replaceGear": "Complete the weapon-set assignment at this point: Whirling Slash and Barrage on set 1, Twister and Ice-Tipped Arrows on set 2.",
+    "caution": "A reversed assignment halves your damage. When damage is missing, check this before gear.",
+    "transitionCondition": "Reach Lv21. Barrage and Ice-Tipped Arrows are part of the rotation.",
     "nowActions": [
-     "Set up War Banner",
-     "Add Fangs of Frost against strong enemies",
-     "Secure boots with movement speed"
-    ],
-    "passivePriority": "Progress to the source's Early Campaign per-stage tree. Check specific node names in the source tree.",
-    "replaceGear": "If the weapon's base performance has fallen behind your current level, update the spear first.",
-    "supports": "Continue the early Rage, Rapid Attacks, Retreat and Elemental Armament. Add War Banner as the first Spirit skill.",
-    "transitionCondition": "Reach Lv21. You can switch between War Banner and the single-target support operations."
+     "Complete Barrage and Ice-Tipped Arrows at Lv14",
+     "Finish the weapon-set assignment",
+     "Set up War Banner"
+    ]
    },
    {
-    "caution": "Do not confuse the roles: Weapon Set 1 is for speed, Weapon Set 2 is for Twister's damage.",
-    "gearPriority": "Start separating spears for movement and for attacks. Armour pieces: Life, resistances, movement speed.",
     "label": "Lv21–30",
-    "mainSkill": "Continue Whirling Slash ×3 → Twister.",
+    "mainSkill": "Keep Whirling Slash x3 into Twister. At Lv22, add Freezing Mark and Tame Beast.",
+    "supports": "Twister: Retreat, Elemental Armament, Salvo. Once the companion's elemental ground is stable, swap Frost Nexus for Projectile Acceleration.",
+    "passivePriority": "Hail and its surroundings raise added cold damage and freeze buildup, making Freezing Mark easier to trigger. First trial: Essence of Virtue toward raising gem levels.",
+    "gearPriority": "Set 2 spear (added physical damage, increased physical damage %, added elemental damage, projectile skill levels), Life, resistances.",
+    "replaceGear": "Catch a beast that makes Trail-type ground. Lightning trail is ideal; fire or cold also works. If none appears, re-enter the area to refresh beasts.",
+    "caution": "Assign Tame Beast to weapon set 2. Do not drop Frost Nexus until the companion is stable.",
+    "transitionCondition": "Reach Lv31. The companion ground and Twister combination is stable.",
     "nowActions": [
-     "Separate spears for movement and for attacks",
-     "Assign Twister to the attack set",
-     "Fill in Life and missing resistances"
-    ],
-    "passivePriority": "Move to the Campaign Progression per-stage tree. Prioritize the source tree for the order of acquisition.",
-    "replaceGear": "If both movement and attacks stall on the same single spear, split into two weapon sets.",
-    "supports": "Maintain the 4 main supports, and match additional slots to the source's Campaign Progression setup. Do not assert unconfirmed names.",
-    "transitionCondition": "Reach Lv31. Weapon set switching per skill is stable."
+     "Add Freezing Mark and Tame Beast at Lv22",
+     "Catch a Trail-type beast",
+     "Take Essence of Virtue"
+    ]
    },
    {
-    "caution": "Doing movement operations with the damage spear changes the feel, so check the assignments.",
-    "gearPriority": "Damage on the attack spear, usability of the speed spear, boot movement speed, Life, resistances.",
     "label": "Lv31–40",
-    "mainSkill": "Whirling Slash / Fangs of Frost are used on the speed set, Twister on the attack set.",
+    "mainSkill": "For packs, move with Whirling Slash making vortices, then Twister. On bosses: triple vortex, Ice-Tipped Arrows, Barrage, then Twister inside the vortex.",
+    "supports": "Twister: Retreat, Elemental Armament, Salvo, Projectile Acceleration. Support: Herald of Ice, Combat Frenzy.",
+    "passivePriority": "Weapon-set passives follow the same idea: attack speed on set 1, Twister damage, projectiles and duration on set 2. Start moving defense toward evasion and Deflection.",
+    "gearPriority": "Put quality on the set 2 spear and socket the strongest damage rune. Amulet: projectile skill levels. Belt: 2–3 charm slots.",
+    "replaceGear": "If damage is short, the set 2 spear; if defense is short, armour with low resistances and Life.",
+    "caution": "Lead bosses to a position with a wall behind them. Tornadoes bounce back off the wall, giving much more damage than the center of a wide room.",
+    "transitionCondition": "Reach Lv41. The boss rotation is reproducible.",
     "nowActions": [
-     "Check the weapon set assignments",
-     "Prioritize updating the attack spear",
-     "Prepare War Banner before bosses"
-    ],
-    "passivePriority": "Use the late Campaign Progression per-stage tree. Also check the attributes needed to meet gear conditions.",
-    "replaceGear": "If damage is lacking, the attack spear; if defense is lacking, armour pieces with low resistances or Life.",
-    "supports": "Maintain the existing supports toward Late Campaign. Make changes one slot at a time after checking the source's per-stage setup.",
-    "transitionCondition": "Reach Lv41. Both weapon sets and the main rotation are established."
+     "Lead bosses to a wall",
+     "Put quality on the set 2 spear",
+     "Push elemental resistances toward 75%"
+    ]
    },
    {
-    "caution": "Maximum damage assumes multiple operations. Do not add too many operations against regular enemies.",
-    "gearPriority": "Damage on the attack spear, Life, elemental resistances, movement speed.",
     "label": "Lv41–Campaign End",
-    "mainSkill": "Whirling Slash ×3 → Twister. Against strong enemies, use Parry → Fangs of Frost first.",
+    "mainSkill": "Acts 4–6. Keep the Twister-centered rotation and start raising gem quality.",
+    "supports": "Keep the main supports. Use Jeweller's Prisms in the order Twister, Ice-Tipped Arrows, Whirling Slash, Barrage.",
+    "passivePriority": "Once gem quality comes together, switch the ascendancy to Advanced Thaumaturgy. Twister's quality effect is duration; Barrage's is 10% chance not to consume a charge. Then take Gem Studded and Integrated Efficiency.",
+    "gearPriority": "Elemental resistances 75%, Life, movement speed, set 2 spear. Rings: flat damage, resistances, rarity.",
+    "replaceGear": "At campaign end, prioritize slots that would leave resistances short and a stalled set 2 spear.",
+    "caution": "Advanced Thaumaturgy only shines once quality is in place. Do not switch before quality is ready.",
+    "transitionCondition": "Campaign finished. The quality and resistance base is in place.",
     "nowActions": [
-     "Update to the Late Campaign setup",
-     "Fill in missing resistances before the campaign ends",
-     "Practice the operation order for strong enemies"
-    ],
-    "passivePriority": "Use the Late Campaign per-stage tree, and sort out resistances and gear conditions before the campaign ends.",
-    "replaceGear": "Slots that fall short on resistances at campaign end, and the attack spear whose damage has stalled.",
-    "supports": "Update gradually to the source's Late Campaign setup. For slots whose names cannot be verified, prioritize the source's display.",
-    "transitionCondition": "Campaign finished. The main rotation, weapon switching and resistances are stable."
+     "Start raising gem quality",
+     "Switch to Advanced Thaumaturgy once quality is ready",
+     "Fill missing resistances before campaign end"
+    ]
    },
    {
-    "caution": "The Early Atlas listed skill list does not include War Banner or Fangs of Frost. Refer to the source's shared operation explanation and the stage-specific list separately. Do not lose sight of dangerous ground or boss actions.",
-    "gearPriority": "Compare Life and resistances on armour pieces, boot movement speed, and added damage on the attack spear. Keep the speed / attack weapon sets separate and check where movement and attacks fall short.",
-    "label": "Early Maps",
-    "mainSkill": "The listed Early Atlas setup uses a Lv1 Whirling Slash gem on Weapon Set 1 and a Lv16 Twister gem on Set 2. Barrage, Ice-Tipped Arrows, Sniper's Mark, Combat Frenzy, Charge Regulation, Wind Dancer, Ghost Dance and Parry are also listed.",
+    "label": "Mapping Start",
+    "mainSkill": "Early maps. Packs: make vortices and Twister. On bosses, do not skip the triple vortex and Barrage setup.",
+    "supports": "Keep Twister's four supports. Support: War Banner, Herald of Ice, Combat Frenzy.",
+    "passivePriority": "Later passives are better spent on survival (evasion and Deflection). Damage comes from gear and quality.",
+    "gearPriority": "Wake of Destruction boots are the top candidate, automatically creating elemental ground as you move. Next, the set 2 spear, resistances and Life.",
+    "replaceGear": "Prioritize the set 2 spear and Wake of Destruction for gear updates.",
+    "caution": "In wide boss rooms, tornadoes bounce less and damage drops. Lead the boss to a wall.",
+    "transitionCondition": "Low-tier maps clear stably and the rotation against strong enemies is reproducible.",
     "nowActions": [
-     "Move to the Early Atlas tree",
-     "Stabilize Life and resistances first",
-     "Prioritize settings that keep dangerous ground visible"
-    ],
-    "passivePriority": "Move to the Early Atlas per-stage tree. Do not bulk-change the campaign tree by guessing.",
-    "replaceGear": "If you get killed in maps, update slots with missing resistances or Life before damage gear.",
-    "supports": "Whirling Slash: Rage III, Knockback, Blazing Critical. Twister: Prolonged Duration II, Salvo (Projectile Acceleration III cannot be obtained in 1.0, so it is removed). This is the source's listed setup and does not guarantee availability at map start. Adopt it after meeting slots, owned gems and attribute requirements.",
-    "transitionCondition": "You can stably run low-Tier maps and reproduce the operation order for strong enemies."
+     "Aim for boots that create elemental ground as you move",
+     "Update the set 2 spear",
+     "Lead bosses to a wall"
+    ]
    },
    {
-    "caution": "Gear dependence is high, so compare by missing items rather than fixed prices or DPS.",
-    "gearPriority": "First Life and resistances, then compare added damage on the attack spear and movement speed on the speed spear and boots. Cross-check against the adopted version in the source's Early / Mid Endgame gear tabs.",
     "label": "Early Endgame",
-    "mainSkill": "Keep Twister as the main skill, and check the source Early / Mid Endgame Skill Gems and operation order in the same version. Do not automatically carry the early Parry, Fangs of Frost and War Banner setup into the finished form.",
+    "mainSkill": "Twister stays the main skill, scaling with quality and gear.",
+    "supports": "Keep the main supports and raise each skill's quality in priority order.",
+    "passivePriority": "Gem Studded balances support colors; proceed to Integrated Efficiency.",
+    "gearPriority": "The Taming (Prismatic Ring) is a ring candidate. In 1.0 each element boosts with 25–50% chance, so pick high rolls. Set 1 wants a fast spear like Skysliver; set 2 compares The Ordained against a good rare spear by the numbers.",
+    "replaceGear": "For single-target damage, the set 2 spear; if you die often, armour first.",
+    "caution": "Guiding Palm of the Eye newly dropped in 1.0 has 50 Spirit. Build Spirit calculations around 50. A rare sceptre with Spirit is enough at first.",
+    "transitionCondition": "You can tell whether clearing, single target or defense is the bottleneck.",
     "nowActions": [
-     "Work out whether the shortfall is damage or defense",
-     "Follow the source's Atlas stages in order",
-     "Compare gear one slot at a time"
-    ],
-    "passivePriority": "Follow the per-stage trees in the order Atlas Progression, Late Atlas, Early Endgame.",
-    "replaceGear": "If single-target damage is lacking, the attack spear; if you die often, armour pieces.",
-    "supports": "Progress from Atlas Progression to the source's Early Endgame setup. Check mana consumption before and after changes.",
-    "transitionCondition": "You can judge whether clear, single target or defense is the bottleneck."
+     "Compare ring rolls before choosing",
+     "Secure a fast spear for set 1",
+     "Rebuild Spirit calculations around 50"
+    ]
    },
    {
-    "caution": "The source states that on October 3, 2026 it updated the Late Endgame supports and the body armour Augment, increasing the required Spirit. Check the required total across all skills in the latest version you adopt. Do not carry the early Fangs of Frost / War Banner setup into the finished form as-is.",
-    "gearPriority": "Compare, by shortfall: ① Life and resistances on armour pieces, ② added damage on the attack spear, gloves and rings, ③ movement speed on the speed set and boots. Check high-investment-version-specific gear conditions in the source's Late Endgame.",
-    "label": "Endgame",
-    "mainSkill": "The source Endgame's basic order: Sniper's Mark → Whirling Slash 3 or more times → Ice-Tipped Arrows and Barrage → Twister. With a buckler setup, adding a Parry before attacking is another candidate.",
+    "label": "Endgame Complete",
+    "mainSkill": "The finished form keeps weapon sets, triple vortex and wall positioning. Clearing and bosses use the same rotation.",
+    "supports": "Raise quality and supports in priority order. The main skill stays Twister to the end.",
+    "passivePriority": "Fill defense and attribute gaps while extending projectiles and duration.",
+    "gearPriority": "Set 2 spear, Wake of Destruction, The Taming, and Essentia Sanguis gloves as a defense candidate. Jewels go Emerald direction with damage mods.",
+    "replaceGear": "Compare one slot at a time by what is lacking, not fixed prices or DPS.",
+    "caution": "Dance with Death was removed in 1.0. Do not copy old tree images as-is.",
+    "transitionCondition": "After completion, improve damage, defense and execution bottlenecks one at a time.",
     "nowActions": [
-     "Check the order from Sniper's Mark through Barrage and Twister",
-     "Cross-check the Late Endgame version's supports, body armour and required Spirit together",
-     "Update one slot at a time while maintaining missing attributes and defenses"
-    ],
-    "passivePriority": "Complete the Mid Endgame and Late Endgame per-stage trees in order. Check the source for exact node names.",
-    "replaceGear": "If you die often, Life and resistances on armour pieces; if damage is lacking, the attack spear and gloves / rings with added damage; if movement is slow, compare from the speed set and boots.",
-    "supports": "Base it on the source setup from Mid Endgame to Late Endgame, adjusting to your gear and mana.",
-    "transitionCondition": "Once finished, improve shortcomings in damage, defense and operability one item at a time."
+     "Check weapon sets, triple vortex and wall positioning",
+     "Raise quality in priority order",
+     "Fill missing resistances and Life"
+    ]
    }
   ],
-  "mainSkill": "Twister",
+  "mainSkill": "Twister + Whirling Slash",
   "name": "Twister Gemling",
   "ratingEvidence": {
    "beginner": {
-    "note": "Only the counted conditions are tied to the source and per-stage procedures. Unconfirmed operation, defense and SSF conditions are not counted.",
+    "note": "Only the counted conditions are tied to the source and per-stage procedures. Operation, defense and SSF conditions not stated in the sources are not counted.",
     "verifiedChecks": {
      "earlyMainSkill": {
       "basis": "References the \"Whirling Slash ×3 → Twister\" listed in the source guide's early setup."
@@ -2727,7 +2728,7 @@
    },
    "defense": {
     "basis": "Both a strength and a weakness",
-    "note": "The summary text lists as a strength that its clear power means it rarely gets hit at all, while the FAQ covers \"if you feel squishy\" and guides you to cut damage and take Evasion (text and FAQ descriptions; 0.5.5, updated September 19, 2026).",
+    "note": "The summary text lists as a strength that its clear power means it rarely gets hit at all, while the FAQ covers \"if you feel squishy\" and guides you to cut damage and take Evasion (text and FAQ descriptions; previous patch, updated September 19, 2026).",
     "sourceName": "Maxroll: Gemling Legionnaire Twister Build Guide"
    },
    "mapping": {
@@ -2737,42 +2738,46 @@
    }
   },
   "reviewedFacts": {
-   "difficulty": "Multiple operations (per the source)",
-   "gearDependence": "High (later damage and effect strengthening)",
-   "operation": "Frequent (coordination of multiple skills)"
+   "difficulty": "Multiple actions (per the source)",
+   "operation": "Many (weapon sets and multi-skill combinations)",
+   "gearDependence": "High (late damage and quality scaling)"
   },
-  "seoDescription": "PoE2 build guide based on 0.5.5 sources: Twister Gemling — weapon sets, skill order, gear and passives from Lv1 to Endgame. Enter your current level to see the next three actions.",
-  "seoTitle": "PoE2 Twister Gemling Legionnaire Build Guide 0.5.5 | Lv1 to Endgame Leveling",
+  "seoDescription": "PoE2 1.0 Twister Gemling leveling guide: weapon-set assignment, the Lv14 power spike, securing a companion, ascendancy order and gear priorities from Lv1 to Endgame. Check your next 3 actions from your current level.",
+  "seoTitle": "PoE2 Twister Gemling Legionnaire Build Guide 1.0 | Weapon Sets, Lv1 to Endgame Leveling",
   "sources": [
    {
-    "name": "Mobalytics: 0.5.5 Twister Gemling Legionnaire",
+    "name": "Mobalytics: Twister Gemling Legionnaire Comprehensive League Starter Guide (1.0)",
     "type": "Overseas leveling and Endgame guide"
    },
    {
-    "name": "Maxroll: Gemling Legionnaire Twister Build Guide",
-    "type": "Overseas Endgame guide (patch 0.5.5, updated November 4, 2026)"
+    "name": "Mobalytics: Resurrect Twister Gemling build guide (per-slot priorities)",
+    "type": "Overseas setup guide"
    },
    {
-    "name": "poe2db: The Taming",
-    "type": "Item type (Prismatic Ring)"
+    "name": "PoE Vault: Path of Exile 2 1.0 Patch Notes (numeric changes summary)",
+    "type": "1.0 changes explainer"
+   },
+   {
+    "name": "Official patch notes: Content Update 1.0.0",
+    "type": "Official patch notes"
    }
   ],
   "strengths": [
-   "Once you obtain the needed gems in Act 1, the Whirling Slash and Twister combination can be your main setup.",
-   "Per-stage gear, skill and passive setups are published.",
-   "Its clear power is so high that you hardly ever get hit at all (Maxroll)."
+   "No required uniques for the campaign and early maps (1.0 overseas guides). With the weapon-set assignment right, the Acts progress smoothly to the end.",
+   "At Lv14, Barrage and Ice-Tipped Arrows come together and damage spikes. The turning point is clear.",
+   "In 1.0, Twister duration is 20% more, which pairs with Advanced Thaumaturgy's quality effect. Raising gem quality scales the build.",
+   "Combined with a companion's (Tame Beast) elemental ground, Twister can carry elemental damage."
   ],
   "weaknesses": [
-   "Whirling Slash is recommended to be kept at Lv1 to hold down mana consumption, so you need to be careful not to level it by mistake.",
-   "You need to learn the per-weapon-set skill assignments and the rotation.",
-   "Whether the build works in SSF is not stated in the sources. Maxroll's guide also presents an optimization route that assumes uniques, so substitute gear may need consideration in SSF.",
-   "If it feels squishy, you need to reduce damage passives and take Evasion / Evasion-ES passives (Maxroll FAQ).",
-   "Re-checking for 1.0: Twister damage dropped to 65–171% (was 80–232%, about -26%) and the hit interval on the same target worsened to 1 second (was 0.66s). The Taming was rebalanced in 1.0 (each of the three ground boosts now applies at 25–50% chance, was guaranteed). The Gemling's Advanced Thaumaturgy quality effects were fully rewritten (Twister: '20% more duration'; Barrage: '10% chance to not consume a charge'). Pinpoint Critical and Rapid Attacks III cannot be obtained in 1.0."
+   "If the weapon-set assignment is reversed, both vortex creation speed and Twister damage drop. When damage is missing, check the assignment before gear.",
+   "A Mercenary start is weak in Act 1. If it is hard, level with a Lightning Arrow direction to around Lv10, then swap.",
+   "In 1.0, Twister was adjusted to 65–171% (from 80–232%, about -26%) and its hit interval on the same target is 1 second (from 0.66 seconds). Bosses must be led to a wall so tornadoes bounce back.",
+   "The Dance with Death keystone was removed in 1.0. Do not follow the old empty-offhand plan; equip a shield or sceptre. Whirling Slash stays at Lv1; leveling it only raises mana cost."
   ]
  },
  "warrior-shield-wall-smith": {
   "ascendancy": "Smith of Kitava",
-  "audience": "Players looking for a durable league starter whose gear is easy to put together.",
+  "audience": "Players who want a durable league starter that gets stronger with a single shield upgrade",
   "budget": "No fixed price",
   "changeHistory": [
    {
@@ -2801,151 +2806,148 @@
    },
    {
     "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+   },
+   {
+    "summary": "Rewritten for 1.0: order of acquisition, Act-by-Act leveling steps and gear priorities cross-checked against 1.0 overseas guides and the official patch notes, built around shield Armour and fire resistance. Actual-play checking is still to come and the status display is unchanged."
    }
   ],
   "className": "Warrior",
-  "difficulty": "Switch the main skill at Lv22",
+  "difficulty": "Swap main skill at Lv22; place the wall and detonate it",
   "gearPriorities": [
-   "Shield (most important): Armour value and increased Armour %. Shield Wall adds 5–7 physical damage per 15 shield Armour, so damage is also decided by the shield (poe2db; changed from 6–8 in 0.5.0). An Armour-based shield is required to use it.",
-   "At the Lv22 switch: prepare a high-Armour shield in advance.",
-   "Resistances: if your setup takes Coal Stoker, 50% of your Fire Resistance modifiers also apply to Cold and Lightning Resistance (current effect text on poe2db). Check the actual nodes taken in the source's per-stage trees, and do not build gear around this effect if the node is not taken.",
-   "Once the required resistances are secured, spare suffixes can go to damage or item rarity (Maxroll / Kami-labs).",
-   "Early maps: there is an option to use the unique Thrillsteel for permanent Onslaught to speed up mapping (Kami-labs).",
-   "Armour pieces: Life and missing resistances. Use armour pieces that match your current level."
+   "Shield (most important): 1) flat Armour 2) increased Armour % 3) fire resistance 4) maximum Life. Every 15 shield Armour adds physical damage, so pick a rare shield with higher Armour over a named unique. Compare Armour values in every shop and drop.",
+   "Helmet: Thrillsteel is the top candidate; skill speed and movement speed improve both detonation tempo and clear speed. The alternative is Constricting Command, used with its passive branch.",
+   "Weapon: mace with 1) +2 or more melee skill levels 2) Armour Break 3) added physical damage. Right after the Lv22 swap, a dagger with Whispers of the Damned is also handy. After Smith's Masterwork, the chest is a high-Armour white item with runes.",
+   "Boots: 1) 30% movement speed 2) Life 3) resistances. Gloves and rings: 1) Life leech / Mana leech (secure both) 2) attack speed 3) Life 4) resistances.",
+   "Amulet, belt and other armour: 1) fire resistance 2) maximum Life 3) Strength. After Coal Stoker, stacking fire resistance also raises cold and lightning, so once capped, spare slots go to rarity or Life. Jewels: attack speed / skill speed, Life, Armour. Buying order: shield, fire resistance, leech, helmet."
   ],
   "levelingStages": [
    {
-    "caution": "Chain from Rolling Slam's first hit into Boneshatter before the second hit. Keep Rolling Slam at Lv1.",
-    "gearPriority": "Keep the mace and armour pieces at your current level, prioritizing Life and resistances.",
     "label": "Lv1–10",
-    "mainSkill": "Rolling Slam + Boneshatter",
+    "mainSkill": "Rolling Slam + Boneshatter is the main setup, with Infernal Cry, Herald of Ash and Frost Bomb as support.",
+    "supports": "Rolling Slam: Rapid Attacks. Boneshatter: Impact Shockwave, Magnified Area.",
+    "passivePriority": "Take Armour and maximum Life first. There is no rush into weapon-damage nodes.",
+    "gearPriority": "A mace with high physical damage, Armour gear, Life, cold resistance.",
+    "replaceGear": "Swapping to a mace with higher physical damage is a direct damage upgrade.",
+    "caution": "Chain Boneshatter from the first Rolling Slam hit. You fight in melee, so build durability first.",
+    "transitionCondition": "Reach Lv11. Rolling Slam into Boneshatter is stable.",
     "nowActions": [
-     "Chain from Rolling Slam's first hit into Boneshatter",
-     "Keep Rolling Slam at Lv1",
-     "Check the level of your mace and armour pieces"
-    ],
-    "passivePriority": "Use the source's Act 1 per-stage tree. Check the exact nodes taken at the linked tree.",
-    "replaceGear": "If stun buildup or damage is lacking, update the mace.",
-    "supports": "Rolling Slam: Rapid Attacks. Brink is an optional slot for when stun buildup is insufficient. Boneshatter: Impact Shockwave, Magnified Area.",
-    "transitionCondition": "Reach Lv11. You can reliably chain from Rolling Slam into Boneshatter."
+     "Chain Boneshatter from the first Rolling Slam hit",
+     "Look for a mace with high physical damage",
+     "Take Armour and Life passives"
+    ]
    },
    {
-    "caution": "Shield Wall is from Lv22. Do not remove your current main skills first.",
-    "gearPriority": "Mace damage, Armour, Life, resistances, movement speed.",
     "label": "Lv11–20",
-    "mainSkill": "Rolling Slam + Boneshatter. From Lv14, add Perfect Strike for single target.",
+    "mainSkill": "Keep Rolling Slam + Boneshatter. From Lv14 you can add Perfect Strike for single targets.",
+    "supports": "Perfect Strike: Window of Opportunity, Concentrated Area. Herald of Ash: Magnified Area.",
+    "passivePriority": "Grow Armour, Life and stun-related nodes, building the base for Smith's Masterwork to strengthen the chest.",
+    "gearPriority": "Mace physical damage, Armour, Life, resistances, movement speed. Start looking for a high-Armour shield for the Lv22 swap.",
+    "replaceGear": "If single-target damage is short, check the mace first. Keep comparing shield Armour values in shops and drops.",
+    "caution": "Shield Wall starts at Lv22. Swapping with a weak shield lowers damage, so do not drop the current main skill early.",
+    "transitionCondition": "Reach Lv21. A high-Armour shield for the Lv22 swap is ready.",
     "nowActions": [
      "Add Perfect Strike at Lv14",
-     "Use Perfect Strike in single-target fights",
-     "Start looking for a high-Armour shield for Lv22"
-    ],
-    "passivePriority": "Use the source's Act 2 - Pre Level 22 per-stage tree.",
-    "replaceGear": "If single-target damage is still lacking after adding Perfect Strike, check the mace first.",
-    "supports": "Perfect Strike: Window of Opportunity, Concentrated Area. Herald of Ash: Magnified Area.",
-    "transitionCondition": "Reach Lv21. You have started looking for a high-Armour shield for the Lv22 switch."
+     "Look for a high-Armour shield for Lv22",
+     "Grow Armour and Life"
+    ]
    },
    {
-    "caution": "Do not remove your main skills before Lv22, and after switching, practice the operation of detonating the wall.",
-    "gearPriority": "The author gives Lv22 and shield Armour of 80+ as the guideline for switching. This is not a game usage requirement or a measured guarantee. Also check Life and resistances on armour pieces.",
     "label": "Lv21–30",
-    "mainSkill": "Switch to Shield Wall from Lv22.",
+    "mainSkill": "Swap to Shield Wall at Lv22. For packs, place the wall and detonate it with a warcry or Shield Charge.",
+    "supports": "Shield Wall: Rapid Attacks, Magnified Area. Infernal Cry: Tireless, Raging Cry. Right after the swap, a dagger with Whispers of the Damned for added chaos damage is also handy.",
+    "passivePriority": "Allocate warcry-strengthening nodes to weapon set 2 and assign the warcries themselves to set 2. Shield Wall and Shield Charge go on set 1. In the first trial, head toward Coal Stoker and Tantalum Alloy to fill resistances.",
+    "gearPriority": "Shield Armour first, then fire resistance, maximum Life and movement speed.",
+    "replaceGear": "Update the shield first at the swap. Every 15 shield Armour adds physical damage, so a shield upgrade is a damage upgrade.",
+    "caution": "At most 2 walls at once, and they vanish after 6 seconds: detonate right after placing. Check the weapon-set assignment.",
+    "transitionCondition": "Reach Lv31. Placing and detonating walls is stable.",
     "nowActions": [
-     "Switch to Shield Wall at Lv22",
-     "Equip a shield with a high Armour value",
-     "Practice placing and detonating the wall"
-    ],
-    "passivePriority": "Move to the source's Act 2 - Shield Wall Swap per-stage tree.",
-    "replaceGear": "At the Shield Wall switch, update the shield with top priority.",
-    "supportSourceStage": "Act 2 - Shield Wall Swap",
-    "supports": "Until Lv22, keep Rolling Slam + Boneshatter (Perfect Strike for single target). In Act 2 - Shield Wall Swap, Shield Wall: Rapid Attacks I, Magnified Area I, Fire Attunement. Infernal Cry: Tireless, Raging Cry. Freezing Mark: Mark for Death, Mark of Siphoning.",
-    "transitionCondition": "Placing Shield Wall and detonating it becomes stable."
+     "Swap to Shield Wall at Lv22",
+     "Assign warcries to weapon set 2",
+     "Equip a high-Armour shield"
+    ]
    },
    {
-    "actionGuidance": {
-     "what": "The Act 3 passive tree",
-     "where": "The \"Act 3\" per-stage tree in the source guide"
-    },
-    "caution": "The main skill's performance depends heavily on the shield, so do not keep updating only the weapon. The source presents an option to temporarily remove Leap Slam when skill slots are short.",
-    "gearPriority": "Shield Armour, chest defense, Life, missing resistances, movement speed.",
     "label": "Lv31–40",
-    "mainSkill": "Continue with Shield Wall as the main skill. The source presents a plan to add Fortifying Cry with the first Lv9+ gem, then Sunder next.",
+    "mainSkill": "Keep Shield Wall as the main skill. Add Fortifying Cry as a detonator and work Sunder in as well.",
+    "supports": "Fortifying Cry: Heft and Brutality direction. Infernal Cry: Tireless, Raging Cry, cooldown recovery direction. Upgrade Shield Wall's Magnified Area to II.",
+    "passivePriority": "Stack fire resistance with Coal Stoker and Tantalum Alloy so cold and lightning reach the cap together. If defense is short, take the Tempered Defences / Knight of Tarcus direction before damage nodes.",
+    "gearPriority": "Shield Armour, fire resistance, Life, movement speed. After Smith's Masterwork, the chest is a high-Armour white item with runes.",
+    "replaceGear": "Compare the shield first, since it drives damage and wall performance. Spend the saved currency on the shield and helmet.",
+    "caution": "If the Sekhemas trial (honour loss on hit) is hard in melee, the Trial of Chaos is another way to earn ascendancy points.",
+    "transitionCondition": "Reach Lv41. Wall placement and detonators differ by enemy type.",
     "nowActions": [
-     "Compare shield Armour values",
-     "Check the Act 3 per-stage tree",
-     "Vary how you place the wall by enemy type"
+     "Add Fortifying Cry as a detonator",
+     "Check the Act 3 acquisition order in the source",
+     "Stack fire resistance to fill resistances"
     ],
-    "passivePriority": "Use the source's Act 3 per-stage tree. Prioritize Smith's defensive effects and gear requirements.",
-    "replaceGear": "Compare the shield first, since it directly affects damage and wall performance; if defense is lacking, update the chest piece.",
     "supportSourceStage": "Act 3",
-    "supports": "In Act 3, upgrade Shield Wall's Magnified Area to II. Fortifying Cry: Raging Cry, Fire Attunement, Close Combat I. Sunder: Prolonged Duration II, Rapid Attacks I. Check the gems you own, slots and attribute requirements.",
-    "transitionCondition": "Reach Lv41. You can vary wall placement between regular enemies and bosses."
+    "actionGuidance": {
+     "what": "The Act 3 ascendancy acquisition order",
+     "where": "The Act 3 section of the source guide"
+    }
    },
    {
-    "caution": "Smith makes resistances easier to arrange, but do not assume unconfirmed caps or that gear is unnecessary.",
-    "gearPriority": "High-Armour shield, Armour armour pieces, Life, elemental resistances, movement speed.",
     "label": "Lv41–Campaign End",
-    "mainSkill": "Use Shield Wall as the center of both clear and single target.",
+    "mainSkill": "Acts 4–6. Shield Wall is the core for clearing and single targets. On bosses: place Shockwave Totem, warcries, spam walls, then Sunder once Armour is broken.",
+    "supports": "Shield Wall: Rapid Attacks and Magnified Area as the core, adding sockets. Support: Herald of Ash, Shockwave Totem, Scavenged Plating, Shield Charge.",
+    "passivePriority": "Attack speed / skill speed direction (Lay Siege / Pile On) speeds up the place-to-detonate tempo. Keep the resistance and Life base.",
+    "gearPriority": "High-Armour shield, fire resistance, Life, 30% movement speed boots. Life and Mana leech on gloves or a ring.",
+    "replaceGear": "At campaign end, prioritize missing resistances and a stalled shield.",
+    "caution": "Mana gets tight as melee skill levels rise. Check Mana leech and the warcry assignment.",
+    "transitionCondition": "Campaign finished. Shield performance and resistances can handle early maps.",
     "nowActions": [
-     "Progress in the order Act 4 → Acts 5–6 (the Interludes were removed in 1.0)",
-     "Check the Armour of your shield and chest piece",
-     "Sort out resistances before the campaign ends"
-    ],
-    "passivePriority": "In 1.0 the Interludes were removed and the game proceeds to Acts 5–6. The route will be re-checked in 1.0.",
-    "replaceGear": "Prioritize resistances that are short at campaign end and a shield whose performance has stalled.",
-    "supportSourceStage": "Act 4 → Acts 5–6 (the Interludes were removed in 1.0)",
-    "supports": "Check the supports for Shield Wall and its supporting skills in the source's \"Skill Gems\" → \"Act 4\" order (the Interludes were removed in 1.0). Stage-specific support names are unconfirmed.",
-    "transitionCondition": "Campaign finished. The shield's performance and your defenses can withstand the start of low-Tier maps."
+     "Fix the boss rotation",
+     "Put Mana leech on gloves or a ring",
+     "Finish resistances before campaign end"
+    ]
    },
    {
-    "caution": "How you land the wall changes between narrow and open terrain. Do not fix the placement position.",
-    "gearPriority": "Stabilize resistances and Life, and update the high-Armour shield and chest armour piece.",
-    "label": "Early Maps",
-    "mainSkill": "Advance while controlling your path and enemy packs with Shield Wall, then detonate it.",
+    "label": "Mapping Start",
+    "mainSkill": "Early maps. Move with Shield Charge, place walls and detonate. On bosses: totem, Infernal Cry + Fortifying Cry, spam walls, Sunder.",
+    "supports": "Shield Wall: Rapid Attacks, Magnified Area. Once Ahn's Citadel and Kaom's Madness lineage supports are in, the wall spreads in a fissure shape and clear damage changes.",
+    "passivePriority": "In maps, finish the third trial right away to complete Coal Stoker. After that, Kitavan Engraving, Leather Bindings and Heatproofing are the durability core.",
+    "gearPriority": "Shield Armour, fire resistance, Life, movement speed. Thrillsteel is the top helmet candidate, raising skill speed and movement speed.",
+    "replaceGear": "If damage is short, update the shield; if you die suddenly, fire resistance and Life first. Buy Thrillsteel early.",
+    "caution": "Wall placement changes with narrow and wide terrain. Do not fix the placement spot.",
+    "transitionCondition": "Low-tier maps clear stably and walls keep hitting bosses.",
     "nowActions": [
-     "Move to the Maps per-stage tree",
-     "Stabilize resistances and Life first",
-     "Vary the wall's position to match the terrain"
-    ],
-    "passivePriority": "Use the Maps per-stage tree; do not bulk-change the campaign tree by guessing.",
-    "replaceGear": "If you die often, armour pieces first; if wall damage is lacking, the shield takes top priority.",
-    "supportSourceStage": "Maps",
-    "supports": "Check the supports for Shield Wall and clear skills in the source's \"Skill Gems\" → \"Maps\". The source text uses wall + warcry or Shield Charge when clearing. Stage-specific support names are unconfirmed.",
-    "transitionCondition": "You can stably run low-Tier maps and keep landing the wall on bosses."
+     "Finish the third trial to complete Coal Stoker",
+     "Stack fire resistance to cap resistances",
+     "Update shield Armour and aim for Thrillsteel"
+    ]
    },
    {
-    "caution": "Damage scaling at high investment is not the same as other setups. Do not set a fixed DPS target.",
-    "gearPriority": "Shield Armour, armour piece Armour, Life, resistances, movement speed.",
     "label": "Early Endgame",
-    "mainSkill": "Keep Shield Wall as the main skill, switching placement between clear and bosses.",
+    "mainSkill": "Shield Wall stays the main skill; switch placement and supports between clearing and bosses.",
+    "supports": "Clearing uses Ahn's Citadel + Kaom's Madness. If boss damage is short, swap those two for Concentrated Area and Close Combat II. Fortifying Cry goes Heft + Brutality + Enraged Warcry direction.",
+    "passivePriority": "The helmet decides the branch: Thrillsteel goes Renly's Training direction, Constricting Command goes Jade Heritage direction. Decide the helmet before allocating.",
+    "gearPriority": "Shield Armour, a mace with +2 or more melee skill levels and Armour Break, leech, movement speed. Once resistances are capped, spare slots go to rarity or Life.",
+    "replaceGear": "For single-target damage, the shield and mace; for defense, resistance and Life slots.",
+    "caution": "With spare Spirit, Berserk is also a candidate. Do not set a fixed DPS target.",
+    "transitionCondition": "You can tell whether clearing or bosses are the bottleneck.",
     "nowActions": [
-     "Work out whether the shortfall is damage or defense",
-     "Compare the shield and chest separately",
-     "Move to the Endgame setup only once gear is in place"
-    ],
-    "passivePriority": "Complete the Maps tree, and move to the Endgame side once gear is in place.",
-    "replaceGear": "For single-target damage, the shield; for insufficient defense, the chest and the slots with missing resistances.",
-    "supportSourceStage": "Maps → Giga Endgame",
-    "supports": "First check the source's \"Skill Gems\" → \"Maps\". If moving to the high-investment setup, also check the skills, supports and gear prerequisites of \"Giga Endgame\" together. Stage-specific support names are unconfirmed.",
-    "transitionCondition": "You can tell whether clear or bosses are the shortfall."
+     "Switch supports between clearing and bosses",
+     "Decide the helmet and passive branch",
+     "Look for a mace with Armour Break"
+    ]
    },
    {
-    "caution": "The Avatar of Fire version is not an automatic upgrade. Do not partially mix gear and trees.",
-    "gearPriority": "Update the high-performance shield, Armour, defense, Life and resistances in order of shortfall.",
-    "label": "Endgame",
-    "mainSkill": "Keep Shield Wall as the main skill, repeating placement and detonation to match terrain and enemy size.",
+    "label": "Endgame Complete",
+    "mainSkill": "The finished form scales with shield Armour and detonation tempo. Clearing spreads the wall; bosses stack warcries and Sunder.",
+    "supports": "Raise quality and supports in priority order. The main skill stays Shield Wall to the end.",
+    "passivePriority": "Avatar of Fire (75% of damage converted to fire) is a separate fire-focused variant, not required for the standard form. Take it only with conversion covered by gear and supports.",
+    "gearPriority": "A high-performance rare shield, Armour, Life, resistances, skill-speed jewels. For shield and weapon, rares beat uniques in most cases.",
+    "replaceGear": "Judge by performance difference against comparable listings, not fixed prices.",
+    "caution": "The Avatar of Fire version is not an automatic upgrade. Do not partially mix gear and tree.",
+    "transitionCondition": "After completion, improve shield, defense and execution bottlenecks one at a time.",
     "nowActions": [
-     "Settle on one finished form",
-     "Check the source's gear prerequisites",
-     "Update the shield and defenses in order of shortfall"
-    ],
-    "passivePriority": "Use the Giga Endgame per-stage tree as the baseline. When changing to the Avatar of Fire version, do so after checking the source's gear prerequisites.",
-    "replaceGear": "Do not use fixed prices; judge by the performance difference against listings under the same conditions as your current shield and armour pieces.",
-    "supportSourceStage": "Giga Endgame (the Avatar of Fire version is a separate source)",
-    "supports": "Check the finished form's supports in the source's \"Skill Gems\" → \"Giga Endgame\". If changing to the Avatar of Fire version, cross-check the skills, gear and tree of the separate source together. Stage-specific support names are unconfirmed.",
-    "transitionCondition": "Once finished, improve the bottlenecks among shield, defense and operation one item at a time."
+     "Decide on one finished form",
+     "Update shield Armour in order of need",
+     "Check fire resistance and leech"
+    ]
    }
   ],
-  "mainSkill": "Shield Wall",
+  "mainSkill": "Shield Wall + warcry detonation",
   "mainSkillTiming": {
    "available": "Tier 7, gem Lv7 version: requires character Lv22, 41 Strength and a shield with Armour. Higher-tier gems raise the requirements as well.",
    "guide": "https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr",
@@ -2956,23 +2958,23 @@
    "heading": "When you're unsure about Shield Wall's usage requirements, detonation, or boss fights",
    "questions": [
     {
-     "answer": "The Tier 7, gem Lv7 version requires character Lv22, 41 Strength and a shield with Armour. Higher-tier gems have different requirements. Check the equipped shield and the in-game gem display, and if a requirement is unmet, keep the previous stage's setup.",
-     "question": "What if Shield Wall still can't be used at Lv22?"
+     "question": "What if Shield Wall still can't be used at Lv22?",
+     "answer": "The Tier 7, gem Lv7 version requires character Lv22, 41 Strength and a shield with Armour. Higher-tier gems have different requirements. Check the equipped shield and the in-game gem display, and if a requirement is unmet, keep the previous stage's setup."
     },
     {
-     "answer": "The source's clear procedure is to place the wall and use a warcry or Shield Charge. The game data also explains destruction by your own corresponding skills. Separate placing the wall from detonating it, and check which skills your current stage uses.",
-     "question": "Does Shield Wall attack just by placing it?"
+     "question": "Does Shield Wall attack just by placing it?",
+     "answer": "The wall does not attack on its own: detonate it with a warcry or Shield Charge. Assign warcries to weapon set 2 and the wall and Shield Charge to set 1. At most 2 walls at once, vanishing after 6 seconds, so detonate right after placing."
     },
     {
-     "answer": "The source guides you to use Sunder after Armour Break. If you have not taken it, do not copy the finished form as-is; check your current stage's setup. Fortifying Cry is also a support added after you obtain it.",
-     "question": "When should I use Sunder in boss fights?"
+     "question": "When do I use Sunder in boss fights?",
+     "answer": "Rotate totem, Infernal Cry + Fortifying Cry, then spam walls, and hit the enemy with Sunder once its Armour is fully broken to apply Armour Rupture. If you don't have it yet, don't copy the finished form; check your current stage's setup."
     }
    ],
-   "scope": "Cross-checked Lundburgerr's leveling guide text (title 0.5, tags 0.5.5 FR) against poe2db's usage requirements. The full support names for the later stages and actual in-game behavior have not been re-verified."
+   "scope": "Key points cross-checked against 1.0 overseas guides and game data."
   },
   "ratingEvidence": {
    "beginner": {
-    "note": "Only the confirmed conditions are tied to the source and per-stage procedures. SSF is unconfirmed. Kami-labs lists the early combo and Perfect Strike as needing practice among the weaknesses, so ease of operation is not counted as a confirmed condition.",
+    "note": "Only the confirmed conditions are tied to the source and per-stage procedures. The SSF condition is not stated in the sources. Kami-labs lists the early combo and Perfect Strike as needing practice among the weaknesses, so ease of operation is not counted as a confirmed condition.",
     "verifiedChecks": {
      "earlyMainSkill": {
       "basis": "The listed build's main skill, Shield Wall, is usable at Lv22. The source guide states explicitly that Rolling Slam + Boneshatter is used as the substitute until the Act 2, Lv22 switch."
@@ -2984,68 +2986,64 @@
    },
    "boss": {
     "basis": "Both a strength and a weakness",
-    "note": "The same source lists high boss-killing damage in its Strengths and the 0.5 single-target damage reduction (30% in the worst case) in its Weaknesses. The same text is also used as the basis for damage.",
-    "sourceName": "Kami-labs: Shieldwall Smith Kitava (article explaining the original Mobalytics guide, 0.5)"
+    "note": "The same source lists high boss-killing damage in its Strengths and the previous-patch single-target damage reduction (30% in the worst case) in its Weaknesses. The same text is also used as the basis for damage.",
+    "sourceName": "Kami-labs: Shieldwall Smith Kitava (article explaining the original Mobalytics guide, previous patch)"
    },
    "damage": {
     "basis": "Both a strength and a weakness",
-    "note": "The same source lists high boss-killing damage in its Strengths section and the 0.5 single-target damage reduction (30% in the worst case) in its Weaknesses section. The same text is also used as the basis for boss.",
-    "sourceName": "Kami-labs: Shieldwall Smith Kitava (article explaining the original Mobalytics guide, 0.5)"
+    "note": "The same source lists high boss-killing damage in its Strengths section and the previous-patch single-target damage reduction (30% in the worst case) in its Weaknesses section. The same text is also used as the basis for boss.",
+    "sourceName": "Kami-labs: Shieldwall Smith Kitava (article explaining the original Mobalytics guide, previous patch)"
    },
    "defense": {
     "basis": "Strength",
     "note": "The listed build's source lists the campaign durability after obtaining the first ascendancy as a strength. It does not assert the same durability before ascending or from maps onward. The general ascendancy elemental-resistance potential is not included in this judgment.",
-    "sourceName": "Mobalytics: Shield Wall Smith Leaguestarter 0.5.5"
+    "sourceName": "Mobalytics: Shield Wall Smith Leaguestarter (previous patch)"
    },
    "mapping": {
     "basis": "Strength",
     "note": "The source lists the endgame setup's screen-wide clear as a strength. This is not a numerical comparison of clear speed.",
-    "sourceName": "Mobalytics: Shield Wall Smith Leaguestarter 0.5.5"
+    "sourceName": "Mobalytics: Shield Wall Smith Leaguestarter (previous patch)"
    }
   },
   "reviewedFacts": {
    "gearDependence": "Gear is easy to put together in early maps",
-   "ssfNote": "A separate setup by Lexd explicitly marks its Tier 1–5 and Tier 5–10 map stages as SSF-oriented. Whether the listed Lundburgerr version works in SSF through its finished form is unconfirmed."
+   "ssfNote": "A separate setup by Lexd explicitly marks its Tier 1–5 and Tier 5–10 map stages as SSF-oriented. The listed Lundburgerr version is organized as a no-required-uniques form."
   },
-  "seoDescription": "PoE2 build guide based on 0.5.5 sources: Shield Wall Smith — early skills, the Lv22 switch, durable gear and passives from Lv1 to Endgame. Enter your current level to see the three things to do now.",
-  "seoTitle": "PoE2 Shield Wall Smith Build Guide 0.5.5 | Lv1 to Endgame Leveling",
+  "seoDescription": "PoE2 1.0 Shield Wall Smith leveling guide: the Lv22 swap, wall detonation, shield Armour and fire resistance gear priorities, and ascendancy order from Lv1 to Endgame. Check your next 3 actions from your current level.",
+  "seoTitle": "PoE2 Shield Wall Smith Build Guide 1.0 | Lv22 Swap, Lv1 to Endgame Leveling",
   "sources": [
    {
-    "name": "Mobalytics: Shield Wall Smith Leaguestarter 0.5.5",
-    "type": "Overseas verified leveling guide"
+    "name": "Mobalytics: Lundburgerr's Shield Wall Smith Leaguestarter (1.0, updated 2026-12-13)",
+    "type": "Overseas leveling and Endgame guide"
    },
    {
-    "name": "Mobalytics: Shield Wall + Avatar of Fire 0.5.5",
+    "name": "Mobalytics: Shield Wall + Avatar of Fire Smith of Kitava (1.0)",
     "type": "Overseas Endgame guide"
    },
    {
-    "name": "Maxroll: Smith of Kitava Ascendancy Overview",
-    "type": "Shared ascendancy reference material. Not used as the basis for nodes taken or durability performance in the listed Shield Wall setup."
+    "name": "ConquestCapped: Shield Wall Warbringer Build (helmet and branch nodes)",
+    "type": "Overseas setup summary"
    },
    {
-    "name": "Kami-labs: Build Guerrier Shieldwall Smith Kitava (Saison 5)",
-    "type": "Overseas explainer article (explains the same 8-stage setup as the original Mobalytics guide. 0.5, published May 28, 2026)"
+    "name": "PoE2DB: Shield Wall (requirements and shield Armour scaling)",
+    "type": "Game data"
    },
    {
-    "name": "poe2db: Shield Wall",
-    "type": "Game data (gem Tier, added damage from shield Armour, change history)"
-   },
-   {
-    "name": "poe2db: Coal Stoker of Smith of Kitava (Fire Resistance modifiers)"
+    "name": "Official patch notes: Content Update 1.0.0",
+    "type": "Official patch notes"
    }
   ],
   "strengths": [
-   "After obtaining the first ascendancy, durability is easy to get in the campaign.",
-   "Per-stage Act, Maps and Endgame setups are published.",
-   "Smith of Kitava's resistance support assumes the nodes taken and gear resistances. The ascendancy's general potential does not guarantee this build's durability in its finished form.",
-   "The build works with little gear investment, and from early maps it is easy to divert gear slots to item rarity (Kami-labs)."
+   "No required uniques: the campaign and early maps work on rare gear (1.0 overseas guides). Damage comes from shield Armour, so upgrade decisions are simple.",
+   "Coal Stoker adds part of your fire resistance modifiers to cold and lightning resistance too, making resistances easy to cap. Spare gear slots can go to Life or item rarity.",
+   "In 1.0, Shield Wall's base attack time was shortened to 1 second (from 1.25 seconds), speeding up the place-and-detonate tempo (official patch notes).",
+   "With Smith's Masterwork, the chest slot only needs a normal (white) item, so there is no need to buy an expensive rare chest."
   ],
   "weaknesses": [
-   "Shield Wall's Tier 7, gem Lv7 version requires character Lv22, 41 Strength and a shield with Armour. In the source, you switch in Act 2 at Lv22 once the gem and shield conditions are met.",
-   "At high gear budgets, damage and clear do not scale as much as other setups, per the source.",
-   "In 0.5, Fortifying Cry's behavior changed, and single-target damage from Act 3 onward drops by 30% in the worst case (Kami-labs).",
-   "The Act 1 Rolling Slam → Boneshatter sequence requires practicing animation cancelling. Perfect Strike at Lv14 deals no damage if you miss the timing (Kami-labs).",
-   "Re-checking for 1.0: the attack speed penalty on all maces was removed. Smith of Kitava was buffed (Living Weapon's manifested weapons deal 50% more damage; Heat of the Forge's fire spells were reworked to grant 20–400% increased damage to socketed skills at Lv1–20). Shield Wall's base attack time was shortened from 1.25 seconds to 1 second in 1.0 (official patch notes). A change in the direction of faster placement and detonation tempo. The Interludes were removed in 1.0; the game proceeds to Acts 5–6. No 1.0 change to Fortifying Cry was found in the patch notes checked (to re-check in 1.0)."
+   "Shield Wall needs Lv22, 41 Strength and a shield with Armour, so Act 1 and early Act 2 use Rolling Slam + Boneshatter. Swapping without a high-Armour shield ready lowers your damage.",
+   "The wall does not attack on its own: detonate it with a warcry or Shield Charge. If the warcry weapon-set assignment is wrong, only the detonation damage falls behind.",
+   "Mana cost rises with melee skill levels. Without Life and Mana leech on gloves or a ring, you will be pressing the mana flask constantly.",
+   "The source notes that at high investment this setup scales less than other builds. Do not chase the old unique-weapon gear plan in 1.0."
   ]
  },
  "sorceress-sand-fire": {
@@ -3291,160 +3289,152 @@
  },
  "huntress-companion": {
   "name": "Companion Spirit Walker",
-  "seoTitle": "PoE2 Companion Spirit Walker Build Guide 0.5.5 | Lv1 to Endgame Leveling",
-  "seoDescription": "PoE2 build guide based on 0.5.5 sources: Companion Spirit Walker — raising a Tame Beast companion, the Act 3 setup switch, gear and passives by stage. Enter your current level to see the three things to do now.",
+  "seoTitle": "PoE2 Companion Spirit Walker Build Guide 1.0 | Tame Beast Leveling and Gear",
+  "seoDescription": "PoE2 1.0 Companion Spirit Walker leveling guide: the Act 3 companion swap, catching Mighty Silverfist, ascendancy order, and weapon and minion gear priorities from Lv1 to Endgame. Check your next 3 actions from your current level.",
   "className": "Huntress",
   "ascendancy": "Spirit Walker",
-  "mainSkill": "Tame Beast",
-  "audience": "Players who want a companion as their main damage dealer and can enjoy a major setup change partway through leveling",
-  "difficulty": "Major setup switch in Act 3",
+  "mainSkill": "Tame Beast + Wild Protector",
+  "audience": "Players who want a companion as the main damage dealer and enjoy a big mid-leveling setup change",
+  "difficulty": "Big setup swap in Act 3; let the companion fight while you position",
   "budget": "No fixed price",
   "strengths": [
-   "There is a clear Endgame plan built around a unique beast as the main damage dealer.",
-   "The Act 1–3 leveling route and the conditions for switching to the companion setup are explained.",
-   "Simple operation: Maxroll (0.5.5 source; re-check needed for 1.0) introduces it as a very simple playstyle where you can sit back and let your minions do the job.",
-   "The companion draws enemy attention and soaks attacks, so you can focus on positioning and staying safe (PoE Vault).",
-   "Maxroll (0.5.5 source; re-check needed for 1.0) explicitly states the build works without any unique items. However, it does not explicitly call it SSF-viable, and it notes that the method of pausing with the Marketplace hotkey to check the beast's abilities in maps cannot be used in SSF.",
-   "Odealo (0.5.0) lists 'easy to play', 'high damage' and 'high survivability' as PROS, and explains that the Mighty Silverfist in Act 3 solves the lack of boss damage."
+   "No required uniques: once Mighty Silverfist is caught, rare gear alone reaches Endgame (1.0 overseas guides).",
+   "The companion draws enemy attention and takes hits, so you can focus on positioning and safety. Actions center on marks and Pain Offering, so there are few buttons.",
+   "In 1.0, attack-type Tame Beasts gained added-damage compensation, with Mighty Silverfist at +363% more added damage (official patch notes).",
+   "After The Mórrigan's Balance, main-hand weapon physical damage becomes companion damage, making weapon upgrade decisions simple."
   ],
   "weaknesses": [
-   "Tame Beast is a Tier 7 gem, so it cannot be used early on; switching to the companion setup is recommended in Act 3, after the second trial.",
-   "You need to keep gold aside for the respec from the Twister setup to the companion setup.",
-   "After the switch, clearing is slower than the early Twister playstyle (PoE Vault).",
-   "The Endgame version has somewhat low durability early on, and you need to watch your positioning (PoE Vault).",
-   "Finding the optimal boss companion (an individual with good mods) requires farming. However, this is only about pushing the build to its absolute limit (PoE Vault).",
-   "A boss companion is poor at clearing large packs, its attacks are slow and its aim is rough. Minion AI can also cause problems (Odealo).",
-   "Re-checking for 1.0: high-power attack Spectres / Tame Beasts get flat added damage compensation, with Mighty Silverfist at +363% more added damage. The companion setup looks buffed, but whether the compensation applies to Tame Beasts is unconfirmed. Spectre and Tame Beast spell damage fell sharply (about -55% at gem Lv20), but this build's companion is attack-based so it is not hit directly. The Interludes were removed in 1.0; the game proceeds to Acts 5–6. Twister leveling is about -26% weaker."
+   "Tame Beast is a Tier 7 gem and unusable early; the companion swap comes in Act 3 after the second trial. Keep gold for respeccing out of the Twister form.",
+   "In 1.0, Mighty Silverfist's tamed base critical chance is 15% (from 25%) and its added critical damage was removed. Combined with the compensation, evaluation varies with gear and the individual beast.",
+   "After the swap, clearing is slower than the early Twister form, and the companion can block corridors or target the wrong enemy. Reposition it with weapon-set swaps or movement skills.",
+   "Idolatry lowers all elemental resistances for each non-idol augment. Taking it before idols are socketed collapses resistances."
   ],
   "gearPriorities": [
-   "Weapon for the first half of leveling (until the Act 3 switch): increased / added physical damage, accuracy and critical strike chance on the spear. Gloves and rings take added damage (PoE Vault).",
-   "Weapon after the switch: Sceptre + shield. On the sceptre, prioritize '+ levels to minion skills' and 'Allies in your Presence deal increased Damage' (Maxroll 0.5.5).",
-   "Helmet and amulet: + levels to minion skills. Start looking for the helmet and sceptre from Act 2 (PoE Vault).",
-   "Shield, chest, gloves, boots: maximum Life and resistances. PoE Vault's Endgame version is Evasion-based, and aims for 'gain Deflection equal to a portion of your Evasion' on gloves and boots.",
-   "Boots: movement speed.",
-   "At the start of mapping: secure 75% elemental resistances (chaos resistance is good to have). When you change gear, do not drop below the resistance caps or required attributes (Maxroll / PoE Vault).",
-   "Endgame main hand: with the ascendancy The Mórrigan's Balance, the main-hand weapon's damage is added to the companion, so use the unique Tyranny's Grip (or Trenchtimbre for a more durable option) upgraded with a Verisium Anvil. The build also works without uniques (Maxroll 0.5.5).",
-   "Rings and belt: Breach-crafted minion mods are also effective, but meet required attributes and resistances first (PoE Vault)."
+   "Main-hand weapon (top priority): 1) the physical damage value itself 2) physical damage % 3) attack speed. It is not for hitting yourself; The Mórrigan's Balance passes it to the companion. Judge by raw physical damage, not displayed DPS.",
+   "Offhand (sceptre / shield): 1) minion skill levels 2) Spirit 3) Life and resistances. Sylvan's Effigy (around Lv78, needs Dexterity and Intelligence) is the top candidate, but a rare sceptre is enough until then.",
+   "Helmet: 1) minion skill levels 2) Life 3) resistances 4) evasion / energy shield. Stashing minion-level helmets before the swap makes the Act 3 swap easier.",
+   "Chest: 1) Life 2) evasion / energy shield values 3) resistances. Boots put movement speed first. Gloves: Life, resistances, attribute fixes.",
+   "Rings, amulet and belt: 1) Life 2) resistances 3) attribute fixes 4) Spirit. Fill elemental resistances to 75%. If taking Idolatry, sockets hold idols, not runes. Jewels: minion damage, companion damage, Life, resistances. Buying order: weapon physical damage, minion levels, resistances and Life, Sylvan's Effigy."
   ],
   "levelingStages": [
    {
     "label": "Lv1–10",
-    "mainSkill": "Twister + Whirling Slash",
-    "supports": "Whirling Slash: Rage, Rapid Attacks. Twister: Retreat, Chilling Ice.",
-    "passivePriority": "Do not lean into the companion setup early; use the source's per-stage Act 1 tree.",
-    "gearPriority": "Added damage on spear, gloves and rings, Life, resistances.",
-    "replaceGear": "Prioritize replacing a spear with low added damage.",
-    "caution": "Do not switch to the companion setup at this stage.",
-    "transitionCondition": "Reach Lv11. Progress steadily with Twister and Whirling Slash.",
+    "mainSkill": "Progress with Twister + Whirling Slash. The companion is not usable yet.",
+    "supports": "Whirling Slash: Rage, Rapid Attacks. Twister: Retreat, Elemental Armament.",
+    "passivePriority": "Do not pre-take companion passives; take spear, projectile and elemental damage that strengthens Twister.",
+    "gearPriority": "Added damage on spear, gloves and rings, Life, resistances, movement speed.",
+    "replaceGear": "Update the spear lacking added damage first. Stash minion-level helmets from before the swap.",
+    "caution": "Do not swap to the companion form at this stage. Do not spend the respec gold.",
+    "transitionCondition": "Reach Lv11. Twister and Whirling Slash progress stably.",
     "nowActions": [
      "Progress with Twister and Whirling Slash",
-     "Check the added damage on your spear, gloves and rings",
-     "Do not spend all the gold you are saving for the respec"
+     "Check added damage on spear, gloves and rings",
+     "Keep respec gold"
     ]
    },
    {
     "label": "Lv11–20",
-    "mainSkill": "Continue with Twister + Whirling Slash.",
-    "supports": "Continue the Act 1 setup and move on to the source's per-stage Act 2 setup. Check any unconfirmed slots in the source.",
-    "passivePriority": "Use the source's per-stage Act 2 tree, and do not respec into the finished companion setup yet.",
-    "gearPriority": "Added damage on spear, gloves and rings, movement speed, Life, resistances.",
-    "replaceGear": "Apart from early weapon upgrades, do not overspend gold; keep funds for the Act 3 switch.",
-    "caution": "Gambling purchases in Acts 2–3 can easily eat into your switch funds, so hold back.",
+    "mainSkill": "Keep Twister + Whirling Slash. Keeping one uncut skill gem lets you craft Tame Beast the moment it becomes usable.",
+    "supports": "Keep the Act 1 setup, refitting supports by stage.",
+    "passivePriority": "Do not respec into the finished companion form yet. In the first trial take Wild Protector (the bear spirit fights in addition, not counting toward the companion limit).",
+    "gearPriority": "Added damage on spear, gloves and rings, movement speed, Life, resistances. Look for minion-level helmets and sceptres from Act 2.",
+    "replaceGear": "Outside early weapon updates, do not overspend gold; keep Act 3 swap funds.",
+    "caution": "Gambling purchases in Acts 2–3 easily eat the swap funds, so hold back.",
     "transitionCondition": "Reach Lv21. Aim for the Tier 7 gem and the second trial.",
     "nowActions": [
-     "Continue the Twister leveling",
-     "Check movement speed and resistances",
-     "Keep gold saved for the switch"
+     "Take Wild Protector",
+     "Keep one uncut skill gem",
+     "Keep swap gold"
     ]
    },
    {
     "label": "Lv21–30",
-    "mainSkill": "Twister + Whirling Slash until you finish the second trial in Act 3. After preparing a level 7 Tame Beast gem and the respec, move to the Act 3 SWAP. A candidate is the Mighty Silverfist in Act 3.",
-    "supports": "For companion supports, check the source's Act 3 SWAP stage. Do not state names that cannot be extracted reliably.",
-    "passivePriority": "After the second trial, respec everything at once into the source's per-stage Act 3 SWAP tree.",
-    "gearPriority": "Companion damage, minion skill levels, Life, Evasion / Deflection, resistances.",
-    "replaceGear": "After the switch, gradually update from spear-focused gear to companion gear.",
-    "caution": "The source recommends switching in Act 3, after the second trial. Do not switch on level alone; check the level 7 Tame Beast gem and the funds for the passive respec.",
-    "transitionCondition": "The Tier 7 gem, the second trial, and the respec funds are all in place.",
+    "mainSkill": "Finish the second trial in Act 3, take The Natural Order, catch Mighty Silverfist in the Jungle Ruins and swap to the companion form.",
+    "supports": "Tame Beast core: Feeding Frenzy, Supercritical, Hulking Minions, Minion Mastery.",
+    "passivePriority": "At the swap, respec passives heavily to the minion / companion side: minion damage, minion attack speed, companion damage and Life first.",
+    "gearPriority": "Minion skill level helmet and sceptre, Life, resistances, movement speed. Stashed minion-level gear pays off here.",
+    "replaceGear": "After the swap, replace spear-centered gear with companion gear step by step.",
+    "caution": "Capture requires killing the beast while it is wrapped in an Azmeri wisp. Do not swap on level alone; check the Tier 7 gem and respec funds.",
+    "transitionCondition": "Tier 7 gem, second trial and respec funds are ready, and the companion is caught.",
     "nowActions": [
-     "Finish the second trial",
-     "Prepare the Tier 7 gem",
-     "Keep switch funds saved and move to the companion setup"
+     "Finish the second trial and take The Natural Order",
+     "Catch Mighty Silverfist",
+     "Respec passives to the companion side"
     ]
    },
    {
     "label": "Lv31–40",
-    "mainSkill": "Use a unique companion you have obtained as your main damage dealer, such as the Mighty Silverfist in the Jungle Ruins of Act 3, which the source names as a single-target candidate. The source explains that other unique companions can also progress.",
-    "supports": "Check the companion setup you chose in the source's Skill Gems → Act 3 SWAP. Do not carry the spear leveling supports over to the companion as-is.",
-    "passivePriority": "Use the per-stage companion tree after the Act 3 SWAP.",
-    "gearPriority": "Companion damage, minion attack speed, minion gem levels, Life, Evasion, resistances.",
-    "replaceGear": "Replace spear leveling gear that does not help the companion, starting with pieces that help the companion and your defense.",
-    "caution": "Companions differ by type, but do not declare an unconfirmed individual mandatory or the strongest.",
-    "transitionCondition": "Reach Lv41. The companion, as the main damage dealer, can handle regular enemies and strong enemies.",
+    "mainSkill": "Mighty Silverfist is the main damage dealer, with the Wild Protector bear always out. You focus on marks and positioning.",
+    "supports": "Wild Protector: Hulking Minions, Minion Mastery and the same direction as the companion. Marks: Sniper's Mark or Despair with Eternal Mark. Pain Offering opens boss fights and recovers after a companion death.",
+    "passivePriority": "Grow minion damage and Life. Always check Spirit; cover shortages with gear Spirit or reservation efficiency nodes.",
+    "gearPriority": "Companion damage, minion attack speed, minion levels, Life, evasion and Deflection, resistances.",
+    "replaceGear": "Replace spear-leveling gear that does not help the companion, starting with slots that help companion or defense.",
+    "caution": "If the companion blocks a corridor, pull its position back near you with a weapon-set swap or movement skill. Putting Tame Beast on only one weapon set lets a swap resummon it.",
+    "transitionCondition": "Reach Lv41. The companion handles packs and strong enemies as the main dealer.",
     "nowActions": [
-     "Complete the switch to the companion tree",
-     "Swap to gear that helps the companion, one piece at a time",
-     "Check the companion's AI and positioning"
+     "Keep the bear out at all times",
+     "Use a mark and Pain Offering on bosses",
+     "Check Spirit shortages"
     ]
    },
    {
     "label": "Lv41–Campaign End",
-    "mainSkill": "Continue with the companion as the main damage dealer, while you guide enemies and keep a safe position.",
-    "supports": "Use the source's per-stage Act 4 setup. In 1.0 the Interludes were removed and the game proceeds to Acts 5–6. The route will be re-checked in 1.0.",
-    "passivePriority": "In 1.0 the Interludes were removed and the game proceeds to Acts 5–6. The route will be re-checked in 1.0.",
-    "gearPriority": "Life, Evasion / Deflection, elemental resistances, companion damage, minion attack speed.",
-    "replaceGear": "If you die often, prioritize your own armor and resistances over companion damage.",
-    "caution": "The companion can get stuck in corridors. In narrow places, move yourself to guide it.",
-    "transitionCondition": "Campaign finished. Companion uptime, your own defense and positioning are stable.",
+    "mainSkill": "Acts 4–6. Keep the companion as the main dealer while you lure enemies and hold safe positions.",
+    "supports": "Keep the main supports. Boss rotation: mark, Pain Offering, then let the companion work while you dodge.",
+    "passivePriority": "In the third trial take The Mórrigan's Balance (the companion gains added attack damage equal to 60% of your main-hand weapon damage). From here, weapon physical damage is companion damage.",
+    "gearPriority": "A rare weapon with high physical damage (spear or mace), Life, resistances 75%, movement speed boots.",
+    "replaceGear": "If you die often, your own armour and resistances come before companion damage. Judge weapons by raw physical damage, not displayed DPS.",
+    "caution": "Companion damage is enough, but your defense lags and you die. Secure resistances, Life and movement speed first.",
+    "transitionCondition": "Campaign finished. Companion upkeep, your defense and positioning are stable.",
     "nowActions": [
-     "Sort out your own Life and resistances",
-     "Guide the companion in narrow places",
-     "In 1.0 the Interludes were removed, so the Acts 5–6 route will be re-checked in 1.0"
+     "Take The Mórrigan's Balance",
+     "Look for a weapon with high physical damage",
+     "Secure 75% resistances and Life"
     ]
    },
    {
-    "label": "Early Maps",
-    "mainSkill": "Use the unique companion you have obtained as your main damage dealer. If you value single target, the Mighty Silverfist is the source's candidate. In maps, also check the AI and how it moves through corridors.",
-    "supports": "Progress to the source's pre-Red Maps stage. Cross-check companion-specific supports against the tame target and the current guide.",
-    "passivePriority": "Move to the companion / defense tree for the start of mapping.",
-    "gearPriority": "Elemental and chaos resistances, Life, Evasion / Deflection, companion damage, minion gem levels.",
-    "replaceGear": "If you get killed in low-Tier maps, check your armor; if clearing is slow, check gear that helps the companion.",
-    "caution": "Check the companion's type and granted effects. The source names the Mighty Silverfist for single target, and as an example of a rare individual, a Plague Harvester with a defensive effect such as Temporal Bubble. The latter's effect is not fixed, so check it per individual.",
-    "transitionCondition": "In low-Tier maps, the companion's survival and your own defense are stable.",
+    "label": "Mapping Start",
+    "mainSkill": "Early maps. The caught companion is the main dealer and you walk along; movement speed is clear speed.",
+    "supports": "Keep the main supports. In forms where marked enemies take more companion damage, always mark bosses.",
+    "passivePriority": "Thicken Life and reduce damage taken with evasion, Deflection or Armour. Aim to not die in one hit.",
+    "gearPriority": "Elemental resistances 75%, Life, evasion and Deflection, companion damage, minion levels, movement speed.",
+    "replaceGear": "If low-tier maps kill you, armour; if clearing is slow, gear that helps the companion.",
+    "caution": "Check the companion's type and granted effects. The individual's mods are its strength, so hunting a good-mod individual takes farming.",
+    "transitionCondition": "Companion survival and your defense are stable in low-tier maps.",
     "nowActions": [
-     "Check elemental and chaos resistances",
-     "Watch the companion's survival and AI",
-     "Work out whether the shortfall is defense or companion damage"
+     "Check elemental resistances at 75%",
+     "Observe companion survival and AI",
+     "Tell apart defense and companion-damage shortages"
     ]
    },
    {
     "label": "Early Endgame",
-    "mainSkill": "If you value single target, the source's Mighty Silverfist. Other unique companions also work, so choose by what you actually obtain and how manageable the AI is.",
-    "supports": "Progress from Red Maps to the per-stage Endgame setup. Do not mix in supports that do not fit the tame target.",
-    "passivePriority": "Follow the per-stage trees in the order Red Maps, then Endgame.",
-    "gearPriority": "Companion damage, minion attack speed, minion gem levels, ES, Evasion, defense, resistances.",
-    "replaceGear": "Make the later ES transition one piece at a time while keeping resistances and actual defense.",
-    "caution": "A Rare Werewolf with Haste and similar are candidates, but check the abilities of the individual you obtained before adopting it.",
-    "transitionCondition": "The companion's role, supports and the purpose of the defense transition are clear.",
+    "mainSkill": "Scale the companion and start hunting a stronger individual (a unique beast with strong mods).",
+    "supports": "Keep the main supports; do not mix supports that do not fit the tamed target.",
+    "passivePriority": "Thicken the defense and Spirit base. Do not take Idolatry yet.",
+    "gearPriority": "Sylvan's Effigy is the top offhand candidate, around Lv78 to equip and needing both Dexterity and Intelligence. Check attributes before buying. Until then, a rare sceptre with minion levels and Spirit is enough.",
+    "replaceGear": "Cover attribute fixes with rings, amulet and belt.",
+    "caution": "Sylvan's Effigy lets you bring multiple different companions. Unlock it once attributes suffice.",
+    "transitionCondition": "Companion role, supports and defense purpose are clear.",
     "nowActions": [
-     "Check the companion's abilities on the actual individual",
-     "Follow the per-stage Red Maps tree",
-     "Make the ES transition one piece at a time"
+     "Hunt a strong-mod individual",
+     "Gather Dexterity and Intelligence fixes",
+     "Check Sylvan's Effigy equip requirements"
     ]
    },
    {
-    "label": "Endgame",
-    "mainSkill": "In the source's Endgame version, the Mighty Silverfist is the candidate for single target. In other setups such as the Zoo version, arrange support, defense and positioning around the companion you adopted.",
-    "supports": "Choose the source setup for the Endgame or Zoo stage and match it to the tame target and gear assumptions.",
-    "passivePriority": "Do not mix Endgame and Zoo; use the per-stage tree you chose as the base and adjust for missing defense.",
-    "gearPriority": "Companion damage, minion attack speed, minion gem levels, ES, Evasion / Deflection, resistances.",
-    "replaceGear": "Do not use fixed prices or DPS; only update pieces that address a shortfall for you or your companion.",
-    "caution": "Do not treat the Mighty Silverfist as the only correct answer for every situation. The companion's body-blocking and AI remain weaknesses. Check single-target damage and ease of use while clearing separately.",
-    "transitionCondition": "Once finished, improve companion damage, your own defense and AI countermeasures one item at a time.",
+    "label": "Endgame Complete",
+    "mainSkill": "The finished form is a strong individual companion plus bear plus marks, hunting strong map unique beasts as well.",
+    "supports": "Raise quality and supports in priority order. The main skill stays Tame Beast to the end.",
+    "passivePriority": "Take the fourth trial's Idolatry only after idols fill the gear sockets. Candidates include Primate Idol (allies in your presence deal increased damage) and Hawk Idol (companion attack speed).",
+    "gearPriority": "A main-hand weapon with high physical damage, Sylvan's Effigy, minion levels, Life, resistances, movement speed. Jewels: minion damage, companion damage, Life, resistances.",
+    "replaceGear": "Update only slots that help you or the companion, without fixed prices or DPS.",
+    "caution": "Taking Idolatry with runes still socketed collapses resistances and you start dying suddenly. Wait until idols are ready.",
+    "transitionCondition": "After completion, improve companion damage, your defense and AI handling one at a time.",
     "nowActions": [
-     "Decide on the Endgame or Zoo direction",
-     "Check your own and your companion's shortfalls separately",
-     "Adjust AI and positioning in actual combat"
+     "Socket idols, then take Idolatry",
+     "Keep hunting a strong individual companion",
+     "Adjust AI and positioning in real fights"
     ]
    }
   ],
@@ -3453,7 +3443,7 @@
     "note": "Only the conditions that were counted are tied to the source guides. The main skill, Tame Beast, is a Tier 7 gem so it cannot be used from the early game, and SSF has not been confirmed through to the Endgame setup, so those are not counted as confirmed conditions.",
     "verifiedChecks": {
      "moderateOperation": {
-      "basis": "Maxroll (0.5.5, updated September 17, 2026) states in its introduction: 'a very simple playstyle where you can sit back and let your minions do the job for you'"
+      "basis": "Maxroll (previous patch, updated September 17, 2026) states in its introduction: 'a very simple playstyle where you can sit back and let your minions do the job for you'"
      },
      "noDodgeRequirement": {
       "basis": "PoE Vault's Strengths state 'Minions take agro and block incoming attacks' and 'You can focus on positioning and safety while your minions deal damage'"
@@ -3461,7 +3451,7 @@
     }
    },
    "damage": {
-    "note": "The PROS list high damage with an emphasizing word. The source is for 0.5.0 (created June 4, 2026) and is a setup built around the Mighty Silverfist.",
+    "note": "The PROS list high damage with an emphasizing word. The source is for previous patch (created June 4, 2026) and is a setup built around the Mighty Silverfist.",
     "basis": "Strength (emphasized)",
     "sourceName": "Odealo: Tame Unique Beast Spirit Walker POE 2 Build"
    },
@@ -3482,36 +3472,24 @@
    }
   },
   "reviewedFacts": {
-   "ssfNote": "There is an SSF guide for the early game through Early Endgame. Maxroll (0.5.5 source; re-check needed for 1.0) explicitly states no uniques are required. Whether the Endgame setup works in SSF is unconfirmed."
+   "ssfNote": "Organized as a form with no required uniques. Ways to check beast abilities in maps may be unavailable in SSF."
   },
   "sources": [
    {
-    "name": "Mobalytics: Spirit Walker Beast Master 0.5.5",
-    "type": "Verified overseas leveling / Endgame guide"
+    "name": "Mobalytics: Kripp's BIG MONKEE Tame Beast Spirit Walker (1.0)",
+    "type": "Overseas leveling and Endgame guide"
    },
    {
-    "name": "Mobalytics: Zoo Companion Huntress",
-    "type": "Overseas leveling guide"
+    "name": "Mobalytics: AoElena's Boss Baddie Zoo (Spiritwalker) (1.0)",
+    "type": "Overseas Endgame guide"
    },
    {
-    "name": "Maxroll: Companion Spirit Walker Build Guide",
-    "type": "Overseas Endgame guide (patch 0.5.5, updated September 17, 2026)"
+    "name": "Worst Guides Ever: Spirit Walker Beast Master Build (setup summary)",
+    "type": "Overseas setup summary"
    },
    {
-    "name": "PoE Vault: Spiritwalker Companion Leveling Build",
-    "type": "Overseas leveling guide (for 0.5, updated May 30, 2026)"
-   },
-   {
-    "name": "PoE Vault: Spiritwalker Boss Companion Endgame Build",
-    "type": "Overseas Endgame guide (for 0.5)"
-   },
-   {
-    "name": "Odealo: Tame Unique Beast Spirit Walker POE 2 Build",
-    "type": "Overseas Endgame guide (a setup built around the Mighty Silverfist. For 0.5.0, created June 4, 2026. PROS/CONS format)"
-   },
-   {
-    "name": "Gamerch: Companion Spirit Walker gems and skills",
-    "type": "Japanese strategy reference (updated September 18, 2026. Referenced for strengths / weaknesses and recommended gear)"
+    "name": "Official patch notes: Content Update 1.0.0",
+    "type": "Official patch notes"
    }
   ],
   "changeHistory": [
@@ -3532,6 +3510,9 @@
    },
    {
     "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+   },
+   {
+    "summary": "Rewritten for 1.0: order of acquisition, Act-by-Act leveling steps and gear priorities cross-checked against 1.0 overseas guides and the official patch notes, built around the Act 3 companion swap and weapon damage. Actual-play checking is still to come and the status display is unchanged."
    }
   ]
  },
@@ -3742,7 +3723,7 @@
  },
  "ranger-ice-shot-deadeye": {
   "ascendancy": "Deadeye",
-  "audience": "Beginners who want to fight at range with a bow, switching between clear and single-target attacks.",
+  "audience": "Players who want to freeze and shatter with a bow, splitting clearing and single-target roles",
   "budget": "No fixed price",
   "changeHistory": [
    {
@@ -3765,168 +3746,173 @@
    },
    {
     "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+   },
+   {
+    "summary": "Rewritten for 1.0: order of acquisition, Act-by-Act leveling steps and gear priorities cross-checked against 1.0 overseas guides and the official patch notes, built around freezing and close-range shooting. Actual-play checking is still to come and the status display is unchanged."
    }
   ],
   "className": "Ranger",
-  "difficulty": "Switch the main skill at Lv14 (on entering Act 2)",
+  "difficulty": "Swap main skill at Lv14; freeze, then shoot from close range",
   "gearPriorities": [
-   "Bow and quiver: added attack damage and actual attack performance",
-   "Armour pieces: Life, Evasion, elemental resistances",
-   "Boots: movement speed. Later, also check required attributes and the ES transition conditions."
+   "Bow (top priority): 1) the bow's own DPS (physical damage %, added physical, added elemental) 2) attack speed 3) critical chance 4) projectile / cold skill levels. Obliterator Bow is the standard base; concentrate currency on the bow first.",
+   "Quiver: 1) bow skill damage % 2) added cold damage to attacks 3) attack speed 4) critical chance. Cadiro's Gambit is a candidate, but a good rare quiver fights well enough.",
+   "Chest: 1) the evasion value itself 2) Life 3) resistances. Until Hyrri's Ire, pick the highest-evasion chest you can afford. Helmet starts with Life, evasion and resistances; late game moves to a high energy shield helmet.",
+   "Gloves: 1) added attack damage 2) attack speed 3) critical damage bonus 4) Life and resistances. Boots put movement speed first, then Life, resistances and evasion.",
+   "Rings and amulet: 1) added cold damage / cold damage % 2) Life 3) resistances 4) attribute fixes. Around 30 or more Spirit on the amulet is the guideline; check The Pandemonius against Spirit before buying. Belt: Life, Strength, resistances; Headhunter last. Jewels: projectile damage, cold damage, critical mods, plus one with mana on kill."
   ],
   "levelingStages": [
    {
-    "caution": "Ice Shot cannot be used yet. Once you obtain a bow and quiver, do not leave them as plain items; check them with early crafting.",
-    "gearPriority": "Added attack damage on bow and quiver, Life, resistances, movement speed.",
     "label": "Lv1–10",
-    "mainSkill": "Lightning Arrow + Lightning Rod",
+    "mainSkill": "Progress with Lightning Arrow + Lightning Rod. Ice Shot is not usable yet.",
+    "supports": "Lightning Arrow: Rapid Attacks I into Elemental Armament I. Lightning Rod: Concentrated Area.",
+    "passivePriority": "Take projectile and elemental damage near the Ranger start first (Honed Instincts, Clean Shot, Primal Sundering are the early core).",
+    "gearPriority": "Added attack damage on bow and quiver, added damage on gloves, movement speed boots, Life, resistances.",
+    "replaceGear": "Check shops every time you return to town for a bow and gloves with added damage and movement speed boots. Magic boots with movement speed beat rare boots without it.",
+    "caution": "Do not spend expensive currency on the early bow; save it for the next bow upgrade.",
+    "transitionCondition": "Reach Lv11. Placing Lightning Rod and attacking with Lightning Arrow is stable.",
     "nowActions": [
      "Place Lightning Rod first",
-     "Attach early supports to Lightning Arrow",
-     "Check the added damage on bow and quiver"
-    ],
-    "passivePriority": "Use the source's lvl 1-14 per-stage tree. Check exact node names in the linked tree.",
-    "replaceGear": "Prioritize reviewing a bow whose damage has stalled and boots without movement speed.",
-    "supports": "Lightning Arrow: Rapid Attacks I → Elemental Armament I. Lightning Rod: Concentrated Area.",
-    "transitionCondition": "Reach Lv11. The flow of placing Lightning Rod and attacking with Lightning Arrow is stable."
+     "Look in shops for a bow and gloves with added damage",
+     "Secure movement speed boots"
+    ]
    },
    {
-    "caution": "In the source, the policy is not to use up expensive currency on early bows, but to save it for the next bow upgrade.",
-    "gearPriority": "Bow upgrade at Lv11, bows and sockets from Lv16, skill levels and added damage on the quiver.",
     "label": "Lv11–20",
-    "mainSkill": "Lightning Arrow + Lightning Rod until Lv14. Switch to Ice Shot on entering Act 2 (Lv14).",
+    "mainSkill": "Swap to Ice Shot at Lv14 (entering Act 2). Swapping when you find a strong bow is fine; do not lower bow DPS just to swap.",
+    "supports": "Ice Shot: head toward Elemental Armament and Ice Bite. Refit early supports by stage.",
+    "passivePriority": "Grow projectile and elemental damage; in the first trial take Projectile Proximity Specialisation (up to 20% more projectile damage to close enemies).",
+    "gearPriority": "Bow swaps around Lv11 (Warden Bow) and Lv16 (Recurve Bow) are the guideline. Quiver added damage, Life, resistances.",
+    "replaceGear": "Replace Life and Mana flasks when you reach their usable levels (10, 16, 23, 30, 40, 50, 60).",
+    "caution": "Right after the swap, resistances and projectile skill levels may feel short. Keep updating the bow.",
+    "transitionCondition": "Reach Lv21. The Ice Shot swap is done and damage and resistances hold.",
     "nowActions": [
-     "Compare bows around Lv11 and switch to Ice Shot at Lv14 (on entering Act 2)",
-     "Save materials for bow upgrades from Lv16 onward",
-     "Update Life and mana flasks"
-    ],
-    "passivePriority": "Progress from the lvl 1-14 to the lvl 15-23 per-stage tree.",
-    "replaceGear": "Check the bow around Lv11, and do not use up the upgrade materials for Lv16 onward.",
-    "supports": "Continue the early supports and progress to the source's lvl 15-23 setup.",
-    "transitionCondition": "Reach Lv21. The switch to Ice Shot is done, upgrade materials for the bow are saved, and damage and resistances are maintained."
+     "Swap to Ice Shot at Lv14",
+     "Check bow swap timing",
+     "Replace flasks"
+    ]
    },
    {
-    "caution": "Until the switch gems and requirements at Lv24 are in place, keep the currently working main skills. This is the source's gem preparation plan, and should be checked separately from the Lv14 Ice Shot switch.",
-    "gearPriority": "Bow, quiver, Life, resistances, movement speed. Also check the required Intelligence.",
     "label": "Lv21–30",
-    "mainSkill": "Progress with Ice Shot as the main skill. In the source's lvl 24-30, Freezing Mark, Freezing Salvo, Ice-Tipped Arrows and others are added.",
+    "mainSkill": "Ice Shot is the main skill. Add Freezing Mark and Snipe along the way.",
+    "supports": "Snipe: Concentrated Area, Window of Opportunity I, Elemental Armament II. Assign Freezing Mark to weapon set 2.",
+    "passivePriority": "Prioritize freeze nodes Deep Freeze and Essence of the Mountain, plus Coming Calamity to strengthen Herald of Ice. On weapon set 2, gather mark nodes (Marked for Sickness, Marked Agility) and shock-effect nodes.",
+    "gearPriority": "Bow DPS, quiver bow-skill damage and added cold damage, Life, resistances, movement speed.",
+    "replaceGear": "Prefer armour that stays useful after the swap; do not over-invest in short-lived gear.",
+    "caution": "Freezing Mark with Charged Mark lets you shock a marked boss.",
+    "transitionCondition": "Reach Lv31. Ice Shot and its post-swap supports are ready.",
     "nowActions": [
-     "Save 1 Lv7 skill gem and 2 Lv5 or 6 gems for the switch",
-     "Prioritize Freezing Mark, and add Snipe with the next Lv7",
-     "Check the conditions for Ice Shot and Herald of Ice"
-    ],
-    "passivePriority": "Use the lvl 24-30 per-stage tree. The switch to Ice Shot was already done at Lv14 (on entering Act 2).",
-    "replaceGear": "Prioritize armour pieces that remain usable after the switch, and do not over-invest in short-lived gear.",
-    "supports": "The source guides you to prepare 1 Lv7 skill gem, 2 Lv5 or 6 gems, and 4–5 supports for the switch. Use the Lv7 for Freezing Mark first, and add Snipe with the next Lv7. Snipe: Concentrated Area, Window of Opportunity I, Elemental Armament II.",
-    "transitionCondition": "Reach Lv31. Ice Shot and the post-switch supports are in place."
+     "Put Freezing Mark on weapon set 2",
+     "Add Snipe",
+     "Check added damage on bow and quiver"
+    ]
    },
    {
-    "caution": "In the source, Freezing Mark is assigned to Weapon Set 2 and everything else to Set 1. If you want fewer operations, Freezing Salvo can be omitted. The Japanese play record's suggestion to wait until Lv36 is a record from the 0.4 environment; check current acquisition conditions in the current guide and in-game.",
-    "gearPriority": "Added cold or physical attack damage, bow DPS, quiver, Life, resistances.",
     "label": "Lv31–40",
-    "mainSkill": "Progress with Ice Shot as the main skill. Use Snipe for single target.",
+    "mainSkill": "Clear with Ice Shot and use Snipe for single targets. Herald of Ice explosions chain through packs.",
+    "supports": "Ice Shot: Rapid Attacks I, Elemental Armament II, Ice Bite I. When swapping to Herald of Ice, check Spirit and attributes.",
+    "passivePriority": "In the second trial take Endless Munitions (one additional projectile). On weapon set 1, gather bow damage and attack speed nodes.",
+    "gearPriority": "Added cold or physical attack damage, bow DPS, quiver, Life, resistances. Around 30 or more Spirit on the amulet is the guideline.",
+    "replaceGear": "If packs stop dying, compare bow and quiver before supports.",
+    "caution": "Boss rotation: Freezing Mark, freeze with Ice Shot, Barrage, then Snipe.",
+    "transitionCondition": "Reach Lv41. Ice Shot clears and Snipe handles single targets.",
     "nowActions": [
-     "Check whether the gear and supports for Ice Shot are in place",
-     "Set up Snipe for single target",
-     "Check the added damage on bow and quiver"
-    ],
-    "passivePriority": "Move to the lvl 31-41 per-stage tree. Do not bulk-change to the finished tree.",
-    "replaceGear": "If regular enemies cannot be cleared after the switch, compare the bow and quiver before the supports.",
-    "supports": "In the source's lvl 31-41, Ice Shot is listed with Rapid Attacks I, Elemental Armament II and Ice Bite I. Swap Herald of Thunder to Herald of Ice. Check owned gems, Spirit and attributes before transitioning.",
-    "transitionCondition": "Reach Lv41. You can clear with Ice Shot and use Snipe for single target."
+     "Take Endless Munitions",
+     "Check amulet Spirit",
+     "Fix the boss rotation"
+    ]
    },
    {
-    "caution": "Check mana and consumption before bosses so Snipe does not stop midway from lack of mana.",
-    "gearPriority": "Bow, quiver, Life, Evasion, elemental resistances, movement speed, required attributes.",
     "label": "Lv41–Campaign End",
-    "mainSkill": "Ice Shot + Snipe",
+    "mainSkill": "Acts 4–6. Keep Ice Shot + Snipe and push resistances toward 75%.",
+    "supports": "Ice Shot core: Elemental Armament II, Ice Bite II, Rapid Attacks II, Fork. Freezing Mark: Charged Mark, Eternal Mark, Prolonged Duration II.",
+    "passivePriority": "In the third trial take Gathering Winds (Tailwind raises movement speed, skill speed and evasion). Beastial Skin greatly scales chest evasion.",
+    "gearPriority": "Bow, quiver, a high-evasion chest, Life, elemental resistances 75%, movement speed.",
+    "replaceGear": "If damage is short, bow and quiver; if you die often, resistances and chest evasion.",
+    "caution": "Enemy damage rises and missing resistances turn directly into deaths. Fill them with rings, belt and chest.",
+    "transitionCondition": "Campaign finished. Ice Shot clearing and Snipe single target are stable.",
     "nowActions": [
-     "Update in the order lvl 42-59 → 60+",
-     "Sort out resistances and Evasion",
-     "Check Snipe for mana shortfalls"
-    ],
-    "passivePriority": "Progress from the lvl 42-59 to the lvl 60+ per-stage tree.",
-    "replaceGear": "If damage is lacking, bow and quiver; if you die often, armour pieces with low resistances and Life.",
-    "supports": "Use the source's lvl 42-59, then lvl 60+ setups in order. For unconfirmed slots, prioritize the source's display.",
-    "transitionCondition": "Campaign finished. Ice Shot clear and Snipe single-target fights are stable."
+     "Take Gathering Winds",
+     "Push resistances toward 75%",
+     "Look for a high-evasion chest"
+    ]
    },
    {
-    "caution": "At map start, use the source's Early non-crit form, and do not move to the crit form before gear is in place.",
-    "gearPriority": "All three elemental resistances, Life, Evasion, added cold and physical attack damage, bow and quiver.",
-    "label": "Early Maps",
-    "mainSkill": "Ice Shot as the clear main skill, Snipe for strong enemies.",
+    "label": "Mapping Start",
+    "mainSkill": "Early maps (around Lv60–65 is the guideline). Ice Shot clears; Snipe handles strong enemies.",
+    "supports": "Barrage: Cooldown Recovery II and other rotation supports. Combat Frenzy: Charge Profusion II. Herald of Ice: Magnified Area II, Elemental Armament II.",
+    "passivePriority": "Fill damage passives first; if it feels hard, take evasion and Deflection first. If the quiver has projectile speed, pair it with Feathered Fletching.",
+    "gearPriority": "All elemental resistances 75%, Life, evasion, bow and quiver. Hyrri's Ire is a chest candidate, gaining part of damage as added cold damage with high evasion.",
+    "replaceGear": "Fix armour lacking resistances first, then update bow and quiver.",
+    "caution": "Deaths usually mean missing resistances, Life or chest evasion, not missing damage.",
+    "transitionCondition": "Low-tier maps clear stably with resistances, Life and evasion in place.",
     "nowActions": [
-     "Move to the Early non-crit form",
-     "Check all three elemental resistances",
-     "Compare bow and quiver one slot at a time"
-    ],
-    "passivePriority": "Use the Early non-crit, Life / Evasion tree.",
-    "replaceGear": "Fix armour pieces with resistance shortfalls first, then update bow and quiver.",
-    "supports": "Transition to the Endgame guide's Early setup.",
-    "transitionCondition": "Low-Tier maps can be run stably, with no shortfalls in the three elemental resistances, Life or Evasion."
+     "Check all elemental resistances at 75%",
+     "Compare bow and quiver one slot at a time",
+     "Add Hyrri's Ire as a candidate"
+    ]
    },
    {
-    "caution": "The Hybrid is not an automatic upgrade. Do not half-mix gear and passives.",
-    "gearPriority": "Bow, quiver, added attack damage, resistances, Life and Evasion. When transitioning to Hybrid, also check ES.",
     "label": "Early Endgame",
-    "mainSkill": "Ice Shot + Snipe",
+    "mainSkill": "Scale Ice Shot + Snipe and add the mirage setup.",
+    "supports": "Set Ice Shot on Mirage Archer with Elemental Armament II, Rapid Attacks II and similar supports.",
+    "passivePriority": "In the fourth trial take Mirage Deadeye: firing a projectile attack summons a mirage that fires the set bow skill. This completes the form.",
+    "gearPriority": "Bow (Obliterator Bow base is standard; Greater Iron Rune direction for runes). Cadiro's Gambit is a quiver candidate, but a good rare quiver is enough. The Pandemonius amulet is a boss-damage candidate; check it against Spirit needs first.",
+    "replaceGear": "If defense is unstable, stop the energy shield transition and improve Life and evasion gear first.",
+    "caution": "Attributes: cover what is missing, then Dexterity; past 161 Dexterity, shift to Strength for Life, per overseas guides.",
+    "transitionCondition": "Mirage Deadeye is taken and clearing and single-target roles are fixed.",
     "nowActions": [
-     "Stabilize the non-crit form first",
-     "Check the gear for the Hybrid transition",
-     "Think about damage and defense shortfalls separately"
-    ],
-    "passivePriority": "Complete the source's non-crit Midgame, and consider the Hybrid swap only after meeting the gear conditions.",
-    "replaceGear": "If defense is unstable, stop the Hybrid transition and improve the current Life and Evasion gear first.",
-    "supports": "Progress in the order non-crit Midgame → non-crit Hybrid swap.",
-    "transitionCondition": "The non-crit form is stable and the gear needed for the Hybrid transition is in place."
+     "Progress the mirage acquisition in the fourth trial",
+     "Review bow base and runes",
+     "Balance Spirit and the amulet"
+    ]
    },
    {
-    "caution": "If gear is sufficient, removing Snipe is also an option, but do not assert fixed DPS or one-shot conditions.",
-    "gearPriority": "High-performance bow and quiver, added damage, critical, defense, resistances, required attributes.",
-    "label": "Endgame",
-    "mainSkill": "Ice Shot as the main skill, keeping Snipe for single target until gear is in place.",
+    "label": "Endgame Complete",
+    "mainSkill": "The finished form layers mirages over Ice Shot. Snipe stays for single targets.",
+    "supports": "Late scaling replaces supports with expensive ones such as Garukhan's Resolve and Rakiata's Flow.",
+    "passivePriority": "Once a good energy shield helmet drops, move to an energy shield form with Subterfuge Mask, Mindful Awareness and Shimmering. There is no rush.",
+    "gearPriority": "A high-performance bow and quiver, added cold damage, critical damage, defense, resistances. Headhunter raises clear speed but is a luxury after bow, quiver and defense are set.",
+    "replaceGear": "Update one slot at a time by performance difference against comparable listings, not fixed prices.",
+    "caution": "Headhunter does not raise boss-only damage. Do not buy it out of order.",
+    "transitionCondition": "After completion, improve bow, single-target and defense bottlenecks one at a time.",
     "nowActions": [
-     "Check the gear conditions for the Crit transition",
-     "Judge in actual combat whether to keep Snipe",
-     "Update one slot at a time without using fixed market prices"
-    ],
-    "passivePriority": "Use the Crit Hybrid per-stage tree as the baseline, and adopt the Uber version only after checking the source's gear conditions.",
-    "replaceGear": "Not by fixed price; update one slot at a time by the performance difference against listings under the same conditions as your current gear.",
-    "supports": "Transition from Crit Hybrid to Uber Endgame only when the gear prerequisites are met.",
-    "transitionCondition": "Once finished, improve the bottlenecks among bow, single-target damage and defense one item at a time."
+     "Consider expensive support replacements",
+     "Transition when an energy shield helmet drops",
+     "Update one slot at a time without fixed prices"
+    ]
    }
   ],
-  "mainSkill": "Ice Shot",
+  "mainSkill": "Ice Shot + Snipe",
   "mainSkillTiming": {
-   "available": "Lv14 (the required character level of a Tier 5 skill gem)",
-   "guide": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide",
-   "recommendedSwitch": "From Lv14 onward (on entering Act 2), after preparing the gems, required Spirit and gear."
+   "available": "Lv14 (required character level of the Tier 5 skill gem)",
+   "recommendedSwitch": "From Lv14 (entering Act 2), after preparing a strong bow and the needed gems",
+   "guide": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide"
   },
   "name": "Ice Shot Deadeye",
   "practicalGuide": {
-   "heading": "When you're unsure about the Ice Shot switch or early damage",
+   "heading": "When you're unsure about the Ice Shot swap or early damage",
    "questions": [
     {
-     "answer": "Lv14 (on entering Act 2) is the guideline for starting to use it. Check reaching the level separately from having the required gems, Spirit and gear in place. If something is missing, keep the pre-switch Lightning Arrow + Lightning Rod setup. The switch timing is based on Fubgun's 1.0 guide, which was written before playing 1.0, so the final check in actual play after 1.0 launched is still to come.",
-     "question": "Must I always switch to Ice Shot at Lv14?"
+     "question": "Must I always switch to Ice Shot at Lv14?",
+     "answer": "Lv14 (entering Act 2) is the guideline for starting to use it. There is no need to lower bow DPS just to swap; swapping when you find a strong bow is fine. If something is missing, keep the pre-swap Lightning Arrow + Lightning Rod setup."
     },
     {
-     "answer": "The source emphasizes added attack damage on early bows, quivers and the like. First compare your current weapon, and if supports are lacking, check moving them to the boss-oriented Lightning Rod side. Do not use early DPS judgments as proof of the finished form's optimal gear.",
-     "question": "What if damage is low before the Ice Shot switch?"
+     "question": "What if damage is missing before the Ice Shot swap?",
+     "answer": "Most stalls come from lacking added damage on bow and gloves. Check shops every time you return to town for a bow and gloves with added damage and movement speed boots. Do not spend expensive currency on the early bow; save it for the next bow upgrade."
     },
     {
-     "answer": "The leveling source guides you to the Endgame guide after the campaign. Do not keep using early gear as the finished form; check the current stage's supports, gear and transition conditions together.",
-     "question": "Where do I separate the leveling and Endgame setups?"
+     "question": "Where do leveling and Endgame setups split?",
+     "answer": "After the campaign, secure 75% resistances and chest evasion before maps. The energy shield transition can wait for a good helmet; during the Acts, progress with Life and evasion."
     }
    ],
-   "scope": "Fubgun's leveling guide text (title 0.5, tags 0.5.5 FR). The full dynamic support setups and actual in-game behavior have not been re-verified."
+   "scope": "Key points cross-checked against 1.0 overseas guides."
   },
   "ratingEvidence": {
    "beginner": {
     "note": "Only the counted conditions are tied to the source. The main skill Ice Shot is from Lv14 (Tier 5 gem), so the early condition is not counted as a confirmed condition. Maxroll lists \"Snipe can be tricky\" as a con and Gamerch lists \"you need to get used to Snipe's timing\" as a weakness, so ease of operation is not counted either. SSF is mentioned by the source guide only up to early-mapping gear, so it is not counted.",
     "verifiedChecks": {
      "noDodgeRequirement": {
-      "basis": "Maxroll (0.5.5, updated September 4, 2026) states \"Avoids most damage\" in its pros."
+      "basis": "Maxroll (previous patch, updated September 4, 2026) states \"Avoids most damage\" in its pros."
      }
     }
    },
@@ -3952,43 +3938,39 @@
    }
   },
   "reviewedFacts": {
-   "ssfNote": "The source explains that early-mapping gear is obtainable in SSF (the finished form is unconfirmed)."
+   "ssfNote": "The source describes early-mapping gear as obtainable in SSF. The finished form is organized as a rare-gear form with no required uniques."
   },
-  "seoDescription": "PoE2 build guide based on 0.5.5 sources: Ice Shot Deadeye — early skills, the Lv14 switch, supports, gear and passives from Lv1 to Endgame. Enter your current level to see the three things to do now.",
-  "seoTitle": "PoE2 Ice Shot Deadeye Build Guide 0.5.5 | Lv1 to Endgame Leveling",
+  "seoDescription": "PoE2 1.0 Ice Shot Deadeye leveling guide: the Lv14 swap, Freezing Mark and Snipe rotation, ascendancy order, and bow and quiver gear priorities from Lv1 to Endgame. Check your next 3 actions from your current level.",
+  "seoTitle": "PoE2 Ice Shot Deadeye Build Guide 1.0 | Lv14 Swap, Lv1 to Endgame Leveling",
   "sources": [
    {
-    "name": "Mobalytics: Ice Shot Deadeye Leveling 0.5.5",
-    "type": "Overseas verified leveling guide"
+    "name": "Mobalytics: Fubgun Ice Shot Deadeye Leveling Guide (1.0)",
+    "type": "Overseas leveling guide"
    },
    {
-    "name": "Mobalytics: Ice Shot Deadeye Endgame 0.5.5",
-    "type": "Overseas verified Endgame guide"
+    "name": "Mobalytics: Fubgun Ice Shot Deadeye (1.0)",
+    "type": "Overseas Endgame guide"
    },
    {
-    "name": "note: 0.5 Ice Shot Deadeye Act test",
-    "type": "Japanese play record"
+    "name": "ConquestCapped: Ice Shot Deadeye Build (setup summary)",
+    "type": "Overseas setup summary"
    },
    {
-    "name": "Maxroll: Ice Shot Deadeye Build Guide",
-    "type": "Overseas Endgame guide (patch 0.5.5, updated September 4, 2026; referenced as the basis for the ratings)"
-   },
-   {
-    "name": "Gamerch: Ice Shot build gems and recommended classes",
-    "type": "Japanese strategy material (source is for 0.5.0, updated September 14, 2026 at 14:39; referenced for strengths, weaknesses and gear priorities. Distinct from the site-wide navigation's 0.5.5 notation)"
+    "name": "Official patch notes: Content Update 1.0.0",
+    "type": "Official patch notes"
    }
   ],
   "strengths": [
-   "The Lv1–13 Lightning Arrow setup and the Lv14-onward Ice Shot setup are published per stage.",
-   "Clear-oriented Ice Shot and single-target Snipe can be given separate roles.",
-   "Endgame can start from a non-crit form and transition later to match your gear."
+   "No required uniques: rare gear alone reaches Endgame (1.0 overseas guides). Currency goes to the bow first, a simple decision.",
+   "The Lv14 (entering Act 2) swap to Ice Shot is a clear turning point. In 1.0 it became a Tier 5 skill gem and its movement speed penalty eased to 20% less (from 40%).",
+   "Freezing stops enemies while you fight, so defense and the explosion chain stabilize together. Herald of Ice explosions clear packs quickly.",
+   "The ascendancy order (Projectile Proximity Specialisation, Endless Munitions, Gathering Winds, Mirage Deadeye) pays off stage by stage, and late-Act movement gets easier."
   ],
   "weaknesses": [
-   "Ice Shot is usable from Lv14 (on entering Act 2), so you clear Act 1 with Lightning Arrow and Lightning Rod.",
-   "Later defense and the crit transition depend on gear, and switching to the finished form too early tends to make it unstable.",
-   "Single-target fights require Snipe's charge and mana management.",
-   "Boss-oriented Snipe requires getting used to the release timing (Maxroll: \"Snipe can be tricky\"; Gamerch).",
-   "Re-checking for 1.0: Ice Shot became a Tier 5 skill gem, usable from Lv14 (on entering Act 2), and Shards are now fixed at 7 per cast at all levels (was 8–11 at gem Lv9–20). Snipe's Icy Blast explosion dropped to 484–2337% (was 764–3067%) and its 33–50% more damage against unique enemies was removed. In return, its base mana cost is 50% lower, it does not break stealth until released, and it can consume freezes on rare and unique enemies multiple times. Moving to a critical (Crit Hybrid) Endgame setup no longer works. Lightning Arrow's attack speed was buffed to 100% (was 90%)."
+   "Ice Shot is usable from Lv14, so Act 1 uses Lightning Arrow and Lightning Rod. Most stalls come from lacking added damage on bow and gloves.",
+   "In 1.0, shard count is fixed at 7 at all levels (from 8–11 at gem Lv9–20) and cannot be changed.",
+   "Single target needs Snipe charging and mana management. In 1.0, Icy Blast explosion was adjusted to 484–2337% (from 764–3067%) and its more damage against unique enemies was removed, in exchange for 50% less base mana cost and consuming freeze multiple times.",
+   "Late defense is gear-dependent: without 75% resistances and chest evasion, deaths spike in late Acts. The energy shield transition can wait for a good helmet."
   ]
  },
  "witch-minion-infernalist": {

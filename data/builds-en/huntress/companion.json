@@ -4,222 +4,196 @@
     "slug": "companion",
     "classSlug": "huntress",
     "name": "Companion Spirit Walker",
-    "seoTitle": "PoE2 Companion Spirit Walker Build Guide 0.5.5",
-    "seoDescription": "PoE2 build guide based on 0.5.5 sources: Companion Spirit Walker — raising a Tame Beast companion, the Act 3 setup switch, gear and passives by stage. Enter your current level to see the three things to do now.",
+    "seoTitle": "PoE2 Companion Spirit Walker Build Guide 1.0 | Tame Beast Leveling and Gear",
+    "seoDescription": "PoE2 1.0 Companion Spirit Walker leveling guide: the Act 3 companion swap, catching Mighty Silverfist, ascendancy order, and weapon and minion gear priorities from Lv1 to Endgame. Check your next 3 actions from your current level.",
     "className": "Huntress",
     "ascendancy": "Spirit Walker",
-    "version": "0.5.5",
-    "updatedAt": "2026-09-07",
-    "mainSkill": "Tame Beast",
+    "version": "1.0",
+    "updatedAt": "2026-12-14",
+    "mainSkill": "Tame Beast + Wild Protector",
     "beginnerRating": 3,
     "damageRating": 5,
     "defenseRating": 3,
     "mappingRating": 2,
     "bossRating": 4,
-    "difficulty": "Major setup switch in Act 3",
+    "difficulty": "Big setup swap in Act 3; let the companion fight while you position",
     "budget": "No fixed price",
     "leagueStarter": true,
     "ssf": null,
     "reviewedFacts": {
-      "ssfNote": "There is an SSF guide for the early game through Early Endgame. Maxroll (0.5.5 source; re-check needed for 1.0) explicitly states no uniques are required. Whether the Endgame setup works in SSF is unconfirmed.",
-      "source": "https://mobalytics.gg/poe-2/builds/companion-huntress-league-starter",
-      "checkedAt": "2026-09-26"
+      "ssfNote": "Organized as a form with no required uniques. Ways to check beast abilities in maps may be unavailable in SSF.",
+      "source": "https://mobalytics.gg/poe-2/builds/big-monkee-tame-beast-spirit-walker",
+      "checkedAt": "2026-12-14"
     },
     "strengths": [
-      "There is a clear Endgame plan built around a unique beast as the main damage dealer.",
-      "The Act 1–3 leveling route and the conditions for switching to the companion setup are explained.",
-      "Simple operation: Maxroll (0.5.5 source; re-check needed for 1.0) introduces it as a very simple playstyle where you can sit back and let your minions do the job.",
-      "The companion draws enemy attention and soaks attacks, so you can focus on positioning and staying safe (PoE Vault).",
-      "Maxroll (0.5.5 source; re-check needed for 1.0) explicitly states the build works without any unique items. However, it does not explicitly call it SSF-viable, and it notes that the method of pausing with the Marketplace hotkey to check the beast's abilities in maps cannot be used in SSF.",
-      "Odealo (0.5.0) lists 'easy to play', 'high damage' and 'high survivability' as PROS, and explains that the Mighty Silverfist in Act 3 solves the lack of boss damage."
+      "No required uniques: once Mighty Silverfist is caught, rare gear alone reaches Endgame (1.0 overseas guides).",
+      "The companion draws enemy attention and takes hits, so you can focus on positioning and safety. Actions center on marks and Pain Offering, so there are few buttons.",
+      "In 1.0, attack-type Tame Beasts gained added-damage compensation, with Mighty Silverfist at +363% more added damage (official patch notes).",
+      "After The Mórrigan's Balance, main-hand weapon physical damage becomes companion damage, making weapon upgrade decisions simple."
     ],
     "weaknesses": [
-      "Tame Beast is a Tier 7 gem, so it cannot be used early on; switching to the companion setup is recommended in Act 3, after the second trial.",
-      "You need to keep gold aside for the respec from the Twister setup to the companion setup.",
-      "After the switch, clearing is slower than the early Twister playstyle (PoE Vault).",
-      "The Endgame version has somewhat low durability early on, and you need to watch your positioning (PoE Vault).",
-      "Finding the optimal boss companion (an individual with good mods) requires farming. However, this is only about pushing the build to its absolute limit (PoE Vault).",
-      "A boss companion is poor at clearing large packs, its attacks are slow and its aim is rough. Minion AI can also cause problems (Odealo).",
-      "Re-checking for 1.0: high-power attack Spectres / Tame Beasts get flat added damage compensation, with Mighty Silverfist at +363% more added damage. The companion setup looks buffed, but whether the compensation applies to Tame Beasts is unconfirmed. Spectre and Tame Beast spell damage fell sharply (about -55% at gem Lv20), but this build's companion is attack-based so it is not hit directly. The Interludes were removed in 1.0; the game proceeds to Acts 5–6. Twister leveling is about -26% weaker."
+      "Tame Beast is a Tier 7 gem and unusable early; the companion swap comes in Act 3 after the second trial. Keep gold for respeccing out of the Twister form.",
+      "In 1.0, Mighty Silverfist's tamed base critical chance is 15% (from 25%) and its added critical damage was removed. Combined with the compensation, evaluation varies with gear and the individual beast.",
+      "After the swap, clearing is slower than the early Twister form, and the companion can block corridors or target the wrong enemy. Reposition it with weapon-set swaps or movement skills.",
+      "Idolatry lowers all elemental resistances for each non-idol augment. Taking it before idols are socketed collapses resistances."
     ],
     "levelingStages": [
       {
         "label": "Lv1–10",
-        "mainSkill": "Twister + Whirling Slash",
-        "supports": "Whirling Slash: Rage, Rapid Attacks. Twister: Retreat, Chilling Ice.",
-        "passivePriority": "Do not lean into the companion setup early; use the source's per-stage Act 1 tree.",
-        "gearPriority": "Added damage on spear, gloves and rings, Life, resistances.",
-        "replaceGear": "Prioritize replacing a spear with low added damage.",
-        "caution": "Do not switch to the companion setup at this stage.",
-        "transitionCondition": "Reach Lv11. Progress steadily with Twister and Whirling Slash.",
+        "mainSkill": "Progress with Twister + Whirling Slash. The companion is not usable yet.",
+        "supports": "Whirling Slash: Rage, Rapid Attacks. Twister: Retreat, Elemental Armament.",
+        "passivePriority": "Do not pre-take companion passives; take spear, projectile and elemental damage that strengthens Twister.",
+        "gearPriority": "Added damage on spear, gloves and rings, Life, resistances, movement speed.",
+        "replaceGear": "Update the spear lacking added damage first. Stash minion-level helmets from before the swap.",
+        "caution": "Do not swap to the companion form at this stage. Do not spend the respec gold.",
+        "transitionCondition": "Reach Lv11. Twister and Whirling Slash progress stably.",
         "nowActions": [
           "Progress with Twister and Whirling Slash",
-          "Check the added damage on your spear, gloves and rings",
-          "Do not spend all the gold you are saving for the respec"
+          "Check added damage on spear, gloves and rings",
+          "Keep respec gold"
         ]
       },
       {
         "label": "Lv11–20",
-        "mainSkill": "Continue with Twister + Whirling Slash.",
-        "supports": "Continue the Act 1 setup and move on to the source's per-stage Act 2 setup. Check any unconfirmed slots in the source.",
-        "passivePriority": "Use the source's per-stage Act 2 tree, and do not respec into the finished companion setup yet.",
-        "gearPriority": "Added damage on spear, gloves and rings, movement speed, Life, resistances.",
-        "replaceGear": "Apart from early weapon upgrades, do not overspend gold; keep funds for the Act 3 switch.",
-        "caution": "Gambling purchases in Acts 2–3 can easily eat into your switch funds, so hold back.",
+        "mainSkill": "Keep Twister + Whirling Slash. Keeping one uncut skill gem lets you craft Tame Beast the moment it becomes usable.",
+        "supports": "Keep the Act 1 setup, refitting supports by stage.",
+        "passivePriority": "Do not respec into the finished companion form yet. In the first trial take Wild Protector (the bear spirit fights in addition, not counting toward the companion limit).",
+        "gearPriority": "Added damage on spear, gloves and rings, movement speed, Life, resistances. Look for minion-level helmets and sceptres from Act 2.",
+        "replaceGear": "Outside early weapon updates, do not overspend gold; keep Act 3 swap funds.",
+        "caution": "Gambling purchases in Acts 2–3 easily eat the swap funds, so hold back.",
         "transitionCondition": "Reach Lv21. Aim for the Tier 7 gem and the second trial.",
         "nowActions": [
-          "Continue the Twister leveling",
-          "Check movement speed and resistances",
-          "Keep gold saved for the switch"
+          "Take Wild Protector",
+          "Keep one uncut skill gem",
+          "Keep swap gold"
         ]
       },
       {
         "label": "Lv21–30",
-        "mainSkill": "Twister + Whirling Slash until you finish the second trial in Act 3. After preparing a level 7 Tame Beast gem and the respec, move to the Act 3 SWAP. A candidate is the Mighty Silverfist in Act 3.",
-        "supports": "For companion supports, check the source's Act 3 SWAP stage. Do not state names that cannot be extracted reliably.",
-        "passivePriority": "After the second trial, respec everything at once into the source's per-stage Act 3 SWAP tree.",
-        "gearPriority": "Companion damage, minion skill levels, Life, Evasion / Deflection, resistances.",
-        "replaceGear": "After the switch, gradually update from spear-focused gear to companion gear.",
-        "caution": "The source recommends switching in Act 3, after the second trial. Do not switch on level alone; check the level 7 Tame Beast gem and the funds for the passive respec.",
-        "transitionCondition": "The Tier 7 gem, the second trial, and the respec funds are all in place.",
+        "mainSkill": "Finish the second trial in Act 3, take The Natural Order, catch Mighty Silverfist in the Jungle Ruins and swap to the companion form.",
+        "supports": "Tame Beast core: Feeding Frenzy, Supercritical, Hulking Minions, Minion Mastery.",
+        "passivePriority": "At the swap, respec passives heavily to the minion / companion side: minion damage, minion attack speed, companion damage and Life first.",
+        "gearPriority": "Minion skill level helmet and sceptre, Life, resistances, movement speed. Stashed minion-level gear pays off here.",
+        "replaceGear": "After the swap, replace spear-centered gear with companion gear step by step.",
+        "caution": "Capture requires killing the beast while it is wrapped in an Azmeri wisp. Do not swap on level alone; check the Tier 7 gem and respec funds.",
+        "transitionCondition": "Tier 7 gem, second trial and respec funds are ready, and the companion is caught.",
         "nowActions": [
-          "Finish the second trial",
-          "Prepare the Tier 7 gem",
-          "Keep switch funds saved and move to the companion setup"
+          "Finish the second trial and take The Natural Order",
+          "Catch Mighty Silverfist",
+          "Respec passives to the companion side"
         ]
       },
       {
         "label": "Lv31–40",
-        "mainSkill": "Use a unique companion you have obtained as your main damage dealer, such as the Mighty Silverfist in the Jungle Ruins of Act 3, which the source names as a single-target candidate. The source explains that other unique companions can also progress.",
-        "supports": "Check the companion setup you chose in the source's Skill Gems → Act 3 SWAP. Do not carry the spear leveling supports over to the companion as-is.",
-        "passivePriority": "Use the per-stage companion tree after the Act 3 SWAP.",
-        "gearPriority": "Companion damage, minion attack speed, minion gem levels, Life, Evasion, resistances.",
-        "replaceGear": "Replace spear leveling gear that does not help the companion, starting with pieces that help the companion and your defense.",
-        "caution": "Companions differ by type, but do not declare an unconfirmed individual mandatory or the strongest.",
-        "transitionCondition": "Reach Lv41. The companion, as the main damage dealer, can handle regular enemies and strong enemies.",
+        "mainSkill": "Mighty Silverfist is the main damage dealer, with the Wild Protector bear always out. You focus on marks and positioning.",
+        "supports": "Wild Protector: Hulking Minions, Minion Mastery and the same direction as the companion. Marks: Sniper's Mark or Despair with Eternal Mark. Pain Offering opens boss fights and recovers after a companion death.",
+        "passivePriority": "Grow minion damage and Life. Always check Spirit; cover shortages with gear Spirit or reservation efficiency nodes.",
+        "gearPriority": "Companion damage, minion attack speed, minion levels, Life, evasion and Deflection, resistances.",
+        "replaceGear": "Replace spear-leveling gear that does not help the companion, starting with slots that help companion or defense.",
+        "caution": "If the companion blocks a corridor, pull its position back near you with a weapon-set swap or movement skill. Putting Tame Beast on only one weapon set lets a swap resummon it.",
+        "transitionCondition": "Reach Lv41. The companion handles packs and strong enemies as the main dealer.",
         "nowActions": [
-          "Complete the switch to the companion tree",
-          "Swap to gear that helps the companion, one piece at a time",
-          "Check the companion's AI and positioning"
+          "Keep the bear out at all times",
+          "Use a mark and Pain Offering on bosses",
+          "Check Spirit shortages"
         ]
       },
       {
         "label": "Lv41–Campaign End",
-        "mainSkill": "Continue with the companion as the main damage dealer, while you guide enemies and keep a safe position.",
-        "supports": "Use the source's per-stage Act 4 setup. In 1.0 the Interludes were removed and the game proceeds to Acts 5–6. The route will be re-checked in 1.0.",
-        "passivePriority": "In 1.0 the Interludes were removed and the game proceeds to Acts 5–6. The route will be re-checked in 1.0.",
-        "gearPriority": "Life, Evasion / Deflection, elemental resistances, companion damage, minion attack speed.",
-        "replaceGear": "If you die often, prioritize your own armor and resistances over companion damage.",
-        "caution": "The companion can get stuck in corridors. In narrow places, move yourself to guide it.",
-        "transitionCondition": "Campaign finished. Companion uptime, your own defense and positioning are stable.",
+        "mainSkill": "Acts 4–6. Keep the companion as the main dealer while you lure enemies and hold safe positions.",
+        "supports": "Keep the main supports. Boss rotation: mark, Pain Offering, then let the companion work while you dodge.",
+        "passivePriority": "In the third trial take The Mórrigan's Balance (the companion gains added attack damage equal to 60% of your main-hand weapon damage). From here, weapon physical damage is companion damage.",
+        "gearPriority": "A rare weapon with high physical damage (spear or mace), Life, resistances 75%, movement speed boots.",
+        "replaceGear": "If you die often, your own armour and resistances come before companion damage. Judge weapons by raw physical damage, not displayed DPS.",
+        "caution": "Companion damage is enough, but your defense lags and you die. Secure resistances, Life and movement speed first.",
+        "transitionCondition": "Campaign finished. Companion upkeep, your defense and positioning are stable.",
         "nowActions": [
-          "Sort out your own Life and resistances",
-          "Guide the companion in narrow places",
-          "In 1.0 the Interludes were removed, so the Acts 5–6 route will be re-checked in 1.0"
+          "Take The Mórrigan's Balance",
+          "Look for a weapon with high physical damage",
+          "Secure 75% resistances and Life"
         ]
       },
       {
-        "label": "Early Maps",
-        "mainSkill": "Use the unique companion you have obtained as your main damage dealer. If you value single target, the Mighty Silverfist is the source's candidate. In maps, also check the AI and how it moves through corridors.",
-        "supports": "Progress to the source's pre-Red Maps stage. Cross-check companion-specific supports against the tame target and the current guide.",
-        "passivePriority": "Move to the companion / defense tree for the start of mapping.",
-        "gearPriority": "Elemental and chaos resistances, Life, Evasion / Deflection, companion damage, minion gem levels.",
-        "replaceGear": "If you get killed in low-Tier maps, check your armor; if clearing is slow, check gear that helps the companion.",
-        "caution": "Check the companion's type and granted effects. The source names the Mighty Silverfist for single target, and as an example of a rare individual, a Plague Harvester with a defensive effect such as Temporal Bubble. The latter's effect is not fixed, so check it per individual.",
-        "transitionCondition": "In low-Tier maps, the companion's survival and your own defense are stable.",
+        "label": "Mapping Start",
+        "mainSkill": "Early maps. The caught companion is the main dealer and you walk along; movement speed is clear speed.",
+        "supports": "Keep the main supports. In forms where marked enemies take more companion damage, always mark bosses.",
+        "passivePriority": "Thicken Life and reduce damage taken with evasion, Deflection or Armour. Aim to not die in one hit.",
+        "gearPriority": "Elemental resistances 75%, Life, evasion and Deflection, companion damage, minion levels, movement speed.",
+        "replaceGear": "If low-tier maps kill you, armour; if clearing is slow, gear that helps the companion.",
+        "caution": "Check the companion's type and granted effects. The individual's mods are its strength, so hunting a good-mod individual takes farming.",
+        "transitionCondition": "Companion survival and your defense are stable in low-tier maps.",
         "nowActions": [
-          "Check elemental and chaos resistances",
-          "Watch the companion's survival and AI",
-          "Work out whether the shortfall is defense or companion damage"
+          "Check elemental resistances at 75%",
+          "Observe companion survival and AI",
+          "Tell apart defense and companion-damage shortages"
         ]
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "If you value single target, the source's Mighty Silverfist. Other unique companions also work, so choose by what you actually obtain and how manageable the AI is.",
-        "supports": "Progress from Red Maps to the per-stage Endgame setup. Do not mix in supports that do not fit the tame target.",
-        "passivePriority": "Follow the per-stage trees in the order Red Maps, then Endgame.",
-        "gearPriority": "Companion damage, minion attack speed, minion gem levels, ES, Evasion, defense, resistances.",
-        "replaceGear": "Make the later ES transition one piece at a time while keeping resistances and actual defense.",
-        "caution": "A Rare Werewolf with Haste and similar are candidates, but check the abilities of the individual you obtained before adopting it.",
-        "transitionCondition": "The companion's role, supports and the purpose of the defense transition are clear.",
+        "mainSkill": "Scale the companion and start hunting a stronger individual (a unique beast with strong mods).",
+        "supports": "Keep the main supports; do not mix supports that do not fit the tamed target.",
+        "passivePriority": "Thicken the defense and Spirit base. Do not take Idolatry yet.",
+        "gearPriority": "Sylvan's Effigy is the top offhand candidate, around Lv78 to equip and needing both Dexterity and Intelligence. Check attributes before buying. Until then, a rare sceptre with minion levels and Spirit is enough.",
+        "replaceGear": "Cover attribute fixes with rings, amulet and belt.",
+        "caution": "Sylvan's Effigy lets you bring multiple different companions. Unlock it once attributes suffice.",
+        "transitionCondition": "Companion role, supports and defense purpose are clear.",
         "nowActions": [
-          "Check the companion's abilities on the actual individual",
-          "Follow the per-stage Red Maps tree",
-          "Make the ES transition one piece at a time"
+          "Hunt a strong-mod individual",
+          "Gather Dexterity and Intelligence fixes",
+          "Check Sylvan's Effigy equip requirements"
         ]
       },
       {
-        "label": "Endgame",
-        "mainSkill": "In the source's Endgame version, the Mighty Silverfist is the candidate for single target. In other setups such as the Zoo version, arrange support, defense and positioning around the companion you adopted.",
-        "supports": "Choose the source setup for the Endgame or Zoo stage and match it to the tame target and gear assumptions.",
-        "passivePriority": "Do not mix Endgame and Zoo; use the per-stage tree you chose as the base and adjust for missing defense.",
-        "gearPriority": "Companion damage, minion attack speed, minion gem levels, ES, Evasion / Deflection, resistances.",
-        "replaceGear": "Do not use fixed prices or DPS; only update pieces that address a shortfall for you or your companion.",
-        "caution": "Do not treat the Mighty Silverfist as the only correct answer for every situation. The companion's body-blocking and AI remain weaknesses. Check single-target damage and ease of use while clearing separately.",
-        "transitionCondition": "Once finished, improve companion damage, your own defense and AI countermeasures one item at a time.",
+        "label": "Endgame Complete",
+        "mainSkill": "The finished form is a strong individual companion plus bear plus marks, hunting strong map unique beasts as well.",
+        "supports": "Raise quality and supports in priority order. The main skill stays Tame Beast to the end.",
+        "passivePriority": "Take the fourth trial's Idolatry only after idols fill the gear sockets. Candidates include Primate Idol (allies in your presence deal increased damage) and Hawk Idol (companion attack speed).",
+        "gearPriority": "A main-hand weapon with high physical damage, Sylvan's Effigy, minion levels, Life, resistances, movement speed. Jewels: minion damage, companion damage, Life, resistances.",
+        "replaceGear": "Update only slots that help you or the companion, without fixed prices or DPS.",
+        "caution": "Taking Idolatry with runes still socketed collapses resistances and you start dying suddenly. Wait until idols are ready.",
+        "transitionCondition": "After completion, improve companion damage, your defense and AI handling one at a time.",
         "nowActions": [
-          "Decide on the Endgame or Zoo direction",
-          "Check your own and your companion's shortfalls separately",
-          "Adjust AI and positioning in actual combat"
+          "Socket idols, then take Idolatry",
+          "Keep hunting a strong individual companion",
+          "Adjust AI and positioning in real fights"
         ]
       }
     ],
     "gearPriorities": [
-      "Weapon for the first half of leveling (until the Act 3 switch): increased / added physical damage, accuracy and critical strike chance on the spear. Gloves and rings take added damage (PoE Vault).",
-      "Weapon after the switch: Sceptre + shield. On the sceptre, prioritize '+ levels to minion skills' and 'Allies in your Presence deal increased Damage' (Maxroll 0.5.5).",
-      "Helmet and amulet: + levels to minion skills. Start looking for the helmet and sceptre from Act 2 (PoE Vault).",
-      "Shield, chest, gloves, boots: maximum Life and resistances. PoE Vault's Endgame version is Evasion-based, and aims for 'gain Deflection equal to a portion of your Evasion' on gloves and boots.",
-      "Boots: movement speed.",
-      "At the start of mapping: secure 75% elemental resistances (chaos resistance is good to have). When you change gear, do not drop below the resistance caps or required attributes (Maxroll / PoE Vault).",
-      "Endgame main hand: with the ascendancy The Mórrigan's Balance, the main-hand weapon's damage is added to the companion, so use the unique Tyranny's Grip (or Trenchtimbre for a more durable option) upgraded with a Verisium Anvil. The build also works without uniques (Maxroll 0.5.5).",
-      "Rings and belt: Breach-crafted minion mods are also effective, but meet required attributes and resistances first (PoE Vault)."
+      "Main-hand weapon (top priority): 1) the physical damage value itself 2) physical damage % 3) attack speed. It is not for hitting yourself; The Mórrigan's Balance passes it to the companion. Judge by raw physical damage, not displayed DPS.",
+      "Offhand (sceptre / shield): 1) minion skill levels 2) Spirit 3) Life and resistances. Sylvan's Effigy (around Lv78, needs Dexterity and Intelligence) is the top candidate, but a rare sceptre is enough until then.",
+      "Helmet: 1) minion skill levels 2) Life 3) resistances 4) evasion / energy shield. Stashing minion-level helmets before the swap makes the Act 3 swap easier.",
+      "Chest: 1) Life 2) evasion / energy shield values 3) resistances. Boots put movement speed first. Gloves: Life, resistances, attribute fixes.",
+      "Rings, amulet and belt: 1) Life 2) resistances 3) attribute fixes 4) Spirit. Fill elemental resistances to 75%. If taking Idolatry, sockets hold idols, not runes. Jewels: minion damage, companion damage, Life, resistances. Buying order: weapon physical damage, minion levels, resistances and Life, Sylvan's Effigy."
     ],
     "sources": [
       {
-        "name": "Mobalytics: Spirit Walker Beast Master 0.5.5",
-        "url": "https://mobalytics.gg/poe-2/builds/spirit-walker-beast-master",
-        "checkedAt": "2026-09-27",
-        "type": "Verified overseas leveling / Endgame guide"
+        "name": "Mobalytics: Kripp's BIG MONKEE Tame Beast Spirit Walker (1.0)",
+        "url": "https://mobalytics.gg/poe-2/builds/big-monkee-tame-beast-spirit-walker?weaponSet=set2&ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId,1",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas leveling and Endgame guide"
       },
       {
-        "name": "Mobalytics: Zoo Companion Huntress",
-        "url": "https://mobalytics.gg/poe-2/builds/companion-huntress-league-starter",
-        "checkedAt": "2026-09-07",
-        "type": "Overseas leveling guide"
+        "name": "Mobalytics: AoElena's Boss Baddie Zoo (Spiritwalker) (1.0)",
+        "url": "https://mobalytics.gg/poe-2/builds/aoelena-s-spiritwalker-boss-tamer",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas Endgame guide"
       },
       {
-        "name": "Maxroll: Companion Spirit Walker Build Guide",
-        "url": "https://maxroll.gg/poe2/build-guides/companion-spirit-walker-build-guide",
-        "checkedAt": "2026-11-23",
-        "type": "Overseas Endgame guide (patch 0.5.5, updated September 17, 2026)"
+        "name": "Worst Guides Ever: Spirit Walker Beast Master Build (setup summary)",
+        "url": "https://worstguidesever.com/poe2-spirit-walker-beast-master-build/",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas setup summary"
       },
       {
-        "name": "PoE Vault: Spiritwalker Companion Leveling Build",
-        "url": "https://www.poe-vault.com/poe2/huntress/spirit-walker/companion-leveling-build",
-        "checkedAt": "2026-11-23",
-        "type": "Overseas leveling guide (for 0.5, updated May 30, 2026)"
-      },
-      {
-        "name": "PoE Vault: Spiritwalker Boss Companion Endgame Build",
-        "url": "https://www.poe-vault.com/poe2/huntress/spirit-walker/tamed-boss-beast-build-guide",
-        "checkedAt": "2026-11-23",
-        "type": "Overseas Endgame guide (for 0.5)"
-      },
-      {
-        "name": "Odealo: Tame Unique Beast Spirit Walker POE 2 Build",
-        "url": "https://odealo.com/articles/tame-unique-beast-spirit-walker-poe-2-build",
-        "checkedAt": "2026-11-23",
-        "type": "Overseas Endgame guide (a setup built around the Mighty Silverfist. For 0.5.0, created June 4, 2026. PROS/CONS format)"
-      },
-      {
-        "name": "Gamerch: Companion Spirit Walker gems and skills",
-        "url": "https://gamerch.com/poe2/988238",
-        "checkedAt": "2026-11-23",
-        "type": "Japanese strategy reference (updated September 18, 2026. Referenced for strengths / weaknesses and recommended gear)"
+        "name": "Official patch notes: Content Update 1.0.0",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-14",
+        "type": "Official patch notes"
       }
     ],
     "status": "verified",
-    "audience": "Players who want a companion as their main damage dealer and can enjoy a major setup change partway through leveling",
+    "audience": "Players who want a companion as the main damage dealer and enjoy a big mid-leveling setup change",
     "ratingEvidence": {
       "checkedAt": "2026-09-28",
       "beginner": {
@@ -233,7 +207,7 @@
         "score": 3,
         "verifiedChecks": {
           "moderateOperation": {
-            "basis": "Maxroll (0.5.5, updated September 17, 2026) states in its introduction: 'a very simple playstyle where you can sit back and let your minions do the job for you'",
+            "basis": "Maxroll (previous patch, updated September 17, 2026) states in its introduction: 'a very simple playstyle where you can sit back and let your minions do the job for you'",
             "source": "https://maxroll.gg/poe2/build-guides/companion-spirit-walker-build-guide"
           },
           "noDodgeRequirement": {
@@ -249,7 +223,7 @@
         "source": "https://odealo.com/articles/tame-unique-beast-spirit-walker-poe-2-build",
         "sourceName": "Odealo: Tame Unique Beast Spirit Walker POE 2 Build",
         "checkedAt": "2026-09-28",
-        "note": "The PROS list high damage with an emphasizing word. The source is for 0.5.0 (created June 4, 2026) and is a setup built around the Mighty Silverfist."
+        "note": "The PROS list high damage with an emphasizing word. The source is for previous patch (created June 4, 2026) and is a setup built around the Mighty Silverfist."
       },
       "defense": {
         "score": 3,
@@ -303,6 +277,10 @@
       {
         "date": "2026-12-12",
         "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+      },
+      {
+        "date": "2026-12-14",
+        "summary": "Rewritten for 1.0: order of acquisition, Act-by-Act leveling steps and gear priorities cross-checked against 1.0 overseas guides and the official patch notes, built around the Act 3 companion swap and weapon damage. Actual-play checking is still to come and the status display is unchanged."
       }
     ]
   },
