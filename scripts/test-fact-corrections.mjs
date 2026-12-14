@@ -131,7 +131,7 @@ for(const record of stageAudit.records){
 const site=await read('data/site.json');
 assert.equal(site.latestPatch,'1.0.0');
 assert.equal(site.latestPatchSource,'https://pathofexile2.com/community/post/683');
-assert.equal(by('monk-whirling-assault').updatedAt,'2026-12-14');
+assert.equal(by('monk-whirling-assault').updatedAt,'2026-12-15');
 console.log('PASS: six selected-stage records, one corrected attribution, patch freshness and preserved historical dates');
 
 const discovery=await read('data/discovery.json');

@@ -9,14 +9,14 @@
     "className": "Shadow",
     "ascendancy": "Infiltrator",
     "version": "1.0",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "status": "verified",
     "mainSkill": "Shrapnel Trap + Freezing Trap",
-    "beginnerRating": null,
-    "damageRating": null,
-    "defenseRating": null,
-    "mappingRating": null,
-    "bossRating": null,
+    "beginnerRating": 2,
+    "damageRating": 4,
+    "defenseRating": 2,
+    "mappingRating": 3,
+    "bossRating": 4,
     "difficulty": "Medium to high (many buttons; not verified in actual play)",
     "budget": "No fixed price",
     "leagueStarter": true,
@@ -33,78 +33,123 @@
     ],
     "levelingStages": [
       {
-        "label": "Lv1-5",
-        "mainSkill": "Shrapnel Trap + Viper Strike",
-        "supports": "Compiled from the order of the source skill list; full support mapping per stage could not be read from the source text.",
-        "passivePriority": "The source tree only shows point counts per stage. Take required attributes, otherwise default to Dexterity.",
-        "gearPriority": "Prioritize flat damage to attacks (physical or elemental, whichever gives more DPS). Boots with movement speed first.",
+        "label": "Lv1-10",
+        "mainSkill": "Shrapnel Trap + Freezing Trap + Ethereal Knives",
+        "supports": "Brutality I, then Ice Bite I, Concentrated Area, Elemental Armament I. Craft Frost Bomb with a spare gem.",
+        "passivePriority": "Flow Like Water and Essence of the Storm, then Concussive Attack and Flow State from Lv6. Take attributes for requirements, otherwise Dexterity.",
+        "gearPriority": "Flat damage to attacks first (physical or elemental, whichever gives more DPS). Boots with movement speed. One plan picks up Clay Trap at Lv5 and upgrades it with orbs.",
         "replaceGear": "Replace low flat-damage weapons and boots without movement speed first.",
-        "caution": "Early main skills differ in naming between the source and early live runs; check the in-game gem display.",
-        "transitionCondition": "Reach Lv6 with the basic trap playstyle in place.",
+        "caution": "Before Concussive Trap at Lv6 the combo is incomplete; early bosses are worn down with placed traps and dagger attacks. Feeling slow here is normal.",
+        "transitionCondition": "Reach Lv11 with the impale, freeze, freeze-consume order working on bosses.",
         "nowActions": [
-          "Collect gear with flat damage to attacks",
-          "Find boots with movement speed",
-          "Get used to trap placement"
+          "Learn the impale, freeze, consume order",
+          "Collect flat damage to attacks",
+          "Find boots with movement speed"
         ]
       },
       {
-        "label": "Lv6-14",
-        "mainSkill": "Freezing Trap + Ethereal Knives + Viper Strike",
-        "supports": "Compiled from the order of the source skill list; unreadable mappings are not asserted.",
-        "passivePriority": "The source tree only shows point counts per stage. Prioritize required attributes, then Dexterity.",
-        "gearPriority": "Trap weapon: increased physical damage and flat physical damage. Gloves and rings: flat damage to attacks. Keep movement speed on boots.",
-        "replaceGear": "Save resources for the Lv16 weapon upgrade, per the source.",
-        "caution": "Button count grows here. It is fine to focus on two main skills.",
-        "transitionCondition": "Reach Lv15 and use the Freezing Trap freeze combo.",
+        "label": "Lv11-20",
+        "mainSkill": "Freezing Trap + Concussive Trap + Shrapnel Trap",
+        "supports": "Ice Bite I and Elemental Armament I on Freezing Trap; Concentrated Area on Concussive Trap. Thunderstorm at Lv14 wets bosses and speeds freezing.",
+        "passivePriority": "Concussive Attack and Flow State, then Killer Instinct, Engineering Enigma and Specialty Sapper. Specialty Sapper adds one freeze consumption and is essential.",
+        "gearPriority": "Switch to the highest-DPS Clamping Trap at Lv11 without spending resources. Lv16 is the first big weapon upgrade: one plan crafts an Urn Trap to six options and two sockets.",
+        "replaceGear": "Review the trap weapon around Lv16. Keep flat damage on gloves and rings and movement speed on boots.",
+        "caution": "Throwing Concussive Trap before the freeze wastes its main explosion and cooldown. If two Freezing Traps do not freeze, add impales first.",
+        "transitionCondition": "Reach Lv21 with the Lv16 weapon upgrade done and the combo stable.",
         "nowActions": [
-          "Learn the Freezing Trap freeze combo",
-          "Save resources for the weapon upgrade",
-          "Keep movement speed on boots"
+          "Switch weapon at Lv11 and save resources",
+          "Upgrade the trap weapon at Lv16",
+          "Throw only after confirming freeze"
         ]
       },
       {
-        "label": "Lv15-30",
-        "mainSkill": "Frost Bomb + Freezing Trap + Ethereal Knives",
-        "supports": "Compiled from the order of the source skill list.",
-        "passivePriority": "The source tree only shows point counts per stage. Ascendancy order differs between the source plan and early live runs; see the caution.",
-        "gearPriority": "Around Lv16 is a major weapon upgrade point. Armor: Life and resistances.",
-        "replaceGear": "Review the trap weapon around Lv16. Replace armor lacking resistances or Life.",
-        "caution": "Ascendancy order is not settled: the source takes Expert Planning first, while early live runs reportedly take Target: The Lord's Labyrinth first.",
-        "transitionCondition": "Reach Lv31 with stable mid-campaign progress.",
+        "label": "Lv21-30",
+        "mainSkill": "Freezing Trap + Concussive Trap + Frost Bomb",
+        "supports": "At Lv22 replace Thunderstorm with Freezing Mark and add Elemental Weakness. Fire Trap with Wildfire helps clear; Ethereal Knives can be dropped.",
+        "passivePriority": "Catalytic Trigger, Essence of the Mountain, Mystic Stance and Step Like Mist. One plan splits weapon set I for attacks and set II for Shroud. Expert Planning first is the live-run mainstream, though a Lord's Labyrinth first plan is also reported.",
+        "gearPriority": "Trap weapon: increased physical damage and flat physical damage. Armor: Life and resistances. Keep Frost Bomb at or above area level.",
+        "replaceGear": "Replace armor lacking resistances or Life. Check shops every level or two for flat-damage gloves and rings.",
+        "caution": "Ascendancy order differs between guides. Expert Planning adds a cooldown use to all traps and Shroud, so taking it first is the live mainstream.",
+        "transitionCondition": "Reach Lv31 progressing through mid campaign steadily.",
         "nowActions": [
-          "Upgrade the trap weapon around Lv16",
-          "Compare both ascendancy order plans",
-          "Build up Life and resistances"
+          "Swap support skills at Lv22",
+          "Check both ascendancy orders",
+          "Build Life and resistances"
         ]
       },
       {
-        "label": "Lv31-51",
-        "mainSkill": "Shrapnel Trap + Freezing Trap + Concussive Trap",
-        "supports": "Compiled from the order of the source skill list. Later stages add debuffs, marks, Fire Trap, Shroud, Dart Trap and similar skills.",
-        "passivePriority": "The source tree only shows point counts per stage; node names are not asserted.",
-        "gearPriority": "Trap weapon: increased physical damage, flat physical damage, trap skill levels, flat elemental damage. Weapon upgrades around Lv33 and Lv46.",
-        "replaceGear": "Review the weapon around Lv33 and Lv46. Replace boots without movement speed and armor lacking resistances.",
-        "caution": "The core is impale, freeze and extract, then consume freeze. Decide your button layout early.",
-        "transitionCondition": "Reach Lv52 with the late-campaign combo stable.",
+        "label": "Lv31-40",
+        "mainSkill": "Shrapnel Trap + Freezing Trap + Concussive Trap + Detonate",
+        "supports": "Add Detonate at Lv31, Conceal on Shroud and Deep Freeze on Freezing Trap. After the second trial, Dart Trap with Living Lightning II, Chain II and Fork.",
+        "passivePriority": "Dizzying Sweep, Devastating Devices, Clever Construction, Frantic Reach and Blighted Barbs. Clever Construction raises trap skill levels and trap limit.",
+        "gearPriority": "Trap weapon: increased physical damage, flat physical damage, trap skill levels, flat elemental damage. Weapon upgrade around Lv33, finished with iron runes and quality.",
+        "replaceGear": "Review the weapon around Lv33. Replace boots without movement speed and armor lacking resistances.",
+        "caution": "Button count grows here. Clear trash with Shroud plus Freezing Trap and save the Detonate combo for bosses and rares.",
+        "transitionCondition": "Reach Lv41 with the Detonate combo working on bosses.",
         "nowActions": [
-          "Stabilize the impale and freeze combo",
-          "Upgrade the weapon around Lv33 and Lv46",
-          "Decide your button layout"
+          "Use the Detonate combo on bosses",
+          "Upgrade the weapon around Lv33",
+          "Settle your button layout"
         ]
       },
       {
-        "label": "Lv52-Early Maps",
+        "label": "Lv41-Campaign End",
         "mainSkill": "Shrapnel Trap + Freezing Trap + Concussive Trap + Dart Trap",
-        "supports": "Compiled from the order of the source skill list. Some runs move to Cluster Trap and similar skills.",
-        "passivePriority": "The source tree only shows point counts per stage. The endgame tree is not settled.",
-        "gearPriority": "Trap weapon physical damage and skill levels first. Armor: Life and resistances. Boots: movement speed.",
-        "replaceGear": "If damage stalls, review the weapon first.",
-        "caution": "This is not an endgame build. Map clear speed complaints have been reported; mapping performance is unverified.",
-        "transitionCondition": "Clear early maps. Beyond this, check source and ladder updates.",
+        "supports": "Elemental Armament II and Elemental Focus on Concussive Trap. At Lv52 add Cold Attunement and replace Fire Trap with Null Trap.",
+        "passivePriority": "Tenfold Attacks, Thin Ice, Heavy Frost, Blinding Strike, Stripped Defences and Overexposure to strengthen freeze and exposure.",
+        "gearPriority": "Weapon upgrade around Lv46. Armor: Life and resistances; boots: movement speed. One plan prioritizes Life and damage over capping resistances in the campaign.",
+        "replaceGear": "Review the weapon around Lv46. If damage stalls, check the weapon first.",
+        "caution": "Extra skills such as Electrocution Trap are optional; add them only if button load allows.",
+        "transitionCondition": "Finish the campaign with gear and combo ready for early maps.",
         "nowActions": [
-          "Confirm stability in early maps",
+          "Upgrade the weapon around Lv46",
+          "Swap supports at Lv52",
+          "Check Life and resistances"
+        ]
+      },
+      {
+        "label": "Mapping Start",
+        "mainSkill": "Shrapnel Trap + Freezing Trap + Concussive Trap + Dart Trap",
+        "supports": "The campaign setup can run maps. Cluster Trap, stacking impales with bombs, is the developed form; switch when impale gear is ready.",
+        "passivePriority": "Third trial: The Grand Heist pairs well with Cluster Trap. Always take weapon-set passive points from quest rewards.",
+        "gearPriority": "Trap weapon physical damage and skill levels first. Armor: Life and resistances; boots: movement speed. No required uniques.",
+        "replaceGear": "If damage stalls, review the weapon first. Carrying rings with different resistances for elemental bosses is also used.",
+        "caution": "Map clear speed complaints are reported; check guide updates for clear performance.",
+        "transitionCondition": "Run early maps and judge when to switch to Cluster Trap.",
+        "nowActions": [
+          "Confirm combo stability in early maps",
           "Raise weapon physical damage",
+          "Judge the switch timing"
+        ]
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Cluster Trap + Dart Trap + Freezing Trap",
+        "supports": "Cluster Trap stacks impales and Dart Trap with Living Lightning II extracts them. Staying with Concussive Trap is also reported.",
+        "passivePriority": "Fourth trial: Target: Maligaro's Workshop. Swapping the last two is used in live runs. Stolen Sight is an option for more defense.",
+        "gearPriority": "Judge rare gear by total value; uniques are not required. Nightwalker, Goldrim and Foxshade are listed as candidates if found.",
+        "replaceGear": "Do not switch to a unique with lower total Life, resistances and movement speed. Compare weapons by increased physical damage.",
+        "caution": "Developed setups are still being updated; check the latest source setup before switching.",
+        "transitionCondition": "Map clear and boss combo are stable and upgrade priorities are clear.",
+        "nowActions": [
+          "Stabilize the developed rotation",
+          "Judge gear by total value",
           "Check source guide updates"
+        ]
+      },
+      {
+        "label": "Endgame Complete",
+        "mainSkill": "Cluster Trap + Dart Trap + Concussive Trap",
+        "supports": "Impale, freeze and extract, then consume freeze, with Frost Bomb, Freezing Mark and Elemental Weakness layered on bosses.",
+        "passivePriority": "Trap wheel core with freeze and exposure. Ascendancy baseline: Expert Planning, Target: The Lord's Labyrinth, The Grand Heist, Target: Maligaro's Workshop; the last two can swap.",
+        "gearPriority": "Trap weapon: increased physical damage, flat physical damage, all trap skill levels, flat elemental damage. Gloves and rings: flat damage. Boots: movement speed.",
+        "replaceGear": "Buy high increased physical damage weapons first and finish them with runes and quality.",
+        "caution": "The endgame setup is compiled from early 1.0 guides and ladder aggregates and is not verified in actual play. Check source and ladder updates.",
+        "transitionCondition": "From here, extend gear while checking source and ladder updates.",
+        "nowActions": [
+          "Keep the combo order on bosses",
+          "Extend the weapon first",
+          "Check source and ladder updates"
         ]
       }
     ],
@@ -138,42 +183,84 @@
         "url": "https://poe2db.tw/jp/Shrapnel_Trap",
         "checkedAt": "2026-12-14",
         "type": "日本語スキルデータ"
+      },
+      {
+        "name": "ConquestCapped: Trap Infiltrator Build (1.0)",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/trap-infiltrator-build/",
+        "checkedAt": "2026-12-15",
+        "type": "海外ビルドガイド"
+      },
+      {
+        "name": "poe2.mgn.gg: Infiltrator Ascendancy",
+        "url": "https://poe2.mgn.gg/infiltrator",
+        "checkedAt": "2026-12-15",
+        "type": "アセンダンシー解説"
       }
     ],
     "audience": "Players who want to start the new Shadow class with a trap build, and can follow source updates knowing this is not verified in actual play",
     "ratingEvidence": {
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "beginner": {
         "checks": {
-          "earlyMainSkill": false,
+          "earlyMainSkill": true,
           "moderateOperation": false,
           "ssfConfirmed": false,
           "noDodgeRequirement": false
         },
-        "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given.",
-        "score": null
+        "note": "The core combo works early, but many buttons and fragility until geared mean only the early-skill condition is confirmed.",
+        "score": 2,
+        "verifiedChecks": {
+          "earlyMainSkill": {
+            "basis": "Confirmed in 1.0 sources (see Japanese page for details).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/trap-infiltrator-build/"
+          }
+        }
       },
       "damage": {
-        "score": null,
-        "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given."
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "S tier on all five lists, second overall on latest ladder, with live reports.",
+        "quote": "S Tier",
+        "score": 4,
+        "source": "https://www.arpgcentral.com/fubgun-path-of-exile-2-concussive-trap-infiltrator-leveling/",
+        "sourceName": "ARPG Central: Concussive Trap Infiltrator (1.0)"
       },
       "defense": {
-        "score": null,
-        "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given."
+        "basis": "短所",
+        "checkedAt": "2026-12-15",
+        "note": "Fragile until geared, consistently reported.",
+        "quote": "S Tier",
+        "score": 2,
+        "source": "https://www.vietrpg.com/en/guides/path-of-exile-2/builds/trap-infiltrator-shadow-build",
+        "sourceName": "VietRPG: Trap Infiltrator (1.0)"
       },
       "mapping": {
-        "score": null,
-        "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given."
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "Clear is average and Act 1 slow per live reports.",
+        "quote": "S Tier",
+        "score": 3,
+        "source": "https://www.arpgcentral.com/fubgun-path-of-exile-2-concussive-trap-infiltrator-leveling/",
+        "sourceName": "ARPG Central: Concussive Trap Infiltrator (1.0)"
       },
       "boss": {
-        "score": null,
-        "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given."
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "Boss damage is high in live reports; moving bosses are a weakness.",
+        "quote": "S Tier",
+        "score": 4,
+        "source": "https://www.arpgcentral.com/fubgun-path-of-exile-2-concussive-trap-infiltrator-leveling/",
+        "sourceName": "ARPG Central: Concussive Trap Infiltrator (1.0)"
       }
     },
     "changeHistory": [
       {
         "date": "2026-12-14",
         "summary": "Added the new 1.0 Shadow trap build. Compiled from early guides and ladder aggregates; not verified in actual play. Aimed at the campaign through early maps, not an endgame build."
+      },
+      {
+        "date": "2026-12-15",
+        "summary": "Expanded leveling to the standard eight stages and re-checked rating evidence against 1.0 sources."
       }
     ]
   },

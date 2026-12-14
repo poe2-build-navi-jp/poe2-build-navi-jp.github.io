@@ -409,7 +409,7 @@ for (const build of builds) {
   }
   assert(!page.includes('<!-- review-schema:start -->'), `${build.id}: legacy score must not be exposed as Review structured data`);
   assert(!/<span class="rating-meter"/.test(page), `${build.id}: editorial score meter remains`);
-  assert(page.includes('原典で長所として紹介') || page.includes('原典で弱点として紹介') || page.includes('原典の記述を確認中'), `${build.id}: qualitative evidence missing`);
+  assert(page.includes('原典で長所として紹介') || page.includes('原典で弱点として紹介') || page.includes('原典の記述を確認中') || page.includes('原典に長所と弱点の両方'), `${build.id}: qualitative evidence missing`);
 
 }
 // Resource references must not point into folders omitted from the published Pages artifact.

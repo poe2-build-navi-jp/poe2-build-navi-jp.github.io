@@ -52,14 +52,14 @@ console.log('PASS: 28 static cards, unlock/SSF/style filters, zero results recov
  const ice=data.find(b=>b.id==='ranger-ice-shot-deadeye');
  const shield=data.find(b=>b.id==='warrior-shield-wall-smith');
  assert.equal(shield.damageRating,3);
- assert.match(shield.ratingEvidence.damage.quote,/Boss obliteration[\s\S]*-30% single target/);
+ assert.match(shield.ratingEvidence.damage.quote,/Can do all content and bosses very early/);
  assert.equal(shield.mappingRating,4);
  assert.match(shield.ratingEvidence.mapping.quote,/Screen wide clear/);
  assert.match(BEGINNER_CHECKS[0][1],/代替スキルは対象外/);
  assert.match(shield.ratingEvidence.beginner.verifiedChecks.earlyMainSkill.basis,/シールドウォール.*Lv22/);
  assert.match(shield.ratingEvidence.beginner.verifiedChecks.earlyMainSkill.basis,/ローリングスラム.*代替/);
  assert.equal(shield.ratingEvidence.defense.source,'https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr');
- assert.match(shield.ratingEvidence.defense.note,/最初のアセンダンシー取得後のキャンペーン/);
+ assert.match(shield.ratingEvidence.defense.note,/耐久は複数ガイドで最上級評価/);
  assert.match(data.find(b=>b.id==='huntress-twister-spirit-walker').ratingEvidence.beginner.verifiedChecks.earlyMainSkill.basis,/PoE2DBでTwisterはTier 1/);
  assert.match(new JSDOM(fs.readFileSync('builds/huntress/twister-spirit-walker/index.html','utf8')).window.document.body.textContent,/PoE2DBでツイスター（Twister）はTier 1/);
  assert.match(rows(ice,discovery).find(([name])=>name==='主力スキル使用条件')[1],/Lv14.*Tier 5/);

@@ -2305,54 +2305,81 @@
     ],
     "stages": [
       {
-        "label": "Lv1〜5",
-        "mainSkill": "シュラプネルトラップ（Shrapnel Trap）＋ヴァイパーストライク（Viper Strike）",
-        "supports": "原典のスキル一覧の並びによる整理で、段階ごとの全サポート対応は原典テキストからは読み取れていません。",
-        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみで、ノード名は読み取れていません。必要な能力値を取り、不要なら器用さを既定で取る案が原典にあります。",
-        "gearPriority": "攻撃への固定ダメージ（物理・属性のどちらでもDPSが高いもの）を最優先。ブーツは移動速度付きを最優先。",
-        "caution": "序盤の主力は原典と開始後実走で表記が揺れるため、ゲーム内のジェム表示で確認してください。",
-        "transitionCondition": "Lv6到達。トラップを置いて戦う基本の形ができていること。"
+        "label": "Lv1〜10",
+        "mainSkill": "シュラプネルトラップ（Shrapnel Trap）＋フリージングトラップ（Freezing Trap）＋エセリアルナイフ（Ethereal Knives）",
+        "supports": "ブルータリティ I（Brutality I）→アイスバイト I（Ice Bite I）→コンセントレイテッドエリア（Concentrated Area）→エレメンタルアーマメント I（Elemental Armament I）の順が目安。余ったジェムでフロストボム（Frost Bomb）も作ります。",
+        "passivePriority": "Flow Like Water、Essence of the Stormから素直に伸ばし、Lv6以降はConcussive Attack、Flow Stateへ。能力値は装備の要求値に合わせ、迷ったら器用さ。",
+        "gearPriority": "攻撃への固定ダメージ（物理・属性のどちらでもDPSが高いもの）を最優先。ブーツは移動速度付き。Lv5で赤の谷の武器ラックからクレイ・トラップを拾い、変転・増強のオーブで強化する案があります。",
+        "caution": "Lv6でコンカッシブトラップ（Concussive Trap）が入るまでは連携が未完成で、序盤ボスは置き罠とダガーの通常攻撃で削る形になります。遅く感じても異常ではありません。",
+        "transitionCondition": "Lv11到達。串刺し→凍結→凍結消費の順番でボス戦の型が使えていること。"
       },
       {
-        "label": "Lv6〜14",
-        "mainSkill": "フリージングトラップ（Freezing Trap）＋エセリアルナイフ（Ethereal Knives）＋ヴァイパーストライク（Viper Strike）",
-        "supports": "原典のスキル一覧の並びによる整理です。対応が読み取れない箇所は断定しません。",
-        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみです。必要な能力値を優先し、残りは器用さ寄りの案です。",
-        "gearPriority": "トラップ武器は物理ダメージ増加と固定物理ダメージを優先。手袋・指輪は攻撃への固定ダメージ、ブーツは移動速度を維持。",
-        "caution": "ボタン数が増える区間です。無理に全スキルを使い分けず、主力2つに絞っても進められます。",
-        "transitionCondition": "Lv15到達。フリージングトラップで凍結させる連携が使えていること。"
+        "label": "Lv11〜20",
+        "mainSkill": "フリージングトラップ（Freezing Trap）＋コンカッシブトラップ（Concussive Trap）＋シュラプネルトラップ（Shrapnel Trap）",
+        "supports": "フリージングトラップにアイスバイト I、エレメンタルアーマメント I。コンカッシブトラップにコンセントレイテッドエリア。Lv14でサンダーストーム（Thunderstorm）を入れるとボスを濡らして凍結が速くなります。",
+        "passivePriority": "Concussive Attack、Flow Stateを土台に、Killer Instinct、Engineering Enigma、Specialty Sapperへ。Specialty Sapperは凍結の消費回数を1回増やす必須ノードです。",
+        "gearPriority": "Lv11で店売り・ドロップで最もDPSの高いクランピング・トラップへ乗り換え、ここには資源を使いません。Lv16が最初の大きな武器更新点で、アーン・トラップを6オプション・2ソケットまで仕上げる案があります。",
+        "caution": "凍結を確認する前にコンカッシブトラップを投げると本命の爆発が出ず、クールダウンだけが無駄になります。フリージングトラップ2つで凍らなければ串刺しを追加してください。",
+        "transitionCondition": "Lv21到達。Lv16の武器更新を済ませ、凍結してから投げる連携が安定していること。"
       },
       {
-        "label": "Lv15〜30",
-        "mainSkill": "フロストボム（Frost Bomb）＋フリージングトラップ（Freezing Trap）＋エセリアルナイフ（Ethereal Knives）",
-        "supports": "原典のスキル一覧の並びによる整理です。",
-        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみです。アセンダンシーは原典案と実走主流で順序が分かれるため、本文の注意書きを確認してください。",
-        "gearPriority": "Lv16付近が武器の大きな更新点とされています。防具はライフと耐性を優先。",
-        "caution": "アセンダンシー取得順は確定していません。原典案はExpert Planning先行、開始後実走の主流はTarget: The Lord's Labyrinth先行と報じられています。",
+        "label": "Lv21〜30",
+        "mainSkill": "フリージングトラップ（Freezing Trap）＋コンカッシブトラップ（Concussive Trap）＋フロストボム（Frost Bomb）",
+        "supports": "Lv22でサンダーストームをフリージングマーク（Freezing Mark）に替え、エレメンタルウィークネス（Elemental Weakness）を追加。雑魚補助にファイアトラップ（Fire Trap）＋ワイルドファイア（Wildfire）。エセリアルナイフは外して構いません。",
+        "passivePriority": "Catalytic Trigger、Essence of the Mountain、Mystic Stance、Step Like Mist。武器セットIは攻撃側、武器セットIIはシュラウド側へ振り分ける案があります。アセンダンシーはExpert Planning先行が実走の主流ですが、Target: The Lord's Labyrinth先行の案も報じられています。",
+        "gearPriority": "トラップ武器は物理ダメージ増加と固定物理ダメージを優先。防具はライフと耐性、ブーツは移動速度。フロストボムのジェムレベルは今いるエリア以上に保ちます。",
+        "caution": "アセンダンシー取得順はガイドで分かれています。Expert Planningは全ての罠とシュラウドの使用回数を増やすため、最初に取る案が実走では主流です。",
         "transitionCondition": "Lv31到達。キャンペーン中盤を安定して進められていること。"
       },
       {
-        "label": "Lv31〜51",
-        "mainSkill": "シュラプネルトラップ（Shrapnel Trap）＋フリージングトラップ（Freezing Trap）＋コンカッシブトラップ（Concussive Trap）",
-        "supports": "原典のスキル一覧の並びによる整理です。後半は弱体・マーク系やファイアトラップ、シュラウド、ダートトラップ等を加える構成とされています。",
-        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみです。ノード名は断定しません。",
-        "gearPriority": "トラップ武器は物理ダメージ増加、固定物理ダメージ、トラップスキルレベル、固定元素ダメージの順で優先。武器更新の目安はLv33・46付近とされています。",
-        "caution": "串刺し→凍結・抽出→凍結消費の連携が軸です。操作が忙しくなるため、ボタン配置を先に決めてください。",
-        "transitionCondition": "Lv52到達。キャンペーン後半の連携が安定していること。"
+        "label": "Lv31〜40",
+        "mainSkill": "シュラプネルトラップ（Shrapnel Trap）＋フリージングトラップ（Freezing Trap）＋コンカッシブトラップ（Concussive Trap）＋デトネート（Detonate）",
+        "supports": "Lv31でデトネートを追加し、シュラウドにコンシール（Conceal）、フリージングトラップにディープフリーズ（Deep Freeze）。2回目の試練後はダートトラップにリビングライトニング II（Living Lightning II）、チェーン II（Chain II）、フォーク（Fork）。",
+        "passivePriority": "Dizzying Sweep、Devastating Devices、Clever Construction、Frantic Reach、Blighted Barbs。Clever Constructionはトラップスキルレベルと罠の上限を上げる必須ノードです。",
+        "gearPriority": "トラップ武器は物理ダメージ増加、固定物理ダメージ、トラップスキルレベル、固定元素ダメージの順。武器更新の目安はLv33付近で、鉄のルーンと品質まで仕上げます。",
+        "caution": "ボタンが増えて手が止まる区間です。雑魚はシュラウド＋フリージングトラップに絞り、デトネート連携はボスとレア敵だけに使うと操作量が半分になります。",
+        "transitionCondition": "Lv41到達。デトネート連携がボス戦で使えていること。"
       },
       {
-        "label": "Lv52〜序盤マップ",
+        "label": "Lv41〜キャンペーン終了",
         "mainSkill": "シュラプネルトラップ（Shrapnel Trap）＋フリージングトラップ（Freezing Trap）＋コンカッシブトラップ（Concussive Trap）＋ダートトラップ（Dart Trap）",
-        "supports": "原典のスキル一覧の並びによる整理です。クラスタートラップ等へ移る例も報じられています。",
-        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみです。エンドゲームのツリーは固まっていません。",
-        "gearPriority": "トラップ武器の物理ダメージとスキルレベルを優先。防具はライフ・耐性、ブーツは移動速度。",
-        "caution": "エンドゲーム完成形ではありません。マップ周回速度への不満が報じられており、周回性能は未確認です。",
-        "transitionCondition": "序盤マップを回せること。ここから先は原典とラダーの更新を確認してください。"
+        "supports": "コンカッシブトラップにエレメンタルアーマメント II、エレメンタルフォーカス。Lv52でコールドアチューンメント（Cold Attunement）を追加し、ファイアトラップをナルトラップ（Null Trap）に替える形が安定します。",
+        "passivePriority": "Tenfold Attacks、Thin Ice、Heavy Frost、Blinding Strike、Stripped Defences、Overexposureへ伸ばし、凍結と曝露を底上げします。",
+        "gearPriority": "武器更新の目安はLv46付近。防具はライフ・耐性、ブーツは移動速度。耐性はキャンペーン中に75%へ無理に揃えず、ライフと火力を優先する案があります。",
+        "caution": "エレクトロキューショントラップ等の追加は任意です。ボタン数が増えるため、余裕がある場合だけ入れてください。",
+        "transitionCondition": "キャンペーン終了。序盤マップへ入れる装備と連携が揃っていること。"
+      },
+      {
+        "label": "Mapping開始",
+        "mainSkill": "シュラプネルトラップ（Shrapnel Trap）＋フリージングトラップ（Freezing Trap）＋コンカッシブトラップ（Concussive Trap）＋ダートトラップ（Dart Trap）",
+        "supports": "キャンペーンの構成のままマップを回せます。クラスタートラップ（Cluster Trap）型は爆弾で串刺しを大量に重ねる発展形で、移行は串刺し型の装備が揃ったタイミングで構いません。",
+        "passivePriority": "3回目の試練はThe Grand Heist（串刺しの追加抽出と罠起動トーテム）がクラスタートラップ型と相性が良い選択です。クエスト報酬は武器セットパッシブポイントを常に取ります。",
+        "gearPriority": "トラップ武器の物理ダメージとスキルレベルを優先。防具はライフ・耐性、ブーツは移動速度。必須ユニークはありません。",
+        "caution": "マップ周回速度への不満が報じられており、周回性能はガイドの更新を確認してください。",
+        "transitionCondition": "序盤マップを回せること。クラスタートラップ型へ移るか判断できること。"
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "クラスタートラップ（Cluster Trap）＋ダートトラップ（Dart Trap）＋フリージングトラップ（Freezing Trap）",
+        "supports": "クラスタートラップで串刺しを重ね、ダートトラップとリビングライトニング IIで抽出する回しが発展形です。コンカッシブトラップ型のまま進める形も報じられています。",
+        "passivePriority": "4回目の試練はTarget: Maligaro's Workshop（串刺しのスペクトラル化と神経毒）。3回目と入れ替える形も実走で使われています。防御を厚くしたい場合はStolen Sightも候補です。",
+        "gearPriority": "レア装備の合計値で判断し、ユニークは必須ではありません。Nightwalker、Goldrim、Foxshade等は拾えた場合の候補としてガイドに挙がっています。",
+        "caution": "発展形の構成はガイドの更新が続いています。移行前に原典の最新構成を確認してください。",
+        "transitionCondition": "マップ周回とボス連携が安定し、装備更新の優先順位が判断できること。"
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "クラスタートラップ（Cluster Trap）＋ダートトラップ（Dart Trap）＋コンカッシブトラップ（Concussive Trap）",
+        "supports": "串刺し→凍結・抽出→凍結消費の連携を軸に、補助スキル（フロストボム、フリージングマーク、エレメンタルウィークネス）をボスへ重ねる形です。",
+        "passivePriority": "罠の輪を中心に凍結と曝露を伸ばした完成形です。アセンダンシーはExpert Planning、Target: The Lord's Labyrinth、The Grand Heist、Target: Maligaro's Workshopの順が基準で、後半2つは入れ替え可能です。",
+        "gearPriority": "トラップ武器は物理ダメージ増加、固定物理ダメージ、全トラップスキルレベル、固定元素ダメージ。手袋・指輪は固定ダメージ、ブーツは移動速度、防具はライフと耐性。",
+        "caution": "エンドゲーム完成形の構成は1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認です。原典とラダーの更新を確認してください。",
+        "transitionCondition": "ここから先は原典とラダーの更新を確認しながら装備を伸ばす段階です。"
       }
     ],
     "mainSkill": "シュラプネルトラップ＋フリージングトラップ",
     "path": "/builds/shadow/trap-infiltrator/",
-    "contentRevision": "8101961e92c3b53b"
+    "contentRevision": "2e12ffaea97f7fab"
   },
   {
     "id": "duelist-cyclone-bleed-master-at-arms",
@@ -2366,53 +2393,80 @@
     ],
     "stages": [
       {
-        "label": "Lv1〜21",
+        "label": "Lv1〜10",
         "mainSkill": "ブラッディドブレード（Bloodied Blade）＋チャージスラッシュ（Charged Slash）",
-        "supports": "原典ガイドの記載による整理です。Act 1でエンゲイジ、ヘモレージ、Intimidate（日本語名は英語名併記）を追加する案があります。",
-        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみで、ノード名は読み取れていません。物理ダメージとライフ寄りの案です。",
+        "supports": "ブラッディドブレードにレイジ I（Rage I）とラピッドアタック I（Rapid Attacks I）。エンゲイジ（Engage）にはマグニファイドエリア I（Magnified Area I）。Tier3ジェムでヘモレージ（Haemorrhage）とインティミデート（Intimidate）を追加する案があります。",
+        "passivePriority": "開始地点から下側へ進み、攻撃ダメージの小ノード、両手剣の範囲ノード、Overwhelmへ。能力値は装備の要求値に合わせます。",
         "gearPriority": "片手剣2本。物理ダメージを最優先し、武器更新を止めない。ブーツは移動速度。",
-        "caution": "ブラッディドブレードは長押しで構え（Ready Stance）に入る操作です。ゲーム内の説明で確認してください。",
-        "transitionCondition": "Lv22到達。サイクロンのジェムと能力値の条件を満たしていること。"
+        "caution": "ブラッディドブレードはパリィせずに使うと構え（Ready Stance）に入り、その状態のチャージスラッシュが強くなります。ゲーム内の説明で確認してください。",
+        "transitionCondition": "Lv11到達。構えからの回しが使えていること。"
       },
       {
-        "label": "Lv22〜30",
+        "label": "Lv11〜20",
+        "mainSkill": "ブラッディドブレード（Bloodied Blade）＋チャージスラッシュ（Charged Slash）＋パーフォレイト（Perforate）",
+        "supports": "Tier5ジェムでパーフォレイトとレンディングダッシュ（Rending Dash）が入ります。パーフォレイトにクレッシェンド I（Crescendo I）とマグニファイドエリア I、レンディングダッシュにコンセントレイテッドエリア（Concentrated Area）とブルータリティ I（Brutality I）。",
+        "passivePriority": "左側へ伸ばして近接ヒットでレイジを得るノードと、大きな両手武器ダメージのノードを取ります。1回目の試練はFormative YearsからPit Fighterを選び、Blood of the Arenaを得る案が主流です。",
+        "gearPriority": "片手剣2本の物理ダメージ更新を続け、サイクロン移行用の両手剣も探し始めます。ブーツは移動速度。",
+        "caution": "サイクロンはLv22前後で使えるようになります。移行条件はレベルではなく剣の強さです。",
+        "transitionCondition": "Lv21到達。1回目の試練を済ませ、出血の仕組みが使えていること。"
+      },
+      {
+        "label": "Lv21〜30",
         "mainSkill": "サイクロン（Cyclone）＋ヘラルドオブブラッド（Herald of Blood）",
-        "supports": "サイクロンにBurgeon I、Magnified Area I等がガイドに挙がっています。日本語名が確認できないサポートは英語名で書いています。",
-        "passivePriority": "初回試練でBlood of the Arena（英語名併記）を取得する案が原典にあります。物理ヒットが出血（Blood Loss）を起こす仕組みです。",
-        "gearPriority": "両手剣へ移行。物理ダメージ、ライフ、耐性、筋力・器用さを優先。",
-        "caution": "武器が弱いうちに無理にサイクロンへ移らないでください。多段・低単発のため、武器の強さが移行条件です。",
+        "supports": "サイクロンにバージョン I（Burgeon I）とマグニファイドエリア I。ヘラルドオブブラッドにデッドリーヘラルド（Deadly Herald）またはマグニファイドエリア。",
+        "passivePriority": "中央を下へ伸ばしてレイジ関連を厚くします。物理ヒットの20%が出血になる仕組みが核です。",
+        "gearPriority": "両手剣へ移行。物理ダメージ、ライフ、耐性、筋力・器用さを優先。ブーツは移動速度。",
+        "caution": "武器が弱いうちに無理にサイクロンへ移らないでください。多段・低単発のため、武器の強さが移行条件です。サイクロン中は移動が遅くなるため移動速度付きブーツが重要です。",
         "transitionCondition": "Lv31到達。サイクロンで雑魚処理が安定していること。"
       },
       {
         "label": "Lv31〜40",
-        "mainSkill": "サイクロン（Cyclone）＋エコーイングストライク（Echoing Strikes）",
-        "supports": "ボス用にパーフォレイト（Perforate）へCrescendo I、Rapid Attacks I等がガイドに挙がっています。",
-        "passivePriority": "2回目の試練でManifold Master（英語名併記）を取得する案が原典にあります。武器セット追加と武器マスタリー選択が核です。",
+        "mainSkill": "サイクロン（Cyclone）＋エコーイングストライク（Echoing Strikes）＋パーフォレイト（Perforate）",
+        "supports": "エコーイングストライク、ブレードコンジット（Blade Conduit）、ブラッドレイジ（Blood Rage）を追加。パーフォレイトにクレッシェンド I、ラピッドアタック I。",
+        "passivePriority": "2回目の試練でManifold Masterを取り、武器セット追加と武器マスタリー選択を得ます。サイクロン用にRuin、パーフォレイト用にConvictionが実走の組み合わせです。",
         "gearPriority": "剣は物理ダメージ、近接スキルレベル、攻撃速度の順で優先。防具はライフと耐性。",
-        "caution": "Blade Conduit（英語名併記）等の追加はガイドにより差があります。断定しません。",
+        "caution": "武器セットが増えると今どのセットか分からなくなります。サイクロンとヘラルドオブブラッドは同じセットに固定してください。",
         "transitionCondition": "Lv41到達。ボス用の回しが使えていること。"
       },
       {
-        "label": "Lv41〜65",
-        "mainSkill": "サイクロン（Cyclone）＋ワールドカッター（Worldcutter）",
-        "supports": "ワールドカッターにHeavy Swing、Concentrated Area等、レンディングダッシュにConcentrated Area、Brutality I等がガイドに挙がっています。",
-        "passivePriority": "アセンダンシー後半（Traditions of Combat、Defensive Styles、Lessons in War等）はガイドでも未確定です。取得順は断定しません。",
-        "gearPriority": "物理ダメージ、近接スキルレベル、攻撃速度。ブーツは移動速度、ライフ、耐性。",
-        "caution": "ボスはIntimidate、エコーイングストライク、ワールドカッター、サイクロンの回しが案として挙がっています。実プレイ未確認です。",
-        "transitionCondition": "Lv66到達。キャンペーンを終えてマップに入れていること。"
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "サイクロン（Cyclone）＋ワールドカッター（Worldcutter）＋ヘラルドオブブラッド（Herald of Blood）",
+        "supports": "ワールドカッターにヘビースイング（Heavy Swing）、コンセントレイテッドエリア。レンディングダッシュにコンセントレイテッドエリア、ブルータリティ I。ボスの隙に構え→エコーイングストライク→ワールドカッターと叩き込みます。",
+        "passivePriority": "物理ダメージ、剣の攻撃速度、構えから反響する剣スキル、スキル使用中の減速を軽くするノードを優先。出血の大きさと最大レイジも優先テーマです。",
+        "gearPriority": "剣の更新が火力の全てです。実走ではAct4でエッセンスを使った300DPS超の剣、Act5〜6で500DPS近い剣が使われています。良い剣のベースはエッセンス候補として取っておきます。",
+        "caution": "Act5〜6で硬く感じたら、まず剣の物理ダメージ、次にライフと耐性を見直します。スキル構成を変える前に装備更新が鉄則です。",
+        "transitionCondition": "キャンペーン終了。マップに入れる剣と防御が揃っていること。"
       },
       {
-        "label": "エンドゲーム序盤",
-        "mainSkill": "サイクロン（Cyclone）＋ヘラルドオブブラッド（Herald of Blood）",
-        "supports": "ボス用にパーフォレイト、レンディングダッシュ、ワールドカッターを併用する案です。",
-        "passivePriority": "アセンダンシー後半と防御設計は未確定です。ここから先は原典とラダーの更新を確認してください。",
-        "gearPriority": "剣の物理ダメージが最優先。防具はライフ・耐性、ブーツは移動速度。",
-        "caution": "エンドゲーム完成形ではありません。防御設計と周回性能は未確認です。",
-        "transitionCondition": "序盤マップを回せること。ここから先は検証範囲です。"
+        "label": "Mapping開始",
+        "mainSkill": "サイクロン（Cyclone）＋ヘラルドオブブラッド（Herald of Blood）＋パーフォレイト（Perforate）",
+        "supports": "雑魚はヘラルドオブブラッドを付けたままサイクロンで群れを抜け、爆発の連鎖で処理します。ボスはインティミデート、エコーイングストライク、パーフォレイト、レンディングダッシュ、ワールドカッターの回しです。",
+        "passivePriority": "Traditions of CombatからVaal Artefacts（出血の悪化と武器の能力値要求低下）が相性の良い選択です。ライフを厚くしたい場合はKarui Artefactsも候補です。",
+        "gearPriority": "剣の物理ダメージが最優先。防具はライフ・耐性、ブーツは移動速度。必須ユニークはありません。",
+        "caution": "ボスの大きな攻撃はサイクロンの移動で避け、止まって殴るのはパーフォレイトとワールドカッターの場面だけに絞ると被弾が減ります。",
+        "transitionCondition": "序盤マップを回せること。ボスの回しが安定していること。"
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "サイクロン（Cyclone）＋ヘラルドオブブラッド（Herald of Blood）＋ワールドカッター（Worldcutter）",
+        "supports": "後半はバーサーク（Berserk）やコンバットフレンジー（Combat Frenzy）も候補です。発展形としてTrinity（3属性）やWake of Destruction等のユニーク候補がガイドに挙がっています。",
+        "passivePriority": "Defensive StylesはRestraint、Abundance、Bait and Switchの3択です。レイジを厚く取っている場合はRestraint、リーチ装備が揃っている場合はAbundanceが合います。",
+        "gearPriority": "Hiltless、Greentusk、The Taming、Berek's Grip等は候補ユニークで、必須ではありません。レア装備の合計値が上回る場合はレアを優先します。",
+        "caution": "発展形の構成はガイドの更新が続いています。移行前に原典の最新構成を確認してください。",
+        "transitionCondition": "マップ周回とボス火力が安定し、防御の選択が固まっていること。"
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "サイクロン（Cyclone）＋ヘラルドオブブラッド（Herald of Blood）＋パーフォレイト（Perforate）",
+        "supports": "出血と爆発の連鎖を軸に、ボスでは出血を重ねて回収する回しが完成形です。Blood PriceやTrinityを使う発展形もガイドに挙がっています。",
+        "passivePriority": "Lessons in Warは武器を投げて設置するスキルを3つから選びます。出血サイクロンの型はこの選択に依存しないため、見た目と手触りで選んで構いません。",
+        "gearPriority": "剣は物理ダメージ、近接スキルレベル、攻撃速度。ブーツは移動速度、ライフ、耐性。指輪・アミュレットは固定物理ダメージ、ライフ、耐性。",
+        "caution": "エンドゲーム完成形の構成は1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認です。原典とラダーの更新を確認してください。",
+        "transitionCondition": "ここから先は原典とラダーの更新を確認しながら装備を伸ばす段階です。"
       }
     ],
     "mainSkill": "サイクロン＋ヘラルドオブブラッド",
     "path": "/builds/duelist/cyclone-bleed-master-at-arms/",
-    "contentRevision": "989467b5c444d785"
+    "contentRevision": "9a3de007a54bb682"
   }
 ]
