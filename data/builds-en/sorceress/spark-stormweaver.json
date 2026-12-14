@@ -4,182 +4,191 @@
     "slug": "spark-stormweaver",
     "classSlug": "sorceress",
     "name": "Spark Stormweaver",
-    "seoTitle": "PoE2 Spark Stormweaver Build Guide 0.5.5",
-    "seoDescription": "PoE2 build guide based on 0.5.5 sources: the Sorceress Spark Stormweaver, from campaign skills, supports and gear to Comet usage in Endgame. Check the three things to do now from your current level.",
+    "seoTitle": "PoE2 Spark Stormweaver Build Guide 1.0",
+    "seoDescription": "PoE2 1.0 Spark Stormweaver leveling guide: Act-by-Act skills and supports, ascendancy and passive order, and staff and mana gear priorities from Lv1 to Endgame. Enter your current level to see the three things to do now.",
     "className": "Sorceress",
     "ascendancy": "Stormweaver",
-    "version": "0.5.5",
-    "updatedAt": "2026-10-03",
+    "version": "1.0",
+    "updatedAt": "2026-12-14",
     "status": "verified",
-    "mainSkill": "Spark + Comet",
+    "mainSkill": "Spark + Orb of Storms",
     "beginnerRating": 3,
     "damageRating": 3,
     "defenseRating": 4,
     "mappingRating": 4,
     "bossRating": 4,
-    "difficulty": "The main skill continues from Lv1; Comet is added in Endgame. In 1.0, automatic triggering of Comet through Cast on Critical does not work",
+    "difficulty": "The main skill continues from Lv1; bosses use several support skills in sequence",
     "budget": "No fixed price",
     "leagueStarter": true,
     "ssf": null,
     "strengths": [
-      "The Sorceress can obtain Spark from the gem chest at the starting point and keep using the same main skill from Lv1 through Endgame.",
-      "Normal farming centers on spamming Spark, and the trigger method for Comet is being re-examined in 1.0 (automatic triggering through Cast on Critical does not work in 1.0; the source describes it as \"almost one button\").",
-      "The campaign leveling guide explicitly states that it also works in SSF (no trade)."
+      "The Sorceress gets Spark from the starting gem box and can keep the same main skill from Act 1 to Endgame.",
+      "No required uniques: a rare staff and armour carry the campaign into early maps (1.0 overseas guides).",
+      "Casting near Orb of Storms is the shared pattern for packs and bosses, so positioning is easy to fix in place.",
+      "The campaign leveling guide explicitly states the build works in SSF (no trading)."
     ],
     "weaknesses": [
-      "Damage depends heavily on the staff's performance, according to the leveling guide's weakness column.",
-      "Boss fights require a multi-button rotation using Frost Bomb, Orb of Storms, Flame Wall and more in sequence.",
-      "In 1.0, automatic triggering of Comet through Cast on Critical does not work, so the overseas guide setup that adds CoC Comet is not a current option. The separate mana-stacking finished form sets no critical strike chance target. It requires 5,000+ maximum mana (whether the mana-stacking setup works, including the Endgame setup, will be re-checked in 1.0) and a rebuild of gear and tree, making it hard to assemble on a low budget.",
-      "Re-checking for 1.0: Spark's hit interval on the same target worsened to 1 second (was 0.66s) and additional projectiles dropped to +3 (was +4). Cast on Critical no longer auto-fires Comet. No critical strike chance target is set. Pinpoint Critical cannot be obtained in 1.0. Tempest Caller's Elemental Storm was buffed to 20% more damage at all levels."
+      "Damage depends heavily on the staff skill levels; skipping shop and drop checks creates a damage valley.",
+      "While using Zenith, keeping mana high directly drives damage, so mana regeneration gear and flask use matter.",
+      "In 1.0 Spark hits the same target every 1 second (was 0.66) and gains +3 additional projectiles (was +4). Cast on Critical remains but was weakened and automatic Comet triggering does not work, so this build does not use it.",
+      "Boss fights use a multi-button sequence of curse, exposure and placed skills."
     ],
     "levelingStages": [
       {
         "label": "Lv1–10",
-        "mainSkill": "Make Spark, obtained from the gem chest at the starting point, your main skill. Your second skill is Frost Bomb, followed by Flame Wall.",
-        "supports": "Strengthen Spark as the top priority. Once you create Orb of Storms, add Overabundance I and Unleash so you can place two at once.",
-        "passivePriority": "Take the route toward elemental damage, and put attribute nodes mainly into Intelligence. Only supplement the Strength and Dexterity needed for gear and gems.",
-        "gearPriority": "Lightning and all spell skill levels on the staff, then cast speed and spell damage. Armor is gear with Energy Shield.",
-        "replaceGear": "Replace staves with spell skill levels as the top priority. Merchant stock changes with level, so check every time you return to town.",
-        "caution": "This level band applies the source's \"Act 1\" content. The correspondence between level and progress is a guideline.",
-        "transitionCondition": "Reach Lv11. You have obtained Spark, Frost Bomb and Flame Wall, and can defeat packs of enemies with Spark.",
+        "mainSkill": "Take Spark from the starting gem box as the main skill. Lower resistances with Frost Bomb and place Flame Wall in front of bosses to shoot through it.",
+        "supports": "Upgrade Spark first. Orb of Storms is usable from Lv14, so do not make it yet.",
+        "passivePriority": "Take the route toward elemental damage and put attributes mainly into Intelligence, adding Strength and Dexterity only as gear and gems require.",
+        "gearPriority": "Lightning / all-spell skill levels on the staff first. Armour: life, cold resistance, energy shield.",
+        "replaceGear": "Replace the staff with a spell-level staff first. Shop stock changes with level, so check on every town trip.",
+        "caution": "The sticking point is mana running dry and stopping the cast chain. Upgrade the mana flask early. After the Act 1 side boss grants 30 Spirit, Mana Remnants stabilizes recovery.",
+        "transitionCondition": "Reach Lv11 and use Spark, Frost Bomb and Flame Wall in their separate roles.",
         "nowActions": [
-          "Put Spark on your main attack button",
-          "Create Frost Bomb and use it together with Spark",
-          "Look for a staff with spell skill levels"
+          "Put Spark on the main attack button",
+          "Make Frost Bomb and Flame Wall",
+          "Look for a staff with spell skill levels in shops"
         ]
       },
       {
         "label": "Lv11–20",
-        "mainSkill": "Spark + Frost Bomb. Create Orb of Storms with your first Lv3 Uncut Skill Gem, and cast Spark from within its area.",
-        "supports": "From Act 2, Lv2 Uncut Support Gems appear. Add Rising Tempest to Spark, then to Orb of Storms.",
-        "passivePriority": "While scaling elemental damage, aim for Secrets of the Orb, which lets you place three Orb of Storms.",
-        "gearPriority": "Skill levels and added damage on the staff, Life and resistances on armor, mana recovery rate.",
-        "replaceGear": "Once you obtain 30 Spirit (defeating The King in the Mists in Act 1), activate Mana Remnants.",
-        "caution": "Orb of Storms fires chaining lightning at enemies when you cast from within its area, so do not stray too far from where you placed it.",
-        "transitionCondition": "Reach Lv21. You can place two Orb of Storms and fight in the order Frost Bomb → Orb of Storms → Spark.",
+        "mainSkill": "Orb of Storms becomes usable at Lv14, completing the pattern of casting Spark near the orbs.",
+        "supports": "Put Overabundance I and Unleash on Orb of Storms to place two at once. Rising Tempest goes on Spark first, then Orb of Storms. Also make Elemental Weakness.",
+        "passivePriority": "Scale lightning damage, cast speed and mana regeneration. The node that raises the Orb of Storms limit, taken around Act 3, lets you place three.",
+        "gearPriority": "Staff skill levels first, then mana regeneration. Armour: life and resistances.",
+        "replaceGear": "Once you have 30 Spirit, enable Mana Remnants.",
+        "caution": "Orb of Storms chains when you cast inside its range, so do not stand too far from where you placed it.",
+        "transitionCondition": "Reach Lv21, place two Orbs of Storms and cast Spark near them.",
         "nowActions": [
-          "Create Orb of Storms and place two of them",
-          "Add Rising Tempest to Spark",
-          "Activate Mana Remnants with 30 Spirit"
+          "Make Orb of Storms at Lv14",
+          "Add Overabundance I and Unleash",
+          "Put Rising Tempest on Spark"
         ]
       },
       {
         "label": "Lv21–30",
-        "mainSkill": "Spam Frost Bomb → Orb of Storms → Spark. On bosses, use Elemental Weakness (a Lv7 Uncut Skill Gem).",
-        "supports": "With the Lesser Jeweller's Orb dropped by enemies around Lv25, open the third socket of Spark, then of Orb of Storms.",
-        "passivePriority": "After finishing Act 2's trial (Trial of the Sekhemas), take the Stormweaver's Storm's Recollection. A single Frost Bomb can create 6 Cold Infusions.",
-        "gearPriority": "The staff is the top priority. Armor in the order Life, resistances, Energy Shield, mana recovery rate.",
-        "replaceGear": "Optionally, hold a Chiming Staff (Lv25+) in Weapon Set 2 and use Sigil of Power. Set the other skills to Weapon Set 1 only.",
-        "caution": "The source states that the Chiming Staff (damage) and Wolf Form (movement speed) cannot be used at the same time — only one of them.",
-        "transitionCondition": "Reach Lv31. You have taken the ascendancy and can use Elemental Weakness and Frost Bomb in boss fights.",
+        "mainSkill": "Packs: place Orb of Storms and spam Spark. Bosses: layer Elemental Weakness and Frost Bomb.",
+        "supports": "Lesser Jeweller's Orbs from enemies around Lv25 go to Spark first, then Orb of Storms.",
+        "passivePriority": "Become a Stormweaver in the first trial and take Constant Gale (permanent Arcane Surge) first; it is the base for cast speed and mana regeneration.",
+        "gearPriority": "Staff first. Armour in the order life, resistances, energy shield, mana regeneration.",
+        "replaceGear": "A Chiming Staff (usable from Lv25, grants Sigil of Power) on weapon swap raises boss damage. It is not required.",
+        "caution": "Zenith scales with remaining mana. Aim to stay above 90% and use the mana flask before it drops below half.",
+        "transitionCondition": "Reach Lv31 with the ascendancy taken and the boss pattern reproducible.",
         "nowActions": [
-          "Finish the trial and take Storm's Recollection",
+          "Finish the trial and take Constant Gale",
           "Open Spark's third socket",
           "Use Elemental Weakness on bosses"
         ]
       },
       {
         "label": "Lv31–40",
-        "mainSkill": "Centered on Spark. On bosses, the order is Sigil of Power → Elemental Weakness → Frost Bomb → Orb of Storms → Spark.",
-        "supports": "From Act 3, Lv3 Uncut Support Gems appear. Raise Spark's supports to Zenith II.",
-        "passivePriority": "At Act 3's Temple of Chaos, finish Ultimatum (the Trial of Chaos) and obtain 2 ascendancy points.",
-        "gearPriority": "Skill levels, cast speed and spell damage on the staff. Armor takes resistances and Energy Shield.",
-        "replaceGear": "With 60 Spirit (The King in the Mists + Act 3's Ignagduk), replace Mana Remnants with Blasphemy and move Elemental Weakness into that socket.",
-        "caution": "The source guides you to keep mana above 90% while using Zenith. Keep your remaining mana up with mana recovery rate on the staff, rings and amulet, and with a mana flask.",
-        "transitionCondition": "Reach Lv41. Elemental Weakness is automated through Blasphemy, and you can reproduce the boss rotation.",
+        "mainSkill": "Spark-led. Boss pattern: Sigil of Power, Elemental Weakness, Frost Bomb, Orb of Storms, then spam Spark.",
+        "supports": "Raise the Spark support to Zenith II. Lv3 support gems appear from Act 3.",
+        "passivePriority": "Take Strike Twice (stacking shock) in the second trial and scale lightning damage and mana regeneration.",
+        "gearPriority": "Staff skill levels, cast speed, spell damage. Armour: resistances and energy shield.",
+        "replaceGear": "At around 60 total Spirit, review the always-on skill combination. Keep Mana Remnants as the axis and add a defensive always-on skill only if you die often.",
+        "caution": "If mana drops, Zenith weakens too. Sustain it with mana regeneration on staff, rings and amulet.",
+        "transitionCondition": "Reach Lv41 with the boss pattern fixed and reproducible.",
         "nowActions": [
-          "Raise Spark's supports to Zenith II",
-          "Switch to Blasphemy at 60 Spirit",
-          "Finish the Trial of Chaos and gain 2 more ascendancy points"
+          "Raise the Spark support to Zenith II",
+          "Take Strike Twice in the second trial",
+          "Upgrade mana regeneration gear"
         ]
       },
       {
-        "label": "Lv41–Campaign End",
-        "mainSkill": "Spark as the main skill, supplementing boss damage with Frost Bomb, Orb of Storms and Flame Wall.",
-        "supports": "From Act 4, Lv4 Uncut Support Gems appear. Add Considered Casting and Phasing (formerly Projectile Acceleration II) to Spark.",
-        "passivePriority": "The second ascendancy is Constant Gale (permanent Arcane Surge). Advance the leveling tree until the campaign ends.",
-        "gearPriority": "A Voltaic Staff (item level 36+ gives +3–4 levels to lightning spell skills) has the most room to grow. Maintain resistances and Energy Shield as well.",
-        "replaceGear": "With 100 Spirit (the final reward from defeating Lythara; the Interludes were removed in 1.0, so the route to this reward needs re-checking in 1.0), add Siphon Elements and Clarity I.",
-        "caution": "The Greater Jeweller's Orb rarely drops, so do not count on it. If one drops, use it on Spark, then on Orb of Storms.",
-        "transitionCondition": "Campaign complete. Resistances are sorted out, and you can defeat regular enemies and bosses centered on Spark.",
+        "label": "Lv41–Campaign end",
+        "mainSkill": "Act 4 to Act 6. Spark is the main skill, with Frost Bomb, Orb of Storms and Flame Wall supporting boss damage.",
+        "supports": "Lv4 support gems appear from Act 4. Add Considered Casting and Phasing to Spark.",
+        "passivePriority": "Take Shaper of Storms in the third trial (all hit damage contributes to shock chance) to stabilize shock uptime, and thicken the energy shield and mana base.",
+        "gearPriority": "A Voltaic Staff (item level 36+ gives +3–4 lightning spell skill levels) has the most headroom. Keep resistances and energy shield up.",
+        "replaceGear": "Greater Jeweller's Orbs are rare, so do not count on them. If one drops, use it on Spark first, then Orb of Storms.",
+        "caution": "Without resistances and energy shield you fall over before damage matters. Do not pour every resource into the staff.",
+        "transitionCondition": "Finish the campaign with resistances in order, killing packs and bosses around Spark.",
         "nowActions": [
-          "Add Considered Casting to Spark",
-          "Aim to update to a Voltaic Staff",
-          "Add Siphon Elements at 100 Spirit"
+          "Add Considered Casting and Phasing",
+          "Aim for a Voltaic Staff upgrade",
+          "Take Shaper of Storms in the third trial"
         ]
       },
       {
-        "label": "Early Maps",
-        "mainSkill": "Spam Spark against regular enemies. Against strong enemies, use the order Sigil of Power → Frost Bomb → Orb of Storms → Spark.",
-        "supports": "Maintain the Spark and Orb of Storms links, and add Efficiency II to mana-hungry skills to cover mana shortfalls.",
-        "passivePriority": "Move from the leveling tree to the Endgame tree. Check Cold Infusions, elemental damage and Energy Shield.",
-        "gearPriority": "Secure Energy Shield on the tiara, robe, gloves and sandals. Prefixes take Life and added Energy Shield, and resistances are supplemented with runes.",
-        "replaceGear": "Update one piece at a time in the order: insufficient resistances, insufficient defense, insufficient staff damage. Keep an amulet with Spirit, as you will use it later.",
-        "caution": "If you use Mana Tempest, leave its area as soon as you have gained the effect. Staying inside drains your mana rapidly.",
-        "transitionCondition": "You can farm centered on Spark while maintaining resistances in low-tier maps.",
+        "label": "Mapping start",
+        "mainSkill": "Early maps. Spam Spark on normal enemies; on tough enemies use Sigil of Power, Elemental Weakness, Frost Bomb, Orb of Storms, then Spark.",
+        "supports": "Keep the Spark and Orb of Storms links. Variant setups also use Unleash, Rapid Casting and Efficiency.",
+        "passivePriority": "Lean into stacking energy shield while scaling lightning damage and mana regeneration.",
+        "gearPriority": "Secure energy shield with tiara, robe, gloves and sandals. Prefixes: life and added energy shield; cover resistances with runes.",
+        "replaceGear": "Raise Spirit through staff, amulet and robe prefixes, helmet corruption and side-quest rewards.",
+        "caution": "When stuck, check in this order: staff skill levels, mana regeneration and remaining mana, resistances and energy shield, forgotten supports.",
+        "transitionCondition": "Farm low-tier maps while keeping resistances capped.",
         "nowActions": [
-          "Sort out resistances and Energy Shield",
-          "Cover mana shortfalls with Efficiency II",
-          "Secure an amulet with Spirit"
+          "Fix resistances and energy shield",
+          "Upgrade staff skill levels",
+          "Secure gear with Spirit"
         ]
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "The trigger method for Comet is being re-examined in 1.0. Switching to Cast on Elemental Ailment or redesigning around direct Spark hits is needed.",
-        "supports": "In 1.0, Pinpoint Critical cannot be obtained, and Cast on Critical no longer auto-fires Comet. Replacement supports and trigger methods will be checked in 1.0.",
-        "passivePriority": "Taking Elemental Equilibrium makes Orb of Storms produce Cold Infusions and Frost Bomb produce Fire Infusions, strengthening Comet.",
-        "gearPriority": "Spirit (staff and amulet, the robe prefix, a helmet corruption, side quests) and critical strike chance.",
-        "replaceGear": "The source states the Maligaro's Virtuosity gloves are the key to its damage. After equipping Call of the Brotherhood, prioritize added cold damage over added lightning damage.",
-        "caution": "Pinpoint Critical cannot be obtained in 1.0. This note is removed.",
-        "transitionCondition": "The trigger method for Comet is decided, and you have enough Spirit including Convalescence for emergencies.",
+        "mainSkill": "Extend the direct Spark setup. Automatic Comet triggering through Cast on Critical does not work in 1.0, so it is not used as a trigger.",
+        "supports": "Spark is built around Zenith II, Rising Tempest, Considered Casting and Phasing; consider Unleash or Rapid Casting as sockets grow.",
+        "passivePriority": "Spend the last ascendancy points toward easier remnant recovery. Take Force of Will earlier if you want a thicker defense.",
+        "gearPriority": "Critical-damage and spell-damage jewels, Spirit, energy shield. Maligaro's Virtuosity is a candidate for the crit-leaning variant.",
+        "replaceGear": "If leaning into the mana build with Cloak of Defiance, adopt it only once the mana base is ready and do not half-mix it with energy-shield armour.",
+        "caution": "Pinpoint Critical cannot be obtained in 1.0. No critical-chance target is set.",
+        "transitionCondition": "Shock uptime and remaining mana are stable and the boss pattern is reproducible.",
         "nowActions": [
-          "Do not raise Spirit to 121+, because the CoC Comet setup does not work in 1.0",
-          "Re-examine the trigger method for Comet (automatic triggering through Cast on Critical does not work in 1.0)",
-          "Pinpoint Critical cannot be obtained in 1.0, so this step is removed"
+          "Spend the last ascendancy points",
+          "Upgrade jewels for critical and spell damage",
+          "Decide between the mana and energy-shield forms"
         ]
       },
       {
-        "label": "Endgame (finished form)",
-        "mainSkill": "The option of rebuilding into a separate high-budget mana-stacking setup. Farming is Spark; bosses are Frost Bomb → Spark. The trigger method for Comet is being re-examined in 1.0. (Note: in 1.0, Cast on Critical no longer fires Comet in rapid succession or automatically. The trigger method will be re-examined in 1.0.)",
-        "supports": "Keep Spark's critical strike chance at 90% or more. Strengthen supports in the priority order of the source's gem table, and also raise each skill's quality.",
-        "passivePriority": "The ascendancy is Constant Gale, Force of Will, Tempest Caller and Multiplying Squalls. Jewels prioritize critical strike chance, critical damage and spell damage.",
-        "gearPriority": "Maximum mana (5,000+ is the guideline), critical damage, spell damage, Spirit. If you do not have an Absent Amulet, supplement Spirit with a sceptre.",
-        "replaceGear": "Cloak of Defiance is not mandatory. If you use a regular Energy Shield chest instead, take Mind Over Matter in the passives.",
-        "caution": "This is a different author, gear set, passive tree and ascendancy from the preceding setup that uses Maligaro's Virtuosity. You cannot assume you can transition just by adding mana. Cross-check the required respec, gems and gear together. The source explicitly states it includes expensive gear and is not for a low-budget start. Unconfirmed in 1.0.",
-        "transitionCondition": "The 0.5.5 stage you are using is complete, and you can compare before and after the change in-game.",
+        "label": "Endgame complete",
+        "mainSkill": "The finished form is the direct Spark variant: Orb of Storms plus Spark for farming, layered support skills then spam for bosses.",
+        "supports": "Upgrade each skill quality and supports in priority order. Spark stays the main skill to the end.",
+        "passivePriority": "Once gear energy shield is high enough, moving to Chaos Inoculation is an option. Move only after the armour numbers are in place; there is no rush.",
+        "gearPriority": "Staff skill levels, critical damage, spell damage, Spirit, energy shield. Kalandra's Touch and Mageblood are high-investment end goals.",
+        "replaceGear": "Before expensive uniques, complete the staff, mana sustain, and the life/resistance/energy-shield totals.",
+        "caution": "Another author's high-budget mana-stacking setup differs in gear, passives and ascendancy. Adding mana alone does not convert into it, so do not half-mix the two.",
+        "transitionCondition": "The chosen form (energy shield or mana) runs its main skill, defense and mana sustain as intended.",
         "nowActions": [
-          "Aim for 5,000+ maximum mana",
-          "Keep Spark's critical strike chance at 90%+",
-          "Re-check the supported-version display before moving to 1.0"
+          "Decide on one form",
+          "Upgrade the staff and jewels",
+          "Fill resistance and energy-shield gaps one at a time"
         ]
       }
     ],
     "gearPriorities": [
-      "Staff: lightning / all spell skill levels, added elemental damage, increased spell damage, cast speed",
-      "Armor: Life, resistances, Energy Shield, mana recovery rate (tiara, robe, gloves, sandals)",
-      "Endgame: 121+ Spirit and critical strike chance. The source states the Maligaro's Virtuosity gloves are the key to its damage."
+      "Staff: 1) all-spell / lightning spell skill levels, 2) cast speed, 3) spell damage (more), 4) added elemental damage. A Chiming Staff (Sigil of Power) on weapon swap is convenient.",
+      "Amulet: 1) skill levels, 2) mana regeneration, 3) life, 4) resistances, 5) Spirit. Rings: 1) mana regeneration / maximum mana, 2) life, 3) resistances.",
+      "Helmet, chest, gloves, boots: 1) life, 2) resistances, 3) energy shield, 4) mana regeneration. Do not drop movement speed on boots. In early maps use tiara, robe, gloves and sandals for energy shield and cover resistances with runes.",
+      "Jewels: prioritize critical damage and spell damage; projectile damage, elemental damage and projectile speed are also candidates.",
+      "Candidate uniques (none required): Maligaro's Virtuosity (gloves, crit-leaning variant), Cloak of Defiance (chest, mana-build starting candidate). Kalandra's Touch and Mageblood are high-investment end goals, not early targets. Buy in the order staff, mana sustain, life/resistances/energy shield, then unique candidates."
     ],
     "sources": [
       {
-        "name": "PoE Vault: Spark Sorceress or Witch Leveling Build",
+        "name": "Mobalytics: Spark Stormweaver (staff and amulet priorities, staged setups)",
+        "url": "https://mobalytics.gg/poe-2/profile/saza-nomqmd/builds/1ab11d47-031e-4d2c-b05e-b0e681eefabc",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas leveling and Endgame guide"
+      },
+      {
+        "name": "Mobalytics: Spark Stormweaver Endgame (variant unique candidates)",
+        "url": "https://mobalytics.gg/poe-2/builds/animeprincess-spark-stormweaver?ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId%2C1",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas Endgame guide"
+      },
+      {
+        "name": "PoE Vault: Spark Sorceress or Witch Leveling Build (Act-by-Act leveling)",
         "url": "https://www.poe-vault.com/poe2/sorceress/stormweaver/spark-leveling-build",
-        "checkedAt": "2026-11-23",
-        "type": "Overseas written leveling guide (the text is Patch 0.5; its change history has a 0.5.1 tree update on June 4, 2026, and the page's update display is September 3, 2026. The Act-by-Act steps were organized into level-band guidelines)"
+        "checkedAt": "2026-12-14",
+        "type": "Overseas leveling guide"
       },
       {
-        "name": "Path of Exile 2 Guide: Stormweaver - CoC Comet Spark Build",
-        "url": "https://pathofexile.gg/stormweaver-coc-comet-spark-build/",
-        "checkedAt": "2026-11-23",
-        "type": "Overseas written guide (early game, mid-to-late campaign and Endgame stages. Published July 17, 2026)"
-      },
-      {
-        "name": "PoE Vault: Spark Comet Stormweaver Mana Stacking Endgame Build",
-        "url": "https://www.poe-vault.com/poe2/sorceress/stormweaver/spark-comet-stormweaver-mana-stacking-endgame-build",
-        "checkedAt": "2026-11-23",
-        "type": "Overseas Endgame guide (Patch 0.5.5, created September 9, 2026. Strengths / Weaknesses format)"
+        "name": "Official patch notes: Content Update 1.0.0",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-14",
+        "type": "Official patch notes"
       }
     ],
-    "audience": "Players who want to keep casting the same spell from Lv1 and raise it to the Comet in Endgame. In 1.0, automatic triggering of Comet through Cast on Critical does not work",
+    "audience": "Players who want to keep casting the same spell from Lv1 and scale it with shock and mana sustain",
     "ratingEvidence": {
       "checkedAt": "2026-10-03",
       "beginner": {
@@ -242,7 +251,7 @@
     "reviewedFacts": {
       "operation": "Few for farming (centered on Spark); multiple skills on bosses (per the source)",
       "gearDependence": "High (the source states that damage depends heavily on the staff's performance)",
-      "ssfNote": "The campaign leveling guide explicitly states it works in SSF (PoE Vault). SSF viability of the finished Endgame form is unconfirmed.",
+      "ssfNote": "The campaign leveling guide explicitly states it works in SSF (PoE Vault). The finished Endgame form is not built around SSF.",
       "source": "https://www.poe-vault.com/poe2/sorceress/stormweaver/spark-leveling-build",
       "checkedAt": "2026-10-03"
     },
@@ -262,6 +271,10 @@
       {
         "date": "2026-12-12",
         "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+      },
+      {
+        "date": "2026-12-14",
+        "summary": "Rewritten for 1.0: order of acquisition, Act-by-Act leveling steps and gear priorities cross-checked against 1.0 overseas guides and the official patch notes, built around shock and mana sustain. Actual-play checking is still to come and the status display is unchanged."
       }
     ]
   },

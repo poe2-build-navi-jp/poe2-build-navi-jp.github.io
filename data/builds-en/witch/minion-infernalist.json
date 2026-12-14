@@ -4,20 +4,20 @@
     "slug": "minion-infernalist",
     "classSlug": "witch",
     "name": "Sniper Minion Infernalist",
-    "seoTitle": "PoE2 Sniper Minion Infernalist Build Guide 0.5.5",
-    "seoDescription": "PoE2 build guide based on 0.5.5 sources: Sniper Minion Infernalist's summon skills, early leveling, gear and passives from Lv1 to Endgame. Enter your current level to see the three things to do now.",
+    "seoTitle": "PoE2 Sniper Minion Infernalist Build Guide 1.0",
+    "seoDescription": "PoE2 1.0 Sniper Minion Infernalist leveling guide: the gas-cloud detonator role, ascendancy and passive order, and sceptre and Spirit gear priorities from Lv1 to Endgame. Enter your current level to see the three things to do now.",
     "className": "Witch",
     "ascendancy": "Infernalist",
-    "version": "0.5.5",
-    "updatedAt": "2026-09-07",
+    "version": "1.0",
+    "updatedAt": "2026-12-14",
     "status": "verified",
-    "mainSkill": "Skeletal Sniper / Spectre",
+    "mainSkill": "Skeletal Snipers + Skeletal Arsonist",
     "beginnerRating": 5,
     "damageRating": 5,
     "defenseRating": 5,
     "mappingRating": 3,
     "bossRating": 5,
-    "difficulty": "Switch summon targets in Act 3 and around Lv67",
+    "difficulty": "Requires switching to a detonator and learning the gas-cloud explosion pattern",
     "reviewedFacts": {
       "gearDependence": "Gear upgrades are easy to understand (stated in the source guide)",
       "source": "https://mobalytics.gg/poe-2/builds/thyworm-infernalist-leveling",
@@ -27,195 +27,182 @@
     "leagueStarter": true,
     "ssf": true,
     "strengths": [
-      "Per-stage sources are published for each Act and Lv67–90 (the Interludes were removed in 1.0).",
-      "Minions handle attacking, so the player can easily focus on watching the boss's movements.",
-      "Gear goals — minion levels, Spirit and defense — are easy to understand.",
-      "PoE Vault's leveling version introduces it as a safe, ranged playstyle that attacks almost automatically.",
-      "About the Endgame Spectre version, PoE Vault introduces it as 'easy to play' with 'very high single-target damage' (a source for 0.5).",
-      "Maxroll (0.5.5 source; re-check needed for 1.0) explicitly states the build works without any unique items.",
-      "Defense specialized in ES can withstand large hits and recover quickly. PoE Vault says it feels 'very durable'."
+      "Minions handle the attacking, so the player can concentrate on boss movement and dodging. Overseas guides describe it as near-automatic attacks with safe ranged positioning.",
+      "No required uniques: a sceptre with minion levels, Spirit, and armour with energy shield and resistances carry the campaign into early maps.",
+      "Gear goals narrow down to minion levels, Spirit and energy shield, which makes upgrade decisions easy.",
+      "In 1.0 Gas Arrow was strengthened (307–876% explosion damage, 4-second cooldown), and pairing it with a detonator is the damage axis."
     ],
     "weaknesses": [
-      "Movement speed is slower than high-speed clearing builds, and minion AI can get stuck in narrow places (PoE Vault also lists minion AI problems as a weakness).",
-      "You need to switch the Spectre setup in Act 3 and around Lv67.",
-      "Later durability depends on gear updates across multiple areas: ES, block and resistances.",
-      "Starting Spectre play requires a certain amount of Spirit (PoE Vault).",
-      "The Lineage support gems used in Endgame are expensive (PoE Vault).",
-      "Re-checking for 1.0: Spectre spell damage is about -55% at gem Lv20. Infernalist was heavily reworked (Pyromantic Pact reworked; Loyal Hellhound's infernal hound is no longer a companion and gained charge/explode commands; Loyal Pack (+2 hounds) and Vassal of K'Tash (Demon Magus summon) added, plus the Infernal Covenant 3-contract multi-choice; Beidat's Gaze/Hand/Will reservation is now 33% of maximum life, was 25%; Bringer of Flame and two other nodes removed). Skeletal Sniper's Gas Arrow cooldown dropped to 4 seconds (was 6s) and Gas Arrow itself was heavily buffed. Bind Spectre's Spirit cost is reduced by up to 35% for low-life, low-damage monsters."
+      "Movement is slower than fast farming builds, and minion AI can jam in narrow places.",
+      "In 1.0 gas clouds explode when hit by a skill with the Detonator tag. Without a detonator in the setup, the damage does not come out.",
+      "Late-game durability depends on updating several stats: energy shield, life and resistances.",
+      "Growing the army needs a certain amount of Spirit, so securing sceptre, chest and amulet drives progress."
     ],
     "levelingStages": [
       {
         "label": "Lv1–10",
-        "mainSkill": "Skeletal Sniper + Flame Wall. Use Contagion + Unearth to help with clearing (in 1.0, Skeletal Sniper's Gas Arrow command cooldown dropped to 4 seconds, was 6s, and Gas Arrow itself was heavily buffed, 307–876% explosion, was 147–281%. Sniper-led leveling looks buffed, but the overall rating will be re-checked in 1.0)",
-        "supports": "Skeletal Sniper: Multishot I. Flame Wall: Ignite I. Add Frost Bomb for Exposure.",
-        "passivePriority": "Use the source's per-stage Lvl 5 and Lvl 10 trees in order.",
-        "gearPriority": "Minion skill levels, Spirit, Life, ES, resistances. Also check the Rattling Sceptre.",
-        "replaceGear": "Prioritize comparing sceptres with minion levels or Spirit.",
-        "caution": "Do not miss the Act 1 skill and support reward quests. Do not overspend supports on Contagion and Unearth.",
-        "transitionCondition": "Reach Lv11. You can handle Rares and bosses with the Flame Wall and Sniper combination.",
+        "mainSkill": "Act 1. Progress with Skeletal Snipers, Skeletal Warriors, and Contagion plus Essence Drain. When Skeletal Arsonist arrives at Lv6, give it the gas-cloud detonation job.",
+        "supports": "Multishot I on the snipers. Flame Wall is support: Raging Spirits and added fire damage on arrows.",
+        "passivePriority": "Take the minion-damage base. Guideposts by Lv15: Raw Destruction, Power of the Dead, Emboldening Lead.",
+        "gearPriority": "Minion levels, Spirit, life, energy shield, resistances. Check for a Rattling Sceptre.",
+        "replaceGear": "Compare sceptres with minion levels or Spirit first.",
+        "caution": "A gas cloud does not explode unless a detonator hits it; check that the arsonist warrior is inside the cloud. Killing the King in the Mists grants a Spirit gem.",
+        "transitionCondition": "Reach Lv11 and use the Gas Arrow into detonation pattern.",
         "nowActions": [
-          "Put Multishot I on the Sniper",
-          "Put Ignite I on Flame Wall",
-          "Check the Act 1 reward quests"
+          "Add Skeletal Arsonist at Lv6",
+          "Practice detonating gas clouds",
+          "Look for a sceptre with minion levels"
         ]
       },
       {
         "label": "Lv11–20",
-        "mainSkill": "Continue centered on Skeletal Sniper + Flame Wall",
-        "supports": "Progress to the source's End of Act 1 setup, and keep Frost Bomb for Exposure.",
-        "passivePriority": "Use the End of Act 1 per-stage tree.",
-        "gearPriority": "Minion levels, Spirit, Life, ES, elemental resistances.",
-        "replaceGear": "Check minion levels on sceptre, amulet and helmet, and slots with Spirit.",
-        "caution": "Maintain not only minion count but also the combination with Flame Wall and your own defense.",
-        "transitionCondition": "Reach Lv21. Act 1 rewards collected, and neither minions nor your own resistances are lacking.",
+        "mainSkill": "Keep Skeletal Snipers central. Packs: Gas Arrow, then detonate with the arsonist command. Bosses: refresh Gas Arrow every 4 seconds.",
+        "supports": "Keep Flame Wall as support and prepare Pain Offering to strengthen the minions.",
+        "passivePriority": "Scale minion damage and head toward command strengthening.",
+        "gearPriority": "Minion levels, Spirit, life, energy shield, elemental resistances.",
+        "replaceGear": "Check minion levels on sceptre, amulet and helmet, and the slots that can carry Spirit.",
+        "caution": "The sticking point is Spirit shortage keeping the army small. Hunt Spirit on sceptre, chest and amulet first.",
+        "transitionCondition": "Reach Lv21 with Act 1 rewards collected and resistances not lacking.",
         "nowActions": [
           "Look for gear with minion levels",
-          "Check your total Spirit",
-          "Update Life, ES and resistances"
+          "Check total Spirit",
+          "Upgrade life, energy shield and resistances"
         ]
       },
       {
         "label": "Lv21–30",
-        "mainSkill": "Centered on Skeletal Sniper. Keep the current setup until the Act 3 Spectre switch",
-        "supports": "Use the source's End of Act 2 and Act 3 - Before Spectre Swap setups in order.",
-        "passivePriority": "Progress from the End of Act 2 to the pre-switch Act 3 per-stage tree.",
-        "gearPriority": "Minion levels, Spirit, Life, ES, resistances, movement speed.",
-        "replaceGear": "Before the Spectre switch, avoid exchanges that break the current summon setup.",
-        "caution": "Do not remove the Sniper setup before securing the switch target.",
-        "transitionCondition": "Reach the Vaal Guard Spectre switch point in Act 3, and be able to check the target and the needed gems.",
+        "mainSkill": "Act 2. Take Loyal Hellhound in the first trial to add the Infernal Hound; its command charges and explodes as a single hit on bosses and rare enemies.",
+        "supports": "Pain Offering strengthens minions and raises boss damage. Detonate Dead from Lv22 is detonation insurance where corpses exist.",
+        "passivePriority": "Move into At your Command (command strengthening), Growing Swarm (bigger gas clouds) and Lord of Horrors (less Spirit per minion). Guidepost: about 49 points by Lv40.",
+        "gearPriority": "Minion levels, Spirit, life, energy shield, resistances, movement speed.",
+        "replaceGear": "Avoid swaps that break the current summon setup; update Spirit slots first.",
+        "caution": "In 1.0 the Infernal Hound is no longer a companion; it charges and explodes on command.",
+        "transitionCondition": "Reach Lv31, using detonation and the hound charge in their separate roles.",
         "nowActions": [
-          "Check the End of Act 2 tree",
-          "Prepare for the Act 3 Spectre switch",
-          "Keep the current Sniper setup"
+          "Take Loyal Hellhound in the first trial",
+          "Add Pain Offering",
+          "Upgrade Spirit slots"
         ]
       },
       {
         "label": "Lv31–40",
-        "mainSkill": "Once you reach the Act 3 switch point and have the target and the needed Spirit, gradually switch to Vaal Guard Spectre. If you have not reached it, continue with Skeletal Sniper",
-        "supports": "Use the source's Act 3 - Vaal Guard Spectres setup. For names that cannot be confirmed, the source's display takes priority.",
-        "passivePriority": "Transition to the Act 3 - Vaal Guard Spectres per-stage tree.",
-        "gearPriority": "Minion levels, Spirit, defense, resistances.",
-        "replaceGear": "If you cannot meet the Spectre's needed Spirit, prioritize reviewing Spirit slots.",
-        "caution": "Switch only once the summon target, supports and Spirit are all in place, and do not leave a halfway setup for long.",
-        "transitionCondition": "Reach Lv41. If the Act 3 switch conditions are unmet, keep the Sniper; once met, transition to Vaal Guard Spectre.",
+        "mainSkill": "Act 3. Take Vassal of K'Tash in the second trial so the Demon Magus automatically applies the socketed curse.",
+        "supports": "Socket Elemental Weakness in the Demon Magus. Around Lv33, Sacrificial Lamb II lets the arsonist explode a warrior at any time.",
+        "passivePriority": "Keep scaling command strengthening, gas clouds and Spirit efficiency.",
+        "gearPriority": "Minion levels, Spirit, energy shield, resistances.",
+        "replaceGear": "Securing a Vaal Guard Spectre in Utzaal is also a swap candidate, but move gradually only once the target, Spirit and supports are ready. Staying with snipers also clears the campaign.",
+        "caution": "With curse application automated, stand behind the army and roll only the big attacks.",
+        "transitionCondition": "Reach Lv41 with curse automation and detonation stable.",
         "nowActions": [
-          "Once you reach the Act 3 switch point, secure a Vaal Guard Spectre (if not reached, continue with the Sniper)",
-          "Check the needed Spirit",
-          "Cross-check the post-switch supports against the source"
+          "Take Vassal of K'Tash in the second trial",
+          "Socket a curse in the Demon Magus",
+          "Add Sacrificial Lamb II"
         ],
         "actionGuidance": {
           "actionIndex": 2,
-          "where": "Source guide 'Skill Gems' → 'Act 3 - Vaal Guard Spectres' stage",
-          "what": "The Vaal Guard Spectre support setup and needed Spirit",
-          "url": "https://mobalytics.gg/poe-2/builds/thyworm-infernalist-leveling"
+          "where": "1.0 guide: detonation rules",
+          "what": "A detonator that can explode a warrior at any time with Sacrificial Lamb II",
+          "url": "https://raiddex.com/en/path-of-exile-2/builds/minion-infernalist-skeletons"
         }
       },
       {
-        "label": "Lv41–Campaign End",
-        "mainSkill": "Continue with Skeletal Sniper until the summon target and needed Spirit are in place in Utzaal, Act 3. After the switch, progress through the campaign with Vaal Guard Spectre as the main minion",
-        "supports": "Before the switch, keep the source's Act 3 - Before Spectre Swap. After the switch, progress in order from Act 3 - Vaal Guard Spectres to End of Act 4 (the Interludes were removed in 1.0).",
-        "passivePriority": "Before the switch use Act 3 - Before Spectre Swap; after the switch use the per-stage trees from Act 3 - Vaal Guard Spectres through End of Act 4 (the Interludes were removed in 1.0).",
-        "gearPriority": "Minion levels, Spirit, Life / ES, gear related to block, resistances.",
-        "replaceGear": "If you die often, check your own armor, shield and resistances before minion damage.",
-        "caution": "If minions lag behind in narrow corridors, change your own position to guide them again.",
-        "transitionCondition": "Campaign finished. You can prepare for the next Spectre switch around Lv67 (the Interludes were removed in 1.0).",
+        "label": "Lv41–Campaign end",
+        "mainSkill": "Act 4 to Act 6. The sniper army is the main force; keep the Infernal Hound charges and Demon Magus curse up. Skeletal Cleric (healing) can join around Lv52.",
+        "supports": "Raging Spirits from Lv10 is extra damage. Add the cleric when Spirit allows.",
+        "passivePriority": "Add Archon of Undeath (army strengthens on command) and thicken energy shield with Pure Energy and Melding. Guidepost: about 82 points by Lv65.",
+        "gearPriority": "Minion levels, Spirit, life and energy shield, resistances, movement speed.",
+        "replaceGear": "If you die often, check your own armour, shield and resistances before minion damage.",
+        "caution": "The sticking point is your own defense. Review energy shield and resistances by slot totals and stay behind the army. Fallen minions revive after 7.5 seconds.",
+        "transitionCondition": "Finish the campaign able to reproduce detonation, curse and hound patterns.",
         "nowActions": [
-          "Keep the Sniper until you secure a Vaal Guard (50 Spirit) in Utzaal, Act 3, and after switching progress Act 4 → Acts 5–6 (the Interludes were removed in 1.0)",
-          "Sort out your own defense and resistances",
-          "Prepare the Lv67 Spectre switch"
+          "Add Skeletal Cleric",
+          "Fix your own defense and resistances",
+          "Upgrade sceptre minion levels"
         ],
         "actionGuidance": {
           "actionIndex": 0,
-          "where": "Source guide 'FAQ' → 'When do I swap to Vaal Guards?' and 'Act 3 - Before Spectre Swap'",
-          "what": "Reaching Utzaal and a 50 Spirit Vaal Guard. If not reached, continue with Skeletal Sniper",
-          "url": "https://mobalytics.gg/poe-2/builds/thyworm-infernalist-leveling"
+          "where": "1.0 guide: Act 4 to campaign end",
+          "what": "Skeletal Cleric (healing) added around Lv52",
+          "url": "https://raiddex.com/en/path-of-exile-2/builds/minion-infernalist-skeletons"
         }
       },
       {
-        "label": "Early Maps",
-        "mainSkill": "Judge the switch from Vaal Guard Spectre to Powered Zealot around Lv67",
-        "supports": "Use the source's Lvl 67 - Powered Zealot Swap, Lvl 70 and Lvl 75 setups in order.",
-        "passivePriority": "Follow the per-stage trees for Lvl 67, 70 and 75 in order.",
-        "gearPriority": "Minion levels, Spirit, ES, block, elemental resistances, movement speed.",
-        "replaceGear": "If switch conditions are lacking, keep the Vaal Guard setup and update Spirit and defense gear first.",
-        "caution": "Do not release the current summon setup before securing the new Spectre.",
-        "transitionCondition": "Low-Tier maps are stable, and you can decide on the Powered Zealot setup or continuing the current setup.",
+        "label": "Mapping start",
+        "mainSkill": "Early maps. Gas Arrow into detonation is the axis; keep Pain Offering and the curse up.",
+        "supports": "In 1.0 main-gem quality also affects commands, so quality upgrades feed directly into damage.",
+        "passivePriority": "Take Loyal Pack in the third trial to field three Infernal Hounds in total.",
+        "gearPriority": "Minion levels, Spirit, energy shield, resistances, movement speed.",
+        "replaceGear": "Spend spare Spirit on more snipers first.",
+        "caution": "If minions jam in narrow corridors, step back to redraw the army or roll through first to reset positions.",
+        "transitionCondition": "Low-tier maps are stable and damage shortfalls can be split into sceptre, Spirit and detonation refresh.",
         "nowActions": [
-          "Check the Lv67 switch conditions",
-          "Secure the new Spectre first",
-          "Check ES, block and resistances"
+          "Take Loyal Pack",
+          "Raise main-gem quality",
+          "Check energy shield and resistances"
         ]
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "A Spectre setup including Powered Zealot",
-        "supports": "Update in stages to the source's Lvl 80, Lvl 85 and Lvl 90 setups.",
-        "passivePriority": "Use the per-stage trees Lvl 80 → 85 → 90 in order.",
-        "gearPriority": "Minion levels, Spirit, ES, block, resistances, stats that help minions.",
-        "replaceGear": "If defense is lacking, prioritize ES, block and resistances; if clearing is lacking, prioritize minion levels and Spirit.",
-        "caution": "ES Recharge changed in 0.5, so do not assume the old defensive feel.",
-        "transitionCondition": "The per-stage setups around Lv90 are in place, and you can judge damage and defense shortfalls separately.",
+        "mainSkill": "Scale minion damage, minion life and command cooldown recovery while stacking more energy shield.",
+        "supports": "Fix the upkeep of detonator, curse and Pain Offering.",
+        "passivePriority": "Guidepost: about 115 points by Lv90. Scale minion damage and energy shield in order of shortage.",
+        "gearPriority": "Minion levels, Spirit, energy shield, resistances. Adopt candidate uniques such as Bones of Ullr only after comparing totals.",
+        "replaceGear": "If defense is short, prioritize energy shield and resistances; if clear is short, minion levels and Spirit.",
+        "caution": "Setups using Beidat's Will / Hand reserve 33% of life. Judge adoption against Spirit and energy-shield growth.",
+        "transitionCondition": "Damage and defense shortfalls can be judged separately.",
         "nowActions": [
-          "Check in the order Lvl 80 → 85 → 90",
-          "Diagnose defense and minion damage separately",
-          "Check ES Recharge behavior in actual combat"
+          "Scale passives in order of shortage",
+          "Compare candidate uniques by totals",
+          "Diagnose defense and minion damage separately"
         ]
       },
       {
-        "label": "Endgame",
-        "mainSkill": "A Sniper / Spectre army as the main force, with Flame Wall and Exposure support used by situation",
-        "supports": "Compare the source's Day 4, Day 6 and Final Update, and use only the setup that matches your adopted gear stage.",
-        "passivePriority": "Base it on the Final Update for 0.5 tree, adjusted for gear shortfalls.",
-        "gearPriority": "Update minion levels, Spirit, ES, block and resistances in order of shortfall.",
-        "replaceGear": "Do not use fixed prices or DPS; compare one piece at a time that directly addresses your current shortfall.",
-        "caution": "Do not mix the Final Update with mid-stage gear and trees without a plan. Minion AI and visibility remain weaknesses.",
-        "transitionCondition": "After completion, improve the bottlenecks of Spirit, minion damage and your own defense one item at a time.",
+        "label": "Endgame complete",
+        "mainSkill": "The finished form is the sniper army plus detonator plus three Infernal Hounds. The last ascendancy is Infernal Covenant into Covenant of K'Tash.",
+        "supports": "Covenant of K'Tash gives 10–15% more minion damage and energy shield on kill, but drains 5% of energy shield per second while active; use it deliberately before big packs and bosses. Do not pick Covenant of Beidat, which sacrifices all undead minions.",
+        "passivePriority": "Scale minion damage, minion life, command strengthening and energy shield in order of shortage.",
+        "gearPriority": "Update minion levels, Spirit, energy shield and resistances in order of shortage.",
+        "replaceGear": "Compare one slot at a time by what directly fixes the current shortage, not by fixed prices.",
+        "caution": "Mistiming the covenant drains energy shield. Do not build around it being always on.",
+        "transitionCondition": "After completion, improve Spirit, minion damage and your own defense one bottleneck at a time.",
         "nowActions": [
-          "Decide on a single finished stage to adopt",
+          "Take Covenant of K'Tash",
           "Check Spirit and minion levels",
-          "Update ES, block and resistances in order of shortfall"
+          "Upgrade energy shield and resistances in order of shortage"
         ]
       }
     ],
     "gearPriorities": [
-      "Sceptre: increased Spirit, increased minion damage, + levels to all minion skills. Check the Rattling Sceptre from early on (PoE Vault).",
-      "Off-hand: PoE Vault's Endgame Spectre version uses a Focus (ES, + levels to all minion skills). The Maxroll version uses a high-block shield (ES, Life, resistances).",
-      "Helmet and amulet: + levels to all minion skills, ES, Life. Reservation efficiency on the helmet and Spirit on the amulet are also effective (PoE Vault).",
-      "Chest: ES gear with Spirit. Gloves: ES, Life, resistances (PoE Vault). Maxroll also guides getting as much ES as possible on chest, boots, helmet, gloves and amulet.",
-      "Resistances and attributes: do not fix them to specific slots; meet 75% elemental resistances and required attributes with the total across all gear (Maxroll).",
-      "Rings: Life, resistances, minion damage or minion attack / cast speed (PoE Vault).",
-      "No unique is mandatory (Maxroll). The boots Bones of Ullr (reservation efficiency for undead minions) are PoE Vault's top-priority target, and Maxroll also introduces them as useful. If you obtain Exalted / Chaos Orbs during the campaign, there is also a plan to spend them on purchases such as Enfolding Dawn (Maxroll)."
+      "Sceptre: 1) all minion skill levels, 2) Spirit. Choose the Rattling Sceptre base, the only one that grants Skeletal Warriors.",
+      "Helmet and amulet: 1) minion skill levels, 2) energy shield / Spirit, 3) life, 4) resistances. Chest: 1) Spirit, 2) energy shield, 3) life, 4) resistances.",
+      "Gloves, belt, rings: 1) life, 2) energy shield, 3) resistances; judge by totals, not fixed slots. Shield / focus: 1) energy shield, 2) life, 3) resistances.",
+      "Boots: 1) movement speed, 2) energy shield, 3) life, 4) resistances. The candidate unique Bones of Ullr (Lv16) raises reservation efficiency for undead minions and is the top candidate, but keep rare boots if their movement speed and resistance totals are higher.",
+      "Candidate uniques (none required): Enfolding Dawn (shield, defensive), Trenchtimbre (weapon, damage-leaning). Buy in the order minion-level sceptre, Spirit, energy shield and resistances, then unique candidates. Spend spare Spirit on more snipers first."
     ],
     "sources": [
       {
-        "name": "Mobalytics: Detailed SSF Minion Infernalist 0.5.5",
-        "url": "https://mobalytics.gg/poe-2/builds/thyworm-infernalist-leveling",
-        "checkedAt": "2026-09-07",
-        "type": "Overseas Lv1–Endgame guide"
-      },
-      {
-        "name": "Mobalytics: Witch Minions Leveling 0.5.5",
-        "url": "https://mobalytics.gg/poe-2/builds/witch-minions-leveling",
-        "checkedAt": "2026-09-07",
+        "name": "Raiddex: Minion Infernalist League Starter (1.0 detonation rules, order, gear priorities)",
+        "url": "https://raiddex.com/en/path-of-exile-2/builds/minion-infernalist-skeletons",
+        "checkedAt": "2026-12-14",
         "type": "Overseas leveling guide"
       },
       {
-        "name": "Maxroll: Skeletal Sniper Infernalist Build Guide",
-        "url": "https://maxroll.gg/poe2/build-guides/skeletal-sniper-infernalist-build-guide",
-        "checkedAt": "2026-11-23",
-        "type": "Overseas Endgame guide (patch 0.5.5, updated September 3, 2026)"
+        "name": "Mobalytics: Thy Detailed SSF Minion Infernalist (minion-level and Spirit slots)",
+        "url": "https://mobalytics.gg/poe-2/builds/thyworm-infernalist-leveling?ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId,20b318ca-1d36-40ab-a7ec-4172d4986fb9",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas leveling guide"
       },
       {
-        "name": "PoE Vault: Infernalist Minion Leveling Build",
-        "url": "https://www.poe-vault.com/poe2/witch/infernalist/minion-leveling-build",
-        "checkedAt": "2026-11-23",
-        "type": "Overseas leveling guide (for 0.5. Sniper → switch to Vaal Guard Spectre in Utzaal, Act 3)"
+        "name": "Mobalytics: Minion Army Infernalist (unique candidates)",
+        "url": "https://mobalytics.gg/poe-2/profile/iron-gun-gfmq2x/builds/61d89457-b191-4951-b835-32aa5cd395d3",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas Endgame guide"
       },
       {
-        "name": "PoE Vault: Infernalist Spectre Build Guide",
-        "url": "https://www.poe-vault.com/poe2/witch/infernalist/spectre-build-guide",
-        "checkedAt": "2026-11-23",
-        "type": "Overseas Endgame guide (Powered Zealot Spectre version, for 0.5, updated June 24, 2026)"
+        "name": "PoE2DB (Japanese): Minions (Japanese names and values)",
+        "url": "https://poe2db.tw/jp/Minions",
+        "checkedAt": "2026-12-14",
+        "type": "Japanese skill data"
       }
     ],
     "audience": "Beginners who want to leave attacking to summoned allies and focus on enemy movement and dodging",
@@ -251,6 +238,10 @@
       {
         "date": "2026-12-12",
         "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+      },
+      {
+        "date": "2026-12-14",
+        "summary": "Rewritten for 1.0: the detonation pattern, order of acquisition, Act-by-Act leveling steps and gear priorities cross-checked against 1.0 overseas guides. Actual-play checking is still to come and the status display is unchanged."
       }
     ],
     "ratingEvidence": {
@@ -263,7 +254,7 @@
           "noDodgeRequirement": true
         },
         "underReview": true,
-        "note": "Only the conditions that were counted are tied to the sources and per-stage steps. All four conditions could be confirmed in the sources. (0.5.5 evaluation; re-checking for 1.0.)",
+        "note": "Only the conditions that were counted are tied to the sources and per-stage steps. All four conditions could be confirmed in the sources. (an older patch evaluation; re-checking for 1.0.)",
         "score": 5,
         "verifiedChecks": {
           "earlyMainSkill": {
@@ -279,7 +270,7 @@
             "source": "https://www.poe-vault.com/poe2/witch/infernalist/minion-leveling-build"
           },
           "moderateOperation": {
-            "basis": "PoE Vault (Powered Zealot Spectre version, for 0.5) Strengths state 'Easy to play.'",
+            "basis": "PoE Vault (Powered Zealot Spectre version, for an older patch) Strengths state 'Easy to play.'",
             "source": "https://www.poe-vault.com/poe2/witch/infernalist/spectre-build-guide"
           }
         }
@@ -287,7 +278,7 @@
       "damage": {
         "score": 5,
         "basis": "Strength (emphasized)",
-        "note": "The Strengths list very high single-target damage with an emphasizing word. The source is the Endgame Powered Zealot Spectre version (for 0.5, updated June 24, 2026), and the same statement is also used as the boss basis.",
+        "note": "The Strengths list very high single-target damage with an emphasizing word. The source is the Endgame Powered Zealot Spectre version (for an older patch, updated June 24, 2026), and the same statement is also used as the boss basis.",
         "quote": "Incredible single target damage.",
         "source": "https://www.poe-vault.com/poe2/witch/infernalist/spectre-build-guide",
         "sourceName": "PoE Vault: Infernalist Spectre Build Guide",
@@ -300,21 +291,21 @@
         "source": "https://www.poe-vault.com/poe2/witch/infernalist/spectre-build-guide",
         "sourceName": "PoE Vault: Infernalist Spectre Build Guide",
         "checkedAt": "2026-09-28",
-        "note": "The body text (Build Mechanics and the Ascendancy explanation) explains as a strength that the purely ES-focused defense lets you absorb large hits and recover ES quickly, and that the build feels 'very durable' (a statement in the body text, not the Strengths list). The source is the Endgame Powered Zealot Spectre version, for 0.5."
+        "note": "The body text (Build Mechanics and the Ascendancy explanation) explains as a strength that the purely ES-focused defense lets you absorb large hits and recover ES quickly, and that the build feels 'very durable' (a statement in the body text, not the Strengths list). The source is the Endgame Powered Zealot Spectre version, for an older patch."
       },
       "mapping": {
         "score": 3,
         "basis": "Both a strength and a weakness",
-        "note": "Thy's SSF Minion Infernalist guide (0.5.5, updated September 4, 2026) lists balancing map clearing and bossing as a strength, while listing being slower than most other builds and minions lagging behind as weaknesses. This is the author's evaluation of this leveling / SSF route.",
+        "note": "Thy's SSF Minion Infernalist guide (an older patch, updated September 4, 2026) lists balancing map clearing and bossing as a strength, while listing being slower than most other builds and minions lagging behind as weaknesses. This is the author's evaluation of this leveling / SSF route.",
         "quote": "clears maps and melts bosses / Slower than most builds",
         "source": "https://mobalytics.gg/poe-2/builds/thyworm-infernalist-leveling",
-        "sourceName": "Mobalytics: Thy's Detailed SSF Minion Infernalist Guide for 0.5.5",
+        "sourceName": "Mobalytics: Thy's Detailed SSF Minion Infernalist Guide for an older patch",
         "checkedAt": "2026-10-06"
       },
       "boss": {
         "score": 5,
         "basis": "Strength (emphasized)",
-        "note": "The Strengths list very high single-target damage with an emphasizing word (the same statement is also used as the damage basis. The source is for 0.5).",
+        "note": "The Strengths list very high single-target damage with an emphasizing word (the same statement is also used as the damage basis. The source is for an older patch).",
         "quote": "Incredible single target damage.",
         "source": "https://www.poe-vault.com/poe2/witch/infernalist/spectre-build-guide",
         "sourceName": "PoE Vault: Infernalist Spectre Build Guide",
@@ -322,21 +313,21 @@
       }
     },
     "practicalGuide": {
-      "checkedAt": "2026-10-08",
-      "heading": "If you are stuck on minion Spirit shortages or the Spectre switch",
-      "scope": "Cross-checked against the FAQ and gear direction of Thy's 0.5.5 guide. The dynamic support setups for all stages and actual behavior have not been re-verified.",
+      "checkedAt": "2026-12-14",
+      "heading": "If gas clouds do not explode or Spirit runs short",
+      "scope": "Key points cross-checked against 1.0 overseas guides on detonation rules and gear direction.",
       "questions": [
         {
-          "question": "I am Lv37 but cannot switch to Vaal Guard?",
-          "answer": "Level alone does not trigger the switch. The source guide targets the grenade-throwing 50 Spirit Vaal Guard after reaching Utzaal in Act 3. Keep the Skeletal Sniper setup until the target and the needed Spirit are in place."
+          "question": "Why does the gas cloud not explode?",
+          "answer": "In 1.0 a gas cloud explodes when hit by a skill with the Detonator tag. Check that the Skeletal Arsonist warrior is inside the cloud, or that a Detonate Dead corpse is inside it. An ignited enemy touching the cloud is not enough."
         },
         {
           "question": "When minion Spirit is short, which gear should I check?",
-          "answer": "The source guide names the sceptre, amulet and chest as slots that can have Spirit. Compare the needed amount for the summon you want to use against your current gear, and also check minion levels for damage and your own defense."
+          "answer": "The sceptre, amulet and chest are the main slots that can carry Spirit. Compare the needed amount for the summon you want against your current gear, and also check minion levels for damage and your own defense. Bones of Ullr reservation efficiency is another candidate."
         },
         {
-          "question": "Powered Zealot — can I switch as soon as I hit Lv67?",
-          "answer": "The source author gives Lv65–70 as a switch guide, and recommends moving once you have a 5-link and the needed supports. With a 4-link, the author's judgment is to prioritize Vaal Guard. Do not treat level alone as a mandatory condition or a guarantee of the switch."
+          "question": "Must I switch to a Spectre to progress?",
+          "answer": "Staying with snipers also clears the campaign. If switching to a Vaal Guard Spectre, move gradually only once the target, Spirit and supports are ready."
         }
       ]
     }

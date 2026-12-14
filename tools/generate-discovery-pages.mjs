@@ -66,7 +66,7 @@ const topChoices = `<section id="purpose-picks" class="section section-soft" ari
   choiceCard("初心者・安全重視", "witch-minion-infernalist", "ミニオンに攻撃を任せやすく、自分は回避と位置取りへ集中できます。"),
   choiceCard("弓で遊びたい", "ranger-ice-shot-deadeye", "Lv14からアイスショットへ切り替える時期と、序盤の育成手順が明確です。"),
   choiceCard("近接で遊びたい", "monk-whirling-assault", "移動しながら攻撃でき、Lv41の主力切替まで段階別に確認できます。"),
-  choiceCard("魔法で遊びたい", "sorceress-spark-stormweaver", "Lv1から同じSparkを撃ち続けられ、操作の簡単さも原典に明記されています。Endgameではコメットの運用方法も確認できます。"),
+  choiceCard("魔法で遊びたい", "sorceress-spark-stormweaver", "Lv1から同じSparkを撃ち続けられ、操作の簡単さも原典に明記されています。1.0では感電とマナ維持で伸ばす構成です。"),
   choiceCard("継続ダメージ", "witch-ed-contagion-lich", "継続ダメージを広げる構成。SSFでの完成形は未確認です。")
 ].join("")}</div><div class="section-cta"><a class="button-secondary" href="/best-builds/">目的別おすすめを見る</a><a class="button-secondary" href="/tier-list/">初心者Tierで比較する</a><a class="button-secondary" href="/guides/build-tier-list/">最強ビルドTier表を見る</a><a class="button-secondary" href="/league-starter/">リーグスターターを見る</a></div></section>`;
 

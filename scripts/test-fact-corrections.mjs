@@ -71,7 +71,7 @@ assert.match(guides.find(x=>x.slug==='support-gems').buildExamples[0].text,/す�
 assert.doesNotMatch(guides.find(x=>x.slug==='after-campaign').sections[0].bullets[1],/1つ終えるごとに\+4/);
 assert.doesNotMatch(asc.sections[0].bullets[2],/画面の中央からいつでも/);
 assert.match(passive.buildExamples[1].text,/キーストーン以外.*つながっていなくても/);
-assert.match(by('witch-ed-contagion-lich').gearPriorities[4],/再確認できていない/);
+assert.doesNotMatch(by('witch-ed-contagion-lich').gearPriorities.join(' '),/合計\+50 Spirit|再確認できていない/);
 for(const slug of ['build','ascendancy']) assert.ok(dictionary.find(x=>x.slug===slug).metaDescription.includes(`このサイトの${builds.length}ビルド`));
 const clauseAudit=await read('docs/audits/clause-review-2026-10-06.json');
 assert.equal(clauseAudit.records.length,41);

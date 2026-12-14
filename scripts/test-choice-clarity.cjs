@@ -8,7 +8,7 @@ const home=new JSDOM(read('index.html'),{url:'https://poe2-build-navi-jp.github.
 const beginner=new JSDOM(read('beginner-builds/index.html'),{url:'https://poe2-build-navi-jp.github.io/beginner-builds/'}).window.document;
 const quick=[...beginner.querySelectorAll('#purpose-picks .purpose-card')];
 assert.equal(quick.length,5);
-assert.match(quick[0].querySelector('.quick-choice-facts').textContent,/Act 3とLv67前後で召喚対象を切替/);
+assert.match(quick[0].querySelector('.quick-choice-facts').textContent,/起爆役への切替と、ガス雲を爆発させる回しの習得が要る/);
 for(const card of quick){
  assert.deepEqual([...card.querySelectorAll('.quick-choice-facts dt')].map(n=>n.textContent),['向いている人','弱点','切替時期']);
  assert.equal(card.querySelector('details').open,false);

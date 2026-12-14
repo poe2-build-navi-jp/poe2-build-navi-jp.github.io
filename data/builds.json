@@ -5123,20 +5123,20 @@
     "slug": "minion-infernalist",
     "classSlug": "witch",
     "name": "スナイパーミニオン・インファーナリスト",
-    "seoTitle": "PoE2 スナイパーミニオン・インファーナリスト 0.5.5｜育成",
-    "seoDescription": "PoE2 0.5.5の資料で作成しました。スナイパーミニオン・インファーナリストの召喚スキル、序盤育成、装備、パッシブをLv1〜Endgameまで掲載。現在Lvから今やること3つを確認できます。",
+    "seoTitle": "PoE2 スナイパーミニオン・インファーナリスト 1.0｜育成",
+    "seoDescription": "PoE2 1.0のスナイパーミニオン・インファーナリスト育成ガイド。ガス雲の起爆役、アセンダンシーとパッシブの取得順、笏とSpiritの装備優先順位をLv1〜Endgameまで掲載。現在Lvから今やること3つを確認できます。",
     "className": "ウィッチ",
     "ascendancy": "インファーナリスト",
-    "version": "0.5.5",
-    "updatedAt": "2026-09-07",
+    "version": "1.0",
+    "updatedAt": "2026-12-14",
     "status": "verified",
-    "mainSkill": "スケルタルスナイパー / スペクター",
+    "mainSkill": "スケルトンスナイパー（Skeletal Snipers）＋スケルトンアーソニスト（Skeletal Arsonist）",
     "beginnerRating": 5,
     "damageRating": 5,
     "defenseRating": 5,
     "mappingRating": 3,
     "bossRating": 5,
-    "difficulty": "Act 3とLv67前後で召喚対象を切替",
+    "difficulty": "起爆役への切替と、ガス雲を爆発させる回しの習得が要る",
     "reviewedFacts": {
       "gearDependence": "装備更新が分かりやすい（原典記載）",
       "source": "https://mobalytics.gg/poe-2/builds/thyworm-infernalist-leveling",
@@ -5146,195 +5146,182 @@
     "leagueStarter": true,
     "ssf": true,
     "strengths": [
-      "各Act、Lv67〜90まで段階別資料が公開されている（1.0ではInterludeが削除されました）。",
-      "ミニオンが攻撃を担当するため、プレイヤーはボスの動作確認に集中しやすい。",
-      "ミニオンレベル、Spirit、防御という装備目標が分かりやすい。",
-      "PoE Vaultの育成版は「ほぼ自動で攻撃する、安全な遠距離の立ち回り」と紹介している。",
-      "Endgameのスペクター版について、PoE Vaultは「操作が簡単」「単体火力が非常に高い」と紹介している（0.5対応の資料）。",
-      "Maxroll（0.5.5時点の原典。1.0での再確認が必要です）はユニークアイテムなしで成立すると明記している。",
-      "ESに特化した防御で大きな被弾に耐え、素早く回復できる。PoE Vaultは「very durable」に感じられるとしている。"
+      "ミニオンが攻撃を担当するため、プレイヤーはボスの動作確認と回避に集中しやすい。海外ガイドでも「ほぼ自動で攻撃する、安全な遠距離の立ち回り」と紹介されている。",
+      "必須ユニークはなく、ミニオンレベル付きの笏、Spirit、エナジーシールドと耐性付き防具でキャンペーンから序盤マップまで進められる。",
+      "装備目標がミニオンレベル、Spirit、エナジーシールドという3項目に絞られ、更新の判断がしやすい。",
+      "1.0でガスアロー（Gas Arrow）が強化され（爆発307〜876%、クールダウン4秒）、起爆役と組み合わせる型が火力の軸になる。"
     ],
     "weaknesses": [
-      "移動速度は高速周回型より遅く、狭い場所ではミニオンAIが詰まる場合がある（PoE Vaultも短所にミニオンAIの問題を挙げている）。",
-      "Act 3とLv67前後でスペクター構成を切り替える必要がある。",
-      "後半の耐久はES、ブロック、耐性など複数項目の装備更新に依存する。",
-      "スペクター運用を始めるには一定量のSpiritが必要（PoE Vault）。",
-      "Endgameで使うLineageサポートジェムは高価（PoE Vault）。",
-      "1.0で再確認中：スペクターの呪文ダメージはジェムLv20で約55%減になりました。インファーナリストは大規模リワークされました（パイロマンティックパクトをリワーク。ロイヤルヘルハウンドのinfernal houndはコンパニオンではなくなり、突撃・爆発のコマンドを追加。ロイヤルパック（ハウンド+2）とヴァッサル・オブ・ケイタシュ（デーモンマグス召喚）、インファーナルカヴナント（3契約のマルチチョイス）を追加。ベイダットの凝視／手／意志の予約は最大ライフ33%（旧25%）に。ブリンガーオブフレイム等3ノードは削除）。スケルトンスナイパーのガスアローはクールダウン4秒（旧6秒）に短縮され、ガスアロー自体も大幅に強化されました。バインドスペクターのスピリット消費は、ライフとダメージが低いモンスターでは最大35%軽減されました。"
+      "移動速度は高速周回型より遅く、狭い場所ではミニオンAIが詰まる場合がある。",
+      "1.0でガス雲は起爆（Detonator）タグのスキルで当てたときに爆発する形に変わった。起爆役を構成に入れないと火力が出ない。",
+      "後半の耐久はエナジーシールド、ライフ、耐性など複数項目の装備更新に依存する。",
+      "軍勢を増やすには一定量のSpiritが必要で、笏・胴・アミュレットの確保が進み具合を左右する。"
     ],
     "levelingStages": [
       {
         "label": "Lv1〜10",
-        "mainSkill": "スケルタルスナイパー + フレイムウォール（Flame Wall）（1.0でスケルトンスナイパー（Skeletal Sniper）のコマンド「ガスアロー（Gas Arrow）」のクールダウンが4秒（旧6秒）に短縮され、ガスアロー自体も大幅に強化（爆発307〜876%、旧147〜281%）されています。スナイパー主体の育成は好影響の方向ですが、全体の評価は1.0で再確認します）。コンテージョン（Contagion） + アンアース（Unearth）を周回補助に使用",
-        "supports": "スケルタルスナイパー：マルチショット I（Multishot I）。フレイムウォール（Flame Wall）：発火 I（Ignite I）。フロストボム（Frost Bomb）をExposure用に追加。",
-        "passivePriority": "原典のLvl 5、Lvl 10段階別ツリーを順に使用。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "ミニオンスキルレベル、Spirit、ライフ、ES、耐性。ラトリングセプター（Rattling Sceptre）も確認。",
-        "replaceGear": "ミニオンレベルまたはSpiritが付くセプターを優先して比較。",
-        "caution": "Act 1のスキル・サポート報酬クエストを取り逃さない。コンテージョン（Contagion）とアンアース（Unearth）へサポートを使いすぎない。",
-        "transitionCondition": "Lv11到達。フレイムウォール（Flame Wall）とスナイパーの連携でRare・ボスを処理できる。",
+        "mainSkill": "Act1。スケルトンスナイパー（Skeletal Snipers）とスケルトンウォリアー、コンテージョン（Contagion）＋エッセンスドレイン（Essence Drain）で進む。Lv6でスケルトンアーソニスト（Skeletal Arsonist）が入ったらガス雲の起爆を任せる。",
+        "supports": "スナイパーにはマルチショット I（Multishot I）。フレイムウォール（Flame Wall）はレイジングスピリットと矢への火ダメージ上乗せの補助に回す。",
+        "passivePriority": "ミニオンダメージの土台を取る。目安はLv15までにRaw Destruction、Power of the Dead、Emboldening Lead（英語名）。",
+        "gearPriority": "ミニオンレベル、Spirit、ライフ、エナジーシールド、耐性。ラトリングセプター（Rattling Sceptre）を確認する。",
+        "replaceGear": "ミニオンレベルまたはSpiritが付く笏を優先して比較する。",
+        "caution": "ガス雲は起爆役が当たらないと爆発しない。アーソニストのウォリアーが雲の中にいるか確認する。霧の王を倒すとSpiritジェムが手に入る。",
+        "transitionCondition": "Lv11到達。ガスアロー（Gas Arrow）→起爆の回しを使える。",
         "nowActions": [
-          "スナイパーにマルチショット I（Multishot I）を付ける",
-          "フレイムウォール（Flame Wall）に発火 I（Ignite I）を付ける",
-          "Act 1の報酬クエストを確認する"
+          "Lv6でスケルトンアーソニスト（Skeletal Arsonist）を入れる",
+          "ガス雲を起爆する回しを試す",
+          "ミニオンレベル付き笏を探す"
         ]
       },
       {
         "label": "Lv11〜20",
-        "mainSkill": "スケルタルスナイパー + フレイムウォール（Flame Wall）（1.0でスケルトンスナイパー（Skeletal Sniper）のコマンド「ガスアロー（Gas Arrow）」のクールダウンが4秒（旧6秒）に短縮され、ガスアロー自体も大幅に強化（爆発307〜876%、旧147〜281%）されています。スナイパー主体の育成は好影響の方向ですが、全体の評価は1.0で再確認します）を中心に継続",
-        "supports": "原典のEnd of Act 1構成へ進み、フロストボム（Frost Bomb）をExposure用に維持。",
-        "passivePriority": "End of Act 1段階別ツリーを使用。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "ミニオンレベル、Spirit、ライフ、ES、属性耐性。",
-        "replaceGear": "セプター、アミュレット、兜のミニオンレベルと、Spiritが付く部位を確認。",
-        "caution": "ミニオン数だけでなく、フレイムウォール（Flame Wall）との連携と自分の防御を維持する。",
-        "transitionCondition": "Lv21到達。Act 1報酬を回収し、ミニオンと自身の耐性が不足していない。",
+        "mainSkill": "スケルトンスナイパー（Skeletal Snipers）中心を継続。雑魚はガスアロー（Gas Arrow）→アーソニストのコマンドで起爆、ボスは4秒ごとにガスアロー（Gas Arrow）を更新する。",
+        "supports": "フレイムウォール（Flame Wall）を補助に維持し、ペインオファリング（Pain Offering）でミニオンを強化する準備をする。",
+        "passivePriority": "ミニオンダメージを伸ばし、コマンド強化へ向かう。",
+        "gearPriority": "ミニオンレベル、Spirit、ライフ、エナジーシールド、属性耐性。",
+        "replaceGear": "笏・アミュレット・兜のミニオンレベルと、Spiritが付く部位を確認する。",
+        "caution": "詰まりどころはSpirit不足で軍勢が増やせないこと。笏・胴・アミュレットのSpiritを優先して探す。",
+        "transitionCondition": "Lv21到達。Act1の報酬を回収し、耐性が不足していない。",
         "nowActions": [
           "ミニオンレベル付き装備を探す",
           "Spiritの合計を確認する",
-          "ライフ・ES・耐性を更新する"
+          "ライフ・エナジーシールド・耐性を更新する"
         ]
       },
       {
         "label": "Lv21〜30",
-        "mainSkill": "スケルタルスナイパー中心。Act 3のスペクター切替までは現構成を維持",
-        "supports": "原典のEnd of Act 2、Act 3 - Before Spectre Swap構成を順に使用。",
-        "passivePriority": "End of Act 2からAct 3切替前の段階別ツリーへ進む。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "ミニオンレベル、Spirit、ライフ、ES、耐性、移動速度。",
-        "replaceGear": "スペクター切替前は、現在の召喚構成が崩れる交換を避ける。",
-        "caution": "切替対象を確保する前にスナイパー構成を外さない。",
-        "transitionCondition": "Act 3のヴァールガードのスペクター（Vaal Guard Spectre）切替地点へ到達し、対象と必要ジェムを確認できる。",
+        "mainSkill": "Act2。1回目の試練で忠実なヘルハウンド（Loyal Hellhound）を取り、インファーナルハウンド（Summon Infernal Hound）が加わる。コマンドで突撃・爆発させ、ボスとレア敵への一撃に使う。",
+        "supports": "ペインオファリング（Pain Offering）でミニオンを強化し、ボス戦の火力を上げる。Lv22からデトネートデッド（Detonate Dead）が使え、死体がある場面の起爆の保険になる。",
+        "passivePriority": "At your Command（コマンド強化）、Growing Swarm（ガス雲が大きくなる）、Lord of Horrors（ミニオン1体あたりのSpiritが減る）へ進む。目安はLv40までに49ポイント前後。",
+        "gearPriority": "ミニオンレベル、Spirit、ライフ、エナジーシールド、耐性、移動速度。",
+        "replaceGear": "現在の召喚構成が崩れる交換は避け、Spirit部位を先に更新する。",
+        "caution": "インファーナルハウンドは1.0でコンパニオンではなくなり、コマンドで突撃して爆発する形になった。",
+        "transitionCondition": "Lv31到達。起爆の回しとハウンドの突撃を使い分けられる。",
         "nowActions": [
-          "End of Act 2ツリーを確認する（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-          "Act 3のスペクター切替準備をする",
-          "現在のスナイパー構成を残す"
+          "1回目の試練で忠実なヘルハウンド（Loyal Hellhound）を取る",
+          "ペインオファリング（Pain Offering）を入れる",
+          "Spirit部位を更新する"
         ]
       },
       {
         "label": "Lv31〜40",
-        "mainSkill": "Act 3の切替地点に到達し、対象と必要Spiritを揃えたらヴァールガードのスペクター（Vaal Guard Spectre）へ段階的に切替。未到達ならスケルタルスナイパーを継続",
-        "supports": "原典のAct 3 - ヴァールガードのスペクター（Vaal Guard Spectres）構成を使用。確認できない名称は原典表示を優先。",
-        "passivePriority": "Act 3 - ヴァールガードのスペクター（Vaal Guard Spectres）段階別ツリーへ移行。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "ミニオンレベル、Spirit、防御、耐性。",
-        "replaceGear": "スペクターの必要Spiritを満たせない場合は、Spirit部位を優先して見直す。",
-        "caution": "召喚対象、サポート、Spiritを揃えてから切り替え、途中構成を長く残さない。",
-        "transitionCondition": "Lv41到達。Act 3の切替条件が未達ならスナイパーを維持し、達成後にヴァールガードのスペクター（Vaal Guard Spectre）へ移行。",
+        "mainSkill": "Act3。2回目の試練でヴァッサル・オブ・ケイタシュ（Vassal of K'Tash）を取り、デーモンマグス（Demon Magus）がソケットした呪いを自動で掛ける。",
+        "supports": "デーモンマグスにはエレメンタルウィークネス（Elemental Weakness）をソケットする。Lv33前後でSacrificial Lamb II（英語名）を付けるとアーソニストがいつでも爆発させられる。",
+        "passivePriority": "コマンド強化とガス雲、Spirit効率を伸ばし続ける。",
+        "gearPriority": "ミニオンレベル、Spirit、エナジーシールド、耐性。",
+        "replaceGear": "ウトザールでヴァールガードのスペクターを確保する形も入れ替え候補だが、対象とSpirit、サポートの準備が揃ってから段階的に移る。スナイパーのまま進める形でもキャンペーンは突破できる。",
+        "caution": "自分で呪いを掛ける手間が減る分、軍勢の後ろに立ち大きな攻撃だけローリングで避ける。",
+        "transitionCondition": "Lv41到達。呪いの自動化と起爆の回しが安定する。",
         "nowActions": [
-          "Act 3の切替地点に到達したらヴァールガードのスペクター（Vaal Guard Spectre）を確保する（未到達ならスナイパーを継続）",
-          "必要Spiritを確認する",
-          "切替後のサポートを原典と照合する"
+          "2回目の試練でヴァッサル・オブ・ケイタシュ（Vassal of K'Tash）を取る",
+          "デーモンマグスに呪いをソケットする",
+          "Sacrificial Lamb IIを付ける"
         ],
         "actionGuidance": {
           "actionIndex": 2,
-          "where": "元ガイド「Skill Gems」→「Act 3 - Vaal Guard Spectres」段階",
-          "what": "ヴァールガードのスペクター（Vaal Guard Spectre）のサポート構成と必要Spirit",
-          "url": "https://mobalytics.gg/poe-2/builds/thyworm-infernalist-leveling"
+          "where": "1.0ガイド「起爆仕様」",
+          "what": "Sacrificial Lamb IIでいつでも爆発させられる起爆役",
+          "url": "https://raiddex.com/en/path-of-exile-2/builds/minion-infernalist-skeletons"
         }
       },
       {
         "label": "Lv41〜キャンペーン終了",
-        "mainSkill": "Act 3のウトザール（Utzaal）で召喚対象と必要Spiritが揃うまではスケルタルスナイパーを継続。切替後はヴァールガードのスペクター（Vaal Guard Spectre）を主力にキャンペーンを進行",
-        "supports": "切替前は原典のAct 3 - Before Spectre Swapを維持。切替後はAct 3 - ヴァールガードのスペクター（Vaal Guard Spectres）からEnd of Act 4へ順に進む（1.0ではInterludesが削除されました）。",
-        "passivePriority": "切替前はAct 3 - Before Spectre Swap、切替後はAct 3 - ヴァールガードのスペクター（Vaal Guard Spectres）からEnd of Act 4の段階別ツリーを使用（1.0ではInterludesが削除されました）。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "ミニオンレベル、Spirit、ライフ・ES、ブロックに関係する装備、耐性。",
-        "replaceGear": "死亡が多い場合はミニオン火力より自身の防具・盾・耐性を先に確認。",
-        "caution": "ミニオンが狭い通路で遅れる場合は、自分の位置を変えて再誘導する。",
-        "transitionCondition": "キャンペーン終了。Lv67前後の次のスペクター切替を準備できる（1.0ではInterludesが削除されました）。",
+        "mainSkill": "Act4〜Act6。スナイパー軍団を主力に、インファーナルハウンドの突撃とデーモンマグスの呪いを維持する。Lv52前後でスケルトンクレリック（回復担当）を入れられる。",
+        "supports": "レイジングスピリットはLv10から使える追加火力。Spiritに余裕が出たらクレリックを追加する。",
+        "passivePriority": "Archon of Undeath（コマンド時に軍勢が強くなる）を加え、Pure EnergyとMeldingでエナジーシールドを厚くする。目安はLv65までに82ポイント前後。",
+        "gearPriority": "ミニオンレベル、Spirit、ライフ・エナジーシールド、耐性、移動速度。",
+        "replaceGear": "死亡が多い場合はミニオン火力より自身の防具・盾・耐性を先に確認する。",
+        "caution": "詰まりどころは自分の防御。エナジーシールドと耐性を部位の合計で見直し、軍勢の後ろに立つ位置取りを徹底する。ミニオンが倒れても7.5秒で復活する。",
+        "transitionCondition": "キャンペーン終了。起爆と呪い、ハウンドの回しを再現できる。",
         "nowActions": [
-          "Act 3のウトザール（Utzaal）でヴァールガード（Vaal Guard）（50 Spirit）を確保するまではスナイパーを維持し、切替後にAct 4→Act 5・6へ進む（1.0ではInterludesが削除されました）",
+          "スケルトンクレリックを追加する",
           "自身の防御と耐性を整える",
-          "Lv67用スペクター切替を準備する"
+          "笏のミニオンレベルを更新する"
         ],
         "actionGuidance": {
           "actionIndex": 0,
-          "where": "元ガイド「FAQ」→「When do I swap to Vaal Guards?」および「Act 3 - Before Spectre Swap」",
-          "what": "Utzaalへの到達と50 Spiritのヴァールガード（Vaal Guard）。未到達ならスケルトンスナイパー（Skeletal Sniper）を継続",
-          "url": "https://mobalytics.gg/poe-2/builds/thyworm-infernalist-leveling"
+          "where": "1.0ガイド「Act4〜キャンペーン終了」",
+          "what": "Lv52前後で追加するスケルトンクレリック（回復担当）",
+          "url": "https://raiddex.com/en/path-of-exile-2/builds/minion-infernalist-skeletons"
         }
       },
       {
         "label": "Mapping開始",
-        "mainSkill": "ヴァールガードのスペクター（Vaal Guard Spectre）から電気の狂信者（Powered Zealot）への切替をLv67前後で判断（電気の狂信者が呪文型の場合、1.0のスペクター呪文ダメージ約55%減が直接当たります。呪文型か攻撃型かは1.0で確認します。確認が済むまで切替は見送り、ヴァールガード構成の継続を既定としてください）",
-        "supports": "原典のLvl 67 - Powered Zealot Swap、Lvl 70、Lvl 75構成を順に使用。",
-        "passivePriority": "Lvl 67、70、75の段階別ツリーを順に追う。（1.0でツリーが全面再構築されたため、0.5の段階別ツリーは使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "ミニオンレベル、Spirit、ES、ブロック、属性耐性、移動速度。",
-        "replaceGear": "切替条件が不足する場合はヴァールガード（Vaal Guard）構成を維持し、Spiritと防御装備を先に更新。",
-        "caution": "新しいスペクターを確保する前に現在の召喚構成を解除しない。",
-        "transitionCondition": "低Tierマップが安定し、電気の狂信者（Powered Zealot）構成または継続構成の方針を決められる。",
+        "mainSkill": "序盤マップ。ガスアロー（Gas Arrow）→起爆を軸に、ペインオファリング（Pain Offering）と呪いを維持する。",
+        "supports": "主力ジェムの品質は1.0でコマンドにも効くため、品質上げが火力に直結する。",
+        "passivePriority": "3回目の試練でロイヤルパック（Loyal Pack）を取り、インファーナルハウンドを合計3体にする。",
+        "gearPriority": "ミニオンレベル、Spirit、エナジーシールド、耐性、移動速度。",
+        "replaceGear": "余ったSpiritはまずスナイパーを増やす方向に使う。",
+        "caution": "狭い通路でミニオンが引っかかる場合は、少し戻って軍勢を引き直すか、ローリングで先に抜けて位置をリセットする。",
+        "transitionCondition": "低Tierマップが安定し、火力不足の原因（笏・Spirit・起爆の更新）を切り分けられる。",
         "nowActions": [
-          "Lv67切替条件を確認する",
-          "新しいスペクターを先に確保する",
-          "ES・ブロック・耐性を確認する"
+          "ロイヤルパック（Loyal Pack）を取る",
+          "主力ジェムの品質を上げる",
+          "エナジーシールドと耐性を確認する"
         ]
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "電気の狂信者（Powered Zealot）を含むスペクター構成（電気の狂信者が呪文型の場合、1.0のスペクター呪文ダメージ約55%減が直接当たります。呪文型か攻撃型かは1.0で確認します）",
-        "supports": "原典のLvl 80、Lvl 85、Lvl 90構成へ段階的に更新。",
-        "passivePriority": "Lvl 80→85→90の段階別ツリーを順に使用。（1.0でツリーが全面再構築されたため、0.5の段階別ツリーは使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "ミニオンレベル、Spirit、ES、ブロック、耐性、ミニオンに有効な能力。",
-        "replaceGear": "防御不足ならES・ブロック・耐性、処理不足ならミニオンレベルとSpiritを優先。",
-        "caution": "ESリチャージは0.5で変更されているため、古い防御感覚を前提にしない。",
-        "transitionCondition": "Lv90前後の段階別構成が揃い、火力と防御の不足を分けて判断できる。",
+        "mainSkill": "ミニオンダメージ、ミニオンのライフ、コマンドのクールダウン回復を伸ばしながらエナジーシールドを積み増す段階。",
+        "supports": "起爆役と呪い、ペインオファリング（Pain Offering）の維持を固定する。",
+        "passivePriority": "目安はLv90までに115ポイント前後。ミニオンダメージとエナジーシールドを不足順に伸ばす。",
+        "gearPriority": "ミニオンレベル、Spirit、エナジーシールド、耐性。ウルルの骨（Bones of Ullr）などの候補ユニークは合計値で比べて採用する。",
+        "replaceGear": "防御不足ならエナジーシールド・耐性、処理不足ならミニオンレベルとSpiritを優先する。",
+        "caution": "ベイダットの意志／手を使う構成ではライフの予約が33%になる。Spiritやエナジーシールドの伸びと釣り合いを見て採用を判断する。",
+        "transitionCondition": "火力と防御の不足を分けて判断できる。",
         "nowActions": [
-          "Lvl 80→85→90の順で確認する",
-          "防御とミニオン火力を分けて診断する",
-          "ESリチャージの実戦挙動を確認する"
+          "パッシブを不足順に伸ばす",
+          "候補ユニークを合計値で比べる",
+          "防御とミニオン火力を分けて診断する"
         ]
       },
       {
         "label": "Endgame完成",
-        "mainSkill": "スナイパー/スペクター軍団を主力に、フレイムウォール（Flame Wall）やExposure補助を状況別に使用",
-        "supports": "原典のDay 4、Day 6、Final Updateを比較し、採用した装備段階に合う構成だけ使用。",
-        "passivePriority": "1.0でツリーが全面再構築されたため、0.5のツリーは使えません。新しいツリー計画は1.0で作り直します。",
-        "gearPriority": "ミニオンレベル、Spirit、ES、ブロック、耐性を不足順で更新。",
-        "replaceGear": "固定価格やDPSではなく、現在の不足へ直接効く部位を1つずつ比較。",
-        "caution": "Final Updateと途中段階の装備・ツリーを無計画に混ぜない。ミニオンAIと視認性は残る弱点。",
+        "mainSkill": "完成形はスナイパー軍団＋起爆役＋インファーナルハウンド3体。最後のアセンダンシーはインファーナルカヴナント（Infernal Covenant）→ケイタシュの契約（Covenant of K'Tash）。",
+        "supports": "ケイタシュの契約はミニオンダメージが10〜15% moreになりキル時にエナジーシールドを得られるが、発動中は毎秒エナジーシールドを5%消費する。大きな群れやボスの前に意図して使う。ベイダットの契約はアンデッドミニオンを全て生贄にするため選ばない。",
+        "passivePriority": "ミニオンダメージ、ミニオンのライフ、コマンド強化、エナジーシールドを不足順に伸ばす。",
+        "gearPriority": "ミニオンレベル、Spirit、エナジーシールド、耐性を不足順で更新する。",
+        "replaceGear": "固定価格ではなく、現在の不足へ直接効く部位を1つずつ比較する。",
+        "caution": "契約の発動タイミングを誤るとエナジーシールドが枯れる。常時発動の前提にしない。",
         "transitionCondition": "完成後はSpirit、ミニオン火力、自身の防御のボトルネックを1項目ずつ改善する。",
         "nowActions": [
-          "採用する完成段階を1つに決める",
+          "ケイタシュの契約（Covenant of K'Tash）を取る",
           "Spiritとミニオンレベルを確認する",
-          "ES・ブロック・耐性を不足順に更新する"
+          "エナジーシールドと耐性を不足順に更新する"
         ]
       }
     ],
     "gearPriorities": [
-      "セプター：Spirit増加・ミニオンダメージ増加・+全ミニオンスキルレベル。序盤からラトリングセプター（Rattling Sceptre）を確認する（PoE Vault）。",
-      "オフハンド：PoE VaultのEndgameスペクター版はフォーカス（ES、+全ミニオンスキルレベル）。Maxroll版はブロック率の高い盾（ES・ライフ・耐性）。",
-      "兜・アミュレット：+全ミニオンスキルレベル、ES、ライフ。兜は予約効率、アミュレットはSpiritも有効（PoE Vault）。",
-      "胴：Spiritが付いたES装備。手袋：ES・ライフ・耐性（PoE Vault）。Maxrollも胴・ブーツ・兜・手袋・アミュレットのESをできるだけ多くと案内。",
-      "耐性・能力値：部位を固定せず、装備全体の合計で元素耐性75%と必要能力値を満たす（Maxroll）。",
-      "指輪：ライフ・耐性、ミニオンダメージやミニオンの攻撃・詠唱速度（PoE Vault）。",
-      "ユニークは必須ではない（Maxroll）。ブーツ「ウルルの骨（Bones of Ullr）」（アンデッドミニオンの予約効率）はPoE Vaultが最優先で狙う装備とし、Maxrollも有用と紹介。キャンペーン中にExalted/カオスオーブ（Chaos Orb）が手に入ったら、包み込む夜明け（Enfolding Dawn）などの購入に使う案もある（Maxroll）。"
+      "笏（セプター）：①全ミニオンスキルレベル②Spirit。ベースはスケルトンウォリアーを得られるラトリングセプター（Rattling Sceptre）を選ぶ。",
+      "兜・アミュレット：①ミニオンスキルレベル②エナジーシールド／Spirit③ライフ④耐性。胴：①Spirit②エナジーシールド③ライフ④耐性。",
+      "手袋・ベルト・指輪：①ライフ②エナジーシールド③耐性。部位を固定せず全体の合計で見る。盾／フォーカス：①エナジーシールド②ライフ③耐性。",
+      "ブーツ：①移動速度②エナジーシールド③ライフ④耐性。候補ユニークのウルルの骨（Bones of Ullr、Lv16）はアンデッドミニオンの予約効率が上がる最優先候補だが、移動速度と耐性の合計が今のブーツを下回る場合はレアのままでよい。",
+      "候補ユニーク（必須ではない）：包み込む夜明け（Enfolding Dawn、盾・防御寄り）、トレンチティンバー（Trenchtimbre、武器・火力寄り）。買い物の順番はミニオンレベル付き笏→Spirit→エナジーシールドと耐性→ユニーク候補。余ったSpiritはまずスナイパーを増やす方向に使う。"
     ],
     "sources": [
       {
-        "name": "Mobalytics: Detailed SSF Minion Infernalist 0.5.5",
-        "url": "https://mobalytics.gg/poe-2/builds/thyworm-infernalist-leveling",
-        "checkedAt": "2026-09-07",
-        "type": "海外Lv1〜Endgameガイド"
+        "name": "Raiddex: Minion Infernalist League Starter（1.0の起爆仕様・取得順・装備優先度）",
+        "url": "https://raiddex.com/en/path-of-exile-2/builds/minion-infernalist-skeletons",
+        "checkedAt": "2026-12-14",
+        "type": "海外育成ガイド"
       },
       {
-        "name": "Mobalytics: Witch Minions Leveling 0.5.5",
-        "url": "https://mobalytics.gg/poe-2/builds/witch-minions-leveling",
-        "checkedAt": "2026-09-07",
-        "type": "海外レベリングガイド"
+        "name": "Mobalytics: Thy Detailed SSF Minion Infernalist（ミニオンレベル・Spiritの部位）",
+        "url": "https://mobalytics.gg/poe-2/builds/thyworm-infernalist-leveling?ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId,20b318ca-1d36-40ab-a7ec-4172d4986fb9",
+        "checkedAt": "2026-12-14",
+        "type": "海外育成ガイド"
       },
       {
-        "name": "Maxroll: Skeletal Sniper Infernalist Build Guide",
-        "url": "https://maxroll.gg/poe2/build-guides/skeletal-sniper-infernalist-build-guide",
-        "checkedAt": "2026-11-23",
-        "type": "海外Endgameガイド（対応パッチ0.5.5、2026年9月3日更新）"
+        "name": "Mobalytics: Minion Army Infernalist（ユニーク候補）",
+        "url": "https://mobalytics.gg/poe-2/profile/iron-gun-gfmq2x/builds/61d89457-b191-4951-b835-32aa5cd395d3",
+        "checkedAt": "2026-12-14",
+        "type": "海外Endgameガイド"
       },
       {
-        "name": "PoE Vault: Infernalist Minion Leveling Build",
-        "url": "https://www.poe-vault.com/poe2/witch/infernalist/minion-leveling-build",
-        "checkedAt": "2026-11-23",
-        "type": "海外レベリングガイド（0.5対応。スナイパー→Act 3 UtzaalでVaal Guardスペクターへ切替）"
-      },
-      {
-        "name": "PoE Vault: Infernalist Spectre Build Guide",
-        "url": "https://www.poe-vault.com/poe2/witch/infernalist/spectre-build-guide",
-        "checkedAt": "2026-11-23",
-        "type": "海外Endgameガイド（Powered Zealotスペクター版、0.5対応・2026年6月24日更新）"
+        "name": "PoE2DB日本語版：ミニオン（日本語名・数値）",
+        "url": "https://poe2db.tw/jp/Minions",
+        "checkedAt": "2026-12-14",
+        "type": "日本語スキルデータ"
       }
     ],
     "audience": "召喚した仲間に攻撃を任せ、敵の動きと回避へ集中したい初心者",
@@ -5370,6 +5357,10 @@
       {
         "date": "2026-12-12",
         "summary": "1.0（2026年12月12日）向けに内容を更新。versionは0.5.5・statusはverifiedのまま残し、gameVersionの切替によりページ冒頭に「PoE2 1.0では未確認」の注意書きが出る設計。ツリー全面再構築・クリティカル率ノードのほぼ全削除など、事実として確定している変更を反映し、旧ツリー計画・クリティカル率の目標値・入手不可になったサポートの記述を削除または「1.0で再確認」へ落とした。実プレイでの再検証はこれから。"
+      },
+      {
+        "date": "2026-12-14",
+        "summary": "1.0前提に全面書き直し。起爆の回しと取得順・Act別の育成手順・装備優先順位を1.0の海外ガイドで照合して更新。実プレイでの確認はこれからで、対応状況の表示は従来どおり。"
       }
     ],
     "ratingEvidence": {
@@ -5382,7 +5373,7 @@
           "noDodgeRequirement": true
         },
         "underReview": true,
-        "note": "加点した条件だけを原典・段階別手順と結び付けています。4条件すべてを資料で確認できたため5/5です。（0.5.5時点の評価。1.0で再確認中）",
+        "note": "加点した条件だけを原典・段階別手順と結び付けています。4条件すべてを資料で確認できたため5/5です。（旧パッチ時点の評価）",
         "score": 5,
         "verifiedChecks": {
           "earlyMainSkill": {
@@ -5398,7 +5389,7 @@
             "source": "https://www.poe-vault.com/poe2/witch/infernalist/minion-leveling-build"
           },
           "moderateOperation": {
-            "basis": "PoE Vault（Powered Zealotスペクター版、0.5対応）のStrengths欄に「Easy to play.」と明記",
+            "basis": "PoE Vault（Powered Zealotスペクター版、旧パッチ対応）のStrengths欄に「Easy to play.」と明記",
             "source": "https://www.poe-vault.com/poe2/witch/infernalist/spectre-build-guide"
           }
         }
@@ -5406,7 +5397,7 @@
       "damage": {
         "score": 5,
         "basis": "長所（強調）",
-        "note": "Strengths欄に、強調語付きで単体火力の高さが挙げられている。資料はEndgameのPowered Zealotスペクター版（0.5対応・2026年6月24日更新）で、同じ記述はボスの根拠にも使用。",
+        "note": "Strengths欄に、強調語付きで単体火力の高さが挙げられている。資料はEndgameのPowered Zealotスペクター版（旧パッチ対応・2026年6月24日更新）で、同じ記述はボスの根拠にも使用。",
         "quote": "Incredible single target damage.",
         "source": "https://www.poe-vault.com/poe2/witch/infernalist/spectre-build-guide",
         "sourceName": "PoE Vault: Infernalist Spectre Build Guide",
@@ -5419,21 +5410,21 @@
         "source": "https://www.poe-vault.com/poe2/witch/infernalist/spectre-build-guide",
         "sourceName": "PoE Vault: Infernalist Spectre Build Guide",
         "checkedAt": "2026-09-28",
-        "note": "本文（Build MechanicsとAscendancyの説明）で、大きな被弾に耐えてESを素早く回復できること、ビルドが「very durable」に感じられることを長所として説明している（長所欄ではなく本文の記述）。資料はEndgameのPowered Zealotスペクター版で0.5対応。"
+        "note": "本文（Build MechanicsとAscendancyの説明）で、大きな被弾に耐えてESを素早く回復できること、ビルドが「very durable」に感じられることを長所として説明している（長所欄ではなく本文の記述）。資料はEndgameのPowered Zealotスペクター版で旧パッチ対応。"
       },
       "mapping": {
         "score": 3,
         "basis": "長所と短所が両方",
-        "note": "ThyのSSF Minion Infernalistガイド（0.5.5、2026年9月4日更新）は、マップ処理とボス戦を両立することを長所に挙げる一方、他の多くのビルドより遅いこととミニオンの追従の遅れを短所としています。この育成・SSFルートについての作者の評価です。",
+        "note": "ThyのSSF Minion Infernalistガイド（旧パッチ、2026年9月4日更新）は、マップ処理とボス戦を両立することを長所に挙げる一方、他の多くのビルドより遅いこととミニオンの追従の遅れを短所としています。この育成・SSFルートについての作者の評価です。",
         "quote": "clears maps and melts bosses / Slower than most builds",
         "source": "https://mobalytics.gg/poe-2/builds/thyworm-infernalist-leveling",
-        "sourceName": "Mobalytics: Thy's Detailed SSF Minion Infernalist Guide for 0.5.5",
+        "sourceName": "Mobalytics: Thy's Detailed SSF Minion Infernalist Guide for 旧パッチ",
         "checkedAt": "2026-10-06"
       },
       "boss": {
         "score": 5,
         "basis": "長所（強調）",
-        "note": "Strengths欄に、強調語付きで単体火力の高さが挙げられている（同じ記述は火力の根拠にも使用。資料は0.5対応）。",
+        "note": "Strengths欄に、強調語付きで単体火力の高さが挙げられている（同じ記述は火力の根拠にも使用。資料は旧パッチ対応）。",
         "quote": "Incredible single target damage.",
         "source": "https://www.poe-vault.com/poe2/witch/infernalist/spectre-build-guide",
         "sourceName": "PoE Vault: Infernalist Spectre Build Guide",
@@ -5441,30 +5432,30 @@
       }
     },
     "practicalGuide": {
-      "checkedAt": "2026-10-08",
-      "heading": "ミニオンのSpirit不足・スペクター切替で迷ったら",
-      "scope": "Thyの0.5.5時点のガイド（1.0での再確認が必要です）のFAQ・装備方針を照合。全段階の動的サポート構成と実機動作は再検証していません。",
+      "checkedAt": "2026-12-14",
+      "heading": "ガス雲が爆発しない・Spirit不足で迷ったら",
+      "scope": "1.0の海外ガイドの起爆仕様と装備方針を照合した要点です。",
       "questions": [
         {
-          "question": "Lv37なのにVaal Guardへ切り替えられない？",
-          "answer": "Lvだけでは切り替えません。原典はAct 3のウトザール（Utzaal）に到達後、手榴弾を投げる50 Spiritのヴァールガード（Vaal Guard）を対象にしています。対象と必要なSpiritが揃うまでは、スケルタルスナイパー構成を維持します。",
-          "stageIndex": 3,
+          "question": "ガス雲が爆発しないのはなぜ？",
+          "answer": "1.0ではガス雲は起爆（Detonator）タグを持つスキルで当てたときに爆発します。スケルトンアーソニストのウォリアーが雲の中にいるか、デトネートデッドの死体が雲の中にあるかを確認してください。発火した敵が雲に触れるだけでは爆発しません。",
+          "stageIndex": 0,
           "sourceIndex": 0,
-          "where": "FAQ → When do I swap to Vaal Guards?"
+          "where": "1.0の起爆仕様"
         },
         {
           "question": "ミニオンのSpiritが足りないとき、どの装備を見る？",
-          "answer": "原典はSpiritを持つ部位としてセプター・アミュレット・胴を挙げています。使いたい召喚対象の必要量と現在の装備を比較し、火力用のミニオンレベルと自分の防御も併せて確認します。",
+          "answer": "笏・アミュレット・胴がSpiritの付く主な部位です。使いたい召喚対象の必要量と現在の装備を比較し、火力用のミニオンレベルと自分の防御も併せて確認します。ウルルの骨（Bones of Ullr）の予約効率も候補です。",
           "stageIndex": 3,
-          "sourceIndex": 0,
-          "where": "Equipment → Spirit is found on"
+          "sourceIndex": 1,
+          "where": "装備優先順位"
         },
         {
-          "question": "Powered ZealotはLv67ならすぐ切り替えていい？",
-          "answer": "原典作者はLv65〜70を切替目安とし、5リンクと必要サポートが揃ってから移ることを勧めています。4リンクならヴァールガード（Vaal Guard）を優先するという作者の判断です。Lvだけを必須条件や切替の保証として扱いません。",
-          "stageIndex": 5,
+          "question": "スペクターへ替えないと進めない？",
+          "answer": "スナイパーのまま進める形でもキャンペーンは突破できます。ヴァールガードのスペクターへ替える場合は、対象とSpirit、サポートの準備が揃ってから段階的に移ってください。",
+          "stageIndex": 3,
           "sourceIndex": 0,
-          "where": "FAQ → When do I swap to Powered Zealots?"
+          "where": "Act3の入れ替え候補"
         }
       ]
     }
@@ -6040,14 +6031,14 @@
     "slug": "ed-contagion-lich",
     "classSlug": "witch",
     "name": "ED・コンテージョン リッチ",
-    "seoTitle": "PoE2 ED・コンテージョン リッチ ビルド 0.5.5｜序盤育成・装備",
-    "seoDescription": "PoE2 0.5.5の資料で作成しました。ED・コンテージョン リッチの序盤育成、DoTスキルの使い分け、装備、パッシブをLv1〜Endgameまで確認できます。",
+    "seoTitle": "PoE2 ED・コンテージョン リッチ ビルド 1.0｜序盤育成・装備",
+    "seoDescription": "PoE2 1.0のED・コンテージョン リッチ育成ガイド。Decayと衰弱の回し、アセンダンシーとパッシブの取得順、ワンドとエナジーシールドの装備優先順位をLv1〜Endgameまで掲載。現在Lvから今やること3つを確認できます。",
     "className": "ウィッチ",
     "ascendancy": "リッチ",
-    "version": "0.5.5",
-    "updatedAt": "2026-09-09",
+    "version": "1.0",
+    "updatedAt": "2026-12-14",
     "status": "verified",
-    "mainSkill": "エッセンスドレイン（Essence Drain） + コンテージョン（Contagion）",
+    "mainSkill": "エッセンスドレイン（Essence Drain）＋コンテージョン（Contagion）",
     "beginnerRating": 5,
     "damageRating": 2,
     "defenseRating": 3,
@@ -6058,121 +6049,117 @@
     "leagueStarter": true,
     "ssf": true,
     "strengths": [
-      "コンテージョン（Contagion）とエッセンスドレイン（Essence Drain）を中心にLv1からEndgameまで段階別構成がある。",
-      "通常敵の集団処理と安全な位置取りを両立しやすいと書面ガイドで説明されている。",
-      "キャンペーン、T1〜T15、フルライフ、ローライフの各構成が分けて提示されている。",
-      "Maxroll（0.5.5時点の原典。1.0での再確認が必要です）はメリットに「SSFでキャンペーン約5時間、Arbiterまで約10時間」「1.0でコンテージョン（Contagion）は、倒した対象の毒を範囲内の敵1体ずつへ拡散させる仕様（旧：毒を全ての敵へ拡散）に変更され、効果範囲は20% more（旧50%）に弱体化されました。「範囲殲滅が非常に強い」という評価は1.0で再確認します」「大きなESプール」を挙げている。",
-      "殲滅が爽快で、安全な遠距離の立ち回りができる（PoE Vault）。"
+      "必須ユニークなしでActを最後まで進められる。ユニークは「あったら一気に楽になる」順に買えばよい。",
+      "コンテージョン（Contagion）→エッセンスドレイン（Essence Drain）の回しで群れを溶かしながら歩ける、範囲殲滅と安全な位置取りを両立しやすい構成。",
+      "1.0の新メカニクスDecayを付け、ソウルエクストラクション（Soul Extraction）で消費するボス用の一撃が加わった。",
+      "大きなエナジーシールドプールとリチャージで、群れを溶かしながら回復し続けられる。"
     ],
     "weaknesses": [
-      "スキルを複数使うため、マナ消費が重くなりやすい。",
-      "単体戦ではボーンストーム（Bonestorm）、ダークエフィジー（Dark Effigy）、ディスペア（Despair）など役割の違う操作が増える。",
-      "ローライフ版は必要条件が多いため、序盤から部分的に混ぜない。",
-      "被弾しない立ち回りが前提（Maxrollのデメリット「Don't Get Hit Playstyle」）。",
-      "火力はまともな武器を入手・クラフトできるかに大きく左右され、継続ダメージは効くまでに時間がかかる（PoE Vault）。",
-      "単体戦は微妙で、スケーリングと瞬間火力は控えめ。火力はワンドとフォーカスの性能に左右される（1.0でスペルダメージのプレフィックスが「増加」から「more（乗算）」に変わりました）（Gamerch）。",
-      "1.0で再確認中：新メカニクス「Decay」が追加されました。コンテージョン、エッセンスドレイン、プロファンリチュアルなどのカオススキルがDecayを付与し、ソウルエクストラクションなどが消費します。Decay関連のパッシブが12種追加されました。コンテージョンは、倒した対象の毒を範囲内の敵1体ずつへ拡散させる仕様（旧：毒を全ての敵へ拡散）に変更され、効果範囲は20% more（旧50%）に弱体化されました。ラヴェナススウォーム（Ravenous Swarm）は強化されました（群れの攻撃速度+40%、持続時間で消滅しなくなり、Lv4〜20でアーマー破壊3〜127を追加）。ワンド・フォーカスのスペルダメージはmore化されました（ワンド最大52〜57%、フォーカス最大20〜21%）。新サフィックス「of Rot／of Putrification」（Decay量を上げる）は装備候補です。Withered デバフは1.0で「継続ダメージの被ダメージ5%増加（最大10スタック）」に変わりました（旧：カオス被ダメージ5%増加）。ウィザーを使うボス戦には好影響の方向ですが、回し方への影響は1.0で確認します。"
+      "スキルを複数使うためマナ消費が重くなりやすい。ゼニス（Zenith）はマナ90%以上でだけ効く。",
+      "単体戦は継続ダメージの立ち上がりが遅く、ワンドとフォーカスの混沌スキルレベルに火力が左右される。",
+      "1.0でコンテージョン（Contagion）は倒した対象の毒を範囲内の敵1体ずつへ拡散させる仕様に変わり、効果範囲は20% more（旧50%）に調整された。敵を固めてから撃つ位置取りが要る。",
+      "被弾しない立ち回りが前提で、混沌耐性とエナジーシールドリチャージが不足すると急に倒れる。"
     ],
     "levelingStages": [
       {
         "label": "Lv1〜10",
-        "mainSkill": "コンテージョン（Contagion）。単体はボルケーノ（Volcano）からエッセンスドレイン（Essence Drain）へ移行",
-        "supports": "アンリーシュ（Unleash）をコンテージョン（Contagion）へ。エッセンスドレイン（Essence Drain）入手後はスウィフトアフリクション I（Swift Affliction I）とゼニス I（Zenith I）。",
-        "passivePriority": "書面ガイドのACT 1段階ツリーを使用。正確なノード名は掲載元で確認。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "+Chaos Spell Skills、Spell Damage。防具は最大ライフ、冷気耐性、移動速度。",
-        "replaceGear": "混沌呪文を伸ばさない武器、移動速度のないブーツを比較。",
-        "caution": "コンテージョン（Contagion）だけで単体を倒そうとせず、ボルケーノ（Volcano）またはエッセンスドレイン（Essence Drain）を使う。",
+        "mainSkill": "Act1。コンテージョン（Contagion）で群れを広げ、単体はエンタングル（Entangle）とヴォルケーノ（Volcano）で補い、エッセンスドレイン（Essence Drain）が手に入ったら群れ処理を任せる。",
+        "supports": "コンテージョン（Contagion）にアンリーシュ（Unleash）。エッセンスドレイン（Essence Drain）入手後はスウィフトアフリクション（Swift Affliction）とゼニス（Zenith）方向へ。",
+        "passivePriority": "混沌ダメージから取る。Potent Incantation→Lingering Horror／Void（英語名）は主力3スキル全部に効くため最優先。",
+        "gearPriority": "混沌スキルレベル、スペルダメージ。防具は最大ライフ、冷気耐性、移動速度。",
+        "replaceGear": "混沌呪文を伸ばさない武器、移動速度のないブーツを比較する。",
+        "caution": "コンテージョン（Contagion）は広げる相手がいない単体ボスでは弱い。単体スキルを使い分ける。",
         "transitionCondition": "Lv11到達。コンテージョン（Contagion）と単体スキルを役割別に使える。",
         "nowActions": [
-          "コンテージョン（Contagion）へアンリーシュ（Unleash）を付ける",
-          "エッセンスドレイン（Essence Drain）を入手したら単体用に使う",
+          "コンテージョン（Contagion）にアンリーシュ（Unleash）を付ける",
+          "エッセンスドレイン（Essence Drain）を単体用に使う",
           "ライフ・冷気耐性・移動速度を確認する"
         ]
       },
       {
         "label": "Lv11〜20",
-        "mainSkill": "エッセンスドレイン（Essence Drain） + コンテージョン（Contagion）。単体にボーンストーム（Bonestorm）を追加",
-        "supports": "コンテージョン（Contagion）へ効果範囲拡大 I（Magnified Area I）。ボーンストーム（Bonestorm）へチャネリング蓄積 I（Burgeon I）とゼニス I（Zenith I）。",
-        "passivePriority": "ACT 1後半からACT 2の段階別ツリーへ進む。固有名は書面資料で確認。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "+Chaos Spell Skills、Spell Damage、Cast Speed、ライフ、耐性。",
-        "replaceGear": "火力不足ならワンド、防御不足なら胴・ブーツを優先。",
-        "caution": "通常敵はコンテージョン（Contagion）からエッセンスドレイン（Essence Drain）、強敵はボーンストーム（Bonestorm）も使う。",
+        "mainSkill": "エッセンスドレイン（Essence Drain）＋コンテージョン（Contagion）。Lv14前後でボーンストーム（Bonestorm）を足すとキャンペーン中のボスが安定する。",
+        "supports": "コンテージョン（Contagion）に効果範囲拡大（Magnified Area）と高速詠唱（Rapid Casting）方向。コンテージョン（Contagion）とディスペア（Despair）はジェムレベルを低めに保つとマナ消費を抑えられる。",
+        "passivePriority": "Act2の途中でHeavy Buffer（英語名）を取り、防御の受け方を整える。",
+        "gearPriority": "混沌スキルレベル、スペルダメージ、キャストスピード、ライフ、耐性。",
+        "replaceGear": "火力不足ならワンド、防御不足なら胴・ブーツを優先する。",
+        "caution": "詰まりどころはマナ切れ。マナフラスコを更新し、コンテージョン（Contagion）のレベルを上げすぎない。",
         "transitionCondition": "Lv21到達。通常敵と強敵でスキルを使い分けられる。",
         "nowActions": [
-          "EDとコンテージョン（Contagion）の順番を試す",
+          "コンテージョン（Contagion）→エッセンスドレイン（Essence Drain）の順を固定する",
           "ボーンストーム（Bonestorm）を強敵用に設定する",
-          "ワンドの混沌呪文性能を比較する"
+          "ワンドの混沌スキルレベルを比較する"
         ]
       },
       {
         "label": "Lv21〜30",
-        "mainSkill": "エッセンスドレイン（Essence Drain） + コンテージョン（Contagion） + ボーンストーム（Bonestorm）",
-        "supports": "ラヴェナススウォーム（Ravenous Swarm）には腐食（Corrosion）、またはWithering Presenceには持続時間延長 I（Prolonged Duration I）。",
-        "passivePriority": "書面ガイドのACT 2〜ACT 3段階ツリーを使用。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "混沌スペルレベル、スペルダメージ、キャスト速度、ライフ、耐性。",
-        "replaceGear": "古いワンド、耐性不足の防具を1部位ずつ更新。",
-        "caution": "ボスでは枯れたワンド（Withered Wand）のカオスボルト（Chaos Bolt）でウィザー（Wither）を補う手順が示されている（0.5.5時点の手順であり、1.0での継続は未確認です）。",
-        "transitionCondition": "Lv31到達。ボス用の弱体化とボーンストーム（Bonestorm）を使える。",
+        "mainSkill": "Act2〜Act3。1回目の試練で魂なき体（Soulless Form）を取り、マナ回復が最大ライフ連動に変わる。",
+        "supports": "ダークエフィジー（Dark Effigy）は上限超過（Increase Limit）で2体出すのが基本。1.0でマナコストが70%減り置きやすくなった。",
+        "passivePriority": "Dark Entries→Pure Chaos／Wither Away（英語名）へ進む。1.0で衰弱（Withered）は継続ダメージの被ダメージ5%増加・最大10スタックに変わったため、ボスでは衰弱を重ねるほど伸びる。",
+        "gearPriority": "混沌スキルレベル、スペルダメージ、キャストスピード、ライフ、耐性。",
+        "replaceGear": "古いワンド、耐性不足の防具を1部位ずつ更新する。最大ライフ装備を捨てないことがマナ対策になる。",
+        "caution": "呪いはWhispers of Doom（キーストーン）を取るまで1つに絞る。",
+        "transitionCondition": "Lv31到達。ボス用の弱体化とダークエフィジー（Dark Effigy）を使える。",
         "nowActions": [
-          "ボス用のウィザー（Wither）手段を確認する",
-          "ボーンストーム（Bonestorm）のサポートを照合する",
+          "1回目の試練で魂なき体（Soulless Form）を取る",
+          "ダークエフィジー（Dark Effigy）を2体出す",
           "耐性不足を1属性ずつ直す"
         ]
       },
       {
         "label": "Lv31〜40",
-        "mainSkill": "エッセンスドレイン（Essence Drain） + コンテージョン（Contagion）。ダークエフィジー（Dark Effigy）とディスペア（Despair）を準備",
-        "supports": "ACT 3〜ACT 4の表示構成を使用。未確認名称は書面ガイドで確認。",
-        "passivePriority": "ACT 3/4段階ツリーへ移行。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "混沌スペルレベル、キャスト速度、ライフ、エナジーシールド、耐性。",
-        "replaceGear": "主力が伸びない場合はワンド、死亡が多い場合は防具。",
+        "mainSkill": "Act3。ダークエフィジー（Dark Effigy）、ディスペア（Despair）、ブラスファミー（Blasphemy）がそろう時期。2回目の試練で永遠の命（Eternal Life）を取る。",
+        "supports": "ディスペア（Despair）は呪い領域（Cursed Ground）＋呪いブースト（Heightened Curse）でボスに手動で掛ける。ブラスファミー（Blasphemy）＋テンポラルチェーン（Temporal Chain）はSpirit 60を確保してから入れる。",
+        "passivePriority": "Whispers of Doom（キーストーン）で呪い2つを解禁する。追加の呪いを掛けられる代わりに呪いの発動が遅くなる。",
+        "gearPriority": "混沌スキルレベル、キャストスピード、ライフ、エナジーシールド、耐性。",
+        "replaceGear": "永遠の命（Eternal Life）を取ったら、アッツィリの軽蔑（Atziri's Disdain）の購入を最優先にする。Spiritが足りない場合はテンポラルチェーン（Temporal Chain）を手動で掛ける形から始める。",
         "caution": "ダークエフィジー（Dark Effigy）とディスペア（Despair）は強敵用。通常敵で毎回すべて使う必要はない。",
         "transitionCondition": "Lv41到達。周回用と強敵用の操作を分けられる。",
         "nowActions": [
-          "ダークエフィジー（Dark Effigy）を強敵用に準備する",
-          "ディスペア（Despair）の役割を確認する",
-          "ワンドと防具の不足を分ける"
+          "2回目の試練で永遠の命（Eternal Life）を取る",
+          "Whispers of Doomを取る",
+          "アッツィリの軽蔑（Atziri's Disdain）を探す"
         ]
       },
       {
         "label": "Lv41〜キャンペーン終了",
-        "mainSkill": "エッセンスドレイン（Essence Drain） + コンテージョン（Contagion）。強敵にダークエフィジー（Dark Effigy） + ディスペア（Despair）",
-        "supports": "書面ガイドのACT 4-Endgame移行構成を使用。",
-        "passivePriority": "ACT 4-Endgame段階ツリーを使用。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "混沌スペルレベル、キャスト速度、ライフ/ES、各耐性、移動速度。",
-        "replaceGear": "キャンペーン終了時の耐性不足を優先し、次にワンド。",
-        "caution": "フルライフ版へ進む前にキャンペーン構成を崩さない。",
-        "transitionCondition": "キャンペーン終了。T1マップ用のフルライフ構成を確認できる。",
+        "mainSkill": "Act4〜Act6。雑魚はコンテージョン（Contagion）→エッセンスドレイン（Essence Drain）→次の群れへ歩く。ボスはディスペア（Despair）→エッセンスドレイン（Essence Drain）→ダークエフィジー（Dark Effigy）2体→シギルオブパワー（Sigil of Power）→ソウルエクストラクション（Soul Extraction）。",
+        "supports": "エッセンスドレイン（Essence Drain）は連鎖（Chain）＋ゼニス（Zenith）＋スウィフトアフリクション（Swift Affliction）＋混沌マスタリー（Chaos Mastery）方向。ソウルエクストラクション（Soul Extraction）はDecayを消費するため、エッセンスドレイン（Essence Drain）でDecayを付けてから使う。",
+        "passivePriority": "Apostle of Decay／Necrolyte／Crypt Acolyte（英語名）などDecay関連のノータブルを優先して足す。Essence Infusion／Quick Responseでエナジーシールド回復を完成させる。",
+        "gearPriority": "混沌スキルレベル、キャストスピード、ライフ／エナジーシールド、各耐性、移動速度。",
+        "replaceGear": "キャンペーン終了時の耐性不足を優先し、次にワンドを更新する。",
+        "caution": "エナジーシールドがすぐ空になる場合はエルドリッチの強化（Eldritch Empowerment）を急がず、先にエナジーシールド総量とリチャージ（開始約1秒・毎秒1,000以上が目安）を整える。",
+        "transitionCondition": "キャンペーン終了。T1マップ用の構成を確認できる。",
         "nowActions": [
-          "キャンペーン用構成を完成させる",
-          "各耐性とライフ/ESを確認する",
-          "T1用フルライフ版を開く"
+          "ソウルエクストラクション（Soul Extraction）をボス用に入れる",
+          "各耐性とライフ／エナジーシールドを確認する",
+          "Decay関連パッシブを足す"
         ]
       },
       {
         "label": "Mapping開始",
-        "mainSkill": "エッセンスドレイン（Essence Drain） + コンテージョン（Contagion） + ダークエフィジー（Dark Effigy） + ディスペア（Despair）",
-        "supports": "T1〜T15用の書面表示構成を使用。",
-        "passivePriority": "T1〜T15フルライフ段階ツリーへ移行。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "ライフ/ES、耐性、混沌スペルレベル、キャスト速度、マナ維持。",
-        "replaceGear": "倒されるなら防具、処理が遅いならワンドとサポートを先に確認。",
-        "caution": "マナ不足を感じたら、火力更新前にスキル回しと維持を確認する。",
+        "mainSkill": "序盤マップ。エッセンスドレイン（Essence Drain）＋コンテージョン（Contagion）を周回、ダークエフィジー（Dark Effigy）＋ディスペア（Despair）を強敵用に使う。",
+        "supports": "衰弱の存在感（Withering Presence）を衰弱の供給源として足す。",
+        "passivePriority": "エナジーシールドリチャージ開始約1秒・毎秒1,000以上を目安に、足りなければDependable Ward／Refocus方向も候補にする。",
+        "gearPriority": "ライフ／エナジーシールド、耐性、混沌スキルレベル、キャストスピード、マナ維持。",
+        "replaceGear": "倒されるなら防具と混沌耐性、処理が遅いならワンドとフォーカスの混沌スキルレベルを先に確認する。",
+        "caution": "急に倒れる原因の多くは混沌耐性不足とエナジーシールドリチャージの遅さ。",
         "transitionCondition": "低Tierマップを安定して周回し、ボス用操作を再現できる。",
         "nowActions": [
-          "T1用フルライフ構成へ揃える",
-          "耐性とライフ/ESを確認する",
+          "混沌耐性を上限へ寄せる",
+          "胴のエナジーシールドを更新する",
           "長い戦闘のマナ維持を試す"
         ]
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "エッセンスドレイン（Essence Drain） + コンテージョン（Contagion）を周回、ダークエフィジー（Dark Effigy） + ディスペア（Despair）を強敵用",
-        "supports": "T1〜T15フルライフ版を基準に不足だけ更新。",
-        "passivePriority": "フルライフEndgame段階ツリーを使用。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "混沌スペルレベル、スペルダメージ、キャスト速度、防御、マナ維持。",
-        "replaceGear": "火力・防御・マナのうち最も不足する1部位から更新。",
+        "mainSkill": "フルライフ版を基準に不足だけ更新する段階。",
+        "supports": "エッセンスドレイン（Essence Drain）とコンテージョン（Contagion）のリンクを完成形へ寄せる。ゼニス（Zenith）はマナ90%以上でだけ効くため、マナがすぐ減る場合はマナ対策を先に直す。",
+        "passivePriority": "武器セット1（普段使い）に混沌ダメージ、セット2にディスペア（Despair）を強める呪い系を振る。シギルオブパワー（Sigil of Power）は武器セット2の鐘鳴のスタッフ（Chiming Staff）で使う。",
+        "gearPriority": "混沌スキルレベル、スペルダメージ、キャストスピード、防御、マナ維持。",
+        "replaceGear": "火力・防御・マナのうち最も不足する1部位から更新する。",
         "caution": "ローライフ版の必要条件が揃う前に部分移行しない。",
-        "transitionCondition": "フルライフ版でT1〜T15の進行が安定する。",
+        "transitionCondition": "フルライフ版でマップ進行が安定する。",
         "nowActions": [
           "フルライフ版の不足を確認する",
           "火力・防御・マナを分けて評価する",
@@ -6181,59 +6168,52 @@
       },
       {
         "label": "Endgame完成",
-        "mainSkill": "エッセンスドレイン（Essence Drain） + コンテージョン（Contagion）。採用版に応じた強敵用セット",
-        "supports": "フルライフまたはローライフの一方へ構成全体を揃える。",
-        "passivePriority": "採用するEndgame版のツリーだけを使用。",
-        "gearPriority": "採用版が要求する混沌呪文性能、防御、キャスト速度、マナ維持。",
-        "replaceGear": "固定相場を使わず、現在の不足に効く部位を同条件で比較。",
+        "mainSkill": "完成形はフルライフまたはローライフの一方へ構成全体を揃える。",
+        "supports": "採用版のリンク全体を揃える。衰弱の効果増加はボス火力を伸ばす候補。",
+        "passivePriority": "採用する完成版のパッシブだけを使う。アミュレット注油はReverberation（拡散範囲）が標準で、火力寄り・防御寄りの候補もある。",
+        "gearPriority": "採用版が要求する混沌スキルレベル、エナジーシールド、キャストスピード、マナ維持。",
+        "replaceGear": "固定相場を使わず、現在の不足に効く部位を同条件で比較する。",
         "caution": "フルライフとローライフを部分的に混ぜない。",
         "transitionCondition": "採用版の主力、防御、マナ維持が役割どおり動く。",
         "nowActions": [
           "フルライフかローライフか決める",
-          "採用版へ装備とツリーを揃える（1.0では使えません。新しいツリー計画は1.0で作り直します）",
+          "採用版へ装備とパッシブを揃える",
           "マナと防御の不足を1つずつ更新する"
         ]
       }
     ],
     "gearPriorities": [
-      "キャンペーン：ワンド・フォーカス・アミュレットに+混沌／スペル／投射物スキルレベル。ライフ・ES・耐性の装備と、移動速度20〜30%のブーツ（Maxroll）。",
-      "武器の重要度が高い：PoE Vaultは、火力がまともな武器を入手・クラフトできるかに大きく左右されると短所に挙げている。ワンドは+Chaos Spell Skills、スペルダメージ（more）、キャスト速度（1.0でワンド・フォーカスのスペルダメージのプレフィックスが「増加」から「more（乗算）」に変わりました。ワンドは最大52〜57%、フォーカスは最大20〜21%。12月11日改訂で追加された新サフィックス「of Rot／of Putrification」（Decay量を上げる）は、このビルドの装備候補です）。",
-      "キャンペーン後：店とギャンブル店で弱い部位を更新し、まず耐性上限を確保する（Maxroll）。",
-      "マップ以降：ES装備を更新し、アイテムレアリティ100%を早めに目指す。ジュエルは最大ES%増加と、マナ維持用に「キル時に最大マナの%回復」を1つ以上（Maxroll）。",
-      "Spirit：コンヴァレッセンス（Convalescence）とラヴェナススウォーム（Ravenous Swarm）の併用に「アミュレットと胴で合計+50 Spiritが必要」というMaxroll由来の条件は、原典を取得できず再確認できていない。コンヴァレッセンスは1.0でウィッチページから選べなくなりましたが、未カットスピリットジェムで取得できます。",
-      "Endgame：+全スキルレベル、ES、アイテムレアリティ、移動速度の高いブーツ、Lv20〜21・品質20%のジェム。ローライフ版は永遠の命（Eternal Life）取得後にユニーク「アッツィリの軽蔑（Atziri's Disdain）」を早めに装備（Maxroll）。",
-      "ユニークは必須ではない（Maxroll）。"
+      "ワンド：①混沌スキルレベル②混沌／スペルダメージ（more）③キャストスピード。武器の物理ダメージは効かない。フォーカス：①混沌スキルレベル②混沌／スペルダメージ③高いエナジーシールド④キャストスピード。",
+      "アミュレット：①混沌スキルレベル②最大エナジーシールド③最大エナジーシールド増加④スペルダメージ／キャストスピード。注油（アノイント）はReverberation（拡散範囲）が標準候補。",
+      "胴：①高いエナジーシールド②耐性③最大ライフ（Spiritが付くとオーラが楽）。胴はエナジーシールドの最大の供給源。",
+      "指輪：①混沌ダメージ②キャストスピード③耐性④最大ライフ。マナが苦しい間はマナ自動回復レートと最大ライフを優先する。手袋・ブーツ・ベルト：①高いエナジーシールド②耐性③最大ライフ。ブーツは移動速度20〜30%を先に確保する。",
+      "ジュエル：①最大エナジーシールド増加②スペル／混沌ダメージ③キャストスピード④マナ自動回復／スタン閾値。「敵を倒したときにマナを回復」は1つ以上あると安定する。耐性は元素3種を上限まで、混沌耐性も上限に寄せる。",
+      "候補ユニーク（必須ではない）：兜のアッツィリの軽蔑（Atziri's Disdain）が最優先候補で、永遠の命（Eternal Life）と組み合わさって本領を発揮する。武器セット2には鐘鳴のスタッフ（Chiming Staff、シギルオブパワー用）。買い物はワンド→フォーカス→アミュレットの火力と、胴のエナジーシールドの防御を分けて進める。"
     ],
     "sources": [
       {
-        "name": "Mobalytics: Chaos DoT Lich Starter",
-        "url": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit",
-        "checkedAt": "2026-09-09",
-        "type": "海外書面レベリング・Endgameガイド"
+        "name": "Mobalytics: [1.0] ED Contagion Lich League Starter（2026-12-14更新）",
+        "url": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit?ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId%2C1bde2724-6aae-4e79-8e8b-fab71ebdb04e",
+        "checkedAt": "2026-12-14",
+        "type": "海外育成・Endgameガイド"
       },
       {
-        "name": "Maxroll: Essence Drain Lich Build Guide",
-        "url": "https://maxroll.gg/poe2/build-guides/essence-drain-lich-build-guide",
-        "checkedAt": "2026-11-23",
-        "type": "海外Endgameガイド（対応パッチ0.5.5、2026年9月4日更新。メリット欄にSSFでのキャンペーン・Arbiterまでの所要時間を明記）"
+        "name": "ConquestCapped: Essence Drain Lich Build (1.0)",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/essence-drain-lich-build/",
+        "checkedAt": "2026-12-14",
+        "type": "海外育成ガイド"
       },
       {
-        "name": "Maxroll: Essence Drain Lich Leveling Build Guide",
-        "url": "https://maxroll.gg/poe2/build-guides/essence-drain-lich-leveling-build-guide",
-        "checkedAt": "2026-11-23",
-        "type": "海外レベリングガイド（対応パッチ0.5.5、2026年9月4日更新。メリット欄に「SSF Fresh Start Leaguestart Viable」）"
+        "name": "Exiled Ascendants: Essence Drain Lich Leveling Guide",
+        "url": "https://exiledascendants.com/poe2/leveling-guides/witch-essence-drain",
+        "checkedAt": "2026-12-14",
+        "type": "海外育成ガイド"
       },
       {
-        "name": "PoE Vault: Witch Chaos Leveling Build",
-        "url": "https://www.poe-vault.com/poe2/witch/lich/chaos-leveling-build",
-        "checkedAt": "2026-11-23",
-        "type": "海外レベリングガイド（Essence Drain＋Contagion構成。0.5.1対応、2026年6月4日更新）"
-      },
-      {
-        "name": "Gamerch: 混沌リッチの装備とツリー",
-        "url": "https://gamerch.com/poe2/914451",
-        "checkedAt": "2026-11-23",
-        "type": "日本語攻略資料（ContagionとEssence Drainを主軸にしたリッチ。0.5.5対応、2026年9月18日更新）"
+        "name": "poe.ninja：リッチのキャラクター例（キーストーンとサポート構成の実績）",
+        "url": "https://poe.ninja/poe2/builds/runesofaldur/character/kolobok2510-8889/sinfuljob",
+        "checkedAt": "2026-12-14",
+        "type": "ラダー実績"
       }
     ],
     "audience": "遠距離から継続ダメージを広げ、段階別にEndgameへ進みたい初心者",
@@ -6257,6 +6237,10 @@
       {
         "date": "2026-12-12",
         "summary": "1.0（2026年12月12日）向けに内容を更新。versionは0.5.5・statusはverifiedのまま残し、gameVersionの切替によりページ冒頭に「PoE2 1.0では未確認」の注意書きが出る設計。ツリー全面再構築・クリティカル率ノードのほぼ全削除など、事実として確定している変更を反映し、旧ツリー計画・クリティカル率の目標値・入手不可になったサポートの記述を削除または「1.0で再確認」へ落とした。実プレイでの再検証はこれから。"
+      },
+      {
+        "date": "2026-12-14",
+        "summary": "1.0前提に全面書き直し。新メカニクスと衰弱の回し、取得順・Act別の育成手順・装備優先順位を1.0の海外ガイドとラダー実績で照合して更新。実プレイでの確認はこれからで、対応状況の表示は従来どおり。"
       }
     ],
     "ratingEvidence": {
@@ -6269,7 +6253,7 @@
           "noDodgeRequirement": true
         },
         "underReview": true,
-        "note": "掲載ルートの原典DEADRABB1T（0.5.5、2026年9月27日更新）は操作の簡潔さを長所に挙げています。序盤から主力を使う条件とあわせ、確認できた範囲を根拠にしています。SSFに関するMaxrollの記述は従来の確認記録であり、今回の監査では原文を再取得できていません。（0.5.5時点の評価。1.0で再確認中）",
+        "note": "掲載ルートの原典DEADRABB1T（旧パッチ、2026年9月27日更新）は操作の簡潔さを長所に挙げています。序盤から主力を使う条件とあわせ、確認できた範囲を根拠にしています。SSFに関するMaxrollの記述は従来の確認記録であり、今回の監査では原文を再取得できていません。（旧パッチ時点の評価）",
         "score": 5,
         "verifiedChecks": {
           "earlyMainSkill": {
@@ -6277,7 +6261,7 @@
             "source": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit"
           },
           "ssfConfirmed": {
-            "basis": "Maxroll（0.5.5時点の原典。1.0での再確認が必要です）のメリット欄に「SSF Campaign ~5Hours, Arbiter ~10 Hours」、育成ガイドのメリット欄に「SSF Fresh Start Leaguestart Viable」と明記",
+            "basis": "Maxroll（旧パッチ時点の原典）のメリット欄に「SSF Campaign ~5Hours, Arbiter ~10 Hours」、育成ガイドのメリット欄に「SSF Fresh Start Leaguestart Viable」と明記",
             "source": "https://maxroll.gg/poe2/build-guides/essence-drain-lich-build-guide"
           },
           "noDodgeRequirement": {
@@ -6285,7 +6269,7 @@
             "source": "https://www.poe-vault.com/poe2/witch/lich/chaos-leveling-build"
           },
           "moderateOperation": {
-            "basis": "DEADRABB1TのED Contagion Lichガイド（0.5.5、2026年9月27日更新）のStrengths欄に「Simplicity」と明記。",
+            "basis": "DEADRABB1TのED Contagion Lichガイド（旧パッチ、2026年9月27日更新）のStrengths欄に「Simplicity」と明記。",
             "source": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit"
           }
         }
@@ -6324,7 +6308,7 @@
         "source": "https://gamerch.com/poe2/914451",
         "sourceName": "Gamerch: 混沌リッチの装備とツリー",
         "checkedAt": "2026-09-28",
-        "note": "評価欄で、集団戦の強さと対比して単体戦が「微妙」とされている（0.5.5対応、2026年9月18日更新）。同じページの短所に「スケーリングと瞬間火力は控えめ」、星評価も「ボス攻略★☆☆」。"
+        "note": "評価欄で、集団戦の強さと対比して単体戦が「微妙」とされている（旧パッチ対応、2026年9月18日更新）。同じページの短所に「スケーリングと瞬間火力は控えめ」、星評価も「ボス攻略★☆☆」。"
       }
     }
   },
@@ -6333,12 +6317,12 @@
     "slug": "grenade-gemling",
     "classSlug": "mercenary",
     "name": "グレネード・ジェムリング",
-    "seoTitle": "PoE2 グレネード・ジェムリング ビルド｜レベリング・装備",
-    "seoDescription": "PoE2 0.5.5の資料で作成したグレネード・ジェムリング育成ガイド。序盤のレベリング、グレネードの起爆順、スキル、装備、パッシブをまとめ、現在Lvごとに今やることを確認できます。",
+    "seoTitle": "PoE2 グレネード・ジェムリング ビルド 1.0｜レベリング・装備",
+    "seoDescription": "PoE2 1.0のグレネード・ジェムリング育成ガイド。Act別のレベリング、グレネードの起爆順、アセンダンシーとパッシブの取得順、クロスボウ更新と品質の優先順位を掲載。現在Lvごとに今やることを確認できます。",
     "className": "マーセナリー",
     "ascendancy": "ジェムリング・リージョネア",
-    "version": "0.5.5",
-    "updatedAt": "2026-09-09",
+    "version": "1.0",
+    "updatedAt": "2026-12-14",
     "status": "verified",
     "mainSkill": "エクスプローシブグレネード（Explosive Grenade）",
     "beginnerRating": 3,
@@ -6346,174 +6330,175 @@
     "defenseRating": 3,
     "mappingRating": 4,
     "bossRating": 4,
-    "difficulty": "中（複数グレネード）",
+    "difficulty": "中（複数グレネードの起爆順）",
     "budget": "固定価格なし",
     "leagueStarter": true,
     "ssf": null,
     "strengths": [
-      "1.0でクロスボウは全面リワークされました。弾薬スキルは他の弾薬使用中もバックグラウンドでリロードされ、コストはリロード時ではなく使用時に支払います。グレネードは発射ごとにクールダウンを1消費し、連射バラージ化します。",
-      "Explosive、Flash、Gas、Oil、クラスターグレネード（Cluster Grenade）を状況別に使える。",
-      "ACT 1からUber Endgameまで構成が分けて提示されている。",
-      "別構成のPoE Vault版（0.5）は、オイルグレネード（Oil Grenade）とエクスプローシブグレネード（Explosive Grenade）の1〜2ボタンで周回でき、低予算で開始できると作者が説明している。"
+      "必須ユニークなしで最後まで進められる、安く始められる構成。",
+      "Act3を過ぎると投射物追加のクロスボウと品質で画面ごと吹き飛ばせるようになる。",
+      "オイル・フラッシュ・ガス・クラスターと種類を使い分けるほど強くなるパッシブがあり、回し順どおりに種類を回すと火力が出る。",
+      "1.0でクロスボウがリワークされ、グレネードは発射ごとにクールダウンを1消費して連射バラージで撃つ形になった。エクスプローシブグレネード（Explosive Grenade）のヒート消費も5（旧15）に下がり回しやすくなった。"
     ],
     "weaknesses": [
-      "複数のグレネードを使うため、画面上の効果が多くなりやすい。",
-      "クロスボウと各部位の攻撃性能を段階的に更新する必要がある。",
-      "Endgame版を序盤へ部分的に持ち込まず、段階を揃える必要がある。",
-      "別構成のPoE Vault版（0.5）でクラスターグレネード（Cluster Grenade）の一撃を狙う場合は、ボスへの密着とバーサーク（Berserk）を支える高いライフ自動回復が必要とされる。掲載する育成ルートの全段階に共通する条件ではない。",
-      "1.0で再確認中：クロスボウは全面リワークされました。弾薬スキルは他の弾薬使用中もバックグラウンドでリロードされ、コストはリロード時ではなく使用時に支払います。グレネードは発射ごとにクールダウンを1消費し、連射バラージ化します。回し方が変わるため、段階別の手順は1.0で再確認します。方向は強化です。ガスグレネード（Gas Grenade）は強化されました（基礎半径は全ジェムレベルで1.8m（旧1.4〜2m）、ジェムLv20で最大6チャージ（旧3））。クラスターグレネード（Cluster Grenade）の品質効果は「冷気ダメージとして10%、雷ダメージとして10%を得る」（旧：起爆時間40%短縮）にリワークされました（ジェムリングのAdvanced Thaumaturgy）。Trarthan Cannon Crossbowにはグレネードスキルのクールダウン回復のインプリシットが追加されました。新キーストーン「Trarthan Ingenuity」が追加されました（任意のメインハンド近接武器でグレネードスキルを使えるようになり、代わりにマナフラスコのチャージを10消費します。採用可否は1.0で確認します）。"
+      "Act1〜2は火力とマナがもたつく時期で、クロスボウ更新とフラスコ更新を怠ると止まりやすい。",
+      "グレネードは遅れて爆発するため、動く敵の移動先へ投げる位置取りが要る。ボスが爆発範囲から逃げる場合は起爆時間の短縮が要る。",
+      "サポートを1つ替えるだけで色の最多が変わり、ジェムの嵌め込み（Gem Studded）のコスト軽減が消えることがある。替えたらノードの説明を確認する。",
+      "複数のグレネードを使うため画面上の効果が多くなりやすい。"
     ],
     "levelingStages": [
       {
         "label": "Lv1〜10",
-        "mainSkill": "エクスプローシブグレネード（Explosive Grenade）。補助にフロストボム（Frost Bomb）とフラッシュグレネード（Flash Grenade）",
-        "supports": "エクスプローシブグレネード（Explosive Grenade）：マルチショット（Multishot） + 元素武装（Elemental Armament）。フラッシュグレネード（Flash Grenade）：マルチショット（Multishot）。",
-        "passivePriority": "ACT 1段階ツリー。書面で確認できた優先ノードはDemolitionist、Grenadier。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "クロスボウの物理/元素ダメージ、投射物レベル。ブーツ移動速度、手袋・指輪の追加ダメージ。",
-        "replaceGear": "古いクロスボウと移動速度のないブーツを優先。",
-        "caution": "エクスプローシブグレネード（Explosive Grenade）を主力にし、フロストボム（Frost Bomb）はExposure用として使う（1.0でExposureは-30%（旧-20%）に強化されました）。",
-        "transitionCondition": "Lv11到達。エクスプローシブグレネード（Explosive Grenade）と補助スキルを役割別に使える。",
+        "mainSkill": "Act1。最初のスキルジェムでエクスプローシブグレネード（Explosive Grenade）を作り、クールダウン中はフラグメンテーション弾とクロスボウショットで補う。フロストボム（Frost Bomb）の曝露がボス戦を助ける。",
+        "supports": "エクスプローシブグレネード（Explosive Grenade）：マルチショット（Multishot）＋元素武装（Elemental Armament）方向。",
+        "passivePriority": "グレネード専用ノータブルへ向かう。取得順の目安はRemorseless→Volatile Catalyst→Grenadier→Repeating Explosives（いずれも英語名）。Grenadierはグレネードスキルのクールダウン使用回数+1で最優先級。",
+        "gearPriority": "クロスボウの物理／元素ダメージ、投射物レベル。ブーツ移動速度、手袋・指輪のフラットダメージ。",
+        "replaceGear": "Lv4で張り詰めたクロスボウへ乗り換える。弱いベースに高いカレンシーを使わない。",
+        "caution": "詰まりどころは火力不足とマナ切れ。マナフラスコをこまめに更新し、移動速度ブーツとフラットダメージ装備を店で探す。",
+        "transitionCondition": "Lv11到達。エクスプローシブグレネード（Explosive Grenade）と補助を役割別に使える。",
         "nowActions": [
-          "エクスプローシブグレネード（Explosive Grenade）へサポートを付ける",
-          "クロスボウのダメージを比較する",
+          "エクスプローシブグレネード（Explosive Grenade）を作る",
+          "Lv4でクロスボウを乗り換える",
           "移動速度付きブーツを探す"
         ]
       },
       {
         "label": "Lv11〜20",
-        "mainSkill": "エクスプローシブグレネード（Explosive Grenade） + フラッシュグレネード（Flash Grenade）。入手後ガスグレネード（Gas Grenade）",
-        "supports": "エクスプローシブグレネード（Explosive Grenade）：マルチショット I（Multishot I）・元素武装 I（Elemental Armament I）。Flash／ガスグレネード（Gas Grenade）：マルチショット I（Multishot I）。Gasには元素武装 I（Elemental Armament I）も採用。ヘラルドオブアッシュ（Herald of Ash）を使う場合は効果範囲拡大 I（Magnified Area I）・スウィフトアフリクション I（Swift Affliction I）（原典ACT 1の取得順）。",
-        "passivePriority": "ACT 2段階ツリーへ進み、繰り返す爆発（Repeating Explosives）への導線を確認。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "クロスボウ、手袋・指輪の追加ダメージ、ライフ、耐性、移動速度。",
-        "replaceGear": "火力不足はクロスボウ、防御不足は胴・兜を優先。",
-        "caution": "新しいグレネードを一度に増やさず、役割を確認して追加する。",
-        "transitionCondition": "Lv21到達。FlashとGasの役割を区別できる。",
+        "mainSkill": "Act2のもたつく時期。フラッシュグレネード（Flash Grenade）とガスグレネード（Gas Grenade）を足し、ヘラルドオブアッシュ（Herald of Ash）を入れると周回が安定する。",
+        "supports": "ガスグレネード（Gas Grenade）：マルチショット（Multishot）＋元素武装（Elemental Armament）＋効果範囲拡大方向。ヘラルドオブアッシュ（Herald of Ash）：効果範囲拡大＋スウィフトアフリクション方向。",
+        "passivePriority": "Demolitionist（直近8秒に投げたグレネードの種類ごとにダメージの4%を火ダメージとして追加）へ進み、種類を使い分ける回しを覚える。",
+        "gearPriority": "クロスボウ、手袋・指輪のフラットダメージ、ライフ、耐性、移動速度。",
+        "replaceGear": "Lv10で頑丈なクロスボウへ替える。ここを越えると一気に楽になる。",
+        "caution": "新しいグレネードを一度に増やさず、役割を確認して追加する。ガスグレネード（Gas Grenade）はボスが移動してくる場所に置く。",
+        "transitionCondition": "Lv21到達。フラッシュとガスの役割を区別できる。",
         "nowActions": [
           "フラッシュグレネード（Flash Grenade）の役割を確認する",
-          "ガスグレネード（Gas Grenade）を入手後に試す",
-          "クロスボウと耐性を見直す"
+          "ガスグレネード（Gas Grenade）を試す",
+          "Lv10でクロスボウを乗り換える"
         ]
       },
       {
         "label": "Lv21〜30",
-        "mainSkill": "エクスプローシブグレネード（Explosive Grenade） + Flash/ガスグレネード（Gas Grenade）",
-        "supports": "序盤に確認できたエクスプローシブグレネード（Explosive Grenade）のマルチショット I（Multishot I）・元素武装 I（Elemental Armament I）を起点とする。追加枠は原典のSkill Gems → ACT 2／3で採用した段階を確認。",
-        "passivePriority": "ACT 3段階ツリー。Demolitionist、Grenadier、繰り返す爆発（Repeating Explosives）の取得順は掲載ツリーで確認。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "クロスボウ、投射物レベル、追加ダメージ、ライフ、アーマー、耐性。",
-        "replaceGear": "古いクロスボウ、次にライフ/耐性不足の防具。",
-        "caution": "複数グレネードのクールダウンと投げる順番を実戦で確認する。",
+        "mainSkill": "Act3の跳ね上がりポイント。試練を終えてアセンダンシーを進め、Lv33で爆撃のクロスボウへ乗り換えると投射物+1で画面の埋まり方が変わる。",
+        "supports": "オイルグレネード（Oil Grenade）は曝露で元素耐性を下げ地面を着火させる起点で、回し順の最初に投げる。フラッシュグレネード（Flash Grenade）は盲目とスタンでボスの動きを止める。",
+        "passivePriority": "Repeating Explosives（グレネードが15%の確率で2回目も起爆）とVolatile Grenades（起爆時間25%短縮）を取る。ボスが歩いて爆発範囲から出る場合はVolatile Grenadesを優先する。",
+        "gearPriority": "クロスボウ、投射物レベル、フラットダメージ、ライフ、アーマー、耐性。",
+        "replaceGear": "エクスプローシブグレネード（Explosive Grenade）の品質上げをここから本格化させる。",
+        "caution": "アセンダンシーは育成中、埋め込まれたジェム（Implanted Gems）＋インプラントで全スキルレベル+2を先に取る形が強い。",
         "transitionCondition": "Lv31到達。主力と補助グレネードの順番が安定する。",
         "nowActions": [
-          "段階別ツリーと現在位置を照合する（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-          "投げる順番を固定する",
-          "ライフ・アーマー・耐性を確認する"
+          "試練を終えてアセンダンシーを進める",
+          "Lv33で爆撃のクロスボウへ乗り換える",
+          "投げる順番を固定する"
         ]
       },
       {
         "label": "Lv31〜40",
-        "mainSkill": "エクスプローシブグレネード（Explosive Grenade）を主力に複数グレネードを追加",
-        "supports": "ACT 3/4表示構成を使用。",
-        "passivePriority": "ACT 3/4段階ツリーと最初のアセンダンシー取得を確認。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "クロスボウ、追加ダメージ、投射物レベル、アーマー、ライフ、耐性。",
-        "replaceGear": "火力停滞ならクロスボウ、死亡が増えたら防具を更新。",
-        "caution": "アセンダンシーは書面ガイドの順序と現在のジェム条件を照合する。",
+        "mainSkill": "クラスターグレネード（Cluster Grenade）がボス用の一斉爆発として加わる。回し順はオイル→フラッシュで止める→エクスプローシブで起爆→ガスを置く→ボスと強いレアにクラスター。",
+        "supports": "クラスターグレネード（Cluster Grenade）：マルチショット（Multishot）＋クールダウン回復方向。1.0で品質効果は「冷気ダメージとして10%、雷ダメージとして10%を得る」に変わった。",
+        "passivePriority": "クールダウン回復と耐久を伸ばす。Cluster Bombs（投射物+1、起爆時間50%増加）は短フューズ系と合わせる上級者向けで、序盤に急いで取る必要はない。",
+        "gearPriority": "クロスボウ、フラットダメージ、投射物レベル、アーマー、ライフ、耐性。",
+        "replaceGear": "火力停滞ならクロスボウ、死亡が増えたら防具を更新する。",
+        "caution": "品質がそろってきたら上級ソーマタージー（Advanced Thaumaturgy）がアセンダンシーの中心になる。サポート色の最多を確認する。",
         "transitionCondition": "Lv41到達。キャンペーン後半構成へ移れる。",
         "nowActions": [
-          "アセンダンシー取得状況を確認する",
-          "クロスボウの更新効果を比較する",
-          "補助グレネードを必要時だけ使う"
+          "クラスターグレネード（Cluster Grenade）をボス用に入れる",
+          "サポート色の最多を確認する",
+          "クロスボウの更新効果を比較する"
         ]
       },
       {
         "label": "Lv41〜キャンペーン終了",
-        "mainSkill": "Explosive、Flash、Gas、Oil、クラスターグレネード（Cluster Grenade）から段階表示どおり採用",
-        "supports": "1.0ではInterludesが削除され、Act 5・6へ進みます。進行ルートは1.0で再確認します。",
-        "passivePriority": "1.0ではInterludesが削除され、Act 5・6へ進みます。進行ルートは1.0で再確認します。",
-        "gearPriority": "クロスボウ、投射物レベル、追加ダメージ、アーマー、ライフ、各耐性。",
-        "replaceGear": "キャンペーン終了時は耐性不足と古いクロスボウを優先。",
-        "caution": "Endgame用グレネードを必要条件前に部分採用しない。",
-        "transitionCondition": "キャンペーン終了。Early Endgame表示へ移行できる。",
+        "mainSkill": "Act4〜Act6。周回はエクスプローシブグレネード（Explosive Grenade）＋ヘラルドオブアッシュ（Herald of Ash）で進め、ボスは回し順どおりに種類を回す。",
+        "supports": "プロジェクテッドミラージュ（Projected Mirage、旧ミラージュアーチャー）はクラスターグレネード（Cluster Grenade）をもう1人分投げさせる補助。モルタルキャノン（Mortar Cannon）はグレネードを撃つトーテムで、1.0で持続時間12秒、設置コストとマナコストが軽くなった。",
+        "passivePriority": "グレネード専用ノータブル→クールダウン回復→耐久の順を続ける。属性は装備とサポートの要求を満たす分だけ器用さ・知性を取り、残りは筋力でライフを伸ばす。",
+        "gearPriority": "クロスボウ、投射物レベル、フラットダメージ、アーマー、ライフ、各耐性。",
+        "replaceGear": "キャンペーン終了時は耐性不足と古いクロスボウを優先する。",
+        "caution": "詰まりどころは耐性とマナ。マナが切れる場合は青サポートの最多を維持することとマナフラスコの更新が先。",
+        "transitionCondition": "キャンペーン終了。序盤マップ構成へ移行できる。",
         "nowActions": [
-          "ACT 4構成へスキルを揃える",
-          "各耐性とアーマーを確認する",
-          "Early Endgame版の条件を読む"
+          "耐性を上限まで埋める",
+          "サポート色のバランスを確認する",
+          "エクスプローシブグレネード（Explosive Grenade）の品質を上げる"
         ]
       },
       {
         "label": "Mapping開始",
-        "mainSkill": "エクスプローシブグレネード（Explosive Grenade）を主力、Flash・ガスグレネード（Gas Grenade）を補助にする。Oil・クラスターグレネード（Cluster Grenade）の採用は原典のEarly Endgameタブで確認する。",
-        "supports": "原典のSkill Gems → Early Endgameで現在のグレネードとサポートを照合。ACT 1のサポート構成がそのままEndgameの完成形とは限らない。",
-        "passivePriority": "Early Endgame段階ツリーへ移行。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "クロスボウ、投射物レベル、追加ダメージ、ライフ、アーマー、耐性。",
-        "replaceGear": "倒されるなら防具、処理が遅いならクロスボウとサポート。",
-        "caution": "画面効果が多いときも危険範囲と自分の位置を優先する。",
+        "mainSkill": "序盤マップ。エクスプローシブグレネード（Explosive Grenade）を主力に、フラッシュ・ガス・オイル・クラスターを役割別に使う。",
+        "supports": "主力と補助のリンクを完成形へ寄せる。品質の優先順位はエクスプローシブ→クラスター→ガス。",
+        "passivePriority": "クールダウン回復と耐久を不足順に伸ばす。",
+        "gearPriority": "クロスボウ、投射物レベル、フラットダメージ、ライフ、アーマー、耐性。",
+        "replaceGear": "倒されるなら防具、処理が遅いならクロスボウと品質を先に確認する。",
+        "caution": "ボスが爆発から逃げる場合はフラッシュで止めてから投げる順番を守り、Volatile Grenadesで起爆を速くする。",
         "transitionCondition": "低Tierマップで主力と補助グレネードが役割どおり動く。",
         "nowActions": [
-          "Early Endgame版へ全体を揃える",
+          "品質を優先順に上げる",
           "防具と耐性を確認する",
-          "グレネードの順番を再確認する"
+          "グレネードの順番を見直す"
         ]
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "エクスプローシブグレネード（Explosive Grenade）を主軸に、原典Mid Endgame版のFlash・Gas・Oil・クラスターグレネード（Cluster Grenade）の採用枠を確認して進める。",
-        "supports": "原典のSkill Gems → Mid Endgameで主力・補助のリンクを確認。EquipmentとPassive Treeも同じMid Endgame版に揃える。",
-        "passivePriority": "Mid Endgame段階ツリーを使用。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "クロスボウ、追加ダメージ、投射物レベル、防御、必要能力。",
-        "replaceGear": "火力・防御の不足を分け、最も効果が高い1部位から更新。",
-        "caution": "Uber版の装備前提が揃うまではMid Endgame版を維持する。",
-        "transitionCondition": "Mid Endgame版で周回とボス用操作が安定する。",
+        "mainSkill": "Lv59で砲撃のクロスボウへ替えることが次の目標。プロジェクテッドミラージュ（Projected Mirage）にもクラスターグレネード（Cluster Grenade）を撃たせると単体火力が伸びる。",
+        "supports": "クラスターグレネード（Cluster Grenade）はボスと強いレアに温存する。",
+        "passivePriority": "耐久とクールダウン回復を伸ばし、ジェムの嵌め込み（Gem Studded）の色ボーナスを維持する。赤は被クリティカルのボーナス無効、青はスキルコスト30%軽減、緑はスキル使用中の移動速度低下40%軽減。",
+        "gearPriority": "クロスボウ、フラットダメージ、投射物レベル、防御、必要能力。",
+        "replaceGear": "候補ユニークのRedemption（英語名）は価格を見てから決める。良いレアの爆撃／砲撃クロスボウでも十分に進められる。",
+        "caution": "サポートを替えたら色の最多が変わっていないか必ず確認する。",
+        "transitionCondition": "周回とボス用操作が安定する。",
         "nowActions": [
-          "Mid Endgame版へ揃える",
-          "火力と防御の不足を分ける",
-          "Uber版の条件を先に確認する"
+          "Lv59で砲撃のクロスボウへ乗り換える",
+          "サポート色を確認する",
+          "不足部位を1つずつ更新する"
         ]
       },
       {
         "label": "Endgame完成",
-        "mainSkill": "エクスプローシブグレネード（Explosive Grenade）を軸にした原典Uber Endgame版。Flash・Gas・Oil・クラスターグレネード（Cluster Grenade）の採用枠をUber EndgameのSkill Gems欄で確認する。",
-        "supports": "原典のSkill Gems → Uber Endgameで各グレネードのサポートを照合。必要能力値・装備・パッシブもUber版に揃えられる場合だけ切り替える。",
-        "passivePriority": "Uber Endgame段階ツリーを使用。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "採用版のクロスボウ、投射物レベル、追加ダメージ、防御、必要能力。",
-        "replaceGear": "固定相場を使わず、現在の不足へ効く部位を同条件で比較。",
-        "caution": "Early／Mid／Uberの装備とツリーを部分的に混ぜない。次段階に必要な装備数値は原典の採用版で確認し、満たす前は現在成立している構成を維持する。",
+        "mainSkill": "完成形はエクスプローシブグレネード（Explosive Grenade）の品質20%（投射物+2個）を核に、種類を回す回し順を固定した形。",
+        "supports": "各グレネードのサポートと品質を優先順に強化する。",
+        "passivePriority": "グレネード専用ノータブル、クールダウン回復、耐久を不足順に伸ばす。",
+        "gearPriority": "採用版のクロスボウ、投射物レベル、フラットダメージ、防御、必要能力。",
+        "replaceGear": "高額ユニークにカレンシーを使うより、クロスボウ更新と品質20%を先にそろえるほうが火力が伸びる。",
+        "caution": "迷ったら「クロスボウのレベル」「エクスプローシブの品質」「サポート色」の3つを確認する。",
         "transitionCondition": "採用した段階の主力、補助、防御が役割どおり動く。",
         "nowActions": [
-          "採用するEndgame段階を決める",
-          "装備とツリーを同じ段階へ揃える（1.0では使えません。新しいツリー計画は1.0で作り直します）",
+          "品質20%をそろえる",
+          "装備とパッシブを同じ段階へ揃える",
           "不足部位を1つずつ更新する"
         ]
       }
     ],
     "gearPriorities": [
-      "クロスボウ：物理/元素ダメージ、投射物レベル",
-      "手袋・指輪：追加ダメージ、ライフ、耐性",
-      "防具：アーマー、ライフ、耐性、ブーツ移動速度"
+      "クロスボウ：①物理ダメージ増加%②フラット物理／元素ダメージ③投射物スキルレベル④攻撃速度。乗り換え目安はLv4張り詰めた、Lv10頑丈な、Lv33爆撃、Lv59砲撃。Lv33とLv59のベースは「グレネードスキルは投射物を追加で1個放つ」が付く。",
+      "手袋：①フラット物理／元素ダメージ②最大ライフ③耐性④攻撃速度。指輪：①フラットダメージ②最大ライフ③耐性④属性。アミュレット：①投射物スキルレベル②Spirit／属性。",
+      "ブーツ：①移動速度②最大ライフ③耐性。育成中は移動速度20%、終盤は30%＋クールダウン回復系が目安。胴・兜：①最大ライフ②高いアーマー③耐性。ベルト：①最大ライフ②筋力③耐性。",
+      "品質の優先順位はエクスプローシブグレネード（Explosive Grenade、品質20%で投射物+2個）→クラスターグレネード（Cluster Grenade）→ガスグレネード（Gas Grenade）。宝石細工師のプリズムはこの順で使う。",
+      "候補ユニーク（必須ではない）：クロスボウのRedemption（英語名、クールダウン回復と投射物追加）、兜のConstricting Command（英語名）。高額ユニークよりクロスボウ更新と品質20%を先にそろえる。買う順番は現在のレベルに合ったクロスボウ→移動速度ブーツ→耐性とライフのレア→品質。"
     ],
     "sources": [
       {
-        "name": "Mobalytics: Grenades Gemling League Starter",
-        "url": "https://mobalytics.gg/poe-2/builds/deadrabbit-grenades-gemling-league-starter",
-        "checkedAt": "2026-09-27",
-        "type": "海外書面レベリング・Endgameガイド"
+        "name": "Worst Guides Ever: Gemling Grenade Build Guide（パッシブ・装備優先順位・回し順）",
+        "url": "https://worstguidesever.com/poe2-gemling-legionnaire-grenade-build/",
+        "checkedAt": "2026-12-14",
+        "type": "海外育成ガイド"
       },
       {
-        "name": "Maxroll: Explosive Grenade Gas Grenade Mercenary Leveling Build Guide",
-        "url": "https://maxroll.gg/poe2/build-guides/explosive-grenade-gas-grenade-mercenary-leveling-build-guide",
-        "checkedAt": "2026-11-23",
-        "type": "海外レベリングガイド（対応パッチ0.5.5、2026年9月4日更新。メリット欄に「SSF Fresh Start Leaguestart Viable」）"
+        "name": "Odealo: Explosive/Cluster Grenade Gemling Legionnaire（ユニーク候補）",
+        "url": "https://odealo.com/articles/explosive-grenade-gemling-legionnaire-poe-2-build",
+        "checkedAt": "2026-12-14",
+        "type": "海外解説記事"
       },
       {
-        "name": "PoE Vault: Grenadier Gemling Legionnaire Build Guide",
-        "url": "https://www.poe-vault.com/poe2/mercenary/gemling-legionnaire/grenadier-build-guide",
-        "checkedAt": "2026-11-23",
-        "type": "海外Endgameガイド（Cluster・Oil・Explosive Grenade構成。0.5対応、2026年7月15日更新）"
+        "name": "PoE2 Wiki: Grenade（専用ノータブルの数値）",
+        "url": "https://www.poe2wiki.net/wiki/Grenade",
+        "checkedAt": "2026-12-14",
+        "type": "スキルデータ"
       },
       {
-        "name": "aoeah: PoE 2 0.5.5 Best Gemling Build",
-        "url": "https://www.aoeah.com/news/4788--poe-2-055-best-gemling-build--top-3-best-league-start--endgame-gemling-builds",
-        "checkedAt": "2026-11-23",
-        "type": "海外解説記事（0.5.5。Grenade GemlingをSSFでAct IからArbiter of Divinityまでテスト済みと紹介）"
+        "name": "Mobalytics: Raw-Data Gemling Grenadier（取得順・購入順）",
+        "url": "https://mobalytics.gg/poe-2/profile/bright-robot-44netu/builds/e4c69ea4-7ccf-4c1a-8e4c-cc8f849690be",
+        "checkedAt": "2026-12-14",
+        "type": "海外育成ガイド"
       }
     ],
     "audience": "遠距離からグレネードを使い、同じ攻撃軸でLv1から進めたい初心者",
@@ -6526,7 +6511,7 @@
           "ssfConfirmed": false,
           "noDodgeRequirement": true
         },
-        "note": "掲載ルートと同じ原典で、序盤からの主力と防御の長所を確認。別のPoE Vault構成の1〜2ボタン評価は操作条件に含めません。SSF紹介記事と掲載構成の一致は未確認のため、SSF条件にも含めません。",
+        "note": "掲載ルートと同じ原典で、序盤からの主力と防御の長所を確認。別のPoE Vault構成の1〜2ボタン評価は操作条件に含めません。SSF紹介記事と掲載構成の一致を示す資料がないため、SSF条件にも含めません。",
         "score": 3,
         "verifiedChecks": {
           "earlyMainSkill": {
@@ -6538,7 +6523,7 @@
             "source": "https://www.poe-vault.com/poe2/mercenary/gemling-legionnaire/grenadier-build-guide"
           },
           "noDodgeRequirement": {
-            "basis": "掲載ルートのDEADRABB1T原典（0.5.5、2026年9月22日更新）が長所に「Fast and Tanky」と明記。防御の長所を紹介した作者の評価で、被弾不要・不死身という意味ではない。",
+            "basis": "掲載ルートのDEADRABB1T原典（旧パッチ、2026年9月22日更新）が長所に「Fast and Tanky」と明記。防御の長所を紹介した作者の評価で、被弾不要・不死身という意味ではない。",
             "source": "https://mobalytics.gg/poe-2/builds/deadrabbit-grenades-gemling-league-starter"
           }
         }
@@ -6600,10 +6585,14 @@
       {
         "date": "2026-12-12",
         "summary": "1.0（2026年12月12日）向けに内容を更新。versionは0.5.5・statusはverifiedのまま残し、gameVersionの切替によりページ冒頭に「PoE2 1.0では未確認」の注意書きが出る設計。ツリー全面再構築・クリティカル率ノードのほぼ全削除など、事実として確定している変更を反映し、旧ツリー計画・クリティカル率の目標値・入手不可になったサポートの記述を削除または「1.0で再確認」へ落とした。実プレイでの再検証はこれから。"
+      },
+      {
+        "date": "2026-12-14",
+        "summary": "1.0前提に全面書き直し。起爆順と取得順・Act別の育成手順・装備と品質の優先順位を1.0の海外ガイドで照合して更新。実プレイでの確認はこれからで、対応状況の表示は従来どおり。"
       }
     ],
     "reviewedFacts": {
-      "ssfNote": "紹介記事にAct I〜ArbiterのSSF実績あり。元の実測記録と掲載した完成装備の一致は未確認"
+      "ssfNote": "紹介記事にAct I〜ArbiterのSSF実績あり。完成装備はSSF前提にしていません"
     }
   },
   {
@@ -6883,182 +6872,191 @@
     "slug": "spark-stormweaver",
     "classSlug": "sorceress",
     "name": "スパーク・ストームウィーバー",
-    "seoTitle": "PoE2 スパーク ストームウィーバー 0.5.5｜Lv1〜Endgame育成",
-    "seoDescription": "PoE2 0.5.5の資料で作成しました。ソーサレスのスパーク（Spark）ストームウィーバーを、キャンペーンのスキル・サポート・装備から、Endgameのコメット運用まで掲載。現在Lvから今やること3つを確認できます。",
+    "seoTitle": "PoE2 スパーク ストームウィーバー 1.0｜Lv1〜Endgame育成",
+    "seoDescription": "PoE2 1.0のスパーク・ストームウィーバー育成ガイド。Act別のスキル・サポート、アセンダンシーとパッシブの取得順、杖とマナ維持の装備優先順位をLv1〜Endgameまで掲載。現在Lvから今やること3つを確認できます。",
     "className": "ソーサレス",
     "ascendancy": "ストームウィーバー",
-    "version": "0.5.5",
-    "updatedAt": "2026-10-03",
+    "version": "1.0",
+    "updatedAt": "2026-12-14",
     "status": "verified",
-    "mainSkill": "スパーク（Spark）＋コメット（Comet）",
+    "mainSkill": "スパーク（Spark）＋オーブオブストーム（Orb of Storms）",
     "beginnerRating": 3,
     "damageRating": 3,
     "defenseRating": 4,
     "mappingRating": 4,
     "bossRating": 4,
-    "difficulty": "主力はLv1から継続、Endgameでコメットを追加する。1.0ではクリティカル時キャストによるコメットの自動発動は成立しません",
+    "difficulty": "主力はLv1から継続。ボスは補助スキルを順に使う複数ボタン",
     "budget": "固定価格なし",
     "leagueStarter": true,
     "ssf": null,
     "strengths": [
-      "ソーサレスは開始地点のジェム箱でスパーク（Spark）を入手でき、Lv1からEndgameまで同じ主力を使い続けられる。",
-      "通常の周回はスパーク（Spark）を撃ち続けるのが中心で、コメットの発動手段は1.0で再検討中です（クリティカル時キャストによる自動発動は1.0では成立しません。原典は「ほぼ1ボタン」と説明）。",
-      "キャンペーン用の育成ガイドが、SSF（トレードなし）でも成立すると明記している。"
+      "ソーサレスは開始地点のジェム箱でスパーク（Spark）を入手でき、Act1からEndgameまで同じ主力を使い続けられる。",
+      "必須ユニークはなく、レアの杖と防具でキャンペーンから序盤マップまで進められる（1.0の海外ガイド）。",
+      "オーブオブストーム（Orb of Storms）の近くで撃つ回しが雑魚・ボス共通で、位置取りの型が固定しやすい。",
+      "キャンペーン用の育成ガイドがSSF（トレードなし）でも成立すると明記している。"
     ],
     "weaknesses": [
-      "火力は杖（スタッフ）の性能に大きく左右されると、育成ガイドの弱点欄にある。",
-      "ボス戦ではフロストボム（Frost Bomb）・オーブオブストーム（Orb of Storms）・フレイムウォール（Flame Wall）などを順に使う、複数ボタンの手順が必要。",
-      "1.0ではクリティカル時キャストによるコメットの自動発動は成立しないため、CoC Cometを追加する海外ガイドの構成は現行の選択肢ではありません。別構成のマナスタック完成形では会心率の目標値は設定しません。最大マナ5,000以上（マナスタック構成の可否も含め、Endgame構成は1.0で再確認します）と装備・ツリーの組み替えが必要で、低予算では組みにくい。",
-      "1.0で再確認中：スパーク（Spark）は同じ対象へのヒット間隔が1秒（旧0.66秒）に悪化し、追加投射物が+3（旧+4）に減少しました。クリティカル時キャストによるコメットの自動発動は成立しません。会心率の目標値は設定しません。クリティカル集中は1.0で入手不可になりました。テンペストコーラー（Tempest Caller）のエレメンタルストームは全レベルで20% more ダメージに強化されました。オーブオブストームはTier 5ジェムになり、Lv14から使えます（旧Tier 3）。オーブオブストームについて、GGGが不具合報告を調査中です（2026年12月12日06:48 JST発表）。2026年12月13日時点で解決の発表は確認できていません。調査結果が出るまで、同スキルを使う手順は変わる可能性があります。"
+      "火力は杖（スタッフ）のスキルレベルに大きく左右される。店とドロップで杖の確認を怠ると火力の谷に入る。",
+      "ゼニス（Zenith）を使う間はマナ残量の維持が火力に直結し、マナ回復の装備とフラスコ運用が要る。",
+      "1.0でスパーク（Spark）は同じ対象へのヒット間隔が1秒（旧0.66秒）、追加投射物が+3（旧+4）に調整された。クリティカル時キャスト（Cast on Critical）は残存するが弱体化し、コメット（Comet）の自動発動は成立しないため、この構成では使わない。",
+      "ボス戦は呪い・曝露・設置スキルを順に使う複数ボタンの手順になる。"
     ],
     "levelingStages": [
       {
         "label": "Lv1〜10",
-        "mainSkill": "開始地点のジェム箱で手に入るスパーク（Spark）を主力にする。2つ目のスキルはフロストボム（Frost Bomb）、続けてフレイムウォール（Flame Wall）を作る。",
-        "supports": "スパーク（Spark）を最優先で強化。オーブオブストーム（Orb of Storms）はTier 5ジェム（Lv14から）のため、この段階では作れません。Lv13まではスパーク＋フロストボム＋フレイムウォールで進めます。Lv14以降はオーブオブストームを作ったら上限超過 I（Overabundance I）とアンリーシュ（Unleash）を付け、1回で2つ設置します。",
-        "passivePriority": "元素ダメージへ向かうルートを取り、能力値ノードは主に知性へ振る。装備・ジェムに必要な筋力・器用さだけ補う。",
-        "gearPriority": "杖の雷・全スペルスキルレベル、次に詠唱速度とスペルダメージ。防具はエナジーシールドの付く装備。",
-        "replaceGear": "スペルスキルレベルの付いた杖を最優先で交換。商人の品ぞろえはレベルで変わるため、町に戻るたびに確認する。",
-        "caution": "原典の「Act 1」の内容をこのレベル帯に当てています。Lvと進行の対応は目安です。",
-        "transitionCondition": "Lv11到達。スパーク（Spark）・フロストボム（Frost Bomb）・フレイムウォール（Flame Wall）を入手し、スパーク（Spark）で敵の群れを倒せること。",
+        "mainSkill": "開始地点のジェム箱で手に入るスパーク（Spark）を主力にする。フロストボム（Frost Bomb）で耐性を下げ、フレイムウォール（Flame Wall）をボスの手前に置いて壁越しに撃つ。",
+        "supports": "スパーク（Spark）を最優先で強化する。オーブオブストーム（Orb of Storms）はLv14から使えるため、この段階では作らない。",
+        "passivePriority": "元素ダメージへ向かうルートを取り、能力値は主に知性へ振る。装備・ジェムに必要な筋力・器用さだけ補う。",
+        "gearPriority": "杖の雷・全スペルスキルレベルを最優先。防具はライフ、冷気耐性、エナジーシールド。",
+        "replaceGear": "スペルスキルレベル付きの杖を最優先で交換する。店の品ぞろえはレベルで変わるため、町に戻るたびに確認する。",
+        "caution": "詰まりどころはマナ不足で連打が止まること。マナフラスコの買い替えを早めに行う。Act1の寄り道ボスでSpirit 30を得たらマナレムナント（Mana Remnants）を入れると安定する。",
+        "transitionCondition": "Lv11到達。スパーク（Spark）・フロストボム（Frost Bomb）・フレイムウォール（Flame Wall）を役割別に使える。",
         "nowActions": [
           "スパーク（Spark）をメインの攻撃ボタンに置く",
-          "フロストボム（Frost Bomb）を作ってスパーク（Spark）と併用する",
-          "スペルスキルレベル付きの杖を探す"
+          "フロストボム（Frost Bomb）とフレイムウォール（Flame Wall）を作る",
+          "スペルスキルレベル付きの杖を店で探す"
         ]
       },
       {
         "label": "Lv11〜20",
-        "mainSkill": "スパーク（Spark）＋フロストボム（Frost Bomb）。オーブオブストーム（Orb of Storms）はTier 5ジェムのためLv14から作れるようになります。Lv14以降はオーブオブストームを作り、範囲内からスパーク（Spark）を撃つ。",
-        "supports": "Act 2からLv2未カットのサポートジェムが出る。嵐の連鎖（Rising Tempest）をスパーク（Spark）、次にオーブオブストーム（Orb of Storms）へ付ける（オーブオブストームはLv14から使えます）。",
-        "passivePriority": "元素ダメージを伸ばしつつ、オーブオブストーム（Orb of Storms）を3つ置けるオーブの秘密（Secrets of the Orb）を目指す。",
-        "gearPriority": "杖のスキルレベルと追加ダメージ、防具のライフと耐性、マナ回復速度。",
-        "replaceGear": "Spirit 30（Act 1の霧の王（The King in the Mists）撃破）を得たらマナレムナント（Mana Remnants）を有効化する。",
-        "caution": "オーブオブストーム（Orb of Storms）は範囲内で詠唱すると敵へ連鎖する雷を撃つため、設置場所から離れすぎない。",
-        "transitionCondition": "Lv21到達。オーブオブストーム（Orb of Storms）を2つ設置し、フロストボム（Frost Bomb）→オーブオブストーム（Orb of Storms）→スパーク（Spark）の順で戦えること（オーブオブストームはLv14から使えます）。",
+        "mainSkill": "Lv14でオーブオブストーム（Orb of Storms）が使えるようになる。オーブの近くでスパーク（Spark）を撃つ回しが完成する。",
+        "supports": "オーブオブストーム（Orb of Storms）に上限超過 I（Overabundance I）とアンリーシュ（Unleash）を付け、1回で2つ置く。嵐の連鎖（Rising Tempest）はスパーク（Spark）、次にオーブオブストーム（Orb of Storms）へ。エレメンタルウィークネス（Elemental Weakness）も作る。",
+        "passivePriority": "雷ダメージと詠唱速度、マナ回復を伸ばす。オーブオブストーム（Orb of Storms）の上限を増やすノードはAct3前後で取ると3つ置ける。",
+        "gearPriority": "杖のスキルレベル、次にマナ回復速度。防具はライフと耐性。",
+        "replaceGear": "Spirit 30を得たらマナレムナント（Mana Remnants）を有効化する。",
+        "caution": "オーブオブストーム（Orb of Storms）は範囲内で詠唱したときに連鎖するため、設置場所から離れすぎない。",
+        "transitionCondition": "Lv21到達。オーブオブストーム（Orb of Storms）を2つ設置し、その近くでスパーク（Spark）を撃てる。",
         "nowActions": [
-          "オーブオブストーム（Orb of Storms）を作って2つ設置する（Lv14から）",
-          "嵐の連鎖（Rising Tempest）をスパーク（Spark）へ付ける",
-          "Spirit 30でマナレムナント（Mana Remnants）を有効化"
+          "Lv14でオーブオブストーム（Orb of Storms）を作る",
+          "上限超過 I（Overabundance I）とアンリーシュ（Unleash）を付ける",
+          "嵐の連鎖（Rising Tempest）をスパーク（Spark）へ付ける"
         ]
       },
       {
         "label": "Lv21〜30",
-        "mainSkill": "フロストボム（Frost Bomb） → オーブオブストーム（Orb of Storms） → スパーク（Spark）を連打。ボスにはエレメンタルウィークネス（Elemental Weakness）（Lv7未カットのスキルジェム）を使う。",
-        "supports": "Lv25前後の敵から出る宝飾職人のオーブ (見習い)（Lesser Jeweller’s Orb）で、スパーク（Spark）、次にオーブオブストーム（Orb of Storms）の3つ目のソケットを開ける。",
-        "passivePriority": "Act 2の試練（セケマの試練 / Trial of the Sekhemas）を終えたら、ストームウィーバーの嵐の思い出（Storm’s Recollection）を取得。Frost Bomb1回で冷気インフュージョンを6個作れる。",
+        "mainSkill": "雑魚はオーブオブストーム（Orb of Storms）を置いてスパーク（Spark）連打。ボスはエレメンタルウィークネス（Elemental Weakness）とフロストボム（Frost Bomb）を重ねる。",
+        "supports": "Lv25前後の敵から出る宝飾職人のオーブ（見習い）（Lesser Jeweller's Orb）は、スパーク（Spark）→オーブオブストーム（Orb of Storms）の順に使う。",
+        "passivePriority": "1回目の試練でストームウィーバーになり、絶え間ない強風（Constant Gale、常時アーケインサージ）を最初に取る。詠唱速度とマナ回復の土台になる。",
         "gearPriority": "杖を最優先。防具はライフ、耐性、エナジーシールド、マナ回復速度の順。",
-        "replaceGear": "任意で、武器セット2に鐘鳴のスタッフ（Chiming Staff）（Lv25以上）を持ちシギルオブパワー（Sigil of Power）を使う。他のスキルは武器セット1専用に設定する。",
-        "caution": "鐘鳴のスタッフ（Chiming Staff）（火力）と人狼化（移動速度）はどちらか一方しか使えないと原典にある。",
-        "transitionCondition": "Lv31到達。アセンダンシーを取得し、ボス戦でエレメンタルウィークネス（Elemental Weakness）とフロストボム（Frost Bomb）を使えること。",
+        "replaceGear": "Lv25から装備できる鐘鳴のスタッフ（Chiming Staff、シギルオブパワー付き）を武器切り替え側に持つと、ボス前に火力を上げられる。必須ではない。",
+        "caution": "ゼニス（Zenith）はマナ残量が高いほど効く。残量90%以上を目安に、マナフラスコは半分を切る前に使う。",
+        "transitionCondition": "Lv31到達。アセンダンシーを取得し、ボス戦の手順を再現できる。",
         "nowActions": [
-          "試練を終えて嵐の思い出（Storm’s Recollection）を取る",
+          "試練を終えて絶え間ない強風（Constant Gale）を取る",
           "スパーク（Spark）の3つ目のソケットを開ける",
           "ボスにエレメンタルウィークネス（Elemental Weakness）を使う"
         ]
       },
       {
         "label": "Lv31〜40",
-        "mainSkill": "スパーク（Spark）主体。ボスはシギルオブパワー（Sigil of Power） → エレメンタルウィークネス（Elemental Weakness） → フロストボム（Frost Bomb） → オーブオブストーム（Orb of Storms） → スパーク（Spark）の順。",
-        "supports": "Act 3からLv3未カットのサポートジェムが出る。スパーク（Spark）のサポートをゼニス II（Zenith II）へ上げる。",
-        "passivePriority": "Act 3のカオスの寺院（Temple of Chaos）でUltimatum（混沌の試練 / Trial of Chaos）を終え、アセンダンシーポイント2点を取得する。",
+        "mainSkill": "スパーク（Spark）主体。ボスの回しはシギルオブパワー（Sigil of Power）→エレメンタルウィークネス（Elemental Weakness）→フロストボム（Frost Bomb）→オーブオブストーム（Orb of Storms）→スパーク（Spark）連打。",
+        "supports": "スパーク（Spark）のサポートをゼニス II（Zenith II）へ上げる。Act3からはLv3のサポートジェムが出る。",
+        "passivePriority": "2回目の試練でStrike Twice（感電を重ねる方向）を取り、雷ダメージとマナ回復を伸ばす。",
         "gearPriority": "杖のスキルレベル、詠唱速度、スペルダメージ。防具は耐性とエナジーシールド。",
-        "replaceGear": "Spirit 60（霧の王（The King in the Mists）＋Act 3のIgnagduk）でマナレムナント（Mana Remnants）をブラスファミー（Blasphemy）に替え、エレメンタルウィークネス（Elemental Weakness）をそのソケットへ移す。",
-        "caution": "原典はゼニス（Zenith）を使う間、マナを90%以上に保つよう案内している。杖・指輪・アミュレットのマナ回復速度とマナフラスコで残量を保つ。",
-        "transitionCondition": "Lv41到達。ブラスファミー（Blasphemy）でエレメンタルウィークネス（Elemental Weakness）を自動化し、ボスの手順を再現できること。",
+        "replaceGear": "Spiritが合計60前後になったら常時発動スキルの組み合わせを見直す。マナレムナント（Mana Remnants）を軸に、防御寄りの常時発動を足すかは死にやすさで判断する。",
+        "caution": "マナ残量が落ちるとゼニス（Zenith）の効果も落ちる。杖・指輪・アミュレットのマナ回復速度で残量を維持する。",
+        "transitionCondition": "Lv41到達。ボスの回しを固定して再現できる。",
         "nowActions": [
           "スパーク（Spark）のサポートをゼニス II（Zenith II）へ上げる",
-          "Spirit 60でブラスファミー（Blasphemy）に替える",
-          "混沌の試練（Trial of Chaos）を終え、アセンダンシーポイントをさらに2点得る"
+          "2回目の試練でStrike Twiceを取る",
+          "マナ回復速度の装備を更新する"
         ]
       },
       {
         "label": "Lv41〜キャンペーン終了",
-        "mainSkill": "スパーク（Spark）を主力に、フロストボム（Frost Bomb）・オーブオブストーム（Orb of Storms）・フレイムウォール（Flame Wall）でボス火力を補う。",
-        "supports": "Act 4からLv4未カットのサポートジェムが出る。スパーク（Spark）に熟考詠唱（Considered Casting）とフェイジング（Phasing、旧投射物加速 II）を付ける。",
-        "passivePriority": "2つ目のアセンダンシーは絶え間ない強風（Constant Gale）（常時アーケインサージ（Arcane Surge））。キャンペーン終了まで育成用ツリーを進める。",
-        "gearPriority": "電撃のスタッフ（Voltaic Staff）（アイテムレベル36以上で雷スペルスキルレベル+3〜4）が最も伸びしろがある。耐性とエナジーシールドも維持。",
-        "replaceGear": "Spirit 100でサイフォンエレメント（Siphon Elements）とクラリティ I（Clarity I）を追加する（Spirit 100の入手元は1.0で再確認します。間幕は1.0で削除されました）。",
-        "caution": "宝飾職人のオーブ (上級)（Greater Jeweller’s Orb）はまれにしか出ないため当てにしない。出たらスパーク（Spark）、次にオーブオブストーム（Orb of Storms）へ使う。",
-        "transitionCondition": "キャンペーン終了。耐性を整え、スパーク（Spark）中心で通常敵とボスを倒せること。",
+        "mainSkill": "Act4〜Act6。スパーク（Spark）を主力に、フロストボム（Frost Bomb）・オーブオブストーム（Orb of Storms）・フレイムウォール（Flame Wall）でボス火力を補う。",
+        "supports": "Act4からLv4のサポートジェムが出る。スパーク（Spark）に熟考詠唱（Considered Casting）とフェイジング（Phasing）を追加する。",
+        "passivePriority": "3回目の試練でShaper of Storms（全てのヒットダメージが感電確率に寄与）を取り、感電の維持を安定させる。エナジーシールドとマナの土台も厚くする。",
+        "gearPriority": "電撃のスタッフ（Voltaic Staff、アイテムレベル36以上で雷スペルスキルレベル+3〜4）が伸びしろの大きい候補。耐性とエナジーシールドも維持する。",
+        "replaceGear": "宝飾職人のオーブ（上級）（Greater Jeweller's Orb）はまれにしか出ないため当てにしない。出たらスパーク（Spark）→オーブオブストーム（Orb of Storms）の順に使う。",
+        "caution": "耐性とエナジーシールドが不足すると火力以前に落ちる。杖だけに資源を寄せすぎない。",
+        "transitionCondition": "キャンペーン終了。耐性を整え、スパーク（Spark）中心で通常敵とボスを倒せる。",
         "nowActions": [
-          "熟考詠唱（Considered Casting）をスパーク（Spark）に付ける",
+          "熟考詠唱（Considered Casting）とフェイジング（Phasing）を付ける",
           "電撃のスタッフ（Voltaic Staff）の更新を狙う",
-          "Spirit 100でサイフォンエレメント（Siphon Elements）を追加"
+          "3回目の試練でShaper of Stormsを取る"
         ]
       },
       {
         "label": "Mapping開始",
-        "mainSkill": "通常敵はスパーク（Spark）を連打。強敵にはシギルオブパワー（Sigil of Power） → フロストボム（Frost Bomb） → オーブオブストーム（Orb of Storms） → スパーク（Spark）の順で使う。",
-        "supports": "スパーク（Spark）・オーブオブストーム（Orb of Storms）のリンクを維持し、マナ消費の重いスキルにはコスト軽減 II（Efficiency II）を付けてマナ不足を補う。",
-        "passivePriority": "育成用ツリーからEndgame用ツリーへ移る。冷気インフュージョンと元素ダメージ、エナジーシールドを確認。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
+        "mainSkill": "序盤マップ。通常敵はスパーク（Spark）連打、強敵はシギルオブパワー（Sigil of Power）→エレメンタルウィークネス（Elemental Weakness）→フロストボム（Frost Bomb）→オーブオブストーム（Orb of Storms）→スパーク（Spark）。",
+        "supports": "スパーク（Spark）・オーブオブストーム（Orb of Storms）のリンクを維持する。発展形ではアンリーシュ（Unleash）、高速詠唱（Rapid Casting）、効率（Efficiency）を使う構成もある。",
+        "passivePriority": "エナジーシールドを大きく積む形へ寄せ、雷ダメージとマナ回復を伸ばす。",
         "gearPriority": "ティアラ・ローブ・手袋・サンダルでエナジーシールドを確保。接頭辞はライフと追加エナジーシールド、耐性はルーンで補う。",
-        "replaceGear": "耐性不足、防御不足、杖の火力不足の順に1部位ずつ更新する。Spirit付きのアミュレットは後で使うため残す。",
-        "caution": "マナテンペスト（Mana Tempest）を使う場合は効果を得たらすぐ範囲から出る。中に居続けるとマナが急速に減る。",
-        "transitionCondition": "低Tierマップで耐性を維持しながら、スパーク（Spark）中心で周回できること。",
+        "replaceGear": "Spiritは杖・アミュレット・ローブの接頭辞、兜のコラプト、サイドクエスト報酬で伸ばす。",
+        "caution": "詰まったときの見直し順は①杖のスキルレベル②マナ回復と残量③耐性とエナジーシールド④サポートの付け忘れ。",
+        "transitionCondition": "低Tierマップで耐性を維持しながら周回できる。",
         "nowActions": [
           "耐性とエナジーシールドを整える",
-          "コスト軽減 II（Efficiency II）でマナ不足を補う",
-          "Spirit付きアミュレットを確保する"
+          "杖のスキルレベルを更新する",
+          "Spirit付き装備を確保する"
         ]
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "コメットの発動手段は1.0で再検討中です。元素系状態異常時キャストへの切替、またはスパーク直撃型への再設計が必要です。",
-        "supports": "クリティカル集中（Pinpoint Critical）は1.0で入手不可になりました。クリティカル時キャストによるコメットの自動発動も1.0では成立しません。代替のサポートと発動手段は1.0で確認します。（注：1.0ではクリティカル時キャストによるコメットの連発・自動発動は成立しません。発動手段は1.0で再検討します。）",
-        "passivePriority": "エレメンタルイクイリブリアム（Elemental Equilibrium）を取ると、オーブオブストーム（Orb of Storms）が冷気、フロストボム（Frost Bomb）が火のインフュージョンになりコメットを強化する。",
-        "gearPriority": "Spirit（杖・アミュレット・ローブの接頭辞、ヘルムのコラプト、サイドクエスト）と会心ダメージ・スペルダメージ。",
-        "replaceGear": "マリガロの妙技（Maligaro’s Virtuosity）（手袋）が火力の要と原典にある。Call of the Brotherhood装備後は追加雷より追加冷気ダメージを優先する。",
-        "caution": "クリティカル集中（Pinpoint Critical）は1.0で入手不可になりました。",
-        "transitionCondition": "コメットの発動手段が決まり、緊急用のコンヴァレッセンス（Convalescence）も含めてSpiritが足りていること。",
+        "mainSkill": "スパーク（Spark）直撃型をそのまま伸ばす段階。クリティカル時キャスト（Cast on Critical）によるコメット（Comet）の自動発動は1.0では成立しないため、発動手段として使わない。",
+        "supports": "スパーク（Spark）はゼニス II（Zenith II）・嵐の連鎖（Rising Tempest）・熟考詠唱（Considered Casting）・フェイジング（Phasing）を軸に、枠が増えたらアンリーシュ（Unleash）や高速詠唱（Rapid Casting）を検討する。",
+        "passivePriority": "最後のアセンダンシーポイントはレムナント回収を楽にする方向へ振る。防御を厚くしたい場合は意思の力（Force of Will）を早めに取る形もある。",
+        "gearPriority": "会心ダメージとスペルダメージのジュエル、Spirit、エナジーシールド。マリガロの妙技（Maligaro's Virtuosity）は会心寄り発展形の候補。",
+        "replaceGear": "反抗のクローク（Cloak of Defiance）でマナ型へ寄せる場合は、マナの土台が揃ってから採用し、エナジーシールド型の防具と部分的に混ぜない。",
+        "caution": "クリティカル集中（Pinpoint Critical）は1.0で入手できない。会心率の目標値は設定しない。",
+        "transitionCondition": "感電の維持とマナ残量が安定し、ボスの回しを再現できる。",
         "nowActions": [
-          "Spirit 121以上への増強は、CoC Comet構成が1.0では成立しないため行いません",
-          "コメットの発動手段を再検討する（クリティカル時キャストによる自動発動は1.0では成立しません）",
-          "緊急用のコンヴァレッセンス（Convalescence）も含めてSpiritが足りているか確認する"
+          "アセンダンシーの最後のポイントを振る",
+          "ジュエルを会心ダメージ・スペルダメージで更新する",
+          "マナ型かエナジーシールド型かを決める"
         ]
       },
       {
         "label": "Endgame完成",
-        "mainSkill": "別の高予算マナスタック構成へ組み替える選択肢。周回はスパーク（Spark）、ボスはフロストボム（Frost Bomb） → スパーク（Spark）。コメットの発動手段は1.0で再検討中です。（注：1.0ではクリティカル時キャストによるコメットの連発・自動発動は成立しません。発動手段は1.0で再検討します。）",
-        "supports": "会心率の目標値は設定しません。サポートは原典のジェム表の優先順に強化し、各スキルの品質も上げる。",
-        "passivePriority": "アセンダンシーは絶え間ない強風（Constant Gale）・意思の力（Force of Will）・テンペストコーラー（Tempest Caller）・次々と襲うスコール（Multiplying Squalls）。ジュエルは会心ダメージ・スペルダメージを優先。",
-        "gearPriority": "最大マナ（5,000以上が目安）、会心ダメージ・スペルダメージ、Spirit。不在のアミュレット（Absent Amulet）がない場合は笏でSpiritを補う。",
-        "replaceGear": "反抗のクローク（Cloak of Defiance）は必須ではない。通常のエナジーシールド鎧にする場合はパッシブでマインドオーバーマター（Mind Over Matter）を取る。",
-        "caution": "前段のマリガロの妙技（Maligaro’s Virtuosity）を使う構成とは別の作者・装備・パッシブ・アセンダンシーです。マナを増やすだけで移行できるとは限りません。必要な振り直しとジェム・装備をまとめて照合してください。高額装備を含み、低予算の開始向けではないと原典に明記。1.0では未確認。",
-        "transitionCondition": "使用中の0.5.5段階が揃い、変更前後をゲーム内で比較できる状態。",
+        "mainSkill": "完成形はスパーク（Spark）直撃型の発展形。周回はオーブオブストーム（Orb of Storms）＋スパーク（Spark）、ボスは補助スキルを重ねてから連打する。",
+        "supports": "各スキルの品質とサポートを優先順に強化する。主力は最後までスパーク（Spark）。",
+        "passivePriority": "装備のエナジーシールドが十分に高くなったら混沌無効化（Chaos Inoculation）への移行も選択肢になる。移行は防具の数値が揃ってからで、急ぐ必要はない。",
+        "gearPriority": "杖のスキルレベル、会心ダメージ、スペルダメージ、Spirit、エナジーシールド。カランドラの接触（Kalandra's Touch）やメイジブラッド（Mageblood）は高投資型の伸ばし先。",
+        "replaceGear": "高額ユニークの前に、杖とマナ維持、ライフ・耐性・エナジーシールドの合計を先に揃える。",
+        "caution": "別の作者の高予算マナスタック構成とは装備・パッシブ・アセンダンシーが異なる。マナを増やすだけで移行できるとは限らないため、部分的に混ぜない。",
+        "transitionCondition": "採用した型（エナジーシールド型／マナ型）の主力、防御、マナ維持が役割どおり動く。",
         "nowActions": [
-          "最大マナ5,000以上（マナスタック構成の可否も含め、Endgame構成は1.0で再確認します）を目指す",
-          "スパーク（Spark）の会心率の目標値は設定しません（旧：90%以上）",
-          "1.0移行前に対応表示を再確認する"
+          "採用する型を1つに決める",
+          "杖とジュエルを更新する",
+          "耐性とエナジーシールドの不足を1つずつ埋める"
         ]
       }
     ],
     "gearPriorities": [
-      "杖：雷・全スペルスキルレベル、追加元素ダメージ、スペルダメージ（more）、詠唱速度（1.0で杖のスペルダメージのプレフィックスが「増加」から「more（乗算）」に変わりました。杖は最大88〜99%）",
-      "防具：ライフ、耐性、エナジーシールド、マナ回復速度（ティアラ・ローブ・手袋・サンダル）",
-      "Endgame：CoC Comet構成は1.0では成立しないため、Spirit 121以上という目安は1.0では使えません。手袋マリガロの妙技（Maligaro’s Virtuosity）が火力の要と原典に記載"
+      "杖（スタッフ）：①全スペル／雷スペルスキルレベル②詠唱速度③スペルダメージ（more）④追加元素ダメージ。武器切り替え側には鐘鳴のスタッフ（Chiming Staff、シギルオブパワー用）を置く形が便利。",
+      "アミュレット：①スキルレベル②マナ回復速度③ライフ④耐性⑤Spirit。指輪：①マナ回復速度／最大マナ②ライフ③耐性。",
+      "兜・胴・手袋・ブーツ：①ライフ②耐性③エナジーシールド④マナ回復速度。ブーツの移動速度は落とさない。序盤マップはティアラ・ローブ・手袋・サンダルでエナジーシールドを確保し、耐性はルーンで補う形が目安。",
+      "ジュエル：会心ダメージとスペルダメージを優先。投射物ダメージ・元素ダメージ・投射物速度も候補。",
+      "候補ユニーク（必須ではない）：マリガロの妙技（Maligaro's Virtuosity、手袋・会心寄りの発展形）、反抗のクローク（Cloak of Defiance、胴・マナ型の開始候補）。カランドラの接触（Kalandra's Touch）とメイジブラッド（Mageblood）は高投資型の伸ばし先で、序盤の目標にしない。買い物の順番は杖→マナ維持→ライフ・耐性・エナジーシールド→ユニーク候補。"
     ],
     "sources": [
       {
-        "name": "PoE Vault: Spark Sorceress or Witch Leveling Build",
+        "name": "Mobalytics: Spark Stormweaver（杖・アミュレットの優先度、段階別構成）",
+        "url": "https://mobalytics.gg/poe-2/profile/saza-nomqmd/builds/1ab11d47-031e-4d2c-b05e-b0e681eefabc",
+        "checkedAt": "2026-12-14",
+        "type": "海外育成・Endgameガイド"
+      },
+      {
+        "name": "Mobalytics: Spark Stormweaver Endgame（発展形ユニーク候補）",
+        "url": "https://mobalytics.gg/poe-2/builds/animeprincess-spark-stormweaver?ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId%2C1",
+        "checkedAt": "2026-12-14",
+        "type": "海外Endgameガイド"
+      },
+      {
+        "name": "PoE Vault: Spark Sorceress or Witch Leveling Build（Act別育成手順）",
         "url": "https://www.poe-vault.com/poe2/sorceress/stormweaver/spark-leveling-build",
-        "checkedAt": "2026-11-23",
-        "type": "海外書面育成ガイド（本文はPatch 0.5。変更履歴に2026年6月4日の0.5.1ツリー更新、ページ更新表示は2026年9月3日。Act別の手順をLv帯の目安へ整理）"
+        "checkedAt": "2026-12-14",
+        "type": "海外育成ガイド"
       },
       {
-        "name": "Path of Exile 2 Guide: Stormweaver - CoC Comet Spark Build",
-        "url": "https://pathofexile.gg/stormweaver-coc-comet-spark-build/",
-        "checkedAt": "2026-11-23",
-        "type": "海外書面ガイド（序盤・中盤〜終盤キャンペーン・Endgame段階。2026年7月17日公開）"
-      },
-      {
-        "name": "PoE Vault: Spark Comet Stormweaver Mana Stacking Endgame Build",
-        "url": "https://www.poe-vault.com/poe2/sorceress/stormweaver/spark-comet-stormweaver-mana-stacking-endgame-build",
-        "checkedAt": "2026-11-23",
-        "type": "海外Endgameガイド（Patch 0.5.5、2026年9月9日作成。Strengths/Weaknesses形式）"
+        "name": "公式パッチノート：Content Update 1.0.0",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-14",
+        "type": "公式パッチノート"
       }
     ],
-    "audience": "Lv1から同じ魔法を撃ち続け、Endgameでコメットまで育てたい人。1.0ではクリティカル時キャストによるコメットの自動発動は成立しません",
+    "audience": "Lv1から同じ魔法を撃ち続け、感電とマナ維持で伸ばしたい人",
     "ratingEvidence": {
       "checkedAt": "2026-10-03",
       "beginner": {
@@ -7068,7 +7066,7 @@
           "ssfConfirmed": false,
           "noDodgeRequirement": false
         },
-        "note": "加点した条件だけを原典・段階別手順と結び付けています。PoE VaultはSSFでの成立をキャンペーン用の育成ガイドで明記していますが、Endgame完成形では明記していないため加点しません。完成形の「incredibly tanky」は最大マナ5,000以上（マナスタック構成の可否も含め、Endgame構成は1.0で再確認します）が前提のため、防御の条件には加点しません。",
+        "note": "加点した条件だけを原典・段階別手順と結び付けています。PoE VaultはSSFでの成立をキャンペーン用の育成ガイドで明記していますが、Endgame完成形では明記していないため加点しません。完成形の「incredibly tanky」は最大マナ5,000以上（Endgame構成は下の段階別手順を参照）が前提のため、防御の条件には加点しません。",
         "score": 3,
         "verifiedChecks": {
           "earlyMainSkill": {
@@ -7097,7 +7095,7 @@
         "source": "https://www.poe-vault.com/poe2/sorceress/stormweaver/spark-comet-stormweaver-mana-stacking-endgame-build",
         "sourceName": "PoE Vault: Spark Comet Stormweaver Mana Stacking Endgame Build",
         "checkedAt": "2026-10-03",
-        "note": "Endgameガイドの導入で、最大マナを積むことで非常に硬くなると説明されている。最大マナ5,000以上（マナスタック構成の可否も含め、Endgame構成は1.0で再確認します）の完成形が前提で、キャンペーン中の耐久を示す記述ではない。"
+        "note": "Endgameガイドの導入で、最大マナを積むことで非常に硬くなると説明されている。最大マナ5,000以上（Endgame構成は下の段階別手順を参照）の完成形が前提で、キャンペーン中の耐久を示す記述ではない。"
       },
       "mapping": {
         "score": 4,
@@ -7121,7 +7119,7 @@
     "reviewedFacts": {
       "operation": "周回は少なめ（スパーク（Spark）中心）・ボスは複数スキル（原典に記載）",
       "gearDependence": "高（火力は杖の性能に大きく左右されると原典に記載）",
-      "ssfNote": "キャンペーン用の育成ガイドはSSFで成立と明記（PoE Vault）。Endgame完成形のSSF成立は未確認",
+      "ssfNote": "キャンペーン用の育成ガイドはSSFで成立と明記（PoE Vault）。Endgame完成形はSSF前提にしていません",
       "source": "https://www.poe-vault.com/poe2/sorceress/stormweaver/spark-leveling-build",
       "checkedAt": "2026-10-03"
     },
@@ -7141,6 +7139,10 @@
       {
         "date": "2026-12-12",
         "summary": "1.0（2026年12月12日）向けに内容を更新。versionは0.5.5・statusはverifiedのまま残し、gameVersionの切替によりページ冒頭に「PoE2 1.0では未確認」の注意書きが出る設計。ツリー全面再構築・クリティカル率ノードのほぼ全削除など、事実として確定している変更を反映し、旧ツリー計画・クリティカル率の目標値・入手不可になったサポートの記述を削除または「1.0で再確認」へ落とした。実プレイでの再検証はこれから。"
+      },
+      {
+        "date": "2026-12-14",
+        "summary": "1.0前提に全面書き直し。感電とマナ維持を軸に、取得順・Act別の育成手順・装備優先順位を1.0の海外ガイドと公式パッチノートで照合して更新。実プレイでの確認はこれからで、対応状況の表示は従来どおり。"
       }
     ]
   },
