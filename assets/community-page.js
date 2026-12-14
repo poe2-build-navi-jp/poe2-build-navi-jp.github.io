@@ -6,7 +6,7 @@ const t = (ja, english) => en ? english : ja;
 const HANDOFF_KEY = 'poe2-community-compose:v1';
 const root = document.getElementById('community-app');
 try {
-  const response = await fetch('/data/community-catalog.json?v=833b6412d9');
+  const response = await fetch('/data/community-catalog.json?v=f7f8c52cbd');
   if (!response.ok) throw Error('PUBLIC_CATALOG');
   const catalog = await response.json();
   const transport = new PublicBuildTransport();

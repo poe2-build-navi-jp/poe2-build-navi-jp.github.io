@@ -7143,5 +7143,361 @@
         "summary": "1.0（2026年12月12日）向けに内容を更新。versionは0.5.5・statusはverifiedのまま残し、gameVersionの切替によりページ冒頭に「PoE2 1.0では未確認」の注意書きが出る設計。ツリー全面再構築・クリティカル率ノードのほぼ全削除など、事実として確定している変更を反映し、旧ツリー計画・クリティカル率の目標値・入手不可になったサポートの記述を削除または「1.0で再確認」へ落とした。実プレイでの再検証はこれから。"
       }
     ]
+  },
+  {
+    "id": "shadow-trap-infiltrator",
+    "slug": "trap-infiltrator",
+    "classSlug": "shadow",
+    "name": "トラップ・インフィルトレーター",
+    "seoTitle": "PoE2 シャドウ トラップ ビルド｜インフィルトレーター育成・装備",
+    "seoDescription": "PoE2 1.0の新クラス、シャドウのトラップ型インフィルトレーター。シュラプネルトラップとフリージングトラップの連携、Lv1〜序盤マップの育成と装備優先度を、開始直後のガイドとラダー集計をもとに整理。実プレイでは未確認です。",
+    "className": "シャドウ",
+    "ascendancy": "インフィルトレーター",
+    "version": "1.0",
+    "updatedAt": "2026-12-14",
+    "status": "verified",
+    "mainSkill": "シュラプネルトラップ（Shrapnel Trap）＋フリージングトラップ（Freezing Trap）",
+    "beginnerRating": null,
+    "damageRating": null,
+    "defenseRating": null,
+    "mappingRating": null,
+    "bossRating": null,
+    "difficulty": "中〜高（操作ボタン多め・実プレイ未確認）",
+    "budget": "固定価格なし",
+    "leagueStarter": true,
+    "ssf": null,
+    "strengths": [
+      "1.0開始直後のラダー集計（2026年12月12日、115,230キャラ）でインフィルトレーターは12.4％と全体2位で、主流はトラップ型と報じられています。",
+      "主武器はトラップ1本で、反対セットにシュラウド用のダガーを置く形のため、2本の良いダガーを同時に更新するダガー型より装備更新が軽い構成です。",
+      "シュラプネルトラップで串刺し、フリージングトラップで凍結・抽出、コンカッシブトラップで凍結を消費する連携が、複数の開始後実走で共通しています。"
+    ],
+    "weaknesses": [
+      "実プレイでは未確認です。1.0開始直後のガイドとラダー集計をもとにした整理で、手順の正しさや完走は保証しません。",
+      "操作ボタンが多く忙しい構成です。マップ周回速度に不満が出ており、原典ガイドの作者がガスアロー型へ移ったと報じられています。エンドゲーム完成形ではありません。",
+      "アセンダンシー取得順は原典案（Expert Planning先行）と開始後実走の主流（Target: The Lord's Labyrinth先行）で分かれており、どちらが正解かは断定しません。"
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1〜5",
+        "mainSkill": "シュラプネルトラップ（Shrapnel Trap）＋ヴァイパーストライク（Viper Strike）",
+        "supports": "原典のスキル一覧の並びによる整理で、段階ごとの全サポート対応は原典テキストからは読み取れていません。",
+        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみで、ノード名は読み取れていません。必要な能力値を取り、不要なら器用さを既定で取る案が原典にあります。",
+        "gearPriority": "攻撃への固定ダメージ（物理・属性のどちらでもDPSが高いもの）を最優先。ブーツは移動速度付きを最優先。",
+        "replaceGear": "固定ダメージの低い武器と、移動速度のないブーツを優先して交換。",
+        "caution": "序盤の主力は原典と開始後実走で表記が揺れるため、ゲーム内のジェム表示で確認してください。",
+        "transitionCondition": "Lv6到達。トラップを置いて戦う基本の形ができていること。",
+        "nowActions": [
+          "攻撃への固定ダメージ付き装備を集める",
+          "移動速度付きブーツを探す",
+          "トラップを置く位置取りに慣れる"
+        ]
+      },
+      {
+        "label": "Lv6〜14",
+        "mainSkill": "フリージングトラップ（Freezing Trap）＋エセリアルナイフ（Ethereal Knives）＋ヴァイパーストライク（Viper Strike）",
+        "supports": "原典のスキル一覧の並びによる整理です。対応が読み取れない箇所は断定しません。",
+        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみです。必要な能力値を優先し、残りは器用さ寄りの案です。",
+        "gearPriority": "トラップ武器は物理ダメージ増加と固定物理ダメージを優先。手袋・指輪は攻撃への固定ダメージ、ブーツは移動速度を維持。",
+        "replaceGear": "Lv16の武器更新に向けて、資源（オーブ類）は温存する案が原典にあります。",
+        "caution": "ボタン数が増える区間です。無理に全スキルを使い分けず、主力2つに絞っても進められます。",
+        "transitionCondition": "Lv15到達。フリージングトラップで凍結させる連携が使えていること。",
+        "nowActions": [
+          "フリージングトラップの凍結連携を身につける",
+          "武器更新用の資源を温存する",
+          "ブーツの移動速度を維持する"
+        ]
+      },
+      {
+        "label": "Lv15〜30",
+        "mainSkill": "フロストボム（Frost Bomb）＋フリージングトラップ（Freezing Trap）＋エセリアルナイフ（Ethereal Knives）",
+        "supports": "原典のスキル一覧の並びによる整理です。",
+        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみです。アセンダンシーは原典案と実走主流で順序が分かれるため、本文の注意書きを確認してください。",
+        "gearPriority": "Lv16付近が武器の大きな更新点とされています。防具はライフと耐性を優先。",
+        "replaceGear": "Lv16付近でトラップ武器を見直す。耐性・ライフの不足する防具を交換。",
+        "caution": "アセンダンシー取得順は確定していません。原典案はExpert Planning先行、開始後実走の主流はTarget: The Lord's Labyrinth先行と報じられています。",
+        "transitionCondition": "Lv31到達。キャンペーン中盤を安定して進められていること。",
+        "nowActions": [
+          "Lv16付近でトラップ武器を更新する",
+          "アセンダンシー取得順の両案を確認する",
+          "ライフと耐性を整える"
+        ]
+      },
+      {
+        "label": "Lv31〜51",
+        "mainSkill": "シュラプネルトラップ（Shrapnel Trap）＋フリージングトラップ（Freezing Trap）＋コンカッシブトラップ（Concussive Trap）",
+        "supports": "原典のスキル一覧の並びによる整理です。後半は弱体・マーク系やファイアトラップ、シュラウド、ダートトラップ等を加える構成とされています。",
+        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみです。ノード名は断定しません。",
+        "gearPriority": "トラップ武器は物理ダメージ増加、固定物理ダメージ、トラップスキルレベル、固定元素ダメージの順で優先。武器更新の目安はLv33・46付近とされています。",
+        "replaceGear": "武器はLv33・46付近で見直す。移動速度のないブーツ、耐性の不足する防具を交換。",
+        "caution": "串刺し→凍結・抽出→凍結消費の連携が軸です。操作が忙しくなるため、ボタン配置を先に決めてください。",
+        "transitionCondition": "Lv52到達。キャンペーン後半の連携が安定していること。",
+        "nowActions": [
+          "串刺しと凍結の連携を安定させる",
+          "Lv33・46付近で武器を更新する",
+          "ボタン配置を決める"
+        ]
+      },
+      {
+        "label": "Lv52〜序盤マップ",
+        "mainSkill": "シュラプネルトラップ（Shrapnel Trap）＋フリージングトラップ（Freezing Trap）＋コンカッシブトラップ（Concussive Trap）＋ダートトラップ（Dart Trap）",
+        "supports": "原典のスキル一覧の並びによる整理です。クラスタートラップ等へ移る例も報じられています。",
+        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみです。エンドゲームのツリーは固まっていません。",
+        "gearPriority": "トラップ武器の物理ダメージとスキルレベルを優先。防具はライフ・耐性、ブーツは移動速度。",
+        "replaceGear": "火力が伸びない場合は武器を最優先で見直す。",
+        "caution": "エンドゲーム完成形ではありません。マップ周回速度への不満が報じられており、周回性能は未確認です。",
+        "transitionCondition": "序盤マップを回せること。ここから先は原典とラダーの更新を確認してください。",
+        "nowActions": [
+          "序盤マップで連携の安定を確認する",
+          "武器の物理ダメージを伸ばす",
+          "原典ガイドの更新を確認する"
+        ]
+      }
+    ],
+    "gearPriorities": [
+      "トラップ武器：物理ダメージ増加 → 固定物理ダメージ → トラップスキルレベル → 固定元素ダメージ",
+      "ブーツ：移動速度 → 耐性・ライフ",
+      "手袋・指輪：攻撃への固定ダメージ → ライフ → 耐性",
+      "兜・胴・ベルト：ライフ → 耐性 → 回避／エナジーシールド"
+    ],
+    "sources": [
+      {
+        "name": "Mobalytics: Fubgun [1.0] Shadow leveling Guide（2026年12月12日更新）",
+        "url": "https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide",
+        "checkedAt": "2026-12-14",
+        "type": "海外レベリングガイド"
+      },
+      {
+        "name": "poe2.mgn.gg: Shadow builds for 1.0（ラダー集計と開始後実走のまとめ）",
+        "url": "https://poe2.mgn.gg/shadow-builds-for-1-0",
+        "checkedAt": "2026-12-14",
+        "type": "ラダー集計・二次資料"
+      },
+      {
+        "name": "公式パッチノート Content Update 1.0.0",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-14",
+        "type": "公式パッチノート"
+      },
+      {
+        "name": "PoE2DB日本語版: シュラプネルトラップ",
+        "url": "https://poe2db.tw/jp/Shrapnel_Trap",
+        "checkedAt": "2026-12-14",
+        "type": "日本語スキルデータ"
+      }
+    ],
+    "audience": "1.0の新クラス、シャドウをトラップ型で始めたい人。実プレイ未確認の整理であることを理解したうえで、原典の更新を追える人",
+    "ratingEvidence": {
+      "checkedAt": "2026-12-14",
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": false,
+          "moderateOperation": false,
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
+        },
+        "note": "1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認のため、評価は付けていません。",
+        "score": null
+      },
+      "damage": {
+        "score": null,
+        "note": "1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認のため、評価は付けていません。"
+      },
+      "defense": {
+        "score": null,
+        "note": "1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認のため、評価は付けていません。"
+      },
+      "mapping": {
+        "score": null,
+        "note": "1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認のため、評価は付けていません。"
+      },
+      "boss": {
+        "score": null,
+        "note": "1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認のため、評価は付けていません。"
+      }
+    },
+    "changeHistory": [
+      {
+        "date": "2026-12-14",
+        "summary": "1.0の新クラス、シャドウのトラップ型を新規掲載。開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認。キャンペーンから序盤マップ向けで、エンドゲーム完成形ではありません。"
+      }
+    ]
+  },
+  {
+    "id": "duelist-cyclone-bleed-master-at-arms",
+    "slug": "cyclone-bleed-master-at-arms",
+    "classSlug": "duelist",
+    "name": "出血サイクロン・武具マスター",
+    "seoTitle": "PoE2 デュエリスト サイクロン ビルド｜武具マスター育成・装備",
+    "seoDescription": "PoE2 1.0の新クラス、デュエリストの出血サイクロン武具マスター。ブラッディドブレードからサイクロンへの移行、Lv1〜エンドゲーム序盤の育成と装備優先度を、開始直後のガイドとラダー集計をもとに整理。実プレイでは未確認です。",
+    "className": "デュエリスト",
+    "ascendancy": "武具マスター",
+    "version": "1.0",
+    "updatedAt": "2026-12-14",
+    "status": "verified",
+    "mainSkill": "サイクロン（Cyclone）＋ヘラルドオブブラッド（Herald of Blood）",
+    "beginnerRating": null,
+    "damageRating": null,
+    "defenseRating": null,
+    "mappingRating": null,
+    "bossRating": null,
+    "difficulty": "中（2ボタン型・実プレイ未確認）",
+    "budget": "固定価格なし",
+    "leagueStarter": true,
+    "ssf": null,
+    "strengths": [
+      "1.0開始直後のラダー集計（2026年12月12日、115,230キャラ）で武具マスターは15.6％と全体1位と報じられています。",
+      "必須ユニークがなく、雑魚処理はサイクロンとヘラルドオブブラッドの2ボタン型として複数のガイドで骨格が一致しています。",
+      "序盤のブラッディドブレードとチャージスラッシュから、Lv22前後でサイクロンへ移行する流れが複数のガイドで共通しています。"
+    ],
+    "weaknesses": [
+      "実プレイでは未確認です。1.0開始直後のガイドとラダー集計をもとにした整理で、手順の正しさや完走は保証しません。",
+      "アセンダンシー後半の取得順と防御設計はまだ固まっておらず、ガイドでも未確定とされています。",
+      "武器が弱いうちにサイクロンへ移ると火力が出にくいとされています。移行のタイミングは武器の強さで判断してください。"
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1〜21",
+        "mainSkill": "ブラッディドブレード（Bloodied Blade）＋チャージスラッシュ（Charged Slash）",
+        "supports": "原典ガイドの記載による整理です。Act 1でエンゲイジ、ヘモレージ、Intimidate（日本語名は英語名併記）を追加する案があります。",
+        "passivePriority": "原典のツリー欄は段階ごとのポイント数のみで、ノード名は読み取れていません。物理ダメージとライフ寄りの案です。",
+        "gearPriority": "片手剣2本。物理ダメージを最優先し、武器更新を止めない。ブーツは移動速度。",
+        "replaceGear": "物理ダメージの低い剣と、移動速度のないブーツを優先して交換。",
+        "caution": "ブラッディドブレードは長押しで構え（Ready Stance）に入る操作です。ゲーム内の説明で確認してください。",
+        "transitionCondition": "Lv22到達。サイクロンのジェムと能力値の条件を満たしていること。",
+        "nowActions": [
+          "物理ダメージの高い剣へ更新し続ける",
+          "移動速度付きブーツを探す",
+          "構えの操作に慣れる"
+        ]
+      },
+      {
+        "label": "Lv22〜30",
+        "mainSkill": "サイクロン（Cyclone）＋ヘラルドオブブラッド（Herald of Blood）",
+        "supports": "サイクロンにBurgeon I、Magnified Area I等がガイドに挙がっています。日本語名が確認できないサポートは英語名で書いています。",
+        "passivePriority": "初回試練でBlood of the Arena（英語名併記）を取得する案が原典にあります。物理ヒットが出血（Blood Loss）を起こす仕組みです。",
+        "gearPriority": "両手剣へ移行。物理ダメージ、ライフ、耐性、筋力・器用さを優先。",
+        "replaceGear": "サイクロン移行時は両手剣の物理ダメージで見直す。",
+        "caution": "武器が弱いうちに無理にサイクロンへ移らないでください。多段・低単発のため、武器の強さが移行条件です。",
+        "transitionCondition": "Lv31到達。サイクロンで雑魚処理が安定していること。",
+        "nowActions": [
+          "武器の強さを見てサイクロンへ移行する",
+          "両手剣の物理ダメージを伸ばす",
+          "ライフと耐性を整える"
+        ]
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "サイクロン（Cyclone）＋エコーイングストライク（Echoing Strikes）",
+        "supports": "ボス用にパーフォレイト（Perforate）へCrescendo I、Rapid Attacks I等がガイドに挙がっています。",
+        "passivePriority": "2回目の試練でManifold Master（英語名併記）を取得する案が原典にあります。武器セット追加と武器マスタリー選択が核です。",
+        "gearPriority": "剣は物理ダメージ、近接スキルレベル、攻撃速度の順で優先。防具はライフと耐性。",
+        "replaceGear": "耐性・ライフの不足する防具を交換。剣は物理ダメージで見直す。",
+        "caution": "Blade Conduit（英語名併記）等の追加はガイドにより差があります。断定しません。",
+        "transitionCondition": "Lv41到達。ボス用の回しが使えていること。",
+        "nowActions": [
+          "ボス用の回しを身につける",
+          "剣の物理ダメージを伸ばす",
+          "ライフと耐性を整える"
+        ]
+      },
+      {
+        "label": "Lv41〜65",
+        "mainSkill": "サイクロン（Cyclone）＋ワールドカッター（Worldcutter）",
+        "supports": "ワールドカッターにHeavy Swing、Concentrated Area等、レンディングダッシュにConcentrated Area、Brutality I等がガイドに挙がっています。",
+        "passivePriority": "アセンダンシー後半（Traditions of Combat、Defensive Styles、Lessons in War等）はガイドでも未確定です。取得順は断定しません。",
+        "gearPriority": "物理ダメージ、近接スキルレベル、攻撃速度。ブーツは移動速度、ライフ、耐性。",
+        "replaceGear": "剣は物理ダメージで見直す。移動速度のないブーツを交換。",
+        "caution": "ボスはIntimidate、エコーイングストライク、ワールドカッター、サイクロンの回しが案として挙がっています。実プレイ未確認です。",
+        "transitionCondition": "Lv66到達。キャンペーンを終えてマップに入れていること。",
+        "nowActions": [
+          "ワールドカッターをボス用に追加する",
+          "剣の物理ダメージを伸ばす",
+          "原典ガイドの更新を確認する"
+        ]
+      },
+      {
+        "label": "エンドゲーム序盤",
+        "mainSkill": "サイクロン（Cyclone）＋ヘラルドオブブラッド（Herald of Blood）",
+        "supports": "ボス用にパーフォレイト、レンディングダッシュ、ワールドカッターを併用する案です。",
+        "passivePriority": "アセンダンシー後半と防御設計は未確定です。ここから先は原典とラダーの更新を確認してください。",
+        "gearPriority": "剣の物理ダメージが最優先。防具はライフ・耐性、ブーツは移動速度。",
+        "replaceGear": "火力が伸びない場合は剣を最優先で見直す。",
+        "caution": "エンドゲーム完成形ではありません。防御設計と周回性能は未確認です。",
+        "transitionCondition": "序盤マップを回せること。ここから先は検証範囲です。",
+        "nowActions": [
+          "序盤マップで安定を確認する",
+          "剣の物理ダメージを伸ばす",
+          "原典ガイドの更新を確認する"
+        ]
+      }
+    ],
+    "gearPriorities": [
+      "剣：物理ダメージ → 近接スキルレベル → 攻撃速度",
+      "ブーツ：移動速度 → ライフ → 耐性",
+      "防具：ライフ → 耐性 → 筋力・器用さ（要求値対策）",
+      "指輪・手袋：物理ダメージ → ライフ → 耐性"
+    ],
+    "sources": [
+      {
+        "name": "poe2fix: Master at Arms 2-Button Cyclone Bleed Starter（2026年12月12日更新）",
+        "url": "https://www.poe2fix.com/2026/12/poe-2-master-at-arms-cyclone-bleed-build.html",
+        "checkedAt": "2026-12-14",
+        "type": "海外ビルドガイド"
+      },
+      {
+        "name": "poe2.mgn.gg: Meta Movers（poe.ninjaラダー集計）",
+        "url": "https://poe2.mgn.gg/meta-movers",
+        "checkedAt": "2026-12-14",
+        "type": "ラダー集計・二次資料"
+      },
+      {
+        "name": "公式パッチノート Content Update 1.0.0",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-14",
+        "type": "公式パッチノート"
+      },
+      {
+        "name": "PoE2DB日本語版: サイクロン",
+        "url": "https://poe2db.tw/jp/Cyclone",
+        "checkedAt": "2026-12-14",
+        "type": "日本語スキルデータ"
+      }
+    ],
+    "audience": "1.0の新クラス、デュエリストを剣のサイクロン型で始めたい人。実プレイ未確認の整理であることを理解したうえで、原典の更新を追える人",
+    "ratingEvidence": {
+      "checkedAt": "2026-12-14",
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": false,
+          "moderateOperation": false,
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
+        },
+        "note": "1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認のため、評価は付けていません。",
+        "score": null
+      },
+      "damage": {
+        "score": null,
+        "note": "1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認のため、評価は付けていません。"
+      },
+      "defense": {
+        "score": null,
+        "note": "1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認のため、評価は付けていません。"
+      },
+      "mapping": {
+        "score": null,
+        "note": "1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認のため、評価は付けていません。"
+      },
+      "boss": {
+        "score": null,
+        "note": "1.0開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認のため、評価は付けていません。"
+      }
+    },
+    "changeHistory": [
+      {
+        "date": "2026-12-14",
+        "summary": "1.0の新クラス、デュエリストの出血型を新規掲載。開始直後のガイドとラダー集計をもとにした整理で、実プレイでは未確認。アセンダンシー後半の取得順と防御設計は未確定です。"
+      }
+    ]
   }
 ]

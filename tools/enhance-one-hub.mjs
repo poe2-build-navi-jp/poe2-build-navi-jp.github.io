@@ -23,7 +23,9 @@ const contentPaths = [
   "articles/",...(await (await import("./articles.mjs")).loadArticles(root)).map((a) => a.path.slice(1)),
   ...JSON.parse(await read("data/dictionary.json")).map((term) => `dictionary/${term.slug}/`),
   ...JSON.parse(await read("data/guides.json")).map((guide) => `guides/${guide.slug}/`),
-  ...JSON.parse(await read("data/strategy-guides.json")).map((guide) => `guides/${guide.slug}/`)
+  ...JSON.parse(await read("data/strategy-guides.json")).map((guide) => `guides/${guide.slug}/`),
+  "classes/",...JSON.parse(await read("data/classes.json")).map((c) => `classes/${c.slug}/`),
+  ...JSON.parse(await read("data/builds.json")).filter((b) => b.status === "verified").map((b) => `builds/${b.classSlug}/${b.slug}/`)
 ];
 const paths = [...new Set([...[...sitemap.matchAll(/<loc>https:\/\/poe2-build-navi-jp\.github\.io\/([^<]*)<\/loc>/g)].map((m) => m[1]), ...seoPaths, ...noindexPaths, ...contentPaths])];
 

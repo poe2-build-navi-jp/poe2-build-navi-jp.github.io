@@ -21,7 +21,7 @@ const baseUrl = "https://poe2-build-navi-jp.github.io";
 const escapeHtml = (value) => String(value ?? "").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 const esc = escapeHtml;
 
-const CLASS_EN = { monk: "Monk", mercenary: "Mercenary", warrior: "Warrior", sorceress: "Sorceress", huntress: "Huntress", ranger: "Ranger", witch: "Witch", druid: "Druid" };
+const CLASS_EN = { monk: "Monk", mercenary: "Mercenary", warrior: "Warrior", sorceress: "Sorceress", huntress: "Huntress", ranger: "Ranger", witch: "Witch", druid: "Druid", shadow: "Shadow", duelist: "Duelist" };
 const STATUS_LABELS_EN = {
   verified: "Key information from Lv1 to Endgame verified",
   partial: "Some stages are still being checked (gaps are shown in each stage)",

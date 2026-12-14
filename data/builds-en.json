@@ -5616,5 +5616,323 @@
    "In 1.0, automatic triggering of Comet through Cast on Critical does not work, so the overseas guide setup that adds CoC Comet is not a current option. The separate mana-stacking finished form sets no critical strike chance target. It requires 5,000+ maximum mana (whether the mana-stacking setup works, including the Endgame setup, will be re-checked in 1.0) and a rebuild of gear and tree, making it hard to assemble on a low budget.",
    "Re-checking for 1.0: Spark's hit interval on the same target worsened to 1 second (was 0.66s) and additional projectiles dropped to +3 (was +4). Cast on Critical no longer auto-fires Comet. No critical strike chance target is set. Pinpoint Critical cannot be obtained in 1.0. Tempest Caller's Elemental Storm was buffed to 20% more damage at all levels."
   ]
+ },
+ "shadow-trap-infiltrator": {
+  "ascendancy": "Infiltrator",
+  "audience": "Players who want to start the new Shadow class with a trap build, and can follow source updates knowing this is not verified in actual play",
+  "budget": "No fixed price",
+  "changeHistory": [
+   {
+    "date": "2026-12-14",
+    "summary": "Added the new 1.0 Shadow trap build. Compiled from early guides and ladder aggregates; not verified in actual play. Aimed at the campaign through early maps, not an endgame build."
+   }
+  ],
+  "className": "Shadow",
+  "difficulty": "Medium to high (many buttons; not verified in actual play)",
+  "gearPriorities": [
+   "Trap weapon: increased physical damage, flat physical damage, trap skill levels, flat elemental damage",
+   "Boots: movement speed, resistances, Life",
+   "Gloves and rings: flat damage to attacks, Life, resistances",
+   "Helmet, body armor, belt: Life, resistances, Evasion / Energy Shield"
+  ],
+  "levelingStages": [
+   {
+    "caution": "Early main skills differ in naming between the source and early live runs; check the in-game gem display.",
+    "gearPriority": "Prioritize flat damage to attacks (physical or elemental, whichever gives more DPS). Boots with movement speed first.",
+    "label": "Lv1-5",
+    "mainSkill": "Shrapnel Trap + Viper Strike",
+    "nowActions": [
+     "Collect gear with flat damage to attacks",
+     "Find boots with movement speed",
+     "Get used to trap placement"
+    ],
+    "passivePriority": "The source tree only shows point counts per stage. Take required attributes, otherwise default to Dexterity.",
+    "replaceGear": "Replace low flat-damage weapons and boots without movement speed first.",
+    "supports": "Compiled from the order of the source skill list; full support mapping per stage could not be read from the source text.",
+    "transitionCondition": "Reach Lv6 with the basic trap playstyle in place."
+   },
+   {
+    "caution": "Button count grows here. It is fine to focus on two main skills.",
+    "gearPriority": "Trap weapon: increased physical damage and flat physical damage. Gloves and rings: flat damage to attacks. Keep movement speed on boots.",
+    "label": "Lv6-14",
+    "mainSkill": "Freezing Trap + Ethereal Knives + Viper Strike",
+    "nowActions": [
+     "Learn the Freezing Trap freeze combo",
+     "Save resources for the weapon upgrade",
+     "Keep movement speed on boots"
+    ],
+    "passivePriority": "The source tree only shows point counts per stage. Prioritize required attributes, then Dexterity.",
+    "replaceGear": "Save resources for the Lv16 weapon upgrade, per the source.",
+    "supports": "Compiled from the order of the source skill list; unreadable mappings are not asserted.",
+    "transitionCondition": "Reach Lv15 and use the Freezing Trap freeze combo."
+   },
+   {
+    "caution": "Ascendancy order is not settled: the source takes Expert Planning first, while early live runs reportedly take Target: The Lord's Labyrinth first.",
+    "gearPriority": "Around Lv16 is a major weapon upgrade point. Armor: Life and resistances.",
+    "label": "Lv15-30",
+    "mainSkill": "Frost Bomb + Freezing Trap + Ethereal Knives",
+    "nowActions": [
+     "Upgrade the trap weapon around Lv16",
+     "Compare both ascendancy order plans",
+     "Build up Life and resistances"
+    ],
+    "passivePriority": "The source tree only shows point counts per stage. Ascendancy order differs between the source plan and early live runs; see the caution.",
+    "replaceGear": "Review the trap weapon around Lv16. Replace armor lacking resistances or Life.",
+    "supports": "Compiled from the order of the source skill list.",
+    "transitionCondition": "Reach Lv31 with stable mid-campaign progress."
+   },
+   {
+    "caution": "The core is impale, freeze and extract, then consume freeze. Decide your button layout early.",
+    "gearPriority": "Trap weapon: increased physical damage, flat physical damage, trap skill levels, flat elemental damage. Weapon upgrades around Lv33 and Lv46.",
+    "label": "Lv31-51",
+    "mainSkill": "Shrapnel Trap + Freezing Trap + Concussive Trap",
+    "nowActions": [
+     "Stabilize the impale and freeze combo",
+     "Upgrade the weapon around Lv33 and Lv46",
+     "Decide your button layout"
+    ],
+    "passivePriority": "The source tree only shows point counts per stage; node names are not asserted.",
+    "replaceGear": "Review the weapon around Lv33 and Lv46. Replace boots without movement speed and armor lacking resistances.",
+    "supports": "Compiled from the order of the source skill list. Later stages add debuffs, marks, Fire Trap, Shroud, Dart Trap and similar skills.",
+    "transitionCondition": "Reach Lv52 with the late-campaign combo stable."
+   },
+   {
+    "caution": "This is not an endgame build. Map clear speed complaints have been reported; mapping performance is unverified.",
+    "gearPriority": "Trap weapon physical damage and skill levels first. Armor: Life and resistances. Boots: movement speed.",
+    "label": "Lv52-Early Maps",
+    "mainSkill": "Shrapnel Trap + Freezing Trap + Concussive Trap + Dart Trap",
+    "nowActions": [
+     "Confirm stability in early maps",
+     "Raise weapon physical damage",
+     "Check source guide updates"
+    ],
+    "passivePriority": "The source tree only shows point counts per stage. The endgame tree is not settled.",
+    "replaceGear": "If damage stalls, review the weapon first.",
+    "supports": "Compiled from the order of the source skill list. Some runs move to Cluster Trap and similar skills.",
+    "transitionCondition": "Clear early maps. Beyond this, check source and ladder updates."
+   }
+  ],
+  "mainSkill": "Shrapnel Trap + Freezing Trap",
+  "name": "Trap Infiltrator",
+  "ratingEvidence": {
+   "checkedAt": "2026-12-14",
+   "beginner": {
+    "checks": {
+     "earlyMainSkill": false,
+     "moderateOperation": false,
+     "ssfConfirmed": false,
+     "noDodgeRequirement": false
+    },
+    "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given.",
+    "score": null
+   },
+   "damage": {
+    "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given.",
+    "score": null
+   },
+   "defense": {
+    "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given.",
+    "score": null
+   },
+   "mapping": {
+    "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given.",
+    "score": null
+   },
+   "boss": {
+    "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given.",
+    "score": null
+   }
+  },
+  "seoDescription": "PoE2 1.0 Shadow trap Infiltrator: Shrapnel Trap and Freezing Trap combo, leveling from Lv1 to early maps and gear priorities, compiled from early guides and ladder aggregates. Not verified in actual play.",
+  "seoTitle": "PoE2 Shadow Trap Build | Infiltrator Leveling and Gear",
+  "sources": [
+   {
+    "checkedAt": "2026-12-14",
+    "name": "Mobalytics: Fubgun [1.0] Shadow leveling Guide (updated 2026-12-12)",
+    "type": "Overseas leveling guide",
+    "url": "https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide"
+   },
+   {
+    "checkedAt": "2026-12-14",
+    "name": "poe2.mgn.gg: Shadow builds for 1.0 (ladder aggregate and early live runs)",
+    "type": "Ladder aggregate, secondary source",
+    "url": "https://poe2.mgn.gg/shadow-builds-for-1-0"
+   },
+   {
+    "checkedAt": "2026-12-14",
+    "name": "Official patch notes: Content Update 1.0.0",
+    "type": "Official patch notes",
+    "url": "https://pathofexile2.com/community/post/683"
+   }
+  ],
+  "strengths": [
+   "In an early 1.0 ladder aggregate (2026-12-12, 115,230 characters), Infiltrator was 12.4% and second overall, with trap builds reported as the mainstream.",
+   "The main weapon is a single trap, with a dagger for Shroud on the other set, so gear upgrades are lighter than dagger builds that must upgrade two good daggers at once.",
+   "The combo of Shrapnel Trap impale, Freezing Trap freeze and extract, and Concussive Trap freeze consumption is shared across several early live runs."
+  ],
+  "weaknesses": [
+   "Not verified in actual play. Compiled from early guides and ladder aggregates; correctness of the steps and completion are not guaranteed.",
+   "Many buttons and busy operation. Map clear speed complaints have been reported, and the source guide author reportedly moved to a Gas Arrow build. This is not an endgame build.",
+   "Ascendancy order differs between the source plan (Expert Planning first) and early live runs (Target: The Lord's Labyrinth first); neither is asserted as correct."
+  ]
+ },
+ "duelist-cyclone-bleed-master-at-arms": {
+  "ascendancy": "Master at Arms",
+  "audience": "Players who want to start the new Duelist class with a sword Cyclone build, and can follow source updates knowing this is not verified in actual play",
+  "budget": "No fixed price",
+  "changeHistory": [
+   {
+    "date": "2026-12-14",
+    "summary": "Added the new 1.0 Duelist bleed build. Compiled from early guides and ladder aggregates; not verified in actual play. Late ascendancy order and defensive design are not settled."
+   }
+  ],
+  "className": "Duelist",
+  "difficulty": "Medium (two-button style; not verified in actual play)",
+  "gearPriorities": [
+   "Sword: physical damage, melee skill levels, attack speed",
+   "Boots: movement speed, Life, resistances",
+   "Armor: Life, resistances, Strength and Dexterity for requirements",
+   "Rings and gloves: physical damage, Life, resistances"
+  ],
+  "levelingStages": [
+   {
+    "caution": "Bloodied Blade enters Ready Stance by holding the button; check the in-game description.",
+    "gearPriority": "Two one-handed swords. Physical damage first; never stop upgrading the weapon. Boots: movement speed.",
+    "label": "Lv1-21",
+    "mainSkill": "Bloodied Blade + Charged Slash",
+    "nowActions": [
+     "Keep upgrading to higher physical damage swords",
+     "Find boots with movement speed",
+     "Get used to stance operation"
+    ],
+    "passivePriority": "The source tree only shows point counts per stage; node names could not be read. Physical damage and Life leaning.",
+    "replaceGear": "Replace swords with low physical damage and boots without movement speed first.",
+    "supports": "Per source guides. Act 1 adds Engage, Haemorrhage and Intimidate in one plan.",
+    "transitionCondition": "Reach Lv22 meeting Cyclone gem and attribute requirements."
+   },
+   {
+    "caution": "Do not force the Cyclone switch while the weapon is weak; its many small hits need weapon strength.",
+    "gearPriority": "Move to a two-handed sword. Physical damage, Life, resistances, Strength and Dexterity.",
+    "label": "Lv22-30",
+    "mainSkill": "Cyclone + Herald of Blood",
+    "nowActions": [
+     "Switch to Cyclone based on weapon strength",
+     "Raise two-handed sword physical damage",
+     "Build up Life and resistances"
+    ],
+    "passivePriority": "One source plan takes Blood of the Arena at the first trial; physical hits cause Blood Loss.",
+    "replaceGear": "Review two-handed sword physical damage when switching to Cyclone.",
+    "supports": "Guides list Burgeon I and Magnified Area I for Cyclone.",
+    "transitionCondition": "Reach Lv31 with stable Cyclone clear."
+   },
+   {
+    "caution": "Additions such as Blade Conduit differ by guide; not asserted.",
+    "gearPriority": "Sword: physical damage, melee skill levels, attack speed. Armor: Life and resistances.",
+    "label": "Lv31-40",
+    "mainSkill": "Cyclone + Echoing Strikes",
+    "nowActions": [
+     "Learn the boss rotation",
+     "Raise sword physical damage",
+     "Build up Life and resistances"
+    ],
+    "passivePriority": "One source plan takes Manifold Master at the second trial: extra weapon set and Weapon Mastery choices.",
+    "replaceGear": "Replace armor lacking resistances or Life. Review sword physical damage.",
+    "supports": "Guides list Crescendo I and Rapid Attacks I for boss Perforate.",
+    "transitionCondition": "Reach Lv41 with a working boss rotation."
+   },
+   {
+    "caution": "Boss rotation of Intimidate, Echoing Strikes, Worldcutter and Cyclone is a guide plan; not verified in actual play.",
+    "gearPriority": "Physical damage, melee skill levels, attack speed. Boots: movement speed, Life, resistances.",
+    "label": "Lv41-65",
+    "mainSkill": "Cyclone + Worldcutter",
+    "nowActions": [
+     "Add Worldcutter for bosses",
+     "Raise sword physical damage",
+     "Check source guide updates"
+    ],
+    "passivePriority": "Late ascendancy (Traditions of Combat, Defensive Styles, Lessons in War and similar) is unsettled in guides; order is not asserted.",
+    "replaceGear": "Review sword physical damage. Replace boots without movement speed.",
+    "supports": "Guides list Heavy Swing and Concentrated Area for Worldcutter, Concentrated Area and Brutality I for Rending Dash.",
+    "transitionCondition": "Reach Lv66 and enter maps after the campaign."
+   },
+   {
+    "caution": "This is not an endgame build. Defensive design and mapping performance are unverified.",
+    "gearPriority": "Sword physical damage first. Armor: Life and resistances. Boots: movement speed.",
+    "label": "Early Endgame",
+    "mainSkill": "Cyclone + Herald of Blood",
+    "nowActions": [
+     "Confirm stability in early maps",
+     "Raise sword physical damage",
+     "Check source guide updates"
+    ],
+    "passivePriority": "Late ascendancy and defensive design are unsettled. Beyond this, check source and ladder updates.",
+    "replaceGear": "If damage stalls, review the sword first.",
+    "supports": "Boss plan uses Perforate, Rending Dash and Worldcutter together.",
+    "transitionCondition": "Clear early maps. Beyond this is verification scope."
+   }
+  ],
+  "mainSkill": "Cyclone + Herald of Blood",
+  "name": "Bleed Cyclone Master at Arms",
+  "ratingEvidence": {
+   "checkedAt": "2026-12-14",
+   "beginner": {
+    "checks": {
+     "earlyMainSkill": false,
+     "moderateOperation": false,
+     "ssfConfirmed": false,
+     "noDodgeRequirement": false
+    },
+    "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given.",
+    "score": null
+   },
+   "damage": {
+    "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given.",
+    "score": null
+   },
+   "defense": {
+    "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given.",
+    "score": null
+   },
+   "mapping": {
+    "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given.",
+    "score": null
+   },
+   "boss": {
+    "note": "Compiled from guides and ladder aggregates from the first days of 1.0; not verified in actual play, so no rating is given.",
+    "score": null
+   }
+  },
+  "seoDescription": "PoE2 1.0 Duelist bleed Cyclone Master at Arms: switching from Bloodied Blade to Cyclone, leveling from Lv1 to early endgame and gear priorities, compiled from early guides and ladder aggregates. Not verified in actual play.",
+  "seoTitle": "PoE2 Duelist Cyclone Build | Master at Arms Leveling and Gear",
+  "sources": [
+   {
+    "checkedAt": "2026-12-14",
+    "name": "poe2fix: Master at Arms 2-Button Cyclone Bleed Starter (updated 2026-12-12)",
+    "type": "Overseas build guide",
+    "url": "https://www.poe2fix.com/2026/12/poe-2-master-at-arms-cyclone-bleed-build.html"
+   },
+   {
+    "checkedAt": "2026-12-14",
+    "name": "poe2.mgn.gg: Meta Movers (poe.ninja ladder aggregate)",
+    "type": "Ladder aggregate, secondary source",
+    "url": "https://poe2.mgn.gg/meta-movers"
+   },
+   {
+    "checkedAt": "2026-12-14",
+    "name": "Official patch notes: Content Update 1.0.0",
+    "type": "Official patch notes",
+    "url": "https://pathofexile2.com/community/post/683"
+   }
+  ],
+  "strengths": [
+   "In an early 1.0 ladder aggregate (2026-12-12, 115,230 characters), Master at Arms was 15.6% and first overall.",
+   "No required uniques, and the two-button Cyclone plus Herald of Blood clear is shared across several guides.",
+   "The flow from early Bloodied Blade and Charged Slash to Cyclone around Lv22 is common across guides."
+  ],
+  "weaknesses": [
+   "Not verified in actual play. Compiled from early guides and ladder aggregates; correctness of the steps and completion are not guaranteed.",
+   "Late ascendancy order and defensive design are not settled, and guides mark them as undecided.",
+   "Switching to Cyclone while the weapon is weak reportedly lacks damage; judge the switch by weapon strength."
+  ]
  }
 }
