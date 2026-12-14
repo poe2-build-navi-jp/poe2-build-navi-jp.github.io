@@ -521,63 +521,81 @@
     ],
     "stages": [
       {
-        "label": "Act 1（ツイスター育成）",
-        "mainSkill": "ツイスター（Twister）+ ワーリングスラッシュ（Whirling Slash）。ボスにはパリィ（Parry）→ファングオブフロスト（Fangs of Frost）で冷却の大地を作ってから叩く",
-        "supports": "フロストネクサス（Frost Nexus）で冷却の大地を生成する。ワーリングスラッシュはマナ節約のためLv1のまま固定（原典）。単体にはウォーバナー（War Banner）も使う。",
-        "passivePriority": "序盤はダメージ優先で進める。クリティカルは1.0で再設計中のため後回し（原典）。段階別ツリーは原典参照。（1.0では使えません。新しいツリー計画は1.0で作り直します）",
-        "gearPriority": "ほとんどの部位にライフと耐性。指輪・スピア・グローブには大きな追加ダメージ（属性は問わない）。スピアは5〜10レベルごとに更新し、物理・冷気ダメージと攻撃速度のサフィックスを優先。",
-        "caution": "ワーリングスラッシュの旋風から出てツイスターを撃つと旋風が崩れて追加ダメージを失う。必ず旋風の中で撃つこと。",
+        "label": "Lv1〜10",
+        "mainSkill": "ツイスター（Twister）＋ワーリングスラッシュ（Whirling Slash、Lv1固定）。ボスにはパリィ（Parry）→ファングオブフロスト（Fangs of Frost）で冷却の大地を作ってから叩く。",
+        "supports": "フロストネクサス（Frost Nexus）で冷却の大地を生成する。単体にはウォーバナー（War Banner）も使う。ワーリングスラッシュはマナ節約のためLv1のまま固定。",
+        "passivePriority": "序盤はダメージ優先で進める。クリティカルには寄せない。",
+        "gearPriority": "ほとんどの部位にライフと耐性。指輪・スピア・グローブには大きな追加ダメージ。スピアは5〜10レベルごとに更新し、物理・冷気ダメージと攻撃速度を優先。",
+        "caution": "旋風の外でツイスターを撃つと旋風が崩れて追加ダメージを失う。必ず旋風の中で撃つ。ツイスターは1.0で弱体化したため、序盤の速度は旧版より落ちる。",
         "transitionCondition": "Act 2開始。バラージ（Barrage）とアイスティップアロー（Ice-Tipped Arrows）を用意できる。"
       },
       {
-        "label": "Act 2序盤〜最初の試練（ツイスター継続）",
-        "mainSkill": "ツイスター継続。バラージ（Barrage）でフレンジーチャージを消費して投射物を追加し、アイスティップアロー（Ice-Tipped Arrows）はクールダウンごとに使う",
-        "supports": "アイスティップアローの氷の破片で集団処理が進むため、ワーリングスラッシュの使用頻度は下がる。硬いレアやボスには凍結の呪印（Freezing Mark）を使い、電荷の呪印（Charged Mark）で感電の大地も付与する。",
-        "passivePriority": "ダメージ優先を継続し、クリティカルにはまだ寄せない（原典）。",
+        "label": "Lv11〜20",
+        "mainSkill": "ツイスター継続。Lv14でバラージ（Barrage、ティア5）を追加し、アイスティップアロー（Ice-Tipped Arrows）はクールダウンごとに使う。",
+        "supports": "アイスティップアローの氷の破片で集団処理が進む。硬いレアやボスには凍結の呪印（Freezing Mark）を使う。",
+        "passivePriority": "ダメージ優先を継続し、クリティカルにはまだ寄せない。",
         "gearPriority": "スピアの更新を継続。ライフと耐性を維持する。",
-        "caution": "パリィとファングオブフロストはAct 2開始で外してよい（原典）。最初の試練を終えるまではグレイシャルランスへ移らない。",
-        "transitionCondition": "最初の試練をクリアし、グレイシャルランス（ティア7・Lv22から）とアセンダンシーのミラージュデッドアイ（Mirage Deadeye）が使える。"
+        "caution": "パリィとファングオブフロストはAct 2開始で外してよい。最初の試練を終えるまではグレイシャルランスへ移らない。",
+        "transitionCondition": "最初の試練をクリアし、グレイシャルランス（ティア7・Lv22）とミラージュデッドアイが使える。"
       },
       {
-        "label": "最初の試練後〜キャンペーン終了（グレイシャルランス移行）",
-        "mainSkill": "グレイシャルランス（Glacial Lance）。攻撃でミラージュデッドアイ（Mirage Deadeye）、回避ロールでProjected Mirage（旧ミラージュアーチャー）を召喚する",
-        "supports": "Projected Mirage（旧ミラージュアーチャー）にはティア8のSpiritジェムが必要（poe2db。原典はTier 7+と表記）。ボス戦はウォーバナー（War Banner）を置き、パウンス（Pounce）で凍結の呪印を付与し、凍結準備が整ったらアークティックハウル（Arctic Howl）で凍結させて憤怒のクライ（Raging Cry）を発動する。コンバットフレンジー（Combat Frenzy）のフレンジーチャージでバラージを撃つ。",
-        "passivePriority": "アセンダンシーはミラージュデッドアイ→風集め（Gathering Winds）→コールショット（Called Shots）→熱望（Avidity）の順（原典）。ツリーはダメージ優先を継続。",
-        "gearPriority": "セプターは神殿のセプター（耐性）かお告げのセプター（ボス用クリティカル率（1.0での根拠は未確認です））。武器セット2のタリスマンに攻撃速度とダメージを付けるとパウンスとアークティックハウルが伸びる（優先度は低め）。ルーンで能力値と耐性の不足を埋める。",
-        "caution": "パウンスには武器セット2のオフハンドにタリスマンが必要。ミラージュ2種はクールダウンごとに使うこと。",
+        "label": "Lv21〜30",
+        "mainSkill": "最初の試練後にグレイシャルランス（Glacial Lance）へ切替。攻撃でミラージュデッドアイ（Mirage Deadeye）、回避ロールでProjected Mirage（旧ミラージュアーチャー）を召喚する。",
+        "supports": "Projected Mirageにはティア8のSpiritジェムが必要。コンバットフレンジー（Combat Frenzy）のフレンジーチャージでバラージを撃つ。",
+        "passivePriority": "アセンダンシーはミラージュデッドアイ→風集め（Gathering Winds）→コールショット（Called Shots）→熱望（Avidity）の順。デッドアイの1.0変更は風集めの説明文修正のみで、この順序はそのまま使える。",
+        "gearPriority": "セプターは神殿のセプター（耐性）かお告げのセプター。武器セット2のタリスマンに攻撃速度とダメージを付けるとパウンスとアークティックハウルが伸びる（優先度は低め）。",
+        "caution": "パウンスには武器セット2のオフハンドにタリスマンが必要。ミラージュ2種はクールダウンごとに使う。",
+        "transitionCondition": "Act 3以降も同構成で進める。ボス手順が安定する。"
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "グレイシャルランス＋ミラージュ2種を継続。ボスはウォーバナー（War Banner）を置き、パウンス（Pounce）で凍結の呪印を付け、凍結準備が整ったらアークティックハウル（Arctic Howl）で凍結させる。",
+        "supports": "バラージはチャージ温存系サポートでフレンジーチャージを繰り返し回数へ変える。凍結蓄積を落とすサポートは主力に入れない。",
+        "passivePriority": "ダメージ優先を継続。フレンジーチャージ生成のノードを優先する。",
+        "gearPriority": "スピアの物理・冷気追加ダメージと攻撃速度。耐性とライフを維持する。",
+        "caution": "コールショット（Called Shots）の呪印が届く距離を保つ。離れすぎるとフレンジーチャージ供給が止まる。",
+        "transitionCondition": "キャンペーン後半へ。同構成でAct 6まで進める。"
+      },
+      {
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "Act 3〜Act 6は同構成。マナレムナント（Mana Remnants）でマナ回復とミラージュの再召喚を早める。",
+        "supports": "マナレムナントにカタルの活力（Khatal's Rejuvenation）を付けるとクールダウン回復を維持しやすい。ゴーストダンス（Ghost Dance）で回避に応じたES回復も使う。",
+        "passivePriority": "セプターにエラミアのアイドルを差すまではフレンジーチャージのノードを優先。",
+        "gearPriority": "アミュレットとセプターでSpiritを確保し始める。兜は純ESに寄せる。",
+        "caution": "高価なインスタレーションを、すぐ買い替えるアミュレットには付けない。",
         "transitionCondition": "キャンペーン終了。グレイシャルランスとミラージュ2種の運用が安定している。"
       },
       {
-        "label": "Mapping開始（Early Mapping）",
-        "mainSkill": "グレイシャルランス + ミラージュ2種。マナレムナント（Mana Remnants）でマナ回復とミラージュの再召喚を早める",
-        "supports": "マナレムナントにカタルの活力（Khatal's Rejuvenation）を付けるとクールダウン回復速度40%を維持しやすい。ウォーバナーには屈折装甲 II（Refraction II）で受け流し（Deflect）を上乗せできる（追加で10 Spiritが必要）。ゴーストダンス（Ghost Dance）で回避に応じたES回復も使う（原典の導入）。",
-        "passivePriority": "セプターにエラミアのアイドル（Idol of Eramir）を差すまではフレンジーチャージのノードを優先。クリティカルは良いスピアができてから（原典）。",
-        "gearPriority": "マップ到達直後の火力最優先は、セプターに差すエラミアのアイドル（チャージ生成が実質2倍）。胴・グローブ・ブーツ・兜で回避・ES・受け流しを積み、兜は純ESにする（偽装の仮面の下準備）。ヴァラコの雄叫び（Valako's Roar）のチャームも早めに用意する。アミュレットとセプターで合計240 Spiritを確保する。",
-        "caution": "バラージをオルロスの信念（Olroth's Conviction）で使うには装備にウォードが必要で、総量はコストの1.5〜2倍が目安（原典FAQ）。（1.0でコストが、ライフとマナのコストの100%に等しい追加ルーンワードから+500ルーンワードに変更されました。1.5〜2倍の目安は0.5.5時点のものです。）ソーマタージー発生装置（Thaumaturgic Generator）のインスタレーションは高価なので、すぐ買い替えるアミュレットには付けない。",
+        "label": "Mapping開始",
+        "mainSkill": "グレイシャルランス＋ミラージュ2種。移動しながら撃ち続け、集団の間では回避ロールでProjected Mirageを出す。",
+        "supports": "ウォーバナーには屈折装甲 II（Refraction II）で受け流し（Deflect）を上乗せできる（追加で10 Spiritが必要）。",
+        "passivePriority": "フレンジーチャージ優先を継続。偽装の仮面（Subterfuge Mask）は良いES兜ができてから取る。",
+        "gearPriority": "火力最優先はセプターに差すエラミアのアイドル（チャージ生成が実質2倍）。アミュレットと合わせて240 Spirit。胴・グローブ・ブーツ・兜で回避・ES・受け流しを積む。",
+        "caution": "バラージをオルロスの信念で使う場合は装備にルーニックワードが必要。",
         "transitionCondition": "低Tierマップを安定して周回でき、エラミアのアイドルと240 Spiritが揃う。"
       },
       {
-        "label": "Endgame",
-        "mainSkill": "グレイシャルランス + バラージ。1.0で再設計中（旧：クリティカルで伸ばす段階）",
-        "supports": "バラージにオルロスの信念（Olroth's Conviction）を付けると3回使用でき、実質常時使える（ウォード前提）。ピュリティオブアイス（Purity of Ice）付きの神殿のセプターから目の導きの掌（Guiding Palm of the Eye）へ移行すると、バイタリティー II（Vitality II）やカニバリズム II（Cannibalism II）を無料で差せる。",
-        "passivePriority": "偽装の仮面（Subterfuge Mask）は良いES兜ができてから取る（原典）。",
-        "gearPriority": "エリアLv78で落ちるアコヤのスピア（Akoyan Spear）を拾い、変換・増強のオーブで良いモッドを2つ作り、エッセンスと保存された顎骨（Preserved Jawbone）で4モッド化する。セプターは聖なる炎（Sacred Flame）が大きな伸び。ウートレドの杯（Uhtred's Chalice）とマナレムナントでマナを溢れさせる。",
-        "caution": "1.0ではツリーのクリティカル率ノードがほぼ全削除されたため、クリティカルを伸ばす手段は武器・手袋等の装備に限られます。ツリー依存のクリティカル構成は成立しません",
+        "label": "Early Endgame",
+        "mainSkill": "グレイシャルランス＋バラージ。クリティカルは、基礎クリティカル率の高いスピアができてから装備由来で伸ばす。",
+        "supports": "主力サポート候補は元素武装 II（Elemental Armament II）、アタックスピード増加 II、Ricochet II、Ice Bite II、歩行狙撃（Deliberation）。凍結を止める組み合わせは避ける。",
+        "passivePriority": "偽装の仮面（Subterfuge Mask）は良いES兜ができてから取る。ツリーのクリティカル率ノードはほぼ削除されたため、クリティカルは装備で作る。",
+        "gearPriority": "エリアLv78で落ちるアコヤのスピア（Akoyan Spear）を拾ってクラフトする。セプターは聖なる炎（Sacred Flame）が大きな伸び。",
+        "caution": "良いスピアができる前にクリティカルへ寄せない。ラキアタの流れ（Rakiata's Flow）は1.0で強化された（empowered）スキル限定サポートに変わったため、採用前に該当するか確認する。",
         "transitionCondition": "アコヤのスピアのクラフトが進み、物理ダメージ・攻撃速度が整う。"
       },
       {
-        "label": "Endgame完成（Aspirational）",
-        "mainSkill": "グレイシャルランス。移動しながら撃ち続ける高速周回",
-        "supports": "通過儀礼（Rite of Passage）にオオカミの魂（Spirit of the Wolf）を合わせると全ダメージでアーマーを破壊でき、ヘラルドオブアイス（Herald of Ice）とアーマー爆発（Armour Explosion）を拡散できる。斧の一振り（The Fall of the Axe）で鈍化防止とオンスロートを得る。",
-        "passivePriority": "原典のAspirationalツリー。雹（Hail）はバラージとオルロスの信念が前提。制御された変質（Controlled Metamorphosis）、タイムロストエメラルド（Time-Lost Emerald）、虚空より来たる（From Nothing）でクリムゾンアサルト（Crimson Assault）を取る。ラキアタの流れ（Rakiata's Flow）は1.0で、強化された（empowered）スペルまたはアタックだけをサポートするよう変更されました。該当スキルが「強化された」に当たるかどうかは1.0で確認します。能力値の余りは筋力（ライフ）へ回す。",
-        "gearPriority": "ベルトはメイジブラッド（Mageblood）で真価を発揮します。ヘッドハンター（Headhunter）は1.0でリバランスされ、筋力／器用さが+10〜20（旧+20〜40）へ弱体化されたため、「使える」という評価は1.0で見直す必要があります。移動速度・攻撃速度・回避を大きく積む。",
-        "caution": "Aspirationalツリーは複数のジュエルが前提で、耐性が下がる制御された変質も含む。装備が揃う前に寄せない。",
+        "label": "Endgame完成",
+        "mainSkill": "グレイシャルランス。移動しながら撃ち続ける高速周回が完成形。",
+        "supports": "ピュリティオブアイス（Purity of Ice）付きの目の導きの掌（Guiding Palm of the Eye）へ移行すると、支援オーラを無料で差せる。バラージ＋オルロスの信念はルーニックワード前提で3回使用できる。",
+        "passivePriority": "ジュエル前提の完成形ツリーは装備が揃ってから寄せる。能力値の余りは筋力（ライフ）へ回す。",
+        "gearPriority": "ベルトはメイジブラッド（Mageblood）が完成形。ヘッドハンター（Headhunter）は1.0で筋力／器用さ+10〜20へ弱体化された。移動速度・攻撃速度・回避を大きく積む。",
+        "caution": "完成形ツリーは複数のジュエルが前提で耐性が下がる組み合わせも含む。装備が揃う前に寄せない。",
         "transitionCondition": "完成後はスピア、チャージ生成、防御のボトルネックを1項目ずつ改善する。"
       }
     ],
     "mainSkill": "グレイシャルランス",
     "path": "/builds/ranger/glacial-lance-deadeye/",
-    "contentRevision": "117bc94d5bc057c4"
+    "contentRevision": "488d105b17340d1b"
   },
   {
     "id": "monk-lightning-minion-chayula",
@@ -591,63 +609,81 @@
     ],
     "stages": [
       {
-        "label": "Lv1〜Act 3終了（クロスボウ・グレネード育成）",
-        "mainSkill": "最初の数レベルはクォータースタッフストライク（Quarterstaff Strike）とフォーリングサンダー（Falling Thunder）、キリングパーム（Killing Palm）で進める。間に合わせのクロスボウ（Makeshift Crossbow）を拾うかクリアフェル（Clearfell）のレンリー（Renly）から買ったら、エクスプローシブグレネード（Explosive Grenade）が主力になる。フラッシュグレネード（Flash Grenade）で集団処理とボスの気絶を兼ね、両方がクールダウン中はクロスボウショット（Crossbow Shot）でつなぐ",
-        "supports": "エクスプローシブグレネードにマルチショット I（Multishot I）と短縮起爆 I（Short Fuse I）。フラッシュグレネードにライトニングアチューンメント（Lightning Attunement）を付けると火力が伸び、感電も付けられる。最初の宝飾職人のオーブ (見習い)（Lesser Jeweller's Orb）はエクスプローシブグレネード、2個目はフラッシュグレネードに使い、残りはミニオン構成用に残す（原典）。",
-        "passivePriority": "衝撃の一撃（Concussive Attack）、眩暈の薙ぎ払い（Dizzying Sweep）、殺人者の本能（Killer Instinct）、盲目にする一撃（Blinding Strike）、カイトランナー（Kite Runner）でグレネードの火力を伸ばす（原典）。",
-        "gearPriority": "物理と雷のフラットダメージが高いクロスボウを優先し、Act 3では爆撃のクロスボウ（Bombard Crossbow）に早めに替える。防具は最大ライフと耐性、アーマーまたはアーマー／回避ベースが進めやすい。移行後に使う+1ミニオンスキル付きの兜・アミュレット・セプターは見かけたら確保しておく（原典）。",
-        "caution": "この段階はミニオン構成ではない（原典の短所：Non-Minion leveling in Act 1-3）。回避だけの防具は序盤が厳しく感じると原典が述べる。レア品は拾って鑑定してから売り、移行用のゴールドを確保する。",
-        "transitionCondition": "Act 3終盤のウトザール（Utzaal）に到達し、ヴァールガード（Vaal Guard）のスペクターを縛れるようになる（Lv41〜43前後）。"
+        "label": "Lv1〜10",
+        "mainSkill": "最初の数レベルはクォータースタッフで進め、間に合わせのクロスボウ（Makeshift Crossbow）を拾うかレンリー（Renly）から買ったらエクスプローシブグレネード（Explosive Grenade）が主力。フラッシュグレネード（Flash Grenade）で集団処理と気絶を兼ねる。",
+        "supports": "エクスプローシブグレネードにマルチショット I（Multishot I）と短縮起爆 I（Short Fuse I）。フラッシュグレネードにライトニングアチューンメント（Lightning Attunement）を付けると感電も付けられる。",
+        "passivePriority": "グレネードの火力を伸ばすノードへ進む。移行後に使うミニオン系はまだ取らない。",
+        "gearPriority": "物理と雷の追加ダメージが高いクロスボウを優先。防具は最大ライフと耐性。",
+        "caution": "この段階はミニオン構成ではない。レア品は拾って鑑定してから売り、移行用のゴールドを確保する。",
+        "transitionCondition": "Act 2へ。グレネード育成を継続する。"
       },
       {
-        "label": "Lv41〜43前後・Act 3終盤〜キャンペーン終了（ミニオン移行）",
-        "mainSkill": "バインドスペクター（Bind Spectre）でヴァールガード（Vaal Guard）の爆弾型を縛り、ミニオン構成へ移行する。フレイムウォール（Flame Wall）を連打してレイジングスピリット（Raging Spirits）を出し、ウルフパック（Wolf Pack）と忠誠（Loyalty）で守る。余ったスピリットにはスケルトンストームメイジ（Skeletal Storm Mage）かスケルトンスナイパー（Skeletal Sniper）を出し、招集（Muster）の効果と感電付与を補う（原典）",
-        "supports": "忠誠（Loyalty）、ミニオンスプラッシュ I（Minion Splash I）、死に際（Last Gasp）、アーケインサージ（Arcane Surge）、献身のレムナント（Selfless Remnants）は余ったアンカットサポートジェムで切る。フレイムウォールはマナ消費を抑えるため低レベル（Lv5）で使う。宝飾職人のオーブ (上級)（Greater Jeweller's Orb）が手に入ったら、ヴァールガードをスケルトンリーバー（Skeletal Reaver）に替える選択肢もある（原典）。",
-        "passivePriority": "約35,000ゴールドでミニオン特化に振り直す。容赦ない堕落者（Relentless Fallen）、恐怖の君主（Lord of Horrors）、レムナント吸引（Remnant Attraction）と強化のレムナント（Empowering Remnants）、闇の右腕（Right Hand of Darkness）、壊死した肉（Necrotised Flesh）と結晶化した肉（Crystalline Flesh）、邪悪な修復（Vile Mending）、冒涜的な司令官（Profane Commander）が軸。アセンダンシーは目覚めた夢（Waking Dream）から取得する（原典）。（選択の力は1.0で削除されました。追加カオスダメージの乗り方は1.0で確認します）",
-        "gearPriority": "全ミニオンスキルレベルが最優先（セプター・兜・アミュレット）。セプターの「プレゼンス内の味方の攻撃にダメージ追加」Modは、目覚めた夢で乗算されるため伸びが大きい。（選択の力は1.0で削除されました。追加カオスダメージの乗り方は1.0で確認します）胴やアミュレットの追加スピリットで召喚数を増やす（原典）。",
-        "caution": "ヴァールガードには同名の別型が3種いる（近接型＝スピリット50、遠隔型＝スピリット60、爆弾型＝スピリット50）。縛るのは爆弾を放つ型。原典はこのスペクターがパフォーマンス問題を起こしうるとも注意する。リスペック直後はグレネード育成より火力が落ちる区間がある（原典）。",
-        "transitionCondition": "キャンペーンを終えてマッピングに入り、電気の狂信者／カオスゼロットのスペクターに替えられる。"
+        "label": "Lv11〜20",
+        "mainSkill": "エクスプローシブグレネード＋フラッシュグレネードを継続。両方がクールダウン中はクロスボウショット（Crossbow Shot）でつなぐ。",
+        "supports": "最初の宝飾職人のオーブはエクスプローシブグレネード、2個目はフラッシュグレネードに使い、残りはミニオン構成用に残す。",
+        "passivePriority": "グレネード火力を継続。アセンダンシーは目覚めた夢（Waking Dream）から取得する。",
+        "gearPriority": "クロスボウの追加ダメージを更新。+1ミニオンスキル付きの兜・アミュレット・セプターは見かけたら確保しておく。",
+        "caution": "回避だけの防具は序盤が厳しく感じやすい。アーマーまたはアーマー／回避ベースが進めやすい。",
+        "transitionCondition": "Act 3へ。移行準備を始める。"
       },
       {
-        "label": "Early Mapping（スパーク・スペクター）",
-        "mainSkill": "ヴァールガードを、スパーク（Spark）を放つ電気の狂信者（Powered Zealot）またはカオスゼロット（Chaos Zealot）のスペクターに替える。電気の狂信者はマップ内、カオスゼロットは混沌の試練（Trial of Chaos）で見つかることがある。本人はペインオファリング（Pain Offering）とディスペア（Despair）で軍団を支援する（原典）。電気の狂信者・カオスゼロットはスパークを放つ呪文型のため、1.0のスペクター呪文ダメージ約55%減（ジェムLv20）が直接当たります。切替の可否は1.0で確認します。",
-        "supports": "乗り換えの前提としてワイルドシャード II（Wildshards II）と貫通 III（Pierce III）を先に切る。最初の宝飾職人のオーブ (完全)（Perfect Jeweller's Orb）はバインドスペクター（Bind Spectre）に使う。スケルトンストームメイジはワードバウンドミニオン（Wardbound Minions）に替え、護衛のワードルーン（Warding Rune of Bodyguards）と組み合わせてミニオンに猛攻（Onslaught）を付ける。リフュテーション（Refutation）は1.0で入手不可になりました。ミニオンへのオンスロート付与とブロックの手順は1.0で確認します。",
-        "passivePriority": "強化バリア（Enhanced Barrier）、注意深い気づき（Mindful Awareness）、霊体の守り（Spectral Ward）でESと回避を伸ばし、魂の経絡（The Soul Meridian）でミニオンのスピリット予約を減らす。アミュレットへの注入はエッセンス注入（Essence Infusion）（原典）。",
-        "gearPriority": "アルファの遠吠え（Alpha's Howl）を入手する。1.0でリワークされ、スピリット+60（旧+100）になり、Werewolf Packスキルを付与します。0.5.5時代の「献身のレムナント＋目覚めた夢使用時のプレゼンス半径2倍」は、リワークの説明に記載がなく、1.0で残っているかは未確認です。高ければ+2ミニオンスキルの兜で代用する。ウルルの骨（Bones of Ullr）は予約効率と移動速度を優先。包み込む夜明けはルーンフォージする（原典）。",
-        "caution": "電気の狂信者／カオスゼロットにも同名の別型がいる。スピリット消費55で、大きな青い雷球（スパーク）を放つ型かどうか、数回攻撃させて確認してから縛る。ワードバウンドミニオンの維持には約100のワードが要り、ジェムレベルは最大16、低い方が望ましい（原典）。",
-        "transitionCondition": "フレイムウォールとレイジングスピリットを卒業し、Mid構成（スケルトンストームメイジ＋コンヴァレッセンス）へ移行できる。"
+        "label": "Lv21〜30",
+        "mainSkill": "グレネード育成を継続。Act 3では爆撃のクロスボウ（Bombard Crossbow）に早めに替える。",
+        "supports": "グレネードのサポートを維持し、余ったアンカットサポートジェムは移行用に残す。",
+        "passivePriority": "アセンダンシーは目覚めた夢（Waking Dream）→Lucid Dreaming（選択の力（Choice of Power）で全ての炎が紫になる）の順。",
+        "gearPriority": "爆撃のクロスボウとライフ／耐性。移行用の全ミニオンスキルレベル装備を集める。",
+        "caution": "選択の力は1.0でも存在する。旧版の注記は誤りで、Lucid Dreamingの選択肢として取る。",
+        "transitionCondition": "Act 3終盤のウトザール（Utzaal）到達が近づく。"
       },
       {
-        "label": "Mid（軍団完成）",
-        "mainSkill": "フレイムウォール（Flame Wall）とレイジングスピリット（Raging Spirits）を、スケルトンストームメイジ（Skeletal Storm Mage）とコンヴァレッセンス（Convalescence）に替える。ブラスファミー（Blasphemy）にディスペア（Despair）を載せて呪いオーラ化し、ペインオファリング（Pain Offering）で軍団を強化する。原典の長所に「Tanky (In the Mid setup)」「Few buttons in the Mid setup」とある完成度の区間（原典）",
-        "supports": "ペインオファリングのサポート構成は、ブルータスの脳（Brutus' Brain）が1.0で入手不可になったため、0.5.5の構成のままでは使えません。ウルフパックにはロミラの報い（Romira's Requital）とテクロッドの復讐（Tecrod's Revenge）を付ける（原典）。",
-        "passivePriority": "強力な緩衝材（Heavy Buffer）とマインドオーバーマター（Mind Over Matter）でマナを防御層として使う。内なる信仰（Inner Faith）とホロウキーパー（The Hollowkeeper）で呪いの効果を75%軽減する。キャンペーンのフラスコ報酬はマナフラスコ強化に替える。アミュレットへの注入はウォーロードのリーダー（Warlord Leader）（原典）。",
-        "gearPriority": "プリズム・ガーディアン（Prism Guardian）でスピリットを伸ばす。アルファの遠吠えは「全ミニオンスキルレベル+1」のコラプト品に更新する。スピリット450以上になったらウルルの骨にアマナムの凝視（Amanamu's Gaze）を入れて移動速度を伸ばす。ラヴィアンガの心（Lavianga's Spirits）のマナフラスコも用意する（原典）。",
-        "caution": "この段階から硬くなるが、原典の短所どおりHCには推奨されない。ワードバウンドミニオンの維持には、ウルルの骨と手袋（足りなければプリズム・ガーディアン）のルーンフォージで約100のワードを確保する必要がある（原典）。",
-        "transitionCondition": "ミニオンの詠唱速度+55%以上を確保し、Late構成（ヴィレンタの推進力への乗り換え）へ進める。"
+        "label": "Lv31〜40",
+        "mainSkill": "グレネード育成の最終区間。ウトザール到達に備えてゴールドとミニオン装備を揃える。",
+        "supports": "忠誠（Loyalty）、ミニオンスプラッシュ I（Minion Splash I）など移行用サポートを切っておく。フレイムウォール（Flame Wall）はマナ消費を抑えるため低レベル（Lv5）で使う。",
+        "passivePriority": "移行後は容赦ない堕落者（Relentless Fallen）、恐怖の君主（Lord of Horrors）、レムナント吸引（Remnant Attraction）と強化のレムナント（Empowering Remnants）などが軸になる。",
+        "gearPriority": "全ミニオンスキルレベル（セプター・兜・アミュレット）とスピリットを準備する。",
+        "caution": "献身のレムナントはTier 5サポートのため、この時点ではまだ入手できないことが多い。炎移しエンジンの完成はLv50前後になる。",
+        "transitionCondition": "ウトザールに到達し、ヴァールガード（Vaal Guard）のスペクターを縛れる（Lv41〜43前後）。"
       },
       {
-        "label": "Late",
-        "mainSkill": "ミニオンの詠唱速度が+55%以上になったら、フェイジング（Phasing、旧投射物加速 II）をヴィレンタの推進力（Vilenta's Propulsion）に替える。コンヴァレッセンス（Convalescence）にウートレドの星座（Uhtred's Constellation）を付ける（原典）",
-        "supports": "ブラスファミー（Blasphemy）を外してディスペア（Despair）を自己詠唱に替えると、ピナクルボス向けに火力が伸び、スペクターも2〜3体追加できる（原典FAQ）。その際ディスペアには呪いブースト（Heightened Curse）などを付ける。",
-        "passivePriority": "アミュレットへの注入はウォーロードのリーダー（Warlord Leader）を維持する。サファイアジュエルにESリチャージ開始速度も加える（ジュエルにクリティカル率は付かなくなりました。クリティカルダメージはジュエルに付きます。原典の0.5.5時点の記述）。",
-        "gearPriority": "最重要はレアベルトの「ミニオンが追加の投射物を放つSurpassing確率」Mod。ミニオンスキルレベル+2の高ESフォーカスを使う。手袋にはカディガンの啓示（Cadigan's Epiphany）。アルファの遠吠えは2回コラプト品（スピリット+20〜30、または追加ソケット）も視野に入る（原典）。1.0でアルファの遠吠えはリワークされました（スピリット+60（旧+100）、Werewolf Packスキルを付与）。コラプト品の扱いは1.0で再確認します。",
-        "caution": "詠唱速度+55%の条件を満たす前にヴィレンタの推進力へ替えると火力が落ちる。条件の確認が先（原典）。",
-        "transitionCondition": "ザロクの贈り物への注入変更と生贄のレガリアなど、Min-Max構成の装備が揃う。"
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "バインドスペクター（Bind Spectre）でヴァールガード（Vaal Guard）の爆弾型を縛り、ミニオン構成へ移行する。フレイムウォール（Flame Wall）でレイジングスピリット（Raging Spirits）を出し、ウルフパック（Wolf Pack）と忠誠（Loyalty）で守る。余ったスピリットにはスケルトンストームメイジ（Skeletal Storm Mage）を出す。",
+        "supports": "忠誠（Loyalty）、ミニオンスプラッシュ I、死に際（Last Gasp）などが候補。献身のレムナント（Selfless Remnants）を入手したらブリーチ侵入（Into the Breach）に入れて炎をミニオンへ移す。",
+        "passivePriority": "ミニオン特化に振り直す。闇の右腕（Right Hand of Darkness）、壊死した肉（Necrotised Flesh）と結晶化した肉（Crystalline Flesh）、邪悪な修復（Vile Mending）、冒涜的な司令官（Profane Commander）が軸。アセンダンシー3つ目はチャユラの贈り物（Chayula's Gift）。",
+        "gearPriority": "全ミニオンスキルレベルが最優先。セプターの「プレゼンス内の味方への追加ダメージ」は目覚めた夢と選択の力で伸びる。",
+        "caution": "ヴァールガードには同名の別型がいる。縛るのは爆弾を放つ型。招集（Muster）は1.0でアンデッドミニオンのみカウントに変わり、ウルフパックへの効果は消えた。",
+        "transitionCondition": "キャンペーンを終えてマッピングに入り、スパーク型スペクターへ替えられる。献身のレムナント入手でエンジンが完成する。"
       },
       {
-        "label": "Min-Max（完成形）",
-        "mainSkill": "ウルフパック（Wolf Pack）をゴーストダンス（Ghost Dance）かスケルトンスナイパー（Skeletal Sniper）に替えてスピリットを最適化する。ブリーチ侵入（Into the Breach）にはカタルの活力（Khatal's Rejuvenation）を付ける（高ければ省略可）。レムナントのスナップショット（武器セットIIで入場）を使うと火力がさらに20〜30%伸びるが、原典が完全に任意とする上級者向けの最適化（原典）",
-        "supports": "電気の狂信者／カオスゼロットの狂乱の餌付け II（Feeding Frenzy II）をディアーラの欲望（Dialla's Desire）に、スケルトンストームメイジのライトニングアチューンメント（Lightning Attunement）をエシュの輝き（Esh's Radiance）に替える。ブラスファミーかコンヴァレッセンスにアッツィリの交感（Atziri's Communion）を付ける（原典）。",
-        "passivePriority": "アミュレットへの注入はザロクの贈り物（Zarokh's Gift）。闇の右腕（Right Hand of Darkness）付きのメガロマニアック（Megalomaniac）が手に入ったら、そちらへの経路分を振り直す（原典）。",
-        "gearPriority": "生贄のレガリア（Sacrificial Regalia）が正しいModで揃えば最良の胴。アルファの遠吠えは2ソケット＋グレイメイクの遺産（Legacy of Greymake）で、「全ミニオンスキルレベル+1」コラプト品か、2回コラプトのスピリット+25〜30品が完成形（1.0でアルファの遠吠えはリワークされました。スピリット+60（旧+100）、Werewolf Packスキルを付与。コラプト品の扱いは1.0で再確認します）。レアベルトの代わりにメイジブラッド（Mageblood）も選択肢（原典）。",
-        "caution": "スナップショット用のツリーでスナップショットをしないと総ダメージの約50%を失うと原典が警告する。やらない場合は通常ツリーのままにする。第4アセンダンシーは「完全に無用（completely useless）」と原典が明記するため、急がなくてよい（原典）。",
-        "transitionCondition": "完成形。以降はジュエルとコラプトの厳選が中心になる。"
+        "label": "Mapping開始",
+        "mainSkill": "ヴァールガードを、スパーク（Spark）を放つ電気の狂信者（Powered Zealot）またはカオスゼロット（Chaos Zealot）のスペクターに替える。電気の狂信者はマップ内、カオスゼロットは混沌の試練（Trial of Chaos）で見つかることがある。本人はペインオファリング（Pain Offering）とディスペア（Despair）で支援する。",
+        "supports": "スペクター用サポート候補はワイルドシャード II（Wildshards II）、貫通 III（Pierce III）、狂乱の餌付け II（Feeding Frenzy II）。スケルトンストームメイジはワードバウンドミニオン（Wardbound Minions）への入替も候補。",
+        "passivePriority": "強化バリア（Enhanced Barrier）、注意深い気づき（Mindful Awareness）、霊体の守り（Spectral Ward）でESと回避を伸ばす。",
+        "gearPriority": "アルファの遠吠え（Alpha's Howl、スピリット+60）を入手する。高ければ+2ミニオンスキルの兜で代用する。ウルルの骨（Bones of Ullr）は予約効率と移動速度を優先。",
+        "caution": "電気の狂信者／カオスゼロットにも同名の別型がいる。スピリット消費55で大きな青い雷球（スパーク）を放つ型か確認してから縛る。スペクター呪文ダメージはジェムLv20で約55%減になっている。",
+        "transitionCondition": "フレイムウォールとレイジングスピリットを卒業し、軍団完成形へ移行できる。"
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "スケルトンストームメイジ（Skeletal Storm Mage）とコンヴァレッセンス（Convalescence）を軸に軍団を完成させる。ブラスファミー（Blasphemy）にディスペア（Despair）を載せて呪いオーラ化し、ペインオファリング（Pain Offering）で強化する。",
+        "supports": "ペインオファリングの旧構成はブルータスの脳（Brutus' Brain）が入手不可のため使えない。入手可能なサポートで組み直す。",
+        "passivePriority": "強力な緩衝材（Heavy Buffer）とマインドオーバーマター（Mind Over Matter）でマナを防御層として使う。内なる信仰（Inner Faith）とホロウキーパー（The Hollowkeeper）で呪いの効果を軽減する。",
+        "gearPriority": "プリズム・ガーディアン（Prism Guardian）でスピリットを伸ばす。包み込む夜明け（Enfolding Dawn）はルーンフォージする。",
+        "caution": "この段階から硬くなるが、HCには推奨されない。ワードバウンドミニオンを使う場合は約100のワード確保が要る。",
+        "transitionCondition": "ミニオンの詠唱速度とスピリットが揃い、完成形の入替へ進める。"
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "スパーク型スペクター軍団＋紫の炎の追加カオスダメージが完成形。ピナクルボスではブラスファミーを外してディスペアを自己詠唱に替えると火力が伸び、スペクターも追加できる。",
+        "supports": "狂乱の餌付け IIをディアーラの欲望（Dialla's Desire）へ、ライトニングアチューンメント（Lightning Attunement）をエシュの輝き（Esh's Radiance）へ替える入替が候補。",
+        "passivePriority": "サファイアジュエルにESリチャージ開始速度も加える。ジュエルにクリティカル率は付かない。",
+        "gearPriority": "レアベルトの「ミニオンが追加の投射物を放つ」Mod、ミニオンスキルレベル+2の高ESフォーカスが目標。アルファの遠吠えはコラプト品も視野に入る。",
+        "caution": "アセンダンシー4つ目は構成に合わせて新ノード（Order of the Keepers等）から選ぶ。",
+        "transitionCondition": "完成後はジュエルとコラプトの厳選が中心になる。"
       }
     ],
-    "mainSkill": "バインドスペクターで縛ったスペクターを主力にするミニオン軍団構成。キャンペーン終盤はヴァールガード（爆弾型）、マッピングからはスパークを放つ電気の狂信者／カオスゼロットのスペクターが火力を担い、目覚めた夢の紫の炎を献身のレムナントでミニオンへ移して追加カオスダメージを重ねる",
+    "mainSkill": "バインドスペクターのスペクター軍団＋目覚めた夢の紫の炎",
     "path": "/builds/monk/lightning-minion-chayula/",
-    "contentRevision": "7e42a584641af542"
+    "contentRevision": "e23eac5a68bccaca"
   },
   {
     "id": "ranger-twister-deadeye",
@@ -731,63 +767,81 @@
     ],
     "stages": [
       {
-        "label": "Lv1〜37（クロスボウ・グレネード育成）",
-        "mainSkill": "クォータースタッフで最初の2〜3レベルを進め、間に合わせのクロスボウ（Renlyから購入可）を手に入れたらエクスプローシブグレネード（Explosive Grenade）とフラッシュグレネード（Flash Grenade）で進める。フロストボム（Frost Bomb）で露出を入れ、ウォーバナー（War Banner）でボス火力を上げる",
-        "supports": "エクスプローシブグレネードにマルチショット II（Multishot II）と元素武装 I（Elemental Armament I）、フラッシュグレネードにマルチショット IIとライトニングアチューンメント（Lightning Attunement）、フロストボムにキャストスピード増加 I（Rapid Casting I）。ブリーチ侵入（Into the Breach）は最初のアセンダンシー取得後に解禁（レムナントレゾナンス＋共鳴のレムナント II）。",
-        "passivePriority": "衝撃の一撃（Concussive Attack）、眩暈の薙ぎ払い（Dizzying Sweep）、殺人者の本能（Killer Instinct）、盲目にする一撃（Blinding Strike）、カイトランナー（Kite Runner）でグレネードの火力を上げる。最初のアセンダンシーは目覚めた夢（Waking Dream）→選択の力（Choice of Power）の順（原典）。（選択の力は1.0のツリーに存在しないため、この手順は1.0で再確認します。確認が済むまで、目覚めた夢のみでの運用を既定とします）",
-        "gearPriority": "物理／雷ダメージの高いクロスボウ（Act 3で爆撃のクロスボウへ）。最大ライフと耐性優先。鎧または鎧／回避ベースが望ましいが、回避のみは序盤きついと原典が述べる。+1ミニオンスキルの兜・アミュレット・セプターを見かけたら確保しておく（Act 3終盤の切替用）。",
-        "caution": "モンクのAct 1序盤は厳しい区間と原典が述べる。エクスプローシブグレネード解禁までは無理をしない。レア品は拾って売り、リスペック用のゴールドを貯め始める。",
-        "transitionCondition": "Act 3終盤のウトザールに到達し、ヴァールガード・スペクターを束縛できる（Lv38前後）。"
+        "label": "Lv1〜10",
+        "mainSkill": "アイスショット（Ice Shot）＋弓で育成する。最初のアセンダンシー4点が軍団と共通のため、後でツリーだけ振り直せる。",
+        "supports": "入手可能なサポートで構成する。",
+        "passivePriority": "弓育成の火力を伸ばす。アセンダンシーは目覚めた夢（Waking Dream）から取得する。",
+        "gearPriority": "弓の追加ダメージ、ライフ、耐性。",
+        "caution": "この段階はミニオン構成ではない。切替用のゴールドを貯め始める。",
+        "transitionCondition": "Act 2へ。弓育成を継続する。"
       },
       {
-        "label": "Lv38〜41（ミニオンへ切替：ヴァールガード・スペクター）",
-        "mainSkill": "バインドスペクター（Bind Spectre）で爆弾を投げるヴァールガードを束縛し、フレイムウォール（Flame Wall）でレイジングスピリット（Raging Spirits）を出す。ウルフパック（Wolf Pack）＋ペインオファリング（Pain Offering）＋ディスペア（Despair）でミニオンを強化する",
-        "supports": "ヴァールガード・スペクターにマルチショット II（Multishot II）＋狂乱の餌付け I（Feeding Frenzy I）＋招集（Muster）。レイジングスピリットに死に際（Last Gasp）＋ミニオンスプラッシュ I（Minion Splash I）＋狂乱の餌付け。ペインオファリングにミートシールド II（Meat Shield II）＋死の舞踏（Danse Macabre）。ブリーチ侵入にレムナントレゾナンス（Remnant Resonance、旧レムナントブースト II）＋共鳴のレムナント II（Harmonic Remnants II）＋献身のレムナント（Selfless Remnants）。",
-        "passivePriority": "Lv41〜43前後で約35,000ゴールドのリスペック。容赦ない堕落者（Relentless Fallen）でミニオンの機動力と火力、恐怖の君主（Lord of Horrors）と魂の経絡（The Soul Meridian）でスピリット予約の軽減、レムナント吸引（Remnant Attraction）と強化のレムナント（Empowering Remnants）で目覚めた夢と選択の力を強化する。（選択の力は1.0のツリーに存在しないため、この手順は1.0で再確認します。確認が済むまで、目覚めた夢のみでの運用を既定とします）",
-        "gearPriority": "全ミニオンスキルレベル付きのセプター・兜・アミュレット。ラトリングセプターが最適ベースだが、Modの内容の方がベースより重要（原典）。プレゼンス内の味方への追加ダメージ（火／冷気／雷／物理）の高ロールが火力を大きく伸ばす（選択の力と目覚めた夢で乗算されるため）。（選択の力は1.0のツリーに存在しないため、この手順は1.0で再確認します。確認が済むまで、目覚めた夢のみでの運用を既定とします）",
-        "caution": "ヴァールガードは同名のモンスターが3種いる（近接・50スピリット／遠隔・60スピリット／爆弾型・50スピリット）。爆弾を投げる型を束縛すること。爆弾型スペクターはパフォーマンス問題を起こすことがある（原典注記）。PCが耐えられない場合や不快な場合はスケルトンリーバーで代替可。切替直後はグレネード育成より火力が落ちる（原典明記）。",
-        "transitionCondition": "ヴァールガード・スペクターの束縛とパッシブのリスペック（約35,000ゴールド）が終わり、ミニオン構成でAct 4に入れる。"
+        "label": "Lv11〜20",
+        "mainSkill": "アイスショット＋弓を継続。",
+        "supports": "サポートを維持し、余ったアンカットジェムは切替用に残す。",
+        "passivePriority": "アセンダンシーは目覚めた夢（Waking Dream）→Lucid Dreaming（選択の力（Choice of Power）で全ての炎が紫になる）の順。",
+        "gearPriority": "弓の更新とライフ／耐性。ミニオンスキルレベル付き装備は見かけたら確保する。",
+        "caution": "選択の力は1.0でも存在する。旧版の注記は誤りで、Lucid Dreamingの選択肢として取る。",
+        "transitionCondition": "Act 3へ。"
       },
       {
-        "label": "Lv42〜59（スケルトンリーバー：Act 4〜Act 5・6）",
-        "mainSkill": "最初のグレータージュエラーオーブをスケルトンリーバーに使い、ヴァールガードと置き換える。スケルトンストームメイジで感電を入れ、スケルトンクレリックで回復する。リフュテーション（Refutation）は1.0で入手不可になりました。ミニオンへのオンスロート付与とブロックの手順は1.0で確認します。",
-        "supports": "スケルトンリーバーに招集（Muster）＋狂乱の餌付け II（Feeding Frenzy II）＋死に際（Last Gasp）＋憤怒 III（Rage III）。レイジングスピリットに招集＋ミニオンスプラッシュ II（Minion Splash II）＋狂乱の餌付け II＋死に際。ペインオファリングにミートシールド II＋死の舞踏＋元素の軍勢（Elemental Army）。",
-        "passivePriority": "闇の右腕（Right Hand of Darkness）は衰弱（Withered）が目覚めた夢と選択の力で大きく伸びるため取る（選択の力は1.0のツリーに存在しないため、この手順は1.0で再確認します。確認が済むまで、目覚めた夢のみでの運用を既定とします）（1.0で衰弱（Withered）はリワークされ、継続ダメージの被ダメージを5%増加させる効果（最大10スタック）になりました。キーストーン「Withering Disintegration」は、衰弱がカオスヒットの被ダメージも増加させる代わりに、自分は継続ダメージを与えられなくなります）。壊死した肉（Necrotised Flesh）、結晶化した肉（Crystalline Flesh）、邪悪な修復（Vile Mending）でミニオンの生存力を上げる。冒涜的な司令官（Profane Commander）でスピリットとプレゼンス範囲を広げる。",
-        "gearPriority": "セプター・兜・アミュレットの全ミニオンスキルレベルを維持する。神殿のセプター（Shrine Sceptre）のスピリット予約サポートは、0.5.5の構成で使っていた溢れる魔力の加護 II（Upwelling II）が1.0で入手不可になりました。移動速度付きブーツ、ライフと耐性を優先する。",
-        "caution": "ワードバウンドミニオンは遠征エンカウンター産のスキルジェム。見つけたら取っておくこと。ワードバウンドミニオンはMid構成まで使わない。（リフュテーション（Refutation）は1.0で入手不可のため使いません。）",
-        "transitionCondition": "Act 5・6を終えてマップに入る（1.0ではInterludesが削除されました）。スケルトンリーバーの構成が整う。"
+        "label": "Lv21〜30",
+        "mainSkill": "アイスショット＋弓を継続。",
+        "supports": "ブリーチ侵入（Into the Breach）はアセンダンシー取得後に解禁される。レムナント回収の感覚に慣れておく。",
+        "passivePriority": "弓火力を継続。軍団用ノードへの振り直しはLv50前後にまとめて行う。",
+        "gearPriority": "弓と耐性。ラトリングセプター（Rattling Sceptre）の良い個体を探し始める。",
+        "caution": "献身のレムナントはTier 5のため、まだ炎をミニオンへ移せない。無理に軍団へ寄せない。",
+        "transitionCondition": "Act 3終盤〜Act 4へ。"
       },
       {
-        "label": "Lv60〜79（Early Mapping）",
-        "mainSkill": "スケルトンリーバーを主力に、フレイムウォールでレイジングスピリットを出し続ける。ペインオファリングでミニオン全体を強化し、ディスペアでボスと堅いレアを弱体化する。リフュテーション（Refutation）は1.0で入手不可になりました。ミニオンへのオンスロート付与の手順は1.0で確認します。",
-        "supports": "スケルトンリーバーに招集＋狂乱の餌付け II＋死に際＋憤怒 III＋ミニオンスプラッシュ II。ペインオファリングにミートシールド II＋死の舞踏＋効果範囲拡大 II（Magnified Area II）＋持続時間延長 II。ディスペアに呪いブースト（Heightened Curse）＋呪い領域（Cursed Ground）＋コスト軽減 II（Efficiency II）＋持続時間延長 II。",
-        "passivePriority": "強化バリア（Enhanced Barrier）、注意深い気づき（Mindful Awareness）、霊体の守り（Spectral Ward）でESと回避を上げる。強力な緩衝材（Heavy Buffer）でESを大きく伸ばし、マインドオーバーマター（Mind Over Matter）と組み合わせてマナを防御に使う。内なる信仰（Inner Faith）とホロウキーパー（The Hollowkeeper）で呪いの効果を75%軽減する。アセンダンシー3つ目はチャユラの贈り物（Chayula's Gift）。",
-        "gearPriority": "アルファの遠吠え（Alpha's Howl）が最優先。1.0でリワークされ、スピリット+60（旧+100）になり、Werewolf Packスキルを付与します。0.5.5時代の「プレゼンス半径2倍」は、リワークの説明に記載がなく、1.0で残っているかは未確認です。包み込む夜明け（Enfolding Dawn）をルーン鍛造し、ウルルの骨（Bones of Ullr）でミニオン数を増やす。手袋はES最優先。アミュレットにエッセンス注入（Essence Infusion）を刻む。",
-        "caution": "まず耐性をカンストさせ、属性要求を満たすこと。元素耐性がカンストするまではフラックス系ルーンで調整する。ワードが約100ないとワードバウンドミニオンの維持ができないため、Mid構成への移行はワードを確保してから。",
-        "transitionCondition": "「ミニオンの攻撃に近接スプラッシュ」のレアベルトを入手し、スピリットが450以上に届く。"
+        "label": "Lv31〜40",
+        "mainSkill": "アイスショット＋弓を継続。切替準備の区間。",
+        "supports": "Tier 5サポート用のアンカットジェムを確保しておく。",
+        "passivePriority": "アセンダンシー3つ目はチャユラの贈り物（Chayula's Gift、物理ダメージの20%をカオスとして受ける）。",
+        "gearPriority": "ラトリングセプター（ミニオンスキルレベル付き）、フォーカス・兜のミニオンレベルを集める。",
+        "caution": "切替費用は約70,000ゴールド。レア品を売って確保する。",
+        "transitionCondition": "Lv41〜50の準備区間へ。"
       },
       {
-        "label": "Lv80〜89（Mid：プレイグハーヴェスター）",
-        "mainSkill": "プレイグハーヴェスターへの乗り換えは1.0で再確認します（プレイグハーヴェスターが呪文型か攻撃型かで1.0での影響が大きく変わります。確認が済むまでスケルトンリーバーの継続を既定とします）。フレイムウォールとレイジングスピリットを外し、ワードバウンドミニオン（最大Lv16）とコンヴァレッセンスを入れる。ディスペアはブラスファミーでオーラ化する",
-        "supports": "プレイグハーヴェスター・スペクターに招集＋狂乱の餌付け II＋憤怒 III＋アタックスピード増加 II（Rapid Attacks II）＋ミニオンマスタリー（Minion Mastery）。ペインオファリングに死の舞踏＋効果範囲拡大 II＋持続時間延長 II＋コスト軽減 II。（ブルータスの脳（Brutus' Brain）は1.0で入手不可のため外します。代替は1.0で確認します。）ブラスファミー＋ディスペアに儀式的呪い（Ritualistic Curse）＋効果範囲拡大 II＋混沌マスタリー（Chaos Mastery）。ワードバウンドミニオンにコスト軽減 II＋盲目 II（Blind II）＋キャストスピード増加 II＋機動力。コンヴァレッセンスにセカンドウィンド III（Second Wind III）＋クールダウン解消 II＋持続時間延長 II＋キャストスピード増加 III（Rapid Casting III）。",
-        "passivePriority": "強力な緩衝材（Heavy Buffer）とマインドオーバーマター（Mind Over Matter）でマナを防御に使う。アミュレットの刻印をウォーロードのリーダー（Warlord Leader）へ。サファイアジュエルはES最大値、ミニオンの全元素耐性、ミニオンの攻撃・詠唱速度、ミニオンのダメージ、ESリチャージ開始の高速化を優先する。任意：武器セットIIをレムナントノード特化にし、ゾーン入場時にセットII→セットIへ切り替えるスナップショットで火力が約20〜30%伸びる（やらない場合は基本ツリーで進むこと）。",
-        "gearPriority": "「ミニオンの攻撃に近接スプラッシュ」のレアベルトが必須。体防具と手袋はESと回避を最大化し、少なくとも1部位、できれば両方にディフレクション（Deflection Rating）を付ける。体防具は散策者のジャケット（Rambler Jacket）か艶のあるジャケット（Sleek Jacket）。プリズム・ガーディアン（Prism Guardian）でスピリットを追加する。スピリット450以上でブーツにアマナムの凝視（Amanamu's Gaze）を入れて移動速度を上げる。",
-        "caution": "ワードバウンドミニオンは最大Lv16で、低いほどワード消費が少なくて良い。ワード約100を確保しないとオンスロートの維持ができない。近接スプラッシュのベルトがないとスペクターのサポート枠が1つ減る。",
-        "transitionCondition": "ESと回避が十分に伸び、コンヴァレッセンスの運用に慣れる。カタルの活力（Khatal's Rejuvenation）をブリーチ侵入に入れられる。"
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "Lv50前後で献身のレムナント（Selfless Remnants）を入手し、スケルトン軍団へ切替。スケルトンリーバー（Skeletal Reaver）を主力に、スケルトンウォリアー（Skeletal Warrior、ラトリングセプター由来）、スケルトンストームメイジ（Skeletal Storm Mage）1体（感電）、スケルトンクレリック（Skeletal Cleric）1体（回復・蘇生）を編成する。本人はペインオファリング（Pain Offering）とディスペア（Despair、自己詠唱）を維持する。",
+        "supports": "ブリーチ侵入（Into the Breach）に献身のレムナントを常時入れる。新サポートAbundant Remnantsで炎を追加できる。レイヴナススウォーム（Ravenous Swarm）も併用する。",
+        "passivePriority": "振り直しの軸は①レムナント吸引（Remnant Attraction）＋強化のレムナント（Empowering Remnants）②Armed Force＋容赦ない堕落者（Relentless Fallen）③恐怖の君主（Lord of Horrors）＋冒涜的な司令官（Profane Commander）。",
+        "gearPriority": "ラトリングセプターが最重要。兜・アミュレットの全ミニオンスキルレベルとスピリットを確保する。",
+        "caution": "炎はプレゼンス内のミニオンにのみ効く。軍団に近づいてレムナントを回収する。招集（Muster）はアンデッドのみカウント。",
+        "transitionCondition": "キャンペーンを終えてマッピングに入る。軍団の編成が揃っている。"
       },
       {
-        "label": "Lv90〜（Late〜Min-Max完成形）",
-        "mainSkill": "コンヴァレッセンスでESを回復し、ペインオファリングでミニオン全体を強化する。リフュテーション（Refutation）は1.0で入手不可になりました。ミニオンへのオンスロート付与とブロックの手順は1.0で確認します。Min-Maxでは From Nothing（虚空より来たる）でバルワーク（Bulwark）を取り、メガロマニアック（Megalomaniac）の血の憤怒（Blood of Rage）でウォーロードのバーサーカー（Warlord Berserker）を有効化し、戦士の血フラスコでミニオンにレイジを付与する",
-        "supports": "プレイグハーヴェスター・スペクターに狂乱の餌付け II＋招集＋ディアーラの欲望（Dialla's Desire）＋ウール・ネトルの抱擁（Uul-Netol's Embrace）＋ミニオンスプラッシュ II（本文の指示。プランナーはアタックスピード増加 IIのため、食い違いを注記）。ペインオファリングに死の舞踏＋効果範囲拡大 II＋持続時間延長 II＋犠牲のオファリング（Sacrificial Offering）。（ブルータスの脳（Brutus' Brain）は1.0で入手不可のため外します。代替は1.0で確認します。）コンヴァレッセンスにウートレドの星座（Uhtred's Constellation）。スケルトンストームメイジにエシュの輝き（Esh's Radiance）。",
-        "passivePriority": "From Nothing（虚空より来たる）でバルワーク（Bulwark）を取り、ウォーロードのリーダー（Warlord Leader）、ウォーロードのバーサーカー（Warlord Berserker）、味方アタックダメージ（Ally Attack Damage）を取る。メガロマニアックは血の憤怒付き。サファイアジュエルはES最大値、ミニオンの全元素耐性、ミニオンの攻撃・詠唱速度、ミニオンのダメージ、ESリチャージ開始の高速化を優先する（ジュエルにクリティカル率は付かなくなりました。クリティカルダメージはジュエルに付きます）。",
-        "gearPriority": "体防具と手袋はESと回避を最大化し、ディフレクションを付ける。体防具は散策者のジャケットか艶のあるジャケット。2ソケットのアルファの遠吠え（+1ミニオンスキル付き汚染品）にグレイメイクの遺産（Legacy of Greymake）を入れる。ESの高いフォーカス（+2ミニオンスキル）。ベルトをメイジブラッドに替える場合はスペクターにミニオンスプラッシュ II を戻す。",
-        "caution": "戦士の血フラスコはレイジが最大の時に使うとウォーロードのバーサーカーが発動しない。レイジが減ってから使うこと。レイジ0からは3回に分けて使うとミニオンが最大レイジになる（原典）。第4アセンダンシーは無用と原典が明記する。（0.5.5時点の原典の判断。1.0でアセンダンシーが大幅に変更されたため、4つ目のポイントの扱いは1.0で再確認します）",
-        "transitionCondition": "完成後はスペクターの厳選とジュエルの更新で伸ばす。ピナクルボスではブラスファミーを外してディスペアを自前詠唱に替えると火力が上がる（原典FAQ）。"
+        "label": "Mapping開始",
+        "mainSkill": "スケルトンリーバー主力の軍団で周回する。本人はペインオファリングとディスペアを維持し、レムナントを回収する。",
+        "supports": "ブリーチ侵入＋献身のレムナントを維持する。スケルトンストームメイジで感電、スケルトンクレリックで回復・蘇生を担う。",
+        "passivePriority": "壊死した肉（Necrotised Flesh）、邪悪な修復（Vile Mending）、結晶化した肉（Crystalline Flesh）＋注意深い気づき（Mindful Awareness）で生存力を上げる。",
+        "gearPriority": "アルファの遠吠え（Alpha's Howl、スピリット+60）とウルルの骨（Bones of Ullr）で召喚数を増やす。耐性75%キャップを先に確保する。",
+        "caution": "まず耐性をカンストさせ、属性要求を満たすこと。",
+        "transitionCondition": "低Tierマップを安定して周回できる。"
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "軍団構成を継続し、スピリット許す限りスケルトンリーバーを増やす。",
+        "supports": "ペインオファリングの旧構成はブルータスの脳（Brutus' Brain）が入手不可のため使えない。入手可能なサポートで組み直す。",
+        "passivePriority": "ジュエルソケット2つ、強力な緩衝材（Heavy Buffer）、Melding＋マインドオーバーマター（Mind Over Matter）へ進む。アセンダンシー4つ目はOrder of the Keepers（Keeper of the Flame）。",
+        "gearPriority": "プリズム・ガーディアン（Prism Guardian）でスピリットを追加する。胴と手袋はESと回避を最大化し、受け流しを付ける。",
+        "caution": "Order of the Keepersはクォータースタッフスキル3種を差すと各20%増ダメージになる。差すスキルを用意してから取る。",
+        "transitionCondition": "ESと回避が伸び、軍団の頭数が増える。"
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "スケルトンリーバー中心の軍団＋紫の炎の追加カオスダメージが完成形。",
+        "supports": "ブリーチ侵入＋献身のレムナント＋Abundant Remnantsで炎の供給を厚くする。",
+        "passivePriority": "サファイアジュエルはES、ミニオンの全元素耐性、ミニオンの攻撃・詠唱速度、ミニオンダメージを優先する。ジュエルにクリティカル率は付かない。",
+        "gearPriority": "ラトリングセプターの良Mod（全ミニオンスキルレベル、スピリット、プレゼンス内味方ダメージ）とアルファの遠吠えのコラプト品が目標。",
+        "caution": "衰弱（Withered）は1.0で継続ダメージ被ダメージ+5%（最大10スタック）にリワークされた。",
+        "transitionCondition": "完成後はジュエルとセプターの厳選が中心になる。"
       }
     ],
-    "mainSkill": "バインドスペクターで束縛したヴァールガード、スケルトンリーバー、プレイグハーヴェスターを中心とするミニオンアーミー。ブリーチ侵入のレムナントを選択の力でカオス追加ダメージに絞り、献身のレムナントでミニオンへ移して火力を伸ばす。（選択の力は1.0のツリーに存在しないため、この手順は1.0で再確認します。確認が済むまで、目覚めた夢のみでの運用を既定とします）序盤はクロスボウ＋エクスプローシブグレネードで育成し、Act 3終盤でミニオンへ切り替える",
+    "mainSkill": "スケルトンリーバー中心のミニオンアーミー＋目覚めた夢の紫の炎",
     "path": "/builds/monk/minion-chayula/",
-    "contentRevision": "079911f9ab377da0"
+    "contentRevision": "733b997149c5d786"
   },
   {
     "id": "monk-oil-barrage",
@@ -1383,63 +1437,81 @@
     ],
     "stages": [
       {
-        "label": "Lv1〜21（クロスボウ育成）",
-        "mainSkill": "クロスボウで進める。フラッシュグレネード（Flash Grenade）が育成の主力、エクスプローシブグレネード（Explosive Grenade）は足を止めたボスへの単体用、フロストボム（Frost Bomb）はボス補助、クロスボウショット（Crossbow Shot）が通常攻撃の埋め草。1.0でクロスボウは全面リワークされました。グレネードは1発ごとにクールダウンを1消費し、追加グレネードは連射で撃つ仕様に変わりました。弾薬スキルのコストは使用時に支払います。育成の回し方（使うグレネードの種類・順番）は1.0で再確認します",
-        "supports": "フラッシュグレネード（Flash Grenade）に範囲拡大系のサポート／ルーンを付ける方針（Zizaran氏の動画要約の記述。個別のジェム構成は原典（Maxroll）のプランナーで確認すること）。",
-        "passivePriority": "移行前の攻撃系ツリーを使う。原典のレベリング用ツリー（プランナー）に従う。",
-        "gearPriority": "追加ダメージ（フラット）、ライフ、耐性。装備は最小限でよい（Zizaran氏の動画要約）。",
-        "caution": "完成形の軍団構成はこの段階では組めない。ミニオンに無理に寄せず、クロスボウで進める（U4GMの要約）。リスペック用のゴールドを使い切らない。",
+        "label": "Lv1〜10",
+        "mainSkill": "クロスボウで進める。エクスプローシブグレネード（Explosive Grenade）とフラッシュグレネード（Flash Grenade）が育成の主力で、1.0ガイドでもこの構成は継続している。",
+        "supports": "入手可能なサポートで構成する。",
+        "passivePriority": "移行前の攻撃系ツリーを使う。",
+        "gearPriority": "追加ダメージ（フラット）、ライフ、耐性。装備は最小限でよい。",
+        "caution": "完成形の軍団構成はこの段階では組めない。ミニオンに無理に寄せず、振り直し用ゴールドを残す。",
+        "transitionCondition": "Act 2へ。クロスボウ育成を継続する。"
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "クロスボウ育成を継続。セケマの試練に備える。",
+        "supports": "グレネードのサポートを維持する。",
+        "passivePriority": "攻撃系を継続し、Lv22前後の振り直しに備える。",
+        "gearPriority": "ライフと耐性を維持し、+ミニオンスキルレベルの兜・セプターを探し始める。",
+        "caution": "クロスボウは1.0で全面リワークされた。弾薬スキルのコストは使用時に支払う。",
         "transitionCondition": "Lv22前後に到達し、セケマの試練（第1アセンダンシー）に挑める。"
       },
       {
-        "label": "Lv22〜Act 2終了（移行開始）",
-        "mainSkill": "第1アセンダンシーでスピリットウォーカーを選び、ワイルドプロテクター（Wild Protector）のクマの精霊を軍団に加える。クロスボウ攻撃と併用しながらミニオン寄りへ移行する",
-        "supports": "相棒にはミニオンスプラッシュ（Minion Splash）・憤怒（Rage）・アタックスピード増加（Rapid Attacks）・ミニオン巨大化（Hulking Minions）系を付ける方針（Zizaran氏の動画要約）。",
-        "passivePriority": "パッシブを攻撃系からミニオン系へ振り直す（Switchblade Gamingの解説ではLv22のリスペックが転機で、費用は約7,000ゴールドとされる）。アセンダンシー1点目はワイルドプロテクター（Wild Protector）。",
-        "gearPriority": "兜とセプターの+ミニオンスキルレベルを探し始める。次にミニオンダメージとミニオン攻撃速度（U4GMの要約）。",
-        "caution": "クマの精霊はコンパニオンの上限に数えられない（poe2db）。スピリットの予約配分で、連れられる相棒と支援スキルの数が決まる（U4GMの要約）。",
+        "label": "Lv21〜30",
+        "mainSkill": "第1アセンダンシーでワイルドプロテクター（Wild Protector）のクマを軍団に加え、クロスボウ攻撃と併用しながらミニオン寄りへ移行する。スケルトンウォリアー／スナイパーとウルフパック（Wolf Pack）も編成する。",
+        "supports": "相棒サポートの核はミニオンスプラッシュ I、ラピッドアタック I、フィーディングフレンジー II（35% more、被ダメージ30% more）。",
+        "passivePriority": "約5,000ゴールドでパッシブを攻撃系からミニオン系へ振り直す。アセンダンシー1点目はワイルドプロテクター（Act 2）。",
+        "gearPriority": "兜とセプターの+ミニオンスキルレベルを探す。次にミニオンダメージとミニオン攻撃速度。",
+        "caution": "クマはコンパニオンの上限に数えられない。スピリットの予約配分で連れられる相棒と支援スキルの数が決まる。招集（Muster）はスケルトン系にのみ効く。",
         "transitionCondition": "Act 3へ進み、第2アセンダンシーで自然の秩序（The Natural Order）を取れる。"
       },
       {
-        "label": "Act 3〜キャンペーン終了（軍団化）",
-        "mainSkill": "自然の秩序（The Natural Order）でテイムビースト（Tame Beast）がユニーク獣を捕獲できるようになる。マイティ・シルバーフィスト（Mighty Silverfist）を主力候補に、ウルフパック（Wolf Pack）とスケルトン系ミニオンで軍団を編成する。本人はペインオファリング（Pain Offering）、死の呪印（Mark for Death）、電荷の呪印（Charged Mark）で支援する",
-        "supports": "スケルトン系ミニオンはペインオファリング（Pain Offering）の受け皿にもなる（U4GMの要約）。相棒のサポートは移行開始段階の方針を継続する。",
-        "passivePriority": "アセンダンシー2点目は自然の秩序（The Natural Order）。3点目はモリガンのバランス（The Mórrigan's Balance）（1.0で改名。旧キャサのバランス）で、メインハンド武器ダメージの60%がコンパニオンに加わる（Switchblade Gamingの取得順）。",
-        "gearPriority": "+ミニオンスキルレベル（兜・セプター）、スピリット、ライフ、耐性を両立させる。",
-        "caution": "同時に連れられるテイムビースト（ユニーク獣）は最大1体まで（自然の秩序（The Natural Order）、poe2db）。狙った相棒（マイティ・シルバーフィスト（Mighty Silverfist）やヘイストオーラ持ち）の入手には周回が要る（Zizaran氏の動画要約の短所）。",
-        "transitionCondition": "キャンペーンを終え、軍団の顔ぶれが揃ってマップに入れる。"
+        "label": "Lv31〜40",
+        "mainSkill": "自然の秩序（The Natural Order、Act 3）でユニーク獣をテイムできるようになる。Act 3ジャングル遺跡でマイティ・シルバーフィスト（Mighty Silverfist）をテイムして主力にする。本人はペインオファリング（Pain Offering）、レイヴナススウォーム（Ravenous Swarm）、ディスペア（Despair）で支援する。",
+        "supports": "相棒サポートを継続する。Bond of the Mamba取得後はBrutality Iを外す（混沌追加が消えるため）。",
+        "passivePriority": "アセンダンシー2点目は自然の秩序。相棒系ノード（Bond of the Ape、Inspiring Ally、Trusted Kinship等）を伸ばす。",
+        "gearPriority": "+ミニオンスキルレベル（兜・セプター・アミュレット）、スピリット、ライフ、耐性を両立させる。胴は包み込む夜明け（Enfolding Dawn）からLv36でSoul Mantleへ。",
+        "caution": "同時に連れられるテイムビースト（ユニーク獣）は最大1体まで。呪文型の獣は呪文ダメージ削減の影響を受けるため、近接攻撃型を選ぶ。",
+        "transitionCondition": "Act 4以降へ。軍団の顔ぶれが揃う。"
+      },
+      {
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "Act 4〜Act 6は軍団を拡充する。フリージングマーク（Freezing Mark）からスナイパーズマーク（Sniper's Mark）へ呪印を替える。",
+        "supports": "相棒ごとの役割に合わせてサポートを調整する。",
+        "passivePriority": "アセンダンシー3点目はThe Mórrigan's Balance（主武器ダメージの60%を相棒へ）。Bond of the Mamba、Unspoken Bond、Sturdy Ally、Captivating Companionship、Easy Goingを伸ばす。",
+        "gearPriority": "ミニオンスキルレベル、ミニオンダメージ、ミニオン攻撃速度、スピリット。",
+        "caution": "忠誠（Loyalty）の積み防御は1.0で弱体化した。防御はESと回避の土台作りを優先する。",
+        "transitionCondition": "キャンペーンを終え、軍団でマップに入れる。"
       },
       {
         "label": "Mapping開始",
-        "mainSkill": "軍団で周回する。本人は安全な位置から呪印とペインオファリング（Pain Offering）を維持し、殺戮は軍団に任せる",
+        "mainSkill": "軍団で周回する。本人は安全な位置から呪印とペインオファリングを維持し、殺戮は軍団に任せる。",
         "supports": "軍団のサポート構成を維持し、不足する役割（範囲・単体）に合わせて入れ替える。",
-        "passivePriority": "ミニオンダメージと相棒系ノードを伸ばし、防御（回避・ES）の土台を作り始める。",
-        "gearPriority": "ミニオンスキルレベル、ミニオンダメージ、ミニオン攻撃速度、スピリット（U4GMの要約のEndgame優先度）。",
-        "caution": "序盤の防御は不安定になりやすい。防具・回避・ブロックの継ぎ接ぎが必要になる局面がある（Zizaran氏の動画要約の短所）。",
+        "passivePriority": "ミニオンダメージと相棒系ノードを伸ばし、防御（ES・回避）の土台を作る。",
+        "gearPriority": "ミニオンスキルレベル、ミニオンダメージ、ミニオン攻撃速度、スピリット。",
+        "caution": "序盤の防御は不安定になりやすい。能力値要求の不足を装備で補う。",
         "transitionCondition": "高Tierマップで軍団が安定し、ES装備を集め始める。"
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "軍団の強化を進める。相棒の厳選（オーラ持ちの獣など）と、アセンダンシーの完成形を視野に入れる",
-        "supports": "相棒ごとの役割に合わせてサポートを最適化する。具体的な組み合わせは原典のプランナーで確認すること。",
-        "passivePriority": "アセンダンシー4点目は偶像崇拝（Idolatry）が候補。ただしアイドル系装備が前提で、耐性へのペナルティを装備で補う必要がある（Switchblade Gamingの解説）。",
+        "mainSkill": "オーラ持ちの相棒とスケルトンクレリック1〜3体を加えて軍団を完成させる。",
+        "supports": "相棒ごとの役割に合わせてサポートを最適化する。",
+        "passivePriority": "アセンダンシー4点目は偶像崇拝（Idolatry、EndgameでIdol使用時）。ES基盤を構築する。",
         "gearPriority": "ES基盤の構築。カオスイノキュレーション（Chaos Inoculation）への移行準備を進める。",
-        "caution": "ESが十分に育つ前にカオスイノキュレーション（Chaos Inoculation）へ移行すると脆くなる（U4GMの要約）。",
-        "transitionCondition": "ESが十分に育ち、カオスイノキュレーション（Chaos Inoculation）へ移行できる。"
+        "caution": "ESが十分に育つ前にカオスイノキュレーションへ移行すると脆くなる。Idolatryはアイドル系装備が前提で、耐性ペナルティを装備で補う。",
+        "transitionCondition": "ESが十分に育ち、カオスイノキュレーションへ移行できる。"
       },
       {
-        "label": "Endgame完成（ES／カオスイノキュレーション）",
-        "mainSkill": "マイティ・シルバーフィスト（Mighty Silverfist）を中心とする軍団で高Tierマップとボスを処理する",
-        "supports": "相棒とスケルトン系のサポートは原典（Maxroll）のEndgameプランナー構成を正とする。要約資料では個別ジェムまで確認できない。",
+        "label": "Endgame完成",
+        "mainSkill": "マイティ・シルバーフィストを中心とする軍団で高Tierマップとボスを処理する。",
+        "supports": "相棒とスケルトン系のサポートを役割別に最適化する。",
         "passivePriority": "カオスイノキュレーション（Chaos Inoculation）取得。防御はESと回避を軸に仕上げる。",
-        "gearPriority": "ミニオンスキルレベルの最大化と、予算に応じたジュエルのアップグレード（U4GMの要約。高額なものは後回しでよい）。",
-        "caution": "能力値要求が厳しいのが最大の難所（Zizaran氏の動画要約の短所）。ミニオンを呼び戻す手段がなく、相棒の位置取りには不便さが残る（同）。1.0ではツリーのクリティカル率ノードがほぼ全削除されたため、相棒のクリティカル率が上限近くまで伸びるという記述は削除し、1.0で再確認します（同）。",
+        "gearPriority": "ミニオンスキルレベルの最大化と、予算に応じたジュエルのアップグレード。",
+        "caution": "ミニオンを呼び戻す手段がなく、相棒の位置取りには不便さが残る。",
         "transitionCondition": "完成後は相棒の厳選とジュエルで伸ばす。"
       }
     ],
-    "mainSkill": "テイムビーストで捕獲したユニーク獣、ワイルドプロテクターのクマ、ウルフパックとスケルトン系ミニオンによる軍団",
+    "mainSkill": "ワイルドプロテクターのクマ＋テイムしたユニーク獣とスケルトン系の軍団",
     "path": "/builds/huntress/minion-spirit-walker/",
-    "contentRevision": "14d5dd009646dacc"
+    "contentRevision": "fc45414e8765c84c"
   },
   {
     "id": "ranger-ice-shot-deadeye",

@@ -1,7 +1,7 @@
 {
   "build": {
     "ascendancy": "Deadeye",
-    "audience": "Players who want to map at high speed alongside mirages while freezing the whole screen.",
+    "audience": "Players who want to freeze the whole screen and clear fast alongside their mirages",
     "beginnerRating": 3,
     "bossRating": 4,
     "budget": "No fixed price",
@@ -13,118 +13,154 @@
       {
         "date": "2026-12-12",
         "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+      },
+      {
+        "date": "2026-12-15",
+        "summary": "Rewritten for 1.0. Swap timing, ascendancy order, Act-by-Act leveling steps and gear priorities were checked against 1.0 overseas guides and the official patch notes. In-game confirmation is still to come, and the status display is unchanged."
       }
     ],
     "className": "Ranger",
     "classSlug": "ranger",
     "damageRating": 4,
     "defenseRating": 3,
-    "difficulty": "Twister leveling until the first trial in Act 2. After the transition, there is timing management for the two mirages and Barrage.",
+    "difficulty": "Medium (swap at Lv22, manage two mirages and Barrage timing; crit investment only after a good spear)",
     "gearPriorities": [
-      "Spear: added physical and cold damage and attack speed. Update every 5–10 levels; the finished form is a crafted Akoyan Spear.",
-      "Sceptre: right after reaching maps, the base for socketing the Idol of Eramir. Together with the amulet, secure 240 Spirit.",
-      "Armour: Evasion, ES and Deflect. The helmet is pure ES (for Subterfuge Mask). Rings and gloves take added damage."
+      "Spear (top priority): added physical/cold damage and attack speed. Replace every 5–10 levels; the finished form is a crafted Akoyan Spear. Invest in crit only after a high base-crit spear.",
+      "Sceptre: the Spirit base. Socket the Idol of Eramir right after reaching maps and secure 240 Spirit together with the amulet.",
+      "Armour: evasion, ES and Deflect. Pure ES helmet (for Subterfuge Mask).",
+      "Rings and gloves: large flat added damage (any element).",
+      "Unique candidates: Idol of Eramir, Guiding Palm of the Eye, Sacred Flame, Olroth's Conviction (needs Runic Ward). None is required before maps."
     ],
     "id": "ranger-glacial-lance-deadeye",
     "leagueStarter": true,
     "levelingStages": [
       {
-        "caution": "If you leave Whirling Slash's whirlwind and fire Twister, the whirlwind collapses and you lose the added damage. Always fire from inside the whirlwind.",
-        "gearPriority": "Life and resistances on most slots. Large added damage on rings, spear and gloves (any element). Update the spear every 5–10 levels, prioritizing physical and cold damage and attack speed suffixes.",
-        "label": "Act 1 (Twister leveling)",
-        "mainSkill": "Twister + Whirling Slash. On bosses, Parry → Fangs of Frost to create chilled ground, then attack.",
+        "label": "Lv1–10",
+        "mainSkill": "Twister + Whirling Slash (kept at Lv1). On bosses, Parry into Fangs of Frost for chilled ground, then attack.",
+        "supports": "Frost Nexus generates chilled ground. War Banner helps single target. Keep Whirling Slash at Lv1 to save mana.",
+        "passivePriority": "Damage first early; do not lean into crit.",
+        "gearPriority": "Life and resistances on most slots; large flat damage on rings, spear and gloves. Replace the spear every 5–10 levels, favouring physical/cold damage and attack speed.",
+        "replaceGear": "Replace the spear first, then rings/gloves without flat damage.",
+        "caution": "Casting Twister outside the whirlwind collapses it and loses the bonus. Twister was nerfed in 1.0, so early speed is lower than the old version.",
+        "transitionCondition": "Act 2 begins; Barrage and Ice-Tipped Arrows become available.",
         "nowActions": [
           "Keep Whirling Slash at Lv1",
-          "Fire Twister from inside the whirlwind",
-          "Update the spear every 5–10 levels"
-        ],
-        "passivePriority": "Push damage first early on. Critical is hard to scale, so leave it for later (source). See the source for the per-stage tree.",
-        "replaceGear": "Update the spear with top priority. Also review rings and gloves with no added damage.",
-        "supports": "Frost Nexus generates chilled ground. Keep Whirling Slash fixed at Lv1 to save mana (source). War Banner is also used for single target.",
-        "transitionCondition": "Act 2 begins. Barrage and Ice-Tipped Arrows can be prepared."
+          "Cast Twister inside the whirlwind",
+          "Replace the spear every 5–10 levels"
+        ]
       },
       {
-        "caution": "Parry and Fangs of Frost can be removed at the start of Act 2 (source). Do not move to Glacial Lance until the first trial is finished.",
-        "gearPriority": "Continue updating the spear. Maintain Life and resistances.",
-        "label": "Early Act 2 – First Trial (continue Twister)",
-        "mainSkill": "Continue Twister. Barrage consumes Frenzy Charges to add projectiles, and Ice-Tipped Arrows is used on cooldown.",
+        "label": "Lv11–20",
+        "mainSkill": "Keep Twister. Add Barrage (Tier 5) at Lv14 and use Ice-Tipped Arrows on cooldown.",
+        "supports": "Ice-Tipped Arrows shards speed up pack clear. Use Freezing Mark on tough rares and bosses.",
+        "passivePriority": "Keep damage first; still no crit.",
+        "gearPriority": "Keep replacing the spear; maintain life and resistances.",
+        "replaceGear": "Replace a stalled spear and low-resistance armour first.",
+        "caution": "Parry and Fangs of Frost can be dropped from Act 2. Do not swap to Glacial Lance before the first trial.",
+        "transitionCondition": "Clear the first trial; Glacial Lance (Tier 7, Lv22) and Mirage Deadeye become available.",
         "nowActions": [
           "Add Barrage and Ice-Tipped Arrows",
           "Use Freezing Mark on tough enemies",
           "Clear the first trial"
-        ],
-        "passivePriority": "Continue damage first, and do not lean into critical yet (source).",
-        "replaceGear": "Prioritize reviewing a spear whose damage has stalled and armour pieces with low resistances.",
-        "supports": "Ice-Tipped Arrows' ice shards speed up pack clear, so Whirling Slash is used less often. Use Freezing Mark on tough rares and bosses, and Charged Mark also applies shocked ground.",
-        "transitionCondition": "Clear the first trial, making Glacial Lance (Tier 7, from Lv22) and the Mirage Deadeye ascendancy available."
+        ]
       },
       {
-        "caution": "Pounce requires a talisman in Weapon Set 2's off-hand. Use both mirages on cooldown.",
-        "gearPriority": "Sceptre: a Shrine Sceptre (resistances) or an Omen Sceptre (boss critical chance). Attack speed and damage on the Weapon Set 2 talisman also grow Pounce and Arctic Howl (lower priority). Fill attribute and resistance shortfalls with runes.",
-        "label": "After the First Trial – Campaign End (switch to Glacial Lance)",
-        "mainSkill": "Glacial Lance. Attacks summon Mirage Deadeye, and dodge rolls summon Projected Mirage.",
+        "label": "Lv21–30",
+        "mainSkill": "Swap to Glacial Lance after the first trial. Attacks summon Mirage Deadeye; dodge rolls summon Projected Mirage (formerly Mirage Archer).",
+        "supports": "Projected Mirage needs a Tier 8 Spirit gem. Spend Combat Frenzy charges with Barrage.",
+        "passivePriority": "Ascendancy order: Mirage Deadeye, Gathering Winds, Called Shots, Avidity. The Deadeye 1.0 change was only a Gathering Winds description fix, so this order stands.",
+        "gearPriority": "Shrine Sceptre (resistances) or Omen Sceptre. Attack speed/damage on the weapon-set-2 talisman helps Pounce and Arctic Howl (low priority).",
+        "replaceGear": "Keep replacing the spear; cover Spirit with sceptre and amulet if short.",
+        "caution": "Pounce needs a talisman in weapon set 2. Use both mirages on cooldown.",
+        "transitionCondition": "Continue into Act 3 with the same setup; the boss routine stabilises.",
         "nowActions": [
-          "Switch to Glacial Lance after the first trial",
-          "Prepare a Tier 8 Spirit gem and enable Projected Mirage",
-          "On bosses, use Pounce → Arctic Howl in that order"
-        ],
-        "passivePriority": "Ascendancy order: Mirage Deadeye → Gathering Winds → Called Shots → Avidity (source). The tree continues damage first.",
-        "replaceGear": "Continue updating the spear. If Spirit is short, secure it with the sceptre and amulet.",
-        "supports": "Projected Mirage requires a Tier 8 Spirit gem (poe2db; the source writes Tier 7+). In boss fights, place War Banner, apply Freezing Mark with Pounce, and once freeze is primed, freeze with Arctic Howl and trigger Raging Cry. Fire Barrage with Combat Frenzy's Frenzy Charges.",
-        "transitionCondition": "Campaign finished. Glacial Lance and both mirages are operated stably."
+          "Swap to Glacial Lance after the first trial",
+          "Prepare a Tier 8 Spirit gem for Projected Mirage",
+          "Plant War Banner and open with Barrage on bosses"
+        ]
       },
       {
-        "caution": "Using Barrage with Olroth's Conviction requires Ward on gear, with a total of 1.5–2× the cost as the guideline (source FAQ). Instilling Thaumaturgic Generator is expensive, so do not put it on an amulet you will replace soon.",
-        "gearPriority": "Right after reaching maps, the top damage priority is the Idol of Eramir socketed into the sceptre (charge generation effectively doubles). Stack Evasion, ES and Deflect on chest, gloves, boots and helmet, and make the helmet pure ES (preparation for Subterfuge Mask). Prepare Valako's Roar charm early as well. Secure a total of 240 Spirit from the amulet and sceptre.",
+        "label": "Lv31–40",
+        "mainSkill": "Keep Glacial Lance plus both mirages. On bosses plant War Banner, apply Freezing Mark with Pounce, then freeze with Arctic Howl once primed.",
+        "supports": "Barrage turns stored Frenzy Charges into extra repeats. Do not put freeze-killing supports on the main skill.",
+        "passivePriority": "Damage first; prioritise Frenzy Charge generation.",
+        "gearPriority": "Spear physical/cold flat damage and attack speed; maintain resistances and life.",
+        "replaceGear": "Replace the spear and flat-damage slots.",
+        "caution": "Stay in Called Shots mark range; drifting too far stops Frenzy Charge supply.",
+        "transitionCondition": "Into late campaign; the same setup runs to Act 6.",
+        "nowActions": [
+          "Lock in the boss routine",
+          "Replace the spear",
+          "Do not let Frenzy Charges run dry"
+        ]
+      },
+      {
+        "label": "Lv41–Campaign End",
+        "mainSkill": "Acts 3–6 use the same setup. Mana Remnants recover mana and speed up mirage re-summoning.",
+        "supports": "Khatal's Rejuvenation on Mana Remnants helps maintain cooldown recovery. Ghost Dance recovers ES based on evasion.",
+        "passivePriority": "Prioritise Frenzy Charge nodes until the Idol of Eramir is socketed.",
+        "gearPriority": "Start securing Spirit from amulet and sceptre; move the helmet toward pure ES.",
+        "replaceGear": "Replace Spirit-short slots and the spear.",
+        "caution": "Do not put a costly anoint on an amulet you will replace soon.",
+        "transitionCondition": "Campaign finished; Glacial Lance and both mirages run stably.",
+        "nowActions": [
+          "Add Mana Remnants",
+          "Build the Spirit base",
+          "Move the helmet to pure ES"
+        ]
+      },
+      {
         "label": "Early Maps",
-        "mainSkill": "Glacial Lance + both mirages. Mana Remnants recover mana and speed up mirage re-summoning.",
+        "mainSkill": "Glacial Lance plus both mirages. Hold and walk; dodge roll between packs for Projected Mirage.",
+        "supports": "Refraction II on War Banner adds Deflect (needs 10 extra Spirit).",
+        "passivePriority": "Keep Frenzy Charges first. Take Subterfuge Mask only after a good ES helmet.",
+        "gearPriority": "Top damage priority is the Idol of Eramir in the sceptre (charge generation effectively doubles). Secure 240 Spirit with the amulet. Stack evasion, ES and Deflect.",
+        "replaceGear": "Do not socket an expensive Idol into a bad sceptre; choose the sceptre carefully.",
+        "caution": "Barrage with Olroth's Conviction needs Runic Ward on gear.",
+        "transitionCondition": "Low-tier maps run stably; Idol of Eramir and 240 Spirit are in place.",
         "nowActions": [
-          "Socket the Idol of Eramir into the sceptre",
-          "Secure 240 Spirit from the amulet and sceptre",
-          "Make the helmet pure ES in preparation for Subterfuge Mask"
-        ],
-        "passivePriority": "Prioritize Frenzy Charge nodes until the Idol of Eramir is socketed into the sceptre. Critical comes after a good spear is crafted (source).",
-        "replaceGear": "Do not socket an expensive Idol of Eramir into a bad sceptre. Choose the sceptre that receives the idol carefully.",
-        "supports": "Adding Khatal's Rejuvenation to Mana Remnants makes it easier to maintain 40% cooldown recovery speed. War Banner can gain Deflect with Refraction II (requires 10 additional Spirit). Ghost Dance also recovers ES based on Evasion (per the source's introduction).",
-        "transitionCondition": "Low-Tier maps can be run stably, and the Idol of Eramir and 240 Spirit are in place."
+          "Socket the Idol of Eramir",
+          "Secure 240 Spirit from amulet and sceptre",
+          "Make the helmet pure ES for Subterfuge Mask"
+        ]
       },
       {
-        "caution": "Critical assumes weapon quality. Do not lean into critical nodes while you have no good spear.",
-        "gearPriority": "Pick up an Akoyan Spear that drops at area Lv78, create two good mods with Transmutation and Augmentation Orbs, and make it 4-mod with an essence and a Preserved Jawbone. The Sacred Flame sceptre is a big gain. Overflow mana with Uhtred's Chalice and Mana Remnants.",
-        "label": "Endgame",
-        "mainSkill": "Glacial Lance + Barrage. The stage where you scale with critical.",
+        "label": "Early Endgame",
+        "mainSkill": "Glacial Lance + Barrage. Crit is built from gear once a high base-crit spear exists.",
+        "supports": "Main support candidates: Elemental Armament II, Rapid Attacks II, Ricochet II, Ice Bite II, Deliberation. Avoid combinations that stop freezing.",
+        "passivePriority": "Take Subterfuge Mask after a good ES helmet. Tree crit-chance nodes are mostly gone, so crit comes from gear.",
+        "gearPriority": "Pick up and craft an Akoyan Spear at area Lv78. Sacred Flame is a big sceptre upgrade.",
+        "replaceGear": "Compare spears on physical damage, attack speed and base crit.",
+        "caution": "Do not lean into crit before a good spear. Rakiata's Flow only supports empowered skills in 1.0; check applicability before adopting it.",
+        "transitionCondition": "Akoyan Spear crafting progresses; physical damage and attack speed are in place.",
         "nowActions": [
-          "Pick up and craft an Akoyan Spear at area Lv78",
+          "Craft an Akoyan Spear from area Lv78",
           "Aim for a Sacred Flame sceptre",
-          "Check the transition conditions for Guiding Palm of the Eye (40 Spirit on the amulet)"
-        ],
-        "passivePriority": "Once a good spear with a critical strike chance roll is crafted, take all the critical nodes. Take Subterfuge Mask only after a good ES helmet is crafted (source).",
-        "replaceGear": "Compare the spear's critical strike chance roll with top priority. The finished belt is pursued in the next stage.",
-        "supports": "Adding Olroth's Conviction to Barrage lets you use it 3 times, making it effectively always available (Ward required). Moving from a Shrine Sceptre with Purity of Ice to Guiding Palm of the Eye lets you socket Vitality II and Cannibalism II for free.",
-        "transitionCondition": "The Akoyan Spear craft progresses and the critical setup is stable."
+          "Check the Guiding Palm of the Eye swap conditions"
+        ]
       },
       {
-        "caution": "The Aspirational tree assumes multiple jewels and includes Controlled Metamorphosis, which lowers resistances. Do not lean into it before gear is in place.",
-        "gearPriority": "The belt reaches its full value with Mageblood, and Headhunter is also usable. Stack movement speed, attack speed and Evasion heavily.",
-        "label": "Endgame (Aspirational)",
-        "mainSkill": "Glacial Lance. High-speed mapping, firing continuously while moving.",
+        "label": "Endgame (Finished)",
+        "mainSkill": "Glacial Lance. Fast hold-and-walk mapping is the finished form.",
+        "supports": "Guiding Palm of the Eye grants Purity of Ice, freeing support auras. Barrage + Olroth's Conviction empowers three uses with Runic Ward.",
+        "passivePriority": "Jewel-heavy finished trees come after the gear. Spare attributes go to Strength (life).",
+        "gearPriority": "Mageblood is the finished belt. Headhunter was rebalanced to +10–20 Strength/Dexterity in 1.0. Stack movement speed, attack speed and evasion.",
+        "replaceGear": "Update one slot at a time by performance difference, not fixed price.",
+        "caution": "Finished trees assume several jewels and can lower resistances; do not lean in before the gear is ready.",
+        "transitionCondition": "After finishing, improve spear, charge generation and defence one bottleneck at a time.",
         "nowActions": [
-          "Aim for the finished form's unique belt",
-          "Check the Aspirational tree's jewel prerequisites",
-          "If adopting Rakiata's Flow, remove elemental penetration"
-        ],
-        "passivePriority": "The source's Aspirational tree. Hail assumes Barrage and Olroth's Conviction. Take Crimson Assault via Controlled Metamorphosis, a Time-Lost Emerald and From Nothing. On the assumption of using Rakiata's Flow, remove all investment into elemental penetration. Put spare attributes into Strength (Life).",
-        "replaceGear": "Not by fixed price; update one slot at a time by the performance difference against your current gear.",
-        "supports": "Combining Rite of Passage with Spirit of the Wolf lets all damage break Armour, and spreads Herald of Ice and Armour Explosion. The Fall of the Axe grants slow prevention and Onslaught.",
-        "transitionCondition": "Once finished, improve the bottlenecks among spear, charge generation and defense one item at a time."
+          "Aim for the finished unique belt",
+          "Check jewel prerequisites",
+          "Improve one bottleneck at a time"
+        ]
       }
     ],
     "mainSkill": "Glacial Lance",
     "mainSkillTiming": {
-      "available": "Glacial Lance is a Tier 7 spear skill requiring level 22 (poe2db Tier 7; matches the site's verified same-tier conversion). The source is structured to switch not by level but after clearing the first trial in Act 2.",
-      "checkedAt": "2026-11-25",
+      "available": "Glacial Lance is a Tier 7 spear skill requiring level 22 (poe2db)",
+      "checkedAt": "2026-12-15",
       "guide": "https://maxroll.gg/poe2/build-guides/glacial-lance-deadeye",
-      "recommendedSwitch": "Switch after obtaining the ascendancy (Mirage Deadeye) in the first trial. Enabling Projected Mirage requires a Tier 8 Spirit gem (poe2db; the source writes Tier 7+).",
+      "recommendedSwitch": "Swap after the first Act 2 trial once Mirage Deadeye is taken. Projected Mirage needs a Tier 8 Spirit gem (poe2db)",
       "source": "https://maxroll.gg/poe2/build-guides/glacial-lance-deadeye"
     },
     "mappingRating": 5,
@@ -189,58 +225,58 @@
       }
     },
     "reviewedFacts": {
-      "checkedAt": "2026-11-25",
-      "difficulty": "Medium (the source summary says \"only a few buttons; one-button mapping is smooth\", while boss fights have the procedure War Banner placement → Pounce → Arctic Howl).",
-      "gearDependence": "Centered on the spear's update frequency and quality. Right after reaching maps, the Idol of Eramir socketed into the sceptre is the top damage priority, and the finished form is a crafted Akoyan Spear and a Mageblood-class belt.",
-      "operation": "Mapping centers on Glacial Lance and dodge rolls. Boss fights have more steps.",
+      "checkedAt": "2026-12-15",
+      "difficulty": "Medium (Lv22 swap, two mirages and Barrage management; crit after gear)",
+      "gearDependence": "Spear replacement pace and quality; the Idol of Eramir is the early-map milestone",
+      "operation": "Mapping centres on Glacial Lance and dodge rolls; bosses add War Banner and Barrage steps",
       "source": "https://maxroll.gg/poe2/build-guides/glacial-lance-deadeye",
       "ssfNote": "The source (Maxroll) states it \"functions without uniques\", but does not state whether it works in SSF. It also contains trade-assuming descriptions such as buying the Idol of Eramir and instillations on amulets, so it is not treated as SSF-confirmed."
     },
-    "seoDescription": "PoE2 build guide based on 0.5.5 sources: Glacial Lance Deadeye — early skills, the Act 2 switch, supports, gear and passives from Lv1 to Endgame. Enter your current level to see the three things to do now.",
-    "seoTitle": "PoE2 Glacial Lance Deadeye Build Guide 0.5.5",
+    "seoDescription": "PoE2 1.0 Glacial Lance Deadeye leveling guide: the Lv22 swap, two-miraged and Barrage play, ascendancy order and spear/gear priorities from Lv1 to Endgame, with three things to do now at your current level.",
+    "seoTitle": "PoE2 Glacial Lance Deadeye Build Guide 1.0 | Lv22 Swap, Leveling and Gear",
     "slug": "glacial-lance-deadeye",
     "sources": [
       {
-        "checkedAt": "2026-11-25",
         "name": "Maxroll: Glacial Lance Deadeye Build Guide",
-        "type": "Overseas Endgame guide (patch 0.5.5, by aer0, updated September 12, 2026; guide text checked directly)",
-        "url": "https://maxroll.gg/poe2/build-guides/glacial-lance-deadeye"
+        "url": "https://maxroll.gg/poe2/build-guides/glacial-lance-deadeye",
+        "checkedAt": "2026-12-15",
+        "type": "Overseas 1.0 guide (Act-by-Act)"
       },
       {
-        "checkedAt": "2026-11-25",
-        "name": "Maxroll: League Starter Build Tier List",
-        "type": "Overseas Tier list (0.5.5; confirmed this build is placed in A Tier and linked to this guide)",
-        "url": "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list"
+        "name": "PoE2DB (JP): Glacial Lance",
+        "url": "https://poe2db.tw/jp/Glacial_Lance",
+        "checkedAt": "2026-12-14",
+        "type": "Japanese database"
       },
       {
-        "checkedAt": "2026-11-25",
-        "name": "poe2db (Japanese): Glacial Lance",
-        "type": "Japanese skill data (Tier 7, converts 80% of physical to cold, shards explode when a Frenzy Charge is consumed)",
-        "url": "https://poe2db.tw/jp/Glacial_Lance"
+        "name": "PoE Vault: 1.0 patch notes summary (classes and ascendancies)",
+        "url": "https://www.poe-vault.com/poe2/news/path-of-exile-2-1-0-patch-notes-every-class-and-ascendancy-buff-and-nerf",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas 1.0 summary"
       },
       {
-        "checkedAt": "2026-11-25",
-        "name": "poe2db (Japanese): Uncut Skill Gem (gem cutting table)",
-        "type": "Game data (per-Tier gem list for spears: Twister / Whirling Slash are Tier 1, Fangs of Frost is Tier 3, Barrage is Tier 5, Glacial Lance is Tier 7)",
-        "url": "https://poe2db.tw/jp/Uncut_Skill_Gem"
+        "name": "Official patch notes: Content Update 1.0.0",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-14",
+        "type": "Official patch notes"
       }
     ],
     "ssf": null,
     "status": "verified",
     "strengths": [
-      "You can clear while freezing the whole screen, with fast clear speed (source strengths: Great Clear Speed / Full Screen Freezes).",
-      "Mirage Deadeye and Projected Mirage help with both clear and single-target attacks (per the source's introduction and summary).",
-      "Single-target damage is also good, and large bosses can be brought down with Barrage's rapid fire (source strength: Good Boss Damage).",
-      "It functions without uniques, and you can play safely behind defensive layers of freeze, Evasion, Deflect and ES (per the source's introduction and its summary, \"safe and fast league starter\")."
+      "Buffed in 1.0: the explosion is 314–755% attack damage at gem Lv7–20 (was 307–670%), and the spear movement speed penalty dropped from 70% to 50%.",
+      "Mirage Deadeye and Projected Mirage (formerly Mirage Archer) help both clear and single target. Mapping is hold-and-walk.",
+      "Full-screen freezes double as defence, layered with evasion, Deflect, ES and Ghost Dance.",
+      "No unique required before maps. Frenzy Charges come from marks, freezes and the ascendancy, with few extra buttons."
     ],
-    "updatedAt": "2026-09-12",
-    "version": "0.5.5",
+    "updatedAt": "2026-12-15",
+    "version": "1.0",
     "weaknesses": [
-      "It is not designed to keep taking boss attacks head-on (source weakness: Not Made To Facetank Bosses).",
-      "Deep Endgame needs gear (source weakness: Needs Some Gear for Deep Endgame). The Idol of Eramir and Thaumaturgic Generator instillations tend to be expensive.",
-      "The signature Glacial Lance is a Tier 7 gem, from Lv22. You level with Twister until the first trial in Act 2.",
-      "Running Barrage with Olroth's Conviction requires Ward on gear, and it stalls if you do not meet the guideline of 1.5–2× the cost (source FAQ).",
-      "Re-checking for 1.0: Rakiata's Flow now only supports empowered spells or attacks, and whether Glacial Lance qualifies is unconfirmed. Headhunter was rebalanced in 1.0 (+10–20 Strength/Dexterity, was +20–40). The movement speed penalty while using spear skills eased to 50% (was 70%). Projected Mirage was renamed to Projected Mirage in 1.0. Reservation Efficiency dropped from 40% to 20%. Almost all critical strike chance nodes were removed from the tree, so the 'take all the critical nodes' instruction was removed. Twister leveling is about -26% weaker."
+      "Glacial Lance is a Tier 7 gem from Lv22. Until the first Act 2 trial you level with Twister, which was nerfed in 1.0 (65–171% attack damage, 1s hit interval on the same target), so early leveling is slower.",
+      "Not built to face-tank bosses; fight while freezing and moving.",
+      "Critical chance nodes were almost entirely removed from the tree in 1.0 and jewels no longer grant critical chance. Crit investment does not pay off before a high base-crit spear.",
+      "Deep Endgame needs gear. The Idol of Eramir and Thaumaturgic Generator anoint are expensive upgrades.",
+      "Barrage with Olroth's Conviction needs Runic Ward on gear."
     ]
   },
   "related": [

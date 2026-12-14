@@ -1,7 +1,7 @@
 {
   "build": {
     "ascendancy": "Acolyte of Chayula",
-    "audience": "Players who like letting a minion army do the fighting while they focus on debuffs and support. From the Mid setup onward it runs on few buttons",
+    "audience": "Players who like letting a minion army fight while they debuff and support; few buttons once the army is complete",
     "beginnerRating": 3,
     "bossRating": 4,
     "budget": "No fixed price",
@@ -13,121 +13,154 @@
       {
         "date": "2026-12-12",
         "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+      },
+      {
+        "date": "2026-12-15",
+        "summary": "Rewritten for 1.0. Swap timing, ascendancy order, Act-by-Act leveling steps and gear priorities were checked against 1.0 overseas guides and the official patch notes. In-game confirmation is still to come, and the status display is unchanged."
       }
     ],
     "className": "Monk",
     "classSlug": "monk",
     "damageRating": 5,
     "defenseRating": 4,
-    "difficulty": "Acts 1–3 start with non-minion crossbow / grenade leveling, and late in Act 3 (around Lv41–43) a respec of about 35,000 gold is required. Spectres have different variants under the same name, so you need to identify the right type",
+    "difficulty": "Medium–High (crossbow/grenade leveling in Acts 1–3, minion swap late Act 3; the flame-transfer engine completes around Lv50 with the Tier 5 support)",
     "gearPriorities": [
-      "+levels to all minion skills: secure it on the sceptre, helmet and amulet. The top-priority stat, growing both minion damage and durability (source).",
-      "Spirit: decides how many Spectres you can have. Alpha's Howl grows it greatly, and also doubles the Presence radius when using Selfless Remnants (source).",
-      "Bones of Ullr: obtain it prioritizing reservation efficiency to increase the number of minions you can summon (source).",
-      "Defense: stack ES and Evasion on the chest and gloves. Having Deflect on both is strongly recommended (source).",
-      "Enfolding Dawn: runeforging it is considered the best defensive option (source).",
-      "Jewels: on Sapphires, prioritize increased maximum ES, minions' all elemental resistances, minion attack / cast speed, and increased minion damage (source)."
+      "All minion skill levels: sceptre, helmet and amulet. The top stat for both minion damage and durability.",
+      "Spirit: decides spectre count. Alpha's Howl was reworked in 1.0 to +60 Spirit (was +100) and grants Werewolf Pack.",
+      "Bones of Ullr: reservation efficiency first, to summon more minions.",
+      "Defence: ES and evasion on body and gloves, Deflection on both strongly recommended. Runeforge Enfolding Dawn.",
+      "Jewels: Sapphires with maximum ES, minion all elemental resistances, minion attack/cast speed and minion damage."
     ],
     "id": "monk-lightning-minion-chayula",
     "leagueStarter": true,
     "levelingStages": [
       {
-        "caution": "This stage is not a minion setup (source weakness: Non-Minion leveling in Act 1-3). The source says Evasion-only armor makes the early game feel rough. Pick up rares, identify them, then sell them to secure gold for the transition.",
-        "gearPriority": "Prioritize a crossbow with high flat physical and lightning damage, and switch to a Bombard Crossbow early in Act 3. Armor: maximum Life and resistances; Armour or Armour / Evasion bases are easier to progress on. If you see a helmet, amulet or sceptre with +1 minion skills for after the transition, secure it (source).",
-        "label": "Lv1–End of Act 3 (crossbow / grenade leveling)",
-        "mainSkill": "For the first few levels, progress with Quarterstaff Strike, Falling Thunder and Killing Palm. Once you pick up a Makeshift Crossbow or buy one from Renly in Clearfell, Explosive Grenade becomes the main skill. Flash Grenade covers both pack clearing and boss stuns, and while both are on cooldown you fill in with Crossbow Shot",
+        "label": "Lv1–10",
+        "mainSkill": "Quarterstaff for the first levels; once you pick up or buy a Makeshift Crossbow from Renly, Explosive Grenade becomes the main skill, with Flash Grenade for clear and stun.",
+        "supports": "Multishot I and Short Fuse I on Explosive Grenade. Lightning Attunement on Flash Grenade adds shock.",
+        "passivePriority": "Grenade damage nodes; minion nodes wait for the swap.",
+        "gearPriority": "Crossbow with high physical/lightning flat damage; life and resistances on armour.",
+        "replaceGear": "Replace the crossbow and life/resistance slots.",
+        "caution": "This is not a minion setup yet. Identify and sell rares to save swap gold.",
+        "transitionCondition": "Into Act 2; keep grenade leveling.",
         "nowActions": [
-          "Pick up a crossbow and switch to grenade leveling",
-          "Secure movement speed and resistances on your boots",
-          "Secure gear with +minion skills when you see it"
-        ],
-        "passivePriority": "Grow grenade damage with Concussive Attack, Dizzying Sweep, Killer Instinct, Blinding Strike and Kite Runner (source).",
-        "replaceGear": "Update flasks to the newest ones every 10–15 levels (source). Killing The King in the Mists makes War Banner usable; after defeating the witch in The Azak Bog, switch to Wolf Pack. Apply Exposure with Frost Bomb and curse with Elemental Weakness (source).",
-        "supports": "Multishot I and Short Fuse I on Explosive Grenade. Putting Lightning Attunement on Flash Grenade grows its damage and also applies Shock. Use the first Lesser Jeweller's Orb on Explosive Grenade, the second on Flash Grenade, and save the rest for the minion setup (source).",
-        "transitionCondition": "Reach Utzaal late in Act 3 and become able to bind a Vaal Guard Spectre (around Lv41–43)."
+          "Make Explosive Grenade the main skill",
+          "Save swap gold",
+          "Prioritise life and resistances"
+        ]
       },
       {
-        "caution": "There are three different variants of Vaal Guard under the same name (melee type = 50 Spirit, ranged type = 60 Spirit, bomb type = 50 Spirit). Bind the type that throws bombs. The source also warns this Spectre can cause performance problems. Right after the respec there is a stretch where damage is lower than grenade leveling (source).",
-        "gearPriority": "+levels to all minion skills is the top priority (sceptre, helmet, amulet). The sceptre mod \"allies in your Presence gain added damage to attacks\" scales multiplicatively with Waking Dream, so its growth is large. (Choice of Power was removed in 1.0. How the added chaos damage scales will be checked in 1.0.) Increase summon counts with additional Spirit on the chest and amulet (source).",
-        "label": "Around Lv41–43, Late Act 3–Campaign End (minion transition)",
-        "mainSkill": "Bind the bomb-type Vaal Guard with Bind Spectre and transition to the minion setup. Spam Flame Wall to bring out Raging Spirits, and protect them with Wolf Pack and Loyalty. Spend leftover Spirit on a Skeletal Storm Mage or Skeletal Sniper to supplement the Muster effect and Shock application (source)",
+        "label": "Lv11–20",
+        "mainSkill": "Keep Explosive Grenade + Flash Grenade; fill cooldown gaps with Crossbow Shot.",
+        "supports": "First Jeweller's Orb on Explosive Grenade, second on Flash Grenade; keep the rest for the minion setup.",
+        "passivePriority": "Keep grenade damage. Take Waking Dream first in the ascendancy.",
+        "gearPriority": "Update crossbow flat damage; stash +1 minion skill helmet/amulet/sceptre when seen.",
+        "replaceGear": "Replace the crossbow; stash minion gear.",
+        "caution": "Evasion-only armour feels rough early; armour or armour/evasion bases are easier.",
+        "transitionCondition": "Into Act 3; start swap preparation.",
         "nowActions": [
-          "Bind a Vaal Guard (bomb type)",
-          "Respec your passives for about 35,000 gold",
-          "Maintain Raging Spirits with Flame Wall"
-        ],
-        "passivePriority": "Respec into minion specialization for about 35,000 gold. The core is Relentless Fallen, Lord of Horrors, Remnant Attraction and Empowering Remnants, Right Hand of Darkness, Necrotised Flesh and Crystalline Flesh, Vile Mending, and Profane Commander. Take the ascendancy from Waking Dream (source). (Choice of Power was removed in 1.0. How the added chaos damage scales will be checked in 1.0.)",
-        "replaceGear": "If you obtain Enfolding Dawn and Bones of Ullr, use them. The Lv36 Soul Mantle is also a defensive option, but runeforging Enfolding Dawn is considered best. A Trenchtimbre with +2 minion skills is also a candidate as hand-me-down leveling gear (source).",
-        "supports": "Cut Loyalty, Minion Splash I, Last Gasp, Arcane Surge and Selfless Remnants with leftover Uncut Support Gems. Use Flame Wall at a low level (Lv5) to keep its Mana cost down. If you obtain a Greater Jeweller's Orb, there is also the option of replacing the Vaal Guard with a Skeletal Reaver (source).",
-        "transitionCondition": "Finish the campaign, enter mapping, and become able to switch to Powered Zealot / Chaos Zealot Spectres."
+          "Keep grenade leveling",
+          "Stash minion gear",
+          "Save gold"
+        ]
       },
       {
-        "caution": "Powered Zealots / Chaos Zealots also have different variants under the same name. They cost 55 Spirit; let them attack a few times to confirm they fire the big blue lightning orbs (Spark) before binding. Maintaining Wardbound Minions requires about 100 Ward, and the gem level should be at most 16, preferably low (source).",
-        "gearPriority": "Obtain Alpha's Howl. Spirit grows greatly, and the Presence radius when using Selfless Remnants + Waking Dream doubles. If it is expensive, substitute a helmet with +2 minion skills. For Bones of Ullr, prioritize reservation efficiency and movement speed. Runeforge Enfolding Dawn (source).",
-        "label": "Early Mapping (Spark Spectres)",
-        "mainSkill": "Replace the Vaal Guard with a Powered Zealot or Chaos Zealot Spectre that fires Spark. Powered Zealots are found in maps, and Chaos Zealots can be found in the Trial of Chaos. You support the army with Pain Offering and Despair (source)",
+        "label": "Lv21–30",
+        "mainSkill": "Keep grenade leveling; swap to a Bombard Crossbow early in Act 3.",
+        "supports": "Maintain grenade supports; keep spare uncut support gems for the swap.",
+        "passivePriority": "Ascendancy: Waking Dream, then Lucid Dreaming (Choice of Power turns all flames purple).",
+        "gearPriority": "Bombard Crossbow plus life/resistances; collect all-minion-level gear for the swap.",
+        "replaceGear": "Swap to the Bombard Crossbow.",
+        "caution": "Choice of Power exists in 1.0; the old note saying it does not is wrong. Take it as the Lucid Dreaming choice.",
+        "transitionCondition": "Utzaal late in Act 3 approaches.",
         "nowActions": [
-          "Bind a Powered Zealot (55 Spirit, Spark type)",
-          "Obtain Alpha's Howl",
-          "Secure about 100 Ward and run Wardbound Minions"
-        ],
-        "passivePriority": "Grow ES and Evasion with Enhanced Barrier, Mindful Awareness and Spectral Ward, and reduce minions' Spirit reservation with The Soul Meridian. The amulet instill is Essence Infusion (source).",
-        "replaceGear": "A Rattling Sceptre is the best sceptre. With a Shrine Sceptre, the Spirit-reservation support used in the 0.5.5 setup, Upwelling II, cannot be obtained in 1.0. Maximize ES on gloves. For resistance adjustments, use Blazing Flux, Chilling Flux, Crackling Flux and Void Flux (source).",
-        "supports": "As a prerequisite for the switch, cut Wildshards II and Pierce III first. Use the first Perfect Jeweller's Orb on Bind Spectre. Replace the Skeletal Storm Mage with Wardbound Minions and combine it with Warding Rune of Bodyguards to grant minions Onslaught. Refutation cannot be obtained in 1.0. The steps for granting Onslaught to minions and blocking will be checked in 1.0.",
-        "transitionCondition": "Graduate from Flame Wall and Raging Spirits, and transition to the Mid setup (Skeletal Storm Mage + Convalescence)."
+          "Swap to Bombard Crossbow",
+          "Take Choice of Power via Lucid Dreaming",
+          "Collect swap gear"
+        ]
       },
       {
-        "caution": "From this stage it becomes tanky, but as the source's weaknesses state, it is not recommended for HC. Maintaining Wardbound Minions requires securing about 100 Ward through runeforging Bones of Ullr and the gloves (or a Prism Guardian if that is not enough) (source).",
-        "gearPriority": "Extend Spirit with a Prism Guardian. Update Alpha's Howl to a corrupted version with \"+1 to all minion skill levels\". Once Spirit exceeds 450, insert Amanamu's Gaze into Bones of Ullr to grow movement speed. Also prepare a Lavianga's Spirits Mana flask (source).",
-        "label": "Mid (army complete)",
-        "mainSkill": "Replace Flame Wall and Raging Spirits with Skeletal Storm Mage and Convalescence. Load Despair onto Blasphemy to turn it into a curse aura, and strengthen the army with Pain Offering. This is the polished stretch where the source's strengths include \"Tanky (In the Mid setup)\" and \"Few buttons in the Mid setup\" (source)",
+        "label": "Lv31–40",
+        "mainSkill": "Final grenade stretch; assemble gold and minion gear for Utzaal.",
+        "supports": "Cut swap supports such as Loyalty and Minion Splash I. Keep Flame Wall low level (Lv5) to limit mana cost.",
+        "passivePriority": "After the swap the core is Relentless Fallen, Lord of Horrors, Remnant Attraction and Empowering Remnants.",
+        "gearPriority": "Prepare all minion skill levels (sceptre, helmet, amulet) and Spirit.",
+        "replaceGear": "Assemble swap gear.",
+        "caution": "Selfless Remnants is Tier 5, so it is usually not available yet; the engine completes around Lv50.",
+        "transitionCondition": "Reach Utzaal and bind a Vaal Guard spectre (around Lv41–43).",
         "nowActions": [
-          "Turn the curse into an aura with Blasphemy + Despair",
-          "Obtain a Prism Guardian",
-          "Solidify defense with Heavy Buffer + Mind Over Matter"
-        ],
-        "passivePriority": "Use Heavy Buffer and Mind Over Matter to use Mana as a defensive layer. Inner Faith and The Hollowkeeper reduce curse effect on you by 75%. Swap the campaign flask rewards to Mana flask upgrades. The amulet instill is Warlord Leader (source).",
-        "replaceGear": "Choose chest and gloves bases with high ES and Evasion; having Deflect on both is strongly recommended. Put Warding Rune of Bodyguards in the sceptre, a Primate Idol in the second socket, and a Talisman of Ralakesh in the helmet (source).",
-        "supports": "Pain Offering's support setup cannot be used as-is from the 0.5.5 setup, because Brutus' Brain cannot be obtained in 1.0. Put Romira's Requital and Tecrod's Revenge on Wolf Pack (source).",
-        "transitionCondition": "Secure +55% or more minion cast speed and advance to the Late setup (the switch to Vilenta's Propulsion)."
+          "Cut swap supports",
+          "Assemble gold",
+          "Head for Utzaal"
+        ]
       },
       {
-        "caution": "If you switch to Vilenta's Propulsion before meeting the +55% cast speed condition, damage drops. Check the condition first (source).",
-        "gearPriority": "The most important is the rare belt mod \"chance for minions to fire an additional projectile (Surpassing)\". Use a high-ES focus with +2 minion skill levels. Put Cadigan's Epiphany in the gloves. Alpha's Howl can also aim for a double-corrupted version (+20–30 Spirit, or an additional socket) (source).",
-        "label": "Late",
-        "mainSkill": "Once minion cast speed reaches +55% or more, replace Phasing (formerly Projectile Acceleration II) with Vilenta's Propulsion. Put Uhtred's Constellation on Convalescence (source)",
+        "label": "Lv41–Campaign End",
+        "mainSkill": "Bind a bomb-type Vaal Guard with Bind Spectre and swap to minions. Flame Wall spawns Raging Spirits; Wolf Pack + Loyalty protect you. Fill spare Spirit with a Skeletal Storm Mage.",
+        "supports": "Loyalty, Minion Splash I and Last Gasp are candidates. Once Selfless Remnants drops, put it in Into the Breach to transfer flames to minions.",
+        "passivePriority": "Respec into minions: Right Hand of Darkness, Necrotised Flesh + Crystalline Flesh, Vile Mending, Profane Commander. Third ascendancy is Chayula's Gift.",
+        "gearPriority": "All minion skill levels first. Sceptre added damage for allies in Presence scales with Waking Dream and Choice of Power.",
+        "replaceGear": "Replace minion-level and Spirit slots.",
+        "caution": "Vaal Guard has same-name variants; bind the bomb type. Muster only counts undead minions in 1.0, so it no longer helps Wolf Pack.",
+        "transitionCondition": "Finish the campaign into maps; Spark spectres become available and Selfless Remnants completes the engine.",
         "nowActions": [
-          "Secure the rare belt's additional minion projectile mod",
-          "Obtain a high-ES focus with +2 minion skill levels",
-          "Confirm +55% cast speed, then switch to Vilenta's Propulsion"
-        ],
-        "passivePriority": "Keep the amulet instill at Warlord Leader. Add minion critical stats and faster ES recharge start to Sapphire jewels (source).",
-        "replaceGear": "Replace both rings with ones carrying minion mods (minion damage, attack / cast speed, minion resistances) (source).",
-        "supports": "Removing Blasphemy and self-casting Despair grows damage for pinnacle bosses and lets you add 2–3 more Spectres (source FAQ). In that case, put Heightened Curse and similar on Despair.",
-        "transitionCondition": "The amulet instill changes to Zarokh's Gift, and the Min-Max setup gear such as Sacrificial Regalia comes together."
+          "Bind a bomb-type Vaal Guard",
+          "Respec into minions",
+          "Obtain Selfless Remnants"
+        ]
       },
       {
-        "caution": "The source warns that if you do not snapshot with the snapshot tree, you lose about 50% of your total damage. If you will not do it, stay on the regular tree. The fourth ascendancy is stated in the source to be \"completely useless\", so there is no need to hurry it (source).",
-        "gearPriority": "If Sacrificial Regalia comes together with the right mods, it is the best chest. The finished Alpha's Howl is 2 sockets + Legacy of Greymake, either corrupted with \"+1 to all minion skill levels\" or double-corrupted with +25–30 Spirit. A Mageblood is also an option instead of the rare belt (source).",
-        "label": "Min-Max (finished form)",
-        "mainSkill": "Replace Wolf Pack with Ghost Dance or a Skeletal Sniper to optimize Spirit. Put Khatal's Rejuvenation on Into the Breach (can be omitted if expensive). Using the Remnant snapshot (entering with Weapon Set II) grows damage a further 20–30%, but it is an advanced optimization the source calls completely optional (source)",
+        "label": "Early Maps",
+        "mainSkill": "Replace Vaal Guard with Spark spectres: Powered Zealot (found in maps) or Chaos Zealot (Trial of Chaos). You support with Pain Offering and Despair.",
+        "supports": "Spectre support candidates: Wildshards II, Pierce III, Feeding Frenzy II. Swapping the Skeletal Storm Mage to Wardbound Minions is an option.",
+        "passivePriority": "Enhanced Barrier, Mindful Awareness and Spectral Ward for ES and evasion.",
+        "gearPriority": "Get Alpha's Howl (+60 Spirit), or a +2 minion skill helmet if expensive. Bones of Ullr for reservation efficiency and movement speed.",
+        "replaceGear": "Replace Spirit and minion-level slots.",
+        "caution": "Powered Zealot/Chaos Zealot also have variants: confirm the 55-Spirit type firing big blue Spark balls before binding. Spectre spell damage is about 55% less at gem Lv20.",
+        "transitionCondition": "Graduate from Flame Wall/Raging Spirits into the completed army.",
         "nowActions": [
-          "Change the instill to Zarokh's Gift",
-          "Aim for an Alpha's Howl with Legacy of Greymake",
-          "Replace Wolf Pack with Ghost Dance or a Skeletal Sniper"
-        ],
-        "passivePriority": "The amulet instill is Zarokh's Gift. If you obtain a Megalomaniac with Right Hand of Darkness, respec the pathing toward it (source).",
-        "replaceGear": "Replace the Amanamu's Gaze in Bones of Ullr with Farrul's Rune of the Chase, and secure movement speed with the Quicksilver-type effect of Legacy of Greymake (source).",
-        "supports": "Replace the Powered Zealot / Chaos Zealot's Feeding Frenzy II with Dialla's Desire, and the Skeletal Storm Mage's Lightning Attunement with Esh's Radiance. Put Atziri's Communion on Blasphemy or Convalescence (source).",
-        "transitionCondition": "The finished form. From here, rerolling jewels and corruptions is the focus."
+          "Swap to Spark spectres",
+          "Confirm the variant before binding",
+          "Aim for Alpha's Howl"
+        ]
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Complete the army around Skeletal Storm Mage and Convalescence. Despair goes on Blasphemy as a curse aura; Pain Offering buffs the army.",
+        "supports": "The old Pain Offering setup used Brutus' Brain, now unobtainable; rebuild with available supports.",
+        "passivePriority": "Heavy Buffer + Mind Over Matter use mana as a defence layer. Inner Faith + The Hollowkeeper reduce curse effect.",
+        "gearPriority": "Prism Guardian for more Spirit. Runeforge Enfolding Dawn.",
+        "replaceGear": "Replace Spirit and ES/evasion slots.",
+        "caution": "Tankier from here, but still not recommended for HC. Wardbound Minions need about 100 Ward secured.",
+        "transitionCondition": "Minion cast speed and Spirit are in place for finished-form swaps.",
+        "nowActions": [
+          "Complete the army",
+          "Put Despair on Blasphemy",
+          "Extend Spirit"
+        ]
+      },
+      {
+        "label": "Endgame (Finished)",
+        "mainSkill": "Spark spectre army plus purple-flame added chaos damage is the finished form. For pinnacle bosses, drop Blasphemy and self-cast Despair for more damage and extra spectres.",
+        "supports": "Swap candidates: Feeding Frenzy II to Dialla's Desire, Lightning Attunement to Esh's Radiance.",
+        "passivePriority": "Add ES recharge start speed on Sapphire jewels; jewels grant no critical chance.",
+        "gearPriority": "Rare belt minion extra-projectile mod and a high-ES +2 minion level focus are targets; corrupted Alpha's Howl is in view.",
+        "replaceGear": "Update one slot at a time by performance difference.",
+        "caution": "Choose the fourth ascendancy from the new nodes (such as Order of the Keepers) to fit the setup.",
+        "transitionCondition": "After finishing, jewel and corruption hunting takes over.",
+        "nowActions": [
+          "Self-cast Despair for bosses",
+          "Hunt jewels",
+          "Aim for corrupted pieces"
+        ]
       }
     ],
-    "mainSkill": "A minion army setup whose main force is Spectres bound with Bind Spectre. Late in the campaign it is bomb-type Vaal Guards; from mapping, Powered Zealot / Chaos Zealot Spectres firing Spark carry the damage, and Waking Dream's purple flames are transferred to the minions with Selfless Remnants to stack added chaos damage",
+    "mainSkill": "Bind Spectre army + Waking Dream purple flames",
     "mainSkillTiming": {
-      "available": "The main minion setup cannot be used until late Act 3. Acts 1–3 progress on crossbow leveling with Explosive Grenade and Flash Grenade, and after reaching Utzaal (around Lv41–43) you bind a bomb-type Vaal Guard with Bind Spectre and then transition",
-      "checkedAt": "2026-11-25",
+      "available": "The minion setup starts late Act 3 (around Lv41–43). Selfless Remnants is a Tier 5 support, so the engine completes around Lv50",
+      "checkedAt": "2026-12-15",
       "guide": "https://maxroll.gg/poe2/build-guides/lightning-minion-acolyte-of-chayula-build-guide",
-      "recommendedSwitch": "Prepare around Lv41–43 and about 35,000 gold, bind the Vaal Guard (the type that throws bombs, 50 Spirit) first, then respec your passives. Vaal Guards also come in melee and ranged types under the same name, so choose the individual that throws bombs",
+      "recommendedSwitch": "After reaching Utzaal, bind a bomb-type Vaal Guard first, then respec. Until Selfless Remnants drops, flames do not transfer to minions",
       "source": "https://maxroll.gg/poe2/build-guides/lightning-minion-acolyte-of-chayula-build-guide"
     },
     "mappingRating": 4,
@@ -192,65 +225,64 @@
       }
     },
     "reviewedFacts": {
-      "checkedAt": "2026-11-25",
-      "difficulty": "Medium to High (crossbow leveling → respec late in Act 3, and identifying the right Spectre variant is required)",
-      "gearDependence": "Centered on +levels to all minion skills (sceptre, helmet, amulet) and securing Spirit. No unique is mandatory for the campaign to function, but the source says you \"really need\" Alpha's Howl at the start of mapping",
-      "operation": "Low (few buttons from the Mid setup onward. You mainly maintain Pain Offering and Despair. Refutation cannot be obtained in 1.0, so it is not used)",
+      "checkedAt": "2026-12-15",
+      "difficulty": "Medium–High (crossbow leveling, late Act 3 swap, engine completes around Lv50, spectre variant checks)",
+      "gearDependence": "All minion skill levels and Spirit; no unique required for the campaign",
+      "operation": "Low (few buttons once complete; maintain Pain Offering and Despair)",
       "source": "https://maxroll.gg/poe2/build-guides/lightning-minion-acolyte-of-chayula-build-guide",
       "ssfNote": "Whether the build works in SSF is not stated in the source. The source says no unique is mandatory for the campaign to function, but from mapping onward much of it assumes specified uniques"
     },
-    "seoDescription": "PoE2 build guide based on 0.5.5 sources: Lightning Minion Acolyte of Chayula — skills, supports, gear and passives from crossbow / grenade leveling to Endgame (Min-Max). Enter your current level to see the three things to do now.",
-    "seoTitle": "PoE2 Lightning Minion Acolyte of Chayula Build Guide 0.5.5",
+    "seoDescription": "PoE2 1.0 Lightning Minion Acolyte of Chayula leveling guide: crossbow leveling, the late Act 3 minion swap, the Lv50 engine completion, ascendancy order and gear priorities from Lv1 to Endgame, with three things to do now.",
+    "seoTitle": "PoE2 Lightning Minion Acolyte of Chayula Build Guide 1.0 | Leveling, Gear and Order",
     "slug": "lightning-minion-chayula",
     "sources": [
       {
-        "checkedAt": "2026-11-25",
         "name": "Maxroll: Lightning Minion Acolyte of Chayula Build Guide",
-        "type": "Overseas Endgame guide (patch 0.5.5, by Helm Breaker, updated November 2, 2026; text checked directly)",
-        "url": "https://maxroll.gg/poe2/build-guides/lightning-minion-acolyte-of-chayula-build-guide"
+        "url": "https://maxroll.gg/poe2/build-guides/lightning-minion-acolyte-of-chayula-build-guide",
+        "checkedAt": "2026-12-15",
+        "type": "Overseas 1.0 guide"
       },
       {
-        "checkedAt": "2026-11-25",
         "name": "Maxroll: League Starter Build Tier List",
-        "type": "A Tier placement confirmed directly in the league starter Tier list (the basis for leagueStarter)",
-        "url": "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list"
+        "url": "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas tier list (1.0, A Tier)"
       },
       {
-        "checkedAt": "2026-11-25",
-        "name": "poe2db (Japanese): Skeletal Storm Mage",
-        "type": "Japanese name and mechanics cross-check (a lightning minion that supplements Shock application and the Muster effect)",
-        "url": "https://poe2db.tw/jp/Skeletal_Storm_Mage"
+        "name": "PoE2DB (JP): Waking Dream",
+        "url": "https://poe2db.tw/jp/Waking_Dream",
+        "checkedAt": "2026-12-14",
+        "type": "Japanese database"
       },
       {
-        "checkedAt": "2026-11-25",
-        "name": "poe2db (Japanese): Wardbound Minions",
-        "type": "Japanese name and mechanics cross-check (consumes Ward to protect minions and grant Onslaught)",
-        "url": "https://poe2db.tw/jp/Wardbound_Minions"
+        "name": "PoE2DB (JP): Selfless Remnants",
+        "url": "https://poe2db.tw/jp/Selfless_Remnants",
+        "checkedAt": "2026-12-14",
+        "type": "Japanese database"
       },
       {
-        "checkedAt": "2026-11-25",
-        "name": "poe2db (Japanese): Waking Dream",
-        "type": "Japanese name and mechanics cross-check (the ascendancy that is the source of Into the Breach and Flames of Chayula)",
-        "url": "https://poe2db.tw/jp/Waking_Dream"
+        "name": "Official patch notes: Content Update 1.0.0",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-14",
+        "type": "Official patch notes"
       }
     ],
     "ssf": null,
     "status": "verified",
     "strengths": [
-      "Very high damage (source strength: Very high damage). On top of the Spark-firing Spectre army, the added chaos damage from Waking Dream rides along. (Choice of Power was removed in 1.0. How the added chaos damage scales will be checked in 1.0.)",
-      "Tanky from the Mid setup onward (source strength: Tanky (In the Mid setup)). Stacking ES and Evasion, plus damage reduction from Loyalty and Wolf Pack. (Refutation cannot be obtained in 1.0, so it is not used.)",
-      "Few buttons from the Mid setup onward (source strength: Few buttons in the Mid setup). The minions do the processing, and you mainly maintain Pain Offering and Despair.",
-      "No unique is mandatory for the campaign to function (source). It grows with common uniques such as Enfolding Dawn and Bones of Ullr."
+      "Spark spectres carry the Waking Dream purple-flame added chaos damage. Choice of Power still exists in 1.0 as a Lucid Dreaming choice, turning all flames purple; Lucid Dreaming itself grants 50% increased Remnant effect and 50% larger pickup range.",
+      "Tanky with few buttons once the army is complete; you mainly maintain Pain Offering and Despair.",
+      "No unique required for the campaign to function; common uniques scale it.",
+      "Acolyte of Chayula was reworked in 1.0 with new nodes; Chayula's Gift now takes 20% of physical damage as chaos."
     ],
-    "updatedAt": "2026-11-02",
-    "version": "0.5.5",
+    "updatedAt": "2026-12-15",
+    "version": "1.0",
     "weaknesses": [
-      "Acts 1–3 are not minion leveling (source weakness: Non-Minion leveling in Act 1-3). You progress with a crossbow and grenades, and a respec of about 35,000 gold is needed late in Act 3.",
-      "Can be squishy until the Mid setup (source weakness: Can be squishy until Mid setup).",
-      "Not recommended for HC (source weakness: Not recommended for HC).",
-      "You must watch for Spectre variants. Both Vaal Guards and Powered Zealots / Chaos Zealots have different variants under the same name, and you must bind the right type (for Vaal Guards the bomb type; for the Zealots the 55-Spirit type that fires big blue lightning orbs) (source).",
-      "Whether the build works in SSF is not stated in the source.",
-      "Re-checking for 1.0: Spectre spell damage fell sharply (about -25% at gem Lv10, -55% at Lv20, -70% at Lv30). Bind Spectre's Spirit cost is reduced by up to 35% for low-life, low-damage monsters. Acolyte of Chayula changed substantially (Order of the Keepers and Herald of the Dreamer added; The Unravelling became a 4-way multi-choice; Chayula's Gift adds taking 20% of physical damage as chaos; Inner Turmoil removed). Alpha's Howl was reworked in 1.0 (+60 Spirit, was +100; grants Werewolf Pack). Crossbows were fully reworked."
+      "Acts 1–3 are not minion leveling: crossbow and grenades, swapping to minions late in Act 3.",
+      "Selfless Remnants moved from support Tier 2 to Tier 5 (item level 55), so the flame-transfer engine completes around Lv50.",
+      "Spectre spell damage was heavily reduced in 1.0 (about 25% less at gem Lv10, 55% at Lv20, 70% at Lv30); Spark spectres take this directly.",
+      "Refutation and Brutus' Brain are unobtainable in 1.0; the old Onslaught and Pain Offering setups do not carry over.",
+      "Squishy until the army is complete and not recommended for HC. Spectres have same-name variants to tell apart."
     ]
   },
   "related": [

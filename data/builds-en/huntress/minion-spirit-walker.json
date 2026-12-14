@@ -1,7 +1,7 @@
 {
   "build": {
     "ascendancy": "Spirit Walker",
-    "audience": "Players who like summoner play — letting an army fight while they support — and can enjoy an early setup switch",
+    "audience": "Players who like summoning play where the army fights and they support, and who enjoy an early setup swap",
     "beginnerRating": 3,
     "bossRating": 4,
     "budget": "No fixed price",
@@ -13,122 +13,155 @@
       {
         "date": "2026-12-12",
         "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+      },
+      {
+        "date": "2026-12-15",
+        "summary": "Rewritten for 1.0. Swap timing, ascendancy order, Act-by-Act leveling steps and gear priorities were checked against 1.0 overseas guides and the official patch notes. In-game confirmation is still to come, and the status display is unchanged."
       }
     ],
     "className": "Huntress",
     "classSlug": "huntress",
     "damageRating": 4,
     "defenseRating": 3,
-    "difficulty": "Level with a crossbow early, respec into the minion setup at Lv22. Requires companion selection and Spirit management",
+    "difficulty": "Medium (crossbow leveling to around Lv22, about 5,000 gold to respec into minions; companion hunting and Spirit management)",
     "gearPriorities": [
-      "Sceptre: + minion skill levels and Spirit. The base for the army's numbers and damage (U4GM summary).",
-      "Helmet: + minion skill levels. Look for it with top priority alongside the sceptre (U4GM summary).",
-      "Minion damage and minion attack speed: stack them across all gear (U4GM summary).",
-      "Spirit: decides how many companions and support skills you can run at once. Calculate the reservation allocation first (U4GM summary).",
-      "Defense: early on, added damage, Life and resistances (Zizaran's video summary). Later, grow ES and prepare for the Chaos Inoculation transition (U4GM summary).",
-      "Jewels: leave special jewel upgrades for later, within what the budget allows (U4GM summary)."
+      "Sceptre, helmet and amulet: +minion skill levels, the top stat for army headcount and damage.",
+      "Spirit: decides how many companions and support skills run together; calculate reservations first.",
+      "Body: Enfolding Dawn (10–20% all resistances) into Soul Mantle at Lv36. Later build ES + evasion toward Chaos Inoculation.",
+      "Rares: minion damage, minion attack speed, life and resistances.",
+      "Jewels: special jewel upgrades can wait until budget allows."
     ],
     "id": "huntress-minion-spirit-walker",
     "leagueStarter": true,
     "levelingStages": [
       {
-        "caution": "The finished army setup cannot be assembled at this stage. Do not force minions; progress with the crossbow (U4GM summary). Do not spend all the gold for the respec.",
-        "gearPriority": "Flat added damage, Life, resistances. Gear can be minimal (Zizaran's video summary).",
-        "label": "Lv1–21 (crossbow leveling)",
-        "mainSkill": "Progress with a crossbow. Flash Grenade is the leveling mainstay, Explosive Grenade is single-target for bosses you have stopped in place, Frost Bomb supports bosses, and Crossbow Shot fills in as the basic attack",
+        "label": "Lv1–10",
+        "mainSkill": "Progress with a crossbow: Explosive Grenade and Flash Grenade are the leveling core, and 1.0 guides keep this setup.",
+        "supports": "Use available supports.",
+        "passivePriority": "Pre-swap attack tree.",
+        "gearPriority": "Flat added damage, life and resistances; minimal gear is fine.",
+        "replaceGear": "Replace the crossbow and life/resistance slots.",
+        "caution": "The army cannot be assembled yet; do not force minions and keep respec gold.",
+        "transitionCondition": "Into Act 2; keep crossbow leveling.",
         "nowActions": [
-          "Clear packs with Flash Grenade",
-          "Update to gear with added damage, Life and resistances",
-          "Keep gold saved for the respec"
-        ],
-        "passivePriority": "Use the pre-transition attack tree. Follow the source guide's leveling tree (planner).",
-        "replaceGear": "Compare crossbows by added damage first.",
-        "supports": "Plan to attach area-expanding supports / runes to Flash Grenade (per Zizaran's video summary. Check the exact gem setup in the source guide's (Maxroll) planner).",
-        "transitionCondition": "Reach around Lv22 and be able to attempt the Trial of the Sekhemas (first ascendancy)."
+          "Clear packs with grenades",
+          "Prioritise flat damage, life and resistances",
+          "Keep respec gold"
+        ]
       },
       {
-        "caution": "The bear spirit does not count toward the companion limit (poe2db). Spirit reservation allocation decides how many companions and support skills you can run (U4GM summary).",
-        "gearPriority": "Start looking for + minion skill levels on helmet and sceptre. Next, minion damage and minion attack speed (U4GM summary).",
-        "label": "Lv22–End of Act 2 (transition begins)",
-        "mainSkill": "Choose Spirit Walker at the first ascendancy and add the Wild Protector bear spirit to the army. Transition toward minions while still using crossbow attacks",
+        "label": "Lv11–20",
+        "mainSkill": "Keep crossbow leveling and prepare for the Sekhema trial.",
+        "supports": "Maintain grenade supports.",
+        "passivePriority": "Keep attack nodes; prepare for the Lv22 respec.",
+        "gearPriority": "Maintain life/resistances; start looking for +minion level helmet and sceptre.",
+        "replaceGear": "Replace the crossbow; stash minion gear.",
+        "caution": "Crossbows were fully reworked in 1.0; ammunition skill costs are paid on use.",
+        "transitionCondition": "Reach around Lv22 and attempt the Sekhema trial (first ascendancy).",
+        "nowActions": [
+          "Head for the Sekhema trial",
+          "Look for minion gear",
+          "Keep gold saved"
+        ]
+      },
+      {
+        "label": "Lv21–30",
+        "mainSkill": "Take the Wild Protector bear at the first ascendancy and shift toward minions alongside crossbow attacks. Add Skeletal Warrior/Sniper and Wolf Pack.",
+        "supports": "Companion support core: Minion Splash I, Rapid Attacks I, Feeding Frenzy II (35% more, 30% more taken).",
+        "passivePriority": "Respec from attack to minion nodes for about 5,000 gold. First ascendancy point is Wild Protector (Act 2).",
+        "gearPriority": "Look for +minion skill levels on helmet and sceptre, then minion damage and attack speed.",
+        "replaceGear": "Swap to minion-level slots.",
+        "caution": "The bear does not count toward the companion limit. Spirit reservations decide companion and support counts. Muster only helps skeletons.",
+        "transitionCondition": "Into Act 3; take The Natural Order as the second ascendancy.",
         "nowActions": [
           "Take Wild Protector",
-          "Respec passives to minion-based",
-          "Look for a helmet and sceptre with + minion skill levels"
-        ],
-        "passivePriority": "Respec passives from attack-based to minion-based (Switchblade Gaming's guide puts the Lv22 respec as the turning point, at a cost of about 7,000 gold). The first ascendancy point is Wild Protector.",
-        "replaceGear": "Consider switching the weapon from a crossbow to a sceptre with minion skill levels.",
-        "supports": "Plan to give companions Minion Splash, Rage, Rapid Attacks and Hulking Minions type supports (Zizaran's video summary).",
-        "transitionCondition": "Advance to Act 3 and be able to take The Natural Order at the second ascendancy."
+          "Respec into minions",
+          "Look for +minion level helmet and sceptre"
+        ]
       },
       {
-        "caution": "You can take at most 1 Tamed Beast (unique beast) at a time (The Natural Order, poe2db). Obtaining a targeted companion (the Mighty Silverfist or one with a Haste aura) requires farming (a weakness in Zizaran's video summary).",
-        "gearPriority": "Balance + minion skill levels (helmet / sceptre), Spirit, Life and resistances.",
-        "label": "Act 3–Campaign End (forming the army)",
-        "mainSkill": "With The Natural Order, Tame Beast can capture unique beasts. Build the army around the Mighty Silverfist as the main candidate, with Wolf Pack and Skeletal minions. You support with Pain Offering, Mark for Death and Charged Mark",
+        "label": "Lv31–40",
+        "mainSkill": "The Natural Order (Act 3) lets you tame unique beasts. Tame Mighty Silverfist in the Act 3 jungle ruins as the core. You support with Pain Offering, Ravenous Swarm and Despair.",
+        "supports": "Keep companion supports. After Bond of the Mamba, drop Brutality I (the chaos addition disappears).",
+        "passivePriority": "Second ascendancy point is The Natural Order. Extend companion nodes such as Bond of the Ape, Inspiring Ally and Trusted Kinship.",
+        "gearPriority": "Balance +minion levels (helmet, sceptre, amulet), Spirit, life and resistances. Body goes Enfolding Dawn into Soul Mantle at Lv36.",
+        "replaceGear": "Replace body and minion-level slots.",
+        "caution": "Only one tamed unique beast at a time. Spell-type beasts suffer the spell damage cut; choose melee types.",
+        "transitionCondition": "Into Act 4 with the army roster assembled.",
         "nowActions": [
-          "Aim to capture the Mighty Silverfist",
-          "Settle the use of Pain Offering and marks",
-          "Check the Spirit breakdown"
-        ],
-        "passivePriority": "The second ascendancy point is The Natural Order. The third is The Mórrigan's Balance, where 60% of the main-hand weapon's damage is added to companions (Switchblade Gaming's order).",
-        "replaceGear": "If Spirit is short, prioritize updating the sceptre and Spirit sources.",
-        "supports": "Skeletal minions also serve as targets for Pain Offering (U4GM summary). Companion supports continue the plan from the transition stage.",
-        "transitionCondition": "Finish the campaign with the army's lineup in place and enter maps."
+          "Tame Mighty Silverfist",
+          "Lock in Pain Offering and mark play",
+          "Check Spirit reservations"
+        ]
       },
       {
-        "caution": "Early defense tends to be unstable. There are points where a patchwork of armor, evasion and block is needed (a weakness in Zizaran's video summary).",
-        "gearPriority": "Minion skill levels, minion damage, minion attack speed, Spirit (the Endgame priorities in the U4GM summary).",
+        "label": "Lv41–Campaign End",
+        "mainSkill": "Acts 4–6 expand the army. Swap Freezing Mark to Sniper's Mark.",
+        "supports": "Adjust supports per companion role.",
+        "passivePriority": "Third ascendancy point is The Mórrigan's Balance (60% of main-hand weapon damage to companions). Extend Bond of the Mamba, Unspoken Bond, Sturdy Ally, Captivating Companionship and Easy Going.",
+        "gearPriority": "Minion levels, minion damage, minion attack speed and Spirit.",
+        "replaceGear": "Replace slots for missing roles.",
+        "caution": "Loyalty stacking defence was weakened in 1.0; prioritise the ES/evasion base.",
+        "transitionCondition": "Finish the campaign and enter maps with the army.",
+        "nowActions": [
+          "Expand the army",
+          "Take The Mórrigan's Balance",
+          "Build the ES/evasion base"
+        ]
+      },
+      {
         "label": "Early Maps",
-        "mainSkill": "Clear with the army. You maintain marks and Pain Offering from a safe position and leave the killing to the army",
+        "mainSkill": "Clear with the army; maintain marks and Pain Offering from a safe position while the army kills.",
+        "supports": "Maintain army supports; swap for missing clear or single-target roles.",
+        "passivePriority": "Extend minion damage and companion nodes; build the ES/evasion defence base.",
+        "gearPriority": "Minion levels, minion damage, minion attack speed and Spirit.",
+        "replaceGear": "Fix resistances and life.",
+        "caution": "Early defence can be unstable; cover attribute shortfalls with gear.",
+        "transitionCondition": "Army is stable in higher-tier maps; start collecting ES gear.",
         "nowActions": [
-          "Sort out resistances and Life",
-          "Review the companion lineup",
+          "Fix resistances and life",
+          "Review the companion roster",
           "Start looking for ES gear"
-        ],
-        "passivePriority": "Extend minion damage and companion nodes, and start building the defense base (evasion / ES).",
-        "replaceGear": "If you get killed, update armor and resistances; if damage is lacking, update slots with + minion skill levels.",
-        "supports": "Keep the army's support setup, and swap according to the role that is lacking (area / single target).",
-        "transitionCondition": "The army is stable in high-Tier maps and you start gathering ES gear."
+        ]
       },
       {
-        "caution": "Transitioning to Chaos Inoculation before ES has grown enough leaves you fragile (U4GM summary).",
-        "gearPriority": "Build an ES base. Prepare the transition to Chaos Inoculation.",
         "label": "Early Endgame",
-        "mainSkill": "Continue strengthening the army. Work on companion selection (beasts with auras and the like) with the finished ascendancy in view",
+        "mainSkill": "Complete the army with an aura companion and 1–3 Skeletal Clerics.",
+        "supports": "Optimise supports per companion role.",
+        "passivePriority": "Fourth ascendancy point is Idolatry (Endgame, with an Idol equipped). Build the ES base.",
+        "gearPriority": "Build ES toward the Chaos Inoculation swap.",
+        "replaceGear": "Swap into ES gear gradually.",
+        "caution": "Swapping to Chaos Inoculation before ES is grown makes you fragile. Idolatry needs Idol gear and its resistance penalty covered.",
+        "transitionCondition": "ES is grown enough for Chaos Inoculation.",
         "nowActions": [
-          "Swap to ES gear step by step",
-          "Continue companion selection",
-          "Cover attribute shortfalls with gear"
-        ],
-        "passivePriority": "The fourth ascendancy point candidate is Idolatry. However, it assumes Idol gear, and the resistance penalty must be covered by gear (Switchblade Gaming's guide).",
-        "replaceGear": "Update starting from high-ES chest and helmet pieces.",
-        "supports": "Optimize supports for each companion's role. Check exact combinations in the source guide's planner.",
-        "transitionCondition": "ES has grown enough to transition to Chaos Inoculation."
+          "Hunt an aura companion",
+          "Swap into ES gear",
+          "Cover attribute shortfalls"
+        ]
       },
       {
-        "caution": "Strict attribute requirements are the biggest hurdle (a weakness in Zizaran's video summary). There is no way to recall minions, and companion positioning inconveniences remain (same source). There are reports that with certain Tablet mods, when a unique monster gains rare mods, the companion's critical strike chance grows close to the cap (same source).",
-        "gearPriority": "Maximize minion skill levels, and upgrade jewels according to budget (U4GM summary. Expensive ones can wait).",
-        "label": "Endgame (ES / Chaos Inoculation)",
-        "mainSkill": "Handle high-Tier maps and bosses with an army centered on the Mighty Silverfist",
+        "label": "Endgame (Finished)",
+        "mainSkill": "A Mighty Silverfist-centred army handles high-tier maps and bosses.",
+        "supports": "Optimise companion and skeleton supports by role.",
+        "passivePriority": "Take Chaos Inoculation; finish defence around ES and evasion.",
+        "gearPriority": "Maximise minion skill levels; jewel upgrades within budget.",
+        "replaceGear": "Update one slot at a time by performance difference.",
+        "caution": "No recall tool exists, so companion positioning stays awkward.",
+        "transitionCondition": "After finishing, companion hunting and jewels take over.",
         "nowActions": [
-          "Resolve attribute shortfalls",
-          "Upgrade jewels within budget",
-          "Continue selecting companion mods"
-        ],
-        "passivePriority": "Take Chaos Inoculation. Finish defense around ES and evasion.",
-        "replaceGear": "Life stats are no longer needed. Update one piece at a time based on ES and minion stats.",
-        "supports": "The source guide's (Maxroll) Endgame planner setup is authoritative for companion and Skeletal supports. The summary sources could not confirm individual gems.",
-        "transitionCondition": "After completion, extend the build through companion selection and jewels."
+          "Hunt companion mods",
+          "Update jewels within budget",
+          "Resolve attribute shortfalls"
+        ]
       }
     ],
-    "mainSkill": "An army of unique beasts captured with Tame Beast, the Wild Protector bear spirit, Wolf Pack and Skeletal minions",
+    "mainSkill": "Wild Protector bear + tamed unique beast and skeleton army",
     "mainSkillTiming": {
-      "available": "The core of the army setup (Tame Beast and the ascendancy nodes) is not available early. The transition begins from the first ascendancy (Trial of the Sekhemas, around Lv22)",
-      "checkedAt": "2026-11-25",
-      "guide": "https://vishalbharat.in/read-blog/95242_u4gm-guide-to-poe-2-0-5-5-minion-army-spirit-walker.html",
-      "recommendedSwitch": "Around Lv22, once you finish the Trial of the Sekhemas, take Wild Protector and respec passives from attack-based to minion-based. In Act 3, take The Natural Order and start capturing unique beasts",
-      "source": "https://vishalbharat.in/read-blog/95242_u4gm-guide-to-poe-2-0-5-5-minion-army-spirit-walker.html"
+      "available": "The army core (Wild Protector and Tame Beast) is not available early; the swap starts at the first ascendancy (Sekhema trial, around Lv22)",
+      "checkedAt": "2026-12-15",
+      "guide": "https://conquestcapped.com/guides/path-of-exile-2/minion-spirit-walker-build/",
+      "recommendedSwitch": "After the Sekhema trial around Lv22, take Wild Protector and respec into minions for about 5,000 gold. Take The Natural Order in Act 3 to start taming unique beasts",
+      "source": "https://conquestcapped.com/guides/path-of-exile-2/minion-spirit-walker-build/"
     },
     "mappingRating": 4,
     "name": "Minion Spirit Walker",
@@ -192,73 +225,64 @@
       }
     },
     "reviewedFacts": {
-      "checkedAt": "2026-11-25",
-      "difficulty": "Medium (crossbow leveling → respec to minions at Lv22, with companion selection)",
-      "gearDependence": "Centered on minion skill levels (helmet / sceptre) and securing Spirit. Defense moves to ES in the later half",
-      "operation": "Low (the army handles combat; you maintain positioning, marks and offerings)",
-      "source": "https://vishalbharat.in/read-blog/95242_u4gm-guide-to-poe-2-0-5-5-minion-army-spirit-walker.html",
+      "checkedAt": "2026-12-15",
+      "difficulty": "Medium (crossbow leveling, minion respec around Lv22, companion hunting)",
+      "gearDependence": "Minion skill levels (helmet, sceptre, amulet) and Spirit; ES defence later",
+      "operation": "Low (the army fights; you handle positioning, marks and offerings)",
+      "source": "https://conquestcapped.com/guides/path-of-exile-2/minion-spirit-walker-build/",
       "ssfNote": "Whether it works in SSF is not stated in the sources. Note that capturing specific unique beasts (such as the Mighty Silverfist) is a prerequisite."
     },
-    "seoDescription": "PoE2 build guide based on 0.5.5 sources: Minion Spirit Walker's skills, supports, gear and passives from crossbow leveling to Endgame (ES setup). Enter your current level to see the three things to do now.",
-    "seoTitle": "PoE2 Minion Spirit Walker Build Guide 0.5.5",
+    "seoDescription": "PoE2 1.0 Minion Spirit Walker leveling guide: crossbow leveling, the Lv22 army swap, Act 3 taming, ascendancy order and gear priorities from Lv1 to Endgame, with three things to do now.",
+    "seoTitle": "PoE2 Minion Spirit Walker Build Guide 1.0 | Lv22 Swap, Leveling and Gear",
     "slug": "minion-spirit-walker",
     "sources": [
       {
-        "checkedAt": "2026-11-25",
-        "name": "U4GM: Guide to PoE 2 0.5.5 Minion Army Spirit Walker (via mirror)",
-        "type": "Summary of an overseas guide (referenced for the progression, skills and gear direction of Zizaran's Maxroll guide. The Maxroll text could not be checked directly due to HTTP 403)",
-        "url": "https://vishalbharat.in/read-blog/95242_u4gm-guide-to-poe-2-0-5-5-minion-army-spirit-walker.html"
+        "name": "ConquestCapped: Minion Spirit Walker Build",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/minion-spirit-walker-build/",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas 1.0 guide"
       },
       {
-        "checkedAt": "2026-11-25",
-        "name": "Exile Codex: My STRONGEST Starter Ever! Spirit Walker Summoner Guide (Zizaran)",
-        "type": "Summary of Zizaran's video guide (referenced for strengths / weaknesses, early gems and companion supports. The source is a video from the 0.5 period)",
-        "url": "https://exile.codex-wiki.com/builds/my-strongest-starter-ever-spirit-walker-summoner-guide/"
+        "name": "Maxroll: League Starter Build Tier List",
+        "url": "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list",
+        "checkedAt": "2026-12-14",
+        "type": "Overseas tier list (1.0, S Tier)"
       },
       {
-        "checkedAt": "2026-11-25",
-        "name": "Switchblade Gaming: PoE2 Huntress Spirit Walker Guide (Build 2 — Minion Army Beast Tamer)",
-        "type": "Ascendancy guide (cross-checking the ascendancy order and the army's components. Verified at the 0.5.0 point)",
-        "url": "https://www.switchbladegaming.com/path-of-exile-2/huntress-spirit-walker-guide/"
+        "name": "PoE2DB (JP): Wild Protector",
+        "url": "https://poe2db.tw/jp/Wild_Protector",
+        "checkedAt": "2026-12-14",
+        "type": "Japanese database"
       },
       {
-        "checkedAt": "2026-11-25",
-        "name": "SlashSkill: PoE 2 Best Minion Builds (0.5)",
-        "type": "Build ranking article (referenced for the overall evaluation of Zookeeper Spirit Walker. From the 0.5 period)",
-        "url": "https://www.slashskill.com/poe-2-best-minion-builds-0-5-every-top-summoner-and-companion-build-ranked/"
+        "name": "PoE2DB (JP): The Natural Order",
+        "url": "https://poe2db.tw/jp/The_Natural_Order",
+        "checkedAt": "2026-12-14",
+        "type": "Japanese database"
       },
       {
-        "checkedAt": "2026-11-25",
-        "name": "poe2db (Japanese): Wild Protector",
-        "type": "Japanese name and mechanics cross-check (confirmed the bear spirit does not count toward the companion limit)",
-        "url": "https://poe2db.tw/jp/Wild_Protector"
-      },
-      {
-        "checkedAt": "2026-11-25",
-        "name": "poe2db (Japanese): The Natural Order",
-        "type": "Japanese name and mechanics cross-check (Tame Beast can capture unique beasts; at most 1 at a time)",
-        "url": "https://poe2db.tw/jp/The_Natural_Order"
+        "name": "Official patch notes: Content Update 1.0.0",
+        "url": "https://pathofexile2.com/community/post/683",
+        "checkedAt": "2026-12-14",
+        "type": "Official patch notes"
       }
     ],
     "ssf": null,
     "status": "verified",
     "strengths": [
-      "The army handles combat, so you can focus on positioning and support (Switchblade Gaming's guide states 'The companions do the killing').",
-      "Companions serve as both tank and damage, smoothly handling both clear and single target (Zizaran's video summary, Exile Codex).",
-      "Leveling is cheap and stable. Early gear only needs added damage, Life and resistances (same source).",
-      "Huge scaling potential. There are reports of one-shotting most content and three-shotting bosses (same source).",
-      "Listed as A Tier in Maxroll's League Starter Tier List (updated November 3, 2026), and a setup Zizaran adopted as his own league starter."
+      "Top-class league starter evaluation in 1.0. The army fights while you focus on positioning and support.",
+      "Melee companions are maintained by compensation (Mighty Silverfist gains +363% more added damage), favouring army setups.",
+      "Companions revive in 15 seconds (other minions 7.5), so the army rarely collapses.",
+      "No required unique; early gear only needs flat damage, life and resistances."
     ],
-    "updatedAt": "2026-11-03",
-    "version": "0.5.5",
+    "updatedAt": "2026-12-15",
+    "version": "1.0",
     "weaknesses": [
-      "The main army setup cannot be used from the start. You level with a crossbow (grenades) until Lv22, and need gold for the passive respec (U4GM summary / Zizaran's video summary).",
-      "Attribute requirements are strict, and you can easily end up chasing stats (a weakness in Zizaran's video summary).",
-      "Early defense is unstable, and there are points where you need a patchwork of armour, evasion and block (same source).",
-      "Obtaining specific companions (the Mighty Silverfist, beasts with a Haste aura) requires targeted farming (same source).",
-      "There is no way to recall minions (a Convocation equivalent), leaving positioning inconveniences (same source).",
-      "Whether it works in SSF is not stated in the sources.",
-      "Re-checking for 1.0: Mighty Silverfist is listed at +363% more added damage. The army setup looks buffed, but whether the compensation applies to Tame Beasts is unconfirmed. Spectre and Tame Beast spell damage fell sharply (about -55% at gem Lv20). This build's army is mostly attack-based so it is less affected, but the impact on Wolf Pack and skeleton minions needs checking in 1.0. Crossbows were fully reworked."
+      "The army is not available early: crossbow/grenade leveling to around Lv22, with respec gold needed.",
+      "Muster only affects undead minions in 1.0; the bear, tamed beast and Wolf Pack do not benefit, only skeletons.",
+      "Tamed beast/spectre spell damage was heavily reduced (about 55% less at gem Lv20); choose melee companions, not spell types. Mighty Silverfist base crit dropped from 25% to 15%.",
+      "Specific companions (Mighty Silverfist, aura beasts) need targeted farming.",
+      "Strict attribute requirements and unstable early defence. No convocation-style recall, so positioning stays awkward."
     ]
   },
   "related": [

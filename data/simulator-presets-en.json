@@ -521,63 +521,81 @@
     ],
     "stages": [
       {
-        "label": "Act 1 (Twister Leveling)",
-        "mainSkill": "Twister + Whirling Slash. For bosses, use Parry → Fangs of Frost to create chilled ground, then attack.",
-        "supports": "Generate chilled ground with Frost Nexus. Keep Whirling Slash at level 1 to save mana (per the source guide). Also use War Banner for single targets.",
-        "passivePriority": "Prioritise damage early on. Critical strikes are being redesigned in 1.0, so leave them for later (per the source guide). See the source guide for the per-stage trees. (Not usable in 1.0. A new tree plan will be made for 1.0.)",
-        "gearPriority": "Life and resistances on most slots. Large added damage (any element) on rings, spear and gloves. Update the spear every 5–10 levels, prioritising physical and cold damage and attack speed suffixes.",
-        "caution": "If you leave the Whirling Slash whirlwind and fire Twister, the whirlwind collapses and you lose the added damage. Always fire from inside the whirlwind.",
+        "label": "Lv1〜10",
+        "mainSkill": "Twister + Whirling Slash (kept at Lv1). On bosses, Parry into Fangs of Frost for chilled ground, then attack.",
+        "supports": "Frost Nexus generates chilled ground. War Banner helps single target. Keep Whirling Slash at Lv1 to save mana.",
+        "passivePriority": "Damage first early; do not lean into crit.",
+        "gearPriority": "Life and resistances on most slots; large flat damage on rings, spear and gloves. Replace the spear every 5–10 levels, favouring physical/cold damage and attack speed.",
+        "caution": "Casting Twister outside the whirlwind collapses it and loses the bonus. Twister was nerfed in 1.0, so early speed is lower than the old version.",
         "transitionCondition": "Act 2 begins. Barrage and Ice-Tipped Arrows become available."
       },
       {
-        "label": "Early Act 2 to the First Trial (Twister Continued)",
-        "mainSkill": "Continue with Twister. Spend Frenzy Charges with Barrage to add projectiles, and use Ice-Tipped Arrows on cooldown.",
-        "supports": "Ice-Tipped Arrows shards speed up pack clearing, so Whirling Slash is used less often. Use Freezing Mark on tough rares and bosses, and Charged Mark to also apply shocked ground.",
-        "passivePriority": "Keep prioritising damage; do not lean into critical strikes yet (per the source guide).",
+        "label": "Lv11〜20",
+        "mainSkill": "Keep Twister. Add Barrage (Tier 5) at Lv14 and use Ice-Tipped Arrows on cooldown.",
+        "supports": "Ice-Tipped Arrows shards speed up pack clear. Use Freezing Mark on tough rares and bosses.",
+        "passivePriority": "Keep damage first; still no crit.",
         "gearPriority": "Keep updating the spear. Maintain life and resistances.",
-        "caution": "Parry and Fangs of Frost can be removed once Act 2 begins (per the source guide). Do not switch to Glacial Lance until you finish the first trial.",
-        "transitionCondition": "Clear the first trial so Glacial Lance (tier 7, from level 22) and the Mirage Deadeye ascendancy become available."
+        "caution": "Parry and Fangs of Frost can be dropped from Act 2. Do not swap to Glacial Lance before the first trial.",
+        "transitionCondition": "Clear the first trial; Glacial Lance (Tier 7, Lv22) and Mirage Deadeye become available."
       },
       {
-        "label": "After the First Trial to Campaign End (Glacial Lance Switch)",
-        "mainSkill": "Glacial Lance. Summon Mirage Deadeye by attacking and Projected Mirage (formerly Mirage Archer) with a dodge roll.",
-        "supports": "Projected Mirage (formerly Mirage Archer) requires a tier 8 Spirit gem (per poe2db; the source guide lists Tier 7+). For bosses, place War Banner, apply Freezing Mark with Pounce, then freeze with Arctic Howl once the freeze is prepared and trigger Raging Cry. Fire Barrage with Frenzy Charges from Combat Frenzy.",
-        "passivePriority": "Ascendancy order: Mirage Deadeye → Gathering Winds → Called Shots → Avidity (per the source guide). Keep prioritising damage on the tree.",
-        "gearPriority": "Use a Shrine Sceptre (resistances) or an Omen Sceptre (boss critical chance; the basis for this in 1.0 is unconfirmed). Attack speed and damage on the weapon set 2 talisman scale Pounce and Arctic Howl (lower priority). Fill attribute and resistance gaps with runes.",
-        "caution": "Pounce requires a talisman in the weapon set 2 off-hand. Use both Mirages on cooldown.",
+        "label": "Lv21〜30",
+        "mainSkill": "Swap to Glacial Lance after the first trial. Attacks summon Mirage Deadeye; dodge rolls summon Projected Mirage (formerly Mirage Archer).",
+        "supports": "Projected Mirage needs a Tier 8 Spirit gem. Spend Combat Frenzy charges with Barrage.",
+        "passivePriority": "Ascendancy order: Mirage Deadeye, Gathering Winds, Called Shots, Avidity. The Deadeye 1.0 change was only a Gathering Winds description fix, so this order stands.",
+        "gearPriority": "Shrine Sceptre (resistances) or Omen Sceptre. Attack speed/damage on the weapon-set-2 talisman helps Pounce and Arctic Howl (low priority).",
+        "caution": "Pounce needs a talisman in weapon set 2. Use both mirages on cooldown.",
+        "transitionCondition": "Continue into Act 3 with the same setup; the boss routine stabilises."
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "Keep Glacial Lance plus both mirages. On bosses plant War Banner, apply Freezing Mark with Pounce, then freeze with Arctic Howl once primed.",
+        "supports": "Barrage turns stored Frenzy Charges into extra repeats. Do not put freeze-killing supports on the main skill.",
+        "passivePriority": "Damage first; prioritise Frenzy Charge generation.",
+        "gearPriority": "Spear physical/cold flat damage and attack speed; maintain resistances and life.",
+        "caution": "Stay in Called Shots mark range; drifting too far stops Frenzy Charge supply.",
+        "transitionCondition": "Into late campaign; the same setup runs to Act 6."
+      },
+      {
+        "label": "Level 41 to campaign completion",
+        "mainSkill": "Acts 3–6 use the same setup. Mana Remnants recover mana and speed up mirage re-summoning.",
+        "supports": "Khatal's Rejuvenation on Mana Remnants helps maintain cooldown recovery. Ghost Dance recovers ES based on evasion.",
+        "passivePriority": "Prioritise Frenzy Charge nodes until the Idol of Eramir is socketed.",
+        "gearPriority": "Start securing Spirit from amulet and sceptre; move the helmet toward pure ES.",
+        "caution": "Do not put a costly anoint on an amulet you will replace soon.",
         "transitionCondition": "Campaign finished. Glacial Lance and both Mirages are running smoothly."
       },
       {
-        "label": "Mapping Begins (Early Mapping)",
-        "mainSkill": "Glacial Lance + both Mirages. Mana Remnants speeds up mana recovery and Mirage resummoning.",
-        "supports": "Adding Khatal's Rejuvenation to Mana Remnants makes it easier to maintain 40% cooldown recovery speed. Refraction II on War Banner adds Deflect (requires 10 additional Spirit). Also use Ghost Dance to recover Energy Shield based on evasion (from the source guide's introduction).",
-        "passivePriority": "Prioritise Frenzy Charge nodes until you socket the Idol of Eramir into your sceptre. Take critical strikes only after you have a good spear (per the source guide).",
-        "gearPriority": "The top damage priority right after reaching maps is the Idol of Eramir socketed into your sceptre (charge generation is effectively doubled). Stack evasion, Energy Shield and Deflect on body armour, gloves, boots and helmet, and make the helmet pure Energy Shield (preparation for Subterfuge Mask). Prepare the Valako's Roar charm early as well. Secure 240 total Spirit between amulet and sceptre.",
-        "caution": "Using Barrage with Olroth's Conviction requires Ward on your gear, with a total of roughly 1.5–2× the cost as a guideline (source guide FAQ). (In 1.0, the cost changed from additional Runeword equal to 100% of the Life and Mana costs to +500 Runeword. The 1.5–2× guideline is from 0.5.5.) A Thaumaturgic Generator installation is expensive, so do not put one on an amulet you will replace soon.",
+        "label": "Starting maps",
+        "mainSkill": "Glacial Lance plus both mirages. Hold and walk; dodge roll between packs for Projected Mirage.",
+        "supports": "Refraction II on War Banner adds Deflect (needs 10 extra Spirit).",
+        "passivePriority": "Keep Frenzy Charges first. Take Subterfuge Mask only after a good ES helmet.",
+        "gearPriority": "Top damage priority is the Idol of Eramir in the sceptre (charge generation effectively doubles). Secure 240 Spirit with the amulet. Stack evasion, ES and Deflect.",
+        "caution": "Barrage with Olroth's Conviction needs Runic Ward on gear.",
         "transitionCondition": "You can clear low-tier maps stably and have the Idol of Eramir and 240 Spirit in place."
       },
       {
-        "label": "Endgame",
-        "mainSkill": "Glacial Lance + Barrage. Being redesigned in 1.0 (previously: the stage that scaled through critical strikes).",
-        "supports": "With Olroth's Conviction, Barrage can be used 3 times and is effectively always available (requires Ward). Moving from a Shrine Sceptre with Purity of Ice to Guiding Palm of the Eye lets you socket Vitality II and Cannibalism II for free.",
-        "passivePriority": "Take Subterfuge Mask once you have a good ES helmet (per the source guide).",
-        "gearPriority": "Pick up an Akoyan Spear (drops in area level 78), create two good modifiers with Orbs of Transmutation and Augmentation, then use essences and a Preserved Jawbone to reach four modifiers. Sacred Flame is a big upgrade for the sceptre. Overflow mana with Uhtred's Chalice and Mana Remnants.",
-        "caution": "In 1.0, almost all critical chance nodes on the tree were removed, so equipment such as weapons and gloves is the only way to raise critical strikes. A tree-dependent critical setup does not work.",
+        "label": "Early Endgame",
+        "mainSkill": "Glacial Lance + Barrage. Crit is built from gear once a high base-crit spear exists.",
+        "supports": "Main support candidates: Elemental Armament II, Rapid Attacks II, Ricochet II, Ice Bite II, Deliberation. Avoid combinations that stop freezing.",
+        "passivePriority": "Take Subterfuge Mask after a good ES helmet. Tree crit-chance nodes are mostly gone, so crit comes from gear.",
+        "gearPriority": "Pick up and craft an Akoyan Spear at area Lv78. Sacred Flame is a big sceptre upgrade.",
+        "caution": "Do not lean into crit before a good spear. Rakiata's Flow only supports empowered skills in 1.0; check applicability before adopting it.",
         "transitionCondition": "The Akoyan Spear craft progresses and physical damage and attack speed are in place."
       },
       {
-        "label": "Endgame Complete (Aspirational)",
-        "mainSkill": "Glacial Lance. High-speed clearing while firing on the move.",
-        "supports": "Combining Rite of Passage with Spirit of the Wolf lets all damage break armour, spreading Herald of Ice and Armour Explosion. The Fall of the Axe grants slow immunity and Onslaught.",
-        "passivePriority": "The source guide's Aspirational tree. Hail requires Barrage and Olroth's Conviction. Take Crimson Assault with Controlled Metamorphosis, a Time-Lost Emerald, and From Nothing. In 1.0, Rakiata's Flow was changed to support only empowered spells or attacks. Whether the relevant skills count as 'empowered' will be checked for 1.0. Put leftover attributes into Strength (Life).",
-        "gearPriority": "The Mageblood belt truly shines here. Headhunter was rebalanced in 1.0, with Strength/Dexterity reduced to +10-20 (was +20-40), so the \"usable\" assessment needs review for 1.0. Stack movement speed, attack speed, and evasion.",
-        "caution": "The Aspirational tree assumes multiple jewels and includes Controlled Metamorphosis, which lowers resistances. Do not lean into it before your gear is ready.",
+        "label": "Completed endgame setup",
+        "mainSkill": "Glacial Lance. Fast hold-and-walk mapping is the finished form.",
+        "supports": "Guiding Palm of the Eye grants Purity of Ice, freeing support auras. Barrage + Olroth's Conviction empowers three uses with Runic Ward.",
+        "passivePriority": "Jewel-heavy finished trees come after the gear. Spare attributes go to Strength (life).",
+        "gearPriority": "Mageblood is the finished belt. Headhunter was rebalanced to +10–20 Strength/Dexterity in 1.0. Stack movement speed, attack speed and evasion.",
+        "caution": "Finished trees assume several jewels and can lower resistances; do not lean in before the gear is ready.",
         "transitionCondition": "After completion, improve bottlenecks one at a time: spear, charge generation and defences."
       }
     ],
     "mainSkill": "Glacial Lance",
     "path": "/builds/ranger/glacial-lance-deadeye/",
-    "contentRevision": "117bc94d5bc057c4"
+    "contentRevision": "488d105b17340d1b"
   },
   {
     "id": "monk-lightning-minion-chayula",
@@ -591,63 +609,81 @@
     ],
     "stages": [
       {
-        "label": "Levels 1 to End of Act 3 (Crossbow and Grenade Leveling)",
-        "mainSkill": "For the first few levels, progress with Quarterstaff Strike, Falling Thunder and Killing Palm. Once you pick up a Makeshift Crossbow or buy one from Renly in Clearfell, Explosive Grenade becomes the main skill. Use Flash Grenade for packs and to stun bosses, and fill the gaps with Crossbow Shot while both are on cooldown.",
-        "supports": "Socket Explosive Grenade with Multishot I and Short Fuse I. Adding Lightning Attunement to Flash Grenade raises its damage and lets it shock. Spend the first Lesser Jeweller's Orb on Explosive Grenade and the second on Flash Grenade, and save the rest for the minion setup (per the source guide).",
-        "passivePriority": "Take Concussive Attack, Dizzying Sweep, Killer Instinct, Blinding Strike and Kite Runner to scale grenade damage (per the source guide).",
-        "gearPriority": "Prioritise a crossbow with high flat physical and lightning damage, and switch to a Bombard Crossbow early in Act 3. For armour, maximum Life and resistances on an armour or armour/evasion base are easiest to progress with. Pick up any helmet, amulet or sceptre with +1 to Minion Skills you come across for use after the transition (per the source guide).",
-        "caution": "This stage is not a minion setup (a stated downside in the source guide: Non-Minion leveling in Act 1-3). The source guide notes that evasion-only armour can feel rough early on. Pick up rares, identify them, then sell them to secure gold for the transition.",
-        "transitionCondition": "Reach Utzaal late in Act 3, where you can bind a Vaal Guard Spectre (around levels 41-43)."
+        "label": "Lv1〜10",
+        "mainSkill": "Quarterstaff for the first levels; once you pick up or buy a Makeshift Crossbow from Renly, Explosive Grenade becomes the main skill, with Flash Grenade for clear and stun.",
+        "supports": "Multishot I and Short Fuse I on Explosive Grenade. Lightning Attunement on Flash Grenade adds shock.",
+        "passivePriority": "Grenade damage nodes; minion nodes wait for the swap.",
+        "gearPriority": "Crossbow with high physical/lightning flat damage; life and resistances on armour.",
+        "caution": "This is not a minion setup yet. Identify and sell rares to save swap gold.",
+        "transitionCondition": "Into Act 2; keep grenade leveling."
       },
       {
-        "label": "Around Levels 41-43, Late Act 3 to End of Campaign (Minion Transition)",
-        "mainSkill": "Bind a bomb-throwing Vaal Guard with Bind Spectre and switch to the minion setup. Keep casting Flame Wall to summon Raging Spirits, and protect them with Wolf Pack and Loyalty. Spend leftover Spirit on a Skeletal Storm Mage or Skeletal Sniper to add Muster's effect and shock application (per the source guide).",
-        "supports": "Cut Loyalty, Minion Splash I, Last Gasp, Arcane Surge and Selfless Remnants with spare uncut support gems. Keep Flame Wall at a low level (level 5) to hold its mana cost down. Once you have a Greater Jeweller's Orb, you can also swap the Vaal Guard for a Skeletal Reaver (per the source guide).",
-        "passivePriority": "Respec into minions for about 35,000 gold. The core is Relentless Fallen, Lord of Horrors, Remnant Attraction and Empowering Remnants, Right Hand of Darkness, Necrotised Flesh and Crystalline Flesh, Vile Mending and Profane Commander. Take Ascendancy points starting with Waking Dream (per the source guide). (Choice of Power was removed in 1.0. How the added chaos damage applies will be checked for 1.0.)",
-        "gearPriority": "+ to all Minion Skill Levels is the top priority (sceptre, helmet, amulet). The sceptre mod 'Attacks by allies in your Presence deal added damage' scales especially well because it is multiplied by Waking Dream. (Choice of Power was removed in 1.0. How the added chaos damage applies will be checked for 1.0.) Add Spirit on your body armour or amulet to raise the number of summons (per the source guide).",
-        "caution": "There are three same-named Vaal Guard variants (melee, 50 Spirit; ranged, 60 Spirit; bomb-throwing, 50 Spirit). Bind the bomb-throwing one. The source guide also warns this Spectre can cause performance issues. Damage can dip below the grenade setup right after the respec (per the source guide).",
-        "transitionCondition": "Finish the campaign and enter mapping, where you can switch to a Powered Zealot or Chaos Zealot Spectre."
+        "label": "Lv11〜20",
+        "mainSkill": "Keep Explosive Grenade + Flash Grenade; fill cooldown gaps with Crossbow Shot.",
+        "supports": "First Jeweller's Orb on Explosive Grenade, second on Flash Grenade; keep the rest for the minion setup.",
+        "passivePriority": "Keep grenade damage. Take Waking Dream first in the ascendancy.",
+        "gearPriority": "Update crossbow flat damage; stash +1 minion skill helmet/amulet/sceptre when seen.",
+        "caution": "Evasion-only armour feels rough early; armour or armour/evasion bases are easier.",
+        "transitionCondition": "Into Act 3; start swap preparation."
       },
       {
-        "label": "Early Mapping (Spark Spectres)",
-        "mainSkill": "Replace the Vaal Guard with a Powered Zealot or Chaos Zealot Spectre that casts Spark. Powered Zealots can be found inside maps, Chaos Zealots sometimes in the Trial of Chaos. You support the army with Pain Offering and Despair (per the source guide). Powered Zealots and Chaos Zealots cast Spark, so they are spell-based; the 1.0 Spectre spell damage reduction of about 55% (at gem level 20) hits them directly. Whether to switch will be checked for 1.0.",
-        "supports": "Before switching, cut Wildshards II and Pierce III first. Spend the first Perfect Jeweller's Orb on Bind Spectre. Replace the Skeletal Storm Mage with Wardbound Minions and combine it with Warding Rune of Bodyguards to give your minions Onslaught. Refutation is unavailable in 1.0. The procedure for giving minions Onslaught and blocking will be checked for 1.0.",
-        "passivePriority": "Take Enhanced Barrier, Mindful Awareness and Spectral Ward to raise ES and evasion, and The Soul Meridian to reduce minion Spirit reservation. Anoint the amulet with Essence Infusion (per the source guide).",
-        "gearPriority": "Get Alpha's Howl. It was reworked in 1.0: +60 Spirit (was +100), and it grants the Werewolf Pack skill. The 0.5.5-era \"presence radius doubled while using Selfless Remnants + Awakened Dreams\" is not mentioned in the rework notes, so whether it remains in 1.0 is unconfirmed. If it is expensive, use a +2 minion skill helmet instead. For Bones of Ullr, prioritize reservation efficiency and movement speed. Runeforge Enfolding Dawn (source).",
-        "caution": "Powered Zealots and Chaos Zealots also have same-named variants. Check that the one you bind costs 55 Spirit and fires large blue lightning orbs (Spark) by letting it attack a few times first. Keeping Wardbound Minions up takes about 100 Ward, and the gem should be level 16 at most — lower is better (per the source guide).",
-        "transitionCondition": "You can retire Flame Wall and Raging Spirits and move to the Mid setup (Skeletal Storm Mage + Convalescence)."
+        "label": "Lv21〜30",
+        "mainSkill": "Keep grenade leveling; swap to a Bombard Crossbow early in Act 3.",
+        "supports": "Maintain grenade supports; keep spare uncut support gems for the swap.",
+        "passivePriority": "Ascendancy: Waking Dream, then Lucid Dreaming (Choice of Power turns all flames purple).",
+        "gearPriority": "Bombard Crossbow plus life/resistances; collect all-minion-level gear for the swap.",
+        "caution": "Choice of Power exists in 1.0; the old note saying it does not is wrong. Take it as the Lucid Dreaming choice.",
+        "transitionCondition": "Utzaal late in Act 3 approaches."
       },
       {
-        "label": "Mid (Army Complete)",
-        "mainSkill": "Replace Flame Wall and Raging Spirits with Skeletal Storm Mage and Convalescence. Put Despair on Blasphemy to turn the curse into an aura, and empower the army with Pain Offering. This is the polished stretch the source guide describes as 'Tanky (In the Mid setup)' and 'Few buttons in the Mid setup' (per the source guide).",
-        "supports": "The Pain Offering support setup cannot be used as-is from 0.5.5, because Brutus' Brain is unavailable in 1.0. Give the wolf pack Romira's Requital and Tecrod's Revenge (per the source guide).",
-        "passivePriority": "Use mana as a defensive layer with Heavy Buffer and Mind Over Matter. Reduce curse effect by 75% with Inner Faith and The Hollowkeeper. Swap the campaign flask reward for a mana flask upgrade. Anoint the amulet with Warlord Leader (per the source guide).",
-        "gearPriority": "Raise Spirit with Prism Guardian. Upgrade Alpha's Howl to a corrupted one with +1 to all Minion Skill Levels. Once Spirit passes 450, socket Amanamu's Gaze into Bones of Ullr for movement speed. Also prepare a Lavianga's Spirits mana flask (per the source guide).",
-        "caution": "You get tanky from this stage on, but as the source guide's downside states, this build is not recommended for Hardcore. Keeping Wardbound Minions up needs about 100 Ward, secured by runeforging Bones of Ullr and your gloves (Prism Guardian too, if that is not enough) (per the source guide).",
-        "transitionCondition": "Secure +55% or more minion cast speed, then move to the Late setup (switching to Vilenta's Propulsion)."
+        "label": "Lv31〜40",
+        "mainSkill": "Final grenade stretch; assemble gold and minion gear for Utzaal.",
+        "supports": "Cut swap supports such as Loyalty and Minion Splash I. Keep Flame Wall low level (Lv5) to limit mana cost.",
+        "passivePriority": "After the swap the core is Relentless Fallen, Lord of Horrors, Remnant Attraction and Empowering Remnants.",
+        "gearPriority": "Prepare all minion skill levels (sceptre, helmet, amulet) and Spirit.",
+        "caution": "Selfless Remnants is Tier 5, so it is usually not available yet; the engine completes around Lv50.",
+        "transitionCondition": "Reach Utzaal and bind a Vaal Guard spectre (around Lv41–43)."
       },
       {
-        "label": "Late",
-        "mainSkill": "Once minion cast speed reaches +55% or more, swap Phasing (formerly Projectile Acceleration II) for Vilenta's Propulsion. Add Uhtred's Constellation to Convalescence (per the source guide).",
-        "supports": "Dropping Blasphemy and self-casting Despair raises damage against pinnacle bosses and frees room for 2-3 more Spectres (per the source guide's FAQ). When you do, support Despair with Heightened Curse and similar.",
-        "passivePriority": "Keep the amulet anointment as Warlord Leader. Also add faster start of ES Recharge to Sapphire jewels (critical chance no longer appears on jewels. Critical damage still appears on jewels. The source guide's description as of 0.5.5).",
-        "gearPriority": "The most important piece is the rare belt mod 'Surpassing chance for minions to fire an additional projectile'. Use a high-ES focus with +2 to minion skill levels. Put Cadigan's Epiphany on the gloves. A twice-corrupted Alpha's Howl (Spirit +20-30, or an additional socket) is also in view (per the source guide). Alpha's Howl was reworked in 1.0 (Spirit +60 (previously +100), and it grants the Werewolf Pack skill). How corrupted items are handled will be re-checked for 1.0.",
-        "caution": "Switching to Vilenta's Propulsion before meeting the +55% cast speed requirement lowers your damage. Confirm the requirement first (per the source guide).",
-        "transitionCondition": "You have the Min-Max gear ready, including switching the anointment to Zarokh's Gift and Sacrificial Regalia."
+        "label": "Level 41 to campaign completion",
+        "mainSkill": "Bind a bomb-type Vaal Guard with Bind Spectre and swap to minions. Flame Wall spawns Raging Spirits; Wolf Pack + Loyalty protect you. Fill spare Spirit with a Skeletal Storm Mage.",
+        "supports": "Loyalty, Minion Splash I and Last Gasp are candidates. Once Selfless Remnants drops, put it in Into the Breach to transfer flames to minions.",
+        "passivePriority": "Respec into minions: Right Hand of Darkness, Necrotised Flesh + Crystalline Flesh, Vile Mending, Profane Commander. Third ascendancy is Chayula's Gift.",
+        "gearPriority": "All minion skill levels first. Sceptre added damage for allies in Presence scales with Waking Dream and Choice of Power.",
+        "caution": "Vaal Guard has same-name variants; bind the bomb type. Muster only counts undead minions in 1.0, so it no longer helps Wolf Pack.",
+        "transitionCondition": "Finish the campaign into maps; Spark spectres become available and Selfless Remnants completes the engine."
       },
       {
-        "label": "Min-Max (Completed Build)",
-        "mainSkill": "Replace Wolf Pack with Ghost Dance or Skeletal Sniper to optimise Spirit. Add Khatal's Rejuvenation to Into the Breach (skippable if it is too expensive). Snapshotting Remnants (entering the zone on weapon set II) adds another 20-30% damage, but the source guide treats it as a fully optional, advanced optimisation (per the source guide).",
-        "supports": "Swap Feeding Frenzy II on the Powered Zealot/Chaos Zealot for Dialla's Desire, and Lightning Attunement on the Skeletal Storm Mage for Esh's Radiance. Add Atziri's Communion to Blasphemy or Convalescence (per the source guide).",
-        "passivePriority": "Anoint the amulet with Zarokh's Gift. If you get a Megalomaniac with Right Hand of Darkness, respec the pathing to it (per the source guide).",
-        "gearPriority": "Sacrificial Regalia is the best body armour if it has the right mods. Alpha's Howl with 2 sockets plus Legacy of Greymake, with a corrupted '+1 to all minion skill levels' item or a twice-corrupted Spirit +25-30 item as the finished form (Alpha's Howl was reworked in 1.0: Spirit +60 (previously +100), and it grants the Werewolf Pack skill. How corrupted items are handled will be re-checked for 1.0). Mageblood is also an option instead of the rare belt (per the source guide).",
-        "caution": "The source guide warns that if you use the snapshot tree without snapshotting, you lose about 50% of total damage. If you will not snapshot, stay on the regular tree. The fourth Ascendancy point is 'completely useless' according to the source guide, so there is no rush to take it (per the source guide).",
-        "transitionCondition": "Completed. From here on, it is about refining jewels and corruptions."
+        "label": "Starting maps",
+        "mainSkill": "Replace Vaal Guard with Spark spectres: Powered Zealot (found in maps) or Chaos Zealot (Trial of Chaos). You support with Pain Offering and Despair.",
+        "supports": "Spectre support candidates: Wildshards II, Pierce III, Feeding Frenzy II. Swapping the Skeletal Storm Mage to Wardbound Minions is an option.",
+        "passivePriority": "Enhanced Barrier, Mindful Awareness and Spectral Ward for ES and evasion.",
+        "gearPriority": "Get Alpha's Howl (+60 Spirit), or a +2 minion skill helmet if expensive. Bones of Ullr for reservation efficiency and movement speed.",
+        "caution": "Powered Zealot/Chaos Zealot also have variants: confirm the 55-Spirit type firing big blue Spark balls before binding. Spectre spell damage is about 55% less at gem Lv20.",
+        "transitionCondition": "Graduate from Flame Wall/Raging Spirits into the completed army."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Complete the army around Skeletal Storm Mage and Convalescence. Despair goes on Blasphemy as a curse aura; Pain Offering buffs the army.",
+        "supports": "The old Pain Offering setup used Brutus' Brain, now unobtainable; rebuild with available supports.",
+        "passivePriority": "Heavy Buffer + Mind Over Matter use mana as a defence layer. Inner Faith + The Hollowkeeper reduce curse effect.",
+        "gearPriority": "Prism Guardian for more Spirit. Runeforge Enfolding Dawn.",
+        "caution": "Tankier from here, but still not recommended for HC. Wardbound Minions need about 100 Ward secured.",
+        "transitionCondition": "Minion cast speed and Spirit are in place for finished-form swaps."
+      },
+      {
+        "label": "Completed endgame setup",
+        "mainSkill": "Spark spectre army plus purple-flame added chaos damage is the finished form. For pinnacle bosses, drop Blasphemy and self-cast Despair for more damage and extra spectres.",
+        "supports": "Swap candidates: Feeding Frenzy II to Dialla's Desire, Lightning Attunement to Esh's Radiance.",
+        "passivePriority": "Add ES recharge start speed on Sapphire jewels; jewels grant no critical chance.",
+        "gearPriority": "Rare belt minion extra-projectile mod and a high-ES +2 minion level focus are targets; corrupted Alpha's Howl is in view.",
+        "caution": "Choose the fourth ascendancy from the new nodes (such as Order of the Keepers) to fit the setup.",
+        "transitionCondition": "After finishing, jewel and corruption hunting takes over."
       }
     ],
-    "mainSkill": "A minion army build whose main damage comes from Spectres bound with Bind Spectre. Late in the campaign a bomb-throwing Vaal Guard carries the damage; from mapping onward, Powered Zealot/Chaos Zealot Spectres casting Spark take over, while Waking Dream's violet flame is passed to the minions with Selfless Remnants to stack added chaos damage.",
+    "mainSkill": "Bind Spectre army + Waking Dream purple flames",
     "path": "/builds/monk/lightning-minion-chayula/",
-    "contentRevision": "7e42a584641af542"
+    "contentRevision": "e23eac5a68bccaca"
   },
   {
     "id": "ranger-twister-deadeye",
@@ -731,63 +767,81 @@
     ],
     "stages": [
       {
-        "label": "Levels 1-37 (Crossbow and Grenade Leveling)",
-        "mainSkill": "Progress through the first 2-3 levels with a quarterstaff, then switch to Explosive Grenade and Flash Grenade once you have a Makeshift Crossbow (buyable from Renly). Use Frost Bomb to apply Exposure and War Banner to raise boss damage.",
-        "supports": "Socket Explosive Grenade with Multishot II and Elemental Armament I, Flash Grenade with Multishot II and Lightning Attunement, and Frost Bomb with Rapid Casting I. Into the Breach unlocks after taking the first Ascendancy (Remnant Resonance (formerly Remnant Potency II) and Harmonic Remnants II).",
-        "passivePriority": "Take Concussive Attack, Dizzying Sweep, Killer Instinct, Blinding Strike and Kite Runner to scale grenade damage. Take Ascendancy points in the order Waking Dream, then Choice of Power (per the source guide). (Choice of Power does not exist in the 1.0 tree, so this step will be re-checked for 1.0. Until the check is done, run with Waking Dream only.)",
-        "gearPriority": "Prioritise a crossbow with high flat physical and lightning damage (switch to a Bombard Crossbow in Act 3). Prioritise maximum Life and resistances; an armour or armour/evasion base is preferable, as the source guide notes evasion-only armour feels rough early on. Pick up any helmet, amulet or sceptre with +1 to Minion Skills you come across for the late Act 3 transition.",
-        "caution": "The source guide notes that the early Act 1 stretch is rough for Monks. Do not overextend before Explosive Grenade unlocks. Pick up rares and sell them to start saving gold for the respec.",
-        "transitionCondition": "Reach Utzaal late in Act 3, where you can bind a Vaal Guard Spectre (around level 38)."
+        "label": "Lv1〜10",
+        "mainSkill": "Level with Ice Shot and a bow. The first four ascendancy points are shared with the army, so only the tree is respecced later.",
+        "supports": "Use available supports.",
+        "passivePriority": "Bow damage first. Take Waking Dream first in the ascendancy.",
+        "gearPriority": "Bow flat damage, life and resistances.",
+        "caution": "Not a minion setup yet; start saving swap gold.",
+        "transitionCondition": "Into Act 2; keep bow leveling."
       },
       {
-        "label": "Levels 38-41 (Switching to Minions: Vaal Guard Spectre)",
-        "mainSkill": "Bind a bomb-throwing Vaal Guard with Bind Spectre, and summon Raging Spirits with Flame Wall. Empower the minions with Wolf Pack, Pain Offering and Despair.",
-        "supports": "Give the Vaal Guard Spectre Multishot II, Feeding Frenzy I and Muster. Give Raging Spirits Last Gasp, Minion Splash I and Feeding Frenzy. Give Pain Offering Meat Shield II and Danse Macabre. Give Into the Breach Remnant Resonance (formerly Remnant Potency II), Harmonic Remnants II and Selfless Remnants.",
-        "passivePriority": "Respec for about 35,000 gold around levels 41-43. Take Relentless Fallen for minion mobility and damage, Lord of Horrors and The Soul Meridian to reduce Spirit reservation, and Remnant Attraction and Empowering Remnants to strengthen Waking Dream and Choice of Power. (Choice of Power does not exist in the 1.0 tree, so this step will be re-checked for 1.0. Until the check is done, run with Waking Dream only.)",
-        "gearPriority": "+ to all Minion Skill Levels on your sceptre, helmet and amulet. A Rattling Sceptre is the best base, but the mods matter more than the base (per the source guide). High rolls of added damage to allies in your Presence (fire, cold, lightning or physical) scale damage greatly, as they are multiplied by Choice of Power and Waking Dream. (Choice of Power does not exist in the 1.0 tree, so this step will be re-checked for 1.0. Until the check is done, run with Waking Dream only.)",
-        "caution": "There are three same-named Vaal Guard monsters (melee, 50 Spirit; ranged, 60 Spirit; bomb-throwing, 50 Spirit). Bind the bomb-throwing one. The source guide notes that the bomb-throwing Spectre can cause performance issues; if your PC cannot handle it or it bothers you, a Skeletal Reaver can substitute. The source guide states that damage dips below the grenade setup right after the switch.",
-        "transitionCondition": "Once the Vaal Guard Spectre is bound and the passive respec (about 35,000 gold) is done, you can enter Act 4 with the minion setup."
+        "label": "Lv11〜20",
+        "mainSkill": "Keep Ice Shot and bow.",
+        "supports": "Maintain supports; keep spare uncut gems for the swap.",
+        "passivePriority": "Ascendancy: Waking Dream, then Lucid Dreaming (Choice of Power turns all flames purple).",
+        "gearPriority": "Replace the bow; stash minion-level gear when seen.",
+        "caution": "Choice of Power exists in 1.0; the old note saying it does not is wrong. Take it as the Lucid Dreaming choice.",
+        "transitionCondition": "Into Act 3."
       },
       {
-        "label": "Levels 42-59 (Skeletal Reaver: Act 4 to Act 5-6)",
-        "mainSkill": "Spend the first Greater Jeweller's Orb on Skeletal Reaver and replace the Vaal Guard. Apply shock with a Skeletal Storm Mage and heal with a Skeletal Cleric. Refutation is unavailable in 1.0. The procedure for giving minions Onslaught and blocking will be checked for 1.0.",
-        "supports": "Give Skeletal Reaver Muster, Feeding Frenzy II, Last Gasp and Rage III. Give Raging Spirits Muster, Minion Splash II, Feeding Frenzy II and Last Gasp. Give Pain Offering Meat Shield II, Danse Macabre and Elemental Army.",
-        "passivePriority": "Take Right Hand of Darkness, because Withered grows greatly with Waking Dream and Choice of Power (Choice of Power does not exist in the 1.0 tree, so this step will be re-checked for 1.0. Until the check is done, run with Waking Dream only.) (in 1.0 Withered was reworked to increase damage over time taken by 5% per stack, up to 10 stacks; the keystone Withering Disintegration makes Withered also increase chaos hit damage taken, at the cost of dealing no damage over time yourself). Raise minion survivability with Necrotised Flesh, Crystalline Flesh and Vile Mending. Widen spirit and presence range with Profane Commander.",
-        "gearPriority": "Keep all-minion skill levels on sceptre, helmet and amulet. For the Shrine Sceptre's spirit-reservation supports, Upwelling II used in the 0.5.5 setup is unavailable in 1.0. Prioritise boots with movement speed, life and resistances.",
-        "caution": "Wardbound Minions are skill gems from Expedition encounters. (Refutation is unavailable in 1.0, so we won't use it.) Pick them up when you find them. Do not use Wardbound Minions until the Mid setup.",
-        "transitionCondition": "Finish Acts 5-6 and enter maps (the Interludes were removed in 1.0). The Skeletal Reaver setup is ready."
+        "label": "Lv21〜30",
+        "mainSkill": "Keep Ice Shot and bow.",
+        "supports": "Into the Breach unlocks after the ascendancy; get used to Remnant collection.",
+        "passivePriority": "Keep bow damage; the army respec happens in one go around Lv50.",
+        "gearPriority": "Bow and resistances; start looking for a good Rattling Sceptre.",
+        "caution": "Selfless Remnants is Tier 5, so flames cannot transfer to minions yet; do not force the army early.",
+        "transitionCondition": "Late Act 3 into Act 4."
       },
       {
-        "label": "Lv60〜79（Early Mapping）",
-        "mainSkill": "Keep Skeletal Reaver as the main damage dealer and keep summoning Raging Spirits with Flame Wall. Empower the whole army with Pain Offering, and weaken bosses and tough rares with Despair. Refutation is unavailable in 1.0. The procedure for giving minions Onslaught will be checked for 1.0.",
-        "supports": "Give Skeletal Reaver Muster, Feeding Frenzy II, Last Gasp, Rage III and Minion Splash II. Give Pain Offering Meat Shield II, Danse Macabre, Magnified Area II and Prolonged Duration II. Give Despair Heightened Curse, Cursed Ground, Efficiency II and Prolonged Duration II.",
-        "passivePriority": "Take Enhanced Barrier, Mindful Awareness and Spectral Ward to raise ES and evasion. Take Heavy Buffer to greatly raise ES and combine it with Mind Over Matter to use mana as a defensive layer. Take Inner Faith and The Hollowkeeper to reduce curse effect by 75%. Take Chayula's Gift as the third Ascendancy.",
-        "gearPriority": "Alpha's Howl is the top priority. It was reworked in 1.0: +60 Spirit (was +100), and it grants the Werewolf Pack skill. The 0.5.5-era \"presence radius doubled\" is not mentioned in the rework notes, so whether it remains in 1.0 is unconfirmed. Runeforge Enfolding Dawn, use Bones of Ullr to raise minion count. Gloves: ES first. Engrave Essence Infusion on the amulet.",
-        "caution": "Cap your resistances and meet attribute requirements first, adjusting with Flux runes until elemental resistances are capped. Keeping Wardbound Minions up takes about 100 Ward, so only move to the Mid setup after securing that Ward.",
-        "transitionCondition": "Get a rare belt with 'Minions' attacks deal Melee Splash' and reach 450 or more Spirit."
+        "label": "Lv31〜40",
+        "mainSkill": "Keep Ice Shot and bow; this is the swap-preparation stretch.",
+        "supports": "Secure an uncut gem for the Tier 5 support.",
+        "passivePriority": "Third ascendancy is Chayula's Gift (take 20% of physical damage as chaos).",
+        "gearPriority": "Collect a Rattling Sceptre with minion levels and minion levels on focus/helmet.",
+        "caution": "The swap costs about 70,000 gold; sell rares to cover it.",
+        "transitionCondition": "Into the Lv41–50 preparation stretch."
       },
       {
-        "label": "Levels 80-89 (Mid: Plague Harvester)",
-        "mainSkill": "The switch to Plague Harvester will be re-checked for 1.0 (whether Plague Harvester is spell-based or attack-based greatly changes its impact in 1.0. Until that check is done, continuing with Skeletal Reaver is the default). Remove Flame Wall and Raging Spirits, and add Wardbound Minions (maximum Lv16) and Convalescence. Aura Despair with Blasphemy.",
-        "supports": "Give the Plague Harvester Spectre Muster, Feeding Frenzy II, Rage III, Rapid Attacks II and Minion Mastery. Give Pain Offering Danse Macabre, Magnified Area II, Prolonged Duration II and Efficiency II. (Brutus' Brain is unavailable in 1.0, so it is removed. An alternative will be checked for 1.0.) Give Blasphemy and Despair Ritualistic Curse, Magnified Area II and Chaos Mastery. Give Wardbound Minions Efficiency II, Blind II, Rapid Casting II and Mobility. Give Convalescence Second Wind III, Cooldown Recovery II, Prolonged Duration II and Rapid Casting III.",
-        "passivePriority": "Use mana as a defensive layer with Heavy Buffer and Mind Over Matter. Anoint the amulet with Warlord Leader. On sapphire jewels, prioritise maximum ES, all elemental resistances for minions, minion attack and cast speed, minion damage, and faster start of Energy Shield Recharge. Optional: specialise weapon set II in Remnant nodes and snapshot by entering the zone on set II and switching to set I, which adds about 20-30% damage (if you skip this, stay on the base tree).",
-        "gearPriority": "A rare belt with 'Minions' attacks deal Melee Splash' is required. Maximise ES and evasion on body armour and gloves, with Deflection Rating on at least one piece, ideally both. For body armour, use a Rambler Jacket or a Sleek Jacket. Add Spirit with Prism Guardian. Once Spirit passes 450, socket Amanamu's Gaze into your boots for movement speed.",
-        "caution": "Wardbound Minions should be level 16 at most — lower is better, as it costs less Ward. Without about 100 Ward you cannot keep Onslaught up. Without the Melee Splash belt, the Spectre loses one support slot.",
-        "transitionCondition": "Once ES and evasion are high enough and you are comfortable using Convalescence, you can add Khatal's Rejuvenation to Into the Breach."
+        "label": "Level 41 to campaign completion",
+        "mainSkill": "Around Lv50, obtain Selfless Remnants and swap to the skeleton army: Skeletal Reaver as the core, Skeletal Warrior from the Rattling Sceptre, one Skeletal Storm Mage for shock and one Skeletal Cleric for healing/revival. You maintain Pain Offering and self-cast Despair.",
+        "supports": "Into the Breach always carries Selfless Remnants; the new Abundant Remnants support adds flames. Ravenous Swarm alongside.",
+        "passivePriority": "Respec core: Remnant Attraction + Empowering Remnants, Armed Force + Relentless Fallen, Lord of Horrors + Profane Commander.",
+        "gearPriority": "The Rattling Sceptre matters most; secure all minion levels on helmet/amulet and Spirit.",
+        "caution": "Flames only affect minions in your Presence; collect Remnants near the army. Muster only counts undead.",
+        "transitionCondition": "Finish the campaign into maps with the army assembled."
       },
       {
-        "label": "Level 90+ (Late to Min-Max Completed Build)",
-        "mainSkill": "Recover ES with Convalescence and empower the whole army with Pain Offering. Refutation is unavailable in 1.0. The procedure for giving minions Onslaught and blocking will be checked for 1.0. For Min-Max, take Bulwark with From Nothing, enable Warlord Berserker with Blood of Rage on a Megalomaniac, and grant the minions Rage with a Blood of the Warrior flask.",
-        "supports": "Give the Plague Harvester Spectre Feeding Frenzy II, Muster, Dialla's Desire, Uul-Netol's Embrace and Minion Splash II (the guide text's instruction; the planner has Rapid Attacks II instead, noted as a discrepancy). Give Pain Offering Danse Macabre, Magnified Area II, Prolonged Duration II and Sacrificial Offering. (Brutus' Brain is unavailable in 1.0, so it is removed. An alternative will be checked for 1.0.) Give Convalescence Uhtred's Constellation. Give the Skeletal Storm Mage Esh's Radiance.",
-        "passivePriority": "Take Bulwark with From Nothing, then Warlord Leader, Warlord Berserker, and Ally Attack Damage. Megalomaniac with Blood Rage. Prioritise maximum ES, minion all elemental resistances, minion attack and cast speed, minion damage, and faster start of ES Recharge on Sapphire jewels (jewels no longer roll critical chance. Critical damage still rolls on jewels).",
-        "gearPriority": "Maximise ES and evasion on body armour and gloves, and add Deflection Rating. For body armour, use a Rambler Jacket or a Sleek Jacket. Socket Legacy of Greymake into a 2-socket Alpha's Howl (corrupted with +1 to Minion Skills). Use a high-ES focus (+2 to Minion Skills). If you switch the belt to Mageblood, put Minion Splash II back on the Spectre.",
-        "caution": "Using the Blood of the Warrior flask while Rage is full does not trigger Warlord Berserker; use it after Rage has dropped. From 0 Rage, use it in three separate doses to bring the minions to maximum Rage (per the source guide). The source guide states that the fourth Ascendancy point is useless. (That is the source guide's judgement from 0.5.5. The Ascendancy changed greatly in 1.0, so how the fourth point is used will be re-checked for 1.0.)",
-        "transitionCondition": "After completing the build, keep improving it by refining Spectres and jewels. Against pinnacle bosses, dropping Blasphemy and self-casting Despair raises damage (per the source guide's FAQ)."
+        "label": "Starting maps",
+        "mainSkill": "Clear with the Skeletal Reaver army; maintain Pain Offering and Despair and collect Remnants.",
+        "supports": "Keep Into the Breach + Selfless Remnants. Storm Mage shocks, Cleric heals and revives.",
+        "passivePriority": "Necrotised Flesh, Vile Mending, Crystalline Flesh + Mindful Awareness for survivability.",
+        "gearPriority": "Alpha's Howl (+60 Spirit) and Bones of Ullr for more summons. Cap resistances at 75% first.",
+        "caution": "Cap resistances and meet attribute requirements first.",
+        "transitionCondition": "Low-tier maps run stably."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Keep the army and add Skeletal Reavers as Spirit allows.",
+        "supports": "The old Pain Offering setup used Brutus' Brain, now unobtainable; rebuild with available supports.",
+        "passivePriority": "Two jewel sockets, Heavy Buffer, Melding + Mind Over Matter. Fourth ascendancy is Order of the Keepers (Keeper of the Flame).",
+        "gearPriority": "Prism Guardian for more Spirit. Maximise ES and evasion on body and gloves with Deflection.",
+        "caution": "Order of the Keepers grants 20% more damage per socketed quarterstaff skill (three skills); prepare the skills before taking it.",
+        "transitionCondition": "ES and evasion grow; army headcount increases."
+      },
+      {
+        "label": "Completed endgame setup",
+        "mainSkill": "Skeletal Reaver army plus purple-flame added chaos damage is the finished form.",
+        "supports": "Into the Breach + Selfless Remnants + Abundant Remnants thicken flame supply.",
+        "passivePriority": "Sapphire jewels: ES, minion all elemental resistances, minion attack/cast speed, minion damage. Jewels grant no critical chance.",
+        "gearPriority": "Good Rattling Sceptre mods (all minion levels, Spirit, ally damage in Presence) and a corrupted Alpha's Howl are targets.",
+        "caution": "Withered was reworked in 1.0 to +5% damage over time taken, up to 10 stacks.",
+        "transitionCondition": "After finishing, jewel and sceptre hunting takes over."
       }
     ],
-    "mainSkill": "A minion army built around Spectres bound with Bind Spectre: Vaal Guard, then Skeletal Reaver, then Plague Harvester. Into the Breach Remnants are narrowed to added chaos damage with Choice of Power and passed to the minions with Selfless Remnants to scale damage. (Choice of Power does not exist in the 1.0 tree, so this step will be re-checked for 1.0. Until the check is done, run with Waking Dream only.) Level with a crossbow and Explosive Grenade early on, then switch to minions late in Act 3.",
+    "mainSkill": "Skeletal Reaver-centred minion army + Waking Dream purple flames",
     "path": "/builds/monk/minion-chayula/",
-    "contentRevision": "079911f9ab377da0"
+    "contentRevision": "733b997149c5d786"
   },
   {
     "id": "monk-oil-barrage",
@@ -1383,63 +1437,81 @@
     ],
     "stages": [
       {
-        "label": "Levels 1-21 (Crossbow Leveling)",
-        "mainSkill": "Progress with a crossbow. Flash Grenade is the leveling mainstay, Explosive Grenade is single-target for bosses you have stopped in place, Frost Bomb supports against bosses, and Crossbow Shot fills in as the basic attack. Crossbows were fully reworked in 1.0. Each grenade consumes 1 cooldown, and extra grenades are fired in a burst. Ammo skill costs are paid on use. Which grenades to use and in what order will be re-checked for 1.0.",
-        "supports": "Attach area-expanding supports/runes to Flash Grenade (per Zizaran's video summary; check the original Maxroll planner for the exact gem setup).",
-        "passivePriority": "Use the pre-transition offensive tree. Follow the original leveling tree (planner).",
-        "gearPriority": "Flat added damage, Life and resistances. Minimal gear is fine (per Zizaran's video summary).",
-        "caution": "The finished army setup is not available at this stage. Do not force minions; progress with the crossbow (per the U4GM summary). Do not spend the gold saved for the respec.",
+        "label": "Lv1〜10",
+        "mainSkill": "Progress with a crossbow: Explosive Grenade and Flash Grenade are the leveling core, and 1.0 guides keep this setup.",
+        "supports": "Use available supports.",
+        "passivePriority": "Pre-swap attack tree.",
+        "gearPriority": "Flat added damage, life and resistances; minimal gear is fine.",
+        "caution": "The army cannot be assembled yet; do not force minions and keep respec gold.",
+        "transitionCondition": "Into Act 2; keep crossbow leveling."
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "Keep crossbow leveling and prepare for the Sekhema trial.",
+        "supports": "Maintain grenade supports.",
+        "passivePriority": "Keep attack nodes; prepare for the Lv22 respec.",
+        "gearPriority": "Maintain life/resistances; start looking for +minion level helmet and sceptre.",
+        "caution": "Crossbows were fully reworked in 1.0; ammunition skill costs are paid on use.",
         "transitionCondition": "Reach around level 22 and be able to attempt the Trial of the Sekhemas (first ascendancy)."
       },
       {
-        "label": "Level 22 to End of Act 2 (Transition Begins)",
-        "mainSkill": "Choose Spirit Walker at the first ascendancy and add the Wild Protector spirit bear to your army. Transition toward minions while still attacking with the crossbow",
-        "supports": "Give companions Minion Splash, Rage, Rapid Attacks and Hulking Minions type supports (per Zizaran's video summary).",
-        "passivePriority": "Respec passives from offence to minions (Switchblade Gaming puts the turning point at a level-22 respec costing about 7,000 gold). First ascendancy point: Wild Protector.",
-        "gearPriority": "Start looking for +minion skill levels on your helmet and sceptre, then minion damage and minion attack speed (per the U4GM summary).",
-        "caution": "The spirit bear does not count toward the companion limit (poe2db). Your Spirit reservation split determines how many companions and support skills you can run (per the U4GM summary).",
+        "label": "Lv21〜30",
+        "mainSkill": "Take the Wild Protector bear at the first ascendancy and shift toward minions alongside crossbow attacks. Add Skeletal Warrior/Sniper and Wolf Pack.",
+        "supports": "Companion support core: Minion Splash I, Rapid Attacks I, Feeding Frenzy II (35% more, 30% more taken).",
+        "passivePriority": "Respec from attack to minion nodes for about 5,000 gold. First ascendancy point is Wild Protector (Act 2).",
+        "gearPriority": "Look for +minion skill levels on helmet and sceptre, then minion damage and attack speed.",
+        "caution": "The bear does not count toward the companion limit. Spirit reservations decide companion and support counts. Muster only helps skeletons.",
         "transitionCondition": "Advance to Act 3, where you can take The Natural Order at the second ascendancy."
       },
       {
-        "label": "Act 3 to Campaign End (Army Online)",
-        "mainSkill": "With The Natural Order, Tame Beast can capture unique beasts. Build your army around Mighty Silverfist as the lead candidate, plus Wolf Pack and skeletal minions. You support with Pain Offering, Mark for Death and Charged Mark",
-        "supports": "Skeletal minions also serve as the target for Pain Offering (per the U4GM summary). Keep the companion support approach from the transition stage.",
-        "passivePriority": "Second ascendancy point: The Natural Order. Third: The Mórrigan's Balance (renamed in 1.0; formerly The Catha's Balance), which adds 60% of your main-hand weapon damage to your companions (order per Switchblade Gaming).",
-        "gearPriority": "Balance +minion skill levels (helmet and sceptre), Spirit, Life and resistances.",
-        "caution": "Only one Tamed Beast (unique beast) can accompany you at a time (The Natural Order, poe2db). Getting the companion you want (such as Mighty Silverfist or a beast with a Haste aura) takes targeted farming (a drawback in Zizaran's video summary).",
-        "transitionCondition": "Finish the campaign with your army roster assembled and ready for maps."
+        "label": "Lv31〜40",
+        "mainSkill": "The Natural Order (Act 3) lets you tame unique beasts. Tame Mighty Silverfist in the Act 3 jungle ruins as the core. You support with Pain Offering, Ravenous Swarm and Despair.",
+        "supports": "Keep companion supports. After Bond of the Mamba, drop Brutality I (the chaos addition disappears).",
+        "passivePriority": "Second ascendancy point is The Natural Order. Extend companion nodes such as Bond of the Ape, Inspiring Ally and Trusted Kinship.",
+        "gearPriority": "Balance +minion levels (helmet, sceptre, amulet), Spirit, life and resistances. Body goes Enfolding Dawn into Soul Mantle at Lv36.",
+        "caution": "Only one tamed unique beast at a time. Spell-type beasts suffer the spell damage cut; choose melee types.",
+        "transitionCondition": "Into Act 4 with the army roster assembled."
+      },
+      {
+        "label": "Level 41 to campaign completion",
+        "mainSkill": "Acts 4–6 expand the army. Swap Freezing Mark to Sniper's Mark.",
+        "supports": "Adjust supports per companion role.",
+        "passivePriority": "Third ascendancy point is The Mórrigan's Balance (60% of main-hand weapon damage to companions). Extend Bond of the Mamba, Unspoken Bond, Sturdy Ally, Captivating Companionship and Easy Going.",
+        "gearPriority": "Minion levels, minion damage, minion attack speed and Spirit.",
+        "caution": "Loyalty stacking defence was weakened in 1.0; prioritise the ES/evasion base.",
+        "transitionCondition": "Finish the campaign and enter maps with the army."
       },
       {
         "label": "Starting maps",
-        "mainSkill": "Farm with your army. Stay in a safe position, maintain your marks and Pain Offering, and leave the killing to the army",
+        "mainSkill": "Clear with the army; maintain marks and Pain Offering from a safe position while the army kills.",
         "supports": "Maintain the army's support setup and swap pieces to cover missing roles (area or single-target).",
-        "passivePriority": "Extend minion damage and companion nodes, and start building your defensive foundation (Evasion and Energy Shield).",
-        "gearPriority": "Minion skill levels, minion damage, minion attack speed and Spirit (endgame priorities per the U4GM summary).",
-        "caution": "Early defences tend to be unstable; you may need patchwork armour, evasion and block at times (a drawback in Zizaran's video summary).",
+        "passivePriority": "Extend minion damage and companion nodes; build the ES/evasion defence base.",
+        "gearPriority": "Minion levels, minion damage, minion attack speed and Spirit.",
+        "caution": "Early defence can be unstable; cover attribute shortfalls with gear.",
         "transitionCondition": "Your army is stable in high-tier maps and you start collecting Energy Shield gear."
       },
       {
         "label": "Early Endgame",
-        "mainSkill": "Strengthen the army. Work on companion selection (such as beasts with auras) and aim for the finished ascendancy setup",
-        "supports": "Optimise supports for each companion's role. Check the original planner for exact combinations.",
-        "passivePriority": "Idolatry is the candidate for the fourth ascendancy point. It assumes idol gear, and its resistance penalty must be covered by gear (per Switchblade Gaming).",
+        "mainSkill": "Complete the army with an aura companion and 1–3 Skeletal Clerics.",
+        "supports": "Optimise supports per companion role.",
+        "passivePriority": "Fourth ascendancy point is Idolatry (Endgame, with an Idol equipped). Build the ES base.",
         "gearPriority": "Build your Energy Shield foundation and prepare the transition to Chaos Inoculation.",
-        "caution": "Switching to Chaos Inoculation before your Energy Shield is sufficiently developed leaves you fragile (per the U4GM summary).",
-        "transitionCondition": "Your Energy Shield is developed enough to transition to Chaos Inoculation."
+        "caution": "Swapping to Chaos Inoculation before ES is grown makes you fragile. Idolatry needs Idol gear and its resistance penalty covered.",
+        "transitionCondition": "ES is grown enough for Chaos Inoculation."
       },
       {
-        "label": "Completed endgame setup (ES / Chaos Inoculation)",
-        "mainSkill": "Clear high-tier maps and bosses with an army centred on Mighty Silverfist",
-        "supports": "For companion and skeletal supports, treat the original Maxroll endgame planner setup as authoritative. The summaries do not confirm individual gems.",
+        "label": "Completed endgame setup",
+        "mainSkill": "A Mighty Silverfist-centred army handles high-tier maps and bosses.",
+        "supports": "Optimise companion and skeleton supports by role.",
         "passivePriority": "Take Chaos Inoculation. Finish defences around Energy Shield and Evasion.",
-        "gearPriority": "Maximise minion skill levels and upgrade jewels as budget allows (per the U4GM summary; expensive ones can wait).",
-        "caution": "The strict attribute requirements are the biggest difficulty (a drawback from Zizaran's video summary). There is no way to recall minions, so the companion's positioning remains awkward (same source). In 1.0, almost all critical chance nodes on the tree were removed, so the description that the companion's critical chance rises close to the cap is removed and will be re-checked for 1.0 (same source).",
+        "gearPriority": "Maximise minion skill levels; jewel upgrades within budget.",
+        "caution": "No recall tool exists, so companion positioning stays awkward.",
         "transitionCondition": "After completion, keep improving through companion selection and jewels."
       }
     ],
-    "mainSkill": "An army of a unique beast captured with Tame Beast, the Wild Protector bear, Wolf Pack and skeletal minions",
+    "mainSkill": "Wild Protector bear + tamed unique beast and skeleton army",
     "path": "/builds/huntress/minion-spirit-walker/",
-    "contentRevision": "14d5dd009646dacc"
+    "contentRevision": "fc45414e8765c84c"
   },
   {
     "id": "ranger-ice-shot-deadeye",
