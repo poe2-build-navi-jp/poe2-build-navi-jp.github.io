@@ -6821,5 +6821,430 @@
    "Late ascendancy order and defensive design are not settled, and guides mark them as undecided.",
    "Switching to Cyclone while the weapon is weak reportedly lacks damage; judge the switch by weapon strength."
   ]
+ },
+ "shadow-dagger-assassin": {
+  "ascendancy": "Assassin",
+  "audience": "Players starting Shadow as a dagger build in 1.0 who can follow source updates while the complete form is unconfirmed.",
+  "budget": "No fixed price",
+  "changeHistory": [
+   {
+    "date": "2026-12-15",
+    "summary": "Added from overseas live guides and ladder aggregates; unconfirmed complete-form ranges are marked."
+   }
+  ],
+  "className": "Shadow",
+  "difficulty": "Medium-High (stealth combo, five-skill sequence, two dagger upgrades)",
+  "gearPriorities": [
+   "Two daggers: increased physical damage, flat physical, flat lightning, melee skill levels",
+   "Rings/gloves: flat physical/lightning, life, resistances",
+   "Amulet: melee skill levels, life, resistances",
+   "Boots: movement speed, life, resistances",
+   "Head/chest: evasion or evasion/ES bases, life, resistances"
+  ],
+  "levelingStages": [
+   {
+    "caution": "Land Shroud beside packs and use Blade of Night from stealth; attacking outside stealth loses damage.",
+    "gearPriority": "Two daggers matter most. Bases: Glass Shank (Lv1), Crone Knife (Lv5), Simple Dagger (Lv10). Prioritize increased physical damage, flat physical, flat lightning, melee skill levels.",
+    "label": "Lv1-10",
+    "mainSkill": "Viper Strike + Ethereal Knives, then Blade of Night + Pestilent Volley from Lv6",
+    "passivePriority": "No mandatory passives are specified because the live guide tree is a placeholder. Flow Like Water, Concussive Attack and Eye for Trouble are listed as reference.",
+    "supports": "Escalating Poison and Concentrated Area on Viper Strike; Brutality I and Retreat I on Ethereal Knives; Lightning Attunement and Innervate on Blade of Night; Conceal on Shroud; Jagged Edge spirit.",
+    "transitionCondition": "Reach Lv11 with the Shroud into Blade of Night opener stable.",
+    "replaceGear": "Replace the weaker dagger first; swap boots without movement speed.",
+    "nowActions": [
+     "Learn Shroud landing position",
+     "Keep upgrading both daggers",
+     "Find movement-speed boots"
+    ]
+   },
+   {
+    "caution": "If dagger upgrades stop, damage plateaus. Spend crafting currency on daggers first.",
+    "gearPriority": "Craft Skinning Knife at Lv16; prefixes such as increased physical damage are the damage source.",
+    "label": "Lv11-20",
+    "mainSkill": "Blade of Night + Viper Strike + Ethereal Knives",
+    "passivePriority": "Lasting Anguish and Killer Instinct as reference; nothing mandatory.",
+    "supports": "Add Whispers of the Damned, Cobra Lash and Viper's Bite with Corrosion from Lv14. Gem priority: Blade of Night, Viper Strike, Ethereal Knives. Shadow Assault is usable at Lv14 for bosses.",
+    "transitionCondition": "Reach Lv21 with the Lv16 dagger upgrade done.",
+    "replaceGear": "Replace daggers below Lv16.",
+    "nowActions": [
+     "Craft daggers at Lv16",
+     "Keep gem priority",
+     "Try Shadow Assault"
+    ]
+   },
+   {
+    "caution": "Bosses need a five-skill sequence; wrong order breaks the burst.",
+    "gearPriority": "Daggers prioritize increased physical and flat physical. Rings and gloves flat physical/lightning; amulet melee skill levels.",
+    "label": "Lv21-30",
+    "mainSkill": "Blade of Night + Shadow Assault + Viper Strike",
+    "passivePriority": "Ascendancy order differs by guide: Prospero's Blade first or Reaper's Touch first.",
+    "supports": "Lv22 Poison Trap on weapon set 2 with Corrosion is optional. Boss rotation: Blade of Night, Shroud, Ethereal Knives x2, Viper Strike; pulling Impale from poisoned enemies triggers explosion and Festering Wounds.",
+    "transitionCondition": "Reach Lv31 with the boss sequence stable.",
+    "replaceGear": "Replace rings/gloves with low flat damage.",
+    "nowActions": [
+     "Learn the five-skill boss sequence",
+     "Clear the trial",
+     "Upgrade amulet"
+    ]
+   },
+   {
+    "caution": "Ascendancy order differs by guide; one live guide even notes switching to Infiltrator depending on coin results.",
+    "gearPriority": "Upgrade to Obsidian Dagger at Lv33 and craft. Head and chest: evasion or evasion/ES bases with life and resistances.",
+    "label": "Lv31-40",
+    "mainSkill": "Blade of Night + Shadow Assault + Viper Strike",
+    "passivePriority": "Life from Death, Siphon, Flow State and Tenfold Attacks as reference.",
+    "supports": "Lv31 Electrocution Trap on weapon set 2 is optional. Act 3 spirit reward: Grim Bargain if Blade of Night clears packs, otherwise Herald of Plague.",
+    "transitionCondition": "Reach Lv41 with the Lv33 dagger upgrade done.",
+    "replaceGear": "Replace daggers below Lv33.",
+    "nowActions": [
+     "Upgrade daggers at Lv33",
+     "Choose spirit reward",
+     "Fix resistances"
+    ]
+   },
+   {
+    "caution": "Branch point between poison and Shade/Shadow Assault forms; ladder favors Shadow Assault while live material is thicker for poison.",
+    "gearPriority": "Dagger upgrade at Lv46, Kris Knife at Lv49. Boots must have movement speed.",
+    "label": "Lv41-Campaign End",
+    "mainSkill": "Blade of Night + Shadow Assault + Viper Strike",
+    "passivePriority": "A Debt to Darkness and Dissimulation as reference; Soul Collector is common across guides.",
+    "supports": "Eclipse unlocks at Lv52. Branch between staying poison or Eclipse + Shade; live guides stay poison through the campaign and add Viper's Bite + Herald of Plague at 52-65.",
+    "transitionCondition": "Finish the campaign with the branch decided.",
+    "replaceGear": "Replace daggers below Lv46.",
+    "nowActions": [
+     "Upgrade daggers at Lv46/49",
+     "Decide poison or Shade form",
+     "Finish the campaign"
+    ]
+   },
+   {
+    "caution": "Endgame reach is still thin; Assassin share on top ladders is low. Separate popularity from endgame results.",
+    "gearPriority": "Unique candidates: Seske's Spoon, Nightwalker, Gloomform, Viper's Pledge, Sorrowshroud. No mandatory uniques; rares work.",
+    "label": "Mapping Start",
+    "mainSkill": "Blade of Night + Shadow Assault + Viper Strike",
+    "passivePriority": "Extend early-map notables as reference; nothing mandatory.",
+    "supports": "Early-map notables listed include Torturer's Thrill, Vivisection, Pocket Sand and Honed Blade.",
+    "transitionCondition": "Clear early maps stably.",
+    "replaceGear": "Replace low life/resistance armour.",
+    "nowActions": [
+     "Run early maps",
+     "Compare unique candidates",
+     "Fix resistances and life"
+    ]
+   },
+   {
+    "caution": "This is a poison extension and diverges from the ladder-mainstream Shadow Assault direction.",
+    "gearPriority": "Push increased physical damage and flat damage on both daggers.",
+    "label": "Early Endgame",
+    "mainSkill": "Bloodstalker + Plague Bearer (Lv75 live form)",
+    "passivePriority": "Elusive Shade direction is one option.",
+    "supports": "At Lv75 one live form drops Blade of Night and Pestilent Volley for Bloodstalker + Plague Bearer.",
+    "transitionCondition": "Around Lv75, clearing with the poison extension.",
+    "replaceGear": "Replace the weaker dagger.",
+    "nowActions": [
+     "Try the Lv75 form",
+     "Push daggers",
+     "Recheck direction"
+    ]
+   },
+   {
+    "caution": "The Endgame complete form lacked live material as of 2026-12-15. Follow source updates.",
+    "gearPriority": "No confirmed complete-form gear targets; keep upgrading both daggers, life and resistances.",
+    "label": "Endgame Complete",
+    "mainSkill": "Blade of Night + Viper Strike (complete form not confirmed in live guides)",
+    "passivePriority": "Complete-form passives are not confirmed in live guides, so none are specified.",
+    "supports": "Reference supports include Magnified Area II, Brutality II, Impale and Rapid Attacks II, but live guides list endgame guides as in progress; do not treat this as a confirmed complete form.",
+    "transitionCondition": "Update this page once a complete form is confirmed in sources.",
+    "replaceGear": "Replace the lowest-value gear first.",
+    "nowActions": [
+     "Follow source updates",
+     "Push daggers",
+     "Avoid over-investing"
+    ]
+   }
+  ],
+  "mainSkill": "Blade of Night + Viper Strike",
+  "name": "Poison / Impale Dagger Assassin",
+  "ratingEvidence": {
+   "checkedAt": "2026-12-15",
+   "beginner": {
+    "note": "Lv6 main skill and SSF fit are confirmed; operation is demanding and defense unverified, so simplicity and safe play are not counted.",
+    "verifiedChecks": {
+     "earlyMainSkill": {
+      "basis": "Confirmed in 1.0 live guides (see Japanese page for details)."
+     },
+     "ssfConfirmed": {
+      "basis": "Confirmed in 1.0 live guides (see Japanese page for details)."
+     }
+    }
+   },
+   "damage": {
+    "note": "B tier consensus and live-guide burst praise; endgame damage unconfirmed, so not top-rated."
+   },
+   "defense": {
+    "note": "Defense is unverified in live guides, rated on the weak side."
+   },
+   "mapping": {
+    "note": "Fast pack clearing is consistent across live guides."
+   },
+   "boss": {
+    "note": "Campaign-basis burst rating; endgame bosses unconfirmed, so conservative."
+   }
+  },
+  "seoDescription": "PoE2 1.0 Shadow poison/impale dagger Assassin. Blade of Night and Viper Strike combo, Lv1-75 leveling and gear priorities from overseas live guides and ladder aggregates. Endgame complete form is unconfirmed in live guides.",
+  "seoTitle": "PoE2 Shadow Dagger Build | Assassin Poison/Impale Leveling & Gear",
+  "sources": [
+   {
+    "checkedAt": "2026-12-15",
+    "name": "ARPG Central: GuyThatDies Poison Dagger Assassin leveling (updated 2026-12-13)",
+    "type": "Overseas live guide",
+    "url": "https://www.arpgcentral.com/guythatdies-path-of-exile-2-poison-dagger-assassin-leveling/"
+   },
+   {
+    "checkedAt": "2026-12-15",
+    "name": "Mobalytics: Scorpius Ultimate Shadow League Starter (updated 2026-12-14)",
+    "type": "Overseas live guide",
+    "url": "https://mobalytics.gg/poe-2/profile/scorpius/builds/ultimate-shadow-league-starter-guide"
+   },
+   {
+    "checkedAt": "2026-12-15",
+    "name": "ConquestCapped: Dagger Assassin Build",
+    "type": "Overseas guide",
+    "url": "https://conquestcapped.com/guides/path-of-exile-2/dagger-assassin-build/"
+   },
+   {
+    "checkedAt": "2026-12-15",
+    "name": "poe2.mgn.gg: Most popular builds for each ascendancy as of Dec 14, 2026 (ladder aggregate)",
+    "type": "Ladder aggregate",
+    "url": "https://poe2.mgn.gg/most-popular-builds-for-each-ascendancy-as-of-dec-14-2026"
+   },
+   {
+    "checkedAt": "2026-12-15",
+    "name": "ConquestCapped: Class Tier List (B tier consensus)",
+    "type": "Tier aggregate",
+    "url": "https://conquestcapped.com/guides/path-of-exile-2/class-tier-list/"
+   }
+  ],
+  "strengths": [
+   "In the 2026-12-14 aggregate (124,156 characters), Assassin had 8,575 characters; mainstream skills were Blade of Night 58%, Shadow Assault 44%, Ethereal Knives 42% and Viper Strike 42%.",
+   "High mobility, fast pack clearing and strong boss burst per live guides. No mandatory uniques; SSF viable.",
+   "Poison duration increased from 2s to 4s in 1.0, strengthening the poison foundation."
+  ],
+  "weaknesses": [
+   "Weak outside stealth; bosses need a demanding five-skill sequence.",
+   "Two dagger upgrades (Lv16/33/46 crafts) are mandatory; damage plateaus if they stop.",
+   "Endgame complete form is unconfirmed in live guides and top-ladder reach is still thin. Tier consensus is B."
+  ]
+ },
+ "duelist-charged-slash-knight": {
+  "ascendancy": "Knight",
+  "audience": "Players starting Duelist with simple two-button play who enjoy Squire and banner support.",
+  "budget": "No fixed price",
+  "changeHistory": [
+   {
+    "date": "2026-12-15",
+    "summary": "Added from overseas live guides and ladder aggregates; Cyclone is listed as a variant."
+   }
+  ],
+  "className": "Duelist",
+  "difficulty": "Low-Medium (two-button play, Squire management)",
+  "gearPriorities": [
+   "Sword: physical damage, flat physical, melee skill levels, attack speed",
+   "Gloves/rings: flat physical, life, resistances",
+   "Amulet: melee skill levels, Spirit, life",
+   "Boots: movement speed, life, resistances",
+   "Other: life, resistances, armour, strength (for Giant's Blood)"
+  ],
+  "levelingStages": [
+   {
+    "caution": "Two-button form from the start. Charged Slash follows the official Japanese name; PoE2DB Japanese uses a different spelling.",
+    "gearPriority": "Sword: physical damage, flat physical, melee skill levels, attack speed. Boots with movement speed.",
+    "label": "Lv1-10",
+    "mainSkill": "Bloodied Blade into Charged Slash",
+    "passivePriority": "Remorseless, Ricochet and Colossal Weapon direction.",
+    "supports": "Rage I and Rapid Attacks I on Bloodied Blade; Elemental Armament I and Lightning Attunement on Charged Slash. Place 4-5 Earthrend before slashing bosses. Prioritize Charged Slash quality.",
+    "transitionCondition": "Reach Lv11 with the two-button form stable.",
+    "replaceGear": "Replace low physical-damage swords.",
+    "nowActions": [
+     "Learn the two-button form",
+     "Raise Charged Slash quality",
+     "Upgrade sword"
+    ]
+   },
+   {
+    "caution": "Squire AI is weak and can get stuck on walls; one reason tier consensus is C-B.",
+    "gearPriority": "Sword physical damage first; gloves and rings flat physical.",
+    "label": "Lv11-20",
+    "mainSkill": "Bloodied Blade into Charged Slash + Squire",
+    "passivePriority": "Overwhelm, Prolonged Fury and Mass Hysteria direction.",
+    "supports": "First trial in Act 2: Esteemed Mentor into Summon Squire. Squire uses Earthrend + Galvanising Blades I (15% more for allies). Add Volt to Charged Slash.",
+    "transitionCondition": "Reach Lv21 with the Squire summoned.",
+    "replaceGear": "Replace gloves/rings without flat physical.",
+    "nowActions": [
+     "Clear the trial",
+     "Give Squire Earthrend",
+     "Upgrade sword"
+    ]
+   },
+   {
+    "caution": "Unlike Bleed Cyclone Master at Arms, this build uses Squire and banner support with a defensive lean. For Cyclone-first play, Master at Arms is mainstream.",
+    "gearPriority": "Amulet melee skill levels + Spirit; otherwise life, resistances, armour and strength.",
+    "label": "Lv21-30",
+    "mainSkill": "Bloodied Blade into Charged Slash + Squire",
+    "passivePriority": "Battle Trance and Blood Rush direction.",
+    "supports": "Cyclone unlocks at Lv22, but several guides recommend staying on Charged Slash. Act 3: Bannerlord (Kalguur) with Kalguuran Standard as War Banner.",
+    "transitionCondition": "Reach Lv31 with banner use stable.",
+    "replaceGear": "Review gear if Spirit is short.",
+    "nowActions": [
+     "Use banner",
+     "Upgrade amulet",
+     "Secure strength"
+    ]
+   },
+   {
+    "caution": "The Cyclone variant has many buttons and plain single-target damage; Charged Slash remains mainstream.",
+    "gearPriority": "Push sword physical damage and melee skill levels.",
+    "label": "Lv31-40",
+    "mainSkill": "Bloodied Blade into Charged Slash + Squire",
+    "passivePriority": "Singular Purpose, Smash and Shockwaves direction.",
+    "supports": "Socket Ancestral Call II as soon as possible for a large gain. The Cyclone variant switches after first ascendancy + Gladiator's Prowess to Blood/Sand stance Cyclone.",
+    "transitionCondition": "Reach Lv41 with Ancestral Call II socketed.",
+    "replaceGear": "Replace amulet without melee skill levels.",
+    "nowActions": [
+     "Socket Ancestral Call II",
+     "Upgrade sword",
+     "Decide on variant"
+    ]
+   },
+   {
+    "caution": "Giant's Blood strength requirement is heavy and durability is not hardcore-grade.",
+    "gearPriority": "Two-handed sword physical damage first; large strength needed for Giant's Blood.",
+    "label": "Lv41-Campaign End",
+    "mainSkill": "Bloodied Blade into Charged Slash + Squire",
+    "passivePriority": "Greatsword, For Battle and For Justice direction for early maps.",
+    "supports": "Secure a high-physical two-handed sword around Lv48 (Greater Essence of Abrasion). Movement via talisman Pounce on weapon set 2. Cyclone variant switches after buying Greentusk in Act 4.",
+    "transitionCondition": "Finish the campaign with a high-physical two-handed sword.",
+    "replaceGear": "Replace swords below Lv48.",
+    "nowActions": [
+     "Secure two-handed sword",
+     "Push strength",
+     "Finish the campaign"
+    ]
+   },
+   {
+    "caution": "Making the Squire useful costs gear investment.",
+    "gearPriority": "Unique candidates: Jarngreipr, Meginord's Girdle, Chernobog's Pillar; Squire uses Leer Cast and The Coming Calamity.",
+    "label": "Mapping Start",
+    "mainSkill": "Charged Slash + Squire + Banner",
+    "passivePriority": "Extend early-map notables.",
+    "supports": "Charged Slash stays main into red maps, supported by Squire, banner and Glory skills such as Shock and Awe. Cyclone variant goes tri-elemental.",
+    "transitionCondition": "Clear early maps stably.",
+    "replaceGear": "Replace low life/resistance armour.",
+    "nowActions": [
+     "Run early maps",
+     "Gear the Squire",
+     "Push sword"
+    ]
+   },
+   {
+    "caution": "Give the Squire only one Greentusk; two worsens behavior and causes wall sticking.",
+    "gearPriority": "Greentusk and Lochtonial Caress for the Squire; push sword and strength on the character.",
+    "label": "Early Endgame",
+    "mainSkill": "Charged Slash + Squire + Banner",
+    "passivePriority": "Beef and Giant's Blood direction around Lv90.",
+    "supports": "Squire with one Greentusk + Lochtonial Caress supplies frenzy charges for Eviscerate / Slicing Winds. Giant's Blood enables two-handed sword + shield.",
+    "transitionCondition": "Clear red maps.",
+    "replaceGear": "Replace Squire gear first.",
+    "nowActions": [
+     "Give Squire Greentusk",
+     "Move to Giant's Blood",
+     "Secure strength"
+    ]
+   },
+   {
+    "caution": "Tier consensus is C, so do not expect top-tier performance; value is two-button simplicity and SSF fit.",
+    "gearPriority": "Aim for complete-form uniques while pushing sword physical damage and strength.",
+    "label": "Endgame Complete",
+    "mainSkill": "Charged Slash + Squire + Banner",
+    "passivePriority": "Extend Lv90+ notables.",
+    "supports": "Complete-form targets: Svalinn, Constricting Command, Heart of the Well jewel. Squire gear: Elysium, Greentusk, Lochtonial Caress, Blood Price, The Coming Calamity. Cyclone complete form is unconfirmed.",
+    "transitionCondition": "Update this page once complete-form gear is assembled.",
+    "replaceGear": "Replace the lowest-value gear first.",
+    "nowActions": [
+     "Aim for complete-form uniques",
+     "Complete Squire gear",
+     "Follow source updates"
+    ]
+   }
+  ],
+  "mainSkill": "Bloodied Blade + Charged Slash",
+  "name": "Charged Slash Knight",
+  "ratingEvidence": {
+   "checkedAt": "2026-12-15",
+   "beginner": {
+    "note": "Lv1 main skill, two-button play and SSF fit are confirmed; durability is not hardcore-grade, so safe play is not counted.",
+    "verifiedChecks": {
+     "earlyMainSkill": {
+      "basis": "Confirmed in 1.0 live guides (see Japanese page for details)."
+     },
+     "moderateOperation": {
+      "basis": "Confirmed in 1.0 live guides (see Japanese page for details)."
+     },
+     "ssfConfirmed": {
+      "basis": "Confirmed in 1.0 live guides (see Japanese page for details)."
+     }
+    }
+   },
+   "damage": {
+    "note": "High campaign damage but C tier consensus, so conservative."
+   },
+   "defense": {
+    "note": "Banner and Squire support help, but durability is not top-rated."
+   },
+   "mapping": {
+    "note": "Two-button clear and ladder adoption support a higher rating."
+   },
+   "boss": {
+    "note": "Boss damage rated conservatively on tier consensus."
+   }
+  },
+  "seoDescription": "PoE2 1.0 Duelist Charged Slash Knight. Squire and banner support, Lv1-Endgame leveling and gear priorities from overseas live guides and ladder aggregates. Cyclone variant included.",
+  "seoTitle": "PoE2 Duelist Charged Slash Build | Knight Leveling & Squire Gear",
+  "sources": [
+   {
+    "checkedAt": "2026-12-15",
+    "name": "ConquestCapped: Charged Slash Knight Build (Zizaran live)",
+    "type": "Overseas live guide",
+    "url": "https://conquestcapped.com/guides/path-of-exile-2/charged-slash-knight-build/"
+   },
+   {
+    "checkedAt": "2026-12-15",
+    "name": "Mobalytics: Tesdey Cyclone Knight (updated 2026-12-14)",
+    "type": "Overseas live guide",
+    "url": "https://mobalytics.gg/poe-2/builds/tesdey-cyclone-knight-duelist-starter"
+   },
+   {
+    "checkedAt": "2026-12-15",
+    "name": "poe2.mgn.gg: Most popular builds for each ascendancy as of Dec 14, 2026 (ladder aggregate)",
+    "type": "Ladder aggregate",
+    "url": "https://poe2.mgn.gg/most-popular-builds-for-each-ascendancy-as-of-dec-14-2026"
+   },
+   {
+    "checkedAt": "2026-12-15",
+    "name": "ConquestCapped: Class Tier List (C tier consensus)",
+    "type": "Tier aggregate",
+    "url": "https://conquestcapped.com/guides/path-of-exile-2/class-tier-list/"
+   }
+  ],
+  "strengths": [
+   "In the 2026-12-14 aggregate, Knight had 5,317 characters; Charged Slash usage 65%, Bloodied Blade 50%, Cyclone 31%. SSF top-1000 share was 7.5%.",
+   "Simple two-button play from the start, high campaign damage and SSF viable per live guides.",
+   "Unlike Bleed Cyclone Master at Arms, this build uses Squire and banner support with a defensive lean."
+  ],
+  "weaknesses": [
+   "Squire AI is weak and can get stuck on walls; tier consensus is C.",
+   "Giant's Blood strength requirement is heavy and durability is not hardcore-grade.",
+   "The Cyclone variant has many buttons, plain single-target damage and no confirmed complete form."
+  ]
  }
 }
