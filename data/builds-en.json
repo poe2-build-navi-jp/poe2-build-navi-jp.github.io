@@ -21,135 +21,141 @@
    },
    {
     "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+   },
+   {
+    "date": "2026-12-14",
+    "summary": "Rewritten for 1.0. Ascendancy order, Act-by-Act leveling steps and gear priorities were checked against 1.0 overseas guides and the official patch notes. In-game confirmation is still to come, and the status display is unchanged."
    }
   ],
   "className": "Monk",
-  "difficulty": "Medium (switch setups at Lv41)",
+  "difficulty": "Medium (setup swap at Lv41, melee play spinning in the middle of enemies)",
   "gearPriorities": [
-   "Weapon: added damage, increased damage, +levels to melee / attack skills, critical, attack speed",
-   "Boots: movement speed → resistances, Life, Evasion",
-   "Armor: resistances, Life, Evasion. In Endgame, also value ES and global defenses"
+   "Quarterstaff (top priority): 1) physical damage increase / added physical damage 2) attack speed 3) critical chance 4) melee skill levels 5) added elemental damage. High critical chance bases such as Sinister Quarterstaff suit the late game. Critical chance comes from gear only.",
+   "Helmet and chest: Life, evasion / energy shield, resistances, chaos resistance. The chest is the defense base; secure numbers that keep you alive before damage modifiers. Filling resistances on the helmet frees rings for damage.",
+   "Gloves and boots: movement speed first on boots, then Life, resistances, evasion / energy shield. Gloves: attack speed, Life, resistances, added damage. Lochtonial Caress is a candidate, not a requirement.",
+   "Belt and rings: Life, resistances, missing attributes, added damage. Late on, one mana-leech ring keeps spinning from stopping.",
+   "Amulet: 1) melee skill levels 2) Life 3) resistances 4) critical damage 5) Spirit. Buying order: staff physical damage, movement speed boots, resistances and Life, then melee skill levels."
   ],
   "levelingStages": [
    {
-    "caution": "Place Frozen Locus on enemy packs and break it with Glacial Cascade from behind. Add Herald of Ice at Lv10.",
-    "gearPriority": "On the weapon, prioritize increased physical damage and added damage. Boots: movement speed. Armor: resistances, Life, Evasion.",
     "label": "Lv1–10",
-    "mainSkill": "Glacial Cascade + Frozen Locus",
+    "mainSkill": "Progress with Glacial Cascade plus Frozen Locus. Land the wave's tip and detonate after placing Frozen Locus.",
+    "supports": "Glacial Cascade: Concentrated Area into Cold Attunement. Frozen Locus: Ice Bite I into Cold Attunement.",
+    "passivePriority": "Take nearby Life and evasion / energy shield and paths toward movement speed first. Build a body that survives one hit before damage.",
+    "gearPriority": "Weapon physical damage increase and added damage, movement speed boots, resistances, Life and evasion on armour. Updating weapon physical damage and boot movement speed alone changes the feel.",
+    "replaceGear": "Update low physical damage weapons and boots without movement speed first.",
+    "caution": "The early Monk phase is rough. Do not miss the +10% cold resistance permanent reward (Clearfell Beira) and +20 Life (Ogham Manor Candlemass).",
+    "transitionCondition": "Reach Lv11. Glacial Cascade progresses stably.",
     "nowActions": [
-     "Upgrade Glacial Cascade as the top priority",
-     "Place Frozen Locus, then break it with Glacial Cascade",
-     "Look for boots with movement speed"
-    ],
-    "passivePriority": "Follow the staged \"Glacial 1-22\" tree. Individual node names cannot be extracted safely, so check the pickup order in the source tree below.",
-    "replaceGear": "Prioritize replacing a weapon whose damage is not growing, and boots without movement speed.",
-    "supports": "Glacial Cascade: Concentrated Area → Cold Attunement. Frozen Locus: Ice Bite I → Cold Attunement.",
-    "transitionCondition": "Reach Lv11, with the basic Frozen Locus + Glacial Cascade combo stable."
+     "Land the wave tip and detonate",
+     "Update weapon physical damage",
+     "Secure movement speed boots"
+    ]
    },
    {
-    "caution": "Tempest Flurry is not the main skill for regular clearing; use it to apply Shock to bosses.",
-    "gearPriority": "Weapon: increased physical and added damage. Boots: movement speed. Everything else: resistances, Life, Evasion.",
     "label": "Lv11–20",
-    "mainSkill": "Glacial Cascade + Frozen Locus. From Lv14, add Tempest Flurry (once its requirements are met) to apply Shock on bosses.",
+    "mainSkill": "Continue Glacial Cascade plus Frozen Locus. From Lv14, add Tempest Flurry to apply Shock to bosses.",
+    "supports": "Keep the early setup and put Shock on Tempest Flurry. It is for bosses, not normal clearing.",
+    "passivePriority": "Move toward cold and elemental damage and notables such as Flow Like Water that combine attack speed and evasion. More attack speed means more hits and stable detonations.",
+    "gearPriority": "Weapon physical increase and added damage, movement speed, resistances, Life, evasion.",
+    "replaceGear": "Resistance penalties begin; if a resistance shows negative, swap one gear slot.",
+    "caution": "Take the first ascendancy at the Trial of the Sekhemas. Do not forget the +10% lightning resistance shrine (Deshar spire).",
+    "transitionCondition": "Reach Lv21. The loop including boss Shock works.",
     "nowActions": [
-     "Keep updating Glacial Cascade first",
-     "Apply Shock with Tempest Flurry only in boss fights",
-     "Secure armor with resistances and Life"
-    ],
-    "passivePriority": "Continue the staged \"Glacial 1-22\" tree. Do not stray from the cold / attack pathing.",
-    "replaceGear": "Replace weapons that are far below your current level, and armor pieces lacking defenses or resistances.",
-    "supports": "Continue the early setup. Put Shock on Tempest Flurry and use it to apply Shock to bosses.",
-    "transitionCondition": "Reach Lv21, and be able to reproduce the Frozen Locus + Glacial Cascade combo in boss fights."
+     "Take the first ascendancy",
+     "Add Tempest Flurry for bosses",
+     "Fill negative resistances"
+    ]
    },
    {
-    "caution": "Hollow Palm is not automatically optimal; a good Quarterstaff can deal more damage.",
-    "gearPriority": "If you adopt Hollow Palm, remove the weapon. Otherwise keep using a strong Quarterstaff.",
     "label": "Lv21–30",
-    "mainSkill": "Glacial Cascade until Lv22. From Lv22 you can move to the Storm Wave route.",
+    "mainSkill": "Glacial Cascade until Lv22; from Lv22 you can move to the Storm Wave route. Continuing Glacial Cascade is fine if it is stable.",
+    "supports": "Swap Storm Wave supports by stage. Build from obtainable supports and check slots you cannot name in the source guide.",
+    "passivePriority": "Stay on the cold and attack path. Choose the Hollow Palm Technique unarmed route only if you understand its no-weapon gear requirements; beginners are stabler holding a quarterstaff.",
+    "gearPriority": "Remove the weapon if taking Hollow Palm; otherwise keep a strong quarterstaff.",
+    "replaceGear": "Prepare a staff and boots ahead of the swap.",
+    "caution": "Hollow Palm is not automatically optimal. In the 1.0 tree it grants +0.1% unarmed critical chance per 10 energy shield; judge including that.",
+    "transitionCondition": "Reach Lv31. Ready to connect into the Lv41 swap.",
     "nowActions": [
-     "Decide at Lv22 whether to move to Storm Wave",
-     "Check the gear requirements before adopting Hollow Palm",
-     "Do not sell your weapon right after switching"
-    ],
-    "passivePriority": "Switch to the staged \"Stormwave 22+\" tree. Take Hollow Palm Technique only if you understand its gear requirements.",
-    "replaceGear": "Before switching to Hollow Palm, assemble Evasion / Energy Shield gear that keeps your damage working without a weapon.",
-    "supports": "For Storm Wave's support setup, use the \"Stormwave 22+\" stage of the 0.5.5 guide. For slots whose names cannot be confirmed, see the source guide.",
-    "transitionCondition": "Reach Lv31, and decide between the Storm Wave setup and continuing with Glacial Cascade."
+     "Decide the leveling route",
+     "Prepare a swap staff",
+     "Check resistances and Life"
+    ]
    },
    {
-    "caution": "Whirling Assault unlocks at Lv41. Do not remove your current main skill early.",
-    "gearPriority": "Prioritize resistances, Life and Evasion, and also check the Dexterity / Intelligence requirements after the Lv41 switch.",
     "label": "Lv31–40",
-    "mainSkill": "Storm Wave, or keep Glacial Cascade if it is stable.",
+    "mainSkill": "Continue Storm Wave, or Glacial Cascade if stable, and prepare Lv41 gems.",
+    "supports": "Keep the chosen leveling route's setup. If mana is short, prepare Efficiency or a mana-leech ring first.",
+    "passivePriority": "Solidify defense notables such as Step Like Mist, Mindful Awareness and Enhanced Reflexes for evasion and energy shield first. Whirling Assault spins in the middle of enemies, so leaving defense behind makes the swap moment deadly.",
+    "gearPriority": "Prioritize resistances, Life and evasion, and check Dexterity and Intelligence requirements after the Lv41 swap. Secure +10% fire resistance (Blackjaw in Jiquani's Machinarium) and +30 Spirit.",
+    "replaceGear": "Before swapping, check staff physical damage and attack speed.",
+    "caution": "Whirling Assault unlocks at Lv41. Do not remove the current main skill early. Enemy density rises, so practice dodge-rolling out of packs.",
+    "transitionCondition": "Reach Lv41. Swap gems and gear are ready.",
     "nowActions": [
-     "Prepare Whirling Assault for Lv41",
-     "Check the required Dexterity and Intelligence",
-     "Keep your pre-switch main skill in place"
-    ],
-    "passivePriority": "Progress so you can connect into the staged \"Lv41+ Whirling\" tree. Check individual nodes in the source tree.",
-    "replaceGear": "Replace in advance any slots that would not meet gear requirements after the Lv41 switch.",
-    "supports": "Maintain the staged setup of your chosen leveling route, and prepare the gems for Lv41.",
-    "transitionCondition": "Reach Lv41, have Whirling Assault ready, and meet the required attributes."
+     "Solidify defense notables",
+     "Prepare Lv41 gems",
+     "Check attribute requirements"
+    ]
    },
    {
-    "caution": "The leveling tab presents mana options: Conservative Casting, Mana Leech, or Pounce with Mark of Siphoning. Choose after checking your owned gems and attribute requirements.",
-    "gearPriority": "Quarterstaff: added damage, increased damage, +levels to melee / attack skills, critical, attack speed. Armor: resistances, Life, Evasion.",
     "label": "Lv41–Campaign End",
-    "mainSkill": "Whirling Assault as the main skill, combined with Staggering Palm, Tempest Bell and Mantra of Destruction.",
+    "mainSkill": "Acts 4–6. Whirling Assault is the main skill, combined with Staggering Palm, Tempest Bell and Mantra of Destruction.",
+    "supports": "Whirling Assault leveling candidates: Magnified Area II, Rage II, Heavy Swing, Pursuit II. Add them only when sockets, owned gems and attribute requirements are met. Herald of Ice / Herald of Thunder chaining from killed enemies speeds clearing.",
+    "passivePriority": "Move into critical chance and damage such as True Strike, For the Jugular, Heartbreaking / Heartstopping and Killer Instinct. Bell hits are the damage base. The mainstream ascendancy flow centers on Way of the Stonefist, brings out the bell with Hollow Focus technique, grows boss damage with Hollow Form technique, and finishes with Runic Meridians.",
+    "gearPriority": "Staff physical damage, attack speed and critical chance, resistances, Life, evasion / energy shield, movement speed.",
+    "replaceGear": "If it feels weak right after swapping, the cause is low staff physical damage or attack speed. Lean supports toward area and tempo.",
+    "caution": "Resistance penalties stack up. Keep fire, cold and lightning positive on the sheet and bring the lowest toward 75% first. Mana measures include Conservative Casting, mana leech, or Pounce with Mark of Siphoning; choose based on owned gems and attribute requirements.",
+    "transitionCondition": "Campaign finished. Spinning and bell combination are stable.",
     "nowActions": [
-     "Switch to Whirling Assault",
-     "Check mana and support requirements in the leveling setup",
-     "Set up Tempest Bell and Mantra of Destruction for bosses"
-    ],
-    "passivePriority": "Switch to the \"Leveling Whirling 41+\" tree of the 0.5.5 guide.",
-    "replaceGear": "If a good Quarterstaff outperforms Hollow Palm, go back to the weapon setup.",
-    "supports": "The source's leveling tab lists Magnified Area II, Rage II, Heavy Swing and Pursuit II. Adding Pursuit II is presented as the priority use for a Greater Jeweller's Orb. Add supports only once slots, owned gems and attribute requirements are met.",
-    "transitionCondition": "Finish the campaign. You can clear with Whirling Assault and use Staggering Palm, Tempest Bell and Mantra of Destruction as the situation calls for."
+     "Swap to Whirling Assault",
+     "Practice placing the bell beside bosses",
+     "Fill resistance holes"
+    ]
    },
    {
-    "caution": "At the start of a map, make your first Power Charge with Killing Palm before activating Charged Staff.",
-    "gearPriority": "First stabilize resistances and defenses, then grow the Quarterstaff's damage, melee skill levels, critical and attack speed.",
-    "label": "Start of Mapping",
-    "mainSkill": "Killing Palm → Charged Staff → Whirling Assault → Falling Thunder.",
+    "label": "Early Maps",
+    "mainSkill": "Early maps. Rotate Killing Palm into Charged Staff into Whirling Assault into Falling Thunder.",
+    "supports": "Check supports that fit your owned gems and socket count. Do not assume the finished five sockets or high-tier supports are ready at map start.",
+    "passivePriority": "Grow area and attack speed with Crashing Wave, Frantic Reach, Tenfold Attacks and Manifold Method. With the 1.5s attack time in 1.0, tempo nodes gained value.",
+    "gearPriority": "Stabilize resistances and defense first, then grow quarterstaff damage, melee skill levels, critical stats and attack speed.",
+    "replaceGear": "If you melt in maps, check resistances and Life, not damage.",
+    "caution": "If bosses take long, review bell placement and Charged Staff upkeep first. Correct action order alone changes kill speed on the same gear.",
+    "transitionCondition": "Spinning and charge upkeep are stable in low-tier maps.",
     "nowActions": [
-     "Make the first charge with Killing Palm",
-     "Keep Charged Staff up",
-     "Use Falling Thunder after Whirling Assault"
-    ],
-    "passivePriority": "Move to the \"Early Endgame Whirling\" tree. For the ascendancy, check the current guide, which includes Way of the Stonefist.",
-    "replaceGear": "Check in order: armor lacking resistances, boots lacking movement speed, a Quarterstaff whose damage has stalled.",
-    "supports": "In the source's \"Early Endgame Whirling\", check the supports that fit your owned gems and slot count. Do not assume the Late Endgame 5-link setup or the high-tier Falling Thunder supports are available at the start of mapping.",
-    "transitionCondition": "You can keep Charged Staff from dropping, and chain into Falling Thunder after roughly two Whirling Assaults."
+     "Fix the charge generation order",
+     "Check resistances and Life",
+     "Update staff physical damage"
+    ]
    },
    {
-    "caution": "There are other charge methods such as Hollow Focus, but the current guide treats the Charged Staff approach as the stable option.",
-    "gearPriority": "Melee skill levels, critical strike chance, Evasion, maximum ES, global defenses, and any missing resistances.",
     "label": "Early Endgame",
-    "mainSkill": "Whirling Assault as the clearing main skill, Falling Thunder as charge spender and single-target damage.",
+    "mainSkill": "Whirling Assault for clearing, Falling Thunder for charge spending and single-target damage.",
+    "supports": "Swap Whirling Assault between Efficiency II and critical supports depending on mana. Add reflection and area supports to Falling Thunder in stages.",
+    "passivePriority": "Stun and combo nodes such as Dizzying Hits, Stupefy, Chakra of Impact / Chakra of Rhythm and Patient Barrier are candidates. They pair well with Whirling Assault's 30% more stun buildup quality effect.",
+    "gearPriority": "Melee skill levels, evasion, maximum energy shield, overall defense, missing resistances. Critical chance comes from gear only.",
+    "replaceGear": "If spinning feels slow, check attack speed nodes and gear before changing the weapon.",
+    "caution": "Other charge methods such as Hollow Focus exist, but the Charged Staff method is the stable plan.",
+    "transitionCondition": "Clearing and boss roles are clear.",
     "nowActions": [
-     "Find out why your charges are dropping",
-     "Swap supports depending on whether you have mana problems",
-     "Stabilize Evasion, ES and resistances first"
-    ],
-    "passivePriority": "Complete the Early Endgame tree before moving to Late Endgame. Avoid changing all passives at once.",
-    "replaceGear": "If defenses are unstable, prioritize Evasion, ES and resistances over damage gear.",
-    "supports": "For Whirling Assault, swap between Efficiency II and critical supports depending on your mana situation. Add reflection / area supports to Falling Thunder in stages.",
-    "transitionCondition": "Charge generation and mana sustain are stable, and your upgrade goals toward Late Endgame gear are clear."
+     "Decide mana measures",
+     "Consider stun nodes",
+     "Separate defense shortages"
+    ]
    },
    {
-    "caution": "Fixed prices and DPS cannot be guaranteed as of publication, so do not state them as numeric targets.",
-    "gearPriority": "Compare in order: a strong Quarterstaff, melee skill levels, critical strike chance / damage, Evasion, ES, global defenses.",
     "label": "Endgame (Finished)",
-    "mainSkill": "Repeat the basic rotation: Whirling Assault ×2 → Falling Thunder.",
+    "mainSkill": "The finished form repeats Whirling Assault twice into Falling Thunder as the base rotation.",
+    "supports": "Finished candidates: Whirling Assault with Magnified Area II, Elemental Armament II, Rage III, Ancestral Call II, Efficiency II. If mana is fine, swap Efficiency for a critical support.",
+    "passivePriority": "Fill defense and attribute shortages while growing critical stats, area and tempo.",
+    "gearPriority": "A quarterstaff with all three elements plus critical-growing helmet and gloves form the pillar. A high physical damage staff (around 400+ physical DPS as a guide) stabilizes spinning, but check attack speed and critical chance together. Lochtonial Caress gloves are an early-to-mid candidate; reread glove handling after Way of the Stonefist.",
+    "replaceGear": "Fixed prices and DPS cannot be guaranteed, so do not treat them as targets. Update only slots that fix a shortage.",
+    "caution": "If a unique breaks resistances, rare gear is often stronger. Swap only when resistances hold.",
+    "transitionCondition": "After finishing, improve single-target damage, defense and mana one item at a time.",
     "nowActions": [
-     "Stabilize the basic rotation",
-     "Check your critical, Evasion and ES gaps",
-     "Compare upgrade gains one slot at a time"
-    ],
-    "passivePriority": "Base it on the Late Endgame Whirling tree, adjusted to cover your gear's critical, Evasion, ES and resistance gaps.",
-    "replaceGear": "Update one slot at a time, comparing not the price but your current gaps against actual listed performance.",
-    "supports": "Finished candidates: Whirling Assault with Magnified Area II, Elemental Armament II, Rage III, Ancestral Call II, Efficiency II. If you have no mana problems, swap Efficiency II for a critical support.",
-    "transitionCondition": "Once finished, update the critical, defense and mana bottlenecks one item at a time."
+     "Fix the finished rotation",
+     "Compare staff physical damage and speed",
+     "Update while holding resistances"
+    ]
    }
   ],
   "mainSkill": "Whirling Assault",
@@ -184,43 +190,53 @@
     "sourceName": "Maxroll: Whirling Assault Martial Artist Build Guide"
    }
   },
-  "seoDescription": "PoE2 build guide based on 0.5.5 sources: Whirling Assault Martial Artist — the Lv41 switch, skills, gear and passives from Lv1 to Endgame. Enter your current level to see the three things to do now.",
-  "seoTitle": "PoE2 Whirling Assault Martial Artist Build Guide 0.5.5 | Lv1 to Endgame Leveling",
+  "seoDescription": "PoE2 1.0 Whirling Assault Martial Artist leveling guide: the Lv41 swap, the Glacial Cascade phase, ascendancy order, and quarterstaff and gear priorities from Lv1 to Endgame. Check your next 3 actions from your current level.",
+  "seoTitle": "PoE2 Whirling Assault Martial Artist Build Guide 1.0 | Lv41 Swap, Leveling and Gear",
   "sources": [
    {
-    "name": "Mobalytics: Spin to Win ONE-Shot Bosses 0.5.5",
-    "type": "Overseas build guide"
+    "name": "ConquestCapped: Whirling Assault Martial Artist Build",
+    "url": "https://conquestcapped.com/guides/path-of-exile-2/whirling-assault-martial-artist-build/",
+    "checkedAt": "2026-12-14",
+    "type": "Overseas 1.0 guide"
    },
    {
-    "name": "Mobalytics: Martial Artist League Starter",
-    "type": "Overseas leveling guide"
+    "name": "Mobalytics: Whirling Assault Martial Artist (setup example)",
+    "url": "https://mobalytics.gg/poe-2/profile/grim-key-9npusx/builds/c3b0c6b6-6198-4a4c-bc4a-429ed103ce53",
+    "checkedAt": "2026-12-14",
+    "type": "Overseas setup guide"
    },
    {
-    "name": "PoE2DB (Japanese): Whirling Assault",
-    "type": "Japanese skill data"
+    "name": "PoE2DB: Whirling Assault",
+    "url": "https://poe2db.tw/jp/Whirling_Assault",
+    "checkedAt": "2026-12-14",
+    "type": "Japanese database"
    },
    {
-    "name": "Maxroll: Whirling Assault Martial Artist Build Guide",
-    "type": "Overseas Endgame guide (patch 0.5.5, updated September 4, 2026; its strengths state the SSF times to finish the campaign and reach the Arbiter)"
-   },
-   {
-    "name": "poe2db: Whirling Assault",
-    "type": "Game data (gem Tier 11 and the required character level at each level)"
+    "name": "Official Patch Notes: Content Update 1.0.0",
+    "url": "https://pathofexile2.com/community/post/683",
+    "checkedAt": "2026-12-14",
+    "type": "Official patch notes"
    }
   ],
   "strengths": [
-   "Whirling Assault lets you attack while moving, so maps flow smoothly.",
-   "Combined with Falling Thunder, you can convert charges into single-target damage or wide-area attacks.",
-   "A leveling route from Lv1 to Lv41 is provided.",
-   "Maxroll (0.5.5 source; re-check needed for 1.0) lists \"SSF Campaign ~4 hours, Arbiter ~8 hours\" among its strengths."
+   "Whirling Assault attacks while moving, making maps easy to push through. Spinning forward continuously is the core of the fun.",
+   "No required uniques to finish the Acts; uniques are candidates that make things easier if found.",
+   "Hits on Tempest Bell combined with Falling Thunder convert charges into single-target and wide-area damage.",
+   "In 1.0, Glacial Cascade and Storm Wave gained 20% more area, easing the leveling phase before Lv41 (official patch notes)."
   ],
   "weaknesses": [
-   "Whirling Assault cannot be used until Lv41, so you have to switch skills partway through the campaign.",
-   "The early Glacial Cascade route is described as having low durability, so keeping gear updated and dodging matter.",
-   "In Endgame you need to generate the first Power Charge and keep Charged Staff up, so it is not a complete one-button setup.",
-   "The main skill, Whirling Assault, is a Tier 11 gem usable only from Lv41 (poe2db). Until then you progress with other skills.",
-   "Re-checking for 1.0: Whirling Assault changed in 1.0. Its attack time grew from 1 second to 1.5 seconds, its quality effect changed from increased attack speed to Stun Buildup (30% more Stun Buildup), and the per-level area increase was removed (official patch notes). How the attack tempo and area feel will be re-checked in 1.0. Almost all critical strike chance nodes were removed from the tree, so 'critical' in the gear list now means equipment-sourced only. The 1.0 tree JSON confirms Hollow Palm Technique grants '+0.1% critical strike chance for unarmed attacks per 10 ES'. How critical chance works with Hollow Palm will be re-checked in 1.0. Glacial Cascade and Storm Wave had their area buffed by 20% more in 1.0 (Glacial Cascade was 20% more attack speed, Storm Wave was +4m radius). Glacial Cascade's final explosion now deals 250% at Lv1 and 345% at Lv20 when consuming Freeze (was 250% against non-unique / 425% against unique) (official patch notes). Tempest Bell's hits before destruction dropped to +5 (was +10). The impact on the boss rotation will be re-checked in 1.0."
-  ]
+   "Whirling Assault is a Tier 11 gem unusable until Lv41, so skills swap mid-campaign. The early Monk is fragile.",
+   "In 1.0, Whirling Assault's attack time rose from 1s to 1.5s, its quality effect changed from attack speed to 30% more stun buildup, and per-level area growth was removed (official patch notes). Cover the lost tempo with attack speed and area nodes and gear.",
+   "Tempest Bell now takes +5 hits before breaking (from +10). Rebuild the boss rotation including bell placement.",
+   "Endgame needs first Power Charge generation and Charged Staff upkeep, so it is not a full one-button build. Almost all critical chance nodes were removed from the tree, so critical chance comes from gear only."
+  ],
+  "reviewedFacts": {
+   "difficulty": "Medium (Lv41 swap and melee play)",
+   "operation": "Medium (bell and charge management)",
+   "gearDependence": "No required uniques (staff physical damage is the base)",
+   "source": "https://conquestcapped.com/guides/path-of-exile-2/whirling-assault-martial-artist-build/",
+   "checkedAt": "2026-12-14"
+  }
  },
  "monk-falling-thunder": {
   "ascendancy": "Martial Artist",
@@ -916,97 +932,150 @@
    },
    {
     "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+   },
+   {
+    "date": "2026-12-14",
+    "summary": "Rewritten for 1.0. Ascendancy order, Act-by-Act leveling steps and gear priorities were checked against 1.0 overseas guides and the official patch notes. In-game confirmation is still to come, and the status display is unchanged."
    }
   ],
   "className": "Mercenary",
-  "difficulty": "There is one respec of about 21,700 gold at Lv36, but after the transition it is a one-button playstyle of firing Supporting Fire on cooldown.",
+  "difficulty": "One respec of about 21,700 gold at Lv36, then one-button play firing on cooldown",
   "gearPriorities": [
-   "Weapon (sceptre): \"+ to Level of all Minion Skills\" and Spirit. The finished form is a corrupted Chober Chaber with +4 to minion skills.",
-   "Armour: stack ES on helmet, gloves and boots. The finished form is Morior Invictus and Heroic Tragedy + Chaos Inoculation for over 10,000 ES.",
-   "Strength: directly tied to Supporting Fire's damage and to Life / ES, so stack it on all gear with priority. On the belt, also secure minion area-of-effect and command skill damage mods."
+   "Sceptre (top priority): + to Level of all Minion Skills and Spirit. In 1.0 minion gem levels moved to prefixes, so check competition with damage prefixes. The new Puppet Master stack gain chance suffix is also a candidate. The finished form is a +4 corrupted Chober Chaber.",
+   "Helmet and amulet: + to Level of all Minion Skills, Strength, energy shield, resistances. Stashing them before the swap eases the Lv36 wholesale replacement.",
+   "Chest, gloves and boots: energy shield, resistances, Strength. Movement speed on boots is also mandatory. Enfolding Dawn is the first early-map purchase; the finished form reaches 10,000+ ES with Morior Invictus and Heroic Tragedy plus Chaos Inoculation.",
+   "Belt and rings: Strength, Life, resistances, missing attributes. Meginord's Girdle is a candidate for large Strength and cold resistance. Late belts also secure minion area and command-skill damage modifiers.",
+   "Stack Strength on all gear (it feeds damage and Life / energy shield directly). Buying order: minion levels, Enfolding Dawn, Meginord's Girdle, then finished-form uniques."
   ],
   "levelingStages": [
    {
-    "caution": "The weapon set configuration (Permafrost Bolts on Set I, Fragmentation Rounds on Set II, Crossbow Shot shared by both sets) determines early comfort. When moving between Acts or zones, a reload is occasionally needed. Avoid gambling and expensive rare purchases during the campaign so you can secure the respec cost.",
-    "gearPriority": "Check vendor crossbows and sceptres every few levels, and buy an Iron Ring in Act 1. Movement speed on boots is mandatory. At Lv16, craft a Varnished Crossbow with a Lesser Essence of Ice or an Orb of Alchemy and insert a Glacial Rune (this carries crossbow leveling to the end). \"Added damage to attacks\" (cold and physical ideally) on gloves, rings and the crossbow is the top priority; the rest is Life and elemental resistances. Also pick up helmets and sceptres with \"+ to Level of all Minion Skills\" for later use.",
-    "label": "Lv1–Mid Act 2 (crossbow leveling)",
-    "mainSkill": "Permafrost Bolts for packs. For single target, freeze first, then Fragmentation Rounds.",
+    "label": "Lv1–10",
+    "mainSkill": "Packs with Permafrost Bolts; single targets frozen then Fragmentation Rounds. Weapon-set assignment (Permafrost Bolts on set I, Fragmentation Rounds on set II, Crossbow Shot shared) decides early comfort.",
+    "supports": "Permafrost Bolts as the core, Frost Bomb to lower elemental resistances, Herald of Ice for clear speed. On bosses, apply Freezing Mark then Fragmentation Rounds.",
+    "passivePriority": "Stay within efficiently taken crossbow nodes to keep respec cost down. Rapid Reload and Adrenaline Rush help early.",
+    "gearPriority": "Check merchant crossbows and sceptres every few levels and buy an Iron Ring in Act 1. Movement speed boots are mandatory. Added attack damage on gloves, rings and crossbow (cold and physical ideal) is top priority.",
+    "replaceGear": "Update flasks every 10–15 levels. Stash + to Level of all Minion Skills helmets and sceptres for later.",
+    "caution": "Avoid gambling and expensive rare purchases during the campaign to secure respec funds. Do not miss the +10% cold resistance and +20 Life permanent rewards.",
+    "transitionCondition": "Reach Lv11. Crossbow weapon-set play is stable.",
     "nowActions": [
-     "Set up the weapon sets (Permafrost Bolts = Set I / Fragmentation Rounds = Set II)",
-     "At Lv16, craft a Varnished Crossbow and insert a Glacial Rune",
-     "Sell rares and save up for the respec cost (about 21,700 gold)"
-    ],
-    "passivePriority": "Keep crossbow nodes within an efficient range to hold down the respec cost. Rapid Reload and Adrenaline Rush help early on.",
-    "replaceGear": "The Lv16 Varnished Crossbow is effectively the final upgrade. Update flasks every 10–15 levels.",
-    "supports": "Permafrost Bolts is the main skill, Frost Bomb lowers elemental resistances, and Herald of Ice raises clear speed. On bosses, apply Freezing Mark, then use Fragmentation Rounds. See the source planner for the exact support slots.",
-    "transitionCondition": "Take Unleash Hell! in mid Act 2 and unlock Supporting Fire. However, wait until Lv36 for the full transition."
+     "Set up weapon sets",
+     "Secure movement speed boots",
+     "Save for respec costs"
+    ]
    },
    {
-    "caution": "As a rule, field one of each minion type; only Skeletal Sniper is used at 2–3, depending on Spirit, as single-target support. The minions' own damage does not matter (except the early sniper), and you still gain Muster's bonus even if they die.",
-    "gearPriority": "\"+ to Level of all Minion Skills\" is the top priority, secured on sceptre, helmet and amulet (it grows both minion damage and durability). Strength also ties directly to damage and Life. A Shrine Sceptre grants Purity of Fire, letting you use Clarity I for free. (Upwelling I cannot be obtained in 1.0; a replacement will be checked in 1.0.)",
-    "label": "Lv36–Campaign End (switch to Supporting Fire)",
-    "mainSkill": "Use Supporting Fire on cooldown. Line up one of each minion type for Muster.",
+    "label": "Lv11–20",
+    "mainSkill": "Continue Permafrost Bolts and Fragmentation Rounds. Crafting a Varnished Crossbow at Lv16 carries crossbow leveling to the end.",
+    "supports": "Keep the early setup. In 1.0 ammo skill costs are paid on use rather than reload, and ammo reloads in the background while other ammo is used.",
+    "passivePriority": "Take crossbow nodes efficiently, staying in a range that keeps respec cost down.",
+    "gearPriority": "At Lv16, craft a Varnished Crossbow with a Lesser Essence of Ice or Orb of Alchemy and socket a Glacial Rune. In 1.0 it gained the new implicit Loads an additional bolt.",
+    "replaceGear": "The Lv16 Varnished Crossbow is effectively the final update. Fill Life and elemental resistances elsewhere.",
+    "caution": "Moving between Acts or zones can rarely require reloading. Secure the +10% lightning resistance shrine.",
+    "transitionCondition": "Reach Lv21. Aim for the mid Act 2 unlock.",
     "nowActions": [
-     "Respec at Lv36 using about 21,700 gold",
-     "Engrave Supporting Fire's required supports (Fire Attunement / Multishot II / Bidding I / Muster) first",
-     "Line up one of each minion type (2–3 snipers)"
-    ],
-    "passivePriority": "Respec at Lv36. Growing Swarm and command skill cooldown recovery are the top priorities. Take Archon of Undeath, Lord of Horrors, At Your Command, Puppet Master and Gigantic Following. Put spare attribute points into Strength first.",
-    "replaceGear": "Fully replace crossbow-oriented gear with minion skill level and Strength gear.",
-    "supports": "Supporting Fire: Fire Attunement, Multishot II, Bidding I and Muster are the required slots at the transition (per the source's gem engraving priority). For single target, ignite the Skeletal Sniper's command skill (Gas Arrow) with Fire Attunement. Sceptre auras prioritize Clarity II (Upwelling II cannot be obtained in 1.0; a replacement will be checked in 1.0). Debuffs are Elemental Weakness and Frost Bomb.",
-    "transitionCondition": "Campaign finished, and the purchase funds (Exalted Orbs) for Enfolding Dawn are secured."
+     "Craft the Varnished Crossbow at Lv16",
+     "Socket a Glacial Rune",
+     "Check resistances"
+    ]
    },
    {
-    "caution": "If Supporting Fire is on cooldown at the moment you gain Archon of Undeath, the cooldown is not shortened retroactively. Trigger the Archon first with the Skeletal Arsonist's command, then fire.",
-    "gearPriority": "The first purchase is Enfolding Dawn; save Exalted Orbs and buy it right away (upgrading it with forging greatly grows Armour and ES). Next, Meginord's Girdle gives a large amount of Strength and cold resistance.",
+    "label": "Lv21–30",
+    "mainSkill": "In mid Act 2, take Unleash Hell! and unlock Supporting Fire. Still wait until Lv36 for the real swap and continue crossbow leveling.",
+    "supports": "Keep the crossbow setup and prepare to engrave the swap's required supports (Fire Attunement, Multishot II, Bidding I, Muster).",
+    "passivePriority": "Progress so you can connect into command-skill nodes after the swap. Taking A Solid Plan (50% reduced reservation for persistent buffs) eases Spirit allocation.",
+    "gearPriority": "Life, resistances, movement speed. Stash minion-level and Strength gear for after the swap. Secure +10% fire resistance and +30 Spirit.",
+    "replaceGear": "Do not over-invest in crossbow gear; keep swap funds and respec costs.",
+    "caution": "Do not force the swap right at unlock. Move at Lv36 when the third support socket opens and command-skill cooldown recovery nodes come together.",
+    "transitionCondition": "Reach Lv31. Prepare respec funds and required supports for Lv36.",
+    "nowActions": [
+     "Take Unleash Hell!",
+     "Prepare required supports",
+     "Secure respec funds"
+    ]
+   },
+   {
+    "label": "Lv31–40",
+    "mainSkill": "Respec at Lv36 for about 21,700 gold and swap to firing Supporting Fire on cooldown. Field one of each minion type for Muster.",
+    "supports": "Supporting Fire required sockets at swap: Fire Attunement, Multishot II, Bidding I, Muster. For single target, ignite Skeletal Sniper's command skill Gas Arrow with Fire Attunement. Clarity II is the priority sceptre aura; Upwelling is unobtainable in 1.0, so do not use it.",
+    "passivePriority": "Growing Swarm and command-skill cooldown recovery are top priority. Take Archon of Undeath, Lord of Horrors, At Your Command, Puppet Master and Gigantic Following. Put spare attributes into Strength.",
+    "gearPriority": "+ to Level of all Minion Skills is top priority, secured on sceptre, helmet and amulet. Strength also feeds damage and Life directly. A Shrine Sceptre grants Purity of Fire, letting Clarity I run for free.",
+    "replaceGear": "Replace crossbow gear wholesale with minion-level and Strength gear.",
+    "caution": "One of each minion type is the rule; only Skeletal Sniper runs 2–3 copies as single-target help if Spirit allows. Minion damage itself does not matter, and Muster bonuses apply even if they die.",
+    "transitionCondition": "Reach Lv41. One-button play after the swap is stable.",
+    "nowActions": [
+     "Respec at Lv36",
+     "Engrave required supports first",
+     "Field one of each minion type"
+    ]
+   },
+   {
+    "label": "Lv41–Campaign End",
+    "mainSkill": "Acts 4–6. Supporting Fire stays the core while maintaining the minion army.",
+    "supports": "Keep the main supports. Debuffs are Elemental Weakness and Frost Bomb.",
+    "passivePriority": "Assemble Archon of Undeath related nodes. Growing Strength raises damage and defense together.",
+    "gearPriority": "Minion levels, Strength, Life, resistances at 75%, movement speed. Secure funds (an Exalted Orb) to buy Enfolding Dawn.",
+    "replaceGear": "If you die often, prioritize armour and resistances over damage. With thin personal defense, maintaining minions in front supports survival.",
+    "caution": "Resistance penalties stack up. Fill negative resistances on the sheet first and check your Life floor.",
+    "transitionCondition": "Campaign finished. Army upkeep and your own defense are stable.",
+    "nowActions": [
+     "Fill resistances to 75%",
+     "Grow Strength",
+     "Save for Enfolding Dawn"
+    ]
+   },
+   {
     "label": "Early Maps",
-    "mainSkill": "Supporting Fire handles clear, and the Skeletal Arsonist's command skill cycles Archon of Undeath and Puppet Master.",
+    "mainSkill": "Early maps. Supporting Fire handles clearing while Skeletal Arsonist's command skill cycles Archon of Undeath and Puppet Master.",
+    "supports": "Choose Supporting Fire's Bidding as Bidding II for single target or Master's Will (formerly Bidding III) for stable clearing. Skeletal Brute also taunts bosses. Armour Break III is unobtainable in 1.0, so do not use it.",
+    "passivePriority": "Assembling Archon of Undeath nodes shifts single-target damage to Supporting Fire, letting you reduce Skeletal Snipers.",
+    "gearPriority": "The first purchase is Enfolding Dawn; save an Exalted Orb and buy it immediately. Next, Meginord's Girdle for large Strength and cold resistance.",
+    "replaceGear": "Buy in order: Enfolding Dawn, then Meginord's Girdle.",
+    "caution": "If Supporting Fire is on cooldown when Archon of Undeath is gained, the cooldown is not shortened retroactively. Trigger the Archon with a command first, then fire.",
+    "transitionCondition": "Clearing and boss rotation are stable in low-tier maps.",
     "nowActions": [
-     "Buy the Spirit-securing unique chest with top priority",
-     "Buy Meginord's Girdle next",
-     "Maintain Puppet Master with the Skeletal Arsonist's command"
-    ],
-    "passivePriority": "Assemble the nodes related to Archon of Undeath. Once assembled, single-target damage shifts to Supporting Fire and you can reduce Skeletal Snipers.",
-    "replaceGear": "Purchase in the order Enfolding Dawn → Meginord's Girdle.",
-    "supports": "For Supporting Fire's Bidding, choose Bidding II for a single-target lean or Master's Will (formerly Bidding III) for stable clear, to taste. Skeletal Brute also handles intimidation on bosses. (Armour Break III cannot be obtained in 1.0. A replacement will be checked in 1.0.)",
-    "transitionCondition": "Reach Red Maps, with funds to upgrade to Trenchtimbre or an Omen Sceptre."
+     "Buy Enfolding Dawn",
+     "Buy Meginord's Girdle",
+     "Fix the order: Archon first, then fire"
+    ]
    },
    {
-    "caution": "Use Infernal Legion I, not II, on Wolf Pack. Also, do not add Last Gasp to the Essence Harvest combination, or the harvest stops working.",
-    "gearPriority": "A +2 Trenchtimbre (once shield resistances are no longer needed). The Omen Sceptre is the best base, and Malice greatly grows single-target damage. Secure regeneration with Emergent Instinct and stabilize mana recovery with Lavianga's Spirits. On the belt, \"increased minion area of effect\" and \"minions deal increased damage with command skills\" are mandatory-class mods.",
-    "label": "Red Maps",
-    "mainSkill": "Supporting Fire handles both clear and bosses. Apply Predator's Mark and Cold Exposure with Pounce.",
+    "label": "Early Endgame",
+    "mainSkill": "Red Maps band. Supporting Fire handles both clearing and bosses. Apply Predator's Mark and Cold Exposure with Pounce.",
+    "supports": "Kurgal's Leash adds Unholy Might (30% of physical damage as extra chaos). Withering Presence grows chaos damage; defense uses Blasphemy with Temporal Chains, later adding Despair. Mana recovery is Wolf Pack with Infernal Legion I plus Essence Harvest. In 1.0 the Cold Exposure support changed to applying Exposure for 8 seconds on freeze.",
+    "passivePriority": "Resurging Archon removes Skeletal Sniper entirely, unifying clearing and single target on Supporting Fire. Add Despair with Whispers of Doom.",
+    "gearPriority": "A +2 Trenchtimbre and an Omen Sceptre with Malice grow single-target damage. The belt needs minion area and minion command-skill damage modifiers as near-mandatory.",
+    "replaceGear": "Once amulet and chest cover Spirit, graduate from Enfolding Dawn.",
+    "caution": "Use Infernal Legion I, not II, on Wolf Pack. Do not add Last Gasp to Essence Harvest, or harvesting stops working.",
+    "transitionCondition": "Aim to secure an amulet that can install Dominion and a Vorana-marked Heroic Tragedy.",
     "nowActions": [
-     "Aim for a buckler with +2 to Level of all Minion Skills",
-     "Switch to an Omen Sceptre and use Malice",
-     "Switch to applying Predator's Mark and Exposure with Pounce"
-    ],
-    "passivePriority": "With Resurging Archon, remove Skeletal Sniper completely and unify both clear and single target on Supporting Fire. Add Despair with Whispers of Doom. Necrotic Touch and Grip of Evil pair well with Malice. Licking Wounds raises Life and mana recovery.",
-    "replaceGear": "Once the amulet and chest provide enough Spirit, graduate from Enfolding Dawn.",
-    "supports": "Kurgal's Leash gives Supporting Fire Unholy Might (30% of physical damage gained as chaos). Grow chaos damage with Withering Presence, and defensively layer Blasphemy + Temporal Chains, later adding Despair. Mana recovery comes from Wolf Pack's Infernal Legion I + Essence Harvest.",
-    "transitionCondition": "Secure an amulet that can be instilled with Dominion, and Heroic Tragedy (Vorana inscription)."
+     "Swap to an Omen Sceptre",
+     "Switch to Pounce play",
+     "Prepare Dominion"
+    ]
    },
    {
-    "caution": "Heroic Tragedy must have the \"Vorana\" inscription (rolls do not matter). If you do not have a Megalomaniac with Growing Swarm, go take Growing Swarm by the normal path.",
-    "gearPriority": "Maximize ES on helmet, gloves and boots. Chober Chaber is a strict upgrade over Trenchtimbre; aim for a corrupted +4 to all minion skills one requiring 80–85 Intelligence. Morior Invictus requires all elemental resistances and all attributes, with reduced damage taken from critical strikes as the best third slot. Put Gigantic Following on the helmet with a Raven-Touched Shard, and another instillation on the gloves with Cadigan's Epiphany.",
-    "label": "Endgame (CI, Dominion obtained)",
-    "mainSkill": "Stacked shots of Supporting Fire. Maintain Archon of Undeath almost permanently, handling both clear and bosses with this alone.",
+    "label": "Endgame (finished form)",
+    "mainSkill": "The finished form layers Supporting Fire shots. Archon of Undeath is maintained almost permanently, handling both clearing and bosses alone.",
+    "supports": "Vorana's Siege grows area and damage to isolated enemies. Uul-Netol's Embrace adds 40% of physical damage as extra chaos as an expensive min-max slot. Brutus' Brain is unobtainable in 1.0, so do not use it.",
+    "passivePriority": "Installing Dominion is top priority; Archon of Undeath's recovery period disappears for near-permanent uptime. Heroic Tragedy's Black Scythe Training converts Strength to energy shield, and with Chaos Inoculation aims for 10,000+ ES. Giant's Blood lets you hold Chober Chaber in one hand.",
+    "gearPriority": "Maximize energy shield on helmet, gloves and boots. Chober Chaber should be a +4 to all minion skills corrupted copy with 80–85 Intelligence requirement. Morior Invictus needs all elemental resistances and all attributes, with reduced critical damage taken optimal in the third slot.",
+    "replaceGear": "Replace Life modifiers wholesale with energy shield. Min-max extends to Mageblood and Jiquani's Thesis.",
+    "caution": "Heroic Tragedy must carry the Vorana mark (values do not matter). Without a Megalomaniac containing Growing Swarm, take Growing Swarm on the normal path.",
+    "transitionCondition": "Finished form. Afterwards, refine jewel modifiers (maximum ES, ES recharge start rate) and maximum rolls on each item.",
     "nowActions": [
-     "Instill Dominion on the amulet",
-     "Move to Heroic Tragedy (Vorana inscription) + Chaos Inoculation",
-     "Aim for a +4 corrupted Chober Chaber"
-    ],
-    "passivePriority": "Instilling Dominion is the top priority (Archon of Undeath's recovery period disappears, so it can be maintained almost permanently). Heroic Tragedy's Black Scythe Training converts Strength into ES, and combined with Chaos Inoculation you aim for over 10,000 ES. Hold Chober Chaber in one hand with Giant's Blood.",
-    "replaceGear": "Fully replace Life mods with ES. At Min-Max, even Mageblood and Jiquani's Thesis come into view.",
-    "supports": "Vorana's Siege grows area and damage against isolated enemies. Uul-Netol's Embrace is a powerful lineage support that gains 40% of physical damage as chaos (an expensive Min-Max slot). On the minion side, finish with Amanamu's Tithe, Tecrod's Revenge and Her Declaration. (Brutus' Brain cannot be obtained in 1.0, so it is removed. A replacement will be checked in 1.0.)",
-    "transitionCondition": "The finished form. From here, refine jewel mods (maximum ES, ES recharge start speed, minion critical mods) and max-roll each gear piece."
+     "Install Dominion",
+     "Move to Vorana Heroic Tragedy plus Chaos Inoculation",
+     "Hunt a +4 Chober Chaber"
+    ]
    }
   ],
   "mainSkill": "Supporting Fire",
   "mainSkillTiming": {
-   "available": "Supporting Fire is the Tactician's ascendancy skill, granted by Unleash Hell! and unlocked in mid Act 2 (source / poe2db). It scales with +1% damage per 1 Strength and +1% area of effect per 3 Dexterity.",
+   "available": "Supporting Fire is a Tactician ascendancy skill granted by Unleash Hell!, unlocked in mid Act 2 (source / poe2db). It scales with +1% damage per Strength and +1% area per 3 Dexterity",
+   "checkedAt": "2026-12-14",
    "guide": "https://maxroll.gg/poe2/build-guides/supporting-fire-tactician-build-guide",
-   "recommendedSwitch": "At Lv36, Supporting Fire's third support socket opens and the command skill cooldown recovery nodes are also in place, so respec for about 21,700 gold and transition (source FAQ). Additional sockets open at Lv65 (fourth) and Lv90 (fifth)."
+   "recommendedSwitch": "At Lv36 the third support socket opens and command-skill cooldown recovery nodes come together, so respec for about 21,700 gold and swap (source FAQ). Further sockets open at Lv65 (fourth) and Lv90 (fifth)",
+   "source": "https://maxroll.gg/poe2/build-guides/supporting-fire-tactician-build-guide"
   },
   "name": "Supporting Fire Tactician",
   "ratingEvidence": {
@@ -1043,44 +1112,46 @@
    }
   },
   "reviewedFacts": {
-   "difficulty": "Medium (there is a respec of about 21,700 gold at Lv36 and the effort of crossbow leveling early on, but operation after the transition centers on one button).",
-   "gearDependence": "Centered on \"+ to Level of all Minion Skills\" on sceptre, helmet and amulet, plus Strength. In the finished form, Chober Chaber and Morior Invictus are the big room to grow.",
-   "operation": "Low (fire Supporting Fire on cooldown, and maintain Archon of Undeath and Puppet Master with command skills).",
-   "ssfNote": "Whether the build works in SSF is not stated in the source (Maxroll). The source states it \"functions without uniques\", but that is not an SSF statement, so it is treated as unconfirmed."
+   "checkedAt": "2026-12-14",
+   "difficulty": "Medium (Lv36 respec and early crossbow leveling effort, but one-button centered after the swap)",
+   "gearDependence": "Centered on + to Level of all Minion Skills on sceptre, helmet and amulet, plus Strength. Chober Chaber and Morior Invictus are big growth points in the finished form",
+   "operation": "Few (fire Supporting Fire on cooldown and maintain Archon of Undeath and Puppet Master with command skills)",
+   "source": "https://maxroll.gg/poe2/build-guides/supporting-fire-tactician-build-guide",
+   "ssfNote": "The source states it functions without uniques. Organized as a form that progresses with no required uniques"
   },
-  "seoDescription": "PoE2 build guide based on 0.5.5 sources: Supporting Fire Tactician — the Lv36 respec transition, skills, gear and passives from Lv1 to Endgame. Enter your current level to see the three things to do now.",
-  "seoTitle": "PoE2 Supporting Fire Tactician Build Guide 0.5.5 | Lv1 to Endgame Leveling",
+  "seoDescription": "PoE2 1.0 Supporting Fire Tactician leveling guide: early crossbow leveling, the Lv36 respec swap, ascendancy and minion gear priorities from Lv1 to Endgame. Check your next 3 actions from your current level.",
+  "seoTitle": "PoE2 Supporting Fire Tactician Build Guide 1.0 | Lv36 Swap, Leveling and Gear",
   "sources": [
    {
     "name": "Maxroll: Supporting Fire Tactician Build Guide",
-    "type": "Overseas Endgame guide (patch 0.5.5, by Shayd, updated October 19, 2026; guide text checked directly)"
+    "url": "https://maxroll.gg/poe2/build-guides/supporting-fire-tactician-build-guide",
+    "checkedAt": "2026-12-14",
+    "type": "Overseas leveling and Endgame guide"
    },
    {
-    "name": "Maxroll: League Starter Build Tier List",
-    "type": "Overseas Tier list (0.5.5, updated November 3, 2026; this build is placed in A Tier)"
+    "name": "PoE2DB: Supporting Fire",
+    "url": "https://poe2db.tw/jp/Supporting_Fire",
+    "checkedAt": "2026-12-14",
+    "type": "Japanese database"
    },
    {
-    "name": "poe2db (Japanese): Supporting Fire",
-    "type": "Japanese skill data"
-   },
-   {
-    "name": "poe2db: Supporting Fire",
-    "type": "Game data (ascendancy skill gem, granted by Unleash Hell!; +1% damage per 1 Strength, +1% area of effect per 3 Dexterity)"
+    "name": "Official Patch Notes: Content Update 1.0.0",
+    "url": "https://pathofexile2.com/community/post/683",
+    "checkedAt": "2026-12-14",
+    "type": "Official patch notes"
    }
   ],
   "strengths": [
-   "Supporting Fire's base area of effect is a wide 14m, and pack clear is extremely fast (source strength: Phenomenal Clear).",
-   "After the transition, a one-button playstyle of firing Supporting Fire on cooldown (source strength: 1 Button Build).",
-   "A single stat, Strength, grows both offense (Supporting Fire's damage) and defense (Life / ES) at once (source strength: Scales Offense + Defense with One Stat).",
-   "The source calls it an excellent league starter, and it is also placed in A Tier in Maxroll's League Starter Tier List (source strength: Amazing League Starter).",
-   "The finished form reaches over 10,000 ES with Heroic Tragedy and Chaos Inoculation (per the source's gear explanation)."
+   "Supporting Fire has a wide 14m base area, making pack clearing very fast.",
+   "After the swap it is one-button play, firing Supporting Fire on cooldown, with few actions.",
+   "One point of Strength grows both damage (Supporting Fire damage) and defense (Life / energy shield), making gear decisions simple.",
+   "In 1.0 crossbows were fully reworked and ammo skills now reload in the background while other ammo is in use, stabilizing early crossbow leveling tempo (official patch notes)."
   ],
   "weaknesses": [
-   "You must level with a crossbow early on, and the signature skill Supporting Fire cannot be used until mid Act 2 (source weakness: Have To Play Crossbows Early On).",
-   "A respec cost of about 21,700 gold applies at Lv36.",
-   "Because you field many minions, gear needs minion mods such as minion skill levels (source weakness: Minion Tax on Gear).",
-   "Suffix pressure is severe in Endgame (source weakness: Suffix Pressure Endgame).",
-   "Re-checking for 1.0: no 1.0 change to Supporting Fire itself was found in the patch notes checked (not treated as unchanged; to re-check in 1.0). Crossbows were fully reworked (ammo skills reload in the background while another ammo is in use, and the cost is paid on use). Varnished Crossbow gained the new implicit 'Loads an additional bolt' in the December 11 revision. Ammo skill mana costs are now listed (e.g. High Velocity Rounds: 7 at Lv1, 53 at Lv20). Sceptre minion gem levels moved from suffix to prefix. Sceptres gained a new 'chance to gain Puppet Master stacks' suffix. Tactician's 'Whoever Pays Best' was reworked to let skills store up to twice maximum Glory."
+   "Early leveling uses crossbows, and the signature Supporting Fire is unusable until mid Act 2. The real swap is at Lv36 and costs about 21,700 gold to respec.",
+   "Many minions are fielded, so gear needs minion modifiers such as minion skill levels. Suffix pressure is severe in Endgame.",
+   "In 1.0, minion gem levels on sceptres moved from suffixes to prefixes. Check prefix competition when shopping. Sceptres also gained a new suffix for Puppet Master stack gain chance.",
+   "Upwelling, Armour Break III and Brutus' Brain are unobtainable in 1.0, so do not use them. The Tactician's Whoever Pays Best was reworked so skills can store up to twice maximum Glory."
   ]
  },
  "ranger-glacial-lance-deadeye": {
@@ -3065,142 +3136,144 @@
    },
    {
     "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+   },
+   {
+    "date": "2026-12-14",
+    "summary": "Rewritten for 1.0. Ascendancy order, Act-by-Act leveling steps and gear priorities were checked against 1.0 overseas guides and the official patch notes. In-game confirmation is still to come, and the status display is unchanged."
    }
   ],
   "className": "Sorceress",
-  "difficulty": "Setup switch at the first ascendancy",
+  "difficulty": "Setup swap at the first ascendancy; command-skill cooldown management",
   "gearPriorities": [
-   "Weapon: a sceptre is mandatory. Prioritize +minion skill levels, Spirit, \"increased damage for nearby allies\" and \"increased critical damage bonus for nearby allies\" (PoE Vault).",
-   "Off-hand: a focus is recommended. A shield is about equal defensively (PoE Vault).",
-   "Armor: during the campaign, Armour, Life and missing resistances (original guide). PoE Vault emphasizes ES, and Maxroll's Endgame setup stacks ES, ES recovery and block chance. Time the ES transition to the source's stages.",
-   "Resistances: runes prioritize maintaining the resistance caps above all (PoE Vault).",
-   "From Act 4 onward: look for Spirit, ES and +minion skill levels (PoE Vault). Boots take movement speed.",
-   "No unique is mandatory (Maxroll). Enfolding Dawn (best when upgraded with Runeforge) and Bones of Ullr are useful. Defensively, a Lv36 Soul Mantle and the Lv51 Waveshaper are also candidates (Maxroll).",
-   "The required attributes for the setup switch."
+   "Sceptre (top priority): 1) minion skill levels 2) Spirit % / Spirit 3) modifiers that strengthen allies in your Presence (djinn are always near you, so they benefit). A random sceptre with minion levels is often stronger than an early Rattling Sceptre.",
+   "Helmet and amulet: 1) minion skill levels 2) energy shield 3) resistances, Spirit and attribute fixes. Stashing minion-level helmets before taking djinn makes the swap easier.",
+   "Chest and shield / focus: energy shield value, resistances, Life, block. With Sacred Rituals, chest energy shield works for both offense and defense. Enfolding Dawn is a mid candidate, Soul Mantle / Waveshaper late candidates, Morior Invictus a finished-form candidate.",
+   "Gloves and boots: movement speed first on boots. Bones of Ullr lightens undead minion reservation, but weigh it against movement speed boots. Gloves: energy shield, resistances, attribute fixes.",
+   "Rings, belt and jewels: resistances, energy shield and Life, attribute fixes. Fill elemental resistances to 75%. Jewels: minion damage, command-skill cooldown, energy shield, resistances. Buying order: sceptre, helmet, chest, rings and belt, then expensive uniques."
   ],
   "levelingStages": [
    {
-    "caution": "Use Frost Bomb and Volcano as support. Add Raging Spirits only after securing a Tier 4 Spirit gem and the Spirit for its reservation. The Lv4 gem version requires character Lv10, 21 Intelligence and a base reservation of 30 Spirit, so reaching Lv6 alone is not enough to add it.",
-    "gearPriority": "During the campaign, prioritize Armour, Life and missing resistances.",
     "label": "Lv1–10",
-    "mainSkill": "Lv1–5: Entangle + Contagion. From Lv6: Essence Drain + Contagion.",
-    "nowActions": [
-     "Move to Essence Drain at Lv6",
-     "Apply Exposure with Frost Bomb",
-     "Check Armour and resistances"
-    ],
-    "passivePriority": "Use the source's Act 1 stage-by-stage tree. Check the exact nodes to take at the linked source.",
-    "replaceGear": "Update armor pieces where defense is lacking.",
+    "mainSkill": "Djinn are not available yet. Lv1–5 use Entangle plus Contagion; from Lv6 use Essence Drain plus Contagion. Volcano and Frost Bomb help as well.",
     "supports": "Contagion: Unleash, Magnified Area. Essence Drain: Chain, Swift Affliction.",
-    "transitionCondition": "Reach Lv11. The Essence Drain and Contagion combination is stable."
+    "passivePriority": "Take the side of the skills you can use now, leaning toward minion damage and energy shield to reduce respeccing at the swap.",
+    "gearPriority": "Armour, Life, missing resistances. Stash minion-level sceptres and helmets even if you cannot use them yet.",
+    "replaceGear": "Do not overspend gold beyond early weapon updates; keep swap funds.",
+    "caution": "Add Raging Spirits only after securing the Tier 4 Spirit gem and reservation Spirit. The gem Lv4 version needs character Lv10, 21 Intelligence and 30 base Spirit reservation.",
+    "transitionCondition": "Reach Lv11. Early skills progress stably.",
+    "nowActions": [
+     "Progress with early skills",
+     "Stash minion-level sceptres and helmets",
+     "Check Life and resistances"
+    ]
    },
    {
-    "caution": "Around Lv22 you will switch to the minion version, so do not think of the spell tree as the finished form.",
-    "gearPriority": "Armour, Life, missing resistances. Also secure the attributes and gold for the setup switch.",
     "label": "Lv11–20",
-    "mainSkill": "Essence Drain + Contagion. Use Frost Bomb, Volcano and Raging Spirits as support.",
+    "mainSkill": "Continue Essence Drain plus Contagion, with Frost Bomb, Volcano and Raging Spirits as helpers.",
+    "supports": "Keep early supports. Note that in 1.0 Contagion spreads to one enemy at a time within its area, and its area is 20% more (from 50%).",
+    "passivePriority": "Stay on the spell leveling side until the first ascendancy, aiming to take it around Lv21.",
+    "gearPriority": "Armour, Life, missing resistances. Secure attributes and gold for the setup swap.",
+    "replaceGear": "Stashing minion gear before the swap makes the transition right after taking it easier.",
+    "caution": "Around Lv22 you swap to the minion form, so do not treat the spell tree as the finished form.",
+    "transitionCondition": "Reach Lv21. Aim for the first ascendancy.",
     "nowActions": [
-     "Continue Essence Drain and Contagion",
-     "Progress the first ascendancy",
-     "Keep gold for the respec"
-    ],
-    "passivePriority": "Until the first ascendancy, continue the source's spell leveling tree.",
-    "replaceGear": "Prioritize armor pieces with insufficient defense, and avoid over-investing in spell gear right before the switch.",
-    "supports": "Continue the early supports and advance to the source's Act 2 setup. Check unconfirmed slots in the source.",
-    "transitionCondition": "You can proceed to the first ascendancy and have kept gold for the switch."
+     "Aim for the first ascendancy",
+     "Keep swap gold",
+     "Check resistances"
+    ]
    },
    {
-    "caution": "Prepare the command skills and supports before switching, and do not leave the in-between state in place for long.",
-    "gearPriority": "While keeping Armour, check the minion-related requirements and defense.",
     "label": "Lv21–30",
-    "mainSkill": "After the first ascendancy, switch to Kelari's Deception + Kelari's Brutality.",
+    "mainSkill": "At the first ascendancy, take Kelari (the Tainted Sands, Kelari) and swap to Kelari's Malediction and Kelari's Brutality. The build's shape starts here.",
+    "supports": "Put Bidding on Kelari's Malediction first. Damage rises 50% per consecutive use, so saving three uses and bursting is the basics. Magnified Area II for area and Concentrated Area for single target are swap candidates.",
+    "passivePriority": "Respec passives to the minion side at the swap. Prioritize minion damage, minion attack and cast speed, and command-skill cooldown recovery. Shorter cooldowns raise both boss damage and pack clearing.",
+    "gearPriority": "Sceptre minion levels, Life, resistances, required attributes.",
+    "replaceGear": "Move from spell gear to minion-level and defense gear in stages.",
+    "caution": "Prepare command skills and supports before swapping, and do not leave a half-swapped state. On bosses, lower resistances with Exposure and curses, then triple-cast Malediction.",
+    "transitionCondition": "Kelari's command skills handle normal and tough enemies.",
     "nowActions": [
-     "Complete the first ascendancy",
-     "Switch to Kelari's command skills",
-     "Respec from the spell tree to the minion tree"
-    ],
-    "passivePriority": "After the first ascendancy, respec from the spell tree to the minion stage-by-stage tree.",
-    "replaceGear": "Review spell-only gear that does not fit the new setup, one piece at a time.",
-    "supports": "For area, Magnified Area II is a switch candidate; for single target, Concentrated Area.",
-    "transitionCondition": "You can handle regular enemies and single targets with Kelari's command skills."
+     "Take Kelari and swap",
+     "Socket Bidding",
+     "Respec passives to the minion side"
+    ]
    },
    {
-    "caution": "Ruzhan's Gambit comes at Lv40 onward. Do not remove your existing clear tools first.",
-    "gearPriority": "Armour, Life, resistances, required attributes.",
     "label": "Lv31–40",
-    "mainSkill": "Kelari's Deception + Kelari's Brutality. From Lv40, add Ruzhan's Gambit.",
+    "mainSkill": "Keep Kelari's commands as the core. From Lv40, add the second djinn, Ruzhan (the Blazing Sword, Ruzhan) and Ruzhan's Gambit.",
+    "supports": "Ruzhan's Gambit: Magnified Area II, Long Fuse II and similar supports extend the fire rune's area and duration. Muster strengthens the undead side, so pair it with skeletons and similar minions.",
+    "passivePriority": "Take Ruzhan at the second trial. Grow command-skill cooldown recovery and minion damage, and always check whether Spirit is enough.",
+    "gearPriority": "Minion levels on sceptre and helmet, energy shield, resistances, Spirit.",
+    "replaceGear": "Fix slots that leave attributes and Spirit short after adding Ruzhan first.",
+    "caution": "Ruzhan's Gambit comes from Lv40. Do not remove existing clearing tools first. Once Ruzhan applies Exposure, Frost Bomb matters less.",
+    "transitionCondition": "Reach Lv41. Kelari and Ruzhan have clear roles.",
     "nowActions": [
-     "Check Muster at Lv36",
-     "Prepare Ruzhan for Lv40",
-     "Be conscious of command skill cooldowns"
-    ],
-    "passivePriority": "Continue the source's Act 3 to Act 4 stage-by-stage tree.",
-    "replaceGear": "Update pieces that do not meet the conditions needed to add Ruzhan.",
-    "supports": "At Lv36, Muster is an addition candidate (Muster only supports Undead minions in 1.0, so check in game whether it applies to djinn). Check Ruzhan's supports in the source at switch time.",
-    "transitionCondition": "Reach Lv40. Ruzhan's Gambit can be used at the start of combat."
+     "Take Ruzhan",
+     "Add Ruzhan's Gambit",
+     "Check Spirit shortage"
+    ]
    },
    {
-    "caution": "The command order differs between regular enemies and bosses. Against regular enemies, prioritize the trap; against strong enemies, layer Deception over Brutality.",
-    "gearPriority": "Armour, Life, elemental resistances, effective minion attributes.",
     "label": "Lv41–Campaign End",
-    "mainSkill": "Place Ruzhan's Gambit at the start, and give Kelari's Deception and Brutality commands in between.",
+    "mainSkill": "Acts 4–6. Clear packs with Ruzhan's Gambit and layer Kelari's Malediction on tough enemies. Add Skeletal Cleric and Wolf Pack to complete the army.",
+    "supports": "Keep the main supports. Pain Offering raises the whole army's attack speed and damage. The more different revivable minion types you field, the stronger the army becomes through Muster.",
+    "passivePriority": "At the third trial, take The Fourth Teaching (energy shield recharge starts 1 second sooner and recharge rate is 40% faster while low). Stack energy shield maximum and recharge, block and Life.",
+    "gearPriority": "Energy shield, resistances at 75%, minion levels, Spirit, movement speed boots.",
+    "replaceGear": "If you die often, prioritize your own armour and resistances over minion damage. The djinn survive, but if you fall it ends.",
+    "caution": "Walls come from low resistances and energy shield more than low damage. Updating sceptre and helmet minion levels strengthens the whole army at once.",
+    "transitionCondition": "Campaign finished. Army upkeep and your own defense are stable.",
     "nowActions": [
-     "Use Ruzhan's Gambit at the start of combat",
-     "Insert Kelari's commands in between",
-     "Sort out resistances before the campaign ends"
-    ],
-    "passivePriority": "Use the Act 4+ minion stage-by-stage tree and connect to the post-campaign defensive version.",
-    "replaceGear": "Prioritize armor pieces with insufficient defense, and update minion gear after confirming its actual effect.",
-    "supports": "Move Ruzhan's Gambit to the source's Act 4+ setup. Check the Kelari supports at the same stage.",
-    "transitionCondition": "Campaign complete. Ruzhan's and Kelari's commands can be used on every cooldown."
+     "Take The Fourth Teaching",
+     "Fill resistances to 75% and energy shield",
+     "Complete the army lineup"
+    ]
    },
    {
-    "caution": "Check Spectre candidates' acquisition locations and abilities in the source, and if you have not obtained one, do not force it into the finished setup.",
-    "gearPriority": "First resistances and defense. Next, minion gem levels, damage and attack speed.",
     "label": "Early Maps",
-    "mainSkill": "Ruzhan's Gambit + Kelari's commands. Add a mapping Spectre only if the conditions are met.",
+    "mainSkill": "Early maps. Ruzhan's Gambit and Kelari's commands form the base, with skeleton types and Raging Spirits maintaining the army.",
+    "supports": "Kelari core: Bidding II, Hulking Minions. Ruzhan candidates include Master's Will (formerly Bidding III), Long Fuse II and Magnified Area II. Apply Muster to the undead side.",
+    "passivePriority": "Thicken energy shield and block, and grow command-skill cooldown recovery. Do not jump to the finished form before gear is ready.",
+    "gearPriority": "Resistances, energy shield, minion levels, Spirit, movement speed. Enfolding Dawn chest (10–20% all resistances) covers Spirit and resistances at once.",
+    "replaceGear": "If you die in low-tier maps, check armour; if clearing is slow, check minion levels.",
+    "caution": "Mapping spectres lost much of their spell damage, so do not force them into the finished form. Check where they are obtained and what they do before adopting.",
+    "transitionCondition": "Army and your own defense are stable in low-tier maps.",
     "nowActions": [
-     "Stabilize resistances and defense first",
-     "Check minion gem levels",
-     "Add a Spectre after checking its acquisition conditions"
-    ],
-    "passivePriority": "Move to the minion and defense tree for the start of mapping. Do not change everything to the finished form before your gear is ready.",
-    "replaceGear": "If you die in maps, check armor; if clearing is slow, check gear that benefits minions.",
-    "supports": "Kelari: built around Bidding II, Muster and Hulking Minions, with the rest checked against the source's current setup. Move Ruzhan to the source's Mapping setup as well.",
-    "transitionCondition": "The command order and defense are stable in low-tier maps, and the purpose of the Spectre slot is clear."
+     "Check elemental resistances at 75%",
+     "Update sceptre minion levels",
+     "Judge spectre adoption carefully"
+    ]
    },
    {
-    "caution": "There is a noted bug warning in the guide regarding Ruzhan's Exposure interaction, so check the current behavior in-game.",
-    "gearPriority": "Maximum ES, ES from the focus, minion critical strikes and damage, recharge, resistances.",
     "label": "Early Endgame",
-    "mainSkill": "Center on Ruzhan's Gambit, layer Kelari's commands, and run Bind Spectre as a farming support.",
+    "mainSkill": "Finish the form of layering Kelari's commands over Ruzhan's Gambit. Prepare Convalescence as a defense button that starts energy shield recharge immediately.",
+    "supports": "Keep the main supports. Expensive lineage supports such as Kurgal's Leash and Vorana's Siege are late growth points.",
+    "passivePriority": "At the fourth trial, take Sacred Rituals (60% of current energy shield is added to armour for physical damage reduction). More energy shield also means harder against physical hits.",
+    "gearPriority": "Minion levels on sceptre and helmet, energy shield, resistances, Spirit. Soul Mantle (around Lv36) and Waveshaper (around Lv51) are chest candidates to compare against rare chests.",
+    "replaceGear": "Attribute fixes are realistically covered on rings, amulet and belt.",
+    "caution": "Move to Chaos Inoculation only after energy shield total and recharge tools are ready. Chaos resistance becomes unnecessary, but energy shield becomes your life.",
+    "transitionCondition": "Army roles, supports and defense goals are clear.",
     "nowActions": [
-     "Make the ES transition one piece at a time",
-     "Cross-check the minion supports against the source",
-     "Check Ruzhan's current behavior"
-    ],
-    "passivePriority": "Advance to the Endgame minion and ES stages. Make the defense switch only after your gear is ready.",
-    "replaceGear": "Do not change everything from Armour leveling gear to ES gear at once; update one piece at a time while maintaining resistances and actual defense.",
-    "supports": "Kelari takes Bidding II, Muster and Hulking Minions, among others; Ruzhan's source candidates are Master's Will (formerly Bidding III), Muster, Long Fuse II, Hulking Minions and Magnified Area II.",
-    "transitionCondition": "ES and resistances are stable, and you can explain each minion's role and the Spirit allocation."
+     "Take Sacred Rituals",
+     "Grow energy shield total",
+     "Check Chaos Inoculation transition conditions"
+    ]
    },
    {
-    "caution": "This setup has many command skills. Separate the action order for farming and for bosses, and do not target unverified numerical DPS.",
-    "gearPriority": "Minion gem levels, maximum ES, ES from the focus, minion damage, recharge, resistances.",
     "label": "Endgame (finished form)",
-    "mainSkill": "Center on Ruzhan's Gambit and Kelari's commands, combined with Spectres whose purpose you have confirmed.",
+    "mainSkill": "The finished form is two unkillable djinn plus an undead army, shaving bosses down with single commands.",
+    "supports": "Raise skill quality and supports in priority order. Kelari and Ruzhan command skills stay the core to the end.",
+    "passivePriority": "Fill defense and Spirit shortages while growing command-skill cooldown recovery.",
+    "gearPriority": "Sceptre minion levels, helmet minion levels, energy shield, resistances. Morior Invictus chest adds all resistances and Spirit per socket as a finished-form candidate, and Mageblood belt is the last growth point. Rare gear is enough until then.",
+    "replaceGear": "Do not use fixed prices; update only slots that fix your own or the army's shortage.",
+    "caution": "Finish sceptre and helmet minion levels before expensive uniques.",
+    "transitionCondition": "After finishing, improve army damage, your own defense and action order one item at a time.",
     "nowActions": [
-     "Separate the action order for farming and for bosses",
-     "Check ES and resistance shortfalls",
-     "Compare minion gear one piece at a time"
-    ],
-    "passivePriority": "Base it on the current Endgame stage-by-stage tree, adjusted to ES, minion and resistance shortfalls.",
-    "replaceGear": "Not a fixed price: judge one piece at a time by your current shortfall and the performance difference against listings under the same conditions.",
-    "supports": "Align Kelari's and Ruzhan's finished candidates with the source, adjusted to your gear and Spirit allocation.",
-    "transitionCondition": "Once complete, improve minion damage, ES and defensive actions one item at a time."
+     "Finish minion levels",
+     "Consider expensive uniques last",
+     "Adjust command order in real fights"
+    ]
    }
   ],
-  "mainSkill": "Kelari's Deception / Ruzhan's Gambit",
+  "mainSkill": "Kelari's Malediction + Ruzhan's Gambit",
   "name": "Sand and Fire Varashta",
   "ratingEvidence": {
    "beginner": {
@@ -3236,56 +3309,53 @@
     "sourceName": "PoE Vault: Djinn Commander Disciple of Varashta Leveling Build"
    }
   },
-  "seoDescription": "PoE2 build guide based on 0.5.5 sources: Sand and Fire Varashta leveling skills, setup switches, gear and passives organized from Lv1 to Endgame. Check the next three actions from your current level.",
-  "seoTitle": "PoE2 Sand and Fire Varashta Build Guide 0.5.5 | Lv1 to Endgame Leveling",
+  "seoDescription": "PoE2 1.0 Sand and Fire Varashta leveling guide: taking Kelari around Lv21, Ruzhan's Gambit from Lv40, ascendancy order, and sceptre and minion gear priorities from Lv1 to Endgame. Check your next 3 actions from your current level.",
+  "seoTitle": "PoE2 Sand and Fire Varashta Build Guide 1.0 | Djinn Leveling and Gear",
   "sources": [
    {
-    "name": "Mobalytics: Sandscorcher Campaign Guide 0.5.5",
-    "type": "Overseas campaign guide"
+    "name": "ConquestCapped: Disciple of Varashta Build (1.0)",
+    "url": "https://conquestcapped.com/guides/path-of-exile-2/minion-disciple-of-varashta-build/",
+    "checkedAt": "2026-12-14",
+    "type": "Overseas 1.0 guide"
    },
    {
-    "name": "Mobalytics: SSF Sand & Fire Varashta 0.5.5",
-    "type": "Overseas campaign and Endgame guide"
+    "name": "Mobalytics: SSF Sand & Fire Djinn Varashta",
+    "url": "https://mobalytics.gg/poe-2/profile/blazeworkstv/builds/0-5-ssf-minion2win-varashta-campaign-build-guide?ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId,3",
+    "checkedAt": "2026-12-14",
+    "type": "Overseas leveling guide"
    },
    {
-    "name": "note: 0.5 Varashta Endgame setup",
-    "type": "Japanese supplementary resource"
-   },
-   {
-    "name": "Mobalytics: Sandscorcher Endgame 0.5.5",
+    "name": "Mobalytics: Definitiv Guide to Varashta Sorceress",
+    "url": "https://mobalytics.gg/poe-2/builds/definitiv-guide-to-varashta-sorceress-the-perfect-allrounder",
+    "checkedAt": "2026-12-14",
     "type": "Overseas Endgame guide"
    },
    {
-    "name": "Maxroll: Disciple of Varashta Minion Build Guide",
-    "type": "Overseas campaign and Endgame guide (patch 0.5.5, updated November 8, 2026; referenced as the basis for the ratings)"
-   },
-   {
-    "name": "PoE Vault: Djinn Commander Disciple of Varashta Leveling Build",
-    "type": "Overseas leveling guide (Kelari and Ruzhan command setup. 0.5.5, updated August 28, 2026)"
-   },
-   {
-    "name": "Gamerch: Minion Varashta gear and tree",
-    "type": "Japanese strategy resource (a setup using Kelari's commands as the main skills. 0.5.5, updated September 18, 2026)"
-   },
-   {
-    "name": "PoE2DB: Raging Spirits",
-    "type": "Skill conditions (Tier 4, gem Lv4 requires Lv10 / 21 Intelligence, base reservation 30 Spirit)"
+    "name": "Official Patch Notes: Content Update 1.0.0",
+    "url": "https://pathofexile2.com/community/post/683",
+    "checkedAt": "2026-12-14",
+    "type": "Official patch notes"
    }
   ],
   "strengths": [
-   "Stage-by-stage guides from Lv1 through the campaign to Endgame are published.",
-   "After taking the first ascendancy, you can move to Kelari's command skills (PoE Vault recommends taking it at Lv21–22).",
-   "Maxroll (0.5.5 source; re-check needed for 1.0) lists \"very tanky\" and \"very high damage\" as strengths.",
-   "Djinn are not killed, so you do not need to invest in minion survivability. The command skills' mana costs are also very low (PoE Vault).",
-   "The passive Archon of Undeath can greatly shorten the command skills' cooldowns, making bosses easy to beat by spamming (Gamerch)."
+   "Djinn cannot be killed, so no investment in minion survival is needed. Passives and gear can go to your own defense and minion levels.",
+   "No required uniques; found gear is enough to progress, and command skills cost little mana.",
+   "Kelari's Malediction is the single-target core whose damage rises with consecutive use, while Ruzhan's Gambit handles packs; the role split is clear.",
+   "In 1.0, Exposure was strengthened to -30% (from -20%), making it easier to raise djinn damage."
   ],
   "weaknesses": [
-   "Until you take the first ascendancy, the build is not in its intended form.",
-   "You must manage command skill cooldowns and multiple actions. PoE Vault calls it \"high APM (actions per minute), with a feel unlike a typical summoning build,\" and Maxroll also says it \"can be button intensive.\"",
-   "Djinn attacks do not have a wide area, so scattered enemies take effort to handle (PoE Vault).",
-   "Maxroll lists minion-related issues and visual clarity as weaknesses.",
-   "Re-checking for 1.0: Ruzhan's Trap was renamed to 'Ruzhan's Gambit'. Effect changes are unconfirmed. Kelari's Malediction changed so beetle spawn frequency no longer slows with increased skill duration and instead scales with cooldown recovery speed. Leveling with Essence Drain + Contagion is affected by Contagion's spread change (one enemy at a time, area 20% more, was 50%) and the new Decay application. Mapping Spectres take about -55% spell damage at gem Lv20, so adoption needs re-checking in 1.0. Exposure is now -30% (was -20%)."
-  ]
+   "Until the first ascendancy, the real setup is unavailable and other skills carry the early game.",
+   "Command-skill cooldowns and multiple actions must be managed; it can be more button-intensive than a typical summoner.",
+   "Djinn attacks are not wide, so scattered enemies take effort, and screen clarity can suffer.",
+   "In 1.0, Muster and Archon-style buffs shifted to undead minions. Djinn are not undead, so grow djinn damage with command supports and minion levels. Mapping spectres lost about 55% spell damage at gem Lv20, so adopt them carefully."
+  ],
+  "reviewedFacts": {
+   "difficulty": "Medium (command-skill management)",
+   "operation": "Many actions (command skills and cooldowns)",
+   "gearDependence": "No required uniques (minion-level gear is the growth point)",
+   "source": "https://conquestcapped.com/guides/path-of-exile-2/minion-disciple-of-varashta-build/",
+   "checkedAt": "2026-12-14"
+  }
  },
  "huntress-companion": {
   "name": "Companion Spirit Walker",
@@ -4262,145 +4332,148 @@
    },
    {
     "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+   },
+   {
+    "date": "2026-12-14",
+    "summary": "Rewritten for 1.0. Ascendancy order, Act-by-Act leveling steps and gear priorities were checked against 1.0 overseas guides and the official patch notes. In-game confirmation is still to come, and the status display is unchanged."
    }
   ],
   "className": "Druid",
-  "difficulty": "The main skill continues from Lv1; triggered setups are added later",
+  "difficulty": "Main skill continues from Lv1; Thunderstorm is layered manually onto plants",
   "gearPriorities": [
-   "Weapon (staff): among suffixes, +levels to physical spell skills is the top priority, followed by critical strike chance, critical damage bonus and cast speed. Prefixes: increased physical spell damage, \"gain damage as extra damage,\" and increased spell damage (Gamerch).",
-   "Campaign: check shops for weapons with +physical spell / +spell skill levels. Maxroll uses a Life-based setup that reduces damage taken with Armour and \"Armour also applies to elemental damage.\"",
-   "Armor: ES, movement speed on boots, Spirit on the chest, maximum mana. Gloves take critical damage. Secure resistances including chaos resistance (Gamerch).",
-   "Amulet: ES, +spell skill levels, critical damage, resistances (Gamerch).",
-   "Cheap uniques: the Nightscale gloves supplement critical strike chance and mana recovery and can be used from leveling onward. The Waveshaper chest can be used from leveling through Endgame (Gamerch).",
-   "Endgame: ES, chaos resistance, Spirit, mana sustain. Maxroll's Endgame setup casts spells using Life (with the Atalui's Bloodletting and Lifetap support gems) and runs Mind Over Matter together with Eldritch Battery."
+   "Staff (top priority): 1) physical spell / all spell levels 2) spell damage % and physical spell damage 3) cast speed 4) gain part of damage as extra elemental damage (extra lightning also grows Thunderstorm). In 1.0 spell-level modifiers moved to prefixes, so they compete with damage prefixes; look for a staff with levels first. A wand plus focus with the same conditions also works.",
+   "Amulet: 1) all spell levels 2) Spirit 3) Life and mana 4) resistances. High Spirit lets Thunderstorm run alongside other Spirit gems. Zarokh's Gift, which adds a jewel socket, is an anoint candidate.",
+   "Helmet and chest: Life and mana, energy shield / armour, resistances and chaos resistance. A Conjurer's Mantle base with a Spirit implicit is a chest candidate. Shift toward high energy shield slots later.",
+   "Gloves and boots: movement speed first on boots. Rare gloves with cast speed, Life, mana and resistances are enough; Nightscale is a growth candidate.",
+   "Rings, belt and jewels: Life and mana, resistances and chaos resistance (realistically earned on rings and belt), cast speed. A belt with two charm slots eases ailment preparation. Jewels: spell damage, physical damage, critical damage bonus, Life and mana. Buying order: staff spell levels, resistances and chaos resistance, amulet, then growth uniques."
   ],
   "levelingStages": [
    {
-    "caution": "Entangle has a time lag before its damage occurs. Place it at the enemy's feet, then take distance.",
-    "gearPriority": "+physical / all spell levels, spell / physical spell power, Life, ES or Armour, resistances, movement speed.",
     "label": "Lv1–10",
-    "mainSkill": "Entangle. On bosses, also use whatever single-target support spell you have.",
+    "mainSkill": "Entangle is the main skill. Use single-target helpers you have, such as Volcano and Frost Bomb, on bosses.",
+    "supports": "Entangle: start with Unleash and Brutality I. Contagion helps with early pack clearing.",
+    "passivePriority": "Prioritize physical spell damage, spell damage, cast speed, Life and mana.",
+    "gearPriority": "A staff with +physical / all spell levels, Life, resistances, movement speed. Keep checking shops and drops for spell-level weapons.",
+    "replaceGear": "Compare weapons with neither spell levels nor spell damage first.",
+    "caution": "Entangle lands after a short delay. Place it at the enemy's feet, then create distance.",
+    "transitionCondition": "Reach Lv11. Entangle handles normal enemies and helpers cover tough ones.",
     "nowActions": [
      "Place Entangle in the enemy's path",
-     "Look for a weapon with +spell levels",
+     "Look for a +spell level weapon",
      "Check Life, resistances and movement speed"
-    ],
-    "passivePriority": "Use the source's early stage-by-stage tree. Check the exact node names at the linked source.",
-    "replaceGear": "Prioritize comparing weapons without +spell levels or spell power.",
-    "supports": "Entangle is usable from Lv1. The source's Skill Gems section shows a Lv20 gem setup example; it does not mean all listed supports can be obtained at character Lv1. Check the early acquisition slots in the source's leveling steps.",
-    "transitionCondition": "Reach Lv11. You can handle regular enemies with Entangle and use a support skill on strong enemies."
+    ]
    },
    {
-    "caution": "Do not hunt for finished gear from the early game; prioritize weapons and armor that work at your current level.",
-    "gearPriority": "+physical / all spell levels, spell power, cast speed, defense, resistances.",
     "label": "Lv11–20",
-    "mainSkill": "Continue with Entangle as the main skill. After defeating the Executioner, once you can obtain Thunderstorm, manually layer it over the plants to grant Overgrowth and Shock.",
+    "mainSkill": "Keep Entangle, and once Thunderstorm is available, layer it manually onto plants. From around Lv14, a full Bonestorm channel is early boss damage.",
+    "supports": "Add Explosive Growth to Entangle. Thunderstorm takes Shock and Magnified Area to overgrow plants and apply Shock.",
+    "passivePriority": "Grow physical spell damage and cast speed without dropping Life and mana. At the first trial, take The Lesser Harm (enemy critical chance and damage taken become Unlucky).",
+    "gearPriority": "Spell levels, physical spell damage, cast speed, Life, resistances.",
+    "replaceGear": "If damage stalls, update the weapon; if you die, update armour and resistances one slot at a time.",
+    "caution": "Learn the loop here: Entangle, layer Thunderstorm, plants explode. If mana is tight, lower the Thunderstorm gem level to cut its cost.",
+    "transitionCondition": "Reach Lv21. Layering plants and Thunderstorm is stable.",
     "nowActions": [
-     "Cross-check Entangle's supports against the source",
-     "Compare your weapon's spell performance",
-     "Sort out resistances and movement speed"
-    ],
-    "passivePriority": "Use the leveling guide's stage-by-stage tree closest to your current level.",
-    "replaceGear": "If the main skill's growth stalls, update the weapon; if defense is lacking, update the chest and resistance pieces.",
-    "supports": "Add the source's leveling setup in stages. For unconfirmed support names, the source takes priority.",
-    "transitionCondition": "Reach Lv21. You can steadily advance by repeating Entangle placement and movement."
+     "Take The Lesser Harm",
+     "Practice layering Entangle and Thunderstorm",
+     "Compare weapon spell stats"
+    ]
    },
    {
-    "caution": "Added lightning damage is a candidate for Shock, but even if it rolls on gear, that does not mean it is always the top priority.",
-    "gearPriority": "Spell levels, physical spell power, added lightning damage, cast speed, Life, resistances.",
     "label": "Lv21–30",
-    "mainSkill": "Entangle + manual Thunderstorm. On strong enemies, layer Thunderstorm over the plants, and prepare a single-target support tool as well.",
+    "mainSkill": "Continue Entangle plus manual Thunderstorm.",
+    "supports": "Entangle staples include Zenith II, Explosive Growth II and Considered Casting. Branching Fissures II is unobtainable in 1.0, so do not use it.",
+    "passivePriority": "Prepare to take Forced Outcome at the second trial in Act 3. After taking it, critical damage bonus and spell levels gain more value than critical chance.",
+    "gearPriority": "Spell levels, physical spell damage, added lightning damage, cast speed, Life, resistances.",
+    "replaceGear": "Separate damage shortages from defense shortages and update only the slot that helps.",
+    "caution": "Added lightning damage helps Shock, but spell-level weapons come first.",
+    "transitionCondition": "Reach Lv31. Aim to add Thrashing Vines and finish the second trial.",
     "nowActions": [
-     "Progress the ascendancy acquisition",
+     "Progress the second trial",
      "Check Entangle's damage sources",
-     "Separate damage and defense shortfalls"
-    ],
-    "passivePriority": "Advance to the mid-game stage-by-stage tree and connect to the route after taking the ascendancy.",
-    "replaceGear": "If damage is lacking, update the weapon; if you die often, update armor one piece at a time.",
-    "supports": "The source's leveling Skill Gems list Entangle with Zenith II, Explosive Growth II and Considered Casting. (Branching Fissures II cannot be obtained in 1.0, so it is removed. A replacement will be re-examined in 1.0.) However, this is a Lv20 gem setup example and does not mean all slots unlock at character Lv21.",
-    "transitionCondition": "Reach Lv31. You can check the first ascendancy stage and the main skill's gear conditions."
+     "Check resistances and mana"
+    ]
    },
    {
-    "caution": "Do not confuse the clearing and single-target plants; only add actions on strong enemies.",
-    "gearPriority": "Spell levels, cast speed, Life, ES / Armour, resistances, movement speed.",
     "label": "Lv31–40",
-    "mainSkill": "Entangle as the clearing main skill, adding Thrashing Vines for strong enemies. Until automation, manually layer Thunderstorm over the plants.",
+    "mainSkill": "Add Thrashing Vines as the boss skill around Lv31. On bosses, slow with Entangle, then Thunderstorm, then Thrashing Vines.",
+    "supports": "Thrashing Vines: Concentrated Area, Explosive Growth II, Physical Mastery, Rapid Casting II. Entangle adds Heft and similar supports.",
+    "passivePriority": "After Forced Outcome, grow critical damage bonus and spell levels. Wildsurge Incantation strengthens plant and storm spells at the cost of shorter duration; weigh it with that trade-off.",
+    "gearPriority": "Spell levels, cast speed, Life, energy shield / armour, resistances, movement speed.",
+    "replaceGear": "Fix slots that leave attribute requirements short after adding Thrashing Vines first.",
+    "caution": "Spamming Thrashing Vines costs a lot of mana. Cover mana recovery and maximum mana with gear.",
+    "transitionCondition": "Reach Lv41. Plant skills are split by role between clearing and bosses.",
     "nowActions": [
-     "Set Thrashing Vines for strong enemies",
-     "Check required attributes",
-     "Separate your actions for clearing and for bosses"
-    ],
-    "passivePriority": "Use the mid-game Oracle stage-by-stage tree.",
-    "replaceGear": "First adjust any pieces where required attributes fall short after adding Thrashing Vines.",
-    "supports": "The source's leveling setup lists Entangle with Zenith II, Explosive Growth II and Considered Casting, and Thrashing Vines with Concentrated Area, Explosive Growth II and Rapid Casting II. (Branching Fissures II cannot be obtained in 1.0, so it is removed. A replacement will be re-examined in 1.0.) Adopt them according to availability and slot count.",
-    "transitionCondition": "Reach Lv41. You can use Entangle and Thrashing Vines by role."
+     "Take Forced Outcome",
+     "Set Thrashing Vines for bosses",
+     "Check mana sustain"
+    ]
    },
    {
-    "caution": "Thunderstorm goes back to manual use over plants. A replacement for auto-casting will be checked in 1.0.",
-    "gearPriority": "Spell levels, cast speed, Life, ES / Armour, all three elemental resistances, movement speed.",
     "label": "Lv41–Campaign End",
-    "mainSkill": "Entangle + Thrashing Vines + manual Thunderstorm. Thunderstorm goes back to manual use over plants. A replacement for auto-casting will be checked in 1.0.",
+    "mainSkill": "Acts 4–6. Continue Entangle plus Thrashing Vines plus manual Thunderstorm.",
+    "supports": "Keep the main supports. Sigil of Power raises boss damage and Mana Remnants helps mana recovery.",
+    "passivePriority": "Add Pin-related nodes, area of effect and mana recovery. Shift defense from Life and armour toward energy shield and chaos resistance.",
+    "gearPriority": "Spell levels, cast speed, Life, energy shield, elemental resistances at 75%, chaos resistance, movement speed.",
+    "replaceGear": "At campaign end, prioritize missing resistances and a stalled weapon.",
+    "caution": "The two big walls are mana shortage and low chaos resistance. Check both before damage gear.",
+    "transitionCondition": "Campaign finished. Manual layering and mana sustain are stable.",
     "nowActions": [
-     "Check the late-campaign tree",
-     "Sort out all three elemental resistances",
-     "Prepare the gems and Spirit for the triggered setup"
-    ],
-    "passivePriority": "Use the late-campaign stage-by-stage tree.",
-    "replaceGear": "Prioritize the resistances that fall short at the end of the campaign and any weapon whose damage has stalled.",
-    "supports": "Use the setup from the second half of the leveling guide and prepare the triggered setup after the second ascendancy.",
-    "transitionCondition": "Campaign complete. The second ascendancy and the triggered setup can be prepared."
+     "Fill elemental resistances to 75%",
+     "Check chaos resistance",
+     "Cover mana recovery and maximum mana"
+    ]
    },
    {
-    "caution": "Do not treat the triggered setup as complete before meeting the second ascendancy and the required conditions.",
-    "gearPriority": "Resistances, Life / ES, chaos resistance, spell levels, Spirit, cast speed.",
     "label": "Early Maps",
-    "mainSkill": "Entangle + Thrashing Vines. Thunderstorm goes back to manual use over plants. A replacement for auto-casting will be checked in 1.0.",
+    "mainSkill": "Early maps. Clear with Entangle and layer Thunderstorm and Thrashing Vines on tough enemies.",
+    "supports": "Entangle core: Zenith II, Explosive Growth II, Heft, Physical Mastery. Thunderstorm is used manually with Shock and Magnified Area II.",
+    "passivePriority": "Choose remaining ascendancy points to fit the setup, such as Fateful Vision, Inner Harmony or Entwined Realities. Entwined Realities is a way to pick up distant strong nodes.",
+    "gearPriority": "Resistances, Life / energy shield, chaos resistance, spell levels, Spirit, cast speed.",
+    "replaceGear": "If you die in maps, prioritize armour and resistances over the weapon.",
+    "caution": "Automated Thunderstorm does not work in 1.0. Build your actions around manual play.",
+    "transitionCondition": "Clearing and boss roles are stable in low-tier maps.",
     "nowActions": [
-     "Check whether you have obtained Forced Outcome",
-     "Check the manual use of Thunderstorm",
-     "Check resistances, ES and chaos resistance"
-    ],
-    "passivePriority": "Move to the Oracle stage-by-stage tree for the start of maps.",
-    "replaceGear": "If you die in maps, check armor and resistances before the weapon; if the trigger does not fire, check Spirit and the gem conditions.",
-    "supports": "Even after obtaining Forced Outcome, Thunderstorm goes back to manual use over plants. A replacement for auto-casting will be checked in 1.0. The source's leveling setup also lists Shock and Magnified Area II.",
-    "transitionCondition": "In low-tier maps, Entangle, Thrashing Vines and the manually layered Thunderstorm each work as intended."
+     "Confirm manual Thunderstorm play",
+     "Check resistances, energy shield and chaos resistance",
+     "Separate damage and defense shortages"
+    ]
    },
    {
-    "caution": "Defense is gear-dependent. Do not scale only damage and put ES and chaos resistance off until later.",
-    "gearPriority": "ES, chaos resistance, spell levels, critical strikes, cast speed, Spirit, mana sustain.",
     "label": "Early Endgame",
-    "mainSkill": "Entangle as the clearing main skill, Thrashing Vines for single target, Thunderstorm layered manually over plants.",
+    "mainSkill": "Finish the form: Entangle for clearing, Thrashing Vines for single target, Thunderstorm layered manually.",
+    "supports": "Thrashing Vines: Rapid Casting II, Physical Mastery, Considered Casting, Concentrated Area, Heft. Adopt according to sockets and attributes.",
+    "passivePriority": "Grow critical damage bonus, spell levels, energy shield and chaos resistance. Blasphemy with Enfeeble or Temporal Chains can weaken and slow approaching enemies.",
+    "gearPriority": "Energy shield, chaos resistance, spell levels, critical damage, cast speed, Spirit, mana sustain. A Chiming Staff in weapon set 2 for Sigil of Power is also used.",
+    "replaceGear": "If long fights run you out of mana, check mana sustain and defense before damage gear.",
+    "caution": "Defense is gear-dependent. Do not grow only damage and leave energy shield and chaos resistance behind.",
+    "transitionCondition": "Clearing and bosses are stable, and mana and defense shortages can be judged.",
     "nowActions": [
-     "Complete the Cheap setup first",
-     "Check ES and chaos resistance",
-     "Test mana sustain in long fights"
-    ],
-    "passivePriority": "Use the Cheap-stage Endgame tree, and do not move to the expensive version before your gear is ready.",
-    "replaceGear": "If mana runs out in long fights, check mana sustain and defense shortfalls before damage gear.",
-    "supports": "In the source's Cheap version, Entangle has Zenith II, Explosive Growth II, Heft and Physical Mastery, and Thrashing Vines has Rapid Casting II, Physical Mastery, Considered Casting, Concentrated Area and Heft. (Branching Fissures II cannot be obtained in 1.0, so it is removed. A replacement will be re-examined in 1.0.) Check slot counts and attributes.",
-    "transitionCondition": "Clearing and bosses are stable on the Cheap setup, and you can judge mana and defense shortfalls."
+     "Check energy shield and chaos resistance",
+     "Test mana sustain in long fights",
+     "Decide weapon set 2 usage"
+    ]
    },
    {
-    "caution": "Thunderstorm goes back to manual use over plants. A replacement for auto-casting will be checked in 1.0. Do not mix it with the Expensive / Mirror Tier versions, and check mana and chaos resistance in long fights.",
-    "gearPriority": "ES, chaos resistance, spell levels, critical strikes, cast speed, Spirit, mana sustain.",
     "label": "Endgame (finished form)",
-    "mainSkill": "Entangle + Thrashing Vines + manual Thunderstorm",
+    "mainSkill": "The finished form is Entangle plus Thrashing Vines plus manual Thunderstorm. Against mobile bosses, use vine slows and Sigil of Power placement.",
+    "supports": "Keep the main supports and raise skill quality in priority order.",
+    "passivePriority": "Final adjustments to fit gear, such as picking up distant strong nodes with Entwined Realities.",
+    "gearPriority": "Spell levels on staff and amulet, Spirit, energy shield and finished chaos resistance are the growth points. Nightscale gloves give large recovery after recent crits and pair with Forced Outcome, but mana recovery stops while not casting. Ingenuity amplifies ring effects once good rings are in place.",
+    "replaceGear": "Do not use fixed prices; compare gear that fixes your current shortage against similar listings.",
+    "caution": "Do not mix in high-investment setups; check mana and chaos resistance in long fights.",
+    "transitionCondition": "After finishing, improve single-target damage, energy shield / chaos resistance and mana one item at a time.",
     "nowActions": [
-     "Decide which Endgame stage to adopt",
-     "Check ES, chaos resistance and mana",
-     "Update one piece at a time without using fixed market prices"
-    ],
-    "passivePriority": "Choose one stage from the Endgame guide to adopt, and align gear and tree to the same stage.",
-    "replaceGear": "Rather than a fixed price, compare against listings under the same conditions for gear that addresses your current shortfall.",
-    "supports": "In the source's Cheap version, Entangle has Zenith II, Explosive Growth II, Heft and Physical Mastery. (Branching Fissures II cannot be obtained in 1.0, so it is removed. A replacement will be re-examined in 1.0.) Thunderstorm goes back to manual use over plants. A replacement for auto-casting will be checked in 1.0. Do not mix with the high-investment version.",
-    "transitionCondition": "Once complete, improve the bottlenecks — single-target damage, ES / chaos resistance, mana — one item at a time."
+     "Decide the finished form",
+     "Check energy shield, chaos resistance and mana",
+     "Update one slot at a time"
+    ]
    }
   ],
   "mainSkill": "Entangle / Thrashing Vines",
   "name": "Plant Oracle",
   "ratingEvidence": {
    "beginner": {
-    "note": "Only the conditions counted as confirmed are tied to the source and the stage-by-stage steps. Unconfirmed defense and SSF conditions are not counted as confirmed conditions.",
+    "note": "Only the conditions counted as confirmed are tied to the source and the stage-by-stage steps. Defense and SSF conditions not shown in the sources are not counted.",
     "verifiedChecks": {
      "earlyMainSkill": {
       "basis": "Referenced the \"Entangle. On bosses, also use whatever single-target support spell you have\" listed in the original guide's early setup."
@@ -4434,48 +4507,50 @@
   },
   "reviewedFacts": {
    "difficulty": "Low (normal clearing centers on the main skill)",
-   "gearDependence": "Defense is gear-dependent (a low-budget setup exists)",
-   "operation": "Few (centered on the main skill)"
+   "operation": "Few (main skill centered, manual layering on tough enemies)",
+   "gearDependence": "Defense is gear-dependent (no required uniques)",
+   "source": "https://conquestcapped.com/guides/path-of-exile-2/plants-oracle-build/",
+   "checkedAt": "2026-12-14"
   },
-  "seoDescription": "PoE2 build guide based on 0.5.5 sources: Plant Oracle skills, supports, gear and passives from Lv1 to Endgame. Enter your current level to see the three things to do now.",
-  "seoTitle": "PoE2 Plant Oracle Build Guide 0.5.5 | Lv1 to Endgame Leveling",
+  "seoDescription": "PoE2 1.0 Plant Oracle leveling guide: Entangle from Lv1, taking Forced Outcome in Act 3, manual Thunderstorm play, ascendancy order and staff and gear priorities from Lv1 to Endgame. Check your next 3 actions from your current level.",
+  "seoTitle": "PoE2 Plant Oracle Build Guide 1.0 | Entangle Leveling and Gear",
   "sources": [
    {
-    "name": "Mobalytics: Plant Oracle Druid Leveling 0.5.5",
-    "type": "Overseas verified leveling guide"
+    "name": "Exiled Ascendants: Entangle Oracle Leveling Build Guide",
+    "url": "https://exiledascendants.com/poe2/leveling-guides/druid-oracle-plants",
+    "checkedAt": "2026-12-14",
+    "type": "Overseas leveling guide"
    },
    {
-    "name": "Mobalytics: Plant Oracle Druid Endgame 0.5.5",
-    "type": "Overseas verified Endgame guide (by Raxx, 0.5.5, updated September 3, 2026; has a strengths and weaknesses list)"
+    "name": "ConquestCapped: Plant Oracle Build (1.0)",
+    "url": "https://conquestcapped.com/guides/path-of-exile-2/plants-oracle-build/",
+    "checkedAt": "2026-12-14",
+    "type": "Overseas 1.0 guide"
    },
    {
-    "name": "note: 0.5 Entangle GP Totem Oracle notes",
-    "type": "Japanese play record"
+    "name": "GuildOrder: Oracle Druid Guide",
+    "url": "https://guildorder.com/games/poe2/guides/druid-class-guide",
+    "checkedAt": "2026-12-14",
+    "type": "Overseas ascendancy and gear guide"
    },
    {
-    "name": "Gamerch: Plant Oracle review and explanation",
-    "type": "Japanese strategy resource (updated September 1, 2026, 12:17; referenced for strengths, weaknesses and gear mod priorities. The article's own supported-patch notation is unconfirmed)"
-   },
-   {
-    "name": "Maxroll: Entangle Oracle Build Guide",
-    "type": "Overseas Endgame guide (patch 0.5.5, updated September 2, 2026)"
+    "name": "Official Patch Notes: Content Update 1.0.0",
+    "url": "https://pathofexile2.com/community/post/683",
+    "checkedAt": "2026-12-14",
+    "type": "Official patch notes"
    }
   ],
   "strengths": [
-   "Entangle can be kept as the main skill from Lv1 through Endgame.",
-   "The basic clearing actions are easy to keep few, and plant-based rooting can also be used.",
-   "A leveling guide and an Endgame guide are published by the same author.",
-   "Maxroll (0.5.5 source; re-check needed for 1.0) lists \"easy map clear,\" \"auto-targeting\" and \"cheap to start at league start\" as strengths.",
-   "High pack-clearing ability and few actions to perform (Gamerch)."
+   "Entangle stays the main skill from Lv1 to Endgame, so there is no setup-swap hurdle.",
+   "No required uniques; the build progresses on stacked rare gear, and plant pinning keeps enemies from closing in.",
+   "Taking Forced Outcome at the second trial in Act 3 rerolls non-critical hits, so plant skills crit reliably.",
+   "Few basic actions while clearing, with high pack-clearing ability."
   ],
   "weaknesses": [
-   "Defense is gear-dependent, and ES and chaos resistance must be sorted out later on.",
-   "Watch out for running out of mana in long boss fights.",
-   "The triggered setup from the second ascendancy onward must only be switched to once the required gems and Spirit are ready.",
-   "Damage is hard to land on bosses that keep moving, and burst damage is on the low side (Gamerch). Maxroll also says top-tier bosses require gear investment.",
-   "The screen tends to become hard to read (Maxroll weakness: Visual Clutter).",
-   "Whether it works in SSF is not stated in the sources. Maxroll lists being cheap to start as a strength, while listing that top-tier bosses require gear investment as a weakness.",
-   "Re-checking for 1.0: Cast on Critical's hidden energy generation multiplier was removed and almost all critical strike chance nodes were removed from the tree, so Thunderstorm automation was removed. Thunderstorm goes back to manual use over plants. A replacement for auto-casting will be checked in 1.0. The Legacy of Lifesprig rune was reworked ('after spending 200 mana, your next plant skill becomes Overgrown'; the old '+2 to Level of all Spell Skills' was removed). No 1.0 change to Entangle / Thrashing Vines itself was found in the patch notes checked (to re-check in 1.0)."
+   "In 1.0, Cast on Critical lost its hidden energy generation multiplier and almost all critical chance nodes were removed from the tree, so automated Thunderstorm no longer works. Layer it manually onto plants.",
+   "Defense is gear-dependent; later on, energy shield and chaos resistance must be filled. Mana shortage is a common wall in long boss fights.",
+   "Thrashing Vines struggles to hit mobile bosses and burst damage is low. Slow the boss with Entangle vines before layering.",
+   "Branching Fissures II is unobtainable in 1.0, so do not use it. The Legacy of Lifesprig rune now makes the next plant skill Overgrown after spending 200 mana, and its old spell-level bonus was removed."
   ]
  },
  "druid-grim-pillars-oracle": {
@@ -5158,149 +5233,152 @@
  },
  "huntress-twister-spirit-walker": {
   "name": "Twister Spirit Walker",
-  "seoTitle": "PoE2 Twister Spirit Walker Build Guide 0.5.5 | Lv1 to Endgame Leveling",
-  "seoDescription": "PoE2 build guide based on 0.5.5 sources: Twister Spirit Walker's early skills, weapon sets, combos, gear and passives from Lv1 to Endgame. Enter your current level to see the three things to do now.",
+  "seoTitle": "PoE2 Twister Spirit Walker Build Guide 1.0 | Leveling and Gear",
+  "seoDescription": "PoE2 1.0 Twister Spirit Walker leveling guide: weapon-set roles, Primal Bounty order, the tornado rotation, and spear and gear priorities from Lv1 to Endgame. Check your next 3 actions from your current level.",
   "className": "Huntress",
   "ascendancy": "Spirit Walker",
   "mainSkill": "Twister",
   "audience": "Players who want to start with no mandatory uniques and gradually build up area clearing with Twister",
-  "difficulty": "Medium (two weapon sets and combo operation)",
+  "difficulty": "Medium (two weapon-set roles and combo operation)",
   "budget": "No fixed price",
   "strengths": [
-   "Published sources say you can start leveling with no mandatory uniques.",
-   "You can create a whirlwind with Whirling Slash and launch it with Twister, chaining into area attacks.",
-   "The direction for the early game, campaign and Endgame references overseas guides. The numeric level bands are this site's organizational guide, and the sources do not guarantee transitions at each level."
+   "No required uniques to start leveling, and Twister is usable from Lv1, so there is no swap hurdle.",
+   "Whirling Slash whirlwinds launched as Twister give area clearing with tornadoes filling the screen.",
+   "In 1.0, Twister duration became 20% more and the spear skill movement speed penalty eased to 50% (from 70%). Longer-lasting tornadoes bounce off walls back into enemies more often.",
+   "Twister applies the enemy's lowest resistance to all elements, so growing projectile stats and duration leaves more gear room than stacking elemental penetration."
   ],
   "weaknesses": [
-   "It requires assigning two weapon sets and multiple skills, and is not a complete one-button setup.",
-   "You need to practice the order of Whirling Slash, Ice-Tipped Arrows and Twister.",
-   "Endgame unique candidates are optional, and base gear and resistances must be sorted out first.",
-   "Re-checking for 1.0: Twister damage dropped to 65–171% (was 80–232%, about -26%) and the hit interval on the same target worsened to 1 second (was 0.66s). Keystone 'Dance with Death' was removed in 1.0. Almost all critical strike chance nodes were removed from the tree, so critical chance is not scaled in 1.0. Instead, duration changed to 20% more (was 20% more projectile speed), and the movement speed penalty while using spear skills eased to 50% (was 70%)."
+   "In 1.0, Twister was adjusted to 65–171% (from 80–232%, about -26%) and its hit interval on the same target worsened to 1s (from 0.66s). Boss damage drops unless you lure them to walls and use bounces.",
+   "The Dance with Death keystone was removed in 1.0. Do not follow the old empty-offhand instructions; equip a shield or sceptre.",
+   "Two weapon sets and multiple skill assignments are required, so it is not a full one-button build. The Whirling Slash into Ice-Tipped Arrows into Twister order needs practice.",
+   "Almost all critical chance nodes were removed from the tree, so no critical chance target is set. Move to a critical form only after a good spear drops; moving too early thins Life and resistances."
   ],
   "gearPriorities": [
-   "Spear: physical damage, added damage, attack speed",
-   "Armor: Life or Energy Shield, Evasion, resistances, Deflect",
-   "Support: needed Spirit and movement speed on boots"
+   "Set 2 spear (damage): 1) added physical damage / physical damage increase 2) added elemental damage 3) projectile skill levels 4) critical chance (late). Twister grows from one hit's added damage more than weapon DPS. Skysliver is a candidate.",
+   "Set 1 spear (whirlwind charging): 1) attack speed (top priority) 2) attributes to meet requirements. Damage barely matters; swinging three times fast is everything. Start the offhand with a rare Spirit sceptre; Guiding Palm of the Eye is calculated at 50 Spirit.",
+   "Helmet and chest: Life, evasion, resistances, chaos resistance. Armour / evasion hybrid bases are stable during the campaign. Hyrri's Ire chest is a late candidate.",
+   "Gloves and boots: movement speed first on boots; for a build that places tornadoes and walks, it directly affects comfort and survival. Gloves: attack speed, Life, resistances, added damage.",
+   "Rings, amulet and belt: added damage, Life, resistances, mana measures. Amulet prioritizes projectile / spear skill levels. With The Taming, fill resistances on the other ring. Buying order: set 2 spear, movement speed boots, resistances and Life, then late uniques."
   ],
   "levelingStages": [
    {
     "label": "Lv1–10",
-    "mainSkill": "Once you have a spear and the needed gems, create a whirlwind with Whirling Slash and chain into Twister. Pounce is for movement, Shred is a werewolf-form support candidate; neither is treated as the published route's main skill.",
-    "supports": "Early on, prioritize supports that extend physical damage and attack speed; check names you do not have in the source's stage table.",
-    "passivePriority": "The source's Early Game stage. Check the route toward projectiles, attack speed and cold.",
-    "gearPriority": "Physical damage on the spear, movement speed on boots, Life and resistances on armor.",
-    "replaceGear": "Prioritize replacing a spear whose physical damage is low for your current level, and boots with no movement speed.",
-    "caution": "Whirling Slash is used to generate whirlwinds, not for damage, so the source guides keeping it at Lv1.",
-    "transitionCondition": "A progress guide around Lv11. Check your spear upgrade and the basic Whirling Slash → Twister combo.",
+    "mainSkill": "After obtaining a spear and the needed gems, make whirlwinds with Whirling Slash and launch Twister. It is rough until around Lv6; prioritize Twister gem upgrades.",
+    "supports": "Twister: Retreat, Elemental Armament. Whirling Slash: Rage, Rapid Attacks for tempo.",
+    "passivePriority": "Take Life, evasion / armour defense and movement paths first. Build a body that survives swinging Whirling Slash three times.",
+    "gearPriority": "Pick up an attack-speed spear for set 1 and an added-damage spear for set 2 separately to avoid confusion. Movement speed boots, Life and resistances on armour.",
+    "replaceGear": "Update the low added-damage set 2 spear and boots without movement speed first.",
+    "caution": "Whirling Slash is for whirlwind generation, not damage, so keeping it at Lv1 is advised. Raising it only raises mana cost. Do not miss the +10% cold resistance and +20 Life permanent rewards.",
+    "transitionCondition": "Reach Lv11. Making whirlwinds and launching Twister is stable.",
     "nowActions": [
-     "Prepare a spear and the Whirling Slash / Twister gems",
-     "Keep Whirling Slash at Lv1 and chain into Twister",
-     "Secure boots with movement speed and resistances"
+     "Launch Twister from three whirlwinds",
+     "Split spears by set",
+     "Secure movement speed boots"
     ]
    },
    {
     "label": "Lv11–20",
-    "mainSkill": "Create a whirlwind with Whirling Slash and launch it into enemy packs with Twister.",
-    "supports": "Prioritize Twister's damage and area. Use War Banner as support once obtained.",
-    "passivePriority": "Continue the source's Early Game stage, checking in the order projectiles, attack speed, cold.",
-    "gearPriority": "Physical damage on the spear, Life, resistances, Evasion. Keep movement speed on boots.",
-    "replaceGear": "If damage stalls, replace the spear; if defense feels shaky, replace the slots lacking resistances and Life.",
-    "caution": "Do not over-level Whirling Slash; prioritize updating the Twister side.",
-    "transitionCondition": "Reach Lv21. You can reproduce the basic combo of making a whirlwind and launching it with Twister.",
+    "mainSkill": "Make whirlwinds with Whirling Slash and launch Twister into packs. At Lv14, Barrage and Ice-Tipped Arrows come together and damage jumps.",
+    "supports": "Prioritize Twister damage and area. Use War Banner as a helper once obtained.",
+    "passivePriority": "Follow the projectile, attack speed and cold path. During the campaign, skill duration notables such as Multitasking are strong.",
+    "gearPriority": "Spear physical damage, Life, resistances, evasion. Keep movement speed on boots.",
+    "replaceGear": "If damage stalls, update the set 2 spear; if you die, update armour and resistances.",
+    "caution": "Launching Twister after leaving the whirlwind loses the bonus. Casting inside the whirlwind avoids the most common failure.",
+    "transitionCondition": "Reach Lv21. Barrage and Ice-Tipped Arrows preparation is ready.",
     "nowActions": [
-     "Create a whirlwind with Whirling Slash",
-     "Launch the whirlwind at enemies with Twister",
-     "Prioritize gem updates on the Twister side"
+     "Confirm the Lv14 jump",
+     "Cast inside the whirlwind",
+     "Check resistances"
     ]
    },
    {
     "label": "Lv21–30",
-    "mainSkill": "Whirling Slash → Ice-Tipped Arrows → Twister. If you adopt Barrage, use it before firing the Twister you want to strengthen.",
-    "supports": "Prioritize Twister and Ice-Tipped Arrows, and add Barrage for single-target fights in stages.",
-    "passivePriority": "The source's Mid Campaign stage. After taking Spirit Walker, check the current route including Primal Bounty.",
-    "gearPriority": "Prepare both weapon sets, and check physical damage on the spear, added cold, Life and resistances.",
-    "replaceGear": "First arrange skill assignments and gear requirements so the main skills work correctly on both weapon sets.",
-    "caution": "Ascendancy timing varies with progress, so do not apply names ahead of time before you obtain them.",
-    "transitionCondition": "Reach Lv31. Weapon set switching and the three-skill combo are stable.",
+    "mainSkill": "Whirling Slash into Ice-Tipped Arrows into Twister. On bosses, increase projectiles with Barrage before bursting.",
+    "supports": "Prioritize Twister and Ice-Tipped Arrows; add Barrage in stages for single target. Put Ice-Tipped Arrows in the same weapon set as Twister (set 2); splitting sets prevents the cold conversion from triggering.",
+    "passivePriority": "At the first trial, take Primal Bounty, the pillar that strengthens Twister right after a dodge roll. Practice rolling then casting once feathers are ready.",
+    "gearPriority": "Prepare two weapon sets and check spear physical damage, added cold, Life and resistances.",
+    "replaceGear": "Update set 1 for attack speed and set 2 for added damage, keeping roles split.",
+    "caution": "Ascendancy timing varies with progress, so do not apply names before taking them. Secure the +10% lightning resistance shrine.",
+    "transitionCondition": "Reach Lv31. The loop including Primal Bounty timing works.",
     "nowActions": [
-     "Add Ice-Tipped Arrows to the combo",
-     "Set up both weapon sets",
-     "Prepare Barrage for single-target fights"
+     "Take Primal Bounty",
+     "Practice casting right after rolling",
+     "Check Ice-Tipped Arrows placement"
     ]
    },
    {
     "label": "Lv31–40",
-    "mainSkill": "Use Whirling Slash three or more times, prepare with Ice-Tipped Arrows and Barrage, then fire Twister.",
-    "supports": "Prioritize updating Twister, Barrage and Ice-Tipped Arrows, and keep the whirlwind-generating Whirling Slash at Lv1.",
-    "passivePriority": "The source's Mid Campaign stage. Extend projectiles, cold and attack speed, and check Evasion and Deflect for defense.",
-    "gearPriority": "A high physical damage spear, movement speed, Life, resistances, Evasion.",
-    "replaceGear": "The weapon is top priority, then fix resistance and movement speed shortfalls.",
-    "caution": "If the number of whirlwinds and the skill order break down, damage falls, so check the operation in single-target fights.",
-    "transitionCondition": "Reach Lv41. You can reproduce the combo in both clearing and single-target fights.",
+    "mainSkill": "Use Whirling Slash three times, prepare with Ice-Tipped Arrows and Barrage, then launch Twister. Place tornadoes and keep walking instead of trading blows standing still.",
+    "supports": "For Twister, prioritize supports that grow tornado count, speed and duration, such as Elemental Armament, Projectile Acceleration, duration extension and area expansion.",
+    "passivePriority": "At the second trial, move toward Vivid Stampede. Grow projectile damage, projectile speed and elemental damage.",
+    "gearPriority": "High physical damage spear, movement speed, Life, resistances, evasion. Secure +10% fire resistance and +30 Spirit.",
+    "replaceGear": "Separate damage and defense shortages when updating.",
+    "caution": "Luring a boss to a wall makes bounced tornadoes return repeatedly. Positioning with a wall behind the boss is damage, more than casting in the middle of a wide room.",
+    "transitionCondition": "Reach Lv41. Single-target operation is stable.",
     "nowActions": [
-     "Create multiple whirlwinds before attacking",
-     "Prioritize updating Twister and Barrage",
-     "Check Evasion, Deflect and resistances"
+     "Practice wall luring",
+     "Secure fire resistance and Spirit",
+     "Recheck set roles"
     ]
    },
    {
     "label": "Lv41–Campaign End",
-    "mainSkill": "Whirling Slash → Ice-Tipped Arrows → Barrage → Twister. For movement and support, check the source's weapon set assignments.",
-    "supports": "Match the source's Mid / Late Campaign setup and prioritize completing the links of the three main skills.",
-    "passivePriority": "The source's Mid / Late Campaign stage. Dance with Death was removed in 1.0, so the adoption note is removed and the tree plan will be rebuilt in 1.0. Weapon set assignments will be re-checked in 1.0.",
-    "gearPriority": "Physical damage on the spear, Life, resistances, Evasion, movement speed. Secure enough Spirit for the needed skills.",
-    "replaceGear": "Before the campaign ends, update slots lacking elemental resistances and the old spear.",
-    "caution": "Do not break the per-weapon-set skill assignments, and prioritize base defense over optional uniques.",
-    "transitionCondition": "Campaign finished. Resistances are in order and the basic combo handles both regular enemies and bosses.",
+    "mainSkill": "Acts 4–6. Continue Whirling Slash into Ice-Tipped Arrows into Barrage into Twister.",
+    "supports": "Finish the three main links first. Layer Freezing Mark and Frost Bomb on bosses.",
+    "passivePriority": "The mainstream flow proceeds through The Mhacha's Gift and Wild Protector, finishing with Sacred Unity. Assign weapon-set passives with attack speed on set 1 and damage, projectile and duration on set 2.",
+    "gearPriority": "Spear physical damage, Life, resistances, evasion, movement speed. Secure Spirit for needed skills. During the campaign, armour / evasion hybrid bases are stabler than pure evasion.",
+    "replaceGear": "Prioritize base defense over optional uniques.",
+    "caution": "Dance with Death was removed in 1.0, so do not take it. Resistance penalties stack up; fill negative resistances on the sheet first.",
+    "transitionCondition": "Campaign finished. Weapon-set assignment and rotation order are stable.",
     "nowActions": [
-     "Fix the skills per weapon set",
-     "Sort out resistances before the campaign ends",
-     "Update the spear and armor before optional uniques"
+     "Progress the ascendancy",
+     "Fill negative resistances",
+     "Recheck Ice-Tipped Arrows placement"
     ]
    },
    {
     "label": "Early Maps",
-    "mainSkill": "Use Whirling Slash three or more times, use Ice-Tipped Arrows and Barrage, then chain into Twister.",
-    "supports": "Prioritize the main skills' links and keep support skills up with no Spirit shortfall.",
-    "passivePriority": "Transition to the source's Early Endgame stage. Check attack speed, cold, critical and evasion-based defense.",
-    "gearPriority": "Elemental resistances, Life, Evasion, physical and added damage on the spear, movement speed.",
-    "replaceGear": "Update one piece at a time in the order: unmet resistances, insufficient defense, insufficient spear damage.",
-    "caution": "Do not assume Endgame uniques from right after mapping starts; first sort out resistances and defense with rare gear.",
-    "transitionCondition": "The combo is stable in low-Tier maps and you can maintain resistances and defense.",
+    "mainSkill": "Early maps. Use Whirling Slash three times, then Ice-Tipped Arrows and Barrage, then Twister.",
+    "supports": "Prioritize main skill links and keep helpers up without Spirit shortage.",
+    "passivePriority": "Later passives are stabler spent on survival (evasion and deflection). Grow damage with gear and quality.",
+    "gearPriority": "Elemental resistances at 75%, Life, evasion, spear physical and added damage, movement speed. Start the offhand with a rare Spirit sceptre.",
+    "replaceGear": "Do not assume Endgame uniques at map start; fill resistances and defense with rare gear first.",
+    "caution": "If you die in maps, check resistances, Life and movement speed in that order.",
+    "transitionCondition": "Clearing and boss rotation are stable in low-tier maps.",
     "nowActions": [
-     "Sort out elemental resistances and Evasion first",
-     "Update the spear's physical and added damage",
-     "Check the combo of using Barrage before Twister"
+     "Check elemental resistances at 75%",
+     "Check Spirit shortage",
+     "Separate defense and damage shortages"
     ]
    },
    {
     "label": "Early Endgame",
-    "mainSkill": "Twister as the main skill, with Barrage and Ice-Tipped Arrows supplementing single-target damage.",
-    "supports": "Complete the main links and secure the needed Spirit to maintain support effects.",
-    "passivePriority": "The source's Endgame stage. Extend critical, cold and attack speed, and check the balance with Evasion and Energy Shield.",
-    "gearPriority": "High physical and added damage on the spear, Spirit, Life or Energy Shield, Evasion, resistances.",
-    "replaceGear": "Within a range that does not drop base defense, choose pieces that update damage and Spirit together.",
-    "caution": "The published sources' Endgame gear is a target example, and the same items are not necessarily mandatory.",
-    "transitionCondition": "While maintaining the Endgame setup's skills and Spirit, you can balance defense and damage.",
+    "mainSkill": "Twister is the core, with Barrage and Ice-Tipped Arrows covering single-target damage.",
+    "supports": "Finish main links and keep helpers up with enough Spirit. Raise skill quality in priority order.",
+    "passivePriority": "When moving to a critical form late, leaning toward Lingering Horror is one approach. Critical chance comes from gear only.",
+    "gearPriority": "High physical and added damage spear, Spirit, Life or energy shield, evasion, resistances. Hyrri's Ire chest is a late candidate with evasion and added cold damage; fill resistances with a rare chest first if they would break.",
+    "replaceGear": "Endgame gear in sources is a target example; the same items are not mandatory.",
+    "caution": "Move to a critical form only after a high critical chance spear drops (around Lv85 is the overseas guide recommendation). Leaning early thins Life and resistances.",
+    "transitionCondition": "Single-target damage and defense goals are clear.",
     "nowActions": [
-     "Check the Endgame stage passives",
-     "Secure the needed Spirit",
-     "Update the spear and gear without dropping defense"
+     "Raise quality in priority order",
+     "Weigh Hyrri's Ire against resistances",
+     "Do not rush the critical transition"
     ]
    },
    {
     "label": "Endgame",
-    "mainSkill": "Prepare whirlwinds with Whirling Slash, strengthen the next attack with Ice-Tipped Arrows and Barrage, then fire Twister.",
-    "supports": "Align with the same support setup as the Endgame stage in use, and update step by step according to what you have.",
-    "passivePriority": "Check the source's Endgame tree and align critical, cold, attack speed and evasion-based defense to the same stage.",
-    "gearPriority": "A high-performance spear, needed Spirit, resistances, Evasion, Life or Energy Shield. Consider optional uniques only after base gear is complete.",
-    "replaceGear": "Compare one piece at a time among pieces that raise damage while keeping defense, and do not force optional uniques.",
-    "caution": "Unconfirmed for 1.0. After the full release, recheck the patch notes and per-stage sources.",
-    "transitionCondition": "The 0.5.5 stage in use is aligned, and you can compare before and after changes in game.",
+    "mainSkill": "The finished form keeps three whirlwinds, walls and Barrage. Clearing and bosses use the same rotation order.",
+    "supports": "Raise skill quality and supports in priority order. Twister stays the core to the end.",
+    "passivePriority": "Fill defense and attribute shortages while growing projectile stats and duration. Take only enough Strength and Intelligence to meet gear and gem requirements, leaning the rest toward Strength for Life.",
+    "gearPriority": "Strong spear, needed Spirit, resistances, evasion, Life or energy shield. The Taming ring grows tornadoes through three elemental ailments; fill resistances and Life on the other ring and slots. Skysliver is a set 2 damage spear candidate, and Guiding Palm of the Eye offhand is calculated at 50 Spirit.",
+    "replaceGear": "Do not use fixed prices; update only slots that fix a shortage. Check requirements before swapping gear.",
+    "caution": "If a boss feels tanky, review wall luring, Barrage use and Primal Bounty timing first.",
+    "transitionCondition": "After finishing, improve clear speed, single-target damage and defense one item at a time.",
     "nowActions": [
-     "Align the Endgame setup and gear stage",
-     "Update one piece at a time while keeping defense",
-     "Recheck the version label before the 1.0 transition"
+     "Fix the finished rotation order",
+     "Weigh The Taming against resistances",
+     "Adjust positioning in real fights"
     ]
    }
   ],
@@ -5335,28 +5413,34 @@
    }
   },
   "reviewedFacts": {
-   "ssfNote": "Maxroll explicitly states no uniques are required (it does not state it is for SSF). SSF viability is unconfirmed."
+   "ssfNote": "Organized as a form that progresses with no required uniques. Finished-form unique candidates are optional",
+   "source": "https://www.odealo.com/articles/twister-spirit-walker-poe2-build",
+   "checkedAt": "2026-12-14"
   },
   "sources": [
    {
-    "name": "note: Spirit Walker (Huntress) Twister build complete guide",
-    "type": "Japanese supplementary article (contains a link to this site. Not treated as independent corroboration or as a basis for the numeric level bands)"
+    "name": "Odealo: Twister Spirit Walker PoE2 Build",
+    "url": "https://www.odealo.com/articles/twister-spirit-walker-poe2-build",
+    "checkedAt": "2026-12-14",
+    "type": "Overseas setup guide"
    },
    {
-    "name": "Path of Exile 2 Guide: Spirit Walker Elemental Twister Build",
-    "type": "Overseas written guide (Early Game, Campaign and Endgame stages)"
+    "name": "PoEBuilds: Spirit Walker Twister (setup example)",
+    "url": "https://www.poebuilds.cc/poe2/build/sRV6Y-qj0oI",
+    "checkedAt": "2026-12-14",
+    "type": "Overseas setup example"
    },
    {
     "name": "Maxroll: Spirit Walker Twisters Build Guide",
-    "type": "Overseas Endgame guide (patch 0.5.5, updated September 2, 2026. Pros/Cons format)"
+    "url": "https://maxroll.gg/poe2/build-guides/spirit-walker-twisters",
+    "checkedAt": "2026-12-14",
+    "type": "Overseas leveling and Endgame guide"
    },
    {
-    "name": "PoE2DB: Barrage",
-    "type": "Skill mechanics (strengthens the next matching bow / spear attack)"
-   },
-   {
-    "name": "PoE2DB: Twister",
-    "type": "Skill requirements (Tier 1, spear)"
+    "name": "Official Patch Notes: Content Update 1.0.0",
+    "url": "https://pathofexile2.com/community/post/683",
+    "checkedAt": "2026-12-14",
+    "type": "Official patch notes"
    }
   ],
   "changeHistory": [
@@ -5371,6 +5455,10 @@
    },
    {
     "summary": "Updated for 1.0 (December 12, 2026). Version stays 0.5.5 and status stays verified; switching gameVersion makes the page show a 'not yet confirmed for PoE2 1.0' notice at the top. Applied the factually confirmed changes (full tree rebuild, removal of almost all critical strike chance nodes, etc.), removed or flagged old tree plans, critical chance targets and unobtainable supports as 'to re-check in 1.0'. In-game re-verification is still to come."
+   },
+   {
+    "date": "2026-12-14",
+    "summary": "Rewritten for 1.0. Ascendancy order, Act-by-Act leveling steps and gear priorities were checked against 1.0 overseas guides and the official patch notes. In-game confirmation is still to come, and the status display is unchanged."
    }
   ]
  },

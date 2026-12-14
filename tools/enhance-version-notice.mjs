@@ -42,9 +42,14 @@ for(const a of asc.ascendancies){
  html=applyVersionTitle(html,(a.version||asc.version)!==game?(a.version||asc.version):null,game);
  await save(path,html);
 }
+// Hub titles already name the current release (e.g. 【1.0対応】); only a genuinely
+// older version string (0.5.5) should be stripped. Builds rewritten for "1.0" still
+// count as outdated against gameVersion "1.0.0", so outdated[0] may be "1.0" and
+// stripping it would corrupt hub titles.
+const hubOldVersion=outdated.map(b=>b.version).find(v=>!game.startsWith(v))||null;
 for(const path of hubs){
  let html=strip(await read(path));
- html=applyVersionTitle(html,outdated.length?outdated[0].version:null,game);
+ html=applyVersionTitle(html,hubOldVersion,game);
  if(outdated.length){
   const versions=[...new Set(outdated.map(b=>b.version))].join('・');
   const banner=`<!-- version-notice:start --><aside class="version-banner" role="note"><p><b>PoE2 ${esc(game)}が公開されています。</b>掲載${builds.length}ビルドのうち${outdated.length}件は${esc(versions)}の情報で、${esc(game)}では未確認です。各ビルドページに確認状況を表示しています。</p><a href="/poe2-1-0/">${esc(game)}の確認済み情報を見る</a></aside><!-- version-notice:end -->`;
