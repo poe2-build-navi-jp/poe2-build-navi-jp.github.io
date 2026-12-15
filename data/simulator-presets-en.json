@@ -2646,5 +2646,361 @@
     "mainSkill": "Bloodied Blade + Charged Slash",
     "path": "/builds/duelist/charged-slash-knight/",
     "contentRevision": "5a8f129a3a213a56"
+  },
+  {
+    "id": "warrior-slam-titan",
+    "name": "Slam Titan",
+    "class": "Warrior",
+    "className": "Warrior",
+    "ascendancy": "Titan",
+    "ascendancyName": "Titan",
+    "skills": [
+      "Sunder",
+      "Earthshatter"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "First hit of Rolling Slam → Boneshatter. Use Earthquake for bosses.",
+        "supports": "Boneshatter with Impact Shockwave. Infernal Cry from Lv6. The played guide suggests adding Efficiency I if mana is tight. Herald of Ash is the persistent buff.",
+        "passivePriority": "For Lv1-15, head towards Brutal, Smash, Sturdy Metal, Relentless and Devastation (melee damage, stun and armour).",
+        "gearPriority": "Physical damage on a two-handed mace is the top priority. Otherwise Life, Armour and resistances, with movement speed on boots.",
+        "caution": "The pattern is to use Boneshatter immediately after the first hit of Rolling Slam. If you run out of mana, bridge the gap with Mace Strike, which has no mana cost.",
+        "transitionCondition": "Reach level 11, with the first hit → Boneshatter combo working consistently."
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "Rolling Slam + Boneshatter; from Lv16, Earthquake becomes the main tool for clearing groups.",
+        "supports": "If mana is tight on Earthquake as well, add Efficiency I. Keeping Infernal Cry's gem level low helps keep its mana cost down.",
+        "passivePriority": "For Lv16-40, head towards Singular Purpose, Shockwaves, Aftershocks, Crushing Verdict, Behemoth and Impact Force (two-handed damage and Aftershocks).",
+        "gearPriority": "Increased physical damage, flat physical damage and melee skill levels on the two-handed mace. Maximum mana and mana regeneration on rings are also options.",
+        "caution": "For bosses, lay down Earthquake and refresh it, then use Boneshatter once the boss is ready to be heavy stunned.",
+        "transitionCondition": "Reach level 21 and be able to clear groups with Earthquake."
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "Earthquake + Leap Slam (Lv22+) + Boneshatter",
+        "supports": "Putting Crater on Leap Slam lays fissures in boss fights, which you can detonate with Rolling Slam (played guide).",
+        "passivePriority": "Ascendancy points start after the first trial. This page follows the RaidDex order (Earthbreaker → Ancestral Empowerment → Colossal Capacity + Hulking Form), as it is presented as an order that needs no respec.",
+        "gearPriority": "Adding one source of mana leech on gloves or a ring from Lv21 stabilises mana. Mace physical damage remains the top priority.",
+        "caution": "Guides disagree on Ascendancy order. Mobalytics builds around Hulking Form and Earthbreaker, respecing into Ancestral Empowerment after entering maps. This page standardises on the RaidDex order and notes the disagreement here.",
+        "transitionCondition": "Reach level 31, having completed the trial and secured mana leech."
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "Earthquake + Leap Slam + Boneshatter. Sunder is usable from Lv31, but the main skill swap is at Lv41.",
+        "supports": "One played guide (Mobalytics) switches to Stampede from Act 3 onwards. This page standardises on the RaidDex Lv41 swap, with the 1.0 adjustment of Heavy Swing instead of Rapid Attacks II on Stampede (attack speed no longer affects Stampede).",
+        "passivePriority": "Ancestral Empowerment from the second trial. Passives push Aftershock chance and two-handed damage.",
+        "gearPriority": "Physical damage and melee skill levels on the two-handed mace. Raise Life, Armour and resistances in parallel.",
+        "caution": "Played reports note that swapping to Sunder before Lv35-40, when both slam clusters are taken, feels bad. One played example instead progresses with Shield Wall until around Lv40 before swapping, but this page treats staying with slams as the route.",
+        "transitionCondition": "Reach level 41, having taken the slam clusters and being ready for the main skill swap."
+      },
+      {
+        "label": "Level 41 to campaign completion",
+        "mainSkill": "Sunder + Stampede + Infernal Cry. For bosses, detonate Forge Hammer (Lv43+) with Infernal Cry, plus Hammer of the Gods (Lv52+).",
+        "supports": "Efficiency II on Sunder and Stampede from Lv45. The played guide's 1.0 adjustment uses Rageforged II and Elemental Penetration on Forge Hammer. Add Overwhelming Presence (Lv41+) as a persistent buff.",
+        "passivePriority": "For Lv41-65, head towards Prism Guard, Clawed Hammer, Groundbreaking, Split the Earth, Skullcrusher, Giants Bellow and Polished Iron (Aftershock chance and damage against heavy stunned enemies).",
+        "gearPriority": "Physical damage on the two-handed mace is the top priority. Aim for 75% fire, cold and lightning resistance by Lv65.",
+        "caution": "Forge Hammer is treated as extra boss damage on the post-1.0.0b-fix basis. If the rotation feels like too many steps, you can drop Forge Hammer and progress with Sunder as the core.",
+        "transitionCondition": "Finish the campaign, with resistances and mace at early-map level."
+      },
+      {
+        "label": "Starting maps",
+        "mainSkill": "Clear with Sunder. For single targets, one played example uses Earthshatter, or Forge Hammer + Hammer of the Gods.",
+        "supports": "Aiming Earthshatter close to yourself concentrates the pillars on the boss (played report). Stack Aftershock chance from the tree, Earthbreaker and Aftershock II.",
+        "passivePriority": "This page adopts the played guide's approach of prioritising Aftershock chance and putting armour-break options later, following their 1.0 redesign.",
+        "gearPriority": "Mace physical damage and melee skill levels. No mandatory uniques; you can progress on rare gear.",
+        "caution": "Forge Hammer videos from before the 1.0.0b fix overstate its damage. Judge gear investment on the post-fix basis.",
+        "transitionCondition": "Clear early maps stably."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Sunder + Stampede + Forge Hammer + Hammer of the Gods",
+        "supports": "The played guide states Aftershock chance can exceed 200% in total: 143% from the tree plus 70% from Earthbreaker and Aftershock II. The combination of Ancestral Empowerment and Fist of War III is also core to that guide.",
+        "passivePriority": "For Lv66-100, head towards Channelled Heritage, Guided Hand, Made to Last, Tempered Defences, Blood Magic, Goring and Breaking Blows.",
+        "gearPriority": "If moving to Blood Magic around Lv75, secure life leech on gloves or a ring first. Jewels: melee damage, Armour and area of effect.",
+        "caution": "After moving to Blood Magic, skills cost Life. Do not make the move without life leech.",
+        "transitionCondition": "Be able to run red maps and meet the conditions for the Blood Magic move."
+      },
+      {
+        "label": "Completed endgame setup",
+        "mainSkill": "Sunder + Stampede + Forge Hammer + Hammer of the Gods",
+        "supports": "The played guide suggests putting the lineage support Zerphi's Infamy in Hammer of the Gods to make it trigger more easily without a heavy stun. Acceleration is a candidate for the amulet anoint.",
+        "passivePriority": "If stacking Strength, Giant's Blood for two-handed mace + shield is also an option. If stuns are a concern, Unwavering Stance is said to be within 1 point.",
+        "gearPriority": "The complete form also needs no mandatory uniques; keep pushing mace skill levels and attack speed, plus Life, Armour and resistances. Chaos resistance tends to be left for later, so take it when it appears.",
+        "caution": "The played guide does not fix numerical targets for the complete form, so no price or reachable Tier is asserted. Progress while checking source updates.",
+        "transitionCondition": "Update this page once complete-form gear targets can be confirmed in the source."
+      }
+    ],
+    "mainSkill": "Sunder + Stampede",
+    "path": "/builds/warrior/slam-titan/",
+    "contentRevision": "8307be45b6e2a52b"
+  },
+  {
+    "id": "ranger-poison-pathfinder",
+    "name": "Poison Bow Pathfinder",
+    "class": "Ranger",
+    "className": "Ranger",
+    "ascendancy": "Pathfinder",
+    "ascendancyName": "Pathfinder",
+    "skills": [
+      "Poisonburst Arrow",
+      "Gas Arrow"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "Lightning bow with Lightning Rod → Lightning Arrow. Frost Bomb as support.",
+        "supports": "Apply Exposure with Frost Bomb. The played guide adds Stormcaller Arrow once Herald of Thunder is obtained (the guide does not state the level, so add it as soon as you get it).",
+        "passivePriority": "During the campaign, take bow and physical damage notables near the Ranger start (Honed Instincts, Vile Wounds and Primal Sundering direction).",
+        "gearPriority": "Prioritise physical damage on the bow. Armour pieces: evasion + Life + resistances, with movement speed on boots.",
+        "caution": "The swap to poison bow happens after the first trial. Not leaning into poison early is the adopted played guide's route.",
+        "transitionCondition": "Reach level 11 and be progressing steadily with the lightning bow."
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "Continue Lightning Arrow + Lightning Rod, then swap to Gas Arrow + Toxic Growth after the first trial.",
+        "supports": "After the swap, lay a poison cloud with Gas Arrow and detonate Toxic Growth pods inside the cloud. Multishot I on Gas Arrow lets you apply multiple poison stacks.",
+        "passivePriority": "Take Overwhelming Toxicity in the first trial (Act 2), then respec passives into the poison clusters (Escalating Toxins, Stacking Toxins, Lasting Toxins, Crippling Toxins and Building Toxins direction).",
+        "gearPriority": "Prioritise physical and chaos damage on the bow (take physical even if displayed DPS looks low). Armour pieces: evasion + Life + resistances, plus a little life regeneration.",
+        "caution": "Guides differ on swap timing. One arrangement switches to Poisonburst Arrow at Lv14, but this page standardises on ConquestCapped's swap after the first trial.",
+        "transitionCondition": "Complete the first trial and swap to the poison bow."
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "Gas Arrow + Toxic Growth",
+        "supports": "Maintain the Gas Arrow cloud and detonate pods with Toxic Growth. Prepare a good mana flask for mana sustain.",
+        "passivePriority": "Extend the poison clusters. The second Ascendancy point is Path Seeker (the adopted played guide's order). No timing is stated, so take it as trial progress allows.",
+        "gearPriority": "Keep upgrading bow physical damage. Tribal Bow is listed as a base that adds 1 to the number of poisons you can apply.",
+        "caution": "Gas Arrow's mana cost is heavy at this stage. If running out of mana stops your attacks, review your flask and gear.",
+        "transitionCondition": "Reach level 31, with the cloud → detonation rotation and mana stable."
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "Gas Arrow + Toxic Growth. The target boss setup adds Vine Arrow and Despair.",
+        "supports": "The target boss rotation is Vine Arrow before the fight, Despair when the boss appears, then maintain Gas Arrow while spamming Toxic Growth (played guide). The guide does not state acquisition levels, so add each skill as soon as you get it.",
+        "passivePriority": "The third Ascendancy point is Relentless Pursuit (slow immunity). Some guides take Acidic Concoction second, but this page standardises on ConquestCapped's order. Dagger setups are treated as a separate build and are not adopted here.",
+        "gearPriority": "Bow physical damage; armour pieces with evasion + Life + resistances. Mana gained on kill on the bow or quiver helps stability.",
+        "caution": "The cost of Overwhelming Toxicity, shorter poison duration, is offset by the Toxic Growth rotation. Fighting outside the cloud drops your damage.",
+        "transitionCondition": "Reach level 41, with the boss rotation in place."
+      },
+      {
+        "label": "Level 41 to campaign completion",
+        "mainSkill": "Gas Arrow + Toxic Growth + Vine Arrow",
+        "supports": "Herald of Plague spreads poison from slain enemies as a persistent buff, supporting late-campaign clearing.",
+        "passivePriority": "The fourth Ascendancy point is Running Assault (reduced movement penalty while using skills and heavy stun avoidance). Passives push poison alongside evasion and defence.",
+        "gearPriority": "Armour pieces move from evasion + Life + resistances to evasion/Energy Shield hybrids late on. Bow physical damage remains the top priority.",
+        "caution": "Late-game scaling depends on a strong physical bow and whether you have Plaguefinger. Prices fluctuate, so no fixed figures are given.",
+        "transitionCondition": "Finish the campaign, with mana sustain and resistances at early-map level."
+      },
+      {
+        "label": "Starting maps",
+        "mainSkill": "Clear with Poisonburst Arrow + Herald of Plague + Bursting Plague. Rares and bosses: Gas Arrow + Toxic Growth + Vine Arrow + Despair.",
+        "supports": "In maps, Poisonburst Arrow takes over as the main group-clearing skill, while Gas Arrow and Toxic Growth remain for bosses (played guide).",
+        "passivePriority": "In maps, add evasion and defence notables (Beastial Skin, Escape Velocity and Enhanced Reflexes direction). Secure enough attributes for gems and gear, and put the rest into Strength for Life.",
+        "gearPriority": "Evasion/Energy Shield hybrid armour, mana gained on kill on the bow or quiver, and a Sapphire Jewel with 2% mana recovered on kill are listed as mana measures.",
+        "caution": "The campaign and early maps are explicitly stated to be SSF-viable, but beyond that Plaguefinger and a strong physical bow are said to be a big help.",
+        "transitionCondition": "Clear early maps stably."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Poisonburst Arrow + Toxic Growth + Gas Arrow + Vine Arrow",
+        "supports": "The Mobalytics setup (updated 9 December 2026, before launch) uses Wind Dancer (weapon set 1) with Mirage Archer + Toxic Growth (weapon set 2), plus Ghost Dance. As it was updated before launch, check source updates for how it plays now.",
+        "passivePriority": "If defence is short, Sustainable Practices (60% of evasion rating also grants elemental damage reduction) and leaning into Energy Shield via Path Seeker are listed as options.",
+        "gearPriority": "Unique candidates: Plaguefinger, Slivertongue and Voltaxic Rift. While wearing Plaguefinger, flat elemental damage also feeds poison, which changes how you evaluate gear.",
+        "caution": "The Mobalytics version was updated before launch. Where it disagrees with the ConquestCapped version (updated 11 December), the latter is treated as correct.",
+        "transitionCondition": "Clear red maps."
+      },
+      {
+        "label": "Completed endgame setup",
+        "mainSkill": "Poisonburst Arrow + Herald of Plague + Herald of Blood chain (Mobalytics Ultra Endgame form)",
+        "supports": "The pre-launch guide has a setup using Poison III + Bursting Plague + Bleed III to trigger Herald of Blood chains. It is not asserted as the complete form; confirmation after the source's 1.0 update is needed.",
+        "passivePriority": "Complete-form passives depend on the pre-launch guide's planner, so none are specified as mandatory. The Subterfuge Mask amulet anoint and securing Spirit are listed as prerequisites.",
+        "gearPriority": "Endgame jewel candidates: Megalomaniac, Heart of the Well and From Nothing. Using all skills requires an Unset Ring and one gear piece with Spirit (pre-launch guide).",
+        "caution": "As of 15 December 2026, the Endgame complete form is centred on pre-launch guide material. No price or reachable Tier is asserted.",
+        "transitionCondition": "Update this page once the complete form can be confirmed with 1.0 played material."
+      }
+    ],
+    "mainSkill": "Poisonburst Arrow + Gas Arrow + Toxic Growth",
+    "path": "/builds/ranger/poison-pathfinder/",
+    "contentRevision": "d4edabd113607eba"
+  },
+  {
+    "id": "huntress-lightning-spear-amazon",
+    "name": "Lightning Spear Amazon",
+    "class": "Huntress",
+    "className": "Huntress",
+    "ascendancy": "Amazon",
+    "ascendancyName": "Amazon",
+    "skills": [
+      "Lightning Spear",
+      "Storm Lance"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "Explosive Spear, then Lightning Spear from Lv6.",
+        "supports": "Support setups could not be identified within the material checked this time, so none are specified. Check source guide updates.",
+        "passivePriority": "No mandatory passives are specified, as the played guide states the 1.0 tree is not settled.",
+        "gearPriority": "Prioritise physical damage on the spear, and push accuracy, lightning damage to attacks and attack speed.",
+        "caution": "Progress with Explosive Spear early, then make Lightning Spear the core once obtained.",
+        "transitionCondition": "Reach level 11, with Lightning Spear as your core skill."
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "Lightning Spear + Storm Lance",
+        "supports": "Storm Lance is usable from Lv14; detonate it with Explosive Spear on bosses. Material disagrees on when to add Sniper's Mark (frenzy charge generation): one arrangement puts it around Lv15, another from Lv22. Support setups could not be identified within the material checked this time, so none are specified. Check source guide updates.",
+        "passivePriority": "Take Predatory Instinct in the first trial in Act 2.",
+        "gearPriority": "Spear physical damage, accuracy, lightning damage to attacks and attack speed.",
+        "caution": "Clearing is Lightning Spear; bosses are Storm Lance plus detonation. The roles are split.",
+        "transitionCondition": "Reach level 21, with the boss detonation pattern stable."
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "Lightning Spear + Storm Lance + Sniper's Mark",
+        "supports": "Herald of Thunder is part of the main setup, but its acquisition timing could not be confirmed in this material. Support setups could not be identified within the material checked this time, so none are specified. Check source guide updates.",
+        "passivePriority": "Progress the Ascendancy to In for the Kill (Act 3).",
+        "gearPriority": "Keep pushing spear physical damage and accuracy.",
+        "caution": "Material disagrees on when to add Sniper's Mark, so add it once it becomes available.",
+        "transitionCondition": "Reach level 31, with clearing and boss roles used consistently."
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "Lightning Spear + Storm Lance + Sniper's Mark",
+        "supports": "Support setups could not be identified within the material checked this time, so none are specified. Check source guide updates.",
+        "passivePriority": "The remaining Ascendancy points are Critical Strike and Penetrate, but material is split on the order (see the note below).",
+        "gearPriority": "Spear physical damage, accuracy, lightning damage to attacks and attack speed.",
+        "caution": "One arrangement delays Critical Strike until endgame (Lv65+), once accuracy is in place. Standardise on your adopted guide's order.",
+        "transitionCondition": "Reach level 41, having decided your Ascendancy plan."
+      },
+      {
+        "label": "Level 41 to campaign completion",
+        "mainSkill": "Lightning Spear + Storm Lance + Sniper's Mark",
+        "supports": "Support setups could not be identified within the material checked this time, so none are specified. Check source guide updates.",
+        "passivePriority": "No mandatory passives are specified because the tree is not settled. Pushing accuracy benefits both Penetrate and Critical Strike.",
+        "gearPriority": "One guide uses Seaglass Spear at Lv51 and Akoyan Spear later as benchmarks. Spear physical damage and accuracy are the axis.",
+        "caution": "Spear base upgrade timings are guide benchmarks; if you find a spear with higher physical damage, prioritise that.",
+        "transitionCondition": "Finish the campaign, knowing the spear upgrade benchmarks."
+      },
+      {
+        "label": "Starting maps",
+        "mainSkill": "Lightning Spear + Storm Lance",
+        "supports": "Support setups could not be identified within the material checked this time, so none are specified. Check source guide updates.",
+        "passivePriority": "No early-map passives are specified because the tree is not settled.",
+        "gearPriority": "Push spear physical damage, accuracy, lightning damage to attacks and attack speed. No mandatory uniques could be confirmed in this material.",
+        "caution": "There is a played report of reaching Lv81 and Tier 15 maps within 24 hours of launch, but that is that player's result and no guarantee of the same speed for everyone.",
+        "transitionCondition": "Clear early maps stably."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Lightning Spear + Storm Lance",
+        "supports": "Support setups could not be identified within the material checked this time, so none are specified. Check source guide updates.",
+        "passivePriority": "One arrangement takes Critical Strike once accuracy is in place (Lv65+ as a benchmark).",
+        "gearPriority": "Upgrade the spear with Akoyan Spear as the benchmark and push accuracy further.",
+        "caution": "Critical Strike converts accuracy above 100% hit chance into critical hit chance, so it does not scale while accuracy is short.",
+        "transitionCondition": "Have accuracy in place, with Critical Strike taking effect."
+      },
+      {
+        "label": "Completed endgame setup",
+        "mainSkill": "Lightning Spear + Storm Lance (complete form tree not settled)",
+        "supports": "Support setups could not be identified within the material checked this time, so none are specified. Check source guide updates.",
+        "passivePriority": "No complete-form passives are specified, as the played guide states the 1.0 tree is not settled and a guide update is pending.",
+        "gearPriority": "No complete-form gear targets could be confirmed, so keep upgrading spear physical damage and accuracy.",
+        "caution": "As this is based on a guide noting the tree is not settled, update this page after the source updates the complete form.",
+        "transitionCondition": "Update this page once the tree is settled in the source."
+      }
+    ],
+    "mainSkill": "Lightning Spear + Storm Lance",
+    "path": "/builds/huntress/lightning-spear-amazon/",
+    "contentRevision": "16c2912a1289f973"
+  },
+  {
+    "id": "druid-ancestral-totem-shaman",
+    "name": "Ancestral Warrior Totem Shaman",
+    "class": "Druid",
+    "className": "Druid",
+    "ascendancy": "Shaman",
+    "ascendancyName": "Shaman",
+    "skills": [
+      "Ancestral Warrior Totem",
+      "Thunderstorm"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "Entangle + Contagion, with Bonestorm for single targets.",
+        "supports": "Support setups could not be identified within the material checked this time, so none are specified. Check source guide updates.",
+        "passivePriority": "No mandatory passives could be identified within the material checked this time, so none are specified. This is the plant-skill levelling stage.",
+        "gearPriority": "Prioritise spell levels / physical spell levels / spell damage on the wand, plus mana and mana regeneration.",
+        "caution": "At this stage you level with plant skills, not the final totem form.",
+        "transitionCondition": "Reach level 11, progressing steadily with plant skills."
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "Entangle + Contagion, with Bonestorm for single targets.",
+        "supports": "Support setups could not be identified within the material checked this time, so none are specified. Check source guide updates.",
+        "passivePriority": "The Ascendancy order takes Sacred Flow at Lv22-26 (Act 2).",
+        "gearPriority": "Wand spell levels / physical spell levels / spell damage, and mana regeneration.",
+        "caution": "Starting to save gold towards the Lv52 swap makes things easier later (respec costs about 30,000 gold).",
+        "transitionCondition": "Reach level 21, ready for the trial."
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "Entangle + Contagion, with Bonestorm for single targets.",
+        "supports": "Support setups could not be identified within the material checked this time, so none are specified. Check source guide updates.",
+        "passivePriority": "Take Sacred Flow at Lv22-26 (Act 2). It grants +40 Spirit per empty charm slot, so charm slots must be left empty to benefit.",
+        "gearPriority": "Push wand spell levels and mana regeneration.",
+        "caution": "Note that charm slots must be left empty to benefit from Sacred Flow.",
+        "transitionCondition": "Reach level 31, having taken Sacred Flow."
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "Entangle + Contagion, with Spell Totem from mid Act 3.",
+        "supports": "Spell Totem joins from mid Act 3. Support setups could not be identified within the material checked this time, so none are specified. Check source guide updates.",
+        "passivePriority": "Take Reactive Growth late in Act 3. Elemental damage taken is reduced, and you adapt to the element taken.",
+        "gearPriority": "Wand spell levels / physical spell levels / spell damage. Start preparing swap gear as well.",
+        "caution": "Spell Totem is said to join in mid Act 3; the exact level could not be identified in the material.",
+        "transitionCondition": "Reach level 41, having taken Reactive Growth, with swap preparations under way."
+      },
+      {
+        "label": "Level 41 to campaign completion",
+        "mainSkill": "Plant skills, then swap to Ancestral Warrior Totem at Lv52.",
+        "supports": "The swap requires creating Ancestral Warrior Totem and Sunder as Lv13 gems. The totem casts Sunder. Support setups could not be identified within the material checked this time, so none are specified. Check source guide updates.",
+        "passivePriority": "At Lv52 (just before the Act 4 boss Tavakai), respec passives and swap. The respec costs about 30,000 gold.",
+        "gearPriority": "Swap requirements: a one-handed mace with high physical damage, + to melee skill levels on gloves and amulet, and a sceptre with Purity (for Spirit).",
+        "caution": "Swapping without the requirements met makes you weaker, so satisfy the checklist before swapping.",
+        "transitionCondition": "Finish the campaign, having completed the Lv52 swap."
+      },
+      {
+        "label": "Starting maps",
+        "mainSkill": "Ancestral Warrior Totem + Thunderstorm + Leap Slam",
+        "supports": "Support setups could not be identified within the material checked this time, so none are specified. Check source guide updates.",
+        "passivePriority": "The Ascendancy order progresses to Avatar of Evolution around Lv70.",
+        "gearPriority": "Prioritise mace physical damage, and push melee skill levels on gloves and amulet.",
+        "caution": "There is a played report from 12 December at Lv62 running 5 totems. Totem count varies with gear and passives, so 5 is not a requirement.",
+        "transitionCondition": "Clear early maps stably."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Ancestral Warrior Totem + Thunderstorm + Leap Slam",
+        "supports": "Support setups could not be identified within the material checked this time, so none are specified. Check source guide updates.",
+        "passivePriority": "The order takes Avatar of Evolution around Lv70 and Wisdom of the Maji around Lv90.",
+        "gearPriority": "Push mace physical damage and melee skill levels further.",
+        "caution": "The levelling guide's setup is said to carry you to around Lv90. That is the extent of the backing.",
+        "transitionCondition": "Reach around Lv90."
+      },
+      {
+        "label": "Completed endgame setup",
+        "mainSkill": "Ancestral Warrior Totem + Thunderstorm (final form awaiting update)",
+        "supports": "Support setups could not be identified within the material checked this time, so none are specified. Check source guide updates.",
+        "passivePriority": "The endgame complete guide is still the 0.5 version awaiting an update, so no final-form passives are specified.",
+        "gearPriority": "No final-form gear targets could be confirmed, so keep upgrading mace physical damage and melee skill levels.",
+        "caution": "The endgame final form is awaiting an update; levelling to around Lv90 is the backed range. Update this page after the source updates.",
+        "transitionCondition": "Update this page once the final form can be confirmed in the source."
+      }
+    ],
+    "mainSkill": "Ancestral Warrior Totem + Thunderstorm",
+    "path": "/builds/druid/ancestral-totem-shaman/",
+    "contentRevision": "545bdb87928ffd8a"
   }
 ]

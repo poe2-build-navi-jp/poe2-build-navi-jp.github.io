@@ -977,6 +977,261 @@
       }
     },
     {
+      "id": "complete-1-0-ranger-ice-shot-deadeye",
+      "preset": "ranger-ice-shot-deadeye",
+      "title": "アイスショット・デッドアイ：1.0参考完成構成",
+      "kind": "sample",
+      "level": 90,
+      "source": {
+        "href": "/builds/ranger/ice-shot-deadeye/",
+        "label": "アイスショット・デッドアイの育成ガイド（1.0）",
+        "checkedAt": "2026-12-15"
+      },
+      "description": "主力ジェム・サポート・接続済みパッシブ100点と、使用する全装備部位を入力した正式版1.0の計算例です。公開キャラクターの装備を再現したものではありません。",
+      "omissions": [
+        "装備は明示した数値の仮レア装備です。ゲーム内の取得性・相場・最適性・ボス撃破を実証した完成ビルドではありません。",
+        "パッシブは1.0ツリー上で接続済みの経路を計算用に確保したもので、特定の公開キャラクターや実走ガイドの経路を再現していません。育成ガイドの必須パッシブと取得順を優先してください。",
+        "付与スキルなど一部のパッシブ効果は計算未対応です。取り込み後の「計算の確認事項」で確認してください。",
+        "メインスキルの参考計算であり、実戦の総ダメージ・耐久・強さを保証しません。"
+      ],
+      "saved": {
+        "version": 1,
+        "engine": "0.1.0",
+        "preset": "ranger-ice-shot-deadeye",
+        "request": {
+          "character": {
+            "class_name": "Ranger",
+            "ascendancy_name": "Deadeye",
+            "level": 90
+          },
+          "allocated_nodes": [
+            144,
+            1140,
+            1631,
+            4157,
+            4313,
+            4844,
+            5702,
+            6772,
+            6789,
+            7344,
+            7576,
+            8896,
+            9620,
+            9941,
+            10053,
+            10364,
+            10909,
+            11472,
+            11826,
+            11938,
+            12253,
+            12398,
+            12800,
+            12925,
+            13411,
+            13783,
+            13828,
+            13890,
+            14001,
+            14658,
+            14725,
+            15507,
+            15814,
+            15975,
+            16401,
+            16460,
+            16489,
+            17366,
+            17726,
+            18548,
+            18970,
+            19104,
+            19470,
+            19808,
+            19880,
+            20024,
+            20831,
+            21336,
+            21746,
+            22517,
+            22795,
+            23915,
+            24239,
+            24647,
+            24656,
+            24825,
+            26098,
+            26598,
+            26931,
+            27955,
+            28556,
+            28992,
+            29361,
+            29479,
+            29582,
+            29843,
+            30634,
+            30695,
+            31288,
+            32545,
+            32654,
+            32683,
+            32701,
+            33053,
+            33866,
+            34136,
+            34168,
+            34233,
+            35234,
+            35356,
+            35660,
+            35987,
+            36479,
+            36778,
+            38888,
+            39964,
+            40068,
+            40270,
+            42781,
+            42857,
+            43691,
+            43923,
+            44914,
+            48198,
+            48401,
+            49220,
+            56893,
+            62984,
+            63064,
+            63365
+          ],
+          "attribute_choices": {},
+          "items": [
+            {
+              "slot": "weapon1",
+              "text": "Rarity: RARE\n1.0参考構成の砲兵の弓\nArtillery Bow\nItem Level: 80\nQuality: 0\nImplicits: 0\n100% increased Physical Damage\nAdds 10 to 20 Physical Damage\n15% increased Attack Speed"
+            },
+            {
+              "slot": "weapon2",
+              "text": "Rarity: RARE\n1.0参考構成の鈍頭の矢筒\nBlunt Quiver\nItem Level: 80\nQuality: 0\nImplicits: 0\nAdds 10 to 20 Physical Damage\n+200 to Accuracy Rating\n+30 to Dexterity"
+            },
+            {
+              "slot": "helmet",
+              "text": "Rarity: RARE\n1.0参考構成の古代のバイザー\nAncient Visor\nItem Level: 80\nQuality: 0\nImplicits: 0\n+100 to maximum Life\n+40% to Fire Resistance\n+30% to Cold Resistance"
+            },
+            {
+              "slot": "body",
+              "text": "Rarity: RARE\n1.0参考構成の祭壇のローブ\nAltar Robe\nItem Level: 80\nQuality: 0\nImplicits: 0\n+120 to maximum Life\n+40% to Cold Resistance\n+30% to Lightning Resistance"
+            },
+            {
+              "slot": "gloves",
+              "text": "Rarity: RARE\n1.0参考構成の年季の入ったカフス\nAged Cuffs\nItem Level: 80\nQuality: 0\nImplicits: 0\n+80 to maximum Life\n+30% to Fire Resistance\n+25 to Dexterity"
+            },
+            {
+              "slot": "boots",
+              "text": "Rarity: RARE\n1.0参考構成の古代のレギンス\nAncient Leggings\nItem Level: 80\nQuality: 0\nImplicits: 0\n+80 to maximum Life\n25% increased Movement Speed\n+40% to Lightning Resistance"
+            },
+            {
+              "slot": "ring1",
+              "text": "Rarity: RARE\n1.0参考構成のアメジストの指輪\nAmethyst Ring\nItem Level: 80\nQuality: 0\nImplicits: 0\n+70 to maximum Life\n+30% to Fire Resistance\n+30% to Cold Resistance"
+            },
+            {
+              "slot": "ring2",
+              "text": "Rarity: RARE\n1.0参考構成のアメジストの指輪\nAmethyst Ring\nItem Level: 80\nQuality: 0\nImplicits: 0\n+70 to maximum Life\n+30% to Lightning Resistance\n+20% to Chaos Resistance"
+            },
+            {
+              "slot": "amulet",
+              "text": "Rarity: RARE\n1.0参考構成の不在のアミュレット\nAbsent Amulet\nItem Level: 80\nQuality: 0\nImplicits: 0\n+80 to maximum Life\n+40 to Strength\n+25 to Dexterity\n+40 to Intelligence"
+            },
+            {
+              "slot": "belt",
+              "text": "Rarity: RARE\n1.0参考構成のダブルベルト\nDouble Belt\nItem Level: 80\nQuality: 0\nImplicits: 0\n+80 to maximum Life\n+25 to Strength\n+20% to Chaos Resistance"
+            }
+          ],
+          "flasks": [],
+          "jewels": [],
+          "socket_groups": [
+            {
+              "enabled": true,
+              "gems": [
+                {
+                  "skill_id": "IceShotPlayer",
+                  "level": 20,
+                  "quality": 0
+                },
+                {
+                  "skill_id": "SupportElementalArmamentPlayer",
+                  "level": 1,
+                  "quality": 0
+                },
+                {
+                  "skill_id": "SupportRapidAttacksPlayer",
+                  "level": 1,
+                  "quality": 0
+                },
+                {
+                  "skill_id": "SupportProjectileAccelerationPlayer",
+                  "level": 1,
+                  "quality": 0
+                }
+              ],
+              "main_active_skill": 1
+            }
+          ],
+          "main_socket_group": 0,
+          "config_inputs": {
+            "questInterlude 2Khari CrossingMolten Shrine": false
+          },
+          "breakdowns": [],
+          "tree_version": "1_0",
+          "enemy_tier": "none"
+        },
+        "questPoints": 24,
+        "notes": "",
+        "equipmentDrafts": {},
+        "weaponSets": {
+          "active": 1,
+          "sets": [
+            {
+              "items": [
+                {
+                  "slot": "weapon1",
+                  "text": "Rarity: RARE\n1.0参考構成の砲兵の弓\nArtillery Bow\nItem Level: 80\nQuality: 0\nImplicits: 0\n100% increased Physical Damage\nAdds 10 to 20 Physical Damage\n15% increased Attack Speed"
+                },
+                {
+                  "slot": "weapon2",
+                  "text": "Rarity: RARE\n1.0参考構成の鈍頭の矢筒\nBlunt Quiver\nItem Level: 80\nQuality: 0\nImplicits: 0\nAdds 10 to 20 Physical Damage\n+200 to Accuracy Rating\n+30 to Dexterity"
+                }
+              ],
+              "drafts": {}
+            },
+            {
+              "items": [],
+              "drafts": {}
+            }
+          ]
+        }
+      },
+      "verification": {
+        "inputComplete": true,
+        "gameplayVerified": false,
+        "engine": "0.1.0",
+        "data": "1.0.0.1",
+        "treeVersion": "1_0",
+        "checkedAt": "2026-12-15",
+        "life": 1940,
+        "dps": 2386.854366037,
+        "allocated": 100,
+        "normalPoints": 100,
+        "questPoints": 24,
+        "parsedItems": 10,
+        "requirementGaps": 0,
+        "connected": true,
+        "unsupportedCount": 16
+      }
+    },
+    {
       "id": "record-divinity",
       "preset": "mercenary-twister-gemling",
       "title": "神性のアービター：確認済み装備10点",

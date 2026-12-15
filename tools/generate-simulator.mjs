@@ -8,7 +8,7 @@ const site = JSON.parse(await readFile(resolve(root,'data/site.json'),'utf8'));
 const runtime = JSON.parse(await readFile(resolve(root,'assets/simulator-engine/v0.1.0/runtime.json'),'utf8'));
 const esc = s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const classNames = {monk:'Monk',mercenary:'Mercenary',warrior:'Warrior',sorceress:'Sorceress',huntress:'Huntress',ranger:'Ranger',witch:'Witch',druid:'Druid',shadow:'Shadow',duelist:'Duelist'};
-const asc = {'マーシャルアーティスト':'Martial Artist','ジェムリング・リージョネア':'Gemling Legionnaire','スミス・オブ・キタヴァ':'Smith of Kitava','ディサイプル・オブ・ヴァラシュタ':'Disciple of Varashta','スピリットウォーカー':'Spirit Walker','デッドアイ':'Deadeye','インファーナリスト':'Infernalist','オラクル':'Oracle','リッチ':'Lich','ストームウィーバー':'Stormweaver','チャユラの門弟':'Acolyte of Chayula','ウォーブリンガー':'Warbringer','タクティシャン':'Tactician','インフィルトレイター':'Infiltrator','武具マスター':'Master at Arms','アサシン':'Assassin','ナイト':'Knight'};
+const asc = {'マーシャルアーティスト':'Martial Artist','ジェムリング・リージョネア':'Gemling Legionnaire','スミス・オブ・キタヴァ':'Smith of Kitava','ディサイプル・オブ・ヴァラシュタ':'Disciple of Varashta','スピリットウォーカー':'Spirit Walker','デッドアイ':'Deadeye','インファーナリスト':'Infernalist','オラクル':'Oracle','リッチ':'Lich','ストームウィーバー':'Stormweaver','チャユラの門弟':'Acolyte of Chayula','ウォーブリンガー':'Warbringer','タクティシャン':'Tactician','インフィルトレイター':'Infiltrator','武具マスター':'Master at Arms','アサシン':'Assassin','ナイト':'Knight','タイタン':'Titan','パスファインダー':'Pathfinder','アマゾン':'Amazon','シャーマン':'Shaman'};
 const skills = {
  'monk-whirling-assault':['Whirling Assault'],
  'monk-falling-thunder':['Falling Thunder'],
@@ -38,7 +38,11 @@ const skills = {
  'shadow-trap-infiltrator':['Shrapnel Trap','Freezing Trap'],
  'duelist-cyclone-bleed-master-at-arms':['Cyclone'],
  'shadow-dagger-assassin':['Blade of Night','Viper Strike'],
- 'duelist-charged-slash-knight':['Charged Slash','Bloodied Blade']
+ 'duelist-charged-slash-knight':['Charged Slash','Bloodied Blade'],
+ 'warrior-slam-titan':['Sunder','Earthshatter'],
+ 'ranger-poison-pathfinder':['Poisonburst Arrow','Gas Arrow'],
+ 'huntress-lightning-spear-amazon':['Lightning Spear','Storm Lance'],
+ 'druid-ancestral-totem-shaman':['Ancestral Warrior Totem','Thunderstorm']
 };
 const presets = builds.map((b,i)=>({id:b.id,name:b.name.replace(/^ED・/,'エッセンスドレイン・'),class:classNames[b.classSlug],className:b.className,ascendancy:asc[b.ascendancy],ascendancyName:b.ascendancy,skills:skills[b.id],stages:b.levelingStages.map(({label,mainSkill,supports,passivePriority,gearPriority,caution,transitionCondition})=>({label,mainSkill,supports,passivePriority,gearPriority,caution,transitionCondition})),mainSkill:b.mainSkill.replace(/[（(][^（）()]*[A-Za-z][^（）()]*[)）]/g,''),path:`/builds/${b.classSlug}/${b.slug}/`}));
 if(presets.some(p=>!p.class||!p.ascendancy||!p.skills))throw Error('Missing simulator preset mapping');

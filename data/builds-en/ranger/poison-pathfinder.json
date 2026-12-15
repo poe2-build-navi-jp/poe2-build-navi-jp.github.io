@@ -1,0 +1,292 @@
+{
+  "build": {
+    "ascendancy": "Pathfinder",
+    "audience": "Players who enjoy fast clear and poison chains and accept an early respec switch plus mana management.",
+    "beginnerRating": 2,
+    "bossRating": 4,
+    "budget": "No fixed price",
+    "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "Added from overseas live guides and ladder aggregates; where guides disagree on switch timing, the adopted source is named."
+      }
+    ],
+    "className": "Ranger",
+    "classSlug": "ranger",
+    "damageRating": 4,
+    "defenseRating": 3,
+    "difficulty": "Medium (post-trial switch and respec, mana cost management, boss sequence)",
+    "gearPriorities": [
+      "Bow: physical damage, chaos damage, attack speed (elemental flat damage also feeds poison with Plaguefinger)",
+      "Armour: evasion, life, resistances, later hybrid evasion/ES",
+      "Boots: movement speed, life, resistances",
+      "Mana: mana flask, mana on kill on bow/quiver, Sapphire Jewel mana on kill",
+      "Unique candidates: Plaguefinger, Slivertongue, Voltaxic Rift (not mandatory)"
+    ],
+    "id": "ranger-poison-pathfinder",
+    "leagueStarter": true,
+    "levelingStages": [
+      {
+        "caution": "The poison switch happens after the first trial. Do not lean into poison early on this route.",
+        "gearPriority": "Bow physical damage first; evasion, life, resistances; movement speed boots.",
+        "label": "Lv1-10",
+        "mainSkill": "Lightning Rod into Lightning Arrow; Frost Bomb support",
+        "nowActions": [
+          "Level on lightning bow",
+          "Upgrade bow physical damage",
+          "Find movement-speed boots"
+        ],
+        "passivePriority": "Campaign bow and physical notables near Ranger start: Honed Instincts, Vile Wounds, Primal Sundering.",
+        "replaceGear": "Replace low-physical bows first.",
+        "supports": "Frost Bomb for Exposure. Add Stormcaller Arrow once Herald of Thunder is available; the guide gives no level, so add it when obtained.",
+        "transitionCondition": "Reach Lv11 clearing stably on lightning bow."
+      },
+      {
+        "caution": "Switch timing differs by guide; some switch to Poisonburst Arrow at Lv14. This page follows ConquestCapped: switch after the first trial.",
+        "gearPriority": "Bow physical and chaos damage even if tooltip DPS looks lower. Evasion, life, resistances, some life regeneration.",
+        "label": "Lv11-20",
+        "mainSkill": "Lightning Arrow + Lightning Rod, then Gas Arrow + Toxic Growth after the first trial",
+        "nowActions": [
+          "Clear the trial",
+          "Respec passives",
+          "Secure a physical bow"
+        ],
+        "passivePriority": "First trial (Act 2): Overwhelming Toxicity, then reset passives into the poison cluster: Escalating Toxins, Stacking Toxins, Lasting Toxins, Crippling Toxins, Building Toxins.",
+        "replaceGear": "Replace elemental bows with a physical bow.",
+        "supports": "Gas Arrow lays the poison cloud; Toxic Growth bursts its pods inside it. Multishot I on Gas Arrow applies several poison stacks.",
+        "transitionCondition": "First trial done and poison bow switch complete."
+      },
+      {
+        "caution": "Gas Arrow mana cost is heavy here; fix flask and gear if attacks stall.",
+        "gearPriority": "Keep upgrading bow physical damage. Tribal Bow lets targets hold one more poison.",
+        "label": "Lv21-30",
+        "mainSkill": "Gas Arrow + Toxic Growth",
+        "nowActions": [
+          "Learn the rotation",
+          "Fix mana sustain",
+          "Upgrade the bow"
+        ],
+        "passivePriority": "Extend the poison cluster. Second ascendancy pick is Path Seeker in the adopted guide; no timing is stated, so take it as trials progress.",
+        "replaceGear": "Replace weak bows and armour without life/resistances.",
+        "supports": "Keep the gas cloud up and burst pods with Toxic Growth. Prepare a good mana flask.",
+        "transitionCondition": "Reach Lv31 with rotation and mana stable."
+      },
+      {
+        "caution": "Shorter poison duration from Overwhelming Toxicity is covered by the Toxic Growth rotation. Fighting outside the cloud loses damage.",
+        "gearPriority": "Bow physical damage; evasion, life, resistances. Mana on kill on bow or quiver helps.",
+        "label": "Lv31-40",
+        "mainSkill": "Gas Arrow + Toxic Growth; Vine Arrow and Despair join the boss setup as obtained",
+        "nowActions": [
+          "Learn the boss sequence",
+          "Find mana on kill",
+          "Upgrade the bow"
+        ],
+        "passivePriority": "Third pick: Relentless Pursuit. Some guides take Acidic Concoction second; this page follows ConquestCapped. The dagger route is a separate build.",
+        "replaceGear": "Replace low-resistance armour.",
+        "supports": "Boss target sequence: Vine Arrow before the fight, Despair on spawn, keep Gas Arrow up, spam Toxic Growth. Unlock levels are not stated in the guide.",
+        "transitionCondition": "Reach Lv41 with the boss sequence in shape."
+      },
+      {
+        "caution": "Late scaling depends on a strong physical bow and Plaguefinger; prices vary and are not fixed here.",
+        "gearPriority": "Move armour from evasion/life/resistances toward hybrid evasion/ES. Bow physical damage stays first.",
+        "label": "Lv41-Campaign End",
+        "mainSkill": "Gas Arrow + Toxic Growth + Vine Arrow",
+        "nowActions": [
+          "Finish the campaign",
+          "Prepare hybrid evasion/ES",
+          "Push the bow"
+        ],
+        "passivePriority": "Fourth pick: Running Assault. Extend poison plus evasion and defence passives.",
+        "replaceGear": "Replace low life/resistance armour.",
+        "supports": "Herald of Plague spreads poisons from killed enemies and supports late clear.",
+        "transitionCondition": "Finish the campaign at early-map mana and resistance levels."
+      },
+      {
+        "caution": "Campaign and early maps are SSF-friendly per the guide; beyond that Plaguefinger and a strong physical bow help a lot.",
+        "gearPriority": "Hybrid evasion/ES armour; mana on kill on bow or quiver; Sapphire Jewel with 2% mana recovered on kill.",
+        "label": "Mapping Start",
+        "mainSkill": "Poisonburst Arrow + Herald of Plague + Bursting Plague clear; Gas Arrow + Toxic Growth + Vine Arrow + Despair for rares and bosses",
+        "nowActions": [
+          "Run early maps",
+          "Finish mana sustain",
+          "Push the bow"
+        ],
+        "passivePriority": "Add evasion and defence notables: Beastial Skin, Escape Velocity, Enhanced Reflexes. Attributes as needed, rest into Strength for life.",
+        "replaceGear": "Replace low life/resistance armour.",
+        "supports": "In maps Poisonburst Arrow takes over pack clear while Gas Arrow and Toxic Growth stay for bosses.",
+        "transitionCondition": "Clear early maps stably."
+      },
+      {
+        "caution": "Mobalytics is a pre-launch update; where it disagrees with ConquestCapped (Dec 11), the latter wins on this page.",
+        "gearPriority": "Unique candidates: Plaguefinger, Slivertongue, Voltaxic Rift. With Plaguefinger, elemental flat damage also feeds poison.",
+        "label": "Early Endgame",
+        "mainSkill": "Poisonburst Arrow + Toxic Growth + Gas Arrow + Vine Arrow",
+        "nowActions": [
+          "Compare unique candidates",
+          "Try weapon-set play",
+          "Follow source updates"
+        ],
+        "passivePriority": "Sustainable Practices or Path Seeker ES routing are options if defence is short.",
+        "replaceGear": "Revisit flat-damage gear after Plaguefinger.",
+        "supports": "The Mobalytics form (updated Dec 9, 2026, pre-launch) adds Wind Dancer on weapon set 1, Mirage Archer + Toxic Growth on set 2, and Ghost Dance. Confirm current feel against source updates.",
+        "transitionCondition": "Clear red maps."
+      },
+      {
+        "caution": "The complete form rests on pre-launch material as of 2026-12-15; prices and clear tiers are not stated.",
+        "gearPriority": "Endgame jewel candidates: Megalomaniac, Heart of the Well, From Nothing. Unset Ring and one spirit roll are required in the pre-launch guide.",
+        "label": "Endgame Complete",
+        "mainSkill": "Poisonburst Arrow + Herald of Plague + Herald of Blood chain (Mobalytics Ultra Endgame form)",
+        "nowActions": [
+          "Follow source updates",
+          "Push the bow",
+          "Avoid over-investing"
+        ],
+        "passivePriority": "No mandatory complete-form passives are specified. Subterfuge Mask anoint and one spirit roll are stated prerequisites.",
+        "replaceGear": "Replace the lowest-value gear first.",
+        "supports": "Poison III, Bursting Plague and Bleed III chain Herald of Blood in the pre-launch guide. Not treated as a confirmed complete form until 1.0 live material confirms it.",
+        "transitionCondition": "Update this page once the complete form is confirmed in 1.0 live material."
+      }
+    ],
+    "mainSkill": "Poisonburst Arrow + Gas Arrow + Toxic Growth",
+    "mappingRating": 5,
+    "name": "Poison Bow Pathfinder",
+    "ratingEvidence": {
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": false,
+          "moderateOperation": false,
+          "noDodgeRequirement": false,
+          "ssfConfirmed": true
+        },
+        "note": "SSF fit is confirmed; the main skill arrives after a trial switch, with boss sequence and mana management, so early main skill, simplicity and safe play are not counted. Switch timing and second pick differ by guide; this page follows ConquestCapped.",
+        "score": 2,
+        "verifiedChecks": {
+          "ssfConfirmed": {
+            "basis": "Confirmed in 1.0 live guides (see Japanese page for details).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/gas-arrow-pathfinder-build/"
+          }
+        }
+      },
+      "boss": {
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "Cloud-and-pods boss sequence is documented; complete form rests on pre-launch material, so conservative.",
+        "quote": "S Tier",
+        "score": 4,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/gas-arrow-pathfinder-build/",
+        "sourceName": "ConquestCapped: Gas Arrow Pathfinder"
+      },
+      "checkedAt": "2026-12-15",
+      "damage": {
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "S tier, 1.0 Gas Arrow buffs and ladder agreement; late scaling is gear-dependent, so not top-rated.",
+        "quote": "S Tier",
+        "score": 4,
+        "source": "https://poe2-build-navi-jp.github.io/ascendancies/",
+        "sourceName": "PoE2ビルドナビ: アセンダンシー一覧"
+      },
+      "defense": {
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "Evasion into hybrid evasion/ES with slow immunity; durability itself is mid-tier.",
+        "quote": "S Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/gas-arrow-pathfinder-build/",
+        "sourceName": "ConquestCapped: Gas Arrow Pathfinder"
+      },
+      "mapping": {
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "Fast clear agrees across guides; poison skills hold 53-55% on the ladder.",
+        "quote": "Poisonburst Arrow 55%",
+        "score": 5,
+        "source": "https://poe2.mgn.gg/most-popular-builds-for-each-ascendancy-as-of-dec-14-2026",
+        "sourceName": "poe2.mgn.gg: ラダー集計"
+      }
+    },
+    "reviewedFacts": {
+      "checkedAt": "2026-12-15",
+      "difficulty": "Medium (post-trial respec, mana-cost management, boss routine)",
+      "gearDependence": "No required uniques. Bow physical damage is the foundation; later scaling depends on Plaguefinger and a strong physical bow",
+      "operation": "Light for mapping (main-skill spam and poison spread); bosses follow place, curse, maintain cloud, spam",
+      "source": "https://conquestcapped.com/guides/path-of-exile-2/gas-arrow-pathfinder-build/",
+      "ssfNote": "The run guide states SSF is viable through the campaign and early maps; beyond that a unique and a strong physical bow help"
+    },
+    "seoDescription": "PoE2 1.0 Ranger poison bow Pathfinder. Lightning bow to poison switch timing, ascendancy order and physical-bow gear priorities from overseas live guides and ladder aggregates.",
+    "seoTitle": "PoE2 Ranger Poison Bow Build | Pathfinder Leveling & Gear",
+    "slug": "poison-pathfinder",
+    "sources": [
+      {
+        "checkedAt": "2026-12-15",
+        "name": "ConquestCapped: Gas Arrow Pathfinder Build (updated 2026-12-11)",
+        "type": "Overseas live guide",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/gas-arrow-pathfinder-build/"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "Mobalytics: Pathfinder Poisonburst Build (updated 2026-12-09, pre-launch)",
+        "type": "Overseas guide (pre-launch)",
+        "url": "https://mobalytics.gg/poe-2/builds/pathfinder-poisonburst-build"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "poe2.mgn.gg: Most popular builds for each ascendancy as of Dec 14, 2026 (ladder aggregate)",
+        "type": "Ladder aggregate",
+        "url": "https://poe2.mgn.gg/most-popular-builds-for-each-ascendancy-as-of-dec-14-2026"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "PoE2DB (Japanese): Pathfinder",
+        "type": "Game data",
+        "url": "https://poe2db.tw/jp/Pathfinder"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "PoE2DB (Japanese): Gas Arrow",
+        "type": "Game data",
+        "url": "https://poe2db.tw/jp/Gas_Arrow"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "PoE2 Build Navi: Ascendancy list (S tier)",
+        "type": "Tier aggregate",
+        "url": "https://poe2-build-navi-jp.github.io/ascendancies/"
+      }
+    ],
+    "ssf": true,
+    "status": "verified",
+    "strengths": [
+      "In the 2026-12-14 aggregate (124,156 characters), Pathfinder had 2,658 characters (2.1%); Poisonburst Arrow 55%, Toxic Growth 54% and Gas Arrow 53% align as the mainstream. Existing ascendancy rating is S.",
+      "In 1.0 Gas Arrow explosion rose to 307-876% attack damage and base poison duration extended to 4 seconds.",
+      "High movement speed and fast clear; campaign and early maps are SSF-friendly per live guides."
+    ],
+    "updatedAt": "2026-12-15",
+    "version": "1.0",
+    "weaknesses": [
+      "Early leveling uses a lightning bow, then a passive respec into poison after the first trial.",
+      "Gas Arrow mana cost is heavy; flask and mana-on-kill sustain are required.",
+      "Poison scales from bow physical damage, so an elemental bow with higher tooltip DPS lowers damage unless Plaguefinger is worn. Late scaling depends on that unique and a strong physical bow."
+    ]
+  },
+  "related": [
+    {
+      "id": "ranger-glacial-lance-deadeye",
+      "name": "Glacial Lance Deadeye",
+      "classSlug": "ranger",
+      "slug": "glacial-lance-deadeye"
+    },
+    {
+      "id": "ranger-twister-deadeye",
+      "name": "Twister Deadeye",
+      "classSlug": "ranger",
+      "slug": "twister-deadeye"
+    },
+    {
+      "id": "ranger-ice-shot-deadeye",
+      "name": "Ice Shot Deadeye",
+      "classSlug": "ranger",
+      "slug": "ice-shot-deadeye"
+    }
+  ]
+}

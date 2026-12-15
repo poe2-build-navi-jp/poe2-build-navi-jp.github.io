@@ -99,6 +99,54 @@ try{
     checkedAt:'2026-11-16',life:statValue(result,'Life'),dps:statValue(result,'CombinedDPS'),allocated:request.allocated_nodes.length,normalPoints:normal.length,questPoints,removedForBudget,
     parsedItems:request.items.length,requirementGaps:0,connected:true,unsupportedCount:result.unsupported_modifiers.length,sourceCharacter:route.source.character,sourceCheckedAt:route.source.verifiedAt.slice(0,10)}});
  }
+ // 1.0 reference example: explicit calculation input on the 1_0 tree.
+ // Passives are allocated greedily from the class start through connected
+ // normal/notable nodes; this is a calculation example, not a sourced route.
+ for(const [presetId,weaponClass,offhandClass,supportNames] of [
+  ['ranger-ice-shot-deadeye','Bow','Quiver',['Elemental Armament I','Rapid Attacks I','Projectile Acceleration']]
+ ]){
+  const preset=presets.find(p=>p.id===presetId);
+  let request=newPlan(preset,catalog.gems);request.tree_version='1_0';request.character.level=90;request.enemy_tier='none';
+  request.socket_groups=request.socket_groups.slice(0,1);request.socket_groups[0].gems[0].level=20;
+  const main=catalog.gems.find(g=>g.skill_id===request.socket_groups[0].gems[0].skill_id);
+  for(const name of supportNames){const gem=catalog.gems.find(g=>g.name===name&&g.is_support);if(!gem||!gem.tags.some(tag=>main.tags.includes(tag)))throw Error('Support tag mismatch: '+name);request.socket_groups[0].gems.push({skill_id:gem.skill_id,level:1,quality:0});}
+  const tree10=await rpc('tree','1_0');const byId10=new Map(tree10.map(n=>[n.skill,n]));const adjacency10=new Map(tree10.map(n=>[n.skill,new Set(n.connections||[])]));for(const node of tree10)for(const next of node.connections||[])adjacency10.get(next)?.add(node.skill);
+  const start=(await rpc('calculate',request)).tree_effects.class_starts[preset.class.toLowerCase()];
+  while(request.allocated_nodes.length<100){
+   const owned=new Set([start,...request.allocated_nodes]);
+   const candidates=[...new Set([...owned].flatMap(id=>[...(adjacency10.get(id)||[])]))].map(id=>byId10.get(id)).filter(n=>n&&!owned.has(n.skill)&&(n.kind==='normal'||n.kind==='notable')&&!n.ascendancy_id&&n.stats.length).sort((a,b)=>Number(b.kind==='notable')-Number(a.kind==='notable')||a.skill-b.skill);
+   let changed=false;
+   for(const node of candidates){const next=await rpc('edit',{request,node:node.skill,mode:0,action:'allocate',quest_points:24});if(next.valid){request=applyTreeAllocation(request,next.result.allocation);changed=true;break;}}
+   if(!changed)throw Error('1.0 example needs connected passives: '+presetId+' start='+start+' allocated='+request.allocated_nodes.length+' candidates='+candidates.length);
+  }
+  const base=type=>equipment.bases.filter(b=>b.itemClass===type&&(b.requirements.level||0)<=80&&Object.values(b.requirements).every(v=>v<=90))
+   .sort((a,b)=>(b.requirements.level||0)-(a.requirements.level||0)||a.name.localeCompare(b.name,'en'))[0];
+  const requirements=[];
+  const add=(slot,type,mods)=>{const b=base(type);if(!b)throw Error('Missing base: '+type);requirements.push({slot,requirements:b.requirements});
+   request.items.push({slot,text:buildRareItem({baseId:b.id,name:'1.0参考構成の'+b.label,level:80,quality:0,modifiers:mods.map(([id,...values])=>({id,values}))},slot,equipment)});};
+  add('weapon1',weaponClass,[['physical_pct',100],['physical_flat',10,20],['attack_speed',15]]);
+  add('weapon2',offhandClass,[['physical_flat',10,20],['accuracy',200],['dex',30]]);
+  add('helmet','Helmet',[['life',100],['fire_res',40],['cold_res',30]]);
+  add('body','Body Armour',[['life',120],['cold_res',40],['lightning_res',30]]);
+  add('gloves','Gloves',[['life',80],['fire_res',30],['dex',25]]);
+  add('boots','Boots',[['life',80],['move_speed',25],['lightning_res',40]]);
+  add('ring1','Ring',[['life',70],['fire_res',30],['cold_res',30]]);
+  add('ring2','Ring',[['life',70],['lightning_res',30],['chaos_res',20]]);
+  add('amulet','Amulet',[['life',80],['str',40],['dex',25],['int',40]]);
+  add('belt','Belt',[['life',80],['str',25],['chaos_res',20]]);
+  const result=await rpc('calculate',request),gaps=await rpc('equipment-audit',{request,items:requirements});
+  if(result.item_errors?.length||gaps.length||!(statValue(result,'CombinedDPS')>0)||result.tree_effects.warnings.length)throw Error('1.0 example failed checks: '+presetId+' '+JSON.stringify({gaps,errors:result.item_errors,warnings:result.tree_effects.warnings}));
+  examples.push({id:'complete-1-0-'+presetId,preset:presetId,title:preset.name+'：1.0参考完成構成',kind:'sample',level:request.character.level,
+   source:{href:preset.path,label:preset.name+'の育成ガイド（1.0）',checkedAt:'2026-12-15'},
+   description:'主力ジェム・サポート・接続済みパッシブ100点と、使用する全装備部位を入力した正式版1.0の計算例です。公開キャラクターの装備を再現したものではありません。',
+   omissions:['装備は明示した数値の仮レア装備です。ゲーム内の取得性・相場・最適性・ボス撃破を実証した完成ビルドではありません。',
+    'パッシブは1.0ツリー上で接続済みの経路を計算用に確保したもので、特定の公開キャラクターや実走ガイドの経路を再現していません。育成ガイドの必須パッシブと取得順を優先してください。',
+    '付与スキルなど一部のパッシブ効果は計算未対応です。取り込み後の「計算の確認事項」で確認してください。',
+    'メインスキルの参考計算であり、実戦の総ダメージ・耐久・強さを保証しません。'],
+   saved:cleanSave(presetId,request,null,24),verification:{inputComplete:true,gameplayVerified:false,engine:catalog.runtime.release,data:catalog.runtime.dataVersion,treeVersion:'1_0',
+    checkedAt:'2026-12-15',life:statValue(result,'Life'),dps:statValue(result,'CombinedDPS'),allocated:request.allocated_nodes.length,normalPoints:request.allocated_nodes.length,questPoints:24,
+    parsedItems:request.items.length,requirementGaps:0,connected:true,unsupportedCount:result.unsupported_modifiers.length}});
+ }
  for(const record of records.records){
   const preset=presets.find(p=>p.id===record.preset),request=newPlan(preset,catalog.gems);request.character.level=record.level||80;request.socket_groups=[];
   request.enemy_tier='none';

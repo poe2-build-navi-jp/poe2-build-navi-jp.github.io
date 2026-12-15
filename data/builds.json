@@ -8627,5 +8627,1087 @@
         "summary": "新規追加しました。海外実走ガイドとラダー集計をもとに整理し、サイクロンは変種として併記しています。"
       }
     ]
+  },
+  {
+    "ascendancy": "タイタン",
+    "audience": "近接の重い一撃と耐久でキャンペーンからマップまで進めたい人。必須ユニークなしで始めたい人",
+    "beginnerRating": 4,
+    "bossRating": 4,
+    "budget": "固定価格なし",
+    "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "新規追加しました。海外実走ガイドとラダー集計をもとに整理し、ガイド間で食い違う取得順は採用した出典を明記しています。"
+      }
+    ],
+    "className": "ウォリアー",
+    "classSlug": "warrior",
+    "damageRating": 4,
+    "defenseRating": 4,
+    "difficulty": "中（2ボタン連携とマナ管理、Lv41で主力切替）",
+    "gearPriorities": [
+      "両手メイス：物理ダメージ増加 → 固定物理ダメージ → 近接スキルレベル → 攻撃速度",
+      "防具全般：ライフ → アーマー → 耐性（Lv65までに火・冷気・雷75％目安）",
+      "ブーツ：移動速度 → ライフ → 耐性",
+      "手袋・指輪：マナリーチ1つ（Lv21〜）→ ライフ → 耐性。Blood Magic後はライフリーチ",
+      "ジュエル：近接ダメージ → アーマー → 効果範囲"
+    ],
+    "id": "warrior-slam-titan",
+    "leagueStarter": true,
+    "levelingStages": [
+      {
+        "caution": "ローリングスラムの1打目直後にボーンシャッターを入れる連携が型です。マナが尽きたらマナコストのないMace Strikeでつなぎます。",
+        "gearPriority": "両手メイスの物理ダメージが最優先。その他はライフ・アーマー・耐性、ブーツは移動速度。",
+        "label": "Lv1〜10",
+        "mainSkill": "ローリングスラム（Rolling Slam）1打目→ボーンシャッター（Boneshatter）。ボスはアースクエイク（Earthquake）",
+        "nowActions": [
+          "連携の入りを覚える",
+          "両手メイスを更新する",
+          "マナ対策を用意する"
+        ],
+        "passivePriority": "Lv1〜15の目安としてBrutal、Smash、Sturdy Metal、Relentless、Devastation方向（近接ダメージ・スタン・アーマー）。",
+        "replaceGear": "物理ダメージの低い両手メイスを優先して交換。",
+        "supports": "ボーンシャッターにImpact Shockwave。インファーナルクライ（Infernal Cry）はLv6から。マナが厳しい場合はEfficiency Iを入れる案が実走ガイドにあります。常時効果はHerald of Ash。",
+        "transitionCondition": "Lv11到達。1打目→ボーンシャッターの連携が安定していること。"
+      },
+      {
+        "caution": "ボスはアースクエイクを敷いて更新し、ヘビースタン可能になったらボーンシャッターを入れる回しです。",
+        "gearPriority": "両手メイスの物理ダメージ増加・固定物理ダメージ・近接スキルレベル。指輪は最大マナ・マナ回復も候補。",
+        "label": "Lv11〜20",
+        "mainSkill": "ローリングスラム（Rolling Slam）＋ボーンシャッター（Boneshatter）、Lv16からアースクエイク（Earthquake）が集団処理の主力",
+        "nowActions": [
+          "Lv16でアースクエイクへ移る",
+          "メイスを更新する",
+          "耐性を整える"
+        ],
+        "passivePriority": "Lv16〜40の目安としてSingular Purpose、Shockwaves、Aftershocks、Crushing Verdict、Behemoth、Impact Force方向（両手ダメージと余震）。",
+        "replaceGear": "物理ダメージの低いメイスと、ライフ・耐性のない防具を交換。",
+        "supports": "アースクエイクにもマナが厳しければEfficiency I。インファーナルクライはジェムレベルを低く保つとマナコストを抑えられます。",
+        "transitionCondition": "Lv21到達。アースクエイクで集団処理できていること。"
+      },
+      {
+        "caution": "アセンダンシー取得順はガイドで食い違います。Mobalyticsは巨大な姿と大地を破壊するものを核とし、先祖による強化はマップ入り後に振り替えるとします。本ページはRaidDexの順に統一し、食い違いはここに明記します。",
+        "gearPriority": "Lv21から手袋か指輪にマナリーチを1つ付けるとマナが安定します。メイスの物理ダメージは継続して最優先。",
+        "label": "Lv21〜30",
+        "mainSkill": "アースクエイク（Earthquake）＋リープスラム（Leap Slam、Lv22〜）＋ボーンシャッター（Boneshatter）",
+        "nowActions": [
+          "試練を済ませる",
+          "マナリーチを付ける",
+          "メイスを更新する"
+        ],
+        "passivePriority": "1回目の試練後はアセンダンシー取得開始。本ページはRaidDexの順（大地を破壊するもの（Earthbreaker）→先祖による強化（Ancestral Empowerment）→Colossal Capacity＋巨大な姿（Hulking Form））を採用します。振り直し不要な順として提示されているためです。",
+        "replaceGear": "マナリーチのない構成を見直す。弱いメイスを交換。",
+        "supports": "リープスラムにCraterを付けるとボス戦で亀裂を敷き、ローリングスラムで起爆できます（実走ガイド）。",
+        "transitionCondition": "Lv31到達。試練を済ませ、マナリーチを確保していること。"
+      },
+      {
+        "caution": "実走報告では、スラム系クラスター2つを取るLv35〜40前にサンダーへ乗り換えると感触が悪いと指摘されています。別系統としてシールドウォール（Shield Wall）でLv40前後まで進めてから乗り換える実走例もありますが、本ページはスラム継続の経路を正とします。",
+        "gearPriority": "両手メイスの物理ダメージと近接スキルレベル。ライフ・アーマー・耐性を並行して伸ばします。",
+        "label": "Lv31〜40",
+        "mainSkill": "アースクエイク（Earthquake）＋リープスラム（Leap Slam）＋ボーンシャッター（Boneshatter）。サンダー（Sunder）はLv31から使用可能だが主力切替はLv41",
+        "nowActions": [
+          "Lv41切替まで我慢する",
+          "2回目の試練を済ませる",
+          "メイスを更新する"
+        ],
+        "passivePriority": "2回目の試練で先祖による強化（Ancestral Empowerment）。パッシブは余震確率と両手ダメージを伸ばします。",
+        "replaceGear": "物理ダメージの低いメイスを交換。",
+        "supports": "スタンピード（Stampede）はAct3以降へ切り替える実走ガイド（Mobalytics）もあります。本ページはRaidDexのLv41切替に統一し、スタンピードにはRapid Attacks IIではなくHeavy Swingを付ける1.0対応を採用します（攻撃速度はスタンピードに影響しなくなりました）。",
+        "transitionCondition": "Lv41到達。スラム系クラスターを取得し、主力切替の準備ができていること。"
+      },
+      {
+        "caution": "フォージハンマーは1.0.0b修正後の前提で、ボスへの追加火力として扱います。手順が多いと感じる場合はフォージハンマーを省いてもサンダー主体で進められます。",
+        "gearPriority": "両手メイスの物理ダメージが最優先。Lv65までに火・冷気・雷耐性75％を目安にします。",
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "サンダー（Sunder）＋スタンピード（Stampede）＋インファーナルクライ（Infernal Cry）。ボスはフォージハンマー（Forge Hammer、Lv43〜）をインファーナルクライで起爆し、ハンマーオブゴッド（Hammer of the Gods、Lv52〜）",
+        "nowActions": [
+          "Lv41で主力へ切り替える",
+          "耐性75％を目指す",
+          "キャンペーンを終える"
+        ],
+        "passivePriority": "Lv41〜65の目安としてPrism Guard、Clawed Hammer、Groundbreaking、Split the Earth、Skullcrusher、Giants Bellow、Polished Iron方向（余震確率とヘビースタン中の敵へのダメージ）。",
+        "replaceGear": "耐性の低い防具と弱いメイスを交換。",
+        "supports": "Lv45からサンダーとスタンピードにEfficiency II。フォージハンマーにはRageforged IIとElemental Penetrationを使う1.0対応が実走ガイドにあります。常時効果にOverwhelming Presence（Lv41〜）を追加。",
+        "transitionCondition": "キャンペーン終了。耐性とメイスが初期マップ水準に達していること。"
+      },
+      {
+        "caution": "1.0.0b修正前のフォージハンマー動画は火力を過大に見せます。修正後の前提で装備投資を判断してください。",
+        "gearPriority": "メイスの物理ダメージと近接スキルレベル。必須ユニークはなくレア装備で進められます。",
+        "label": "Mapping開始",
+        "mainSkill": "サンダー（Sunder）で周回。単体はアースシャッター（Earthshatter）を使う実走例、またはフォージハンマー（Forge Hammer）＋ハンマーオブゴッド（Hammer of the Gods）",
+        "nowActions": [
+          "初期マップを回る",
+          "余震確率を積む",
+          "メイスを伸ばす"
+        ],
+        "passivePriority": "余震確率を優先し、アーマーブレイク系は1.0の再設計を受けて後回しにする実走ガイドの整理を採用します。",
+        "replaceGear": "ライフ・耐性の低い防具を交換。",
+        "supports": "アースシャッターは自分の近くに狙うと柱がボスに集中します（実走報告）。余震確率はツリーと大地を破壊するもの、Aftershock IIで積み上げます。",
+        "transitionCondition": "初期マップを安定して回れていること。"
+      },
+      {
+        "caution": "Blood Magic移行後はスキルがライフを消費します。ライフリーチなしで移行しないでください。",
+        "gearPriority": "Lv75前後でBlood Magicへ移る場合は、先に手袋か指輪のライフリーチを確保します。ジュエルは近接ダメージ・アーマー・効果範囲。",
+        "label": "Early Endgame",
+        "mainSkill": "サンダー（Sunder）＋スタンピード（Stampede）＋フォージハンマー（Forge Hammer）＋ハンマーオブゴッド（Hammer of the Gods）",
+        "nowActions": [
+          "ライフリーチを確保する",
+          "余震確率を伸ばす",
+          "耐性を維持する"
+        ],
+        "passivePriority": "Lv66〜100の目安としてChannelled Heritage、Guided Hand、Made to Last、Tempered Defences、Blood Magic、Goring、Breaking Blows方向。",
+        "replaceGear": "マナリーチをライフリーチへ切り替える（Blood Magic移行時）。",
+        "supports": "余震確率はツリー143％＋大地を破壊するものとAftershock IIで70％、合計200％超が可能と実走ガイドにあります。先祖による強化とFist of War IIIの組み合わせも同ガイドの核です。",
+        "transitionCondition": "赤マップを回れ、Blood Magic移行の条件を満たしていること。"
+      },
+      {
+        "caution": "完成形の数値目標は実走ガイドで固定されていないため、価格や到達Tierを断定しません。原典の更新を確認しながら進めてください。",
+        "gearPriority": "完成形も必須ユニークなしで、メイスのスキルレベルと攻撃速度、ライフ・アーマー・耐性を伸ばし続けます。混沌耐性は後回しになりがちなので、付いたら拾います。",
+        "label": "Endgame完成",
+        "mainSkill": "サンダー（Sunder）＋スタンピード（Stampede）＋フォージハンマー（Forge Hammer）＋ハンマーオブゴッド（Hammer of the Gods）",
+        "nowActions": [
+          "メイスを伸ばす",
+          "原典の更新を追う",
+          "無理な投資を避ける"
+        ],
+        "passivePriority": "筋力を積む場合はGiant's Bloodで両手メイス＋盾の形も選択肢です。スタンが気になる場合はUnwavering Stanceが1ポイント圏内とされています。",
+        "replaceGear": "数値の低い装備から交換。",
+        "supports": "リネージサポートZerphi's Infamyをハンマーオブゴッドに入れると、ヘビースタンなしでも発動しやすくする案が実走ガイドにあります。アミュレットの油注ぎはAccelerationが候補です。",
+        "transitionCondition": "完成形の装備目標が原典で確認できたら本ページを更新します。"
+      }
+    ],
+    "mainSkill": "サンダー（Sunder）＋スタンピード（Stampede）",
+    "mappingRating": 4,
+    "name": "スラム・タイタン",
+    "ratingEvidence": {
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": true,
+          "moderateOperation": true,
+          "noDodgeRequirement": false,
+          "ssfConfirmed": true
+        },
+        "note": "Lv1主力、2ボタン運用、SSF適性は確認できました。近接運用のため安全な立ち回りは含めません。アセンダンシー取得順はガイド間で食い違い、本ページはRaidDexの順を採用しています。",
+        "score": 4,
+        "verifiedChecks": {
+          "earlyMainSkill": {
+            "basis": "ローリングスラムとボーンシャッターはLv1から使用（実走ガイド）",
+            "source": "https://raiddex.com/en/path-of-exile-2/builds/slam-titan"
+          },
+          "moderateOperation": {
+            "basis": "Act1〜2は2ボタン運用で、狙いを付けなくても集団に当たると実走ガイドに明記",
+            "source": "https://raiddex.com/en/path-of-exile-2/builds/slam-titan"
+          },
+          "ssfConfirmed": {
+            "basis": "自力装備でキャンペーン可能、必須ユニークなし、トレードなしでも進められると実走ガイドに明記",
+            "source": "https://mobalytics.gg/poe-2/builds/slam-warrior-leveling-build"
+          }
+        }
+      },
+      "boss": {
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "開始初日のArbiter of Divinity撃破報告がありますが、1.0.0b修正後の火力で保守的に評価します。",
+        "quote": "S Tier",
+        "score": 4,
+        "source": "https://poe2.mgn.gg/warrior-builds-for-1-0",
+        "sourceName": "poe2.mgn.gg: Warrior Builds for 1.0"
+      },
+      "checkedAt": "2026-12-15",
+      "damage": {
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "S評価とラダー主流、開始2日目のTier15到達を根拠にします。1.0.0bで一部火力が修正されたため最上級にはしません。",
+        "quote": "S Tier",
+        "score": 4,
+        "source": "https://poe2-build-navi-jp.github.io/ascendancies/",
+        "sourceName": "PoE2ビルドナビ: アセンダンシー一覧"
+      },
+      "defense": {
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "アーマーとライフを土台にする耐久型と実走ガイドで一致します。近接運用の被弾はあるため最上級にはしません。",
+        "quote": "S Tier",
+        "score": 4,
+        "source": "https://raiddex.com/en/path-of-exile-2/builds/slam-titan",
+        "sourceName": "RaidDex: Slam Titan"
+      },
+      "mapping": {
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "周回の速さとラダー採用率（サンダー60％）を根拠にします。",
+        "quote": "Sunder 60%",
+        "score": 4,
+        "source": "https://poe2.mgn.gg/most-popular-builds-for-each-ascendancy-as-of-dec-14-2026",
+        "sourceName": "poe2.mgn.gg: ラダー集計"
+      }
+    },
+    "reviewedFacts": {
+      "checkedAt": "2026-12-15",
+      "difficulty": "中（2ボタン連携とマナ管理、Lv41で主力切替。乗り換えを早めると感触が悪い）",
+      "gearDependence": "必須ユニークなし。両手メイスの物理ダメージが土台",
+      "operation": "中（集団は突進→起爆→主力、ボスは設置→起爆→大技の手順）",
+      "source": "https://raiddex.com/en/path-of-exile-2/builds/slam-titan",
+      "ssfNote": "自力装備でキャンペーン可能と実走ガイドに明記。トレードなしでは強いメイスの入手に時間がかかります"
+    },
+    "seoDescription": "PoE2 1.0のウォリアー、スラム型タイタン。ローリングスラムからサンダーへの乗り換え時期、アセンダンシー取得順、両手メイスの装備優先度を、海外実走ガイドとラダー集計をもとに整理。1.0.0b修正後の前提で書いています。",
+    "seoTitle": "PoE2 ウォリアー スラム ビルド｜タイタン育成・両手メイス装備",
+    "slug": "slam-titan",
+    "sources": [
+      {
+        "checkedAt": "2026-12-15",
+        "name": "Mobalytics: Slam Titan (Leveling & Endgame)（2026年12月14日更新）",
+        "type": "海外実走ガイド",
+        "url": "https://mobalytics.gg/poe-2/builds/slam-warrior-leveling-build"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "RaidDex: Slam Titan Build（2026年12月14日更新）",
+        "type": "海外実走ガイド",
+        "url": "https://raiddex.com/en/path-of-exile-2/builds/slam-titan"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "poe2.mgn.gg: Warrior Builds for 1.0（Carnarius実走報告）",
+        "type": "実走報告・二次資料",
+        "url": "https://poe2.mgn.gg/warrior-builds-for-1-0"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "poe2.mgn.gg: Most popular builds for each ascendancy as of Dec 14, 2026（ラダー集計）",
+        "type": "ラダー集計・二次資料",
+        "url": "https://poe2.mgn.gg/most-popular-builds-for-each-ascendancy-as-of-dec-14-2026"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "GGG公式: 1.0.0bパッチノート（フォージハンマー修正）",
+        "type": "公式パッチノート",
+        "url": "https://pathofexile2.com/community/post/8957"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "PoE2DB日本語版: タイタン",
+        "type": "ゲームデータ",
+        "url": "https://poe2db.tw/jp/Titan"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "PoE2ビルドナビ: アセンダンシー一覧（S評価）",
+        "type": "Tier集計",
+        "url": "https://poe2-build-navi-jp.github.io/ascendancies/"
+      }
+    ],
+    "ssf": true,
+    "status": "verified",
+    "strengths": [
+      "2026年12月14日集計（124,156キャラ）でタイタンは3,113キャラ（2.5％）、主流スキルはサンダー60％、フォージハンマー51％、アースシャッター22％と報じられています。既存のアセンダンシー評価はSです。",
+      "実走報告では開始2日目（12月13日）にTier15マップ到達が確認されています。自力装備でキャンペーンを進められ、必須ユニークはありません。",
+      "アーマーとライフを土台にするため耐久が高く、範囲攻撃で集団をまとめて処理できます。"
+    ],
+    "updatedAt": "2026-12-15",
+    "version": "1.0",
+    "weaknesses": [
+      "近接運用のため敵の真ん中に入る必要があり、マナコストも重めです。マナ対策を怠ると攻撃が止まります。",
+      "フォージハンマーは1.0.0b（2026年12月14日）で亀裂の余震の不具合が修正され、修正前の動画ほどの火力は出ません。ラダー集計の使用率51％は修正前の数字です。",
+      "スラム系クラスターを取るLv35〜40前にサンダーへ乗り換えると感触が悪いという実走指摘があり、乗り換え時期を守る必要があります。"
+    ]
+  },
+  {
+    "ascendancy": "パスファインダー",
+    "audience": "速い周回と毒の連鎖を楽しみたい人。序盤の乗り換えとマナ対策の段取りを受け入れられる人",
+    "beginnerRating": 2,
+    "bossRating": 4,
+    "budget": "固定価格なし",
+    "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "新規追加しました。海外実走ガイドとラダー集計をもとに整理し、ガイド間で食い違う乗り換え時期は採用した出典を明記しています。"
+      }
+    ],
+    "className": "レンジャー",
+    "classSlug": "ranger",
+    "damageRating": 4,
+    "defenseRating": 3,
+    "difficulty": "中（試練後の乗り換えと振り直し、マナコスト対策、ボス手順）",
+    "gearPriorities": [
+      "弓：物理ダメージ → 混沌ダメージ → 攻撃速度（Plaguefinger着用時は元素の固定ダメージも有効）",
+      "防具：回避＋ライフ＋耐性 → 後半は回避／ES複合",
+      "ブーツ：移動速度 → ライフ → 耐性",
+      "マナ対策：マナフラスコ → 弓・矢筒のキル時マナ回復 → Sapphire Jewelのキル時マナ回復",
+      "ユニーク候補：Plaguefinger、Slivertongue、Voltaxic Rift（必須ではない）"
+    ],
+    "id": "ranger-poison-pathfinder",
+    "leagueStarter": true,
+    "levelingStages": [
+      {
+        "caution": "毒弓への乗り換えは最初の試練後です。序盤から毒に寄せないのが採用した実走ガイドの経路です。",
+        "gearPriority": "弓の物理ダメージを優先。防具は回避＋ライフ＋耐性、ブーツは移動速度。",
+        "label": "Lv1〜10",
+        "mainSkill": "ライトニングロッド（Lightning Rod）→ライトニングアロー（Lightning Arrow）の雷弓。補助にフロストボム（Frost Bomb）",
+        "nowActions": [
+          "雷弓で進める",
+          "弓の物理ダメージを更新する",
+          "移動速度付きブーツを探す"
+        ],
+        "passivePriority": "キャンペーン中はレンジャー開始地点付近の弓・物理ダメージノータブル（Honed Instincts、Vile Wounds、Primal Sundering方向）。",
+        "replaceGear": "物理ダメージの低い弓を優先して交換。",
+        "supports": "フロストボムで露出を付けます。Herald of Thunder取得後はStormcaller Arrowを追加する実走ガイドの整理です（取得レベルはガイドに明記がないため、入手次第追加します）。",
+        "transitionCondition": "Lv11到達。雷弓で安定して進めていること。"
+      },
+      {
+        "caution": "乗り換え時期はガイドで差があります。Lv14でポイズンバーストアローへ切り替える整理もありますが、本ページはConquestCappedの「最初の試練後に乗り換え」に統一します。",
+        "gearPriority": "弓は物理・混沌ダメージを優先（表示DPSが低く見えても物理を取る）。防具は回避＋ライフ＋耐性にライフ回復を少し。",
+        "label": "Lv11〜20",
+        "mainSkill": "ライトニングアロー（Lightning Arrow）＋ライトニングロッド（Lightning Rod）を継続し、最初の試練後にガスアロー（Gas Arrow）＋Toxic Growthへ乗り換え",
+        "nowActions": [
+          "試練を済ませる",
+          "パッシブを振り直す",
+          "物理弓を確保する"
+        ],
+        "passivePriority": "最初の試練（Act2）で圧倒する毒物（Overwhelming Toxicity）を取り、パッシブを振り直して毒クラスター（Escalating Toxins、Stacking Toxins、Lasting Toxins、Crippling Toxins、Building Toxins方向）へ移ります。",
+        "replaceGear": "元素ダメージ中心の弓を物理弓へ交換。",
+        "supports": "乗り換え後はガスアローで毒の雲を敷き、Toxic Growthの莢を雲の中で破裂させます。ガスアローにMultishot Iを付けると毒スタックを複数付けられます。",
+        "transitionCondition": "最初の試練を済ませ、毒弓へ乗り換えていること。"
+      },
+      {
+        "caution": "ガスアローのマナコストが重い段階です。マナが尽きて攻撃が止まる場合はフラスコと装備を見直します。",
+        "gearPriority": "弓の物理ダメージ更新を継続。Tribal Bowは付けられる毒が1つ増えるベースとして挙げられています。",
+        "label": "Lv21〜30",
+        "mainSkill": "ガスアロー（Gas Arrow）＋Toxic Growth",
+        "nowActions": [
+          "回しを覚える",
+          "マナ対策を整える",
+          "弓を更新する"
+        ],
+        "passivePriority": "毒クラスターを伸ばします。アセンダンシー2番目はPath Seeker（採用した実走ガイドの順）。取得時期の明記はないため、試練の進行に合わせて取ります。",
+        "replaceGear": "物理ダメージの低い弓と、ライフ・耐性のない防具を交換。",
+        "supports": "ガスアローの雲を維持し、Toxic Growthで莢を破裂させる回しです。マナ対策として良いマナフラスコを用意します。",
+        "transitionCondition": "Lv31到達。雲→破裂の回しとマナが安定していること。"
+      },
+      {
+        "caution": "毒の持続時間が短くなる圧倒する毒物の代償は、Toxic Growthの回しで補う前提です。雲の外で戦うと火力が落ちます。",
+        "gearPriority": "弓の物理ダメージ、防具は回避＋ライフ＋耐性。キル時マナ回復を弓か矢筒に付けられると安定します。",
+        "label": "Lv31〜40",
+        "mainSkill": "ガスアロー（Gas Arrow）＋Toxic Growth。ボスはVine ArrowとDespairを加える形が目標",
+        "nowActions": [
+          "ボス手順を覚える",
+          "キル時マナ回復を探す",
+          "弓を更新する"
+        ],
+        "passivePriority": "アセンダンシー3番目は容赦ない追跡（Relentless Pursuit、減速無効）。2番目をAcidic Concoctionにするガイドもありますが、本ページはConquestCappedの順に統一します。短剣系統は別ビルドとして扱い、ここでは採用しません。",
+        "replaceGear": "耐性の低い防具を交換。",
+        "supports": "ボス手順の目標形は、戦闘前にVine Arrow、ボス出現時にDespair、ガスアローを維持してToxic Growthを連射する形です（実走ガイド）。各スキルの取得レベルはガイドに明記がないため、入手次第追加します。",
+        "transitionCondition": "Lv41到達。ボス手順の形ができていること。"
+      },
+      {
+        "caution": "後半の伸びは強い物理弓とPlaguefingerの有無で変わります。価格は変動するため固定表記しません。",
+        "gearPriority": "防具は回避＋ライフ＋耐性から、後半は回避／ES複合へ移行します。弓の物理ダメージは継続して最優先。",
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "ガスアロー（Gas Arrow）＋Toxic Growth＋Vine Arrow",
+        "nowActions": [
+          "キャンペーンを終える",
+          "回避／ES複合へ移る準備をする",
+          "弓を伸ばす"
+        ],
+        "passivePriority": "アセンダンシー4番目はRunning Assault（スキル使用中の移動ペナルティ軽減とヘビースタン回避）。パッシブは毒と回避・防御を並行して伸ばします。",
+        "replaceGear": "ライフ・耐性の低い防具を交換。",
+        "supports": "Herald of Plagueは倒した敵の毒を広げる常時効果として後半の周回を支えます。",
+        "transitionCondition": "キャンペーン終了。マナ対策と耐性が初期マップ水準に達していること。"
+      },
+      {
+        "caution": "キャンペーンと初期マップはSSF可と明記されていますが、その先はPlaguefingerと強い物理弓が大きな助けになるとされています。",
+        "gearPriority": "回避／ES複合防具、弓か矢筒のキル時マナ回復、Sapphire Jewelの「キル時マナ2％回復」がマナ対策として挙げられています。",
+        "label": "Mapping開始",
+        "mainSkill": "周回はポイズンバーストアロー（Poisonburst Arrow）＋Herald of Plague＋Bursting Plague。レア・ボスはガスアロー（Gas Arrow）＋Toxic Growth＋Vine Arrow＋Despair",
+        "nowActions": [
+          "初期マップを回る",
+          "マナ対策を完成させる",
+          "弓を伸ばす"
+        ],
+        "passivePriority": "マップでは回避・防御ノータブル（Beastial Skin、Escape Velocity、Enhanced Reflexes方向）を追加します。属性はジェム・装備に必要な分を確保し、残りは筋力でライフを伸ばす整理です。",
+        "replaceGear": "ライフ・耐性の低い防具を交換。",
+        "supports": "マップではポイズンバーストアローが集団処理の主力に替わり、ガスアローとToxic Growthはボス用に残ります（実走ガイド）。",
+        "transitionCondition": "初期マップを安定して回れていること。"
+      },
+      {
+        "caution": "Mobalytics版は開始前更新です。ConquestCapped版（12月11日更新）と食い違う点は、後者を正とします。",
+        "gearPriority": "ユニーク候補はPlaguefinger、Slivertongue、Voltaxic Rift。Plaguefinger着用時は元素の固定ダメージも毒の素になるため、装備の見方が変わります。",
+        "label": "Early Endgame",
+        "mainSkill": "ポイズンバーストアロー（Poisonburst Arrow）＋Toxic Growth＋ガスアロー（Gas Arrow）＋Vine Arrow",
+        "nowActions": [
+          "ユニーク候補を比較する",
+          "武器セット運用を試す",
+          "原典の更新を追う"
+        ],
+        "passivePriority": "防御が不足する場合はSustainable Practices（回避力の60％が元素ダメージ軽減も付与）や、Path Seeker経由のES寄せも選択肢として挙げられています。",
+        "replaceGear": "Plaguefinger入手時は固定ダメージの装備を優先して見直す。",
+        "supports": "Mobalyticsの構成（2026年12月9日更新＝開始前）では、Wind Dancer（武器セット1）とMirage Archer＋Toxic Growth（武器セット2）、Ghost Danceを併用します。開始前更新のため、現行の感触は原典の更新で確認してください。",
+        "transitionCondition": "赤マップを回れていること。"
+      },
+      {
+        "caution": "Endgame完成形は2026年12月15日時点で開始前ガイドが材料の中心です。価格や到達Tierを断定しません。",
+        "gearPriority": "エンドゲームジュエル候補はMegalomaniac、Heart of the Well、From Nothing。全スキル使用にはUnset Ringとスピリット付き装備1か所が必要です（開始前ガイド）。",
+        "label": "Endgame完成",
+        "mainSkill": "ポイズンバーストアロー（Poisonburst Arrow）＋Herald of Plague＋Herald of Bloodの連鎖（MobalyticsのUltra Endgame形）",
+        "nowActions": [
+          "原典の更新を追う",
+          "弓を伸ばす",
+          "無理な投資を避ける"
+        ],
+        "passivePriority": "完成形のパッシブは開始前ガイドのプランナー依存のため、必須指定はしません。アミュレットの油注ぎSubterfuge Maskと、スピリット確保が前提として挙げられています。",
+        "replaceGear": "数値の低い装備から交換。",
+        "supports": "Poison III＋Bursting Plague＋Bleed IIIでHerald of Bloodの連鎖を起こす仕組みが開始前ガイドにあります。完成形として断定せず、原典の1.0更新後の確認が必要です。",
+        "transitionCondition": "完成形が1.0実走材料で確認できたら本ページを更新します。"
+      }
+    ],
+    "mainSkill": "ポイズンバーストアロー（Poisonburst Arrow）＋ガスアロー（Gas Arrow）＋Toxic Growth",
+    "mappingRating": 5,
+    "name": "毒弓パスファインダー",
+    "ratingEvidence": {
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": false,
+          "moderateOperation": false,
+          "noDodgeRequirement": false,
+          "ssfConfirmed": true
+        },
+        "note": "SSF適性は確認できました。主力は試練後の乗り換えで、ボス手順とマナ管理もあるため、序盤主力・操作の簡単さ・安全な立ち回りは含めません。乗り換え時期とアセンダンシー2番目はガイド間で食い違い、本ページはConquestCappedに統一しています。",
+        "score": 2,
+        "verifiedChecks": {
+          "ssfConfirmed": {
+            "basis": "キャンペーンと初期マップはSSF可と実走ガイドに明記",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/gas-arrow-pathfinder-build/"
+          }
+        }
+      },
+      "boss": {
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "雲の中で莢を破裂させるボス手順が実走ガイドで整理されています。完成形は開始前ガイド依存のため保守的に評価します。",
+        "quote": "S Tier",
+        "score": 4,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/gas-arrow-pathfinder-build/",
+        "sourceName": "ConquestCapped: Gas Arrow Pathfinder"
+      },
+      "checkedAt": "2026-12-15",
+      "damage": {
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "S評価と1.0のガスアロー強化、ラダー主流の一致を根拠にします。後半は装備依存のため最上級にはしません。",
+        "quote": "S Tier",
+        "score": 4,
+        "source": "https://poe2-build-navi-jp.github.io/ascendancies/",
+        "sourceName": "PoE2ビルドナビ: アセンダンシー一覧"
+      },
+      "defense": {
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "回避から回避／ES複合へ移る型で、減速無効と移動面の強みはありますが、耐久自体は中位で評価します。",
+        "quote": "S Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/gas-arrow-pathfinder-build/",
+        "sourceName": "ConquestCapped: Gas Arrow Pathfinder"
+      },
+      "mapping": {
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "周回の速さは複数ガイドで一致し、ラダーでも毒3スキルが53〜55％で主流です。",
+        "quote": "Poisonburst Arrow 55%",
+        "score": 5,
+        "source": "https://poe2.mgn.gg/most-popular-builds-for-each-ascendancy-as-of-dec-14-2026",
+        "sourceName": "poe2.mgn.gg: ラダー集計"
+      }
+    },
+    "reviewedFacts": {
+      "checkedAt": "2026-12-15",
+      "difficulty": "中（試練後の乗り換えと振り直し、マナコスト対策、ボス手順）",
+      "gearDependence": "必須ユニークなし。弓の物理ダメージが土台で、後半はPlaguefingerと強い物理弓で伸びが変わる",
+      "operation": "周回は少なめ（主力連射と毒の拡散）、ボスは設置→呪い→雲維持→連射の手順",
+      "source": "https://conquestcapped.com/guides/path-of-exile-2/gas-arrow-pathfinder-build/",
+      "ssfNote": "キャンペーンと初期マップはSSF可と実走ガイドに明記。その先はユニークと強い物理弓が助けになるとされています"
+    },
+    "seoDescription": "PoE2 1.0のレンジャー、毒弓型パスファインダー。雷弓から毒弓への乗り換え時期、アセンダンシー取得順、弓の物理ダメージを軸にした装備優先度を、海外実走ガイドとラダー集計をもとに整理。",
+    "seoTitle": "PoE2 レンジャー 毒弓 ビルド｜パスファインダー育成・装備",
+    "slug": "poison-pathfinder",
+    "sources": [
+      {
+        "checkedAt": "2026-12-15",
+        "name": "ConquestCapped: Gas Arrow Pathfinder Build（2026年12月11日更新）",
+        "type": "海外実走ガイド",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/gas-arrow-pathfinder-build/"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "Mobalytics: Pathfinder Poisonburst Build（2026年12月9日更新＝開始前）",
+        "type": "海外ガイド（開始前）",
+        "url": "https://mobalytics.gg/poe-2/builds/pathfinder-poisonburst-build"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "poe2.mgn.gg: Most popular builds for each ascendancy as of Dec 14, 2026（ラダー集計）",
+        "type": "ラダー集計・二次資料",
+        "url": "https://poe2.mgn.gg/most-popular-builds-for-each-ascendancy-as-of-dec-14-2026"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "PoE2DB日本語版: パスファインダー",
+        "type": "ゲームデータ",
+        "url": "https://poe2db.tw/jp/Pathfinder"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "PoE2DB日本語版: ガスアロー",
+        "type": "ゲームデータ",
+        "url": "https://poe2db.tw/jp/Gas_Arrow"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "PoE2ビルドナビ: アセンダンシー一覧（S評価）",
+        "type": "Tier集計",
+        "url": "https://poe2-build-navi-jp.github.io/ascendancies/"
+      }
+    ],
+    "ssf": true,
+    "status": "verified",
+    "strengths": [
+      "2026年12月14日集計（124,156キャラ）でパスファインダーは2,658キャラ（2.1％）、主流スキルはポイズンバーストアロー55％、Toxic Growth54％、ガスアロー53％と毒3スキルがそろっています。既存のアセンダンシー評価はSです。",
+      "1.0でガスアローの爆発が307〜876％攻撃ダメージへ大幅強化され、毒の基礎持続時間も4秒に伸びました。",
+      "移動速度が高く周回が速い構成で、キャンペーンと初期マップはSSFでも進められると実走ガイドに明記されています。"
+    ],
+    "updatedAt": "2026-12-15",
+    "version": "1.0",
+    "weaknesses": [
+      "序盤は雷弓で育て、最初の試練後にパッシブを振り直して毒弓へ乗り換える段取りが必要です。",
+      "ガスアローのマナコストが重く、マナフラスコやキル時マナ回復の対策が要ります。",
+      "毒は弓の物理ダメージが素になるため、表示DPSが高く見える元素弓に替えると火力が落ちます（Plaguefinger着用時は例外）。後半は同ユニークや強い物理弓の有無で伸びが変わります。"
+    ]
+  },
+  {
+    "id": "huntress-lightning-spear-amazon",
+    "slug": "lightning-spear-amazon",
+    "classSlug": "huntress",
+    "name": "ライトニングスピア・アマゾン",
+    "seoTitle": "PoE2 ハントレス ライトニングスピア ビルド｜アマゾン育成・装備",
+    "seoDescription": "PoE2 1.0のハントレス、アマゾンのライトニングスピア型。Lv6から主力を使い、ストームランスとエクスプローシブスピアの起爆でボスを処理する育成と装備優先度を、海外実走ガイドとラダー集計をもとに整理。1.0のツリーは未確定でガイド更新待ちです。",
+    "className": "ハントレス",
+    "ascendancy": "アマゾン",
+    "version": "1.0",
+    "updatedAt": "2026-12-15",
+    "status": "verified",
+    "mainSkill": "ライトニングスピア（Lightning Spear）＋ストームランス（Storm Lance）",
+    "beginnerRating": 2,
+    "damageRating": 4,
+    "defenseRating": 2,
+    "mappingRating": 4,
+    "bossRating": 3,
+    "difficulty": "中（周回とボスで使うスキルが分かれ、命中力の確保が必要）",
+    "budget": "固定価格なし",
+    "leagueStarter": true,
+    "ssf": false,
+    "strengths": [
+      "2026年12月14日集計（124,156キャラ）でアマゾンは1,206キャラ（1.0％）、ライトニングスピア使用39％で主流系統です。ストームランス34％、エクスプローシブスピア32％も併用されています。",
+      "主力のライトニングスピアはLv6から使え、開始24時間でLv81・Tier15マップ到達の実走報告があります。アセンダンシー評価はAです。",
+      "命中力が貫通（Penetrate）とクリティカルストライク（Critical Strike）の両方に効くため、装備の伸ばし方が明確です。"
+    ],
+    "weaknesses": [
+      "実走ガイドに「1.0のツリーは未確定で、ガイド更新待ち」と明記されています。パッシブの最終形は断定しません。",
+      "周回用とボス用でスキルを使い分け、スナイパーズマークの管理も加わるため操作は多めです。防御面の裏付けは薄く、SSF適性は確認できていません。",
+      "アイスショット使用27％の弓系統も一定数おり、ライトニングスピアが唯一の主流ではありません。"
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "エクスプローシブスピア（Explosive Spear）→Lv6からライトニングスピア（Lightning Spear）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "必須パッシブは、実走ガイドで1.0のツリーが未確定とされているため指定しません。",
+        "gearPriority": "槍の物理ダメージを最優先し、命中力・攻撃への雷ダメージ・攻撃速度を伸ばします。",
+        "replaceGear": "物理ダメージの低い槍を交換。",
+        "caution": "序盤はエクスプローシブスピアで進め、ライトニングスピア取得後はそれを主軸にします。",
+        "transitionCondition": "Lv11到達。ライトニングスピアを主軸にできていること。",
+        "nowActions": [
+          "Lv6で主力を切り替える",
+          "槍の物理ダメージを伸ばす",
+          "命中力を確保する"
+        ]
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "ライトニングスピア（Lightning Spear）＋ストームランス（Storm Lance）",
+        "supports": "ストームランスはLv14から使用でき、ボスではエクスプローシブスピアで起爆します。スナイパーズマーク（Sniper's Mark、フレンジーチャージ生成）の追加時期は資料で食い違い、Lv15前後とする整理とLv22からとする整理があります。サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "Act2の1回目の試練で捕食者の本能（Predatory Instinct）を取得します。",
+        "gearPriority": "槍の物理ダメージ・命中力・攻撃への雷ダメージ・攻撃速度。",
+        "replaceGear": "命中力の低い装備を見直す。",
+        "caution": "周回はライトニングスピア、ボスはストームランス＋起爆と役割が分かれます。",
+        "transitionCondition": "Lv21到達。ボス用の起爆の型が安定していること。",
+        "nowActions": [
+          "試練を済ませる",
+          "ボスの起爆を覚える",
+          "槍を更新する"
+        ]
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "ライトニングスピア（Lightning Spear）＋ストームランス（Storm Lance）＋スナイパーズマーク（Sniper's Mark）",
+        "supports": "ヘラルドオブサンダー（Herald of Thunder）が主力構成に含まれますが、取得時期は今回の資料では確認できていません。サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "アセンダンシーは止めを刺せ（In for the Kill、Act3）へ進めます。",
+        "gearPriority": "槍の物理ダメージと命中力を伸ばし続けます。",
+        "replaceGear": "物理ダメージの低い槍を交換。",
+        "caution": "スナイパーズマークの追加時期は資料間で食い違うため、使えるようになった時点で加えてください。",
+        "transitionCondition": "Lv31到達。周回とボスの使い分けが安定していること。",
+        "nowActions": [
+          "マーク運用を加える",
+          "槍を更新する",
+          "命中力を伸ばす"
+        ]
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "ライトニングスピア（Lightning Spear）＋ストームランス（Storm Lance）＋スナイパーズマーク（Sniper's Mark）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "アセンダンシーの残りはクリティカルストライク（Critical Strike）と貫通（Penetrate）ですが、取得順は資料で整理が分かれます（下の注意を参照）。",
+        "gearPriority": "槍の物理ダメージ・命中力・攻撃への雷ダメージ・攻撃速度。",
+        "replaceGear": "攻撃速度や命中力の低い部位を交換。",
+        "caution": "クリティカルストライクは命中力がそろうエンドゲーム（Lv65以降）まで後回しにする整理もあります。採用するガイドの順序に統一してください。",
+        "transitionCondition": "Lv41到達。アセンダンシーの取得方針を決めていること。",
+        "nowActions": [
+          "取得順を決める",
+          "槍を更新する",
+          "命中力を伸ばす"
+        ]
+      },
+      {
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "ライトニングスピア（Lightning Spear）＋ストームランス（Storm Lance）＋スナイパーズマーク（Sniper's Mark）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "ツリー未確定のため必須パッシブは指定しません。命中力を伸ばす方向が貫通とクリティカルストライクの両方に効きます。",
+        "gearPriority": "Lv51でSeaglass Spear、後にAkoyan Spearを目安とするガイドがあります。槍の物理ダメージと命中力が軸です。",
+        "replaceGear": "Lv51未満の槍を優先して交換。",
+        "caution": "槍のベース更新時期はガイドの目安であり、物理ダメージの高い槍があればそちらを優先してください。",
+        "transitionCondition": "キャンペーン終了。槍の更新目安を把握していること。",
+        "nowActions": [
+          "Lv51で槍を更新する",
+          "キャンペーンを終える",
+          "命中力を伸ばす"
+        ]
+      },
+      {
+        "label": "Mapping開始",
+        "mainSkill": "ライトニングスピア（Lightning Spear）＋ストームランス（Storm Lance）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "初期マップ向けのパッシブはツリー未確定のため指定しません。",
+        "gearPriority": "槍の物理ダメージ・命中力・攻撃への雷ダメージ・攻撃速度を伸ばします。必須ユニークは今回の資料では確認できていません。",
+        "replaceGear": "数値の低い装備から交換。",
+        "caution": "開始24時間でLv81・Tier15マップ到達の実走報告がありますが、これは実走者の到達例で、誰でも同じ速度になる保証ではありません。",
+        "transitionCondition": "初期マップを安定して回れていること。",
+        "nowActions": [
+          "初期マップを回る",
+          "槍を伸ばす",
+          "命中力を確認する"
+        ]
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "ライトニングスピア（Lightning Spear）＋ストームランス（Storm Lance）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "命中力がそろってきたらクリティカルストライク（Critical Strike）を取る整理があります（Lv65以降が目安）。",
+        "gearPriority": "Akoyan Spearを目安に槍を更新し、命中力をさらに伸ばします。",
+        "replaceGear": "命中力の低い部位を交換。",
+        "caution": "クリティカルストライクは命中率100％超過分がクリティカル率に変わるため、命中力が不足した状態では伸びません。",
+        "transitionCondition": "命中力がそろい、クリティカルストライクの効果が出ていること。",
+        "nowActions": [
+          "命中力をそろえる",
+          "槍を更新する",
+          "原典の更新を追う"
+        ]
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "ライトニングスピア（Lightning Spear）＋ストームランス（Storm Lance）（完成形はツリー未確定）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "完成形のパッシブは実走ガイドで「1.0のツリーは未確定で、ガイド更新待ち」とされているため指定しません。",
+        "gearPriority": "完成形の装備目標は確認できていないため、槍の物理ダメージと命中力の更新を続けます。",
+        "replaceGear": "数値の低い装備から交換。",
+        "caution": "ツリー未確定の注記があるガイドをもとにしているため、完成形は原典の更新後に本ページを更新します。",
+        "transitionCondition": "ツリーが原典で確定したら本ページを更新します。",
+        "nowActions": [
+          "原典の更新を追う",
+          "槍を伸ばす",
+          "無理な投資を避ける"
+        ]
+      }
+    ],
+    "gearPriorities": [
+      "槍：物理ダメージ → 命中力 → 攻撃への雷ダメージ → 攻撃速度（Lv51 Seaglass Spear、後にAkoyan Spearが目安）",
+      "命中力は貫通とクリティカルストライクの両方に効くため、全身で確保する",
+      "その他：ライフ → 耐性（防御面の詳細は今回の資料では未確認）"
+    ],
+    "sources": [
+      {
+        "name": "ConquestCapped: Lightning Spear Amazon Build（2026年12月11日更新、ツリー未確定の注記あり）",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/lightning-spear-amazon-build/",
+        "checkedAt": "2026-12-15",
+        "type": "海外実走ガイド"
+      },
+      {
+        "name": "RaidDex: Lightning Spear Amazon（Lv1〜エンドゲーム4段階）",
+        "url": "https://raiddex.com/en/path-of-exile-2/builds/lightning-spear-amazon",
+        "checkedAt": "2026-12-15",
+        "type": "海外ガイド"
+      },
+      {
+        "name": "poe2.mgn.gg: Huntress builds for 1.0（開始24時間でLv81・Tier15の実走報告）",
+        "url": "https://poe2.mgn.gg/huntress-builds-for-1-0",
+        "checkedAt": "2026-12-15",
+        "type": "実走報告"
+      },
+      {
+        "name": "Mobalytics: Optimized Leveling Huntress（Asmodeus、2026年12月10日更新）",
+        "url": "https://mobalytics.gg/poe-2/builds/optimized-leveling-huntress-asmodeus",
+        "checkedAt": "2026-12-15",
+        "type": "海外実走ガイド"
+      },
+      {
+        "name": "poe2.mgn.gg: Most popular builds for each ascendancy as of Dec 14, 2026（ラダー集計）",
+        "url": "https://poe2.mgn.gg/most-popular-builds-for-each-ascendancy-as-of-dec-14-2026",
+        "checkedAt": "2026-12-15",
+        "type": "ラダー集計・二次資料"
+      },
+      {
+        "name": "PoE2DB日本語版: アマゾン",
+        "url": "https://poe2db.tw/jp/Amazon",
+        "checkedAt": "2026-12-15",
+        "type": "一次資料（日本語名・ノード）"
+      }
+    ],
+    "audience": "ハントレスを槍型で始めたい人。ツリー未確定であることを理解したうえで、原典の更新を追える人",
+    "ratingEvidence": {
+      "checkedAt": "2026-12-15",
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": true,
+          "moderateOperation": false,
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
+        },
+        "verifiedChecks": {
+          "earlyMainSkill": {
+            "basis": "主力のライトニングスピアはLv6から使用（実走ガイド）",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/lightning-spear-amazon-build/"
+          }
+        },
+        "note": "Lv6主力は確認できました。周回とボスの使い分けがあり操作は多めで、SSF適性と安全な立ち回りは未確認のため含めません。ツリー未確定の注記も初心者評価を下げる要因です。",
+        "score": 2
+      },
+      "damage": {
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "A評価と開始24時間でTier15到達の実走報告を根拠にします。完成形が未確定のため最上級にはしません。食い違い：弓系統（アイスショット27％）も一定数います。",
+        "quote": "A Tier",
+        "score": 4,
+        "source": "https://poe2-build-navi-jp.github.io/ascendancies/",
+        "sourceName": "アセンダンシー一覧（Tier合意）"
+      },
+      "defense": {
+        "basis": "短所",
+        "checkedAt": "2026-12-15",
+        "note": "防御面の裏付けが資料にないため、弱点側で保守的に評価します。",
+        "quote": "A Tier",
+        "score": 2,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/lightning-spear-amazon-build/",
+        "sourceName": "ConquestCapped: Lightning Spear Amazon"
+      },
+      "mapping": {
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "周回主力の使用率39％とTier15到達の実走報告を根拠にします。",
+        "quote": "Lightning Spear 39%",
+        "score": 4,
+        "source": "https://poe2.mgn.gg/most-popular-builds-for-each-ascendancy-as-of-dec-14-2026",
+        "sourceName": "poe2.mgn.gg ラダー集計"
+      },
+      "boss": {
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "ボス用の起爆構成は確認できていますが、終盤ボスの実績は未確認のため保守的に評価します。",
+        "quote": "A Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/lightning-spear-amazon-build/",
+        "sourceName": "ConquestCapped: Lightning Spear Amazon"
+      }
+    },
+    "reviewedFacts": {
+      "difficulty": "中（周回とボスの使い分け、命中力の確保）",
+      "operation": "多め（周回・ボス起爆・マーク管理）",
+      "gearDependence": "槍の物理ダメージと命中力に依存",
+      "source": "https://conquestcapped.com/guides/path-of-exile-2/lightning-spear-amazon-build/",
+      "checkedAt": "2026-12-15"
+    },
+    "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "新規追加しました。海外実走ガイドとラダー集計をもとに整理し、ツリーが未確定な範囲は明記しています。"
+      }
+    ]
+  },
+  {
+    "id": "druid-ancestral-totem-shaman",
+    "slug": "ancestral-totem-shaman",
+    "classSlug": "druid",
+    "name": "祖先戦士トーテム・シャーマン",
+    "seoTitle": "PoE2 ドルイド トーテム ビルド｜シャーマン育成・Lv52乗り換え",
+    "seoDescription": "PoE2 1.0のドルイド、シャーマンのAncestral Warrior Totem型。Lv52まで植物スキルで育ててトーテムへ乗り換える手順と装備条件を、海外実走ガイドとラダー集計をもとに整理。エンドゲーム最終形は更新待ちで、育成〜Lv90前後までが裏付け範囲です。",
+    "className": "ドルイド",
+    "ascendancy": "シャーマン",
+    "version": "1.0",
+    "updatedAt": "2026-12-15",
+    "status": "verified",
+    "mainSkill": "Ancestral Warrior Totem＋サンダーストーム（Thunderstorm）",
+    "beginnerRating": 2,
+    "damageRating": 3,
+    "defenseRating": 3,
+    "mappingRating": 3,
+    "bossRating": 3,
+    "difficulty": "中（Lv52の乗り換え条件と振り直し費用の準備が必要）",
+    "budget": "固定価格なし（振り直しに約30,000ゴールド）",
+    "leagueStarter": true,
+    "ssf": false,
+    "strengths": [
+      "2026年12月14日集計（124,156キャラ）でシャーマンは1,712キャラ（1.4％）、サンダー（Sunder）使用43％でトーテム系統が主流と一致します。アセンダンシー評価はAです。",
+      "育成手順が具体的で、Act1〜4の手順・Lv52乗り換え条件・必要装備チェックリストまで実走ガイドに明記されています。12月12日にLv62・トーテム5体運用の実走報告があります。",
+      "トーテムに攻撃を任せる形で、反応的成長（Reactive Growth）による元素ダメージ軽減もあります。"
+    ],
+    "weaknesses": [
+      "エンドゲーム完全ガイドはまだ0.5版で更新待ちのため、裏付け範囲は育成〜Lv90前後までです。最終形は断定しません。",
+      "Lv52で構成を乗り換えるため、約30,000ゴールドの振り直し費用と、条件を満たす装備の事前準備が必要です。",
+      "熊変身系も25％前後おり、トーテムが唯一の主流ではありません。SSF適性は確認できていません。"
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "エンタングル（Entangle）＋コンテージョン（Contagion）、単体はボーンストーム（Bonestorm）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "必須パッシブは今回確認した資料の範囲では特定できていないため指定しません。植物スキルで育てる段階です。",
+        "gearPriority": "杖のスペルレベル／物理スペルレベル／スペルダメージ、マナとマナ回復を優先します。",
+        "replaceGear": "スペルレベルのない杖を交換。",
+        "caution": "この段階は最終形のトーテムではなく、植物スキルでの育成です。",
+        "transitionCondition": "Lv11到達。植物スキルで安定して進めていること。",
+        "nowActions": [
+          "植物スキルで進める",
+          "杖を更新する",
+          "マナを確保する"
+        ]
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "エンタングル（Entangle）＋コンテージョン（Contagion）、単体はボーンストーム（Bonestorm）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "アセンダンシーはLv22〜26（Act2）で聖なる流れ（Sacred Flow）を取得する順序です。",
+        "gearPriority": "杖のスペルレベル／物理スペルレベル／スペルダメージ、マナ回復。",
+        "replaceGear": "マナの足りない装備構成を見直す。",
+        "caution": "Lv52の乗り換えに向け、ゴールドを貯め始めると後が楽になります（振り直しに約30,000ゴールド）。",
+        "transitionCondition": "Lv21到達。試練の準備ができていること。",
+        "nowActions": [
+          "杖を更新する",
+          "ゴールドを貯める",
+          "試練に備える"
+        ]
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "エンタングル（Entangle）＋コンテージョン（Contagion）、単体はボーンストーム（Bonestorm）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "Lv22〜26（Act2）で聖なる流れ（Sacred Flow）を取得します。空のチャームスロットごとにスピリット+40のため、恩恵にはチャームスロットを空にする必要があります。",
+        "gearPriority": "杖のスペルレベルとマナ回復を伸ばします。",
+        "replaceGear": "チャームを装着してスピリットが減っていないか確認する。",
+        "caution": "聖なる流れの恩恵を受けるにはチャームスロットを空にする必要がある点に注意してください。",
+        "transitionCondition": "Lv31到達。聖なる流れを取得していること。",
+        "nowActions": [
+          "試練を済ませる",
+          "チャーム枠を空にする",
+          "ゴールドを貯める"
+        ]
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "エンタングル（Entangle）＋コンテージョン（Contagion）、Act3中盤からスペルトーテム（Spell Totem）",
+        "supports": "Act3中盤からスペルトーテムが加わります。サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "Act3終盤で反応的成長（Reactive Growth）を取得します。受ける元素ダメージが下がり、受けた属性に適応します。",
+        "gearPriority": "杖のスペルレベル／物理スペルレベル／スペルダメージ。乗り換え用装備の準備も始めます。",
+        "replaceGear": "乗り換え条件の装備が揃っているか確認する。",
+        "caution": "スペルトーテムの追加時期はAct3中盤とされており、正確なレベルは資料で特定できていません。",
+        "transitionCondition": "Lv41到達。反応的成長を取得し、乗り換え準備が進んでいること。",
+        "nowActions": [
+          "スペルトーテムを加える",
+          "乗り換え装備を集める",
+          "ゴールドを貯める"
+        ]
+      },
+      {
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "植物スキル→Lv52でAncestral Warrior Totemへ乗り換え",
+        "supports": "乗り換えにはLv13ジェムでAncestral Warrior Totemとサンダー（Sunder）を作成します。トーテムがサンダーを撃つ形です。サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "Lv52（Act4ボスTavakai直前）でパッシブを振り直して乗り換えます。振り直し費用は約30,000ゴールドです。",
+        "gearPriority": "乗り換え条件：物理ダメージの高い片手メイス、グローブとアミュレットの「近接スキルレベル+」、Purity付きセプター（スピリット用）。",
+        "replaceGear": "条件を満たさない部位を優先して揃える。",
+        "caution": "条件が揃わないまま乗り換えると弱くなるため、チェックリストを満たしてから乗り換えてください。",
+        "transitionCondition": "キャンペーン終了。Lv52で乗り換えを済ませていること。",
+        "nowActions": [
+          "条件装備を揃える",
+          "約30,000ゴールドを用意する",
+          "Lv52で乗り換える"
+        ]
+      },
+      {
+        "label": "Mapping開始",
+        "mainSkill": "Ancestral Warrior Totem＋サンダーストーム（Thunderstorm）＋リープスラム（Leap Slam）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "アセンダンシーはLv70前後で進化の化身（Avatar of Evolution）へ進める順序です。",
+        "gearPriority": "メイスの物理ダメージを最優先し、グローブ・アミュレットの近接スキルレベルを伸ばします。",
+        "replaceGear": "物理ダメージの低いメイスを交換。",
+        "caution": "12月12日にLv62・トーテム5体運用の実走報告があります。トーテム数は装備とパッシブで変わるため、5体が必須条件ではありません。",
+        "transitionCondition": "初期マップを安定して回れていること。",
+        "nowActions": [
+          "初期マップを回る",
+          "メイスを伸ばす",
+          "トーテム運用に慣れる"
+        ]
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Ancestral Warrior Totem＋サンダーストーム（Thunderstorm）＋リープスラム（Leap Slam）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "Lv70前後で進化の化身（Avatar of Evolution）、Lv90前後でマジの知恵（Wisdom of the Maji）を取得する順序です。",
+        "gearPriority": "メイスの物理ダメージと近接スキルレベルをさらに伸ばします。",
+        "replaceGear": "数値の低い装備から交換。",
+        "caution": "育成ガイドの構成でLv90前後まで進められるとされています。ここまでが裏付け範囲です。",
+        "transitionCondition": "Lv90前後まで到達していること。",
+        "nowActions": [
+          "メイスを伸ばす",
+          "アセンダンシーを進める",
+          "原典の更新を追う"
+        ]
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "Ancestral Warrior Totem＋サンダーストーム（Thunderstorm）（最終形は更新待ち）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "エンドゲーム完全ガイドはまだ0.5版で更新待ちのため、最終形のパッシブは指定しません。",
+        "gearPriority": "最終形の装備目標は確認できていないため、メイスの物理ダメージと近接スキルレベルの更新を続けます。",
+        "replaceGear": "数値の低い装備から交換。",
+        "caution": "エンドゲーム最終形は更新待ちで、育成〜Lv90前後までが裏付け範囲です。原典の更新後に本ページを更新します。",
+        "transitionCondition": "最終形が原典で確認できたら本ページを更新します。",
+        "nowActions": [
+          "原典の更新を追う",
+          "メイスを伸ばす",
+          "無理な投資を避ける"
+        ]
+      }
+    ],
+    "gearPriorities": [
+      "育成中（〜Lv52）：杖のスペルレベル／物理スペルレベル → スペルダメージ → マナ・マナ回復",
+      "乗り換え条件：物理ダメージの高い片手メイス、グローブ・アミュレットの近接スキルレベル+、Purity付きセプター（スピリット用）",
+      "乗り換え後：メイスの物理ダメージ → 近接スキルレベル → ライフ・耐性"
+    ],
+    "sources": [
+      {
+        "name": "POE Vault: Totems Shaman Leveling Build（POEGuy、Act1〜4手順・Lv52乗り換え条件）",
+        "url": "https://www.poe-vault.com/poe2/druid/shaman/spell-totems-leveling-guide?ref=arpgcentral.com",
+        "checkedAt": "2026-12-15",
+        "type": "海外実走ガイド"
+      },
+      {
+        "name": "ARPG Central: POEGuy Ancestral Warrior Totem Shaman（2026年12月14日更新）",
+        "url": "https://www.arpgcentral.com/poeguy-path-of-exile-2-ancestral-warrior-totem-shaman/",
+        "checkedAt": "2026-12-15",
+        "type": "海外実走ガイド"
+      },
+      {
+        "name": "poe2.mgn.gg: Druid builds for 1.0（12月12日にLv62・トーテム5体の実走報告）",
+        "url": "https://poe2.mgn.gg/druid-builds-for-1-0",
+        "checkedAt": "2026-12-15",
+        "type": "実走報告"
+      },
+      {
+        "name": "poe2.mgn.gg: Most popular builds for each ascendancy as of Dec 14, 2026（ラダー集計）",
+        "url": "https://poe2.mgn.gg/most-popular-builds-for-each-ascendancy-as-of-dec-14-2026",
+        "checkedAt": "2026-12-15",
+        "type": "ラダー集計・二次資料"
+      },
+      {
+        "name": "PoE2DB日本語版: シャーマン",
+        "url": "https://poe2db.tw/jp/Shaman",
+        "checkedAt": "2026-12-15",
+        "type": "一次資料（日本語名・ノード）"
+      }
+    ],
+    "audience": "ドルイドをトーテム型で始めたい人。Lv52の乗り換え準備と、最終形が更新待ちであることを理解できる人",
+    "ratingEvidence": {
+      "checkedAt": "2026-12-15",
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": false,
+          "moderateOperation": true,
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
+        },
+        "verifiedChecks": {
+          "moderateOperation": {
+            "basis": "トーテム設置とサンダーストーム中心で、複雑な手順の組み立ては資料にない",
+            "source": "https://www.poe-vault.com/poe2/druid/shaman/spell-totems-leveling-guide?ref=arpgcentral.com"
+          }
+        },
+        "note": "操作自体は中程度ですが、主力のトーテム形はLv52乗り換え後で、振り直し費用と装備条件の準備が必要です。SSF適性と安全な立ち回りは未確認のため含めません。",
+        "score": 2
+      },
+      "damage": {
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "A評価とラダー主流（サンダー43％）を根拠にしますが、エンドゲーム最終形が更新待ちのため保守的に評価します。食い違い：熊変身系も25％前後います。",
+        "quote": "A Tier",
+        "score": 3,
+        "source": "https://poe2-build-navi-jp.github.io/ascendancies/",
+        "sourceName": "アセンダンシー一覧（Tier合意）"
+      },
+      "defense": {
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "反応的成長の元素ダメージ軽減とトーテムの間接攻撃を根拠にします。最終形の耐久は未確認です。",
+        "quote": "A Tier",
+        "score": 3,
+        "source": "https://poe2db.tw/jp/Shaman",
+        "sourceName": "PoE2DB日本語版: シャーマン"
+      },
+      "mapping": {
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "マップ運用（トーテム＋サンダーストーム＋リープスラム）は確認できていますが、裏付けはLv90前後までのため保守的に評価します。",
+        "quote": "Sunder 43%",
+        "score": 3,
+        "source": "https://poe2.mgn.gg/most-popular-builds-for-each-ascendancy-as-of-dec-14-2026",
+        "sourceName": "poe2.mgn.gg ラダー集計"
+      },
+      "boss": {
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "単体は育成中ボーンストーム、乗り換え後はトーテムが担います。終盤ボスの実績は未確認のため保守的に評価します。",
+        "quote": "A Tier",
+        "score": 3,
+        "source": "https://www.arpgcentral.com/poeguy-path-of-exile-2-ancestral-warrior-totem-shaman/",
+        "sourceName": "ARPG Central: Ancestral Warrior Totem Shaman"
+      }
+    },
+    "reviewedFacts": {
+      "difficulty": "中（Lv52乗り換えの準備が必要）",
+      "operation": "少なめ〜中（トーテム設置中心）",
+      "gearDependence": "乗り換え条件の装備に依存",
+      "source": "https://www.poe-vault.com/poe2/druid/shaman/spell-totems-leveling-guide?ref=arpgcentral.com",
+      "checkedAt": "2026-12-15"
+    },
+    "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "新規追加しました。海外実走ガイドとラダー集計をもとに整理し、最終形が更新待ちな範囲は明記しています。"
+      }
+    ]
   }
 ]
