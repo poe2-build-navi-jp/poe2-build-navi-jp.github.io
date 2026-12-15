@@ -8,7 +8,7 @@
 |---|---|---|---|
 | Spirit Walker（ハントレス）ツイスタービルド完全ガイド | https://note.com/fresh_okapi3816/n/nbe96101eda53 | /builds/huntress/twister-spirit-walker/ | https://poe2-build-navi-jp.github.io/builds/huntress/twister-spirit-walker/?utm_source=note&utm_medium=referral&utm_campaign=huntress_twister_spirit_walker |
 | グレネード・ジェムリング解説 | https://note.com/fresh_okapi3816/n/nfd9d6bfbb0d8 | /builds/mercenary/grenade-gemling/ | https://poe2-build-navi-jp.github.io/builds/mercenary/grenade-gemling/?utm_source=note&utm_medium=referral&utm_campaign=mercenary_grenade_gemling |
-| 0.5.5 Tier比較 | https://note.com/fresh_okapi3816/n/n5c499efd7391 | /tier-list/ | https://poe2-build-navi-jp.github.io/tier-list/?utm_source=note&utm_medium=referral&utm_campaign=poe2_tier_055 |
+| 1.0 Tier比較 | https://note.com/fresh_okapi3816/n/n5c499efd7391 | /tier-list/ | https://poe2-build-navi-jp.github.io/tier-list/?utm_source=note&utm_medium=referral&utm_campaign=poe2_tier_055 |
 | 1.0正式版の速報 | https://note.com/fresh_okapi3816/n/n8e50e45e6c73 | /poe2-1-0/ | https://poe2-build-navi-jp.github.io/poe2-1-0/?utm_source=note&utm_medium=referral&utm_campaign=poe2_1_0_news |
 | 1.0無料化・初心者向けクラス | https://note.com/fresh_okapi3816/n/ne5263724eb0f | /classes/ | https://poe2-build-navi-jp.github.io/classes/?utm_source=note&utm_medium=referral&utm_campaign=poe2_1_0_beginner_classes |
 | 0.5.5レベリング効率化 | https://note.com/fresh_okapi3816/n/nf6f8c2db6ed1 | /leveling/ | https://poe2-build-navi-jp.github.io/leveling/?utm_source=note&utm_medium=referral&utm_campaign=leveling_055 |
