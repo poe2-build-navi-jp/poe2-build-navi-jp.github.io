@@ -313,7 +313,7 @@ for (const build of builds.filter((item) => item.status === "verified")) {
 }
 const oneHub = await read("poe2-1-0/index.html");
 assert(oneHub.includes('id="one-build-impact"') && oneHub.includes("更新履歴"), "1.0 build impact/update history missing");
-assert(oneHub.includes("正式版は無料で遊べる？") && oneHub.includes("/poe2-1-0/duelist/") && oneHub.includes("1.0でまだ確定・検証できない情報"), "1.0 search-intent sections missing");
+assert(oneHub.includes("正式版は無料で遊べる？") && oneHub.includes("/poe2-1-0/duelist/") && oneHub.includes("実プレイで確認できていない情報"), "1.0 search-intent sections missing");
 assert(oneHub.includes('href="/poe2-1-0/how-to-start/"') && oneHub.includes('href="/poe2-1-0/system-requirements/"') && oneHub.includes('href="/poe2-1-0/japanese/"') && oneHub.includes('href="/poe2-1-0/microtransactions/"') && oneHub.includes('href="/poe2-1-0/controller/"') && oneHub.includes('href="/poe2-1-0/pre-registration/"') && oneHub.includes('href="/poe2-1-0/build-status/"'), "1.0 hub must link to the how-to-start and system-requirements pages");
 for (const path of [...sitemap.matchAll(/<loc>https:\/\/poe2-build-navi-jp\.github\.io\/([^<]*)<\/loc>/g)].map((m) => m[1])) {
   const html = await read(`${path}index.html`);
