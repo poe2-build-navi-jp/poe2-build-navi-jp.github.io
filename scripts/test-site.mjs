@@ -11,7 +11,7 @@ const baseUrl = "https://poe2-build-navi-jp.github.io";
 const failures = [];
 const assert = (condition, message) => { if (!condition) failures.push(message); };
 const read = (path) => readFile(resolve(root, path), "utf8");
-const withoutSkillIcons = html => html.replace(/<span class="skill-name" data-skill-icon="[^"]+"><img\b[^>]*>([\s\S]*?)<\/span>/g,'$1');
+const withoutSkillIcons = html => html.replace(/<span class="skill-name" data-skill-icon="[^"]+"><img\b[^>]*>([\s\S]*?)<\/span>/g,'$1').replace(/<span class="equipment-name" data-equipment-icon="[^"]+"><img\b[^>]*>([\s\S]*?)<\/span>/g,'$1');
 
 const required = ["index.html", "404.html", "robots.txt", "sitemap.xml", "ads.txt", "googlebaa56ffa7c50bcfb.html", "data/classes.json", "data/builds.json", "data/guides.json", "data/dictionary.json", "data/discovery.json", "data/seo-pages.json", "assets/app.js", "assets/detail.js", "assets/class-check.js", "assets/leveling.js", "assets/analytics-events.js", "class-check/index.html", "leveling/index.html", "best-builds/index.html", "beginner-builds/index.html", "NOTE_CONTENT_MAP.md"];
 for (const path of required) {
@@ -62,7 +62,7 @@ const shownTitle055 = (title) => `<title>${site.gameVersion === "0.5.5" ? title 
 const beginnerLanding = await read("beginner-builds/index.html");
 const stageLabels = ["Lv1〜10", "Lv11〜20", "Lv21〜30", "Lv31〜40", "Lv41〜キャンペーン終了", "Mapping開始", "Early Endgame", "Endgame完成"];
 const stageFields = ["mainSkill", "supports", "passivePriority", "gearPriority", "replaceGear", "caution", "transitionCondition"];
-assert(builds.length === 34, "build count must be 34");
+assert(builds.length === 39, "build count must be 39");
 assert(new Set(builds.map((build) => build.className)).size === 10, "each playable class must have a build");
 assert(classes.length === 10, "class count must be 10");
 assert(new Set(classes.map((item) => item.slug)).size === 10, "class slugs must be unique");

@@ -265,11 +265,11 @@
   },
   {
     "id": "monk-infernal-legion-chayula",
-    "name": "インファーナルリージョン・チャユラの門弟",
+    "name": "インファーナルリージョン・チャユラの信奉者",
     "class": "Monk",
     "className": "モンク",
     "ascendancy": "Acolyte of Chayula",
-    "ascendancyName": "チャユラの門弟",
+    "ascendancyName": "チャユラの信奉者",
     "skills": [
       "Companion: {0}"
     ],
@@ -347,9 +347,9 @@
         "transitionCondition": "完成後は相棒のMod厳選とジュエルの更新が中心でした（原典）。"
       }
     ],
-    "mainSkill": "【1.0では引退】テイムビーストで捕獲した相棒（疫病の摘出者）にインファーナルリージョン IIを付け、周囲の敵を常時発火させる範囲DoT構成。1.0で新規に始める場合は、同じチャユラの門弟のミニオン軍団ビルドへの移行を推奨します",
+    "mainSkill": "【1.0では引退】テイムビーストで捕獲した相棒（疫病の摘出者）にインファーナルリージョン IIを付け、周囲の敵を常時発火させる範囲DoT構成。1.0で新規に始める場合は、同じチャユラの信奉者のミニオン軍団ビルドへの移行を推奨します",
     "path": "/builds/monk/infernal-legion-chayula/",
-    "contentRevision": "4cdea2ff934e8828"
+    "contentRevision": "b2596ea1548b676e"
   },
   {
     "id": "warrior-shield-wall-warbringer",
@@ -617,11 +617,11 @@
   },
   {
     "id": "monk-lightning-minion-chayula",
-    "name": "雷ミニオン・チャユラの門弟",
+    "name": "雷ミニオン・チャユラの信奉者",
     "class": "Monk",
     "className": "モンク",
     "ascendancy": "Acolyte of Chayula",
-    "ascendancyName": "チャユラの門弟",
+    "ascendancyName": "チャユラの信奉者",
     "skills": [
       "Spectre: {0}"
     ],
@@ -701,7 +701,7 @@
     ],
     "mainSkill": "バインドスペクターのスペクター軍団＋目覚めた夢の紫の炎",
     "path": "/builds/monk/lightning-minion-chayula/",
-    "contentRevision": "e23eac5a68bccaca"
+    "contentRevision": "2a339bc2e6babdbe"
   },
   {
     "id": "ranger-twister-deadeye",
@@ -793,11 +793,11 @@
   },
   {
     "id": "monk-minion-chayula",
-    "name": "ミニオン・チャユラの門弟",
+    "name": "ミニオン・チャユラの信奉者",
     "class": "Monk",
     "className": "モンク",
     "ascendancy": "Acolyte of Chayula",
-    "ascendancyName": "チャユラの門弟",
+    "ascendancyName": "チャユラの信奉者",
     "skills": [
       "Spectre: {0}"
     ],
@@ -877,7 +877,7 @@
     ],
     "mainSkill": "スケルトンリーバー中心のミニオンアーミー＋目覚めた夢の紫の炎",
     "path": "/builds/monk/minion-chayula/",
-    "contentRevision": "733b997149c5d786"
+    "contentRevision": "b533a11d5127550a"
   },
   {
     "id": "monk-oil-barrage",
@@ -3002,5 +3002,449 @@
     "mainSkill": "Ancestral Warrior Totem＋サンダーストーム",
     "path": "/builds/druid/ancestral-totem-shaman/",
     "contentRevision": "545bdb87928ffd8a"
+  },
+  {
+    "id": "witch-exsanguinate-blood-mage",
+    "name": "イグザングイネイト・ブラッドメイジ",
+    "class": "Witch",
+    "className": "ウィッチ",
+    "ascendancy": "Blood Mage",
+    "ascendancyName": "ブラッドメイジ",
+    "skills": [
+      "Exsanguinate",
+      "Bonestorm"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "コンテージョン（Contagion）＋アンナース（Unearth）。途中からボーンケージ（Bone Cage）を周回に使い、ボスはボーンストーム（Bonestorm）",
+        "supports": "最初のスピリットはラヴェナススウォーム（Ravenous Swarm）。",
+        "passivePriority": "物理スペルとライフ方向を優先します。",
+        "gearPriority": "物理スペルレベルの杖とライフ・耐性。",
+        "caution": "イグザングイネイト解放までは弱い時期です。無理に進めず装備を更新してください。",
+        "transitionCondition": "Lv11到達。ボーンストームでボスを処理できていること。"
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "Act2試練で血魔術（Sanguimancy）＋血の茨（Blood Barbs）を取り、イグザングイネイト（Exsanguinate）を解放",
+        "supports": "イグザングイネイトにChain I／Brutality I／Zenith I。回復はライフレムナント。",
+        "passivePriority": "Raw Power／Potent Incantation方向（実走ガイドの段階表）。",
+        "gearPriority": "物理スペルレベルの杖。ライフと耐性。",
+        "caution": "スキルはマナと同量のライフも消費します。ライフレムナントを拾う回しを覚えてください。",
+        "transitionCondition": "Lv21到達。イグザングイネイトで周回できていること。"
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "イグザングイネイト＋ボーンストーム。Act3試練で生命力吸収（Vitality Siphon）",
+        "supports": "Blasphemy＋テンポラルチェイン（Temporal Chains）。武器セット2にチャイミングスタッフでSigil of Power。",
+        "passivePriority": "Sacrificial Blood／Cut to the Bone方向。",
+        "gearPriority": "物理スペルレベル付き杖へ乗り換え。",
+        "caution": "生命力吸収を取るまでは回復が細いため、被弾を避けてください。",
+        "transitionCondition": "Lv31到達。リーチで回復が安定していること。"
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "イグザングイネイト＋ボーンストーム。Lv33でブッシュワック（Bushwhack）着用",
+        "supports": "ブッシュワックがない場合は足止めサポート（Pin）をイグザングイネイトに入れる代替があります。4リンク目安はLv35〜45。",
+        "passivePriority": "足止めクラスター方向へ進みます。",
+        "gearPriority": "ブッシュワック（Lv33）。物理ダメージが足止め蓄積になります。",
+        "caution": "足止めが防御そのものです。足止めできない敵には距離を取ってください。",
+        "transitionCondition": "Lv41到達。足止めで敵を止められていること。"
+      },
+      {
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "イグザングイネイト＋ボーンストーム。Lv49でスクリームキャッチャー（Screamcatcher）装備し1ボタン化",
+        "supports": "Act5〜6でマナ装備がそろったらMind Over Matterを取得します。",
+        "passivePriority": "足止めクラスター（Ossification／Excruciation／Shredding Force）とMind Over Matter。",
+        "gearPriority": "スクリームキャッチャー（Lv49）。マナとライフ、耐性。",
+        "caution": "マナ切れは防御の崩壊につながります。マナ装備がそろう前にMind Over Matterを取らないでください。",
+        "transitionCondition": "キャンペーン終了。足止めとマナが安定していること。"
+      },
+      {
+        "label": "Mapping開始",
+        "mainSkill": "イグザングイネイト中心。絡みつく傷（Grasping Wounds）取得",
+        "supports": "呪いをヴァルネラビリティ（Vulnerability）へ。5リンク目安はLv65。",
+        "passivePriority": "足止め中の敵の物理軽減を無視するMight of the Ossuary方向。",
+        "gearPriority": "ライフ・ES・マナと耐性。鎧のESは後の深紅の力にも効きます。",
+        "caution": "被弾の25％を4秒かけて受ける形になるため、回復手段を切らさないでください。",
+        "transitionCondition": "初期マップを安定して回れていること。"
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "イグザングイネイト＋エターナルスクリーム。クリティカル移行は任意",
+        "supports": "クリティカル移行は約半数の実走者が採用。キャンペーン中は非クリティカルで進めます。",
+        "passivePriority": "足止めクラスターとMight of the Ossuaryをそろえます。",
+        "gearPriority": "物理スペルレベルとキャストスピード。クリティカル移行時はクリティカル率も。",
+        "caution": "移行は必須ではありません。装備がそろう前に移行しないでください。",
+        "transitionCondition": "赤マップを回れていること。"
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "イグザングイネイト完成形。深紅の力（Crimson Power）取得",
+        "supports": "6リンク目安はLv90。Touch of the Graveで物理スペルのクリティカルでも足止め蓄積。追いかけ装備はSine Aequo等。",
+        "passivePriority": "深紅の力で鎧のES分だけ最大ライフを追加します。代替として血の潮流（Sanguine Tides）や血の支配（Dominion of Blood）もあります。",
+        "gearPriority": "ESの高い鎧、物理スペルレベル、マナ。",
+        "caution": "価格は変動するため固定表記しません。ユニーク2点の個体条件を現物で確認してください。",
+        "transitionCondition": "完成形の装備がそろっていること。"
+      }
+    ],
+    "mainSkill": "イグザングイネイト＋ボーンストーム",
+    "path": "/builds/witch/exsanguinate-blood-mage/",
+    "contentRevision": "ae75f8631137aaea"
+  },
+  {
+    "id": "sorceress-snap-comet-chronomancer",
+    "name": "スナップ＆コメット・クロノマンサー",
+    "class": "Sorceress",
+    "className": "ソーサレス",
+    "ascendancy": "Chronomancer",
+    "ascendancyName": "クロノマンサー",
+    "skills": [
+      "Snap",
+      "Comet"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "冷気サポートがそろうまではコンテージョン（Contagion）＋エッセンスドレイン（Essence Drain）。ボスはEmber Fusillade＋Orb of Storms。そろったらアイスノヴァ（Ice Nova）＋フロストボム（Frost Bomb）",
+        "supports": "最初のスピリットはMana Remnants。",
+        "passivePriority": "Raw Power／Elemental Force方向。",
+        "gearPriority": "冷気スペルレベルの武器、ライフ、耐性。",
+        "caution": "序盤は冷気構成がそろうまで別スキルでつなぎます。",
+        "transitionCondition": "Lv11到達。アイスノヴァで周回できていること。"
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "アイスノヴァ＋フロストボム。ボス用にFrost Darts＋フレイムウォール（Flame Wall）追加",
+        "supports": "Act2試練で流砂の砂時計（Quicksand Hourglass、時の砂を付与）。",
+        "passivePriority": "Roil方向へ進みます。",
+        "gearPriority": "武器に火ダメージを1つ確保（発火開始用）。",
+        "caution": "火ダメージがないと発火が始まりません。武器のModを確認してください。",
+        "transitionCondition": "Lv21到達。試練を済ませていること。"
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "スナップ（Snap）取得後はアイスノヴァ＋スナップ周回。単体用にEye of Winter追加",
+        "supports": "Cold Infusionでアイスノヴァを拡大します。",
+        "passivePriority": "Endless Blizzard／Glaciation方向。",
+        "gearPriority": "冷気スペルレベルとライフ・耐性。",
+        "caution": "ボタンが増えます。回しの順番を固定してください。",
+        "transitionCondition": "Lv31到達。スナップで凍結を消費できていること。"
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "フロストウォール（Frost Wall）追加（Lv31目安）。アイスノヴァ＋スナップ＋フロストウォール",
+        "supports": "Act3試練以降、フェーズ形態（Phased Form）→砂漠の足跡（Footprints in the Sand、テンポラルリフト付与）へ。",
+        "passivePriority": "冷気と効果範囲を伸ばします。",
+        "gearPriority": "ライフと耐性を優先。ES装備への移行はまだ先です。",
+        "caution": "フロストウォールが効きにくいボスではフロストボルト凍結＋コメットに寄せてください。",
+        "transitionCondition": "Lv41到達。凍結と減速で安全に回れていること。"
+      },
+      {
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "アイスノヴァ＋スナップ＋フロストウォール＋フロストボム",
+        "supports": "育成ツリーはエンドゲームツリーからクリティカルとESを抜いた形です。",
+        "passivePriority": "Climate Change／Infusion系／Inescapable Cold／Archon of the Storm方向。",
+        "gearPriority": "耐性上限とライフ優先。",
+        "caution": "キャンペーン中にESへ寄せると薄くなります。ライフ型を維持してください。",
+        "transitionCondition": "キャンペーン終了。耐性上限に達していること。"
+      },
+      {
+        "label": "Mapping開始",
+        "mainSkill": "フロストボルト（Frostbolt）＋フロストウォール＋フロストボムで凍結し、コメット（Comet）とスナップは手動",
+        "supports": "Cast on Elemental Ailment導入前は手動運用です。",
+        "passivePriority": "冷気とキャストスピードを伸ばします。",
+        "gearPriority": "冷気スペルレベル、マナ、ライフ・耐性。",
+        "caution": "手動コメットは詠唱が長いため、凍結してから撃ってください。",
+        "transitionCondition": "初期マップを安定して回れていること。"
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Cast on Elemental Ailment＋コメットが主火力。スナップを8秒ごとに押してRising Tempest維持",
+        "supports": "武器セット2にElemental Weakness＋Sigil of Power。",
+        "passivePriority": "ES系とEfficient Casting方向へ移行します。",
+        "gearPriority": "ES装備への移行開始。冷気スペルレベル。",
+        "caution": "Rising Tempestの維持を忘れると火力が落ちます。スナップの間隔を意識してください。",
+        "transitionCondition": "赤マップを回れていること。"
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "コメット完成形。時折（Now and Again）取得",
+        "supports": "Blueflame Bracers／スネークピット導入、Whispers of Doomで呪い2つ。最後の2点はInevitabilityまたは最高潮（Apex of the Moment）への振り替えも代替案です。",
+        "passivePriority": "ESと冷気を伸ばし切ります。",
+        "gearPriority": "ES装備、冷気スペルレベル、強化ユニークは任意。",
+        "caution": "強化ユニークは必須ではありません。価格と個体条件を現物で確認してください。",
+        "transitionCondition": "完成形の装備がそろっていること。"
+      }
+    ],
+    "mainSkill": "スナップ＋コメット、アイスノヴァ＋フロストボム",
+    "path": "/builds/sorceress/snap-comet-chronomancer/",
+    "contentRevision": "51467bef91f7316a"
+  },
+  {
+    "id": "mercenary-permafrost-witchhunter",
+    "name": "パーマフロストボルト・ウィッチハンター",
+    "class": "Mercenary",
+    "className": "マーセナリー",
+    "ascendancy": "Witchhunter",
+    "ascendancyName": "ウィッチハンター",
+    "skills": [
+      "Permafrost Bolts",
+      "Fragmentation Rounds"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "パーマフロストボルト（武器セット1）＋フラグメンテーション弾（武器セット2）で凍結→粉砕",
+        "supports": "Explosive GrenadeはMultishotなしの単発でボス用。",
+        "passivePriority": "Remorseless／Ricochet方向。",
+        "gearPriority": "クロスボウの物理ダメージ最優先。",
+        "caution": "序盤は柔らかいため、凍結してから近づいてください。",
+        "transitionCondition": "Lv11到達。凍結→粉砕が回っていること。"
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "パーマフロストボルト＋フラグメンテーション弾",
+        "supports": "最初のスピリットはHerald of Ash。",
+        "passivePriority": "Overwhelm／Curved Weapon／Rapid Reload方向。",
+        "gearPriority": "手袋・指輪のフラットダメージ、ライフ・耐性。",
+        "caution": "武器セット切替で手動リロードを避ける回しに慣れてください。",
+        "transitionCondition": "Lv21到達。武器セット切替が安定していること。"
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "パーマフロストボルト＋フラグメンテーション弾。Act2試練で無慈悲な殺し屋（Pitiless Killer）",
+        "supports": "Herald of Ice＋Shard Scavengerを武器セット分割で両立（スピリット30）。",
+        "passivePriority": "弾薬系と元素系を伸ばします。",
+        "gearPriority": "クロスボウ物理ダメージと回避力。",
+        "caution": "カリングが入るとボスの締めが安定します。",
+        "transitionCondition": "Lv31到達。試練を済ませていること。"
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "パーマフロストボルト＋フラグメンテーション弾。Act3試練以降Judge, Jury, and Executionerへ",
+        "supports": "品質はパーマフロストボルト→フラグメンテーション弾→Explosive Grenadeの順。",
+        "passivePriority": "弾薬・元素ノータブルをそろえます。",
+        "gearPriority": "回避力、ライフ、耐性。",
+        "caution": "Judge, Jury, and Executionerの日本語名はPoE2DB日本語版で確認できていないため英語名で表記します。",
+        "transitionCondition": "Lv41到達。デシメイティングストライクが入っていること。"
+      },
+      {
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "ボスはFreezing Mark→パーマフロストボルト→フラグメンテーション弾（ユニークは凍結1回で最大3回消費）",
+        "supports": "武器セット切替で手動リロード回避。",
+        "passivePriority": "回避と元素を伸ばします。",
+        "gearPriority": "クロスボウとフラットダメージ、耐性上限。",
+        "caution": "1.0.0b修正後の前提で、凍結消費の回数を超えて撃たないでください。",
+        "transitionCondition": "キャンペーン終了。ボスの回しが安定していること。"
+      },
+      {
+        "label": "Mapping開始",
+        "mainSkill": "パーマフロストボルト＋フラグメンテーション弾。執念の儀式（Obsessive Rituals）でソーサリーワード取得",
+        "supports": "回避力を伸ばし、バリア上限5,000を意識します。",
+        "passivePriority": "Reusable Ammunition／Full Salvo／Catalysis方向。",
+        "gearPriority": "回避力とライフ・耐性。アーマー＋回避力16,667超はDeflectionへ。",
+        "caution": "ソーサリーワードのバリア上限は5,000です。上限を超える分は無駄になります。",
+        "transitionCondition": "初期マップを安定して回れていること。"
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "パーマフロストボルト＋フラグメンテーション弾。儀式の清め（Ceremonial Ablution）でバリアが物理・混沌も受ける形へ",
+        "supports": "弾薬・元素ノータブルをそろえ切ります。",
+        "passivePriority": "回避・Deflection系（Sand in the Eyes／Enhanced Reflexes等）。",
+        "gearPriority": "回避力、Deflection、ライフ・耐性。",
+        "caution": "物理・混沌を受ける形になるまでは被弾に注意してください。",
+        "transitionCondition": "赤マップを回れていること。"
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "パーマフロストボルト完成形",
+        "supports": "強化ユニークは任意です。",
+        "passivePriority": "回避＋Deflectionを伸ばし切ります。",
+        "gearPriority": "Hyrri's Ire等の強化ユニークは任意。アーマー＋回避力16,667超はDeflectionへ振ります。",
+        "caution": "評価が割れている構成です。大きな投資の前に原典の更新を確認してください。",
+        "transitionCondition": "完成形の装備がそろっていること。"
+      }
+    ],
+    "mainSkill": "パーマフロストボルト＋フラグメンテーション弾",
+    "path": "/builds/mercenary/permafrost-witchhunter/",
+    "contentRevision": "109aa75d6fda384f"
+  },
+  {
+    "id": "huntress-radiant-grief-ritualist",
+    "name": "輝く嘆き・リチュアリスト",
+    "class": "Huntress",
+    "className": "ハントレス",
+    "ascendancy": "Ritualist",
+    "ascendancyName": "リチュアリスト",
+    "skills": [
+      "Incinerate"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "両手剣でチャージドスラッシュ／Earthrend／Sand Scour",
+        "supports": "物理ダメージの高い両手剣を店で更新します。",
+        "passivePriority": "発火強度とアーマー方向の土台を作ります。",
+        "gearPriority": "両手剣の物理ダメージ、ライフ、冷気耐性優先。",
+        "caution": "輝く嘆き入手までは別構成です。無理に進めないでください。",
+        "transitionCondition": "Lv11到達。両手剣を更新できていること。"
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "Lv16で輝く嘆き（Radiant Grief）へ乗り換え。CandlemakerのインシネレートでAct2ボス",
+        "supports": "Act2試練で吊るされた指（Unfurled Finger、指輪3枠目）。",
+        "passivePriority": "指輪の光半径を伸ばす方向へ。",
+        "gearPriority": "輝く嘆き（Radianceレベル18目安）、光半径付き指輪。",
+        "caution": "Act2ボスが苦しい時期です。インシネレートの入手を優先してください。",
+        "transitionCondition": "Lv21到達。Radianceで周回できていること。"
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "Radiance周回＋インシネレート単体",
+        "supports": "神秘との調和（Mystic Attunement）へ進みます。",
+        "passivePriority": "発火強度・可燃性強度・継続ダメージ持続・ダメージ加速。",
+        "gearPriority": "指輪の光半径・火ダメージ・耐性・ライフ。",
+        "caution": "開始時の代償で耐性が-20％です。耐性を最優先で埋めてください。",
+        "transitionCondition": "Lv31到達。耐性が整ってきていること。"
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "Act3で自前インシネレート取得しボスが安定。Radiance周回",
+        "supports": "Unwavering Stance取得で軽スタン無効化し、インシネレートを止められない形にします。",
+        "passivePriority": "アーマーと「アーマーが元素ダメージにも適用」（Tempered Defenses）、ジュエルソケット。",
+        "gearPriority": "アーマー＋ライフ、光半径、耐性。",
+        "caution": "Radianceに効くのは+火スキルレベルだけです。装備のModを取り違えないでください。",
+        "transitionCondition": "Lv41到達。ボスが安定していること。"
+      },
+      {
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "Radiance周回＋インシネレート単体",
+        "supports": "Blackflame前はSearing Touch／Cracklecreepで発火拡散。",
+        "passivePriority": "発火とアーマーを伸ばします。",
+        "gearPriority": "光半径、火ダメージ、ライフ、耐性上限。",
+        "caution": "3番目以降のアセンダンシーは候補提示（ワイルドウッドのしぶとさ／精巧な紋章／Devotion to the King）で、固定順は原典に明記されていません。",
+        "transitionCondition": "キャンペーン終了。耐性上限に達していること。"
+      },
+      {
+        "label": "Mapping開始",
+        "mainSkill": "Radiance周回＋インシネレート（Early Maps構成、実走Lv75）",
+        "supports": "アーマー＋ライフ、耐性上限維持。",
+        "passivePriority": "ジュエルと発火を伸ばします。",
+        "gearPriority": "アーマー、ライフ、光半径、耐性。",
+        "caution": "ユニーク依存が強まる段階です。個体条件を現物で確認してください。",
+        "transitionCondition": "初期マップを安定して回れていること。"
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Chernobog's Pillarでブロック50％、Solerai's Radianceで盲目＋発火加速",
+        "supports": "Fireflowerは最大火耐性76〜77％とアーマーがそろってから装備します。",
+        "passivePriority": "ブロックと発火を伸ばします。",
+        "gearPriority": "ブロック、アーマー、最大火耐性。",
+        "caution": "Fireflowerの条件を満たさないと自傷で倒れます。条件確認なしに装備しないでください。",
+        "transitionCondition": "赤マップを回れていること。"
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "T15〜T16構成（実走Lv91〜93）。Radianceレベル20化（Lv78でPerfect Flux）",
+        "supports": "Runeseeker's Call等は原典の完成形候補です。",
+        "passivePriority": "発火と防御を伸ばし切ります。",
+        "gearPriority": "光半径最大化、ブロック、アーマー、耐性。",
+        "caution": "価格は変動するため固定表記しません。ニッチ構成のため大きな投資は原典更新を確認してからにしてください。",
+        "transitionCondition": "完成形の装備がそろっていること。"
+      }
+    ],
+    "mainSkill": "輝く嘆きのRadiance＋インシネレート",
+    "path": "/builds/huntress/radiant-grief-ritualist/",
+    "contentRevision": "9ce1653c1c2f7042"
+  },
+  {
+    "id": "witch-plant-abyssal-lich",
+    "name": "植物アビサルリッチ（リッチ派生）",
+    "class": "Witch",
+    "className": "ウィッチ",
+    "ascendancy": "Abyssal Lich",
+    "ascendancyName": "アビサルリッチ",
+    "skills": [
+      "Entangle",
+      "Thrashing Vines"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "エンタングル（Entangle、Lv1〜）周回、Unearthミニオン。ボスはVolcano／フロストボム→ボーンストーム",
+        "supports": "筋力確保が必要です。",
+        "passivePriority": "Raw Power／Potent Incantation／Practiced Signs方向。",
+        "gearPriority": "物理スペルレベルの武器、ライフ、耐性。",
+        "caution": "キャンペーン中は通常リッチです。アビサルリッチ化はエンドゲームの到達形です。",
+        "transitionCondition": "Lv11到達。エンタングルで周回できていること。"
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "エンタングル＋Act2でサンダーストーム（Thunderstorm）追加",
+        "supports": "Accelerated Growthをエンタングルへ。1回目試練で魂なき体（Soulless Form）。",
+        "passivePriority": "Sacrificial Blood／Pure Energy方向。",
+        "gearPriority": "物理スペルレベルの杖／ワンド。",
+        "caution": "魂なき体はダメージの10％がESを素通りします。ライフも確保してください。",
+        "transitionCondition": "Lv21到達。試練を済ませていること。"
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "エンタングル＋サンダーストーム。物理スペルレベル付き杖へ",
+        "supports": "Act2ではアイテムレベル18でワンド+2、25で杖+3が目安です。",
+        "passivePriority": "Cut to the Bone／Repulsion方向（Act3以降）。",
+        "gearPriority": "物理スペルレベル、ES、耐性。",
+        "caution": "武器のアイテムレベルと物理スペルレベルを確認してください。",
+        "transitionCondition": "Lv31到達。杖の節目を満たしていること。"
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "Lv31・最初のLv9ジェムでスラッシングヴァイン（Thrashing Vines）追加",
+        "supports": "Blasphemy＋テンポラルチェイン。2回目試練でRupture the Soul（アビサル化でRupture the Flesh、物理ダメージで伸びる）。",
+        "passivePriority": "植物とESを伸ばします。",
+        "gearPriority": "物理スペルレベル、ES、耐性。",
+        "caution": "マナ消費が重くなります。マナ装備を並行して伸ばしてください。",
+        "transitionCondition": "Lv41到達。単体火力が安定していること。"
+      },
+      {
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "エンタングル＋スラッシングヴァイン＋サンダーストーム。Act4のGreater Jeweller's Orbをエンタングルへ",
+        "supports": "Act5〜6は同構成で完走します。",
+        "passivePriority": "植物・ES系を伸ばします。Wildsurge Incantationが核です。",
+        "gearPriority": "ES装備への移行開始。物理スペルレベル。",
+        "caution": "Wildsurge Incantationは嵐・植物スペル50％more／コスト50％減／持続75％減です。持続の短さを回しで補ってください。",
+        "transitionCondition": "キャンペーン終了。ESと耐性が初期マップ水準に達していること。"
+      },
+      {
+        "label": "Mapping開始",
+        "mainSkill": "エンタングル＋スラッシングヴァイン＋サンダーストーム（Tier 10〜15マップ前後でEarly Endgame構成へ）",
+        "supports": "ES装備へ移行します。",
+        "passivePriority": "ESと植物を伸ばします。",
+        "gearPriority": "ES、耐性、マナ。",
+        "caution": "マップ入り直後は通常リッチのままです。解放条件を急がないでください。",
+        "transitionCondition": "初期マップを安定して回れていること。"
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "永遠の命（Eternal Life）取得時にSacrificial Blood系ノードを外す",
+        "supports": "武器セットで植物とサンダーストームの役割を分割します。",
+        "passivePriority": "ESとリチャージを伸ばします。",
+        "gearPriority": "ES装備、物理スペルレベル。",
+        "caution": "永遠の命はESがある間ライフが変化しません。ESを切らさない運用が前提です。",
+        "transitionCondition": "赤マップを回れていること。"
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "Kulemak撃破でアビサルリッチ化（Rupture the Flesh）。クリスタリン・フィラクテリーでジュエル効果2倍",
+        "supports": "低ライフ版はES6,000超とリチャージ遅延3秒未満が条件です。",
+        "passivePriority": "ESとジュエルを伸ばし切ります。",
+        "gearPriority": "ES装備、ジュエル、アッツィリの軽蔑は強化枠。",
+        "caution": "解放前はアビサルリッチではありません。到達形として計画してください。",
+        "transitionCondition": "Kulemakを撃破し、アビサルリッチ化できていること。"
+      }
+    ],
+    "mainSkill": "エンタングル＋スラッシングヴァイン＋サンダーストーム",
+    "path": "/builds/witch/plant-abyssal-lich/",
+    "contentRevision": "f4c974497dc0b720"
   }
 ]

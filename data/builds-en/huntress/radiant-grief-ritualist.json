@@ -1,0 +1,268 @@
+{
+  "build": {
+    "id": "huntress-radiant-grief-ritualist",
+    "slug": "radiant-grief-ritualist",
+    "name": "Radiant Grief Ritualist",
+    "className": "Huntress",
+    "classSlug": "huntress",
+    "ascendancy": "Ritualist",
+    "version": "1.0",
+    "updatedAt": "2026-12-15",
+    "status": "verified",
+    "leagueStarter": false,
+    "ssf": false,
+    "budget": "No fixed price (depends on the unique helmet roll)",
+    "audience": "Players who want the niche build that ignites everything around them through a unique helmet's light radius. Not a ladder mainstream build and not a recommended starter.",
+    "difficulty": "High (unique dependent, hard Act 2 boss, starting penalties)",
+    "mainSkill": "Radiant Grief Radiance + Incinerate",
+    "beginnerRating": null,
+    "damageRating": 3,
+    "defenseRating": 3,
+    "mappingRating": 3,
+    "bossRating": 3,
+    "seoTitle": "PoE2 Huntress Radiant Grief Build | Ritualist Leveling",
+    "seoDescription": "PoE2 1.0 Huntress Radiant Grief Ritualist: light radius with a third ring slot, Incinerate single target, and the unique-dependent assumptions from an overseas live guide. A niche build.",
+    "strengths": [
+      "Radiant Grief (Lv16) grants Radiance that ignites nearby enemies; light radius increases both area and ignite magnitude.",
+      "Unfurled Finger (third ring) and Mystic Attunement (+25% ring and amulet bonuses) maximise ring light radius, a Ritualist-only setup.",
+      "The live guide publishes a Lv93 T16 character, with a campaign clear and red maps on launch day."
+    ],
+    "weaknesses": [
+      "Not ladder mainstream: Ritualist had 808 players (0.7%) on 2026-12-15 with no skill above 15%. Treat this as niche, not a starter recommendation.",
+      "Radiant Grief wants a level 18 Radiance roll; low rolls stall. Later stages lean on uniques such as Fireflower.",
+      "Starting penalties (30% less maximum mana, 25% less spirit, -20% elemental resistances) and a hard Act 2 boss. Radiance scales only with fire skill levels."
+    ],
+    "gearPriorities": [
+      "Helmet: Radiant Grief at Lv16, level 18 Radiance roll as the target",
+      "Three rings: light radius, fire damage, resistances, life",
+      "Armour: armour and life, resistances to cover the -20% starting penalty",
+      "Later, conditionally: Fireflower only with 76-77% maximum fire resistance and armour; Chernobog's Pillar for 50% block"
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1-10",
+        "mainSkill": "Two-handed sword with Charged Slash / Earthrend / Sand Scour",
+        "supports": "Update the sword's physical damage at vendors.",
+        "passivePriority": "Ignite magnitude and armour foundation.",
+        "gearPriority": "Sword physical damage, life, cold resistance first.",
+        "caution": "A different setup until Radiant Grief; do not push.",
+        "transitionCondition": "Reach Lv11 updating the sword.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv11-20",
+        "mainSkill": "Swap to Radiant Grief at Lv16; Candlemaker Incinerate for the Act 2 boss",
+        "supports": "Act 2 trial: Unfurled Finger for a third ring.",
+        "passivePriority": "Ring light radius direction.",
+        "gearPriority": "Radiant Grief (level 18 Radiance target), light radius rings.",
+        "caution": "The Act 2 boss is the hard part; prioritise Incinerate.",
+        "transitionCondition": "Reach Lv21 clearing with Radiance.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv21-30",
+        "mainSkill": "Radiance clear plus Incinerate single target",
+        "supports": "Progress toward Mystic Attunement.",
+        "passivePriority": "Ignite magnitude, flammability magnitude, damage over time duration, damage acceleration.",
+        "gearPriority": "Ring light radius, fire damage, resistances, life.",
+        "caution": "Cover the -20% resistance penalty first.",
+        "transitionCondition": "Reach Lv31 with resistances coming together.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv31-40",
+        "mainSkill": "Own Incinerate in Act 3 stabilises bosses; Radiance clear",
+        "supports": "Unwavering Stance prevents light stuns interrupting Incinerate.",
+        "passivePriority": "Armour, Tempered Defenses, jewel sockets.",
+        "gearPriority": "Armour, life, light radius, resistances.",
+        "caution": "Only fire skill levels scale Radiance; check mods carefully.",
+        "transitionCondition": "Reach Lv41 with stable bosses.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv41-Campaign end",
+        "mainSkill": "Radiance clear plus Incinerate single target",
+        "supports": "Searing Touch / Cracklecreep spread ignites before Blackflame.",
+        "passivePriority": "Ignite and armour nodes.",
+        "gearPriority": "Light radius, fire damage, life, resistance cap.",
+        "caution": "Later ascendancy points are candidates only in the source; no fixed order is stated.",
+        "transitionCondition": "Finish the campaign at resistance cap.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Mapping start",
+        "mainSkill": "Radiance plus Incinerate, early maps setup from a Lv75 live character",
+        "supports": "Armour, life and resistance cap upkeep.",
+        "passivePriority": "Jewels and ignite nodes.",
+        "gearPriority": "Armour, life, light radius, resistances.",
+        "caution": "Unique dependence grows; check rolls in person.",
+        "transitionCondition": "Clear early maps steadily.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Chernobog's Pillar for 50% block; Solerai's Radiance for blind and faster ignites",
+        "supports": "Equip Fireflower only with 76-77% maximum fire resistance and armour ready.",
+        "passivePriority": "Block and ignite nodes.",
+        "gearPriority": "Block, armour, maximum fire resistance.",
+        "caution": "Fireflower without its conditions kills you with self damage.",
+        "transitionCondition": "Clear red maps.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Endgame",
+        "mainSkill": "T15-T16 setup from Lv91-93 live characters; Radiance level 20 via Perfect Flux at Lv78",
+        "supports": "Runeseeker's Call and similar are finished-form candidates in the source.",
+        "passivePriority": "Finish ignite and defence nodes.",
+        "gearPriority": "Maximum light radius, block, armour, resistances.",
+        "caution": "Prices move; this is niche, so check guide updates before large investment.",
+        "transitionCondition": "Finished gear assembled.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      }
+    ],
+    "ratingEvidence": {
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": false,
+          "moderateOperation": false,
+          "noDodgeRequirement": false,
+          "ssfConfirmed": false
+        },
+        "note": "Overseas tier votes were A1 (Maxroll), D2 and two unrated, and the build is not ladder mainstream, so this is a conservative C tier with an explicit niche warning. Popularity is not used as proof of strength.",
+        "score": null,
+        "verifiedChecks": {}
+      },
+      "damage": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were A1 (Maxroll), D2 and two unrated, and the build is not ladder mainstream, so this is a conservative C tier with an explicit niche warning. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist",
+        "sourceName": "Mobalytics: Radiant Grief Ritualist"
+      },
+      "defense": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were A1 (Maxroll), D2 and two unrated, and the build is not ladder mainstream, so this is a conservative C tier with an explicit niche warning. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist",
+        "sourceName": "Mobalytics: Radiant Grief Ritualist"
+      },
+      "mapping": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were A1 (Maxroll), D2 and two unrated, and the build is not ladder mainstream, so this is a conservative C tier with an explicit niche warning. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist",
+        "sourceName": "Mobalytics: Radiant Grief Ritualist"
+      },
+      "boss": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were A1 (Maxroll), D2 and two unrated, and the build is not ladder mainstream, so this is a conservative C tier with an explicit niche warning. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist",
+        "sourceName": "Mobalytics: Radiant Grief Ritualist"
+      },
+      "checkedAt": "2026-12-15"
+    },
+    "reviewedFacts": {
+      "checkedAt": "2026-12-15",
+      "difficulty": "High (unique dependent, starting penalties, hard Act 2 boss)",
+      "gearDependence": "Depends on a Radiant Grief roll with level 18 Radiance; later uniques such as Fireflower",
+      "operation": "Medium (Radiance clear plus Incinerate single target)",
+      "source": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist",
+      "ssfNote": "Depends on the unique helmet roll, so this is not built around SSF."
+    },
+    "sources": [
+      {
+        "checkedAt": "2026-12-15",
+        "name": "Mobalytics: Radiant Grief Righteous Fire Ritualist (updated 2026-12-15)",
+        "type": "Overseas live guide",
+        "url": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "MetaRoad: PoE2 1.0 League Starter Tier List (2026-12-15)",
+        "type": "Ladder aggregate",
+        "url": "https://metaroad.gg/poe2/meta/poe2-1-0-league-starter-tier-list"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "PoE2DB: Radiant Grief",
+        "type": "Game data",
+        "url": "https://poe2db.tw/jp/Radiant_Grief"
+      }
+    ],
+    "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "Added from an overseas live guide and ladder data, with the niche-build warning stated up front."
+      }
+    ]
+  },
+  "related": [
+    {
+      "id": "huntress-companion",
+      "name": "Companion Spirit Walker",
+      "classSlug": "huntress",
+      "slug": "companion"
+    },
+    {
+      "id": "huntress-minion-spirit-walker",
+      "name": "Minion Spirit Walker",
+      "classSlug": "huntress",
+      "slug": "minion-spirit-walker"
+    },
+    {
+      "id": "huntress-twister-spirit-walker",
+      "name": "Twister Spirit Walker",
+      "classSlug": "huntress",
+      "slug": "twister-spirit-walker"
+    }
+  ]
+}

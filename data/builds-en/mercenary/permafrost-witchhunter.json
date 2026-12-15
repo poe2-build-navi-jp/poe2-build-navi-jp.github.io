@@ -1,0 +1,277 @@
+{
+  "build": {
+    "id": "mercenary-permafrost-witchhunter",
+    "slug": "permafrost-witchhunter",
+    "name": "Permafrost Bolts Witchhunter",
+    "className": "Mercenary",
+    "classSlug": "mercenary",
+    "ascendancy": "Witchhunter",
+    "version": "1.0",
+    "updatedAt": "2026-12-15",
+    "status": "verified",
+    "leagueStarter": true,
+    "ssf": true,
+    "budget": "No fixed price (no mandatory uniques)",
+    "audience": "Players who want the crossbow freeze-and-shatter rotation from Lv1 to endgame; the Witchhunter version of shared Mercenary leveling.",
+    "difficulty": "Medium (fragile early, positioning dependent)",
+    "mainSkill": "Permafrost Bolts + Fragmentation Rounds",
+    "beginnerRating": 3,
+    "damageRating": 3,
+    "defenseRating": 3,
+    "mappingRating": 4,
+    "bossRating": 3,
+    "seoTitle": "PoE2 Mercenary Permafrost Bolts Build | Witchhunter Leveling",
+    "seoDescription": "PoE2 1.0 Mercenary Permafrost Bolts Witchhunter: freeze-and-shatter rotation, Sorcery Ward cap and ascendancy order from overseas live guides and ladder data, on post-1.0.0b assumptions.",
+    "strengths": [
+      "On 2026-12-15 ladder data Witchhunter had 1,177 players (1.0%), 91% crossbow, Permafrost Bolts 58% and Fragmentation Rounds 57%.",
+      "Same skills from Lv1 to endgame, no mandatory uniques, and the live guide calls it SSF-friendly.",
+      "Witchhunter value is Pitiless Killer (culling), Judge, Jury, and Executioner, and Obsessive Rituals (Sorcery Ward)."
+    ],
+    "weaknesses": [
+      "Evaluation is sharply split: Maxroll rates it S, the other four lists rate it C, so this page uses a conservative C tier.",
+      "The same skills work on Tactician and Gemling; the guide itself notes some players level as Tactician and swap later.",
+      "1.0.0b fixed a Fragmentation Rounds freeze-consumption bug, so damage is lower than pre-fix guides and videos. Early defence is fragile and Sorcery Ward was nerfed."
+    ],
+    "gearPriorities": [
+      "Crossbow: physical damage first",
+      "Gloves and rings: flat damage, life, resistances",
+      "Armour: evasion, life, resistances; armour plus evasion above 16,667 does not help the ward, so take Deflection",
+      "Optional upgrades: Hyrri's Ire, Sine Aequo, Yoke of Suffering"
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1-10",
+        "mainSkill": "Permafrost Bolts on set 1 plus Fragmentation Rounds on set 2: freeze, then shatter",
+        "supports": "Explosive Grenade without Multishot for bosses.",
+        "passivePriority": "Remorseless / Ricochet direction.",
+        "gearPriority": "Crossbow physical damage first.",
+        "caution": "Fragile early; freeze before closing in.",
+        "transitionCondition": "Reach Lv11 with freeze-and-shatter working.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv11-20",
+        "mainSkill": "Permafrost Bolts + Fragmentation Rounds",
+        "supports": "First spirit is Herald of Ash.",
+        "passivePriority": "Overwhelm / Curved Weapon / Rapid Reload direction.",
+        "gearPriority": "Flat damage on gloves and rings, life, resistances.",
+        "caution": "Weapon-set swapping avoids manual reloads.",
+        "transitionCondition": "Reach Lv21 swapping sets reliably.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv21-30",
+        "mainSkill": "Permafrost Bolts + Fragmentation Rounds; Pitiless Killer in Act 2 trial",
+        "supports": "Herald of Ice plus Shard Scavenger split across weapon sets (30 spirit).",
+        "passivePriority": "Ammo and elemental nodes.",
+        "gearPriority": "Crossbow physical damage and evasion.",
+        "caution": "Culling stabilises boss finishes.",
+        "transitionCondition": "Reach Lv31 with the trial done.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv31-40",
+        "mainSkill": "Permafrost Bolts + Fragmentation Rounds; Judge, Jury, and Executioner after Act 3 trial",
+        "supports": "Quality order: Permafrost Bolts, Fragmentation Rounds, Explosive Grenade.",
+        "passivePriority": "Ammo and elemental notables.",
+        "gearPriority": "Evasion, life, resistances.",
+        "caution": "Check the node effect in game before investing.",
+        "transitionCondition": "Reach Lv41 with Decimating Strike online.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv41-Campaign end",
+        "mainSkill": "Bosses: Freezing Mark, Permafrost Bolts, Fragmentation Rounds (uniques consume freeze up to three times)",
+        "supports": "Weapon-set swapping avoids manual reloads.",
+        "passivePriority": "Evasion and elemental nodes.",
+        "gearPriority": "Crossbow, flat damage, resistance cap.",
+        "caution": "On post-1.0.0b assumptions, do not fire beyond the freeze consumption count.",
+        "transitionCondition": "Finish the campaign with a stable boss rotation.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Mapping start",
+        "mainSkill": "Permafrost Bolts + Fragmentation Rounds; Obsessive Rituals grants Sorcery Ward",
+        "supports": "Raise evasion and mind the 5,000 ward cap.",
+        "passivePriority": "Reusable Ammunition / Full Salvo / Catalysis direction.",
+        "gearPriority": "Evasion, life, resistances; armour plus evasion above 16,667 goes to Deflection.",
+        "caution": "Sorcery Ward caps at 5,000; excess is wasted.",
+        "transitionCondition": "Clear early maps steadily.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Permafrost Bolts + Fragmentation Rounds; Ceremonial Ablution lets the ward take physical and chaos hits",
+        "supports": "Finish ammo and elemental notables.",
+        "passivePriority": "Evasion and Deflection nodes such as Sand in the Eyes and Enhanced Reflexes.",
+        "gearPriority": "Evasion, Deflection, life, resistances.",
+        "caution": "Until Ceremonial Ablution, physical and chaos hits still hurt.",
+        "transitionCondition": "Clear red maps.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Endgame",
+        "mainSkill": "Finished Permafrost Bolts",
+        "supports": "Upgrade uniques are optional.",
+        "passivePriority": "Finish evasion and Deflection.",
+        "gearPriority": "Optional Hyrri's Ire and similar; excess armour plus evasion goes to Deflection.",
+        "caution": "Evaluation is split; check guide updates before large investment.",
+        "transitionCondition": "Finished gear assembled.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      }
+    ],
+    "ratingEvidence": {
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": true,
+          "moderateOperation": false,
+          "noDodgeRequirement": false,
+          "ssfConfirmed": true
+        },
+        "note": "Overseas tier votes were S1 (Maxroll) and C4, a sharp split, so this is a conservative C tier on post-1.0.0b Fragmentation Rounds assumptions. Popularity is not used as proof of strength.",
+        "score": 3,
+        "verifiedChecks": {
+          "earlyMainSkill": {
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/permafrost-witch-hunter-build/"
+          },
+          "ssfConfirmed": {
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/permafrost-witch-hunter-build/"
+          }
+        }
+      },
+      "damage": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were S1 (Maxroll) and C4, a sharp split, so this is a conservative C tier on post-1.0.0b Fragmentation Rounds assumptions. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/permafrost-witch-hunter-build/",
+        "sourceName": "ConquestCapped: Permafrost Witch Hunter"
+      },
+      "defense": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were S1 (Maxroll) and C4, a sharp split, so this is a conservative C tier on post-1.0.0b Fragmentation Rounds assumptions. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/permafrost-witch-hunter-build/",
+        "sourceName": "ConquestCapped: Permafrost Witch Hunter"
+      },
+      "mapping": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were S1 (Maxroll) and C4, a sharp split, so this is a conservative C tier on post-1.0.0b Fragmentation Rounds assumptions. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 4,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/permafrost-witch-hunter-build/",
+        "sourceName": "ConquestCapped: Permafrost Witch Hunter"
+      },
+      "boss": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were S1 (Maxroll) and C4, a sharp split, so this is a conservative C tier on post-1.0.0b Fragmentation Rounds assumptions. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/permafrost-witch-hunter-build/",
+        "sourceName": "ConquestCapped: Permafrost Witch Hunter"
+      },
+      "checkedAt": "2026-12-15"
+    },
+    "reviewedFacts": {
+      "checkedAt": "2026-12-15",
+      "difficulty": "Medium (fragile early, positioning dependent)",
+      "gearDependence": "No mandatory uniques; upgrade uniques optional",
+      "operation": "Medium (freeze-and-shatter plus weapon-set swapping)",
+      "source": "https://conquestcapped.com/guides/path-of-exile-2/permafrost-witch-hunter-build/",
+      "ssfNote": "The live guide explicitly calls it SSF-friendly with no mandatory uniques."
+    },
+    "sources": [
+      {
+        "checkedAt": "2026-12-15",
+        "name": "ConquestCapped: Permafrost Witch Hunter Build (updated 2026-12-11)",
+        "type": "Overseas live guide",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/permafrost-witch-hunter-build/"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "MetaRoad: PoE2 1.0 League Starter Tier List (2026-12-15)",
+        "type": "Ladder aggregate",
+        "url": "https://metaroad.gg/poe2/meta/poe2-1-0-league-starter-tier-list"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "PoE2DB: Witchhunter",
+        "type": "Game data",
+        "url": "https://poe2db.tw/jp/Witchhunter"
+      }
+    ],
+    "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "Added from overseas live guides and ladder data, noting the split evaluation and post-fix assumptions."
+      }
+    ]
+  },
+  "related": [
+    {
+      "id": "mercenary-supporting-fire-tactician",
+      "name": "Shockburst Shard Tactician",
+      "classSlug": "mercenary",
+      "slug": "supporting-fire-tactician"
+    },
+    {
+      "id": "mercenary-twister-gemling",
+      "name": "Twister Gemling",
+      "classSlug": "mercenary",
+      "slug": "twister-gemling"
+    },
+    {
+      "id": "mercenary-grenade-gemling",
+      "name": "Grenade Gemling",
+      "classSlug": "mercenary",
+      "slug": "grenade-gemling"
+    }
+  ]
+}

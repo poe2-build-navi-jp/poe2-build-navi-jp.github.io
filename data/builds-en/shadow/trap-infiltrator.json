@@ -12,7 +12,7 @@
     "updatedAt": "2026-12-15",
     "status": "verified",
     "mainSkill": "Shrapnel Trap + Freezing Trap",
-    "beginnerRating": 2,
+    "beginnerRating": 3,
     "damageRating": 4,
     "defenseRating": 2,
     "mappingRating": 3,
@@ -20,7 +20,7 @@
     "difficulty": "Medium to high (many buttons; not verified in actual play)",
     "budget": "No fixed price",
     "leagueStarter": true,
-    "ssf": null,
+    "ssf": true,
     "strengths": [
       "In an early 1.0 ladder aggregate (2026-12-12, 115,230 characters), Infiltrator was 12.4% and second overall, with trap builds reported as the mainstream.",
       "The main weapon is a single trap, with a dagger for Shroud on the other set, so gear upgrades are lighter than dagger builds that must upgrade two good daggers at once.",
@@ -204,14 +204,18 @@
         "checks": {
           "earlyMainSkill": true,
           "moderateOperation": false,
-          "ssfConfirmed": false,
+          "ssfConfirmed": true,
           "noDodgeRequirement": false
         },
         "note": "The core combo works early, but many buttons and fragility until geared mean only the early-skill condition is confirmed.",
-        "score": 2,
+        "score": 3,
         "verifiedChecks": {
           "earlyMainSkill": {
-            "basis": "Confirmed in 1.0 sources (see Japanese page for details).",
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/trap-infiltrator-build/"
+          },
+          "ssfConfirmed": {
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
             "source": "https://conquestcapped.com/guides/path-of-exile-2/trap-infiltrator-build/"
           }
         }
@@ -262,7 +266,10 @@
         "date": "2026-12-15",
         "summary": "Expanded leveling to the standard eight stages and re-checked rating evidence against 1.0 sources."
       }
-    ]
+    ],
+    "reviewedFacts": {
+      "ssfNote": "The live guide explicitly calls it SSF-friendly with one rare trap weapon (ConquestCapped)."
+    }
   },
   "related": [
     {

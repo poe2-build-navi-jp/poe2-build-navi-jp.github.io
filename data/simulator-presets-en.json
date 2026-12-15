@@ -349,7 +349,7 @@
     ],
     "mainSkill": "[Retired in 1.0] Attach Infernal Legion II to a companion tamed with Tame Beast (a Plague Harvester) for a radial DoT that constantly Ignites nearby enemies. For a new 1.0 start, move to the Minion Army Acolyte of Chayula build (minion-chayula) instead",
     "path": "/builds/monk/infernal-legion-chayula/",
-    "contentRevision": "4cdea2ff934e8828"
+    "contentRevision": "b2596ea1548b676e"
   },
   {
     "id": "warrior-shield-wall-warbringer",
@@ -701,7 +701,7 @@
     ],
     "mainSkill": "Bind Spectre army + Waking Dream purple flames",
     "path": "/builds/monk/lightning-minion-chayula/",
-    "contentRevision": "e23eac5a68bccaca"
+    "contentRevision": "2a339bc2e6babdbe"
   },
   {
     "id": "ranger-twister-deadeye",
@@ -877,7 +877,7 @@
     ],
     "mainSkill": "Skeletal Reaver-centred minion army + Waking Dream purple flames",
     "path": "/builds/monk/minion-chayula/",
-    "contentRevision": "733b997149c5d786"
+    "contentRevision": "b533a11d5127550a"
   },
   {
     "id": "monk-oil-barrage",
@@ -3002,5 +3002,449 @@
     "mainSkill": "Ancestral Warrior Totem + Thunderstorm",
     "path": "/builds/druid/ancestral-totem-shaman/",
     "contentRevision": "545bdb87928ffd8a"
+  },
+  {
+    "id": "witch-exsanguinate-blood-mage",
+    "name": "Exsanguinate Blood Mage",
+    "class": "Witch",
+    "className": "Witch",
+    "ascendancy": "Blood Mage",
+    "ascendancyName": "Blood Mage",
+    "skills": [
+      "Exsanguinate",
+      "Bonestorm"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "Contagion + Unearth, then Bone Cage for clear; Bonestorm for bosses",
+        "supports": "First spirit is Ravenous Swarm.",
+        "passivePriority": "Physical spell and life nodes.",
+        "gearPriority": "Physical spell level staff, life, resistances.",
+        "caution": "Weak before Exsanguinate unlocks; update gear instead of pushing.",
+        "transitionCondition": "Reach Lv11 with Bonestorm handling bosses."
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "Act 2 trial: Sanguimancy + Blood Barbs unlocks Exsanguinate",
+        "supports": "Chain I / Brutality I / Zenith I; recover with Life Remnants.",
+        "passivePriority": "Raw Power / Potent Incantation direction.",
+        "gearPriority": "Physical spell level staff, life, resistances.",
+        "caution": "Skills also cost life equal to base mana cost; pick up Life Remnants.",
+        "transitionCondition": "Reach Lv21 clearing with Exsanguinate."
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "Exsanguinate + Bonestorm; Vitality Siphon in Act 3 trial",
+        "supports": "Blasphemy + Temporal Chains; Chiming Staff on set 2 for Sigil of Power.",
+        "passivePriority": "Sacrificial Blood / Cut to the Bone direction.",
+        "gearPriority": "Swap to a physical spell level staff.",
+        "caution": "Recovery is thin before Vitality Siphon.",
+        "transitionCondition": "Reach Lv31 with stable leech."
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "Exsanguinate + Bonestorm; Bushwhack at Lv33",
+        "supports": "Without Bushwhack, put a Pin support in Exsanguinate. Four links around Lv35-45.",
+        "passivePriority": "Pin cluster direction.",
+        "gearPriority": "Bushwhack (Lv33): physical damage builds pin.",
+        "caution": "Pinning is the defence; keep distance from unpinnable enemies.",
+        "transitionCondition": "Reach Lv41 pinning reliably."
+      },
+      {
+        "label": "Level 41 to campaign completion",
+        "mainSkill": "Exsanguinate + Bonestorm; Screamcatcher at Lv49 for one-button play",
+        "supports": "Take Mind Over Matter in Acts 5-6 once mana gear is ready.",
+        "passivePriority": "Pin cluster (Ossification / Excruciation / Shredding Force) and Mind Over Matter.",
+        "gearPriority": "Screamcatcher (Lv49), mana, life, resistances.",
+        "caution": "Running out of mana collapses the defence; do not take Mind Over Matter early.",
+        "transitionCondition": "Finish the campaign with stable pin and mana."
+      },
+      {
+        "label": "Starting maps",
+        "mainSkill": "Exsanguinate focus; Grasping Wounds",
+        "supports": "Swap curse to Vulnerability. Five links around Lv65.",
+        "passivePriority": "Might of the Ossuary direction.",
+        "gearPriority": "Life, energy shield, mana, resistances.",
+        "caution": "25% of hit life loss is taken over 4 seconds; keep recovery up.",
+        "transitionCondition": "Clear early maps stably."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Exsanguinate + Eternal Screams; crit swap is optional",
+        "supports": "About half of live players swap to crit; stay non-crit in campaign.",
+        "passivePriority": "Finish pin cluster and Might of the Ossuary.",
+        "gearPriority": "Physical spell levels and cast speed; crit chance if swapping.",
+        "caution": "The crit swap is optional; do not swap before gear is ready.",
+        "transitionCondition": "Clear red maps."
+      },
+      {
+        "label": "Completed endgame setup",
+        "mainSkill": "Finished Exsanguinate; Crimson Power",
+        "supports": "Six links around Lv90. Touch of the Grave lets physical spell crits build pin.",
+        "passivePriority": "Crimson Power adds life equal to body armour energy shield.",
+        "gearPriority": "High energy shield body armour, physical spell levels, mana.",
+        "caution": "Prices move; check the two uniques in person.",
+        "transitionCondition": "Finished gear assembled."
+      }
+    ],
+    "mainSkill": "Exsanguinate + Bonestorm",
+    "path": "/builds/witch/exsanguinate-blood-mage/",
+    "contentRevision": "ae75f8631137aaea"
+  },
+  {
+    "id": "sorceress-snap-comet-chronomancer",
+    "name": "Snap and Comet Chronomancer",
+    "class": "Sorceress",
+    "className": "Sorceress",
+    "ascendancy": "Chronomancer",
+    "ascendancyName": "Chronomancer",
+    "skills": [
+      "Snap",
+      "Comet"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "Contagion + Essence Drain until cold supports arrive; Ember Fusillade + Orb of Storms for bosses, then Ice Nova + Frost Bomb",
+        "supports": "First spirit is Mana Remnants.",
+        "passivePriority": "Raw Power / Elemental Force direction.",
+        "gearPriority": "Cold spell level weapon, life, resistances.",
+        "caution": "Bridge with other skills until the cold setup is ready.",
+        "transitionCondition": "Reach Lv11 clearing with Ice Nova."
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "Ice Nova + Frost Bomb; Frost Darts + Flame Wall for bosses",
+        "supports": "Act 2 trial: Quicksand Hourglass grants Sands of Time.",
+        "passivePriority": "Roil direction.",
+        "gearPriority": "One fire damage roll on the weapon.",
+        "caution": "Without fire damage ignites never start.",
+        "transitionCondition": "Reach Lv21 with the trial done."
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "Ice Nova + Snap clear; Eye of Winter for single target",
+        "supports": "Cold Infusion enlarges Ice Nova.",
+        "passivePriority": "Endless Blizzard / Glaciation direction.",
+        "gearPriority": "Cold spell levels, life, resistances.",
+        "caution": "Buttons increase; fix your rotation order.",
+        "transitionCondition": "Reach Lv31 consuming freezes with Snap."
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "Add Frost Wall around Lv31; Ice Nova + Snap + Frost Wall",
+        "supports": "After Act 3 trial: Phased Form, then Footprints in the Sand for Temporal Rift.",
+        "passivePriority": "Cold and area nodes.",
+        "gearPriority": "Life and resistances first; energy shield swap comes later.",
+        "caution": "On bosses where Frost Wall misbehaves, use Frostbolt freeze plus Comet.",
+        "transitionCondition": "Reach Lv41 clearing safely with freeze and slow."
+      },
+      {
+        "label": "Level 41 to campaign completion",
+        "mainSkill": "Ice Nova + Snap + Frost Wall + Frost Bomb",
+        "supports": "Leveling tree is the endgame tree without crit and energy shield.",
+        "passivePriority": "Climate Change, Infusion, Inescapable Cold, Archon of the Storm direction.",
+        "gearPriority": "Resistance cap and life first.",
+        "caution": "Do not move to energy shield during the campaign.",
+        "transitionCondition": "Finish the campaign at resistance cap."
+      },
+      {
+        "label": "Starting maps",
+        "mainSkill": "Freeze with Frostbolt + Frost Wall + Frost Bomb; Comet and Snap manual",
+        "supports": "Manual play before Cast on Elemental Ailment.",
+        "passivePriority": "Cold and cast speed.",
+        "gearPriority": "Cold spell levels, mana, life, resistances.",
+        "caution": "Comet casts slowly; freeze first.",
+        "transitionCondition": "Clear early maps stably."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Cast on Elemental Ailment + Comet is the main damage; Snap every 8 seconds for Rising Tempest",
+        "supports": "Elemental Weakness + Sigil of Power on weapon set 2.",
+        "passivePriority": "Energy shield and Efficient Casting direction.",
+        "gearPriority": "Start moving to energy shield gear.",
+        "caution": "Forgetting Rising Tempest upkeep loses damage.",
+        "transitionCondition": "Clear red maps."
+      },
+      {
+        "label": "Completed endgame setup",
+        "mainSkill": "Finished Comet; Now and Again",
+        "supports": "Blueflame Bracers / Snakepit and Whispers of Doom for two curses are optional upgrades.",
+        "passivePriority": "Finish energy shield and cold nodes.",
+        "gearPriority": "Energy shield gear and cold spell levels.",
+        "caution": "Upgrade uniques are optional; check prices and rolls in person.",
+        "transitionCondition": "Finished gear assembled."
+      }
+    ],
+    "mainSkill": "Snap + Comet, Ice Nova + Frost Bomb",
+    "path": "/builds/sorceress/snap-comet-chronomancer/",
+    "contentRevision": "51467bef91f7316a"
+  },
+  {
+    "id": "mercenary-permafrost-witchhunter",
+    "name": "Permafrost Bolts Witchhunter",
+    "class": "Mercenary",
+    "className": "Mercenary",
+    "ascendancy": "Witchhunter",
+    "ascendancyName": "Witchhunter",
+    "skills": [
+      "Permafrost Bolts",
+      "Fragmentation Rounds"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "Permafrost Bolts on set 1 plus Fragmentation Rounds on set 2: freeze, then shatter",
+        "supports": "Explosive Grenade without Multishot for bosses.",
+        "passivePriority": "Remorseless / Ricochet direction.",
+        "gearPriority": "Crossbow physical damage first.",
+        "caution": "Fragile early; freeze before closing in.",
+        "transitionCondition": "Reach Lv11 with freeze-and-shatter working."
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "Permafrost Bolts + Fragmentation Rounds",
+        "supports": "First spirit is Herald of Ash.",
+        "passivePriority": "Overwhelm / Curved Weapon / Rapid Reload direction.",
+        "gearPriority": "Flat damage on gloves and rings, life, resistances.",
+        "caution": "Weapon-set swapping avoids manual reloads.",
+        "transitionCondition": "Reach Lv21 swapping sets reliably."
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "Permafrost Bolts + Fragmentation Rounds; Pitiless Killer in Act 2 trial",
+        "supports": "Herald of Ice plus Shard Scavenger split across weapon sets (30 spirit).",
+        "passivePriority": "Ammo and elemental nodes.",
+        "gearPriority": "Crossbow physical damage and evasion.",
+        "caution": "Culling stabilises boss finishes.",
+        "transitionCondition": "Reach Lv31 with the trial done."
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "Permafrost Bolts + Fragmentation Rounds; Judge, Jury, and Executioner after Act 3 trial",
+        "supports": "Quality order: Permafrost Bolts, Fragmentation Rounds, Explosive Grenade.",
+        "passivePriority": "Ammo and elemental notables.",
+        "gearPriority": "Evasion, life, resistances.",
+        "caution": "Check the node effect in game before investing.",
+        "transitionCondition": "Reach Lv41 with Decimating Strike online."
+      },
+      {
+        "label": "Level 41 to campaign completion",
+        "mainSkill": "Bosses: Freezing Mark, Permafrost Bolts, Fragmentation Rounds (uniques consume freeze up to three times)",
+        "supports": "Weapon-set swapping avoids manual reloads.",
+        "passivePriority": "Evasion and elemental nodes.",
+        "gearPriority": "Crossbow, flat damage, resistance cap.",
+        "caution": "On post-1.0.0b assumptions, do not fire beyond the freeze consumption count.",
+        "transitionCondition": "Finish the campaign with a stable boss rotation."
+      },
+      {
+        "label": "Starting maps",
+        "mainSkill": "Permafrost Bolts + Fragmentation Rounds; Obsessive Rituals grants Sorcery Ward",
+        "supports": "Raise evasion and mind the 5,000 ward cap.",
+        "passivePriority": "Reusable Ammunition / Full Salvo / Catalysis direction.",
+        "gearPriority": "Evasion, life, resistances; armour plus evasion above 16,667 goes to Deflection.",
+        "caution": "Sorcery Ward caps at 5,000; excess is wasted.",
+        "transitionCondition": "Clear early maps stably."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Permafrost Bolts + Fragmentation Rounds; Ceremonial Ablution lets the ward take physical and chaos hits",
+        "supports": "Finish ammo and elemental notables.",
+        "passivePriority": "Evasion and Deflection nodes such as Sand in the Eyes and Enhanced Reflexes.",
+        "gearPriority": "Evasion, Deflection, life, resistances.",
+        "caution": "Until Ceremonial Ablution, physical and chaos hits still hurt.",
+        "transitionCondition": "Clear red maps."
+      },
+      {
+        "label": "Completed endgame setup",
+        "mainSkill": "Finished Permafrost Bolts",
+        "supports": "Upgrade uniques are optional.",
+        "passivePriority": "Finish evasion and Deflection.",
+        "gearPriority": "Optional Hyrri's Ire and similar; excess armour plus evasion goes to Deflection.",
+        "caution": "Evaluation is split; check guide updates before large investment.",
+        "transitionCondition": "Finished gear assembled."
+      }
+    ],
+    "mainSkill": "Permafrost Bolts + Fragmentation Rounds",
+    "path": "/builds/mercenary/permafrost-witchhunter/",
+    "contentRevision": "109aa75d6fda384f"
+  },
+  {
+    "id": "huntress-radiant-grief-ritualist",
+    "name": "Radiant Grief Ritualist",
+    "class": "Huntress",
+    "className": "Huntress",
+    "ascendancy": "Ritualist",
+    "ascendancyName": "Ritualist",
+    "skills": [
+      "Incinerate"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "Two-handed sword with Charged Slash / Earthrend / Sand Scour",
+        "supports": "Update the sword's physical damage at vendors.",
+        "passivePriority": "Ignite magnitude and armour foundation.",
+        "gearPriority": "Sword physical damage, life, cold resistance first.",
+        "caution": "A different setup until Radiant Grief; do not push.",
+        "transitionCondition": "Reach Lv11 updating the sword."
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "Swap to Radiant Grief at Lv16; Candlemaker Incinerate for the Act 2 boss",
+        "supports": "Act 2 trial: Unfurled Finger for a third ring.",
+        "passivePriority": "Ring light radius direction.",
+        "gearPriority": "Radiant Grief (level 18 Radiance target), light radius rings.",
+        "caution": "The Act 2 boss is the hard part; prioritise Incinerate.",
+        "transitionCondition": "Reach Lv21 clearing with Radiance."
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "Radiance clear plus Incinerate single target",
+        "supports": "Progress toward Mystic Attunement.",
+        "passivePriority": "Ignite magnitude, flammability magnitude, damage over time duration, damage acceleration.",
+        "gearPriority": "Ring light radius, fire damage, resistances, life.",
+        "caution": "Cover the -20% resistance penalty first.",
+        "transitionCondition": "Reach Lv31 with resistances coming together."
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "Own Incinerate in Act 3 stabilises bosses; Radiance clear",
+        "supports": "Unwavering Stance prevents light stuns interrupting Incinerate.",
+        "passivePriority": "Armour, Tempered Defenses, jewel sockets.",
+        "gearPriority": "Armour, life, light radius, resistances.",
+        "caution": "Only fire skill levels scale Radiance; check mods carefully.",
+        "transitionCondition": "Reach Lv41 with stable bosses."
+      },
+      {
+        "label": "Level 41 to campaign completion",
+        "mainSkill": "Radiance clear plus Incinerate single target",
+        "supports": "Searing Touch / Cracklecreep spread ignites before Blackflame.",
+        "passivePriority": "Ignite and armour nodes.",
+        "gearPriority": "Light radius, fire damage, life, resistance cap.",
+        "caution": "Later ascendancy points are candidates only in the source; no fixed order is stated.",
+        "transitionCondition": "Finish the campaign at resistance cap."
+      },
+      {
+        "label": "Starting maps",
+        "mainSkill": "Radiance plus Incinerate, early maps setup from a Lv75 live character",
+        "supports": "Armour, life and resistance cap upkeep.",
+        "passivePriority": "Jewels and ignite nodes.",
+        "gearPriority": "Armour, life, light radius, resistances.",
+        "caution": "Unique dependence grows; check rolls in person.",
+        "transitionCondition": "Clear early maps stably."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Chernobog's Pillar for 50% block; Solerai's Radiance for blind and faster ignites",
+        "supports": "Equip Fireflower only with 76-77% maximum fire resistance and armour ready.",
+        "passivePriority": "Block and ignite nodes.",
+        "gearPriority": "Block, armour, maximum fire resistance.",
+        "caution": "Fireflower without its conditions kills you with self damage.",
+        "transitionCondition": "Clear red maps."
+      },
+      {
+        "label": "Completed endgame setup",
+        "mainSkill": "T15-T16 setup from Lv91-93 live characters; Radiance level 20 via Perfect Flux at Lv78",
+        "supports": "Runeseeker's Call and similar are finished-form candidates in the source.",
+        "passivePriority": "Finish ignite and defence nodes.",
+        "gearPriority": "Maximum light radius, block, armour, resistances.",
+        "caution": "Prices move; this is niche, so check guide updates before large investment.",
+        "transitionCondition": "Finished gear assembled."
+      }
+    ],
+    "mainSkill": "Radiant Grief Radiance + Incinerate",
+    "path": "/builds/huntress/radiant-grief-ritualist/",
+    "contentRevision": "9ce1653c1c2f7042"
+  },
+  {
+    "id": "witch-plant-abyssal-lich",
+    "name": "Plant Abyssal Lich (Lich derivative)",
+    "class": "Witch",
+    "className": "Witch",
+    "ascendancy": "Abyssal Lich",
+    "ascendancyName": "Abyssal Lich",
+    "skills": [
+      "Entangle",
+      "Thrashing Vines"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "Entangle from Lv1, Unearth minions; Volcano / Frost Bomb then Bonestorm for bosses",
+        "supports": "Strength must be secured.",
+        "passivePriority": "Raw Power / Potent Incantation / Practiced Signs direction.",
+        "gearPriority": "Physical spell level weapon, life, resistances.",
+        "caution": "You are a normal Lich in the campaign; Abyssal Lich is the endgame form.",
+        "transitionCondition": "Reach Lv11 clearing with Entangle."
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "Entangle plus Thunderstorm from Act 2",
+        "supports": "Accelerated Growth on Entangle; Soulless Form in the first trial.",
+        "passivePriority": "Sacrificial Blood / Pure Energy direction.",
+        "gearPriority": "Physical spell level staff or wand.",
+        "caution": "Soulless Form lets 10% of damage bypass energy shield; keep life too.",
+        "transitionCondition": "Reach Lv21 with the trial done."
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "Entangle + Thunderstorm; move to a physical spell level staff",
+        "supports": "In Act 2, item level 18 wand for +2 and 25 staff for +3 are the marks.",
+        "passivePriority": "Cut to the Bone / Repulsion direction from Act 3.",
+        "gearPriority": "Physical spell levels, energy shield, resistances.",
+        "caution": "Check item level and physical spell levels on the weapon.",
+        "transitionCondition": "Reach Lv31 meeting the staff marks."
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "Thrashing Vines at Lv31 with the first Lv9 gem",
+        "supports": "Blasphemy + Temporal Chains; Rupture the Soul in the second trial, becoming Rupture the Flesh as Abyssal Lich.",
+        "passivePriority": "Plant and energy shield nodes.",
+        "gearPriority": "Physical spell levels, energy shield, resistances.",
+        "caution": "Mana costs grow; build mana gear in parallel.",
+        "transitionCondition": "Reach Lv41 with stable single target."
+      },
+      {
+        "label": "Level 41 to campaign completion",
+        "mainSkill": "Entangle + Thrashing Vines + Thunderstorm; Act 4 Greater Jeweller's Orb on Entangle",
+        "supports": "Acts 5-6 use the same setup.",
+        "passivePriority": "Plant and energy shield nodes; Wildsurge Incantation is the core.",
+        "gearPriority": "Start moving to energy shield gear.",
+        "caution": "Wildsurge Incantation gives 50% more storm and plant damage at 50% less cost and 75% less duration.",
+        "transitionCondition": "Finish the campaign at early-map energy shield and resistances."
+      },
+      {
+        "label": "Starting maps",
+        "mainSkill": "Entangle + Thrashing Vines + Thunderstorm; early endgame setup around tier 10-15 maps",
+        "supports": "Move to energy shield gear.",
+        "passivePriority": "Energy shield and plant nodes.",
+        "gearPriority": "Energy shield, resistances, mana.",
+        "caution": "Still a normal Lich on entering maps; do not rush the unlock.",
+        "transitionCondition": "Clear early maps stably."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "On taking Eternal Life, drop Sacrificial Blood nodes",
+        "supports": "Split plant and Thunderstorm roles across weapon sets.",
+        "passivePriority": "Energy shield and recharge nodes.",
+        "gearPriority": "Energy shield gear, physical spell levels.",
+        "caution": "Eternal Life freezes life while energy shield remains; never let it empty.",
+        "transitionCondition": "Clear red maps."
+      },
+      {
+        "label": "Completed endgame setup",
+        "mainSkill": "Defeat Kulemak to become Abyssal Lich (Rupture the Flesh); Crystalline Phylactery doubles jewel effect",
+        "supports": "Low-life version needs over 6,000 energy shield and under 3 seconds recharge delay.",
+        "passivePriority": "Finish energy shield and jewel nodes.",
+        "gearPriority": "Energy shield gear and jewels; Atziri's Disdain is an upgrade.",
+        "caution": "Before the unlock you are not an Abyssal Lich; plan it as an end form.",
+        "transitionCondition": "Kulemak defeated and Abyssal Lich unlocked."
+      }
+    ],
+    "mainSkill": "Entangle + Thrashing Vines + Thunderstorm",
+    "path": "/builds/witch/plant-abyssal-lich/",
+    "contentRevision": "f4c974497dc0b720"
   }
 ]

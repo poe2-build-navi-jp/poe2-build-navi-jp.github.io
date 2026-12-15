@@ -12,7 +12,7 @@
     "updatedAt": "2026-12-15",
     "status": "verified",
     "mainSkill": "Entangle / Thrashing Vines",
-    "beginnerRating": 3,
+    "beginnerRating": 4,
     "damageRating": 3,
     "defenseRating": 3,
     "mappingRating": 4,
@@ -20,13 +20,14 @@
     "difficulty": "Main skill continues from Lv1; Thunderstorm is layered manually onto plants",
     "budget": "No fixed price",
     "leagueStarter": true,
-    "ssf": null,
+    "ssf": true,
     "reviewedFacts": {
       "difficulty": "Low (normal clearing centers on the main skill)",
       "operation": "Few (main skill centered, manual layering on tough enemies)",
       "gearDependence": "Defense is gear-dependent (no required uniques)",
       "source": "https://conquestcapped.com/guides/path-of-exile-2/plants-oracle-build/",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "ssfNote": "The live guide explicitly calls it SSF-friendly with no uniques needed (ConquestCapped)."
     },
     "strengths": [
       "Entangle stays the main skill from Lv1 to Endgame, so there is no setup-swap hurdle.",
@@ -202,19 +203,23 @@
         "checks": {
           "earlyMainSkill": true,
           "moderateOperation": true,
-          "ssfConfirmed": false,
+          "ssfConfirmed": true,
           "noDodgeRequirement": false
         },
         "note": "Only the conditions counted as confirmed are tied to the source and the stage-by-stage steps. Defense and SSF conditions not shown in the sources are not counted.",
-        "score": 3,
+        "score": 4,
         "verifiedChecks": {
           "earlyMainSkill": {
-            "basis": "Referenced the \"Entangle. On bosses, also use whatever single-target support spell you have\" listed in the original guide's early setup.",
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
             "source": "https://mobalytics.gg/poe-2/builds/plant-oracle-druid-leveling-build-guide"
           },
           "moderateOperation": {
-            "basis": "Gamerch (updated September 1, 2026) explicitly lists \"few actions to perform\" as a strength. Raxx's current leveling and Endgame guides also list few actions as a strength. However, Thunderstorm must be used manually on strong enemies during the campaign.",
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
             "source": "https://gamerch.com/poe2/954990"
+          },
+          "ssfConfirmed": {
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/plants-oracle-build/"
           }
         }
       },

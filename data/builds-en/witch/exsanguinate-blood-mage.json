@@ -1,0 +1,274 @@
+{
+  "build": {
+    "id": "witch-exsanguinate-blood-mage",
+    "slug": "exsanguinate-blood-mage",
+    "name": "Exsanguinate Blood Mage",
+    "className": "Witch",
+    "classSlug": "witch",
+    "ascendancy": "Blood Mage",
+    "version": "1.0",
+    "updatedAt": "2026-12-15",
+    "status": "verified",
+    "leagueStarter": true,
+    "ssf": null,
+    "budget": "No fixed price (finished form needs two uniques)",
+    "audience": "Players who want a physical spell build that pins enemies, accepting a weak start until Act 2 and two uniques for the finished form.",
+    "difficulty": "Medium-high (weak until Act 2; pinning is the defence)",
+    "mainSkill": "Exsanguinate + Bonestorm",
+    "beginnerRating": 2,
+    "damageRating": 3,
+    "defenseRating": 2,
+    "mappingRating": 3,
+    "bossRating": 3,
+    "seoTitle": "PoE2 Witch Exsanguinate Build | Blood Mage Leveling and Pin Defence",
+    "seoDescription": "PoE2 1.0 Witch Exsanguinate Blood Mage: Act 2 unlock, Bushwhack and Screamcatcher timing, and ascendancy order from overseas live guides and ladder data.",
+    "strengths": [
+      "On 2026-12-15 ladder data (119,250 characters) Blood Mage had 2,950 players (2.5%), with Exsanguinate at 73% and Bonestorm at 68%.",
+      "Pinned enemies are pacified, so pinning is the defence. Recovery comes from Life Remnants and Vitality Siphon (20% of spell damage leeched as life).",
+      "The launch-day malfunction reports were not addressed by Hotfix 9, and the live guide states it works as the 1.0 patch notes describe."
+    ],
+    "weaknesses": [
+      "Weak until Exsanguinate unlocks in Act 2, with thin early defence.",
+      "The finished form needs Bushwhack (Lv33) and Screamcatcher (Lv49); use alternatives until then.",
+      "Enemies that cannot be pinned, heavy armour and mana shortage are the sticking points. Overseas tier votes centre on C-D, so strength is not overstated."
+    ],
+    "gearPriorities": [
+      "Staff: physical spell levels, spell damage, cast speed",
+      "Boots: Bushwhack at Lv33 (physical damage can pin)",
+      "Staff: Screamcatcher at Lv49 (triggers Eternal Screams on pin)",
+      "Armour: life, energy shield, resistances; Mind Over Matter once mana gear is ready in Acts 5-6",
+      "Jewellery: mana, life, resistances"
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1-10",
+        "mainSkill": "Contagion + Unearth, then Bone Cage for clear; Bonestorm for bosses",
+        "supports": "First spirit is Ravenous Swarm.",
+        "passivePriority": "Physical spell and life nodes.",
+        "gearPriority": "Physical spell level staff, life, resistances.",
+        "caution": "Weak before Exsanguinate unlocks; update gear instead of pushing.",
+        "transitionCondition": "Reach Lv11 with Bonestorm handling bosses.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv11-20",
+        "mainSkill": "Act 2 trial: Sanguimancy + Blood Barbs unlocks Exsanguinate",
+        "supports": "Chain I / Brutality I / Zenith I; recover with Life Remnants.",
+        "passivePriority": "Raw Power / Potent Incantation direction.",
+        "gearPriority": "Physical spell level staff, life, resistances.",
+        "caution": "Skills also cost life equal to base mana cost; pick up Life Remnants.",
+        "transitionCondition": "Reach Lv21 clearing with Exsanguinate.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv21-30",
+        "mainSkill": "Exsanguinate + Bonestorm; Vitality Siphon in Act 3 trial",
+        "supports": "Blasphemy + Temporal Chains; Chiming Staff on set 2 for Sigil of Power.",
+        "passivePriority": "Sacrificial Blood / Cut to the Bone direction.",
+        "gearPriority": "Swap to a physical spell level staff.",
+        "caution": "Recovery is thin before Vitality Siphon.",
+        "transitionCondition": "Reach Lv31 with stable leech.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv31-40",
+        "mainSkill": "Exsanguinate + Bonestorm; Bushwhack at Lv33",
+        "supports": "Without Bushwhack, put a Pin support in Exsanguinate. Four links around Lv35-45.",
+        "passivePriority": "Pin cluster direction.",
+        "gearPriority": "Bushwhack (Lv33): physical damage builds pin.",
+        "caution": "Pinning is the defence; keep distance from unpinnable enemies.",
+        "transitionCondition": "Reach Lv41 pinning reliably.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv41-Campaign end",
+        "mainSkill": "Exsanguinate + Bonestorm; Screamcatcher at Lv49 for one-button play",
+        "supports": "Take Mind Over Matter in Acts 5-6 once mana gear is ready.",
+        "passivePriority": "Pin cluster (Ossification / Excruciation / Shredding Force) and Mind Over Matter.",
+        "gearPriority": "Screamcatcher (Lv49), mana, life, resistances.",
+        "caution": "Running out of mana collapses the defence; do not take Mind Over Matter early.",
+        "transitionCondition": "Finish the campaign with stable pin and mana.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Mapping start",
+        "mainSkill": "Exsanguinate focus; Grasping Wounds",
+        "supports": "Swap curse to Vulnerability. Five links around Lv65.",
+        "passivePriority": "Might of the Ossuary direction.",
+        "gearPriority": "Life, energy shield, mana, resistances.",
+        "caution": "25% of hit life loss is taken over 4 seconds; keep recovery up.",
+        "transitionCondition": "Clear early maps steadily.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Exsanguinate + Eternal Screams; crit swap is optional",
+        "supports": "About half of live players swap to crit; stay non-crit in campaign.",
+        "passivePriority": "Finish pin cluster and Might of the Ossuary.",
+        "gearPriority": "Physical spell levels and cast speed; crit chance if swapping.",
+        "caution": "The crit swap is optional; do not swap before gear is ready.",
+        "transitionCondition": "Clear red maps.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Endgame",
+        "mainSkill": "Finished Exsanguinate; Crimson Power",
+        "supports": "Six links around Lv90. Touch of the Grave lets physical spell crits build pin.",
+        "passivePriority": "Crimson Power adds life equal to body armour energy shield.",
+        "gearPriority": "High energy shield body armour, physical spell levels, mana.",
+        "caution": "Prices move; check the two uniques in person.",
+        "transitionCondition": "Finished gear assembled.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      }
+    ],
+    "ratingEvidence": {
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": false,
+          "moderateOperation": true,
+          "noDodgeRequirement": false,
+          "ssfConfirmed": false
+        },
+        "note": "Overseas tier votes were C1, D2 and two unrated, so this is a conservative C tier. Ladder mainstream and a complete live guide exist, but the weak Act 2 start and thin defence keep beginner and defence scores low. Popularity is not used as proof of strength.",
+        "score": 2,
+        "verifiedChecks": {
+          "moderateOperation": {
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/exsanguinate-blood-mage-build/"
+          }
+        }
+      },
+      "damage": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were C1, D2 and two unrated, so this is a conservative C tier. Ladder mainstream and a complete live guide exist, but the weak Act 2 start and thin defence keep beginner and defence scores low. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/exsanguinate-blood-mage-build/",
+        "sourceName": "ConquestCapped: Exsanguinate Blood Mage"
+      },
+      "defense": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were C1, D2 and two unrated, so this is a conservative C tier. Ladder mainstream and a complete live guide exist, but the weak Act 2 start and thin defence keep beginner and defence scores low. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 2,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/exsanguinate-blood-mage-build/",
+        "sourceName": "ConquestCapped: Exsanguinate Blood Mage"
+      },
+      "mapping": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were C1, D2 and two unrated, so this is a conservative C tier. Ladder mainstream and a complete live guide exist, but the weak Act 2 start and thin defence keep beginner and defence scores low. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/exsanguinate-blood-mage-build/",
+        "sourceName": "ConquestCapped: Exsanguinate Blood Mage"
+      },
+      "boss": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were C1, D2 and two unrated, so this is a conservative C tier. Ladder mainstream and a complete live guide exist, but the weak Act 2 start and thin defence keep beginner and defence scores low. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/exsanguinate-blood-mage-build/",
+        "sourceName": "ConquestCapped: Exsanguinate Blood Mage"
+      },
+      "checkedAt": "2026-12-15"
+    },
+    "reviewedFacts": {
+      "checkedAt": "2026-12-15",
+      "difficulty": "Medium-high (weak until Act 2; pinning is the defence)",
+      "gearDependence": "Finished form needs Bushwhack (Lv33) and Screamcatcher (Lv49); alternatives exist until then",
+      "operation": "Medium (keep pin up while casting Exsanguinate)",
+      "source": "https://conquestcapped.com/guides/path-of-exile-2/exsanguinate-blood-mage-build/",
+      "ssfNote": "Bone Cage and a Pin support cover the gaps before the uniques, but the finished form is unique-based, so this is not marked SSF-confirmed."
+    },
+    "sources": [
+      {
+        "checkedAt": "2026-12-15",
+        "name": "ConquestCapped: Exsanguinate Blood Mage Build (updated 2026-12-14)",
+        "type": "Overseas live guide",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/exsanguinate-blood-mage-build/"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "MetaRoad: PoE2 1.0 League Starter Tier List (2026-12-15)",
+        "type": "Ladder aggregate",
+        "url": "https://metaroad.gg/poe2/meta/poe2-1-0-league-starter-tier-list"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "PoE2DB: Blood Mage",
+        "type": "Game data",
+        "url": "https://poe2db.tw/jp/Blood_Mage"
+      }
+    ],
+    "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "Added from overseas live guides and ladder data, noting the split evaluation and finished-form requirements."
+      }
+    ]
+  },
+  "related": [
+    {
+      "id": "witch-minion-infernalist",
+      "name": "Sniper Minion Infernalist",
+      "classSlug": "witch",
+      "slug": "minion-infernalist"
+    },
+    {
+      "id": "witch-ed-contagion-lich",
+      "name": "ED / Contagion Lich",
+      "classSlug": "witch",
+      "slug": "ed-contagion-lich"
+    },
+    {
+      "id": "witch-plant-abyssal-lich",
+      "name": "Plant Abyssal Lich (Lich derivative)",
+      "classSlug": "witch",
+      "slug": "plant-abyssal-lich"
+    }
+  ]
+}
