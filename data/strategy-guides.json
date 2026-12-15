@@ -791,8 +791,8 @@
         "id": "league-difference",
         "heading": "古いAct1攻略と違う？Farrow・ルーン鍛造の注意",
         "paragraphs": [
-          "0.5.0のRunes of Aldurでは、Act 1にVerisium Runeforgingの解放がありました。しかし0.5.5では、Runes of Aldur以外はAct 4のThe RuneseekerでVerisium Anvilを解放する仕様になっています。[source:12][source:13]",
-          "そのためStandardやConquerors of WraeclastのAct 1で、旧攻略と同じFarrowの導線を探し続ける必要はありません。リーグ名を確認し、主線と追加クラフトの依頼を分けて進めてください。Runes of Aldurのキャラクターでは、そのリーグのクエスト表示を優先します。[source:13]"
+          "0.5.0のRunes of Aldurでは、Act 1にVerisium Runeforgingの解放がありました。1.0では、Act 1のThe Runeseeker（ロスト・カタコンブのルーン保管庫で液体ヴェリシウムを入手）でVerisium Anvil（ヴェリシウムの金床）が解放されます。[source:21]",
+          "金床の解放はFarrowの導線ではなく、ロスト・カタコンブのルーン保管庫が起点です。リーグ名を確認し、主線と追加クラフトの依頼を分けて進めてください。Runes of Aldurのキャラクターでは、そのリーグのクエスト表示を優先します。[source:13]"
         ],
         "bullets": [],
         "steps": []
@@ -875,7 +875,7 @@
         "name": "GGG公式：0.5.5 パッチノート",
         "url": "https://www.pathofexile.com/forum/view-thread/4000864",
         "checkedAt": "2026-10-09",
-        "supports": "Runes of Aldur以外のVerisium Anvil解放がAct 4であること。"
+        "supports": "Expeditionのコア復帰とVerisium Anvilまわりの修正。"
       },
       {
         "name": "PoE2 Wiki：The Bloated Miller（二次資料）",
@@ -918,6 +918,12 @@
         "url": "https://poe2db.tw/jp/The_Trail_of_Corruption",
         "checkedAt": "2026-10-09",
         "supports": "処刑人撃破後の囚人救出と野営地での会話。"
+      },
+      {
+        "name": "PoE2DB日本語版：ルーンシーカー（The Runeseeker）",
+        "url": "https://poe2db.tw/jp/The_Runeseeker",
+        "checkedAt": "2026-12-15",
+        "supports": "Act 1のロスト・カタコンブのルーン保管庫で液体ヴェリシウムを入手してVerisium Anvilを解放すること。Act 4は追加のルーン形状の解放であること。"
       }
     ],
     "related": [
@@ -1942,9 +1948,9 @@
           "ルーンシーカー（The Runeseeker）は地図の提出と航路の相談を経て略奪の岬へ進み、エクスペディションと奥の探索を行い、ファロウから知識を得る任意クエストです。地図についての案内を終えたらマコル、進行状態によってはロードリの出航会話を確認します。[source:17]"
         ],
         "bullets": [
-          "Standard／Forbidden RitesなどRunes of Aldur以外：0.5.5ではAct 4のルーンシーカー完了がヴェリシウムの金床（Verisium Anvil）の解放条件でした。1.0での解放条件は確認中です。[source:3]",
+          "ヴェリシウムの金床（Verisium Anvil）はAct 1のThe Runeseeker（ロスト・カタコンブのルーン保管庫で液体ヴェリシウムを入手）で解放済みのはずです。Act 4のルーン保管庫で解放されるのは追加のルーン形状です。[source:17]",
           "Runes of Aldur：Act1からの段階的クラフト解放があり、Act4のファロウのクエストはAncient Runesの解放につながります。同じAct4でも報酬の役割を一括りにしないでください。[source:4]",
-          "略奪の岬はタヴァカイへ向かう主線と分けて管理する。金床を使いたい場合は、次章へ進む前に完了させると目的がはっきりします。[source:6][source:17]"
+          "略奪の岬はタヴァカイへ向かう主線と分けて管理する。追加のルーン形状を使いたい場合は、次章へ進む前に完了させると目的がはっきりします。[source:6][source:17]"
         ],
         "steps": []
       },
@@ -2047,7 +2053,7 @@
         "name": "GGG公式：0.5.5 パッチノート",
         "url": "https://www.pathofexile.com/forum/view-thread/4000864",
         "checkedAt": "2026-10-09",
-        "supports": "エクスペディションのコア化とRunes of Aldur外の金床解放条件。"
+        "supports": "エクスペディションのコア化と、Act 1で解放される金床・Act 4で解放されるルーン形状の区別。"
       },
       {
         "name": "GGG公式：0.5.0 パッチノート",
@@ -2131,7 +2137,7 @@
         "name": "PoE2DB：ルーンシーカー（二次資料）",
         "url": "https://poe2db.tw/jp/The_Runeseeker",
         "checkedAt": "2026-10-09",
-        "supports": "地図4枚、略奪の岬、発掘とファロウ、ルーンスミスの知識、金床のクエスト段階。"
+        "supports": "地図4枚、略奪の岬、発掘とファロウ、ルーンスミスの知識、ルーン形状解放のクエスト段階。"
       },
       {
         "name": "PoE Vault：Act4 Boss Guide（二次資料）",
@@ -6462,7 +6468,7 @@
         "id": "build-unique-summary",
         "heading": "PoE2おすすめユニーク装備一覧｜30ビルドの選び方早見",
         "paragraphs": [
-          "掲載原典の採用品・候補をビルド別に整理しました。以下の装備名は候補の一部で、強さ順ではありません。各ビルドの詳細では全106候補・組み合わせと、それぞれの採用条件・弱点・レア代替を確認できます。"
+          "掲載原典の採用品・候補をビルド別に整理しました。以下の装備名は候補の一部で、強さ順ではありません。各ビルドの詳細では全114候補・組み合わせと、それぞれの採用条件・弱点・レア代替を確認できます。"
         ],
         "gearSummary": true
       },

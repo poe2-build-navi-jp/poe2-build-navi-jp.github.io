@@ -247,8 +247,8 @@ function listPage() {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PoE2 Build Guides (0.5.5) | Compare Main Skills and SSF</title>
-<meta name="description" content="English PoE2 0.5.5 build guides for all 8 classes: ${builds.length} builds with a Lv1-to-Endgame leveling roadmap, source-checked strengths, weaknesses and gear priorities.">
+<title>PoE2 Build Guides (1.0) | Compare Main Skills and SSF</title>
+<meta name="description" content="English PoE2 1.0 build guides for all 10 classes: ${builds.length} builds with a Lv1-to-Endgame leveling roadmap, source-checked strengths, weaknesses and gear priorities.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="${baseUrl}/en/builds/">
 <link rel="alternate" hreflang="ja" href="${baseUrl}/builds/">
@@ -257,8 +257,8 @@ function listPage() {
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="POE2 Build Navi">
-<meta property="og:title" content="PoE2 Build Guides (0.5.5) | Compare Main Skills and SSF">
-<meta property="og:description" content="English PoE2 0.5.5 build guides for all 8 classes: ${builds.length} builds with a Lv1-to-Endgame leveling roadmap, source-checked strengths, weaknesses and gear priorities.">
+<meta property="og:title" content="PoE2 Build Guides (1.0) | Compare Main Skills and SSF">
+<meta property="og:description" content="English PoE2 1.0 build guides for all 10 classes: ${builds.length} builds with a Lv1-to-Endgame leveling roadmap, source-checked strengths, weaknesses and gear priorities.">
 <meta property="og:url" content="${baseUrl}/en/builds/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/assets/styles.css">
@@ -270,7 +270,7 @@ ${headerHtml}
 <main id="main">
 ${banner}
 <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Build guides</span></nav>
-<section class="page-hero"><p class="eyebrow">BUILD GUIDES</p><h1>PoE2 0.5.5 Build Guides by Class</h1><p>All ${builds.length} guides are checked against published sources. Each page gives you a stage-by-stage roadmap from Lv1 to Endgame: enter your current level and see the three things to do now, plus source-checked strengths, weaknesses and gear priorities.</p><p><a href="/builds/">日本語版のビルド一覧はこちら</a></p></section>
+<section class="page-hero"><p class="eyebrow">BUILD GUIDES</p><h1>PoE2 1.0 Build Guides by Class</h1><p>All ${builds.length} guides are checked against published sources. Each page gives you a stage-by-stage roadmap from Lv1 to Endgame: enter your current level and see the three things to do now, plus source-checked strengths, weaknesses and gear priorities.</p><p><a href="/builds/">日本語版のビルド一覧はこちら</a></p></section>
 ${sections}
 </main>
 ${FOOTER_EN}
