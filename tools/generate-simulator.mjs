@@ -8,7 +8,7 @@ const site = JSON.parse(await readFile(resolve(root,'data/site.json'),'utf8'));
 const runtime = JSON.parse(await readFile(resolve(root,'assets/simulator-engine/v0.1.0/runtime.json'),'utf8'));
 const esc = s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const classNames = {monk:'Monk',mercenary:'Mercenary',warrior:'Warrior',sorceress:'Sorceress',huntress:'Huntress',ranger:'Ranger',witch:'Witch',druid:'Druid',shadow:'Shadow',duelist:'Duelist'};
-const asc = {'マーシャルアーティスト':'Martial Artist','ジェムリング・リージョネア':'Gemling Legionnaire','スミス・オブ・キタヴァ':'Smith of Kitava','ディサイプル・オブ・ヴァラシュタ':'Disciple of Varashta','スピリットウォーカー':'Spirit Walker','デッドアイ':'Deadeye','インファーナリスト':'Infernalist','オラクル':'Oracle','リッチ':'Lich','ストームウィーバー':'Stormweaver','チャユラの門弟':'Acolyte of Chayula','ウォーブリンガー':'Warbringer','タクティシャン':'Tactician','インフィルトレーター':'Infiltrator','武具マスター':'Master at Arms','アサシン':'Assassin','ナイト':'Knight'};
+const asc = {'マーシャルアーティスト':'Martial Artist','ジェムリング・リージョネア':'Gemling Legionnaire','スミス・オブ・キタヴァ':'Smith of Kitava','ディサイプル・オブ・ヴァラシュタ':'Disciple of Varashta','スピリットウォーカー':'Spirit Walker','デッドアイ':'Deadeye','インファーナリスト':'Infernalist','オラクル':'Oracle','リッチ':'Lich','ストームウィーバー':'Stormweaver','チャユラの門弟':'Acolyte of Chayula','ウォーブリンガー':'Warbringer','タクティシャン':'Tactician','インフィルトレイター':'Infiltrator','武具マスター':'Master at Arms','アサシン':'Assassin','ナイト':'Knight'};
 const skills = {
  'monk-whirling-assault':['Whirling Assault'],
  'monk-falling-thunder':['Falling Thunder'],
