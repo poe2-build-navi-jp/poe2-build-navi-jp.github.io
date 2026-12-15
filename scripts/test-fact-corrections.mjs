@@ -130,7 +130,7 @@ for(const record of stageAudit.records){
 }
 const site=await read('data/site.json');
 assert.equal(site.latestPatch,'1.0.0b');
-assert.equal(site.latestPatchSource,'https://pathofexile2.com/community/post/8442');
+assert.equal(site.latestPatchSource,'https://pathofexile2.com/community/post/8957');
 assert.equal(by('monk-whirling-assault').updatedAt,'2026-12-15');
 console.log('PASS: six selected-stage records, one corrected attribution, patch freshness and preserved historical dates');
 
