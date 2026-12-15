@@ -129,8 +129,8 @@ await writeFile(resolve(root, "beginner-builds/index.html"), shell({
   description: "PoE2の初心者おすすめビルドを、召喚・弓・近接・魔法・継続ダメージから選べます。向いている人、弱点、主力への切替時期を比較し、現在Lvの育成手順へ進めます。掲載ビルドは1.0の資料で書き直し済みですが、1.0.0の実プレイでは未確認です。",
   path: "/beginner-builds/", current: "beginner", kicker: "BEGINNER BUILDS",
   h1: "PoE2 初心者おすすめビルド（1.0.0対応確認中）",
-  intro: "まずは戦い方から候補を選び、気になるビルドのおすすめ理由・弱点・切替時期を確認してください。掲載内容と評価は各ビルドの確認資料に基づきます。",
-  content: `<nav class="section-cta" aria-label="このページの内容"><a class="button" href="#purpose-picks">戦い方から選ぶ</a><a class="button-secondary" href="#featured-builds">詳しく比較する</a></nav>${topChoices}${featuredHtml}<section class="related"><h2>次に進む</h2><div class="related-links"><a href="/">トップページに戻る</a><a href="/beginner-guide/">育成の基本を読む</a><a href="/league-starter/">序盤・低資産の条件で選ぶ</a><a href="/best-builds/">周回・ボスなど目的で選ぶ</a></div></section>`,
+  intro: "このページは掲載30ビルドから初心者向けに選抜した7本の比較ページです（戦い方別の5候補と、詳細比較の6本を合わせた重複なし7本）。まずは戦い方から候補を選び、気になるビルドのおすすめ理由・弱点・切替時期を確認してください。選抜外のビルドも含めて比べる場合は、全30ビルド一覧と最強ビルドTier表へ進んでください。掲載内容と評価は各ビルドの確認資料に基づきます。",
+  content: `<nav class="section-cta" aria-label="このページの内容"><a class="button" href="#purpose-picks">戦い方から選ぶ</a><a class="button-secondary" href="#featured-builds">詳しく比較する</a></nav>${topChoices}${featuredHtml}<section class="related"><h2>次に進む</h2><p>このページの7本は掲載30ビルドからの選抜です。全ビルドを比べる場合はビルド一覧、強さの評価で比べる場合は最強ビルドTier表を確認してください。</p><div class="related-links"><a href="/builds/">全30ビルド一覧を見る</a><a href="/guides/build-tier-list/">最強ビルドTier表を見る</a><a href="/">トップページに戻る</a><a href="/beginner-guide/">育成の基本を読む</a><a href="/league-starter/">序盤・低資産の条件で選ぶ</a><a href="/best-builds/">周回・ボスなど目的で選ぶ</a></div></section>`,
   crumbs: [{ name: "ホーム", path: "/" }, { name: "初心者おすすめビルド", path: "/beginner-builds/" }]
 }));
 
