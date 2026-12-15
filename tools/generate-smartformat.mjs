@@ -131,7 +131,7 @@ function isExternalUnwrap(href) {
 // Minimal HTML sanitizer: drops removed blocks/tags, unwraps self-promotion links,
 // absolutizes URLs and strips non-whitelisted attributes. Keeps the article text.
 function cleanMain(main) {
-  let html = main.replace(/<!-- note-paid:start -->[\s\S]*?<!-- note-paid:end -->/g, "");
+  let html = main.replace(/<!-- note-(?:paid|trouble):start -->[\s\S]*?<!-- note-(?:paid|trouble):end -->/g, "");
   html = html.replace(/<!--[\s\S]*?-->/g, "");
   const tokens = html.split(/(<[^>]*>)/g);
   const out = [];
