@@ -28,7 +28,7 @@ assert(builds.filter(b=>b.version==='1.0').length>=2,'Rewritten builds carry the
 assert(text.includes('2026年12月12日（日本時間）'),'Use GGG localized release date');
 const release=pages.find(p=>p.path==='/poe2-1-0/release-date/');assert(release.answer.includes('12月12日'));assert(release.answer.includes('PST'));
 assert(!JSON.stringify(release.faq).includes('日本時間の日付は未確定'));
-assert(JSON.stringify(duelist.sections).includes('後日追加'));assert(JSON.stringify(duelist.answer).includes('資料間'));
+assert(JSON.stringify(duelist.sections).includes('1.0開始時点から選べる'));assert(JSON.stringify(duelist.sections).includes('資料間'));assert(JSON.stringify(duelist.answer).includes('ビルドを2本掲載'));
 const shadow=pages.find(p=>p.path==='/poe2-1-0/shadow/');assert(JSON.stringify(shadow).includes('インフィルトレイター'));
 const balance=pages.find(p=>p.path==='/poe2-1-0/balance-changes/');for(const term of ['穢れた血','チャユラの門弟','インファーナルハウンド'])assert(JSON.stringify(balance).includes(term));
 const mac=pages.find(p=>p.path==='/poe2-1-0/system-requirements/');assert(JSON.stringify(mac.sections).includes('M2'));assert(JSON.stringify(mac.sections).includes('M1 Pro'));assert(!JSON.stringify(mac.sections).includes('正式版1.0でのMac対応は公式発表を確認してから追記'));
