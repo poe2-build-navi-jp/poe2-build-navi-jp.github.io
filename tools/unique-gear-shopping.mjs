@@ -27,7 +27,7 @@ export function uniqueGearShopping(data, site, {esc, refs}){
   const parts=names.map(name=>{
    const item=items[name];
    const itemRefs=item?.source?refs({sourceRefs:[item.source]},guide):'';
-   const note=[item?.pending,item?.legacy].filter(Boolean).join(' ');
+   const note=[item?.pending,item?.legacy,item?.note].filter(Boolean).join(' ');
    return `<li><div class="unique-gear-trade-row">${names.length>1?`<span lang="en">${esc(name)}</span>`:""}<button class="button-secondary" type="button" data-copy-gear="${esc(name)}" aria-label="${esc(name)}の英語名をコピー" hidden>英語名をコピー</button></div><input type="text" class="unique-gear-copy-fallback" value="${esc(name)}" aria-label="取引用の英語名" readonly hidden>${note?`<p>${esc(note)}</p>`:''}${item?.obtain?`<p><strong>自力入手の候補：</strong>${esc(item.obtain)}</p>`:''}${item?.guide?`<p><a href="${esc(item.guide)}">効果と個体の選び方を見る</a></p>`:""}${itemRefs}</li>`;
   });
   return `<div class="unique-gear-shopping"><p class="unique-gear-patch">掲載基準：${esc(review.version)}系（${esc(guide.checkedAt)}照合）／<a href="${esc(review.url)}" target="_blank" rel="noopener noreferrer">差分確認：${esc(review.noteVersion)}</a></p><ul>${parts.join('')}</ul><p class="unique-gear-copy-status" data-copy-gear-status role="status" hidden></p><a class="button-secondary" href="${trade}" target="_blank" rel="noopener noreferrer">公式取引で探す</a></div>`;
