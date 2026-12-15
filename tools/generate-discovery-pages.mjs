@@ -149,7 +149,7 @@ const tierChoices = `<section class="content-action choice-summary"><h2>結論�
   choiceCard("召喚で安全に", "witch-minion-infernalist", "攻撃をミニオンへ任せ、回避と位置取りへ集中しやすい構成です。"),
   choiceCard("近接・機動力", "monk-whirling-assault", "移動攻撃を使い、近接でテンポよく進めたい人向けです。")
 ].join("")}</div></section>`;
-const tierContent = `<p class="tier-elsewhere"><b>最強かどうかで選びたい人へ：</b>海外の大手攻略サイトのTier表（0.5.5）を日本語にした<a href="/guides/build-tier-list/">最強ビルドTier表</a>もあります。このページは育てやすさで比べた初心者向けの表です。</p>${tierChoices}<section class="content-action"><h2>このTierの見方</h2><p>育成しやすさ、操作、途中切替、確認資料を基準に比較しています。上の目的別候補で絞った後、Tier表で強みと弱点を確認してください。</p></section>${tierSections}<section><h2>評価基準</h2><ul><li>0.5.5時点の資料であること</li><li>育成手順の全段階を確認できること</li><li>初心者が注意すべき操作・切替・弱点が明記されていること</li><li>資料が不足する候補は上位に置かないこと</li></ul><p><a href="/editorial-policy/">編集方針と情報確認方法を見る</a></p></section><section class="related"><h2>別の基準で選ぶ</h2><div class="related-links"><a href="/best-builds/">周回・ボス・防御など目的別で選ぶ</a><a href="/league-starter/">低資産で始める候補を見る</a><a href="/leveling/">現在Lvから育成を見る</a></div></section>`;
+const tierContent = `<p class="tier-elsewhere"><b>最強かどうかで選びたい人へ：</b>1.0の海外Tier表とラダーを突き合わせた<a href="/guides/build-tier-list/">最強ビルドTier表</a>もあります。このページは育てやすさで比べた初心者向けの表です。</p>${tierChoices}<section class="content-action"><h2>このTierの見方</h2><p>育成しやすさ、操作、途中切替、確認資料を基準に比較しています。上の目的別候補で絞った後、Tier表で強みと弱点を確認してください。</p></section>${tierSections}<section><h2>評価基準</h2><ul><li>1.0の資料で確認できること</li><li>育成手順の全段階を確認できること</li><li>初心者が注意すべき操作・切替・弱点が明記されていること</li><li>資料が不足する候補は上位に置かないこと</li></ul><p><a href="/editorial-policy/">編集方針と情報確認方法を見る</a></p></section><section class="related"><h2>別の基準で選ぶ</h2><div class="related-links"><a href="/best-builds/">周回・ボス・防御など目的別で選ぶ</a><a href="/league-starter/">低資産で始める候補を見る</a><a href="/leveling/">現在Lvから育成を見る</a></div></section>`;
 await mkdir(resolve(root, "tier-list"), { recursive: true });
 await writeFile(resolve(root, "tier-list/index.html"), shell({ title: "PoE2初心者向けビルドTier｜育てやすさ比較", description: "PoE2の初心者向けビルドを、育成の始めやすさ・操作の難しさ・構成切替・資料確認状況でTier比較。最強ビルドを探す前に自分に合う育てやすいビルドを選び、現在Lvから育成を始められます。掲載ビルドは1.0の資料で書き直し済みですが、1.0.0の実プレイでは未確認です。", path: "/tier-list/", current: "tier", kicker: "TIER LIST / 1.0.0対応確認中", h1: "PoE2初心者向けビルドTier（1.0.0対応確認中）", intro: "初心者が最初の1体を選ぶための暫定Tierです。強さだけの順位ではなく、Lv1から迷わず進められるかを重視します。", content: tierContent, crumbs: [{ name: "ホーム", path: "/" }, { name: "Tierリスト", path: "/tier-list/" }] }));
 
@@ -258,7 +258,7 @@ const noteRows = [
 const publishedNoteRows = [
   ["Spirit Walker（ハントレス）ツイスタービルド完全ガイド", "https://note.com/fresh_okapi3816/n/nbe96101eda53", "/builds/huntress/twister-spirit-walker/", "huntress_twister_spirit_walker"],
   ["グレネード・ジェムリング解説", "https://note.com/fresh_okapi3816/n/nfd9d6bfbb0d8", "/builds/mercenary/grenade-gemling/", "mercenary_grenade_gemling"],
-  ["0.5.5 Tier比較", "https://note.com/fresh_okapi3816/n/n5c499efd7391", "/tier-list/", "poe2_tier_055"],
+  ["1.0 Tier比較", "https://note.com/fresh_okapi3816/n/n5c499efd7391", "/tier-list/", "poe2_tier_055"],
   ["1.0正式版の速報", "https://note.com/fresh_okapi3816/n/n8e50e45e6c73", "/poe2-1-0/", "poe2_1_0_news"],
   ["1.0無料化・初心者向けクラス", "https://note.com/fresh_okapi3816/n/ne5263724eb0f", "/classes/", "poe2_1_0_beginner_classes"],
   ["0.5.5レベリング効率化", "https://note.com/fresh_okapi3816/n/nf6f8c2db6ed1", "/leveling/", "leveling_055"],

@@ -35,12 +35,7 @@ for(const a of data.ascendancies){
  assert.ok(!/（[^（）<]*（/.test(text(nodes)),`${a.slug}: no doubled name glosses in nodes`);
  const row=table.find(r=>r[1]===a.englishName);
  assert.ok(row,`${a.slug}: in tier-list article`);
- if(a.maxrollTier===null||a.pathofexileggTier===null){
-  // 1.0 additions have no tier yet: the row exists and shows "—" for both sources.
-  assert.deepEqual([row[2],row[3]],['—','—'],`${a.slug}: tier-list row shows unrated`);
- }else{
-  assert.deepEqual([row[2],row[3]],[a.maxrollTier,a.pathofexileggTier],`${a.slug}: tiers agree with the tier-list article`);
- }
+ assert.equal(row[2],a.tierConsensus??'—',`${a.slug}: tier agrees with the tier-list article`);
  for(const b of builds.filter(b=>b.status==="verified"&&[a.name,a.alias].includes(b.ascendancy)))assert.ok(html.includes(`href="/builds/${b.classSlug}/${b.slug}/"`),`${a.slug}: links its build ${b.id}`);
  assert.ok(html.includes(a.poe2db)&&html.includes('/guides/ascendancy-trials/'),`${a.slug}: source and trials link`);
 }

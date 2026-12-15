@@ -20311,32 +20311,33 @@
   },
   {
     "slug": "build-tier-list",
-    "title": "最強ビルドTier表【0.5.5】｜S〜Dランクとアセンダンシー評価",
-    "metaDescription": "PoE2 0.5.5の最強ビルドTier表。Maxrollのリーグスタート向けTier表（2026年11月3日更新）の48ビルドをS〜Dで日本語名つきに整理し、アセンダンシー評価の比較と、このサイトの掲載ビルドの位置を確認できます。",
-    "summary": "海外の大手攻略サイトMaxrollが公開している0.5.5のリーグスタート向けTier表を、日本語名つきで整理しました。S Tierは4ビルド。アセンダンシーの評価と、このサイトで手順を確認できるビルドもあわせて案内します。",
+    "title": "最強ビルドTier表｜S〜Cランクとアセンダンシー評価",
+    "metaDescription": "PoE2 1.0の最強ビルドTier表。海外Tier表（Maxroll・Mobalytics・ConquestCapped・MetaRoad）とpoe.ninjaラダー、海外実走ガイドを突き合わせ、このサイトの30ビルドをS〜Cと未評価に分けました。シャドウとデュエリストの新ビルドも掲載しています。",
+    "summary": "1.0の海外Tier表とラダー、実走ガイドを突き合わせて、このサイトの30ビルドをS・A・B・Cと未評価に分けました。S Tierは3ビルドです。食い違う評価は保守側（低い側）を採用しています。",
     "category": "basics",
-    "version": "0.5.5（Forbidden Rites）の記録。1.0（2026年12月12日・日本時間）でパッシブツリーや職業が大きく変わり、Tierも入れ替わりました。この表は0.5.5時点の評価として残しています",
-    "checkedAt": "2026-11-25",
+    "version": "1.0.0（2026年12月15日確認）",
+    "checkedAt": "2026-12-15",
     "publishedAt": "2026-11-24",
-    "updatedAt": "2026-11-25",
-    "evidenceNote": "Tierの判定は運営者の評価ではなく、Maxrollが公開しているTier表をそのまま日本語にしたものです。Maxrollは各ビルドの判定理由を示していません。比較用に、PathofExile.ggのアセンダンシー評価（0.5時点）も併記しています。",
+    "updatedAt": "2026-12-15",
+    "evidenceNote": "Tierは海外Tier表・poe.ninjaラダー・海外実走ガイドを突き合わせた当サイトの整理です。人気（使用率）は強さの証明には使わず、実走者が残っているかの確認材料としてのみ使っています。評価が食い違う場合は保守側を採用しました。",
     "structuredCitations": true,
     "keywords": [
       "最強ビルド",
       "Tier表",
       "ティア表",
       "ティアリスト",
-      "0.5.5",
+      "1.0",
       "リーグスタート",
       "アセンダンシー",
-      "Maxroll",
       "S Tier",
-      "おすすめビルド"
+      "おすすめビルド",
+      "シャドウ",
+      "デュエリスト"
     ],
     "actions": [
       "S・A Tierから、遊びたい戦い方（近接・弓・スペル・ミニオン）に合うビルドを1つ選ぶ",
       "このサイトに記事があるビルドは、現在Lvからの育成手順を確認する",
-      "1.0でTierは入れ替わりました。この表は0.5.5時点の評価として残しています。1.0のTierは実データがそろい次第、更新を確認する"
+      "未評価の4ビルドは引退・弱体化のため、新規に始める場合は別のビルドを選ぶ"
     ],
     "quickLinks": [
       {
@@ -20348,30 +20349,32 @@
         "label": "A Tier"
       },
       {
-        "href": "#ascendancy",
-        "label": "アセンダンシー評価"
+        "href": "#tier-b",
+        "label": "B Tier"
       },
       {
-        "href": "#site-builds",
-        "label": "掲載ビルドの位置"
+        "href": "#ascendancy",
+        "label": "アセンダンシー評価"
       }
     ],
-    "scope": "ビルドとアセンダンシーのTierはMaxrollのTier表（2026-11-24に確認）、比較用のアセンダンシー評価はPathofExile.gg（0.5時点、2026-06-22公開）、日本語名はPoE2DB日本語版で確認しました。",
+    "scope": "海外Tier表（Maxroll 2026年12月13日更新版の転記、Mobalytics、ConquestCapped 2026年12月12日更新、MetaRoad 2026年12月12日公開）とpoe.ninjaラダー（2026年12月15日13:52 JST取得、117,095キャラ）、海外実走ガイドを2026年12月15日に確認しました。",
     "verification": {
-      "method": "MaxrollのTier表3つ（リーグスタート向けビルド、リーグスタート向けアセンダンシー、エンドゲームの稼ぎ方）とPathofExile.ggのアセンダンシーTier表を取得し、表記どおりに転記。日本語名はPoE2DB日本語版で照合。",
-      "confirmed": "各ビルドとアセンダンシーのTier、Tier表の更新日、Maxrollの説明文（正しく組めばどのアセンダンシーも強い、メタは常に動く）。",
-      "unverified": "Tierの判定基準と各ビルドの判定理由（Maxrollは記載なし）、ラダーでの使用率（poe.ninjaは取得できず）、1.0での評価。運営者が各ビルドを実際に比べた結果ではありません。"
+      "method": "海外Tier表5件とpoe.ninjaラダー、海外実走ガイドを突き合わせ、サイト30ビルドの評価スコア（2026年12月15日見直し）と矛盾しないよう配置。食い違う場合は保守側を採用。",
+      "confirmed": "各ビルドのTier位置の根拠、ラダーのアセンダンシー別シェア、引退・弱体化ビルドの扱い。",
+      "unverified": "実プレイでの強さの比較は対象外です。海外Tier表の次回更新は各所とも1週目終了後（12月18日頃）の予定で、それ以降に評価が動く可能性があります。"
     },
     "sections": [
       {
         "id": "conclusion",
-        "heading": "結論：0.5.5のS Tierは4ビルド",
+        "heading": "結論：1.0のS Tierは3ビルド",
         "paragraphs": [
-          "Maxrollのリーグスタート向けTier表（2026年11月3日更新）では、S Tierは「ヴァラシュタの弟子のミニオン」「ツイスター・ジェムリングリージョネア」「グリムピラー（スペルトーテム）・オラクル」「ホロウフォーム＋ワーリングアサルト・マーシャルアーティスト」の4つです。A Tierに18、B Tierに16、C Tierに8、D Tierに2のビルドが並びます。[source:1]",
-          "Maxrollは「正しく組めば、どのアセンダンシーも強い」「エンドゲームのメタは常に動く」と書いており、各ビルドの判定理由は示していません。Tierは「今どのビルドが評価されているか」の目安として使い、最後は自分の遊び方と予算で選びましょう。[source:1]"
+          "1.0の海外Tier表とラダー、実走ガイドを突き合わせると、このサイトの30ビルドではS Tierが3本、A Tierが12本、B Tierが8本、C Tierが3本、未評価が4本です。[source:1][source:2][source:3]",
+          "S Tierはミニオン・スピリットウォーカー、シールドウォール・ウォーブリンガー、トラップ・インフィルトレイターです。シャドウとデュエリストの新ビルドでは、出血サイクロン・武具マスターがA、ダガー毒／インペイル・アサシンとチャージドスラッシュ・ナイトがBです。[source:1][source:4]",
+          "Tierは「今どのビルドが評価されているか」の目安です。最後は自分の遊び方と予算で選びましょう。育てやすさで選びたい人は初心者向けTierも見てください。"
         ],
         "bullets": [
-          "このサイトの「初心者向けTier」は育てやすさ・操作の少なさで並べた別の表です。最強かどうかではなく、迷わず育てられるかで選びたい人はそちらを見てください。"
+          "人気（使用率）は強さの証明には使っていません。ラダーは実走者が残っているかの確認材料です。",
+          "評価が食い違う場合は保守側（低い側）を採用しています。"
         ],
         "links": [
           {
@@ -20384,908 +20387,525 @@
           }
         ],
         "sourceRefs": [
-          1
+          1,
+          2,
+          3,
+          4
         ]
       },
       {
         "id": "tier-s",
-        "heading": "S Tier：リーグスタートで最も評価が高い4ビルド",
+        "heading": "S Tier：3ビルド",
         "paragraphs": [
-          "表の「Maxrollの表記」は原文のままです。日本語名が確認できないスキルは英語名で載せています。[source:1][source:3]"
+          "海外Tier表と実走の両方で根拠がそろったビルドです。[source:1][source:2]"
         ],
         "table": {
-          "caption": "S Tier（Maxroll：リーグスタート向けビルドTier表、0.5.5・2026-11-03更新）",
+          "caption": "S Tier（1.0、2026年12月15日確認）",
           "headers": [
-            "ビルド（日本語名）",
-            "Maxrollの表記",
-            "このサイトの記事"
+            "ビルド",
+            "評価（初心者／火力／耐久／周回／ボス）",
+            "根拠"
           ],
           "rows": [
             [
-              "ヴァラシュタの弟子のミニオン",
-              "Disciple of Varashta Minion",
               {
-                "text": "砂と炎のヴァラシュタ",
-                "href": "/builds/sorceress/sand-and-fire/"
-              }
+                "text": "ミニオン・スピリットウォーカー",
+                "href": "/builds/huntress/minion-spirit-walker/"
+              },
+              "3／4／3／4／4",
+              "MaxrollのビルドTier表でもS。テイム獣を軸にしたミニオン軍団で、実走でも主流の型です。"
             ],
             [
-              "ツイスター・ジェムリングリージョネア",
-              "Twister Gemling",
               {
-                "text": "ツイスター・ジェムリング",
-                "href": "/builds/mercenary/twister-gemling/"
-              }
+                "text": "シールドウォール・ウォーブリンガー",
+                "href": "/builds/warrior/shield-wall-warbringer/"
+              },
+              "3／4／5／4／3",
+              "MaxrollのビルドTier表でもS。序盤から硬く、リーグスタートの安全性が評価されています。"
             ],
             [
-              "グリムピラー（スペルトーテム）・オラクル",
-              "Grim Pillars Spell Totem Oracle",
               {
-                "text": "グリムピラー（スペルトーテム）・オラクル",
-                "href": "/builds/druid/grim-pillars-oracle/"
-              }
-            ],
-            [
-              "ホロウフォーム＋ワーリングアサルト・マーシャルアーティスト",
-              "Hollow Form Whirling Assault Martial Artist",
-              {
-                "text": "ワーリングアサルト・マーシャルアーティスト",
-                "href": "/builds/monk/whirling-assault/"
-              }
+                "text": "トラップ・インフィルトレイター",
+                "href": "/builds/shadow/trap-infiltrator/"
+              },
+              "2／4／2／3／4",
+              "アセンダンシー評価は海外Tier表でSに一致。ボス火力は高い一方、マップ周回速度は別の型に譲るという実走報告もあります。"
             ]
           ]
         },
         "sourceRefs": [
           1,
-          3
+          2
         ]
       },
       {
         "id": "tier-a",
-        "heading": "A Tier：18ビルド",
+        "heading": "A Tier：12ビルド",
         "paragraphs": [
-          "マーシャルアーティスト・スピリットウォーカー・デッドアイ・チャユラの門弟が多く並びます。[source:1]"
+          "実走ガイドとTier表で評価が固まっているビルドです。[source:1][source:4]"
         ],
         "table": {
-          "caption": "A Tier（Maxroll：リーグスタート向けビルドTier表、0.5.5・2026-11-03更新）",
+          "caption": "A Tier（1.0、2026年12月15日確認）",
           "headers": [
-            "ビルド（日本語名）",
-            "Maxrollの表記",
-            "このサイトの記事"
+            "ビルド",
+            "評価（初心者／火力／耐久／周回／ボス）",
+            "根拠"
           ],
           "rows": [
             [
-              "ワーリングアサルト・マーシャルアーティスト",
-              "Whirling Assault Martial Artist",
-              {
-                "text": "ワーリングアサルト・マーシャルアーティスト",
-                "href": "/builds/monk/whirling-assault/"
-              }
-            ],
-            [
-              "ミニオン・スピリットウォーカー",
-              "Minion Army Spirit Walker",
-              {
-                "text": "ミニオン・スピリットウォーカー",
-                "href": "/builds/huntress/minion-spirit-walker/"
-              }
-            ],
-            [
-              "フォーリングサンダー・マーシャルアーティスト",
-              "Falling Thunder Martial Artist",
-              {
-                "text": "フォーリングサンダー・マーシャルアーティスト",
-                "href": "/builds/monk/falling-thunder/"
-              }
-            ],
-            [
-              "エンタングル・オラクル",
-              "Entangle Oracle",
-              {
-                "text": "植物オラクル",
-                "href": "/builds/druid/plant-oracle/"
-              }
-            ],
-            [
-              "ホロウフォーカス＋ストームウェーブ・マーシャルアーティスト",
-              "Hollow Focus Storm Wave Martial Artist",
-              {
-                "text": "ホロウフォーカス＋ストームウェーブ・マーシャルアーティスト",
-                "href": "/builds/monk/hollow-focus-storm-wave/"
-              }
-            ],
-            [
-              "インファーナルリージョン・チャユラの門弟",
-              "Infernal Legion Acolyte of Chayula",
-              {
-                "text": "インファーナルリージョン・チャユラの門弟",
-                "href": "/builds/monk/infernal-legion-chayula/"
-              }
-            ],
-            [
-              "ツイスター・スピリットウォーカー",
-              "Twisters Spirit Walker",
-              {
-                "text": "ツイスター・スピリットウォーカー",
-                "href": "/builds/huntress/twister-spirit-walker/"
-              }
-            ],
-            [
-              "アイスショット・デッドアイ",
-              "Ice Shot Deadeye",
               {
                 "text": "アイスショット・デッドアイ",
                 "href": "/builds/ranger/ice-shot-deadeye/"
-              }
+              },
+              "3／4／3／5／5",
+              "MaxrollでA。ラダーでもアイスショットがデッドアイの主流です。"
             ],
             [
-              "シールドウォール・ウォーブリンガー",
-              "Shield Wall Warbringer",
               {
-                "text": "シールドウォール・ウォーブリンガー",
-                "href": "/builds/warrior/shield-wall-warbringer/"
-              }
+                "text": "ED・コンテージョン リッチ",
+                "href": "/builds/witch/ed-contagion-lich/"
+              },
+              "5／3／4／5／3",
+              "MaxrollでA。ラダーでも構成の合意度が高く、周回が安定します。"
             ],
             [
-              "サポーティングファイヤー・タクティシャン",
-              "Supporting Fire Tactician",
               {
-                "text": "サポーティングファイヤー・タクティシャン",
-                "href": "/builds/mercenary/supporting-fire-tactician/"
-              }
+                "text": "ワーリングアサルト・マーシャルアーティスト",
+                "href": "/builds/monk/whirling-assault/"
+              },
+              "2／4／3／5／4",
+              "MaxrollでA。殲滅速度の評価が高い近接ビルドです。"
             ],
             [
-              "グレイシャルランス・デッドアイ",
-              "Glacial Lance Deadeye",
               {
-                "text": "グレイシャルランス・デッドアイ",
-                "href": "/builds/ranger/glacial-lance-deadeye/"
-              }
+                "text": "フォーリングサンダー・マーシャルアーティスト",
+                "href": "/builds/monk/falling-thunder/"
+              },
+              "2／4／3／4／4",
+              "MaxrollでA。コンボとチャージ管理が前提の上級者向けです。"
             ],
             [
-              "雷ミニオン・チャユラの門弟",
-              "Lightning Minion Acolyte of Chayula",
               {
-                "text": "雷ミニオン・チャユラの門弟",
-                "href": "/builds/monk/lightning-minion-chayula/"
-              }
+                "text": "ホロウフォーカス＋ストームウェーブ・マーシャルアーティスト",
+                "href": "/builds/monk/hollow-focus-storm-wave/"
+              },
+              "2／4／3／4／4",
+              "マーシャルアーティストの実走構成の一つ。殲滅とボスの両立が評価されています。"
             ],
             [
-              "ツイスター・デッドアイ",
-              "Twister Deadeye",
-              {
-                "text": "ツイスター・デッドアイ",
-                "href": "/builds/ranger/twister-deadeye/"
-              }
-            ],
-            [
-              "ミニオン・チャユラの門弟",
-              "Minion Army Acolyte of Chayula",
-              {
-                "text": "ミニオン・チャユラの門弟",
-                "href": "/builds/monk/minion-chayula/"
-              }
-            ],
-            [
-              "相棒（コンパニオン）・スピリットウォーカー",
-              "Companion Spirit Walker",
-              {
-                "text": "相棒スピリットウォーカー",
-                "href": "/builds/huntress/companion/"
-              }
-            ],
-            [
-              "オイルバラージ・マーシャルアーティスト",
-              "Oil Barrage Martial Artist",
               {
                 "text": "オイルバラージ・マーシャルアーティスト",
                 "href": "/builds/monk/oil-barrage/"
-              }
+              },
+              "2／4／2／4／4",
+              "MaxrollでA。1.0の実走ガイドで連鎖削除後の分業が示されています。"
             ],
             [
-              "フロストボルト＋コメット・オラクル",
-              "Frostbolt Cast On Crit Comet Oracle",
               {
-                "text": "フロストボルト＋コメット・オラクル",
-                "href": "/builds/druid/frostbolt-comet-oracle/"
-              }
+                "text": "雷ミニオン・チャユラの門弟",
+                "href": "/builds/monk/lightning-minion-chayula/"
+              },
+              "2／4／3／4／3",
+              "2026年12月13日にMaxrollでBからAへ昇格しました。"
             ],
             [
-              "フロストボルト＋コメット・ヴァラシュタの弟子",
-              "Frostbolt Cast on Crit Comet Disciple Of Varashta",
               {
-                "text": "フロストボルト＋コメット・ヴァラシュタの弟子",
-                "href": "/builds/sorceress/frostbolt-comet-varashta/"
-              }
+                "text": "ミニオン・チャユラの門弟",
+                "href": "/builds/monk/minion-chayula/"
+              },
+              "2／4／3／4／3",
+              "MaxrollでA。スケルトン中心のミニオン軍団です。"
+            ],
+            [
+              {
+                "text": "スナイパーミニオン・インファーナリスト",
+                "href": "/builds/witch/minion-infernalist/"
+              },
+              "4／4／4／3／4",
+              "MaxrollでA。ガス雲の起爆を軸にしたミニオン構成です。"
+            ],
+            [
+              {
+                "text": "植物オラクル",
+                "href": "/builds/druid/plant-oracle/"
+              },
+              "3／3／3／4／3",
+              "MaxrollでA（エンタングル型）。植物で足止めしながら戦います。"
+            ],
+            [
+              {
+                "text": "相棒スピリットウォーカー",
+                "href": "/builds/huntress/companion/"
+              },
+              "3／4／3／3／4",
+              "相棒（テイム獣）を軸にした型。ミニオン軍団版とは別の構成です。"
+            ],
+            [
+              {
+                "text": "出血サイクロン・武具マスター",
+                "href": "/builds/duelist/cyclone-bleed-master-at-arms/"
+              },
+              "2／3／3／4／3",
+              "武具マスター全体の実走が強く、サイクロンはその一型です。アセンダンシー評価はS〜Aで割れるため保守的にAとしました。"
             ]
           ]
         },
         "sourceRefs": [
           1,
-          3
+          4
         ]
       },
       {
         "id": "tier-b",
-        "heading": "B Tier：16ビルド",
+        "heading": "B Tier：8ビルド",
         "paragraphs": [
-          "シャーマン・リッチ・アマゾン・ウィッチハンターのビルドが中心です。[source:1]"
+          "十分に戦えますが、上位と比べると実走材料やアセンダンシー評価で一歩譲るビルドです。[source:2][source:3]"
         ],
         "table": {
-          "caption": "B Tier（Maxroll：リーグスタート向けビルドTier表、0.5.5・2026-11-03更新）",
+          "caption": "B Tier（1.0、2026年12月15日確認）",
           "headers": [
-            "ビルド（日本語名）",
-            "Maxrollの表記",
-            "このサイトの記事"
-          ],
-          "rows": [
-            [
-              "雷ミニオン・シャーマン",
-              "Lightning Minion Shaman",
-              "—"
-            ],
-            [
-              "アイスノヴァ＋スナップ・ストームウィーバー",
-              "Ice Nova Snap Stormweaver",
-              "—"
-            ],
-            [
-              "植物・ヴァラシュタの弟子",
-              "Disciple of Varashta Plant",
-              "—"
-            ],
-            [
-              "ミニオン・リッチ",
-              "Minion Army Lich",
-              "—"
-            ],
-            [
-              "アイスショット・アマゾン",
-              "Ice Shot Amazon",
-              "—"
-            ],
-            [
-              "パーマフロストボルト・ウィッチハンター",
-              "Permafrost Bolt Witchhunter",
-              "—"
-            ],
-            [
-              "インファーナルリージョン・リッチ",
-              "Infernal Legion Lich",
-              "—"
-            ],
-            [
-              "ライトニングアロー・デッドアイ",
-              "Lightning Arrow Deadeye",
-              "—"
-            ],
-            [
-              "オイルグレネード・ウィッチハンター",
-              "Oil Grenade Witchhunter",
-              "—"
-            ],
-            [
-              "ライトニングスピア・アマゾン",
-              "Lightning Spear Amazon",
-              "—"
-            ],
-            [
-              "雷ミニオン・リッチ",
-              "Lightning Minion Lich",
-              "—"
-            ],
-            [
-              "エッセンスドレイン・リッチ",
-              "Essence Drain Lich",
-              {
-                "text": "ED・コンテージョン リッチ",
-                "href": "/builds/witch/ed-contagion-lich/"
-              }
-            ],
-            [
-              "ミニオン・シャーマン",
-              "Minion Army Shaman",
-              "—"
-            ],
-            [
-              "ウォーキングカラミティ・シャーマン",
-              "Walking Calamity Shaman",
-              "—"
-            ],
-            [
-              "ウォーキングカラミティ（デーモンベア型）・シャーマン",
-              "Demon Calamity Shaman",
-              "—"
-            ],
-            [
-              "アーク・ストームウィーバー",
-              "Arc Stormweaver",
-              "—"
-            ]
-          ]
-        },
-        "sourceRefs": [
-          1,
-          3
-        ]
-      },
-      {
-        "id": "tier-cd",
-        "heading": "C・D Tier：10ビルド",
-        "paragraphs": [
-          "C・D Tierでも遊べないという意味ではありません。リーグ開始直後の進めやすさで比べたときの位置です。[source:1]"
-        ],
-        "table": {
-          "caption": "C・D Tier（Maxroll、0.5.5・2026-11-03更新）",
-          "headers": [
-            "Tier",
-            "ビルド（日本語名）",
-            "Maxrollの表記",
-            "このサイトの記事"
-          ],
-          "rows": [
-            [
-              "C",
-              "スケルトンスナイパー・インファーナリスト",
-              "Skeletal Sniper Infernalist",
-              {
-                "text": "スナイパーミニオン・インファーナリスト",
-                "href": "/builds/witch/minion-infernalist/"
-              }
-            ],
-            [
-              "C",
-              "ミニオン・インファーナリスト",
-              "Minion Army Infernalist",
-              "—"
-            ],
-            [
-              "C",
-              "スパーク（冷気型）・パスファインダー",
-              "Cold Spark Pathfinder",
-              "—"
-            ],
-            [
-              "C",
-              "ポイズンバーストアロー・パスファインダー",
-              "Poisonburst Arrow Pathfinder",
-              "—"
-            ],
-            [
-              "C",
-              "スパイラルボレー（毒）・パスファインダー",
-              "Spiral Volley Poison Pathfinder",
-              "—"
-            ],
-            [
-              "C",
-              "ボーンシャッター・タイタン",
-              "Boneshatter Titan",
-              "—"
-            ],
-            [
-              "C",
-              "アイスストライク・インヴォーカー",
-              "Ice Strike Invoker",
-              "—"
-            ],
-            [
-              "C",
-              "スパイラルボレー・デッドアイ",
-              "Spiral Volley Deadeye",
-              "—"
-            ],
-            [
-              "D",
-              "出血レーキ・アマゾン",
-              "Bleed Rake Amazon",
-              "—"
-            ],
-            [
-              "D",
-              "ポイズンバーストアロー・チャユラの門弟",
-              "Poisonburst Arrow Acolyte of Chayula",
-              "—"
-            ]
-          ]
-        },
-        "sourceRefs": [
-          1,
-          3
-        ]
-      },
-      {
-        "id": "ascendancy",
-        "heading": "アセンダンシー評価：MaxrollとPathofExile.ggの比較",
-        "paragraphs": [
-          "アセンダンシー単位のTierも、Maxroll（0.5.5）では22種がS〜Dに分かれています。比較のため、PathofExile.ggのTier表（0.5時点の一般的な評価）も並べました。2つのサイトでS Tierが重なるのは、スピリットウォーカー・マーシャルアーティスト・デッドアイです。[source:2][source:4]1.0で追加された5種（武具マスター・ナイト・アサシン・インフィルトレイター・アビサルリッチ）は、まだTier評価が確認できていません。",
-          "評価が大きく分かれるものもあります。ジェムリングリージョネアはMaxrollでS、PathofExile.ggでC、インファーナリストはMaxrollでB、PathofExile.ggでSです。PathofExile.ggの表は0.5時点のもので、0.5.5の変更は反映されていません。[source:2][source:4]"
-        ],
-        "table": {
-          "caption": "アセンダンシーのTier（Maxroll 0.5.5／PathofExile.gg 0.5）",
-          "headers": [
-            "アセンダンシー",
-            "英語名",
-            "Maxroll（0.5.5）",
-            "PathofExile.gg（0.5）"
-          ],
-          "rows": [
-            [
-              "ジェムリングリージョネア",
-              "Gemling Legionnaire",
-              "S",
-              "C"
-            ],
-            [
-              "ヴァラシュタの弟子",
-              "Disciple of Varashta",
-              "S",
-              "A"
-            ],
-            [
-              "スピリットウォーカー",
-              "Spirit Walker",
-              "S",
-              "S"
-            ],
-            [
-              "オラクル",
-              "Oracle",
-              "S",
-              "A"
-            ],
-            [
-              "マーシャルアーティスト",
-              "Martial Artist",
-              "S",
-              "S"
-            ],
-            [
-              "タイタン",
-              "Titan",
-              "S",
-              "A"
-            ],
-            [
-              "デッドアイ",
-              "Deadeye",
-              "S",
-              "S"
-            ],
-            [
-              "ウィッチハンター",
-              "Witchhunter",
-              "A",
-              "B"
-            ],
-            [
-              "アマゾン",
-              "Amazon",
-              "A",
-              "A"
-            ],
-            [
-              "タクティシャン",
-              "Tactician",
-              "A",
-              "A"
-            ],
-            [
-              "キタヴァの鍛冶屋",
-              "Smith of Kitava",
-              "A",
-              "D"
-            ],
-            [
-              "シャーマン",
-              "Shaman",
-              "A",
-              "A"
-            ],
-            [
-              "リッチ",
-              "Lich",
-              "A",
-              "A"
-            ],
-            [
-              "パスファインダー",
-              "Pathfinder",
-              "A",
-              "B"
-            ],
-            [
-              "チャユラの門弟",
-              "Acolyte of Chayula",
-              "B",
-              "B"
-            ],
-            [
-              "ストームウィーバー",
-              "Stormweaver",
-              "B",
-              "B"
-            ],
-            [
-              "インファーナリスト",
-              "Infernalist",
-              "B",
-              "S"
-            ],
-            [
-              "ブラッドメイジ",
-              "Blood Mage",
-              "B",
-              "A"
-            ],
-            [
-              "インヴォーカー",
-              "Invoker",
-              "C",
-              "B"
-            ],
-            [
-              "ウォーブリンガー",
-              "Warbringer",
-              "C",
-              "D"
-            ],
-            [
-              "リチュアリスト",
-              "Ritualist",
-              "D",
-              "D"
-            ],
-            [
-              "クロノマンサー",
-              "Chronomancer",
-              "D",
-              "C"
-            ],
-            [
-              "武具マスター",
-              "Master at Arms",
-              "—",
-              "—"
-            ],
-            [
-              "ナイト",
-              "Knight",
-              "—",
-              "—"
-            ],
-            [
-              "アサシン",
-              "Assassin",
-              "—",
-              "—"
-            ],
-            [
-              "インフィルトレイター",
-              "Infiltrator",
-              "—",
-              "—"
-            ],
-            [
-              "アビサルリッチ",
-              "Abyssal Lich",
-              "—",
-              "—"
-            ]
-          ]
-        },
-        "sourceRefs": [
-          2,
-          3,
-          4
-        ],
-        "links": [
-          {
-            "href": "/ascendancies/",
-            "label": "全27アセンダンシーの特徴と主なノードを見る"
-          }
-        ]
-      },
-      {
-        "id": "site-builds",
-        "heading": "このサイトの掲載ビルドはどこにある？",
-        "paragraphs": [
-          "このサイトで育成手順を掲載している26ビルドのうち、23ビルドがMaxrollのTier表に同じスキルとアセンダンシーの組み合わせで載っています。[source:1]"
-        ],
-        "table": {
-          "caption": "掲載ビルドとMaxrollのTier",
-          "headers": [
-            "掲載ビルド",
-            "MaxrollのTier",
-            "Maxrollの表記"
+            "ビルド",
+            "評価（初心者／火力／耐久／周回／ボス）",
+            "根拠"
           ],
           "rows": [
             [
               {
-                "text": "ツイスター・ジェムリング",
-                "href": "/builds/mercenary/twister-gemling/"
+                "text": "ダガー毒／インペイル・アサシン",
+                "href": "/builds/shadow/dagger-assassin/"
               },
-              "S",
-              "Twister Gemling"
+              "3／4／2／4／4",
+              "アセンダンシー評価はBで一致。キャンペーンから序盤マップまでの実走材料がそろっています。"
             ],
             [
               {
-                "text": "ワーリングアサルト・マーシャルアーティスト",
-                "href": "/builds/monk/whirling-assault/"
+                "text": "チャージドスラッシュ・ナイト",
+                "href": "/builds/duelist/charged-slash-knight/"
               },
-              "S（ホロウフォーム型）／A",
-              "Hollow Form Whirling Assault Martial Artist／Whirling Assault Martial Artist"
-            ],
-            [
-              {
-                "text": "砂と炎のヴァラシュタ",
-                "href": "/builds/sorceress/sand-and-fire/"
-              },
-              "S（ミニオン型）",
-              "Disciple of Varashta Minion"
-            ],
-            [
-              {
-                "text": "グリムピラー（スペルトーテム）・オラクル",
-                "href": "/builds/druid/grim-pillars-oracle/"
-              },
-              "S",
-              "Grim Pillars Spell Totem Oracle"
-            ],
-            [
-              {
-                "text": "植物オラクル",
-                "href": "/builds/druid/plant-oracle/"
-              },
-              "A",
-              "Entangle Oracle"
-            ],
-            [
-              {
-                "text": "ツイスター・スピリットウォーカー",
-                "href": "/builds/huntress/twister-spirit-walker/"
-              },
-              "A",
-              "Twisters Spirit Walker"
-            ],
-            [
-              {
-                "text": "アイスショット・デッドアイ",
-                "href": "/builds/ranger/ice-shot-deadeye/"
-              },
-              "A",
-              "Ice Shot Deadeye"
-            ],
-            [
-              {
-                "text": "相棒スピリットウォーカー",
-                "href": "/builds/huntress/companion/"
-              },
-              "A",
-              "Companion Spirit Walker"
-            ],
-            [
-              {
-                "text": "ミニオン・スピリットウォーカー",
-                "href": "/builds/huntress/minion-spirit-walker/"
-              },
-              "A",
-              "Minion Army Spirit Walker"
-            ],
-            [
-              {
-                "text": "フォーリングサンダー・マーシャルアーティスト",
-                "href": "/builds/monk/falling-thunder/"
-              },
-              "A",
-              "Falling Thunder Martial Artist"
-            ],
-            [
-              {
-                "text": "ホロウフォーカス＋ストームウェーブ・マーシャルアーティスト",
-                "href": "/builds/monk/hollow-focus-storm-wave/"
-              },
-              "A",
-              "Hollow Focus Storm Wave Martial Artist"
-            ],
-            [
-              {
-                "text": "インファーナルリージョン・チャユラの門弟",
-                "href": "/builds/monk/infernal-legion-chayula/"
-              },
-              "A",
-              "Infernal Legion Acolyte of Chayula"
-            ],
-            [
-              {
-                "text": "シールドウォール・ウォーブリンガー",
-                "href": "/builds/warrior/shield-wall-warbringer/"
-              },
-              "A",
-              "Shield Wall Warbringer"
-            ],
-            [
-              {
-                "text": "サポーティングファイヤー・タクティシャン",
-                "href": "/builds/mercenary/supporting-fire-tactician/"
-              },
-              "A",
-              "Supporting Fire Tactician"
-            ],
-            [
-              {
-                "text": "グレイシャルランス・デッドアイ",
-                "href": "/builds/ranger/glacial-lance-deadeye/"
-              },
-              "A",
-              "Glacial Lance Deadeye"
-            ],
-            [
-              {
-                "text": "雷ミニオン・チャユラの門弟",
-                "href": "/builds/monk/lightning-minion-chayula/"
-              },
-              "A",
-              "Lightning Minion Acolyte of Chayula"
-            ],
-            [
-              {
-                "text": "ツイスター・デッドアイ",
-                "href": "/builds/ranger/twister-deadeye/"
-              },
-              "A",
-              "Twister Deadeye"
-            ],
-            [
-              {
-                "text": "ミニオン・チャユラの門弟",
-                "href": "/builds/monk/minion-chayula/"
-              },
-              "A",
-              "Minion Army Acolyte of Chayula"
-            ],
-            [
-              {
-                "text": "オイルバラージ・マーシャルアーティスト",
-                "href": "/builds/monk/oil-barrage/"
-              },
-              "A",
-              "Oil Barrage Martial Artist"
-            ],
-            [
-              {
-                "text": "フロストボルト＋コメット・オラクル",
-                "href": "/builds/druid/frostbolt-comet-oracle/"
-              },
-              "A",
-              "Frostbolt Cast On Crit Comet Oracle"
-            ],
-            [
-              {
-                "text": "フロストボルト＋コメット・ヴァラシュタの弟子",
-                "href": "/builds/sorceress/frostbolt-comet-varashta/"
-              },
-              "A",
-              "Frostbolt Cast on Crit Comet Disciple Of Varashta"
-            ],
-            [
-              {
-                "text": "ED・コンテージョン リッチ",
-                "href": "/builds/witch/ed-contagion-lich/"
-              },
-              "B",
-              "Essence Drain Lich"
-            ],
-            [
-              {
-                "text": "スナイパーミニオン・インファーナリスト",
-                "href": "/builds/witch/minion-infernalist/"
-              },
-              "C",
-              "Skeletal Sniper Infernalist"
+              "4／3／3／4／3",
+              "アセンダンシー評価はC〜B。Endgame実走と新規ガイドが出たためBとしました。"
             ],
             [
               {
                 "text": "シールドウォール・スミス",
                 "href": "/builds/warrior/shield-wall-smith/"
               },
-              "—（同じスキルのウォーブリンガー型がA）",
-              "Shield Wall Warbringer"
+              "4／3／5／4／4",
+              "防御は最上級ですが、アセンダンシー評価はウォーブリンガー版より下です。"
             ],
             [
               {
-                "text": "グレネード・ジェムリング",
-                "href": "/builds/mercenary/grenade-gemling/"
+                "text": "砂と炎のヴァラシュタ",
+                "href": "/builds/sorceress/sand-and-fire/"
               },
-              "—（掲載なし）",
-              "—"
+              "3／3／5／3／3",
+              "ケラリとルザンを使う型。ミニオン型のA評価とは分けてBとしました。"
             ],
             [
               {
                 "text": "スパーク・ストームウィーバー",
                 "href": "/builds/sorceress/spark-stormweaver/"
               },
-              "—（掲載なし）",
-              "—"
+              "3／3／3／4／3",
+              "アセンダンシー評価はB。スパーク直撃型で周回します。"
+            ],
+            [
+              {
+                "text": "グレイシャルランス・デッドアイ",
+                "href": "/builds/ranger/glacial-lance-deadeye/"
+              },
+              "3／3／3／4／3",
+              "1.0で爆発が強化されました。実走材料はまだ薄いためBです。"
+            ],
+            [
+              {
+                "text": "ショックバーストシャード・タクティシャン",
+                "href": "/builds/mercenary/supporting-fire-tactician/"
+              },
+              "3／3／3／4／3",
+              "タクティシャン自体の評価は高いものの、ラダーの主流は別のクロスボウ型のためBです。"
+            ],
+            [
+              {
+                "text": "グレネード・ジェムリング",
+                "href": "/builds/mercenary/grenade-gemling/"
+              },
+              "3／3／3／3／3",
+              "ジェムリング自体の評価は高いものの、実走の主流は別の型のためBです。"
             ]
           ]
         },
-        "bullets": [
-          "砂と炎のヴァラシュタは、MaxrollのDisciple of Varashta Minionのガイドを資料の1つにしています。",
-          "掲載なしは「弱い」という意味ではなく、MaxrollのTier表に同じ組み合わせのガイドがないということです。"
+        "sourceRefs": [
+          2,
+          3
+        ]
+      },
+      {
+        "id": "tier-c",
+        "heading": "C Tier：3ビルドと未評価4ビルド",
+        "paragraphs": [
+          "C Tierは弱体化したツイスター系とグリムピラーです。未評価の4本は引退・弱体化のため、新規に始める場合は別のビルドがおすすめです。元の構成で進めている人向けに、手順は各ビルドページに残しています。[source:1]"
         ],
-        "links": [
-          {
-            "href": "/builds/mercenary/twister-gemling/",
-            "label": "ツイスター・ジェムリングの育成（S Tier）"
-          },
-          {
-            "href": "/builds/monk/whirling-assault/",
-            "label": "ワーリングアサルトの育成"
-          },
-          {
-            "href": "/builds/sorceress/sand-and-fire/",
-            "label": "砂と炎のヴァラシュタの育成"
-          }
-        ],
+        "table": {
+          "caption": "C Tierと未評価（1.0、2026年12月15日確認）",
+          "headers": [
+            "ビルド",
+            "Tier",
+            "根拠"
+          ],
+          "rows": [
+            [
+              {
+                "text": "ツイスター・ジェムリング",
+                "href": "/builds/mercenary/twister-gemling/"
+              },
+              "C",
+              "ツイスターは1.0で弱体化し、海外Tier表では引退扱いです。継続する人向けに手順は残しています。"
+            ],
+            [
+              {
+                "text": "ツイスター・スピリットウォーカー",
+                "href": "/builds/huntress/twister-spirit-walker/"
+              },
+              "C",
+              "ツイスターは1.0で弱体化し、海外Tier表では引退扱いです。"
+            ],
+            [
+              {
+                "text": "グリムピラー（スペルトーテム）・オラクル",
+                "href": "/builds/druid/grim-pillars-oracle/"
+              },
+              "C",
+              "1.0で弱体化し、海外Tier表では引退扱いです。"
+            ],
+            [
+              {
+                "text": "インファーナルリージョン・チャユラの門弟",
+                "href": "/builds/monk/infernal-legion-chayula/"
+              },
+              "未評価",
+              "海外Tier表で引退扱いとなり、1.0の実走ガイドとラダー掲載が確認できないため未評価です。"
+            ],
+            [
+              {
+                "text": "ツイスター・デッドアイ",
+                "href": "/builds/ranger/twister-deadeye/"
+              },
+              "未評価",
+              "弱体化が重なり、継続している実例が確認できないため未評価です。"
+            ],
+            [
+              {
+                "text": "フロストボルト＋コメット・オラクル",
+                "href": "/builds/druid/frostbolt-comet-oracle/"
+              },
+              "未評価",
+              "自動発動の前提が崩れ、代替構成の実証が確認できないため未評価です。"
+            ],
+            [
+              {
+                "text": "フロストボルト＋コメット・ヴァラシュタの弟子",
+                "href": "/builds/sorceress/frostbolt-comet-varashta/"
+              },
+              "未評価",
+              "海外Tier表で引退扱いで、継続提案のみで実走結果が確認できないため未評価です。"
+            ]
+          ]
+        },
         "sourceRefs": [
           1
         ]
       },
       {
-        "id": "farming",
-        "heading": "稼ぎ方のTier：リチュアルとタブレット周回がS",
+        "id": "ascendancy",
+        "heading": "アセンダンシー評価：海外Tier表の合意",
         "paragraphs": [
-          "Maxrollはエンドゲームの稼ぎ方のTier表も公開しています（0.5.5、2026年9月19日更新）。S Tierは「せん妄度200%のデリリウム＋アビス」「タブレット周回」「リチュアル」です。[source:5]"
+          "アセンダンシー単体の評価です。海外Tier表（Mobalytics・ConquestCapped・Maxroll系）を突き合わせ、食い違う場合は保守側を採用しました。「—」は1.0の評価材料が確認できていないものです。アセンダンシーの評価が高くても、組み合わせるスキル次第でビルドのTierは変わります。[source:2][source:3]"
         ],
         "table": {
-          "caption": "エンドゲームの稼ぎ方のTier（Maxroll、0.5.5）",
+          "caption": "アセンダンシー評価（1.0、2026年12月15日確認）",
           "headers": [
-            "Tier",
-            "稼ぎ方"
+            "アセンダンシー",
+            "英語名",
+            "評価"
           ],
           "rows": [
             [
-              "S",
-              "せん妄度200%のデリリウム＋アビス、タブレット周回、リチュアル"
+              "タイタン",
+              "Titan",
+              "S"
             ],
             [
-              "A",
-              "デリリウムのボス連戦、ブリーチのレアモンスター狩り、シタデル（Citadel）探し"
+              "ウォーブリンガー",
+              "Warbringer",
+              "A"
             ],
             [
-              "B",
-              "アビスの宝箱、混沌の試練"
+              "キタヴァの鍛冶屋",
+              "Smith of Kitava",
+              "C"
             ],
             [
-              "C",
-              "セケマの試練"
+              "ウィッチハンター",
+              "Witchhunter",
+              "C"
             ],
             [
-              "F",
-              "エッセンス、ストロングボックス"
+              "ジェムリングリージョネア",
+              "Gemling Legionnaire",
+              "S"
+            ],
+            [
+              "タクティシャン",
+              "Tactician",
+              "S"
+            ],
+            [
+              "インヴォーカー",
+              "Invoker",
+              "C"
+            ],
+            [
+              "チャユラの信奉者",
+              "Acolyte of Chayula",
+              "S"
+            ],
+            [
+              "マーシャルアーティスト",
+              "Martial Artist",
+              "S"
+            ],
+            [
+              "デッドアイ",
+              "Deadeye",
+              "A"
+            ],
+            [
+              "パスファインダー",
+              "Pathfinder",
+              "S"
+            ],
+            [
+              "アマゾン",
+              "Amazon",
+              "A"
+            ],
+            [
+              "リチュアリスト",
+              "Ritualist",
+              "—"
+            ],
+            [
+              "スピリットウォーカー",
+              "Spirit Walker",
+              "A"
+            ],
+            [
+              "ストームウィーバー",
+              "Stormweaver",
+              "B"
+            ],
+            [
+              "クロノマンサー",
+              "Chronomancer",
+              "B"
+            ],
+            [
+              "ヴァラシュタの弟子",
+              "Disciple of Varashta",
+              "B"
+            ],
+            [
+              "ブラッドメイジ",
+              "Blood Mage",
+              "—"
+            ],
+            [
+              "インファーナリスト",
+              "Infernalist",
+              "A"
+            ],
+            [
+              "リッチ",
+              "Lich",
+              "B"
+            ],
+            [
+              "オラクル",
+              "Oracle",
+              "B"
+            ],
+            [
+              "シャーマン",
+              "Shaman",
+              "A"
+            ],
+            [
+              "武具マスター",
+              "Master at Arms",
+              "A"
+            ],
+            [
+              "ナイト",
+              "Knight",
+              "C"
+            ],
+            [
+              "アサシン",
+              "Assassin",
+              "B"
+            ],
+            [
+              "インフィルトレイター",
+              "Infiltrator",
+              "S"
+            ],
+            [
+              "アビサルリッチ",
+              "Abyssal Lich",
+              "—"
             ]
           ]
         },
         "links": [
           {
-            "href": "/guides/ritual/",
-            "label": "リチュアル攻略"
-          },
-          {
-            "href": "/guides/delirium/",
-            "label": "デリリウム攻略"
-          },
-          {
-            "href": "/guides/breach/",
-            "label": "ブリーチ攻略"
-          },
-          {
-            "href": "/guides/waystones-tablets/",
-            "label": "タブレットの使い方"
+            "href": "/ascendancies/",
+            "label": "アセンダンシー一覧"
           }
         ],
         "sourceRefs": [
+          2,
+          3
+        ]
+      },
+      {
+        "id": "site-builds",
+        "heading": "シャドウとデュエリストの新ビルドの位置",
+        "paragraphs": [
+          "トラップ・インフィルトレイターはS、出血サイクロン・武具マスターはA、ダガー毒／インペイル・アサシンとチャージドスラッシュ・ナイトはBです。[source:1][source:4]",
+          "poe.ninjaラダー（2026年12月15日取得）では武具マスターとインフィルトレイターが使用率の上位で、実走者が多く残っています。使用率は強さの証明ではありませんが、育成手順の参考になる実例が多いという意味では選びやすいビルドです。[source:5]"
+        ],
+        "links": [
+          {
+            "text": "トラップ・インフィルトレイター",
+            "href": "/builds/shadow/trap-infiltrator/"
+          },
+          {
+            "text": "出血サイクロン・武具マスター",
+            "href": "/builds/duelist/cyclone-bleed-master-at-arms/"
+          },
+          {
+            "text": "ダガー毒／インペイル・アサシン",
+            "href": "/builds/shadow/dagger-assassin/"
+          },
+          {
+            "text": "チャージドスラッシュ・ナイト",
+            "href": "/builds/duelist/charged-slash-knight/"
+          }
+        ],
+        "sourceRefs": [
+          1,
+          4,
           5
         ]
       },
@@ -21293,61 +20913,61 @@
         "id": "caution",
         "heading": "Tier表を見るときの注意",
         "bullets": [
-          "Tierはリーグスタート向けの評価です。高額装備をそろえた後の上限火力の順位ではありません。[source:1]",
-          "Maxrollは判定基準と各ビルドの理由を公開していません。このページでも理由は推測で書いていません。[source:1]",
-          "ラダーで実際に使われている割合（poe.ninja）は、このページでは取得できていません。",
-          "1.0（2026年12月12日・日本時間）でパッシブツリーや職業が大きく変わり、Tierも入れ替わりました。この表は0.5.5時点の評価として残しています。1.0のTierは実データがそろい次第、更新します。"
+          "Tierは各サイトの意見を突き合わせた整理で、公式の強さ順ではありません。",
+          "海外Tier表の次回更新は各所とも1週目終了後（12月18日頃）の予定です。その後に評価が動く可能性があります。",
+          "アセンダンシーの評価とビルドの評価は別です。主流の型と違う構成では、同じアセンダンシーでもTierが下がります。",
+          "未評価のビルドも、元の構成で進めている人向けに手順は残しています。"
         ]
       }
     ],
     "faq": [
       {
-        "question": "PoE2 0.5.5で最強のビルドは？",
-        "answer": "MaxrollのリーグスタートTier表（2026年11月3日更新）のS Tierは、ヴァラシュタの弟子のミニオン、ツイスター・ジェムリングリージョネア、グリムピラー（スペルトーテム）・オラクル、ホロウフォーム＋ワーリングアサルト・マーシャルアーティストの4つです。[source:1]"
+        "question": "PoE2 1.0で最強のビルドは？",
+        "answer": "このサイトの整理ではS Tierはミニオン・スピリットウォーカー、シールドウォール・ウォーブリンガー、トラップ・インフィルトレイターの3本です。[source:1][source:2]"
       },
       {
-        "question": "最強のアセンダンシーは？",
-        "answer": "Maxroll（0.5.5）のS Tierは、ジェムリングリージョネア、ヴァラシュタの弟子、スピリットウォーカー、オラクル、マーシャルアーティスト、タイタン、デッドアイの7つです。[source:2]"
+        "question": "シャドウとデュエリストの新ビルドは強い？",
+        "answer": "トラップ・インフィルトレイターがS、出血サイクロン・武具マスターがA、ダガー毒／インペイル・アサシンとチャージドスラッシュ・ナイトがBです。[source:1][source:4]"
       },
       {
         "question": "初心者もS Tierから選ぶべき？",
         "answer": "強さだけで選ぶ必要はありません。操作の少なさや育てやすさを重視するなら、このサイトの初心者向けTierも見て、遊びたい戦い方に合うものを選んでください。"
       },
       {
-        "question": "1.0でもこのTier表は使える？",
-        "answer": "1.0でパッシブツリーや職業が大きく変わり、Tierも入れ替わりました。そのままは使えません。0.5.5時点の評価として参考にしてください。1.0のTierは実データがそろい次第、更新します。"
+        "question": "このTier表はいつ更新されますか？",
+        "answer": "海外Tier表の次回更新は各所とも1週目終了後（12月18日頃）の予定です。新しい評価が出たら見直します。"
       }
     ],
     "sources": [
       {
-        "name": "Maxroll：League Starter Build Tier List（0.5.5、2026年11月3日更新）",
-        "url": "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list",
-        "checkedAt": "2026-11-24",
-        "supports": "リーグスタート向け48ビルドのS〜D Tier、更新日、「正しく組めばどのアセンダンシーも強い」「メタは常に動く」という説明。各ビルドの判定理由は記載なし。"
+        "name": "Maxroll系ビルドTier表（2026年12月13日更新、GamesNews転記で確認）",
+        "url": "https://www.gamesnews.gg/guides/poe-2-league-starter-builds-1-0-tier-list-budget",
+        "checkedAt": "2026-12-15",
+        "supports": "ビルドTier（S〜引退）とライトニングミニオンのA昇格。"
       },
       {
-        "name": "Maxroll：League Starter Ascendancy Tier List（0.5.5）",
-        "url": "https://maxroll.gg/poe2/tierlists/league-starter-ascendancy-tier-list",
-        "checkedAt": "2026-11-24",
-        "supports": "22アセンダンシーのS〜D Tier。"
+        "name": "Mobalytics：PoE2 Tier List（1.0）",
+        "url": "https://mobalytics.gg/poe-2/tier-list",
+        "checkedAt": "2026-12-15",
+        "supports": "アセンダンシー評価の合意。"
       },
       {
-        "name": "PoE2DB日本語版：アセンダンシーと各スキル（非公式ゲームデータ）",
-        "url": "https://poe2db.tw/jp/Ascendancy_class",
-        "checkedAt": "2026-11-24",
-        "supports": "アセンダンシー22種とスキル（グリムピラー、サポーティングファイヤー、グレイシャルランス、オイルバラージ、フロストボルト、ライトニングアロー、ライトニングスピア、ウォーキングカラミティ、スパイラルボレー、ポイズンバーストアロー、ボーンシャッター、アイスストライク、スナップ、ホロウフォーム、スペルトーテム、レーキ）の日本語名。"
+        "name": "ConquestCapped：Class Tier List（2026年12月12日更新）",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/class-tier-list/",
+        "checkedAt": "2026-12-15",
+        "supports": "アセンダンシー評価の合意と次回更新時期。"
       },
       {
-        "name": "PathofExile.gg：Path of Exile 2 Class and Ascendancy Tier List（0.5、2026年6月22日）",
-        "url": "https://pathofexile.gg/tier-list/",
-        "checkedAt": "2026-11-24",
-        "supports": "0.5時点のアセンダンシーのS〜D Tier（リーグスタートを中心にした一般的な評価）。"
+        "name": "MetaRoad：PoE2 1.0 League Starter Tier List（2026年12月12日公開）",
+        "url": "https://metaroad.gg/poe2/meta/poe2-1-0-league-starter-tier-list",
+        "checkedAt": "2026-12-15",
+        "supports": "5表平均のビルド評価。"
       },
       {
-        "name": "Maxroll：Endgame Farming Tier List（0.5.5、2026年9月19日更新）",
-        "url": "https://maxroll.gg/poe2/tierlists/endgame-farming-tier-list",
-        "checkedAt": "2026-11-24",
-        "supports": "エンドゲームの稼ぎ方のS〜F Tier。"
+        "name": "poe.ninja：Conquerors of Wraeclast ラダー",
+        "url": "https://poe.ninja/poe2/builds",
+        "checkedAt": "2026-12-15",
+        "supports": "アセンダンシー別シェア（117,095キャラ、2026年12月15日13:52 JST取得）。使用率は強さの証明には使っていません。"
       }
     ],
     "related": [
@@ -21440,6 +21060,10 @@
       {
         "date": "2026-11-25",
         "summary": "フロストボルト＋クリティカル時キャストのコメット・ヴァラシュタの弟子のビルドページを追加し、A Tier表の「このサイトの記事」欄と掲載ビルド表にリンクを追加。"
+      },
+      {
+        "date": "2026-12-15",
+        "summary": "1.0の海外Tier表・ラダー・実走ガイドを突き合わせて全面改定。サイト30ビルドをS3・A12・B8・C3・未評価4に配置し、シャドウとデュエリストの新ビルドを追加。"
       }
     ]
   },

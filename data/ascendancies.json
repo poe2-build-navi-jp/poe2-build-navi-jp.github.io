@@ -1,11 +1,10 @@
 {
   "checkedAt": "2026-12-15",
-  "tierVersion": "0.5.5",
+  "tierVersion": "1.0",
   "sources": {
     "poe2db": "PoE2DB日本語版（非公式ゲームデータ）",
-    "maxrollAscendancy": "https://maxroll.gg/poe2/tierlists/league-starter-ascendancy-tier-list",
-    "maxrollBuilds": "https://maxroll.gg/poe2/tierlists/league-starter-build-tier-list",
-    "pathofexilegg": "https://pathofexile.gg/tier-list/"
+    "tierConsensus": "https://mobalytics.gg/poe-2/tier-list",
+    "tierSecond": "https://conquestcapped.com/guides/path-of-exile-2/class-tier-list/"
   },
   "ascendancies": [
     {
@@ -48,18 +47,11 @@
           "effect": "装備中の鎧から得られるアーマーが50%上昇する"
         }
       ],
-      "maxrollTier": "S",
-      "pathofexileggTier": "A",
-      "maxrollBuilds": [
-        {
-          "tier": "C",
-          "name": "ボーンシャッター・タイタン",
-          "maxrollName": "Boneshatter Titan"
-        }
-      ],
+      "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Titan",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": "S"
     },
     {
       "slug": "warbringer",
@@ -101,18 +93,11 @@
           "effect": "ブロックしたヒットからダメージの15%を受け、ブロック率の最大値は75%"
         }
       ],
-      "maxrollTier": "C",
-      "pathofexileggTier": "D",
-      "maxrollBuilds": [
-        {
-          "tier": "A",
-          "name": "シールドウォール・ウォーブリンガー",
-          "maxrollName": "Shield Wall Warbringer"
-        }
-      ],
+      "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Warbringer",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": "A"
     },
     {
       "slug": "smith-of-kitava",
@@ -154,12 +139,11 @@
           "effect": "鎧に火耐性+75%などのボーナスを付ける鍛冶のノードが12個ある"
         }
       ],
-      "maxrollTier": "A",
-      "pathofexileggTier": "D",
       "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Smith_of_Kitava",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": "C"
     },
     {
       "slug": "witchhunter",
@@ -201,23 +185,11 @@
           "effect": "100パッシブスキルポイントが武器セットスキルポイントになる"
         }
       ],
-      "maxrollTier": "A",
-      "pathofexileggTier": "B",
-      "maxrollBuilds": [
-        {
-          "tier": "B",
-          "name": "パーマフロストボルト・ウィッチハンター",
-          "maxrollName": "Permafrost Bolt Witchhunter"
-        },
-        {
-          "tier": "B",
-          "name": "オイルグレネード・ウィッチハンター",
-          "maxrollName": "Oil Grenade Witchhunter"
-        }
-      ],
+      "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Witchhunter",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": "C"
     },
     {
       "slug": "gemling-legionnaire",
@@ -264,18 +236,11 @@
           "effect": "ソケットしたサポートジェムで最も多い色ごとに効果を得る。赤：受けるヒットにクリティカルダメージボーナスが付かない。青：スキルのコストが30%減少する。緑：移動しながらのスキル使用時の移動速度ペナルティが40%減少する"
         }
       ],
-      "maxrollTier": "S",
-      "pathofexileggTier": "C",
-      "maxrollBuilds": [
-        {
-          "tier": "S",
-          "name": "ツイスター・ジェムリングリージョネア",
-          "maxrollName": "Twister Gemling"
-        }
-      ],
+      "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Gemling_Legionnaire",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": "S"
     },
     {
       "slug": "tactician",
@@ -317,18 +282,11 @@
           "effect": "200%のアーマーで防御し、敵は距離に応じて命中力ペナルティを持つ。回避率と物理ダメージ軽減率の最大値は50%"
         }
       ],
-      "maxrollTier": "A",
-      "pathofexileggTier": "A",
-      "maxrollBuilds": [
-        {
-          "tier": "A",
-          "name": "サポーティングファイヤー・タクティシャン",
-          "maxrollName": "Supporting Fire Tactician"
-        }
-      ],
+      "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Tactician",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": "S"
     },
     {
       "slug": "invoker",
@@ -370,18 +328,11 @@
           "effect": "アンバウンドアバターを付与する。Unbound中は元素ダメージが50% moreになり、与えた全ダメージが感電・発火・冷却・凍結に寄与する"
         }
       ],
-      "maxrollTier": "C",
-      "pathofexileggTier": "B",
-      "maxrollBuilds": [
-        {
-          "tier": "C",
-          "name": "アイスストライク・インヴォーカー",
-          "maxrollName": "Ice Strike Invoker"
-        }
-      ],
+      "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Invoker",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": "C"
     },
     {
       "slug": "acolyte-of-chayula",
@@ -423,33 +374,11 @@
           "effect": "コンパニオンのキーパーオブフレイムを付与する。キーパーオブフレイムはソケットしたクォータースタッフアタックを使用する"
         }
       ],
-      "maxrollTier": "B",
-      "pathofexileggTier": "B",
-      "maxrollBuilds": [
-        {
-          "tier": "A",
-          "name": "インファーナルリージョン・チャユラの門弟",
-          "maxrollName": "Infernal Legion Acolyte of Chayula"
-        },
-        {
-          "tier": "A",
-          "name": "雷ミニオン・チャユラの門弟",
-          "maxrollName": "Lightning Minion Acolyte of Chayula"
-        },
-        {
-          "tier": "A",
-          "name": "ミニオン・チャユラの門弟",
-          "maxrollName": "Minion Army Acolyte of Chayula"
-        },
-        {
-          "tier": "D",
-          "name": "ポイズンバーストアロー・チャユラの門弟",
-          "maxrollName": "Poisonburst Arrow Acolyte of Chayula"
-        }
-      ],
+      "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Acolyte_of_Chayula",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": "S"
     },
     {
       "slug": "martial-artist",
@@ -491,38 +420,11 @@
           "effect": "装備中の手袋のベースタイプが石の拳に変化し、接頭辞・接尾辞がより強力な関連モッドに変化する。石の拳のモッドはプレイヤーレベル2ごとに付与される"
         }
       ],
-      "maxrollTier": "S",
-      "pathofexileggTier": "S",
-      "maxrollBuilds": [
-        {
-          "tier": "S",
-          "name": "ホロウフォーム＋ワーリングアサルト・マーシャルアーティスト",
-          "maxrollName": "Hollow Form Whirling Assault Martial Artist"
-        },
-        {
-          "tier": "A",
-          "name": "ワーリングアサルト・マーシャルアーティスト",
-          "maxrollName": "Whirling Assault Martial Artist"
-        },
-        {
-          "tier": "A",
-          "name": "フォーリングサンダー・マーシャルアーティスト",
-          "maxrollName": "Falling Thunder Martial Artist"
-        },
-        {
-          "tier": "A",
-          "name": "ホロウフォーカス＋ストームウェーブ・マーシャルアーティスト",
-          "maxrollName": "Hollow Focus Storm Wave Martial Artist"
-        },
-        {
-          "tier": "A",
-          "name": "オイルバラージ・マーシャルアーティスト",
-          "maxrollName": "Oil Barrage Martial Artist"
-        }
-      ],
+      "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Martial_Artist",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": "S"
     },
     {
       "slug": "deadeye",
@@ -564,38 +466,11 @@
           "effect": "ミラージュデッドアイ（Mirage Deadeye）を付与する"
         }
       ],
-      "maxrollTier": "S",
-      "pathofexileggTier": "S",
-      "maxrollBuilds": [
-        {
-          "tier": "A",
-          "name": "アイスショット・デッドアイ",
-          "maxrollName": "Ice Shot Deadeye"
-        },
-        {
-          "tier": "A",
-          "name": "グレイシャルランス・デッドアイ",
-          "maxrollName": "Glacial Lance Deadeye"
-        },
-        {
-          "tier": "A",
-          "name": "ツイスター・デッドアイ",
-          "maxrollName": "Twister Deadeye"
-        },
-        {
-          "tier": "B",
-          "name": "ライトニングアロー・デッドアイ",
-          "maxrollName": "Lightning Arrow Deadeye"
-        },
-        {
-          "tier": "C",
-          "name": "スパイラルボレー・デッドアイ",
-          "maxrollName": "Spiral Volley Deadeye"
-        }
-      ],
+      "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Deadeye",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": "A"
     },
     {
       "slug": "pathfinder",
@@ -637,28 +512,11 @@
           "effect": "その職業の開始地点からパッシブを割り当てられ、4パッシブポイントを得る"
         }
       ],
-      "maxrollTier": "A",
-      "pathofexileggTier": "B",
-      "maxrollBuilds": [
-        {
-          "tier": "C",
-          "name": "スパーク（冷気型）・パスファインダー",
-          "maxrollName": "Cold Spark Pathfinder"
-        },
-        {
-          "tier": "C",
-          "name": "ポイズンバーストアロー・パスファインダー",
-          "maxrollName": "Poisonburst Arrow Pathfinder"
-        },
-        {
-          "tier": "C",
-          "name": "スパイラルボレー（毒）・パスファインダー",
-          "maxrollName": "Spiral Volley Poison Pathfinder"
-        }
-      ],
+      "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Pathfinder",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": "S"
     },
     {
       "slug": "amazon",
@@ -700,28 +558,11 @@
           "effect": "ライフリーチが元素ダメージにも基づくようになる"
         }
       ],
-      "maxrollTier": "A",
-      "pathofexileggTier": "A",
-      "maxrollBuilds": [
-        {
-          "tier": "B",
-          "name": "アイスショット・アマゾン",
-          "maxrollName": "Ice Shot Amazon"
-        },
-        {
-          "tier": "B",
-          "name": "ライトニングスピア・アマゾン",
-          "maxrollName": "Lightning Spear Amazon"
-        },
-        {
-          "tier": "D",
-          "name": "出血レーキ・アマゾン",
-          "maxrollName": "Bleed Rake Amazon"
-        }
-      ],
+      "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Amazon",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": "A"
     },
     {
       "slug": "ritualist",
@@ -763,12 +604,11 @@
           "effect": "最大マナ30%減少、スピリット25%減少、全ての元素耐性-20%"
         }
       ],
-      "maxrollTier": "D",
-      "pathofexileggTier": "D",
       "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Ritualist",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": null
     },
     {
       "slug": "spirit-walker",
@@ -810,28 +650,11 @@
           "effect": "ワイルドプロテクターを付与する"
         }
       ],
-      "maxrollTier": "S",
-      "pathofexileggTier": "S",
-      "maxrollBuilds": [
-        {
-          "tier": "A",
-          "name": "ミニオン・スピリットウォーカー",
-          "maxrollName": "Minion Army Spirit Walker"
-        },
-        {
-          "tier": "A",
-          "name": "ツイスター・スピリットウォーカー",
-          "maxrollName": "Twisters Spirit Walker"
-        },
-        {
-          "tier": "A",
-          "name": "相棒（コンパニオン）・スピリットウォーカー",
-          "maxrollName": "Companion Spirit Walker"
-        }
-      ],
+      "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Spirit_Walker",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": "A"
     },
     {
       "slug": "stormweaver",
@@ -873,23 +696,11 @@
           "effect": "ダメージの20%をライフより先にマナで受ける。喪失マナ10%ごとにアーケインサージの効果が20%増加する"
         }
       ],
-      "maxrollTier": "B",
-      "pathofexileggTier": "B",
-      "maxrollBuilds": [
-        {
-          "tier": "B",
-          "name": "アイスノヴァ＋スナップ・ストームウィーバー",
-          "maxrollName": "Ice Nova Snap Stormweaver"
-        },
-        {
-          "tier": "B",
-          "name": "アーク・ストームウィーバー",
-          "maxrollName": "Arc Stormweaver"
-        }
-      ],
+      "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Stormweaver",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": "B"
     },
     {
       "slug": "chronomancer",
@@ -931,12 +742,11 @@
           "effect": "存在下の敵は20%減速を受ける"
         }
       ],
-      "maxrollTier": "D",
-      "pathofexileggTier": "C",
       "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Chronomancer",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": "B"
     },
     {
       "slug": "disciple-of-varashta",
@@ -978,28 +788,11 @@
           "effect": "スタッフ装備中にフォーカスを装備できる（フォーカスのボーナスは50%減少）"
         }
       ],
-      "maxrollTier": "S",
-      "pathofexileggTier": "A",
-      "maxrollBuilds": [
-        {
-          "tier": "S",
-          "name": "ヴァラシュタの弟子のミニオン",
-          "maxrollName": "Disciple of Varashta Minion"
-        },
-        {
-          "tier": "A",
-          "name": "フロストボルト＋コメット・ヴァラシュタの弟子",
-          "maxrollName": "Frostbolt Cast on Crit Comet Disciple Of Varashta"
-        },
-        {
-          "tier": "B",
-          "name": "植物・ヴァラシュタの弟子",
-          "maxrollName": "Disciple of Varashta Plant"
-        }
-      ],
+      "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Disciple_of_Varashta",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": "B"
     },
     {
       "slug": "blood-mage",
@@ -1041,12 +834,11 @@
           "effect": "ドミネートを付与する。短い遅延の後に範囲内を呪い、倒したモンスターを短時間自分の支配下で召喚する"
         }
       ],
-      "maxrollTier": "B",
-      "pathofexileggTier": "A",
       "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Blood_Mage",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": null
     },
     {
       "slug": "infernalist",
@@ -1088,23 +880,11 @@
           "effect": "デーモンメーガス召喚を付与する。復活するデーモンメーガスがソケットしたスペルを唱える"
         }
       ],
-      "maxrollTier": "B",
-      "pathofexileggTier": "S",
-      "maxrollBuilds": [
-        {
-          "tier": "C",
-          "name": "スケルトンスナイパー・インファーナリスト",
-          "maxrollName": "Skeletal Sniper Infernalist"
-        },
-        {
-          "tier": "C",
-          "name": "ミニオン・インファーナリスト",
-          "maxrollName": "Minion Army Infernalist"
-        }
-      ],
+      "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Infernalist",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": "A"
     },
     {
       "slug": "lich",
@@ -1146,33 +926,11 @@
           "effect": "ユニーク以外の基本ジュエルだけソケットでき、ジュエルのボーナスが100%増加する。ESが0の時にマナコストが50%上昇する"
         }
       ],
-      "maxrollTier": "A",
-      "pathofexileggTier": "A",
-      "maxrollBuilds": [
-        {
-          "tier": "B",
-          "name": "ミニオン・リッチ",
-          "maxrollName": "Minion Army Lich"
-        },
-        {
-          "tier": "B",
-          "name": "インファーナルリージョン・リッチ",
-          "maxrollName": "Infernal Legion Lich"
-        },
-        {
-          "tier": "B",
-          "name": "雷ミニオン・リッチ",
-          "maxrollName": "Lightning Minion Lich"
-        },
-        {
-          "tier": "B",
-          "name": "エッセンスドレイン・リッチ",
-          "maxrollName": "Essence Drain Lich"
-        }
-      ],
+      "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Lich",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": "B"
     },
     {
       "slug": "oracle",
@@ -1214,28 +972,11 @@
           "effect": "無防備の瞬間を付与する"
         }
       ],
-      "maxrollTier": "S",
-      "pathofexileggTier": "A",
-      "maxrollBuilds": [
-        {
-          "tier": "S",
-          "name": "グリムピラー（スペルトーテム）・オラクル",
-          "maxrollName": "Grim Pillars Spell Totem Oracle"
-        },
-        {
-          "tier": "A",
-          "name": "エンタングル・オラクル",
-          "maxrollName": "Entangle Oracle"
-        },
-        {
-          "tier": "A",
-          "name": "フロストボルト＋コメット・オラクル",
-          "maxrollName": "Frostbolt Cast On Crit Comet Oracle"
-        }
-      ],
+      "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Oracle",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": "B"
     },
     {
       "slug": "shaman",
@@ -1277,33 +1018,11 @@
           "effect": "ルーンおよびアイドルの絆モッドから恩恵を受けられるようになる"
         }
       ],
-      "maxrollTier": "A",
-      "pathofexileggTier": "A",
-      "maxrollBuilds": [
-        {
-          "tier": "B",
-          "name": "雷ミニオン・シャーマン",
-          "maxrollName": "Lightning Minion Shaman"
-        },
-        {
-          "tier": "B",
-          "name": "ミニオン・シャーマン",
-          "maxrollName": "Minion Army Shaman"
-        },
-        {
-          "tier": "B",
-          "name": "ウォーキングカラミティ・シャーマン",
-          "maxrollName": "Walking Calamity Shaman"
-        },
-        {
-          "tier": "B",
-          "name": "ウォーキングカラミティ（デーモンベア型）・シャーマン",
-          "maxrollName": "Demon Calamity Shaman"
-        }
-      ],
+      "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Shaman",
       "version": "1.0.0",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "tierConsensus": "A"
     },
     {
       "slug": "master-at-arms",
@@ -1317,8 +1036,6 @@
       "theme": "武器の構え（スタンス）と武器マスタリー、文化や戦団から学んだ技を組み合わせるノードが中心です。",
       "version": "1.0.0",
       "checkedAt": "2026-12-12",
-      "maxrollTier": null,
-      "pathofexileggTier": null,
       "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Master_at_Arms",
       "nodes": [
@@ -1352,7 +1069,8 @@
           "ja": "ウェポン・マスタリー：ルイン",
           "effect": "ストライクがスプラッシュダメージを与え、敵を倒すとグローリー1を生成する。ウォークライが追加で1回の攻撃を強化する"
         }
-      ]
+      ],
+      "tierConsensus": "A"
     },
     {
       "slug": "knight",
@@ -1366,8 +1084,6 @@
       "theme": "名誉（ヴァラー）と栄光（グローリー）、従士や戦車を率いる騎士のノードが中心です。",
       "version": "1.0.0",
       "checkedAt": "2026-12-12",
-      "maxrollTier": null,
-      "pathofexileggTier": null,
       "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Knight",
       "nodes": [
@@ -1401,7 +1117,8 @@
           "ja": "オーススウォーン",
           "effect": "オナーバウンドになった時、ランダムな非ダメージ系の神殿バフを20秒間得る"
         }
-      ]
+      ],
+      "tierConsensus": "C"
     },
     {
       "slug": "assassin",
@@ -1415,8 +1132,6 @@
       "theme": "魂の契約とキルストリーク、暗殺者の印や毒を扱うノードが中心です。",
       "version": "1.0.0",
       "checkedAt": "2026-12-12",
-      "maxrollTier": null,
-      "pathofexileggTier": null,
       "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Assassin",
       "nodes": [
@@ -1450,7 +1165,8 @@
           "ja": "リーサル・ヴェノム",
           "effect": "毒のダメージ速度が30%速くなる。非ネクロティックの毒は、期限切れ後に50%の確率でネクロティックポイズンとして再付与される（持続時間16秒、変更不可）"
         }
-      ]
+      ],
+      "tierConsensus": "B"
     },
     {
       "slug": "infiltrator",
@@ -1464,8 +1180,6 @@
       "theme": "罠と仕掛け、潜入先で盗んだ技術（ルーンフォージングなど）を扱うノードが中心です。",
       "version": "1.0.0",
       "checkedAt": "2026-12-15",
-      "maxrollTier": null,
-      "pathofexileggTier": null,
       "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Infiltrator",
       "nodes": [
@@ -1500,7 +1214,8 @@
           "effect": "領主の迷宮から防御を奪う。ハザードが起爆した時にダートトラップを発動する。ダートトラップを付与する"
         }
       ],
-      "alias": "インフィルトレーター"
+      "alias": "インフィルトレーター",
+      "tierConsensus": "S"
     },
     {
       "slug": "abyssal-lich",
@@ -1511,8 +1226,6 @@
       "theme": "深淵（アビス）に関わるウィッチのアセンダンシーで、呪い・エナジーシールド・パワーチャージを扱うノードが中心です。",
       "version": "1.0.0",
       "checkedAt": "2026-12-15",
-      "maxrollTier": null,
-      "pathofexileggTier": null,
       "maxrollBuilds": [],
       "poe2db": "https://poe2db.tw/jp/Abyssal_Lich",
       "selectabilityNote": "リッチの隠し変種として1.0に存在し、1.0.0パッチノートにもアンブラルソウルのボーナス変更が明記されています。通常枠26種とは別に数える27種目です。",
@@ -1548,7 +1261,8 @@
           "effect": "可能ならダメージを与えるスペルはパワーチャージを消費し、アビサルアパリションをトリガーする"
         }
       ],
-      "nodesNote": "アビサルリッチ固有のノード（アンブラルウェル、オファリングのカリング対象化、パワーチャージ消費でアビサルアパリション発動など）はPoE2DB日本語版の表示に基づきます。通常リッチのネクロマンティック・コンジットとプライス・オブ・パワーは、アビサルリッチではそれぞれアンブラルウェルとスチュワード・オブ・クレマクに置き換わります。"
+      "nodesNote": "アビサルリッチ固有のノード（アンブラルウェル、オファリングのカリング対象化、パワーチャージ消費でアビサルアパリション発動など）はPoE2DB日本語版の表示に基づきます。通常リッチのネクロマンティック・コンジットとプライス・オブ・パワーは、アビサルリッチではそれぞれアンブラルウェルとスチュワード・オブ・クレマクに置き換わります。",
+      "tierConsensus": null
     }
   ]
 }
