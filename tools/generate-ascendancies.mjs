@@ -11,10 +11,10 @@ const [data,builds,classes,site]=await Promise.all(['data/ascendancies.json','da
 const esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const image='/images/poe2/og/poe2-beginner-guide-og.webp';
 // The version the tier ratings were checked for (not the live game version).
-const version=data.version;
-if(!version)throw Error('data/ascendancies.json: version missing');
+const version=data.tierVersion;
+if(!version)throw Error('data/ascendancies.json: tierVersion missing');
 // Per-entry node-check version and date; the tier version otherwise.
-const av=a=>a.version||data.version;
+const av=a=>a.version||'1.0.0';
 const ac=a=>a.checkedAt||data.checkedAt;
 // Added in 1.0: no tier evaluation from either site yet (both tiers null).
 const isNew=a=>a.maxrollTier==null&&a.pathofexileggTier==null;
