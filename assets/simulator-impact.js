@@ -121,7 +121,7 @@ const observer = new MutationObserver(records => {
 });
 observer.observe(document.body, {childList: true, subtree: true});
 try {
-  const responses = await Promise.all(['/data/simulator-index.json?v=f1a65ead8c', '/data/simulator-names.json?v=5ff7d05fde'].map(url => fetch(url)));
+  const responses = await Promise.all(['/data/simulator-index.json?v=f1a65ead8c', '/data/simulator-names.json?v=c2e95bcebc'].map(url => fetch(url)));
   if (responses.some(response => !response.ok)) throw Error('IMPACT_DATA');
   [index, names] = await Promise.all(responses.map(response => response.json()));
   render();
