@@ -1,0 +1,273 @@
+{
+  "build": {
+    "id": "sorceress-snap-comet-chronomancer",
+    "slug": "snap-comet-chronomancer",
+    "name": "Snap and Comet Chronomancer",
+    "className": "Sorceress",
+    "classSlug": "sorceress",
+    "ascendancy": "Chronomancer",
+    "version": "1.0",
+    "updatedAt": "2026-12-15",
+    "status": "verified",
+    "leagueStarter": true,
+    "ssf": null,
+    "budget": "No fixed price (no mandatory campaign uniques)",
+    "audience": "Players who enjoy a many-button cold caster combining freezes and Comet, completing the build as a Chronomancer.",
+    "difficulty": "Medium-high (many buttons; weapon needs fire damage to start ignites)",
+    "mainSkill": "Snap + Comet, Ice Nova + Frost Bomb",
+    "beginnerRating": 2,
+    "damageRating": 3,
+    "defenseRating": 3,
+    "mappingRating": 3,
+    "bossRating": 3,
+    "seoTitle": "PoE2 Sorceress Snap Comet Build | Chronomancer Leveling",
+    "seoDescription": "PoE2 1.0 Sorceress Snap and Comet Chronomancer: Ice Nova leveling into Cast on Elemental Ailment, with ascendancy order from overseas live guides and ladder data.",
+    "strengths": [
+      "On 2026-12-15 ladder data Chronomancer had 1,818 players (1.5%), with Frost Bomb 69%, Frost Wall 66%, Ice Nova 65% and Snap 61%.",
+      "No mandatory campaign uniques; freezes, slows, Phased Form (30% less damage taken) and Temporal Rift resets carry defence.",
+      "A live report killed Arbiter of Divinity 18 hours after launch."
+    ],
+    "weaknesses": [
+      "Many buttons, and the weapon needs fire damage to start ignites.",
+      "Frost Wall behaves oddly on some bosses; lean on Frostbolt freeze plus Comet there.",
+      "Overseas tier votes were B1, C3, D1, so this is a conservative C tier. Some players take one point then respec to Stormweaver; this page completes as Chronomancer."
+    ],
+    "gearPriorities": [
+      "Weapon: cold spell levels, spell damage, one fire damage roll to start ignites",
+      "Armour: life and resistances in campaign (energy shield is poor before endgame)",
+      "Endgame: move to energy shield gear; Blueflame Bracers and Snakepit are optional upgrades",
+      "Jewellery: mana, life, resistances"
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1-10",
+        "mainSkill": "Contagion + Essence Drain until cold supports arrive; Ember Fusillade + Orb of Storms for bosses, then Ice Nova + Frost Bomb",
+        "supports": "First spirit is Mana Remnants.",
+        "passivePriority": "Raw Power / Elemental Force direction.",
+        "gearPriority": "Cold spell level weapon, life, resistances.",
+        "caution": "Bridge with other skills until the cold setup is ready.",
+        "transitionCondition": "Reach Lv11 clearing with Ice Nova.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv11-20",
+        "mainSkill": "Ice Nova + Frost Bomb; Frost Darts + Flame Wall for bosses",
+        "supports": "Act 2 trial: Quicksand Hourglass grants Sands of Time.",
+        "passivePriority": "Roil direction.",
+        "gearPriority": "One fire damage roll on the weapon.",
+        "caution": "Without fire damage ignites never start.",
+        "transitionCondition": "Reach Lv21 with the trial done.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv21-30",
+        "mainSkill": "Ice Nova + Snap clear; Eye of Winter for single target",
+        "supports": "Cold Infusion enlarges Ice Nova.",
+        "passivePriority": "Endless Blizzard / Glaciation direction.",
+        "gearPriority": "Cold spell levels, life, resistances.",
+        "caution": "Buttons increase; fix your rotation order.",
+        "transitionCondition": "Reach Lv31 consuming freezes with Snap.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv31-40",
+        "mainSkill": "Add Frost Wall around Lv31; Ice Nova + Snap + Frost Wall",
+        "supports": "After Act 3 trial: Phased Form, then Footprints in the Sand for Temporal Rift.",
+        "passivePriority": "Cold and area nodes.",
+        "gearPriority": "Life and resistances first; energy shield swap comes later.",
+        "caution": "On bosses where Frost Wall misbehaves, use Frostbolt freeze plus Comet.",
+        "transitionCondition": "Reach Lv41 clearing safely with freeze and slow.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv41-Campaign end",
+        "mainSkill": "Ice Nova + Snap + Frost Wall + Frost Bomb",
+        "supports": "Leveling tree is the endgame tree without crit and energy shield.",
+        "passivePriority": "Climate Change, Infusion, Inescapable Cold, Archon of the Storm direction.",
+        "gearPriority": "Resistance cap and life first.",
+        "caution": "Do not move to energy shield during the campaign.",
+        "transitionCondition": "Finish the campaign at resistance cap.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Mapping start",
+        "mainSkill": "Freeze with Frostbolt + Frost Wall + Frost Bomb; Comet and Snap manual",
+        "supports": "Manual play before Cast on Elemental Ailment.",
+        "passivePriority": "Cold and cast speed.",
+        "gearPriority": "Cold spell levels, mana, life, resistances.",
+        "caution": "Comet casts slowly; freeze first.",
+        "transitionCondition": "Clear early maps steadily.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Cast on Elemental Ailment + Comet is the main damage; Snap every 8 seconds for Rising Tempest",
+        "supports": "Elemental Weakness + Sigil of Power on weapon set 2.",
+        "passivePriority": "Energy shield and Efficient Casting direction.",
+        "gearPriority": "Start moving to energy shield gear.",
+        "caution": "Forgetting Rising Tempest upkeep loses damage.",
+        "transitionCondition": "Clear red maps.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Endgame",
+        "mainSkill": "Finished Comet; Now and Again",
+        "supports": "Blueflame Bracers / Snakepit and Whispers of Doom for two curses are optional upgrades.",
+        "passivePriority": "Finish energy shield and cold nodes.",
+        "gearPriority": "Energy shield gear and cold spell levels.",
+        "caution": "Upgrade uniques are optional; check prices and rolls in person.",
+        "transitionCondition": "Finished gear assembled.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      }
+    ],
+    "ratingEvidence": {
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": true,
+          "moderateOperation": false,
+          "noDodgeRequirement": false,
+          "ssfConfirmed": false
+        },
+        "note": "Overseas tier votes were B1, C3 and D1, so this is a conservative C tier. The cold setup is the ladder mainstream, but the many buttons keep it from being beginner friendly. Popularity is not used as proof of strength.",
+        "score": 2,
+        "verifiedChecks": {
+          "earlyMainSkill": {
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/cold-comet-chronomancer-build/"
+          }
+        }
+      },
+      "damage": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were B1, C3 and D1, so this is a conservative C tier. The cold setup is the ladder mainstream, but the many buttons keep it from being beginner friendly. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/cold-comet-chronomancer-build/",
+        "sourceName": "ConquestCapped: Cold Comet Chronomancer"
+      },
+      "defense": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were B1, C3 and D1, so this is a conservative C tier. The cold setup is the ladder mainstream, but the many buttons keep it from being beginner friendly. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/cold-comet-chronomancer-build/",
+        "sourceName": "ConquestCapped: Cold Comet Chronomancer"
+      },
+      "mapping": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were B1, C3 and D1, so this is a conservative C tier. The cold setup is the ladder mainstream, but the many buttons keep it from being beginner friendly. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/cold-comet-chronomancer-build/",
+        "sourceName": "ConquestCapped: Cold Comet Chronomancer"
+      },
+      "boss": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were B1, C3 and D1, so this is a conservative C tier. The cold setup is the ladder mainstream, but the many buttons keep it from being beginner friendly. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/cold-comet-chronomancer-build/",
+        "sourceName": "ConquestCapped: Cold Comet Chronomancer"
+      },
+      "checkedAt": "2026-12-15"
+    },
+    "reviewedFacts": {
+      "checkedAt": "2026-12-15",
+      "difficulty": "Medium-high (many buttons; fire damage needed)",
+      "gearDependence": "No mandatory campaign uniques; endgame upgrade uniques optional",
+      "operation": "Medium-high (freeze, Snap and Comet rotation)",
+      "source": "https://conquestcapped.com/guides/path-of-exile-2/cold-comet-chronomancer-build/",
+      "ssfNote": "No mandatory campaign uniques, but the source does not explicitly state SSF viability, so this is not marked SSF-confirmed."
+    },
+    "sources": [
+      {
+        "checkedAt": "2026-12-15",
+        "name": "ConquestCapped: Cold Comet Chronomancer Build (updated 2026-12-13)",
+        "type": "Overseas live guide",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/cold-comet-chronomancer-build/"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "MetaRoad: PoE2 1.0 League Starter Tier List (2026-12-15)",
+        "type": "Ladder aggregate",
+        "url": "https://metaroad.gg/poe2/meta/poe2-1-0-league-starter-tier-list"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "PoE2DB: Chronomancer",
+        "type": "Game data",
+        "url": "https://poe2db.tw/jp/Chronomancer"
+      }
+    ],
+    "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "Added from overseas live guides and ladder data, noting the split evaluation and operation requirements."
+      }
+    ]
+  },
+  "related": [
+    {
+      "id": "sorceress-frostbolt-comet-varashta",
+      "name": "Frostbolt + Comet Disciple of Varashta",
+      "classSlug": "sorceress",
+      "slug": "frostbolt-comet-varashta"
+    },
+    {
+      "id": "sorceress-sand-fire",
+      "name": "Sand and Fire Varashta",
+      "classSlug": "sorceress",
+      "slug": "sand-and-fire"
+    },
+    {
+      "id": "sorceress-spark-stormweaver",
+      "name": "Spark Stormweaver",
+      "classSlug": "sorceress",
+      "slug": "spark-stormweaver"
+    }
+  ]
+}

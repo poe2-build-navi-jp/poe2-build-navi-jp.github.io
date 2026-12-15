@@ -1,0 +1,267 @@
+{
+  "build": {
+    "id": "witch-plant-abyssal-lich",
+    "slug": "plant-abyssal-lich",
+    "name": "Plant Abyssal Lich (Lich derivative)",
+    "className": "Witch",
+    "classSlug": "witch",
+    "ascendancy": "Abyssal Lich",
+    "version": "1.0",
+    "updatedAt": "2026-12-15",
+    "status": "verified",
+    "leagueStarter": false,
+    "ssf": null,
+    "budget": "No fixed price (no mandatory uniques)",
+    "audience": "Players leveling as a Lich toward the Abyssal Lich form unlocked after defeating Kulemak. Not a standalone starter.",
+    "difficulty": "Medium-high (unlock condition, heavy mana costs)",
+    "mainSkill": "Entangle + Thrashing Vines + Thunderstorm",
+    "beginnerRating": 2,
+    "damageRating": 3,
+    "defenseRating": 4,
+    "mappingRating": 3,
+    "bossRating": 3,
+    "seoTitle": "PoE2 Witch Plant Abyssal Lich Build | Lich Derivative, Kulemak Unlock",
+    "seoDescription": "PoE2 1.0 Witch plant Abyssal Lich as a Lich derivative: level as a normal Lich, unlock after Kulemak, with energy shield defence and ascendancy order from an overseas live guide.",
+    "strengths": [
+      "Abyssal Lich is a hidden ascendancy unlocked after defeating the Abyss pinnacle boss Kulemak; until then you level as a normal Lich with the same nodes.",
+      "No mandatory uniques; physical spell levels on staff or wand and focus are the foundation, with energy shield, Soulless Form and Eternal Life for a tanky end form.",
+      "The guide author played it as an HC and HCSSF starter in past leagues."
+    ],
+    "weaknesses": [
+      "Not a standalone starter: during the campaign you are a normal Lich. This overlaps the existing ED Lich and Plant Oracle, so it is listed as a derivative.",
+      "Plant setups are not ladder mainstream, and there is no separate Abyssal Lich ladder aggregate, so no player-count claims are made.",
+      "Heavy mana costs; the low-life version needs over 6,000 energy shield and under 3 seconds recharge delay."
+    ],
+    "gearPriorities": [
+      "Staff or wand and focus: physical spell levels first (item level 36 staff for +4 in Act 3)",
+      "Armour: energy shield, resistances, life; move to energy shield gear in endgame",
+      "Optional upgrade: Atziri's Disdain",
+      "Jewellery: mana, energy shield, resistances"
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1-10",
+        "mainSkill": "Entangle from Lv1, Unearth minions; Volcano / Frost Bomb then Bonestorm for bosses",
+        "supports": "Strength must be secured.",
+        "passivePriority": "Raw Power / Potent Incantation / Practiced Signs direction.",
+        "gearPriority": "Physical spell level weapon, life, resistances.",
+        "caution": "You are a normal Lich in the campaign; Abyssal Lich is the endgame form.",
+        "transitionCondition": "Reach Lv11 clearing with Entangle.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv11-20",
+        "mainSkill": "Entangle plus Thunderstorm from Act 2",
+        "supports": "Accelerated Growth on Entangle; Soulless Form in the first trial.",
+        "passivePriority": "Sacrificial Blood / Pure Energy direction.",
+        "gearPriority": "Physical spell level staff or wand.",
+        "caution": "Soulless Form lets 10% of damage bypass energy shield; keep life too.",
+        "transitionCondition": "Reach Lv21 with the trial done.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv21-30",
+        "mainSkill": "Entangle + Thunderstorm; move to a physical spell level staff",
+        "supports": "In Act 2, item level 18 wand for +2 and 25 staff for +3 are the marks.",
+        "passivePriority": "Cut to the Bone / Repulsion direction from Act 3.",
+        "gearPriority": "Physical spell levels, energy shield, resistances.",
+        "caution": "Check item level and physical spell levels on the weapon.",
+        "transitionCondition": "Reach Lv31 meeting the staff marks.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv31-40",
+        "mainSkill": "Thrashing Vines at Lv31 with the first Lv9 gem",
+        "supports": "Blasphemy + Temporal Chains; Rupture the Soul in the second trial, becoming Rupture the Flesh as Abyssal Lich.",
+        "passivePriority": "Plant and energy shield nodes.",
+        "gearPriority": "Physical spell levels, energy shield, resistances.",
+        "caution": "Mana costs grow; build mana gear in parallel.",
+        "transitionCondition": "Reach Lv41 with stable single target.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv41-Campaign end",
+        "mainSkill": "Entangle + Thrashing Vines + Thunderstorm; Act 4 Greater Jeweller's Orb on Entangle",
+        "supports": "Acts 5-6 use the same setup.",
+        "passivePriority": "Plant and energy shield nodes; Wildsurge Incantation is the core.",
+        "gearPriority": "Start moving to energy shield gear.",
+        "caution": "Wildsurge Incantation gives 50% more storm and plant damage at 50% less cost and 75% less duration.",
+        "transitionCondition": "Finish the campaign at early-map energy shield and resistances.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Mapping start",
+        "mainSkill": "Entangle + Thrashing Vines + Thunderstorm; early endgame setup around tier 10-15 maps",
+        "supports": "Move to energy shield gear.",
+        "passivePriority": "Energy shield and plant nodes.",
+        "gearPriority": "Energy shield, resistances, mana.",
+        "caution": "Still a normal Lich on entering maps; do not rush the unlock.",
+        "transitionCondition": "Clear early maps steadily.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "On taking Eternal Life, drop Sacrificial Blood nodes",
+        "supports": "Split plant and Thunderstorm roles across weapon sets.",
+        "passivePriority": "Energy shield and recharge nodes.",
+        "gearPriority": "Energy shield gear, physical spell levels.",
+        "caution": "Eternal Life freezes life while energy shield remains; never let it empty.",
+        "transitionCondition": "Clear red maps.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Endgame",
+        "mainSkill": "Defeat Kulemak to become Abyssal Lich (Rupture the Flesh); Crystalline Phylactery doubles jewel effect",
+        "supports": "Low-life version needs over 6,000 energy shield and under 3 seconds recharge delay.",
+        "passivePriority": "Finish energy shield and jewel nodes.",
+        "gearPriority": "Energy shield gear and jewels; Atziri's Disdain is an upgrade.",
+        "caution": "Before the unlock you are not an Abyssal Lich; plan it as an end form.",
+        "transitionCondition": "Kulemak defeated and Abyssal Lich unlocked.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      }
+    ],
+    "ratingEvidence": {
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": true,
+          "moderateOperation": false,
+          "noDodgeRequirement": false,
+          "ssfConfirmed": false
+        },
+        "note": "B tier as a derivative only: level as a Lich and become Abyssal Lich after Kulemak, not a standalone starter. There is no separate Abyssal Lich ladder aggregate, so player counts are not used as evidence.",
+        "score": 2,
+        "verifiedChecks": {
+          "earlyMainSkill": {
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/plants-abyssal-lich-build/"
+          }
+        }
+      },
+      "damage": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "B tier as a derivative only: level as a Lich and become Abyssal Lich after Kulemak, not a standalone starter. There is no separate Abyssal Lich ladder aggregate, so player counts are not used as evidence.",
+        "quote": "B Tier (derivative)",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/plants-abyssal-lich-build/",
+        "sourceName": "ConquestCapped: Plants Abyssal Lich"
+      },
+      "defense": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "B tier as a derivative only: level as a Lich and become Abyssal Lich after Kulemak, not a standalone starter. There is no separate Abyssal Lich ladder aggregate, so player counts are not used as evidence.",
+        "quote": "B Tier (derivative)",
+        "score": 4,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/plants-abyssal-lich-build/",
+        "sourceName": "ConquestCapped: Plants Abyssal Lich"
+      },
+      "mapping": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "B tier as a derivative only: level as a Lich and become Abyssal Lich after Kulemak, not a standalone starter. There is no separate Abyssal Lich ladder aggregate, so player counts are not used as evidence.",
+        "quote": "B Tier (derivative)",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/plants-abyssal-lich-build/",
+        "sourceName": "ConquestCapped: Plants Abyssal Lich"
+      },
+      "boss": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "B tier as a derivative only: level as a Lich and become Abyssal Lich after Kulemak, not a standalone starter. There is no separate Abyssal Lich ladder aggregate, so player counts are not used as evidence.",
+        "quote": "B Tier (derivative)",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/plants-abyssal-lich-build/",
+        "sourceName": "ConquestCapped: Plants Abyssal Lich"
+      },
+      "checkedAt": "2026-12-15"
+    },
+    "reviewedFacts": {
+      "checkedAt": "2026-12-15",
+      "difficulty": "Medium-high (unlock condition, heavy mana costs)",
+      "gearDependence": "No mandatory uniques; physical spell levels and energy shield gear are the foundation",
+      "operation": "Medium (plant and Thunderstorm rotation)",
+      "source": "https://conquestcapped.com/guides/path-of-exile-2/plants-abyssal-lich-build/",
+      "ssfNote": "No mandatory uniques, but the source does not explicitly state SSF viability, so this is not marked SSF-confirmed."
+    },
+    "sources": [
+      {
+        "checkedAt": "2026-12-15",
+        "name": "ConquestCapped: Plants Abyssal Lich Build (updated 2026-12-12)",
+        "type": "Overseas live guide",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/plants-abyssal-lich-build/"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "PoE2DB: Abyssal Lich",
+        "type": "Game data",
+        "url": "https://poe2db.tw/jp/Abyssal_Lich"
+      }
+    ],
+    "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "Added from an overseas live guide as a derivative build, with the unlock condition stated up front."
+      }
+    ]
+  },
+  "related": [
+    {
+      "id": "witch-minion-infernalist",
+      "name": "Sniper Minion Infernalist",
+      "classSlug": "witch",
+      "slug": "minion-infernalist"
+    },
+    {
+      "id": "witch-ed-contagion-lich",
+      "name": "ED / Contagion Lich",
+      "classSlug": "witch",
+      "slug": "ed-contagion-lich"
+    },
+    {
+      "id": "witch-exsanguinate-blood-mage",
+      "name": "Exsanguinate Blood Mage",
+      "classSlug": "witch",
+      "slug": "exsanguinate-blood-mage"
+    }
+  ]
+}

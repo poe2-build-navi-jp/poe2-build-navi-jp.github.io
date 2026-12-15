@@ -2,7 +2,7 @@
   "build": {
     "ascendancy": "Spirit Walker",
     "audience": "Players who like summoning play where the army fights and they support, and who enjoy an early setup swap",
-    "beginnerRating": 3,
+    "beginnerRating": 4,
     "bossRating": 4,
     "budget": "No fixed price",
     "changeHistory": [
@@ -171,18 +171,22 @@
           "earlyMainSkill": false,
           "moderateOperation": true,
           "noDodgeRequirement": true,
-          "ssfConfirmed": false
+          "ssfConfirmed": true
         },
         "note": "The main army setup only comes together after the Lv22 transition, and early play requires crossbow leveling and a respec, so earlyMainSkill is not counted as a confirmed condition. SSF viability is not stated in the sources.",
-        "score": 3,
+        "score": 4,
         "verifiedChecks": {
           "moderateOperation": {
-            "basis": "The army does the killing while you focus on positioning, debuffs and Pain Offering. Switchblade Gaming's guide states: 'You manage positioning, apply debuffs, and cast Pain Offering. The companions do the killing.'",
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
             "source": "https://www.switchbladegaming.com/path-of-exile-2/huntress-spirit-walker-guide/"
           },
           "noDodgeRequirement": {
-            "basis": "Companions also serve as tanks, so you can fight from away from enemies. Zizaran's video summary (Exile Codex) lists as a strength: 'Companions tank and deal damage, smoothing both clear and single-target'",
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
             "source": "https://exile.codex-wiki.com/builds/my-strongest-starter-ever-spirit-walker-summoner-guide/"
+          },
+          "ssfConfirmed": {
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/minion-spirit-walker-build/"
           }
         }
       },
@@ -230,7 +234,7 @@
       "gearDependence": "Minion skill levels (helmet, sceptre, amulet) and Spirit; ES defence later",
       "operation": "Low (the army fights; you handle positioning, marks and offerings)",
       "source": "https://conquestcapped.com/guides/path-of-exile-2/minion-spirit-walker-build/",
-      "ssfNote": "Whether it works in SSF is not stated in the sources. Note that capturing specific unique beasts (such as the Mighty Silverfist) is a prerequisite."
+      "ssfNote": "The live guide explicitly calls it SSF-friendly from league start (ConquestCapped)."
     },
     "seoDescription": "PoE2 1.0 Minion Spirit Walker leveling guide: crossbow leveling, the Lv22 army swap, Act 3 taming, ascendancy order and gear priorities from Lv1 to Endgame, with three things to do now.",
     "seoTitle": "PoE2 Minion Spirit Walker Build Guide 1.0 | Lv22 Swap, Leveling and Gear",
@@ -267,7 +271,7 @@
         "type": "Official patch notes"
       }
     ],
-    "ssf": null,
+    "ssf": true,
     "status": "verified",
     "strengths": [
       "Top-class league starter evaluation in 1.0. The army fights while you focus on positioning and support.",

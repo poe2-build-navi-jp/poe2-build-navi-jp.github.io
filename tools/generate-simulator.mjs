@@ -8,7 +8,7 @@ const site = JSON.parse(await readFile(resolve(root,'data/site.json'),'utf8'));
 const runtime = JSON.parse(await readFile(resolve(root,'assets/simulator-engine/v0.1.0/runtime.json'),'utf8'));
 const esc = s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const classNames = {monk:'Monk',mercenary:'Mercenary',warrior:'Warrior',sorceress:'Sorceress',huntress:'Huntress',ranger:'Ranger',witch:'Witch',druid:'Druid',shadow:'Shadow',duelist:'Duelist'};
-const asc = {'マーシャルアーティスト':'Martial Artist','ジェムリング・リージョネア':'Gemling Legionnaire','スミス・オブ・キタヴァ':'Smith of Kitava','ディサイプル・オブ・ヴァラシュタ':'Disciple of Varashta','スピリットウォーカー':'Spirit Walker','デッドアイ':'Deadeye','インファーナリスト':'Infernalist','オラクル':'Oracle','リッチ':'Lich','ストームウィーバー':'Stormweaver','チャユラの門弟':'Acolyte of Chayula','ウォーブリンガー':'Warbringer','タクティシャン':'Tactician','インフィルトレイター':'Infiltrator','武具マスター':'Master at Arms','アサシン':'Assassin','ナイト':'Knight','タイタン':'Titan','パスファインダー':'Pathfinder','アマゾン':'Amazon','シャーマン':'Shaman'};
+const asc = {'マーシャルアーティスト':'Martial Artist','ジェムリング・リージョネア':'Gemling Legionnaire','スミス・オブ・キタヴァ':'Smith of Kitava','ディサイプル・オブ・ヴァラシュタ':'Disciple of Varashta','スピリットウォーカー':'Spirit Walker','デッドアイ':'Deadeye','インファーナリスト':'Infernalist','オラクル':'Oracle','リッチ':'Lich','ストームウィーバー':'Stormweaver','チャユラの信奉者':'Acolyte of Chayula','ウォーブリンガー':'Warbringer','タクティシャン':'Tactician','インフィルトレイター':'Infiltrator','武具マスター':'Master at Arms','アサシン':'Assassin','ナイト':'Knight','タイタン':'Titan','パスファインダー':'Pathfinder','アマゾン':'Amazon','シャーマン':'Shaman','ブラッドメイジ':'Blood Mage','クロノマンサー':'Chronomancer','ウィッチハンター':'Witchhunter','リチュアリスト':'Ritualist','アビサルリッチ':'Abyssal Lich'};
 const skills = {
  'monk-whirling-assault':['Whirling Assault'],
  'monk-falling-thunder':['Falling Thunder'],
@@ -40,6 +40,11 @@ const skills = {
  'shadow-dagger-assassin':['Blade of Night','Viper Strike'],
  'duelist-charged-slash-knight':['Charged Slash','Bloodied Blade'],
  'warrior-slam-titan':['Sunder','Earthshatter'],
+ 'witch-exsanguinate-blood-mage':['Exsanguinate','Bonestorm'],
+ 'sorceress-snap-comet-chronomancer':['Snap','Comet'],
+ 'mercenary-permafrost-witchhunter':['Permafrost Bolts','Fragmentation Rounds'],
+ 'huntress-radiant-grief-ritualist':['Incinerate'],
+ 'witch-plant-abyssal-lich':['Entangle','Thrashing Vines'],
  'ranger-poison-pathfinder':['Poisonburst Arrow','Gas Arrow'],
  'huntress-lightning-spear-amazon':['Lightning Spear','Storm Lance'],
  'druid-ancestral-totem-shaman':['Ancestral Warrior Totem','Thunderstorm']

@@ -2,7 +2,7 @@ import {readFile,access} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 const root=new URL('../',import.meta.url);
 const read=p=>readFile(new URL(p,root),'utf8');
-const withoutSkillIcons=html=>html.replace(/<span class="skill-name" data-skill-icon="[^"]+"><img\b[^>]*>([\s\S]*?)<\/span>/g,'$1');
+const withoutSkillIcons=html=>html.replace(/<span class="(?:skill|equipment)-name" data-(?:skill|equipment)-icon="[^"]+"><img\b[^>]*>([\s\S]*?)<\/span>/g,'$1');
 const builds=JSON.parse(await read('data/builds.json'));
 const home=await read('index.html'),catalog=await read('builds/index.html');
 assert.equal((home.match(/data-class-slug=/g)||[]).length,10);

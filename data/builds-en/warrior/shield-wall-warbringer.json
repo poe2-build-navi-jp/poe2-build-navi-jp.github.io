@@ -2,7 +2,7 @@
   "build": {
     "ascendancy": "Warbringer",
     "audience": "Players who want to start a bold melee build that detonates fissures spread across the whole screen, on a low budget.",
-    "beginnerRating": 3,
+    "beginnerRating": 4,
     "bossRating": 3,
     "budget": "No fixed price",
     "changeHistory": [
@@ -171,18 +171,22 @@
           "earlyMainSkill": true,
           "moderateOperation": false,
           "noDodgeRequirement": true,
-          "ssfConfirmed": false
+          "ssfConfirmed": true
         },
         "note": "The main skill, Shield Wall, is usable from Lv22, so the early condition is counted as a confirmed condition. Operation involves alternating Shield Wall with two warcries plus Exertion management and per-weapon-set passives, so the operation condition is not counted. Durability is counted because the source summary states the build is extremely tanky against elemental hits. SSF viability is not stated in the source.",
-        "score": 3,
+        "score": 4,
         "verifiedChecks": {
           "earlyMainSkill": {
-            "basis": "Shield Wall is a Tier 7 gem requiring level 22 (poe2db). The source also spells out the procedure of obtaining the level 7 gem at Lv22 and switching.",
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
             "source": "https://poe2db.tw/jp/Shield_Wall"
           },
           "noDodgeRequirement": {
-            "basis": "The source summary states \"EXTREMELY tanky character impervious to elemental hits\", and the design can take hits head-on thanks to Jade Heritage's additional physical reduction and guard.",
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
             "source": "https://maxroll.gg/poe2/build-guides/shield-wall-warbringer-build-guide"
+          },
+          "ssfConfirmed": {
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/shield-wall-warbringer-build/"
           }
         }
       },
@@ -229,7 +233,8 @@
       "operation": "Medium (alternating placement and detonation is the base)",
       "gearDependence": "Weapon damage is irrelevant; shield armour is the damage key. No required unique",
       "source": "https://conquestcapped.com/guides/path-of-exile-2/shield-wall-warbringer-build/",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "ssfNote": "The live guide explicitly calls it SSF-friendly with no required uniques (ConquestCapped)."
     },
     "seoDescription": "PoE2 1.0 Shield Wall Warbringer leveling guide. Swap to Shield Wall at Lv22, detonate fissures with warcries, with ascendancy order and shield/gear priorities from Lv1 to Endgame. Check your next 3 actions by current level.",
     "seoTitle": "PoE2 Shield Wall Warbringer Build Guide 1.0 | Lv22 Swap, Leveling and Gear",
@@ -260,7 +265,7 @@
         "type": "Official patch notes"
       }
     ],
-    "ssf": null,
+    "ssf": true,
     "status": "verified",
     "strengths": [
       "Damage comes from shield armour and weapon damage is irrelevant. No unique is required, and damage and speed arrive on a low budget.",

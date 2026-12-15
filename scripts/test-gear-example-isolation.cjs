@@ -6,7 +6,7 @@ const {execFileSync} = require('node:child_process');
 const {JSDOM} = require('jsdom');
 const root = path.resolve(__dirname, '..');
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
-const withoutSkillIcons = html => html.replace(/<span class="skill-name" data-skill-icon="[^"]+"><img\b[^>]*>([\s\S]*?)<\/span>/g,'$1');
+const withoutSkillIcons = html => html.replace(/<span class="(?:skill|equipment)-name" data-(?:skill|equipment)-icon="[^"]+"><img\b[^>]*>([\s\S]*?)<\/span>/g,'$1');
 const html = read('gear-check/index.html');
 const script = read('assets/gear-check.js');
 const builds = JSON.parse(read('data/builds.json'));

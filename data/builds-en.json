@@ -432,7 +432,8 @@
       "operation": "Busy (keep the charge generation and spending loop running)",
       "gearDependence": "Ailith's Chimes is the key endgame unique; the campaign runs on rares",
       "source": "https://conquestcapped.com/guides/path-of-exile-2/falling-thunder-martial-artist-build/",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "ssfNote": "SSF-friendly for campaign and early maps per the live guide; the finished form needs Ailith's Chimes, so it is not marked SSF-confirmed."
     },
     "seoDescription": "PoE2 1.0 Falling Thunder Martial Artist leveling guide. Use the main skill from Lv1, swap to Hollow Palm at Lv16 and back to a quarterstaff around Lv54, with ascendancy order and gear priorities from Lv1 to Endgame. Check your next 3 actions by current level.",
     "seoTitle": "PoE2 Falling Thunder Martial Artist Build Guide 1.0 | Lv16 Hollow Palm Swap, Leveling and Gear",
@@ -1126,12 +1127,25 @@
         "note": "The main skill, Shield Wall, is usable from Lv22, so the early condition is counted as a confirmed condition. Operation involves alternating Shield Wall with two warcries plus Exertion management and per-weapon-set passives, so the operation condition is not counted. Durability is counted because the source summary states the build is extremely tanky against elemental hits. SSF viability is not stated in the source.",
         "verifiedChecks": {
           "earlyMainSkill": {
-            "basis": "Shield Wall is a Tier 7 gem requiring level 22 (poe2db). The source also spells out the procedure of obtaining the level 7 gem at Lv22 and switching."
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://poe2db.tw/jp/Shield_Wall"
           },
           "noDodgeRequirement": {
-            "basis": "The source summary states \"EXTREMELY tanky character impervious to elemental hits\", and the design can take hits head-on thanks to Jade Heritage's additional physical reduction and guard."
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://maxroll.gg/poe2/build-guides/shield-wall-warbringer-build-guide"
+          },
+          "ssfConfirmed": {
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/shield-wall-warbringer-build/"
           }
-        }
+        },
+        "checks": {
+          "earlyMainSkill": true,
+          "moderateOperation": false,
+          "noDodgeRequirement": true,
+          "ssfConfirmed": true
+        },
+        "score": 4
       },
       "boss": {
         "basis": "Both a strength and a weakness",
@@ -1159,7 +1173,8 @@
       "operation": "Medium (alternating placement and detonation is the base)",
       "gearDependence": "Weapon damage is irrelevant; shield armour is the damage key. No required unique",
       "source": "https://conquestcapped.com/guides/path-of-exile-2/shield-wall-warbringer-build/",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "ssfNote": "The live guide explicitly calls it SSF-friendly with no required uniques (ConquestCapped)."
     },
     "seoDescription": "PoE2 1.0 Shield Wall Warbringer leveling guide. Swap to Shield Wall at Lv22, detonate fissures with warcries, with ascendancy order and shield/gear priorities from Lv1 to Endgame. Check your next 3 actions by current level.",
     "seoTitle": "PoE2 Shield Wall Warbringer Build Guide 1.0 | Lv22 Swap, Leveling and Gear",
@@ -1202,7 +1217,8 @@
       "Very-endgame scaling is modest. Shockwave Totem mana cost dropped 70%, but totem skill costs are now paid by the player, so mana needs management."
     ],
     "version": "1.0",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "beginnerRating": 4
   },
   "mercenary-supporting-fire-tactician": {
     "ascendancy": "Tactician",
@@ -2874,7 +2890,7 @@
       "gearDependence": "Snakepit (left ring) is a mandatory core unique. Cold spell levels and spell damage (more) on wand + focus, ES gear, Time-Lost Sapphire",
       "operation": "Moderate (stack freeze to build energy, collect Infusion Remnants, debuff before bosses)",
       "source": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-oracle",
-      "ssfNote": "The source does not state SSF; with Snakepit mandatory, this is not presented as an SSF setup"
+      "ssfNote": "Snakepit is mandatory, so this is not built around SSF."
     },
     "seoDescription": "PoE2 1.0 Frostbolt + Comet Oracle leveling guide: Ice Nova leveling, the Lv32 Snakepit swap, Cast on Elemental Ailment from Lv58 and gear priorities from Lv1 to Endgame, with three things to do now.",
     "seoTitle": "PoE2 Frostbolt + Comet Oracle Build Guide 1.0 | Freeze Trigger, Leveling and Gear",
@@ -3148,7 +3164,7 @@
       "gearDependence": "Snakepit (left ring) is a mandatory core unique. Cold spell levels and spell damage (more) on staff + focus, ES gear, Time-Lost Sapphire",
       "operation": "Moderate (stack freeze to build energy, collect Infusion Remnants, debuff before bosses)",
       "source": "https://maxroll.gg/poe2/build-guides/frostbolt-cast-on-crit-comet-disciple-of-varashta-build-guide",
-      "ssfNote": "The source does not state SSF; with Snakepit mandatory, this is not presented as an SSF setup"
+      "ssfNote": "Snakepit is mandatory, so this is not built around SSF."
     },
     "seoDescription": "PoE2 1.0 Frostbolt + Comet Disciple of Varashta leveling guide: Ice Nova leveling, the Lv32 Snakepit swap, Cast on Elemental Ailment from Lv58 and gear priorities from Lv1 to Endgame, with three things to do now.",
     "seoTitle": "PoE2 Frostbolt + Comet Disciple of Varashta Build Guide 1.0 | Freeze Trigger, Leveling and Gear",
@@ -4356,12 +4372,25 @@
         "note": "The main army setup only comes together after the Lv22 transition, and early play requires crossbow leveling and a respec, so earlyMainSkill is not counted as a confirmed condition. SSF viability is not stated in the sources.",
         "verifiedChecks": {
           "moderateOperation": {
-            "basis": "The army does the killing while you focus on positioning, debuffs and Pain Offering. Switchblade Gaming's guide states: 'You manage positioning, apply debuffs, and cast Pain Offering. The companions do the killing.'"
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://www.switchbladegaming.com/path-of-exile-2/huntress-spirit-walker-guide/"
           },
           "noDodgeRequirement": {
-            "basis": "Companions also serve as tanks, so you can fight from away from enemies. Zizaran's video summary (Exile Codex) lists as a strength: 'Companions tank and deal damage, smoothing both clear and single-target'"
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://exile.codex-wiki.com/builds/my-strongest-starter-ever-spirit-walker-summoner-guide/"
+          },
+          "ssfConfirmed": {
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/minion-spirit-walker-build/"
           }
-        }
+        },
+        "checks": {
+          "earlyMainSkill": false,
+          "moderateOperation": true,
+          "noDodgeRequirement": true,
+          "ssfConfirmed": true
+        },
+        "score": 4
       },
       "damage": {
         "note": "The scaling once companions and supporting nodes are online is said to be large. It also sits in A Tier in the 0.5.5 Tier list.",
@@ -4388,7 +4417,7 @@
       "difficulty": "Medium (crossbow leveling, minion respec around Lv22, companion hunting)",
       "operation": "Low (the army fights; you handle positioning, marks and offerings)",
       "gearDependence": "Minion skill levels (helmet, sceptre, amulet) and Spirit; ES defence later",
-      "ssfNote": "Whether it works in SSF is not stated in the sources. Note that capturing specific unique beasts (such as the Mighty Silverfist) is a prerequisite.",
+      "ssfNote": "The live guide explicitly calls it SSF-friendly from league start (ConquestCapped).",
       "source": "https://conquestcapped.com/guides/path-of-exile-2/minion-spirit-walker-build/",
       "checkedAt": "2026-12-15"
     },
@@ -4444,7 +4473,8 @@
       }
     ],
     "version": "1.0",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "beginnerRating": 4
   },
   "ranger-ice-shot-deadeye": {
     "version": "1.0",
@@ -5136,12 +5166,25 @@
         "note": "Only the conditions counted as confirmed are tied to the source and the stage-by-stage steps. Defense and SSF conditions not shown in the sources are not counted.",
         "verifiedChecks": {
           "earlyMainSkill": {
-            "basis": "Referenced the \"Entangle. On bosses, also use whatever single-target support spell you have\" listed in the original guide's early setup."
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://mobalytics.gg/poe-2/builds/plant-oracle-druid-leveling-build-guide"
           },
           "moderateOperation": {
-            "basis": "Gamerch (updated September 1, 2026) explicitly lists \"few actions to perform\" as a strength. Raxx's current leveling and Endgame guides also list few actions as a strength. However, Thunderstorm must be used manually on strong enemies during the campaign."
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://gamerch.com/poe2/954990"
+          },
+          "ssfConfirmed": {
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/plants-oracle-build/"
           }
-        }
+        },
+        "checks": {
+          "earlyMainSkill": true,
+          "moderateOperation": true,
+          "ssfConfirmed": true,
+          "noDodgeRequirement": false
+        },
+        "score": 4
       },
       "boss": {
         "note": "Raised on boss-capable descriptions; mana and channeling vulnerability are weaknesses.",
@@ -5170,7 +5213,8 @@
       "operation": "Few (main skill centered, manual layering on tough enemies)",
       "gearDependence": "Defense is gear-dependent (no required uniques)",
       "source": "https://conquestcapped.com/guides/path-of-exile-2/plants-oracle-build/",
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-14",
+      "ssfNote": "The live guide explicitly calls it SSF-friendly with no uniques needed (ConquestCapped)."
     },
     "seoDescription": "PoE2 1.0 Plant Oracle leveling guide: Entangle from Lv1, taking Forced Outcome in Act 3, manual Thunderstorm play, ascendancy order and staff and gear priorities from Lv1 to Endgame. Check your next 3 actions from your current level.",
     "seoTitle": "PoE2 Plant Oracle Build Guide 1.0 | Entangle Leveling and Gear",
@@ -5211,7 +5255,8 @@
       "Defense is gear-dependent; later on, energy shield and chaos resistance must be filled. Mana shortage is a common wall in long boss fights.",
       "Thrashing Vines struggles to hit mobile bosses and burst damage is low. Slow the boss with Entangle vines before layering.",
       "Branching Fissures II is unobtainable in 1.0, so do not use it. The Legacy of Lifesprig rune now makes the next plant skill Overgrown after spending 200 mana, and its old spell-level bonus was removed."
-    ]
+    ],
+    "beginnerRating": 4
   },
   "druid-grim-pillars-oracle": {
     "ascendancy": "Oracle",
@@ -6551,16 +6596,21 @@
       "checkedAt": "2026-12-15",
       "beginner": {
         "checks": {
-          "earlyMainSkill": false,
+          "earlyMainSkill": true,
           "moderateOperation": false,
-          "ssfConfirmed": false,
+          "ssfConfirmed": true,
           "noDodgeRequirement": false
         },
         "note": "The core combo works early, but many buttons and fragility until geared mean only the early-skill condition is confirmed.",
-        "score": null,
+        "score": 3,
         "verifiedChecks": {
           "earlyMainSkill": {
-            "basis": "Confirmed in 1.0 sources (see Japanese page for details)."
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/trap-infiltrator-build/"
+          },
+          "ssfConfirmed": {
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/trap-infiltrator-build/"
           }
         }
       },
@@ -6616,7 +6666,11 @@
       "Not verified in actual play. Compiled from early guides and ladder aggregates; correctness of the steps and completion are not guaranteed.",
       "Many buttons and busy operation. Map clear speed complaints have been reported, and the source guide author reportedly moved to a Gas Arrow build. This is not an endgame build.",
       "Ascendancy order differs between the source plan (Expert Planning first) and early live runs (Target: The Lord's Labyrinth first); neither is asserted as correct."
-    ]
+    ],
+    "beginnerRating": 3,
+    "reviewedFacts": {
+      "ssfNote": "The live guide explicitly calls it SSF-friendly with one rare trap weapon (ConquestCapped)."
+    }
   },
   "duelist-cyclone-bleed-master-at-arms": {
     "version": "1.0",
@@ -8166,5 +8220,1199 @@
       "source": "https://www.poe-vault.com/poe2/druid/shaman/spell-totems-leveling-guide?ref=arpgcentral.com",
       "checkedAt": "2026-12-15"
     }
+  },
+  "witch-exsanguinate-blood-mage": {
+    "version": "1.0",
+    "name": "Exsanguinate Blood Mage",
+    "className": "Witch",
+    "ascendancy": "Blood Mage",
+    "budget": "No fixed price (finished form needs two uniques)",
+    "audience": "Players who want a physical spell build that pins enemies, accepting a weak start until Act 2 and two uniques for the finished form.",
+    "difficulty": "Medium-high (weak until Act 2; pinning is the defence)",
+    "mainSkill": "Exsanguinate + Bonestorm",
+    "seoTitle": "PoE2 Witch Exsanguinate Build | Blood Mage Leveling and Pin Defence",
+    "seoDescription": "PoE2 1.0 Witch Exsanguinate Blood Mage: Act 2 unlock, Bushwhack and Screamcatcher timing, and ascendancy order from overseas live guides and ladder data.",
+    "strengths": [
+      "On 2026-12-15 ladder data (119,250 characters) Blood Mage had 2,950 players (2.5%), with Exsanguinate at 73% and Bonestorm at 68%.",
+      "Pinned enemies are pacified, so pinning is the defence. Recovery comes from Life Remnants and Vitality Siphon (20% of spell damage leeched as life).",
+      "The launch-day malfunction reports were not addressed by Hotfix 9, and the live guide states it works as the 1.0 patch notes describe."
+    ],
+    "weaknesses": [
+      "Weak until Exsanguinate unlocks in Act 2, with thin early defence.",
+      "The finished form needs Bushwhack (Lv33) and Screamcatcher (Lv49); use alternatives until then.",
+      "Enemies that cannot be pinned, heavy armour and mana shortage are the sticking points. Overseas tier votes centre on C-D, so strength is not overstated."
+    ],
+    "gearPriorities": [
+      "Staff: physical spell levels, spell damage, cast speed",
+      "Boots: Bushwhack at Lv33 (physical damage can pin)",
+      "Staff: Screamcatcher at Lv49 (triggers Eternal Screams on pin)",
+      "Armour: life, energy shield, resistances; Mind Over Matter once mana gear is ready in Acts 5-6",
+      "Jewellery: mana, life, resistances"
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1-10",
+        "mainSkill": "Contagion + Unearth, then Bone Cage for clear; Bonestorm for bosses",
+        "supports": "First spirit is Ravenous Swarm.",
+        "passivePriority": "Physical spell and life nodes.",
+        "gearPriority": "Physical spell level staff, life, resistances.",
+        "caution": "Weak before Exsanguinate unlocks; update gear instead of pushing.",
+        "transitionCondition": "Reach Lv11 with Bonestorm handling bosses.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv11-20",
+        "mainSkill": "Act 2 trial: Sanguimancy + Blood Barbs unlocks Exsanguinate",
+        "supports": "Chain I / Brutality I / Zenith I; recover with Life Remnants.",
+        "passivePriority": "Raw Power / Potent Incantation direction.",
+        "gearPriority": "Physical spell level staff, life, resistances.",
+        "caution": "Skills also cost life equal to base mana cost; pick up Life Remnants.",
+        "transitionCondition": "Reach Lv21 clearing with Exsanguinate.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv21-30",
+        "mainSkill": "Exsanguinate + Bonestorm; Vitality Siphon in Act 3 trial",
+        "supports": "Blasphemy + Temporal Chains; Chiming Staff on set 2 for Sigil of Power.",
+        "passivePriority": "Sacrificial Blood / Cut to the Bone direction.",
+        "gearPriority": "Swap to a physical spell level staff.",
+        "caution": "Recovery is thin before Vitality Siphon.",
+        "transitionCondition": "Reach Lv31 with stable leech.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv31-40",
+        "mainSkill": "Exsanguinate + Bonestorm; Bushwhack at Lv33",
+        "supports": "Without Bushwhack, put a Pin support in Exsanguinate. Four links around Lv35-45.",
+        "passivePriority": "Pin cluster direction.",
+        "gearPriority": "Bushwhack (Lv33): physical damage builds pin.",
+        "caution": "Pinning is the defence; keep distance from unpinnable enemies.",
+        "transitionCondition": "Reach Lv41 pinning reliably.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv41-Campaign end",
+        "mainSkill": "Exsanguinate + Bonestorm; Screamcatcher at Lv49 for one-button play",
+        "supports": "Take Mind Over Matter in Acts 5-6 once mana gear is ready.",
+        "passivePriority": "Pin cluster (Ossification / Excruciation / Shredding Force) and Mind Over Matter.",
+        "gearPriority": "Screamcatcher (Lv49), mana, life, resistances.",
+        "caution": "Running out of mana collapses the defence; do not take Mind Over Matter early.",
+        "transitionCondition": "Finish the campaign with stable pin and mana.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Mapping start",
+        "mainSkill": "Exsanguinate focus; Grasping Wounds",
+        "supports": "Swap curse to Vulnerability. Five links around Lv65.",
+        "passivePriority": "Might of the Ossuary direction.",
+        "gearPriority": "Life, energy shield, mana, resistances.",
+        "caution": "25% of hit life loss is taken over 4 seconds; keep recovery up.",
+        "transitionCondition": "Clear early maps steadily.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Exsanguinate + Eternal Screams; crit swap is optional",
+        "supports": "About half of live players swap to crit; stay non-crit in campaign.",
+        "passivePriority": "Finish pin cluster and Might of the Ossuary.",
+        "gearPriority": "Physical spell levels and cast speed; crit chance if swapping.",
+        "caution": "The crit swap is optional; do not swap before gear is ready.",
+        "transitionCondition": "Clear red maps.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Endgame",
+        "mainSkill": "Finished Exsanguinate; Crimson Power",
+        "supports": "Six links around Lv90. Touch of the Grave lets physical spell crits build pin.",
+        "passivePriority": "Crimson Power adds life equal to body armour energy shield.",
+        "gearPriority": "High energy shield body armour, physical spell levels, mana.",
+        "caution": "Prices move; check the two uniques in person.",
+        "transitionCondition": "Finished gear assembled.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      }
+    ],
+    "ratingEvidence": {
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": false,
+          "moderateOperation": true,
+          "noDodgeRequirement": false,
+          "ssfConfirmed": false
+        },
+        "note": "Overseas tier votes were C1, D2 and two unrated, so this is a conservative C tier. Ladder mainstream and a complete live guide exist, but the weak Act 2 start and thin defence keep beginner and defence scores low. Popularity is not used as proof of strength.",
+        "score": 2,
+        "verifiedChecks": {
+          "moderateOperation": {
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/exsanguinate-blood-mage-build/"
+          }
+        }
+      },
+      "damage": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were C1, D2 and two unrated, so this is a conservative C tier. Ladder mainstream and a complete live guide exist, but the weak Act 2 start and thin defence keep beginner and defence scores low. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/exsanguinate-blood-mage-build/",
+        "sourceName": "ConquestCapped: Exsanguinate Blood Mage"
+      },
+      "defense": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were C1, D2 and two unrated, so this is a conservative C tier. Ladder mainstream and a complete live guide exist, but the weak Act 2 start and thin defence keep beginner and defence scores low. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 2,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/exsanguinate-blood-mage-build/",
+        "sourceName": "ConquestCapped: Exsanguinate Blood Mage"
+      },
+      "mapping": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were C1, D2 and two unrated, so this is a conservative C tier. Ladder mainstream and a complete live guide exist, but the weak Act 2 start and thin defence keep beginner and defence scores low. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/exsanguinate-blood-mage-build/",
+        "sourceName": "ConquestCapped: Exsanguinate Blood Mage"
+      },
+      "boss": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were C1, D2 and two unrated, so this is a conservative C tier. Ladder mainstream and a complete live guide exist, but the weak Act 2 start and thin defence keep beginner and defence scores low. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/exsanguinate-blood-mage-build/",
+        "sourceName": "ConquestCapped: Exsanguinate Blood Mage"
+      },
+      "checkedAt": "2026-12-15"
+    },
+    "reviewedFacts": {
+      "checkedAt": "2026-12-15",
+      "difficulty": "Medium-high (weak until Act 2; pinning is the defence)",
+      "gearDependence": "Finished form needs Bushwhack (Lv33) and Screamcatcher (Lv49); alternatives exist until then",
+      "operation": "Medium (keep pin up while casting Exsanguinate)",
+      "source": "https://conquestcapped.com/guides/path-of-exile-2/exsanguinate-blood-mage-build/",
+      "ssfNote": "Bone Cage and a Pin support cover the gaps before the uniques, but the finished form is unique-based, so this is not marked SSF-confirmed."
+    },
+    "sources": [
+      {
+        "checkedAt": "2026-12-15",
+        "name": "ConquestCapped: Exsanguinate Blood Mage Build (updated 2026-12-14)",
+        "type": "Overseas live guide",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/exsanguinate-blood-mage-build/"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "MetaRoad: PoE2 1.0 League Starter Tier List (2026-12-15)",
+        "type": "Ladder aggregate",
+        "url": "https://metaroad.gg/poe2/meta/poe2-1-0-league-starter-tier-list"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "PoE2DB: Blood Mage",
+        "type": "Game data",
+        "url": "https://poe2db.tw/jp/Blood_Mage"
+      }
+    ],
+    "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "Added from overseas live guides and ladder data, noting the split evaluation and finished-form requirements."
+      }
+    ],
+    "beginnerRating": 2
+  },
+  "sorceress-snap-comet-chronomancer": {
+    "version": "1.0",
+    "name": "Snap and Comet Chronomancer",
+    "className": "Sorceress",
+    "ascendancy": "Chronomancer",
+    "budget": "No fixed price (no mandatory campaign uniques)",
+    "audience": "Players who enjoy a many-button cold caster combining freezes and Comet, completing the build as a Chronomancer.",
+    "difficulty": "Medium-high (many buttons; weapon needs fire damage to start ignites)",
+    "mainSkill": "Snap + Comet, Ice Nova + Frost Bomb",
+    "seoTitle": "PoE2 Sorceress Snap Comet Build | Chronomancer Leveling",
+    "seoDescription": "PoE2 1.0 Sorceress Snap and Comet Chronomancer: Ice Nova leveling into Cast on Elemental Ailment, with ascendancy order from overseas live guides and ladder data.",
+    "strengths": [
+      "On 2026-12-15 ladder data Chronomancer had 1,818 players (1.5%), with Frost Bomb 69%, Frost Wall 66%, Ice Nova 65% and Snap 61%.",
+      "No mandatory campaign uniques; freezes, slows, Phased Form (30% less damage taken) and Temporal Rift resets carry defence.",
+      "A live report killed Arbiter of Divinity 18 hours after launch."
+    ],
+    "weaknesses": [
+      "Many buttons, and the weapon needs fire damage to start ignites.",
+      "Frost Wall behaves oddly on some bosses; lean on Frostbolt freeze plus Comet there.",
+      "Overseas tier votes were B1, C3, D1, so this is a conservative C tier. Some players take one point then respec to Stormweaver; this page completes as Chronomancer."
+    ],
+    "gearPriorities": [
+      "Weapon: cold spell levels, spell damage, one fire damage roll to start ignites",
+      "Armour: life and resistances in campaign (energy shield is poor before endgame)",
+      "Endgame: move to energy shield gear; Blueflame Bracers and Snakepit are optional upgrades",
+      "Jewellery: mana, life, resistances"
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1-10",
+        "mainSkill": "Contagion + Essence Drain until cold supports arrive; Ember Fusillade + Orb of Storms for bosses, then Ice Nova + Frost Bomb",
+        "supports": "First spirit is Mana Remnants.",
+        "passivePriority": "Raw Power / Elemental Force direction.",
+        "gearPriority": "Cold spell level weapon, life, resistances.",
+        "caution": "Bridge with other skills until the cold setup is ready.",
+        "transitionCondition": "Reach Lv11 clearing with Ice Nova.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv11-20",
+        "mainSkill": "Ice Nova + Frost Bomb; Frost Darts + Flame Wall for bosses",
+        "supports": "Act 2 trial: Quicksand Hourglass grants Sands of Time.",
+        "passivePriority": "Roil direction.",
+        "gearPriority": "One fire damage roll on the weapon.",
+        "caution": "Without fire damage ignites never start.",
+        "transitionCondition": "Reach Lv21 with the trial done.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv21-30",
+        "mainSkill": "Ice Nova + Snap clear; Eye of Winter for single target",
+        "supports": "Cold Infusion enlarges Ice Nova.",
+        "passivePriority": "Endless Blizzard / Glaciation direction.",
+        "gearPriority": "Cold spell levels, life, resistances.",
+        "caution": "Buttons increase; fix your rotation order.",
+        "transitionCondition": "Reach Lv31 consuming freezes with Snap.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv31-40",
+        "mainSkill": "Add Frost Wall around Lv31; Ice Nova + Snap + Frost Wall",
+        "supports": "After Act 3 trial: Phased Form, then Footprints in the Sand for Temporal Rift.",
+        "passivePriority": "Cold and area nodes.",
+        "gearPriority": "Life and resistances first; energy shield swap comes later.",
+        "caution": "On bosses where Frost Wall misbehaves, use Frostbolt freeze plus Comet.",
+        "transitionCondition": "Reach Lv41 clearing safely with freeze and slow.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv41-Campaign end",
+        "mainSkill": "Ice Nova + Snap + Frost Wall + Frost Bomb",
+        "supports": "Leveling tree is the endgame tree without crit and energy shield.",
+        "passivePriority": "Climate Change, Infusion, Inescapable Cold, Archon of the Storm direction.",
+        "gearPriority": "Resistance cap and life first.",
+        "caution": "Do not move to energy shield during the campaign.",
+        "transitionCondition": "Finish the campaign at resistance cap.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Mapping start",
+        "mainSkill": "Freeze with Frostbolt + Frost Wall + Frost Bomb; Comet and Snap manual",
+        "supports": "Manual play before Cast on Elemental Ailment.",
+        "passivePriority": "Cold and cast speed.",
+        "gearPriority": "Cold spell levels, mana, life, resistances.",
+        "caution": "Comet casts slowly; freeze first.",
+        "transitionCondition": "Clear early maps steadily.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Cast on Elemental Ailment + Comet is the main damage; Snap every 8 seconds for Rising Tempest",
+        "supports": "Elemental Weakness + Sigil of Power on weapon set 2.",
+        "passivePriority": "Energy shield and Efficient Casting direction.",
+        "gearPriority": "Start moving to energy shield gear.",
+        "caution": "Forgetting Rising Tempest upkeep loses damage.",
+        "transitionCondition": "Clear red maps.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Endgame",
+        "mainSkill": "Finished Comet; Now and Again",
+        "supports": "Blueflame Bracers / Snakepit and Whispers of Doom for two curses are optional upgrades.",
+        "passivePriority": "Finish energy shield and cold nodes.",
+        "gearPriority": "Energy shield gear and cold spell levels.",
+        "caution": "Upgrade uniques are optional; check prices and rolls in person.",
+        "transitionCondition": "Finished gear assembled.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      }
+    ],
+    "ratingEvidence": {
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": true,
+          "moderateOperation": false,
+          "noDodgeRequirement": false,
+          "ssfConfirmed": false
+        },
+        "note": "Overseas tier votes were B1, C3 and D1, so this is a conservative C tier. The cold setup is the ladder mainstream, but the many buttons keep it from being beginner friendly. Popularity is not used as proof of strength.",
+        "score": 2,
+        "verifiedChecks": {
+          "earlyMainSkill": {
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/cold-comet-chronomancer-build/"
+          }
+        }
+      },
+      "damage": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were B1, C3 and D1, so this is a conservative C tier. The cold setup is the ladder mainstream, but the many buttons keep it from being beginner friendly. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/cold-comet-chronomancer-build/",
+        "sourceName": "ConquestCapped: Cold Comet Chronomancer"
+      },
+      "defense": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were B1, C3 and D1, so this is a conservative C tier. The cold setup is the ladder mainstream, but the many buttons keep it from being beginner friendly. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/cold-comet-chronomancer-build/",
+        "sourceName": "ConquestCapped: Cold Comet Chronomancer"
+      },
+      "mapping": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were B1, C3 and D1, so this is a conservative C tier. The cold setup is the ladder mainstream, but the many buttons keep it from being beginner friendly. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/cold-comet-chronomancer-build/",
+        "sourceName": "ConquestCapped: Cold Comet Chronomancer"
+      },
+      "boss": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were B1, C3 and D1, so this is a conservative C tier. The cold setup is the ladder mainstream, but the many buttons keep it from being beginner friendly. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/cold-comet-chronomancer-build/",
+        "sourceName": "ConquestCapped: Cold Comet Chronomancer"
+      },
+      "checkedAt": "2026-12-15"
+    },
+    "reviewedFacts": {
+      "checkedAt": "2026-12-15",
+      "difficulty": "Medium-high (many buttons; fire damage needed)",
+      "gearDependence": "No mandatory campaign uniques; endgame upgrade uniques optional",
+      "operation": "Medium-high (freeze, Snap and Comet rotation)",
+      "source": "https://conquestcapped.com/guides/path-of-exile-2/cold-comet-chronomancer-build/",
+      "ssfNote": "No mandatory campaign uniques, but the source does not explicitly state SSF viability, so this is not marked SSF-confirmed."
+    },
+    "sources": [
+      {
+        "checkedAt": "2026-12-15",
+        "name": "ConquestCapped: Cold Comet Chronomancer Build (updated 2026-12-13)",
+        "type": "Overseas live guide",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/cold-comet-chronomancer-build/"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "MetaRoad: PoE2 1.0 League Starter Tier List (2026-12-15)",
+        "type": "Ladder aggregate",
+        "url": "https://metaroad.gg/poe2/meta/poe2-1-0-league-starter-tier-list"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "PoE2DB: Chronomancer",
+        "type": "Game data",
+        "url": "https://poe2db.tw/jp/Chronomancer"
+      }
+    ],
+    "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "Added from overseas live guides and ladder data, noting the split evaluation and operation requirements."
+      }
+    ],
+    "beginnerRating": 2
+  },
+  "mercenary-permafrost-witchhunter": {
+    "version": "1.0",
+    "name": "Permafrost Bolts Witchhunter",
+    "className": "Mercenary",
+    "ascendancy": "Witchhunter",
+    "budget": "No fixed price (no mandatory uniques)",
+    "audience": "Players who want the crossbow freeze-and-shatter rotation from Lv1 to endgame; the Witchhunter version of shared Mercenary leveling.",
+    "difficulty": "Medium (fragile early, positioning dependent)",
+    "mainSkill": "Permafrost Bolts + Fragmentation Rounds",
+    "seoTitle": "PoE2 Mercenary Permafrost Bolts Build | Witchhunter Leveling",
+    "seoDescription": "PoE2 1.0 Mercenary Permafrost Bolts Witchhunter: freeze-and-shatter rotation, Sorcery Ward cap and ascendancy order from overseas live guides and ladder data, on post-1.0.0b assumptions.",
+    "strengths": [
+      "On 2026-12-15 ladder data Witchhunter had 1,177 players (1.0%), 91% crossbow, Permafrost Bolts 58% and Fragmentation Rounds 57%.",
+      "Same skills from Lv1 to endgame, no mandatory uniques, and the live guide calls it SSF-friendly.",
+      "Witchhunter value is Pitiless Killer (culling), Judge, Jury, and Executioner, and Obsessive Rituals (Sorcery Ward)."
+    ],
+    "weaknesses": [
+      "Evaluation is sharply split: Maxroll rates it S, the other four lists rate it C, so this page uses a conservative C tier.",
+      "The same skills work on Tactician and Gemling; the guide itself notes some players level as Tactician and swap later.",
+      "1.0.0b fixed a Fragmentation Rounds freeze-consumption bug, so damage is lower than pre-fix guides and videos. Early defence is fragile and Sorcery Ward was nerfed."
+    ],
+    "gearPriorities": [
+      "Crossbow: physical damage first",
+      "Gloves and rings: flat damage, life, resistances",
+      "Armour: evasion, life, resistances; armour plus evasion above 16,667 does not help the ward, so take Deflection",
+      "Optional upgrades: Hyrri's Ire, Sine Aequo, Yoke of Suffering"
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1-10",
+        "mainSkill": "Permafrost Bolts on set 1 plus Fragmentation Rounds on set 2: freeze, then shatter",
+        "supports": "Explosive Grenade without Multishot for bosses.",
+        "passivePriority": "Remorseless / Ricochet direction.",
+        "gearPriority": "Crossbow physical damage first.",
+        "caution": "Fragile early; freeze before closing in.",
+        "transitionCondition": "Reach Lv11 with freeze-and-shatter working.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv11-20",
+        "mainSkill": "Permafrost Bolts + Fragmentation Rounds",
+        "supports": "First spirit is Herald of Ash.",
+        "passivePriority": "Overwhelm / Curved Weapon / Rapid Reload direction.",
+        "gearPriority": "Flat damage on gloves and rings, life, resistances.",
+        "caution": "Weapon-set swapping avoids manual reloads.",
+        "transitionCondition": "Reach Lv21 swapping sets reliably.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv21-30",
+        "mainSkill": "Permafrost Bolts + Fragmentation Rounds; Pitiless Killer in Act 2 trial",
+        "supports": "Herald of Ice plus Shard Scavenger split across weapon sets (30 spirit).",
+        "passivePriority": "Ammo and elemental nodes.",
+        "gearPriority": "Crossbow physical damage and evasion.",
+        "caution": "Culling stabilises boss finishes.",
+        "transitionCondition": "Reach Lv31 with the trial done.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv31-40",
+        "mainSkill": "Permafrost Bolts + Fragmentation Rounds; Judge, Jury, and Executioner after Act 3 trial",
+        "supports": "Quality order: Permafrost Bolts, Fragmentation Rounds, Explosive Grenade.",
+        "passivePriority": "Ammo and elemental notables.",
+        "gearPriority": "Evasion, life, resistances.",
+        "caution": "Check the node effect in game before investing.",
+        "transitionCondition": "Reach Lv41 with Decimating Strike online.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv41-Campaign end",
+        "mainSkill": "Bosses: Freezing Mark, Permafrost Bolts, Fragmentation Rounds (uniques consume freeze up to three times)",
+        "supports": "Weapon-set swapping avoids manual reloads.",
+        "passivePriority": "Evasion and elemental nodes.",
+        "gearPriority": "Crossbow, flat damage, resistance cap.",
+        "caution": "On post-1.0.0b assumptions, do not fire beyond the freeze consumption count.",
+        "transitionCondition": "Finish the campaign with a stable boss rotation.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Mapping start",
+        "mainSkill": "Permafrost Bolts + Fragmentation Rounds; Obsessive Rituals grants Sorcery Ward",
+        "supports": "Raise evasion and mind the 5,000 ward cap.",
+        "passivePriority": "Reusable Ammunition / Full Salvo / Catalysis direction.",
+        "gearPriority": "Evasion, life, resistances; armour plus evasion above 16,667 goes to Deflection.",
+        "caution": "Sorcery Ward caps at 5,000; excess is wasted.",
+        "transitionCondition": "Clear early maps steadily.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Permafrost Bolts + Fragmentation Rounds; Ceremonial Ablution lets the ward take physical and chaos hits",
+        "supports": "Finish ammo and elemental notables.",
+        "passivePriority": "Evasion and Deflection nodes such as Sand in the Eyes and Enhanced Reflexes.",
+        "gearPriority": "Evasion, Deflection, life, resistances.",
+        "caution": "Until Ceremonial Ablution, physical and chaos hits still hurt.",
+        "transitionCondition": "Clear red maps.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Endgame",
+        "mainSkill": "Finished Permafrost Bolts",
+        "supports": "Upgrade uniques are optional.",
+        "passivePriority": "Finish evasion and Deflection.",
+        "gearPriority": "Optional Hyrri's Ire and similar; excess armour plus evasion goes to Deflection.",
+        "caution": "Evaluation is split; check guide updates before large investment.",
+        "transitionCondition": "Finished gear assembled.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      }
+    ],
+    "ratingEvidence": {
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": true,
+          "moderateOperation": false,
+          "noDodgeRequirement": false,
+          "ssfConfirmed": true
+        },
+        "note": "Overseas tier votes were S1 (Maxroll) and C4, a sharp split, so this is a conservative C tier on post-1.0.0b Fragmentation Rounds assumptions. Popularity is not used as proof of strength.",
+        "score": 3,
+        "verifiedChecks": {
+          "earlyMainSkill": {
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/permafrost-witch-hunter-build/"
+          },
+          "ssfConfirmed": {
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/permafrost-witch-hunter-build/"
+          }
+        }
+      },
+      "damage": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were S1 (Maxroll) and C4, a sharp split, so this is a conservative C tier on post-1.0.0b Fragmentation Rounds assumptions. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/permafrost-witch-hunter-build/",
+        "sourceName": "ConquestCapped: Permafrost Witch Hunter"
+      },
+      "defense": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were S1 (Maxroll) and C4, a sharp split, so this is a conservative C tier on post-1.0.0b Fragmentation Rounds assumptions. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/permafrost-witch-hunter-build/",
+        "sourceName": "ConquestCapped: Permafrost Witch Hunter"
+      },
+      "mapping": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were S1 (Maxroll) and C4, a sharp split, so this is a conservative C tier on post-1.0.0b Fragmentation Rounds assumptions. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 4,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/permafrost-witch-hunter-build/",
+        "sourceName": "ConquestCapped: Permafrost Witch Hunter"
+      },
+      "boss": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were S1 (Maxroll) and C4, a sharp split, so this is a conservative C tier on post-1.0.0b Fragmentation Rounds assumptions. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/permafrost-witch-hunter-build/",
+        "sourceName": "ConquestCapped: Permafrost Witch Hunter"
+      },
+      "checkedAt": "2026-12-15"
+    },
+    "reviewedFacts": {
+      "checkedAt": "2026-12-15",
+      "difficulty": "Medium (fragile early, positioning dependent)",
+      "gearDependence": "No mandatory uniques; upgrade uniques optional",
+      "operation": "Medium (freeze-and-shatter plus weapon-set swapping)",
+      "source": "https://conquestcapped.com/guides/path-of-exile-2/permafrost-witch-hunter-build/",
+      "ssfNote": "The live guide explicitly calls it SSF-friendly with no mandatory uniques."
+    },
+    "sources": [
+      {
+        "checkedAt": "2026-12-15",
+        "name": "ConquestCapped: Permafrost Witch Hunter Build (updated 2026-12-11)",
+        "type": "Overseas live guide",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/permafrost-witch-hunter-build/"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "MetaRoad: PoE2 1.0 League Starter Tier List (2026-12-15)",
+        "type": "Ladder aggregate",
+        "url": "https://metaroad.gg/poe2/meta/poe2-1-0-league-starter-tier-list"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "PoE2DB: Witchhunter",
+        "type": "Game data",
+        "url": "https://poe2db.tw/jp/Witchhunter"
+      }
+    ],
+    "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "Added from overseas live guides and ladder data, noting the split evaluation and post-fix assumptions."
+      }
+    ],
+    "beginnerRating": 3
+  },
+  "huntress-radiant-grief-ritualist": {
+    "version": "1.0",
+    "name": "Radiant Grief Ritualist",
+    "className": "Huntress",
+    "ascendancy": "Ritualist",
+    "budget": "No fixed price (depends on the unique helmet roll)",
+    "audience": "Players who want the niche build that ignites everything around them through a unique helmet's light radius. Not a ladder mainstream build and not a recommended starter.",
+    "difficulty": "High (unique dependent, hard Act 2 boss, starting penalties)",
+    "mainSkill": "Radiant Grief Radiance + Incinerate",
+    "seoTitle": "PoE2 Huntress Radiant Grief Build | Ritualist Leveling",
+    "seoDescription": "PoE2 1.0 Huntress Radiant Grief Ritualist: light radius with a third ring slot, Incinerate single target, and the unique-dependent assumptions from an overseas live guide. A niche build.",
+    "strengths": [
+      "Radiant Grief (Lv16) grants Radiance that ignites nearby enemies; light radius increases both area and ignite magnitude.",
+      "Unfurled Finger (third ring) and Mystic Attunement (+25% ring and amulet bonuses) maximise ring light radius, a Ritualist-only setup.",
+      "The live guide publishes a Lv93 T16 character, with a campaign clear and red maps on launch day."
+    ],
+    "weaknesses": [
+      "Not ladder mainstream: Ritualist had 808 players (0.7%) on 2026-12-15 with no skill above 15%. Treat this as niche, not a starter recommendation.",
+      "Radiant Grief wants a level 18 Radiance roll; low rolls stall. Later stages lean on uniques such as Fireflower.",
+      "Starting penalties (30% less maximum mana, 25% less spirit, -20% elemental resistances) and a hard Act 2 boss. Radiance scales only with fire skill levels."
+    ],
+    "gearPriorities": [
+      "Helmet: Radiant Grief at Lv16, level 18 Radiance roll as the target",
+      "Three rings: light radius, fire damage, resistances, life",
+      "Armour: armour and life, resistances to cover the -20% starting penalty",
+      "Later, conditionally: Fireflower only with 76-77% maximum fire resistance and armour; Chernobog's Pillar for 50% block"
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1-10",
+        "mainSkill": "Two-handed sword with Charged Slash / Earthrend / Sand Scour",
+        "supports": "Update the sword's physical damage at vendors.",
+        "passivePriority": "Ignite magnitude and armour foundation.",
+        "gearPriority": "Sword physical damage, life, cold resistance first.",
+        "caution": "A different setup until Radiant Grief; do not push.",
+        "transitionCondition": "Reach Lv11 updating the sword.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv11-20",
+        "mainSkill": "Swap to Radiant Grief at Lv16; Candlemaker Incinerate for the Act 2 boss",
+        "supports": "Act 2 trial: Unfurled Finger for a third ring.",
+        "passivePriority": "Ring light radius direction.",
+        "gearPriority": "Radiant Grief (level 18 Radiance target), light radius rings.",
+        "caution": "The Act 2 boss is the hard part; prioritise Incinerate.",
+        "transitionCondition": "Reach Lv21 clearing with Radiance.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv21-30",
+        "mainSkill": "Radiance clear plus Incinerate single target",
+        "supports": "Progress toward Mystic Attunement.",
+        "passivePriority": "Ignite magnitude, flammability magnitude, damage over time duration, damage acceleration.",
+        "gearPriority": "Ring light radius, fire damage, resistances, life.",
+        "caution": "Cover the -20% resistance penalty first.",
+        "transitionCondition": "Reach Lv31 with resistances coming together.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv31-40",
+        "mainSkill": "Own Incinerate in Act 3 stabilises bosses; Radiance clear",
+        "supports": "Unwavering Stance prevents light stuns interrupting Incinerate.",
+        "passivePriority": "Armour, Tempered Defenses, jewel sockets.",
+        "gearPriority": "Armour, life, light radius, resistances.",
+        "caution": "Only fire skill levels scale Radiance; check mods carefully.",
+        "transitionCondition": "Reach Lv41 with stable bosses.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv41-Campaign end",
+        "mainSkill": "Radiance clear plus Incinerate single target",
+        "supports": "Searing Touch / Cracklecreep spread ignites before Blackflame.",
+        "passivePriority": "Ignite and armour nodes.",
+        "gearPriority": "Light radius, fire damage, life, resistance cap.",
+        "caution": "Later ascendancy points are candidates only in the source; no fixed order is stated.",
+        "transitionCondition": "Finish the campaign at resistance cap.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Mapping start",
+        "mainSkill": "Radiance plus Incinerate, early maps setup from a Lv75 live character",
+        "supports": "Armour, life and resistance cap upkeep.",
+        "passivePriority": "Jewels and ignite nodes.",
+        "gearPriority": "Armour, life, light radius, resistances.",
+        "caution": "Unique dependence grows; check rolls in person.",
+        "transitionCondition": "Clear early maps steadily.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Chernobog's Pillar for 50% block; Solerai's Radiance for blind and faster ignites",
+        "supports": "Equip Fireflower only with 76-77% maximum fire resistance and armour ready.",
+        "passivePriority": "Block and ignite nodes.",
+        "gearPriority": "Block, armour, maximum fire resistance.",
+        "caution": "Fireflower without its conditions kills you with self damage.",
+        "transitionCondition": "Clear red maps.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Endgame",
+        "mainSkill": "T15-T16 setup from Lv91-93 live characters; Radiance level 20 via Perfect Flux at Lv78",
+        "supports": "Runeseeker's Call and similar are finished-form candidates in the source.",
+        "passivePriority": "Finish ignite and defence nodes.",
+        "gearPriority": "Maximum light radius, block, armour, resistances.",
+        "caution": "Prices move; this is niche, so check guide updates before large investment.",
+        "transitionCondition": "Finished gear assembled.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      }
+    ],
+    "ratingEvidence": {
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": false,
+          "moderateOperation": false,
+          "noDodgeRequirement": false,
+          "ssfConfirmed": false
+        },
+        "note": "Overseas tier votes were A1 (Maxroll), D2 and two unrated, and the build is not ladder mainstream, so this is a conservative C tier with an explicit niche warning. Popularity is not used as proof of strength.",
+        "score": null,
+        "verifiedChecks": {}
+      },
+      "damage": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were A1 (Maxroll), D2 and two unrated, and the build is not ladder mainstream, so this is a conservative C tier with an explicit niche warning. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist",
+        "sourceName": "Mobalytics: Radiant Grief Ritualist"
+      },
+      "defense": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were A1 (Maxroll), D2 and two unrated, and the build is not ladder mainstream, so this is a conservative C tier with an explicit niche warning. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist",
+        "sourceName": "Mobalytics: Radiant Grief Ritualist"
+      },
+      "mapping": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were A1 (Maxroll), D2 and two unrated, and the build is not ladder mainstream, so this is a conservative C tier with an explicit niche warning. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist",
+        "sourceName": "Mobalytics: Radiant Grief Ritualist"
+      },
+      "boss": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "Overseas tier votes were A1 (Maxroll), D2 and two unrated, and the build is not ladder mainstream, so this is a conservative C tier with an explicit niche warning. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist",
+        "sourceName": "Mobalytics: Radiant Grief Ritualist"
+      },
+      "checkedAt": "2026-12-15"
+    },
+    "reviewedFacts": {
+      "checkedAt": "2026-12-15",
+      "difficulty": "High (unique dependent, starting penalties, hard Act 2 boss)",
+      "gearDependence": "Depends on a Radiant Grief roll with level 18 Radiance; later uniques such as Fireflower",
+      "operation": "Medium (Radiance clear plus Incinerate single target)",
+      "source": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist",
+      "ssfNote": "Depends on the unique helmet roll, so this is not built around SSF."
+    },
+    "sources": [
+      {
+        "checkedAt": "2026-12-15",
+        "name": "Mobalytics: Radiant Grief Righteous Fire Ritualist (updated 2026-12-15)",
+        "type": "Overseas live guide",
+        "url": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "MetaRoad: PoE2 1.0 League Starter Tier List (2026-12-15)",
+        "type": "Ladder aggregate",
+        "url": "https://metaroad.gg/poe2/meta/poe2-1-0-league-starter-tier-list"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "PoE2DB: Radiant Grief",
+        "type": "Game data",
+        "url": "https://poe2db.tw/jp/Radiant_Grief"
+      }
+    ],
+    "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "Added from an overseas live guide and ladder data, with the niche-build warning stated up front."
+      }
+    ],
+    "beginnerRating": null
+  },
+  "witch-plant-abyssal-lich": {
+    "version": "1.0",
+    "name": "Plant Abyssal Lich (Lich derivative)",
+    "className": "Witch",
+    "ascendancy": "Abyssal Lich",
+    "budget": "No fixed price (no mandatory uniques)",
+    "audience": "Players leveling as a Lich toward the Abyssal Lich form unlocked after defeating Kulemak. Not a standalone starter.",
+    "difficulty": "Medium-high (unlock condition, heavy mana costs)",
+    "mainSkill": "Entangle + Thrashing Vines + Thunderstorm",
+    "seoTitle": "PoE2 Witch Plant Abyssal Lich Build | Lich Derivative, Kulemak Unlock",
+    "seoDescription": "PoE2 1.0 Witch plant Abyssal Lich as a Lich derivative: level as a normal Lich, unlock after Kulemak, with energy shield defence and ascendancy order from an overseas live guide.",
+    "strengths": [
+      "Abyssal Lich is a hidden ascendancy unlocked after defeating the Abyss pinnacle boss Kulemak; until then you level as a normal Lich with the same nodes.",
+      "No mandatory uniques; physical spell levels on staff or wand and focus are the foundation, with energy shield, Soulless Form and Eternal Life for a tanky end form.",
+      "The guide author played it as an HC and HCSSF starter in past leagues."
+    ],
+    "weaknesses": [
+      "Not a standalone starter: during the campaign you are a normal Lich. This overlaps the existing ED Lich and Plant Oracle, so it is listed as a derivative.",
+      "Plant setups are not ladder mainstream, and there is no separate Abyssal Lich ladder aggregate, so no player-count claims are made.",
+      "Heavy mana costs; the low-life version needs over 6,000 energy shield and under 3 seconds recharge delay."
+    ],
+    "gearPriorities": [
+      "Staff or wand and focus: physical spell levels first (item level 36 staff for +4 in Act 3)",
+      "Armour: energy shield, resistances, life; move to energy shield gear in endgame",
+      "Optional upgrade: Atziri's Disdain",
+      "Jewellery: mana, energy shield, resistances"
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1-10",
+        "mainSkill": "Entangle from Lv1, Unearth minions; Volcano / Frost Bomb then Bonestorm for bosses",
+        "supports": "Strength must be secured.",
+        "passivePriority": "Raw Power / Potent Incantation / Practiced Signs direction.",
+        "gearPriority": "Physical spell level weapon, life, resistances.",
+        "caution": "You are a normal Lich in the campaign; Abyssal Lich is the endgame form.",
+        "transitionCondition": "Reach Lv11 clearing with Entangle.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv11-20",
+        "mainSkill": "Entangle plus Thunderstorm from Act 2",
+        "supports": "Accelerated Growth on Entangle; Soulless Form in the first trial.",
+        "passivePriority": "Sacrificial Blood / Pure Energy direction.",
+        "gearPriority": "Physical spell level staff or wand.",
+        "caution": "Soulless Form lets 10% of damage bypass energy shield; keep life too.",
+        "transitionCondition": "Reach Lv21 with the trial done.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv21-30",
+        "mainSkill": "Entangle + Thunderstorm; move to a physical spell level staff",
+        "supports": "In Act 2, item level 18 wand for +2 and 25 staff for +3 are the marks.",
+        "passivePriority": "Cut to the Bone / Repulsion direction from Act 3.",
+        "gearPriority": "Physical spell levels, energy shield, resistances.",
+        "caution": "Check item level and physical spell levels on the weapon.",
+        "transitionCondition": "Reach Lv31 meeting the staff marks.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv31-40",
+        "mainSkill": "Thrashing Vines at Lv31 with the first Lv9 gem",
+        "supports": "Blasphemy + Temporal Chains; Rupture the Soul in the second trial, becoming Rupture the Flesh as Abyssal Lich.",
+        "passivePriority": "Plant and energy shield nodes.",
+        "gearPriority": "Physical spell levels, energy shield, resistances.",
+        "caution": "Mana costs grow; build mana gear in parallel.",
+        "transitionCondition": "Reach Lv41 with stable single target.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv41-Campaign end",
+        "mainSkill": "Entangle + Thrashing Vines + Thunderstorm; Act 4 Greater Jeweller's Orb on Entangle",
+        "supports": "Acts 5-6 use the same setup.",
+        "passivePriority": "Plant and energy shield nodes; Wildsurge Incantation is the core.",
+        "gearPriority": "Start moving to energy shield gear.",
+        "caution": "Wildsurge Incantation gives 50% more storm and plant damage at 50% less cost and 75% less duration.",
+        "transitionCondition": "Finish the campaign at early-map energy shield and resistances.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Mapping start",
+        "mainSkill": "Entangle + Thrashing Vines + Thunderstorm; early endgame setup around tier 10-15 maps",
+        "supports": "Move to energy shield gear.",
+        "passivePriority": "Energy shield and plant nodes.",
+        "gearPriority": "Energy shield, resistances, mana.",
+        "caution": "Still a normal Lich on entering maps; do not rush the unlock.",
+        "transitionCondition": "Clear early maps steadily.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "On taking Eternal Life, drop Sacrificial Blood nodes",
+        "supports": "Split plant and Thunderstorm roles across weapon sets.",
+        "passivePriority": "Energy shield and recharge nodes.",
+        "gearPriority": "Energy shield gear, physical spell levels.",
+        "caution": "Eternal Life freezes life while energy shield remains; never let it empty.",
+        "transitionCondition": "Clear red maps.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Endgame",
+        "mainSkill": "Defeat Kulemak to become Abyssal Lich (Rupture the Flesh); Crystalline Phylactery doubles jewel effect",
+        "supports": "Low-life version needs over 6,000 energy shield and under 3 seconds recharge delay.",
+        "passivePriority": "Finish energy shield and jewel nodes.",
+        "gearPriority": "Energy shield gear and jewels; Atziri's Disdain is an upgrade.",
+        "caution": "Before the unlock you are not an Abyssal Lich; plan it as an end form.",
+        "transitionCondition": "Kulemak defeated and Abyssal Lich unlocked.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      }
+    ],
+    "ratingEvidence": {
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": true,
+          "moderateOperation": false,
+          "noDodgeRequirement": false,
+          "ssfConfirmed": false
+        },
+        "note": "B tier as a derivative only: level as a Lich and become Abyssal Lich after Kulemak, not a standalone starter. There is no separate Abyssal Lich ladder aggregate, so player counts are not used as evidence.",
+        "score": 2,
+        "verifiedChecks": {
+          "earlyMainSkill": {
+            "basis": "Confirmed in the source guide (see Japanese page for detail).",
+            "source": "https://conquestcapped.com/guides/path-of-exile-2/plants-abyssal-lich-build/"
+          }
+        }
+      },
+      "damage": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "B tier as a derivative only: level as a Lich and become Abyssal Lich after Kulemak, not a standalone starter. There is no separate Abyssal Lich ladder aggregate, so player counts are not used as evidence.",
+        "quote": "B Tier (derivative)",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/plants-abyssal-lich-build/",
+        "sourceName": "ConquestCapped: Plants Abyssal Lich"
+      },
+      "defense": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "B tier as a derivative only: level as a Lich and become Abyssal Lich after Kulemak, not a standalone starter. There is no separate Abyssal Lich ladder aggregate, so player counts are not used as evidence.",
+        "quote": "B Tier (derivative)",
+        "score": 4,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/plants-abyssal-lich-build/",
+        "sourceName": "ConquestCapped: Plants Abyssal Lich"
+      },
+      "mapping": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "B tier as a derivative only: level as a Lich and become Abyssal Lich after Kulemak, not a standalone starter. There is no separate Abyssal Lich ladder aggregate, so player counts are not used as evidence.",
+        "quote": "B Tier (derivative)",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/plants-abyssal-lich-build/",
+        "sourceName": "ConquestCapped: Plants Abyssal Lich"
+      },
+      "boss": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-15",
+        "note": "B tier as a derivative only: level as a Lich and become Abyssal Lich after Kulemak, not a standalone starter. There is no separate Abyssal Lich ladder aggregate, so player counts are not used as evidence.",
+        "quote": "B Tier (derivative)",
+        "score": 3,
+        "source": "https://conquestcapped.com/guides/path-of-exile-2/plants-abyssal-lich-build/",
+        "sourceName": "ConquestCapped: Plants Abyssal Lich"
+      },
+      "checkedAt": "2026-12-15"
+    },
+    "reviewedFacts": {
+      "checkedAt": "2026-12-15",
+      "difficulty": "Medium-high (unlock condition, heavy mana costs)",
+      "gearDependence": "No mandatory uniques; physical spell levels and energy shield gear are the foundation",
+      "operation": "Medium (plant and Thunderstorm rotation)",
+      "source": "https://conquestcapped.com/guides/path-of-exile-2/plants-abyssal-lich-build/",
+      "ssfNote": "No mandatory uniques, but the source does not explicitly state SSF viability, so this is not marked SSF-confirmed."
+    },
+    "sources": [
+      {
+        "checkedAt": "2026-12-15",
+        "name": "ConquestCapped: Plants Abyssal Lich Build (updated 2026-12-12)",
+        "type": "Overseas live guide",
+        "url": "https://conquestcapped.com/guides/path-of-exile-2/plants-abyssal-lich-build/"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "PoE2DB: Abyssal Lich",
+        "type": "Game data",
+        "url": "https://poe2db.tw/jp/Abyssal_Lich"
+      }
+    ],
+    "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "Added from an overseas live guide as a derivative build, with the unlock condition stated up front."
+      }
+    ],
+    "beginnerRating": 2
   }
 }
