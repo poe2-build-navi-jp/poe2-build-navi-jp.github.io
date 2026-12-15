@@ -1,0 +1,285 @@
+{
+  "build": {
+    "id": "monk-storm-wave-invoker",
+    "slug": "storm-wave-invoker",
+    "name": "Stormwave Invoker",
+    "className": "Monk",
+    "classSlug": "monk",
+    "ascendancy": "Invoker",
+    "version": "1.0",
+    "updatedAt": "2026-12-16",
+    "status": "verified",
+    "leagueStarter": true,
+    "ssf": null,
+    "budget": "No fixed price (Hollow Palm leveling, no uniques needed; league-start and low-budget viable)",
+    "audience": "Players who want to level an Invoker unarmed with Hollow Palm and enjoy lightning combo melee, accepting a weak Act 1 and combo practice.",
+    "difficulty": "Medium-high (weak Act 1; Killing Palm into Falling Thunder combo must be learned)",
+    "mainSkill": "Storm Wave + Falling Thunder, Hollow Palm Technique leveling",
+    "beginnerRating": 2,
+    "damageRating": 3,
+    "defenseRating": 2,
+    "mappingRating": 3,
+    "bossRating": 3,
+    "seoTitle": "PoE2 Monk Storm Wave Build | Invoker Leveling",
+    "seoDescription": "PoE2 1.0 Monk Stormwave Invoker: Hollow Palm Act 1-6 leveling with no uniques, Lv22 Storm Wave switch, ascendancy order and transition to the Elemental Expression endgame meta, from overseas live guides and ladder data. C tier.",
+    "strengths": [
+      "PoE Vault's Act 1-6 guide marks it league-start and low-budget viable. Hollow Palm Technique (unarmed) means no uniques are needed to level.",
+      "Ascendancy runs from I am the Thunder... extra lightning damage to ...and I Shall Rage for Unbound Avatar, scaling elemental damage.",
+      "At Lv22 Siphoning Strike plus Storm Wave (weapon set 2) completes the clear form. Unlike the Martial Artist version (Hollow Focus plus Storm Wave), which needs a bell, a quarterstaff and a feeder character, this starts unarmed on the Invoker itself."
+    ],
+    "weaknesses": [
+      "Act 1 is weak and the Killing Palm into Falling Thunder combo must be learned. Not an easy first character.",
+      "Invoker is C tier in all five overseas tier lists, with 460 of 119,250 ladder characters (0.4%, smallest) on 2026-12-15.",
+      "The leveling axis (Storm Wave) differs from the endgame meta (Elemental Expression 56% plus Flicker Strike). Plan on transitioning."
+    ],
+    "gearPriorities": [
+      "Leveling (Hollow Palm): no weapon needed. Armour wants life, resistances, evasion; boots want movement speed",
+      "Late Act 4 onward: if a good quarterstaff drops, compare dropping Hollow Palm (physical damage and attack speed)",
+      "Amulet: Hinekora's Sight (Lv44) is not mandatory; it is an option to stabilise crit supply after transitioning to Elemental Expression",
+      "Rings and belt: fill life, resistance and mana gaps"
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1-10",
+        "mainSkill": "Glacial Cascade (concentrated) for clear; Killing Palm into Falling Thunder combo for single target",
+        "supports": "Learn the combo order: Killing Palm builds charges, Falling Thunder spends them.",
+        "passivePriority": "Lightning, elemental damage and life. Check the source planner for tree details.",
+        "gearPriority": "Life, resistances, movement speed. Armour values over weapon upgrades.",
+        "caution": "Act 1 is this build's weak phase. Do not dive into packs; clear with concentrated area.",
+        "transitionCondition": "Reach Lv11 landing the combo reliably.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv11-20",
+        "mainSkill": "Glacial Cascade plus Killing Palm into Falling Thunder; move to Hollow Palm Technique (unarmed)",
+        "supports": "Act 2 trial: I am the Thunder... for extra lightning damage.",
+        "passivePriority": "Lightning damage, evasion and life.",
+        "gearPriority": "No uniques needed; rare life, resistance and evasion gear.",
+        "caution": "After going unarmed, weapon stats no longer carry you. Keep upgrading armour.",
+        "transitionCondition": "Reach Lv21 with the trial done.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv21-30",
+        "mainSkill": "At Lv22 switch to Siphoning Strike plus Storm Wave (weapon set 2); Falling Thunder for single target",
+        "supports": "Assign Storm Wave to weapon set 2 and split clear and single target.",
+        "passivePriority": "Lightning, elemental damage, area and life.",
+        "gearPriority": "Life, resistance cap and evasion.",
+        "caution": "Forgetting the weapon-set swap kills your damage. Check the assignment.",
+        "transitionCondition": "Reach Lv31 clearing with Storm Wave.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv31-40",
+        "mainSkill": "Storm Wave clear plus Falling Thunder single target; add Lingering Illusion",
+        "supports": "Act 3: Lesser Jeweller's Orb into Falling Thunder for Fist of War II. Second trial: ...and I Shall Rage for Unbound Avatar.",
+        "passivePriority": "Elemental damage, life and evasion.",
+        "gearPriority": "Resistance cap and life first; gem sockets first.",
+        "caution": "Unbound Avatar comes from the second trial. The source recommends later ascendancy points after the campaign.",
+        "transitionCondition": "Reach Lv41 with Unbound Avatar.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Lv41-Campaign end",
+        "mainSkill": "Storm Wave plus Falling Thunder. Act 5 Blighted Crypt grants +40 Spirit; add Ghost Dance",
+        "supports": "Act 6: Greater Jeweller's Orb priority to Falling Thunder / Storm Wave.",
+        "passivePriority": "Elemental damage, evasion and life.",
+        "gearPriority": "If a good quarterstaff drops in late Act 4, compare dropping Hollow Palm. Keep resistance cap and life.",
+        "caution": "Swapping to a quarterstaff changes unarmed assumptions; compare clear speed before and after.",
+        "transitionCondition": "Finish the campaign at resistance cap.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Mapping start",
+        "mainSkill": "Enter early maps with Storm Wave clear plus Falling Thunder single target",
+        "supports": "Later ascendancy points are recommended after the campaign in the source.",
+        "passivePriority": "Elemental damage and defence (life, evasion, resistances).",
+        "gearPriority": "Quarterstaff builds want physical damage and attack speed; armour wants life, resistances, evasion.",
+        "caution": "The leveling axis is not the endgame meta form. Decide here whether to transition or continue.",
+        "transitionCondition": "Clear early maps steadily.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Meta transition: Elemental Expression plus Flicker Strike, built on Sunder my Enemies... and Lead me through Grace...",
+        "supports": "Hinekora's Sight was reworked in 1.0 to make attack critical hits inevitable, stabilising crit supply. It is optional, not mandatory.",
+        "passivePriority": "Critical hits, elemental damage and spirit from evasion.",
+        "gearPriority": "Compare Hinekora's Sight as an optional amulet. Around 30 exalted orbs with many listings on 2026-12-15; prices move.",
+        "caution": "Transition means reworking gear and tree. Do not invest heavily in the leveling form.",
+        "transitionCondition": "Clear red maps.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      },
+      {
+        "label": "Endgame",
+        "mainSkill": "Elemental Expression plus Flicker Strike is the ladder-meta end form (Elemental Expression 56% on 2026-12-15)",
+        "supports": "Continuing as Storm Wave is possible but is not the ladder meta. An ice-monk leveling guide on Mobalytics is an alternative.",
+        "passivePriority": "Elemental damage and defence to the end.",
+        "gearPriority": "Compare endgame gear under meta-form conditions; Hinekora's Sight stays optional.",
+        "caution": "Invoker itself is C tier with the smallest ladder share. Check source and ladder updates before large investment.",
+        "transitionCondition": "Endgame gear assembled.",
+        "nowActions": [
+          "Check this stage",
+          "Update gear",
+          "Keep resistances capped"
+        ],
+        "replaceGear": "Replace the weakest gear first."
+      }
+    ],
+    "ratingEvidence": {
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": true,
+          "moderateOperation": false,
+          "noDodgeRequirement": false,
+          "ssfConfirmed": false
+        },
+        "note": "Invoker is C tier in all five overseas tier lists, with 460 of 119,250 ladder characters (0.4%, smallest) on 2026-12-15, so this is a conservative C tier. Leveling follows PoE Vault's Act 1-6 guide (league-start, low-budget, Hollow Palm, no uniques), but Act 1 is weak and the combo must be learned. The endgame meta is Elemental Expression (56%) plus Flicker Strike, a different form. Popularity is not used as proof of strength.",
+        "score": 2,
+        "verifiedChecks": {
+          "earlyMainSkill": {
+            "basis": "Storm Wave is used from Lv22 in the source leveling route.",
+            "source": "https://www.poe-vault.com/poe2/monk/invoker/thunderstruck-monk-leveling-build"
+          }
+        }
+      },
+      "damage": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-16",
+        "note": "Invoker is C tier in all five overseas tier lists, with 460 of 119,250 ladder characters (0.4%, smallest) on 2026-12-15, so this is a conservative C tier. Leveling follows PoE Vault's Act 1-6 guide (league-start, low-budget, Hollow Palm, no uniques), but Act 1 is weak and the combo must be learned. The endgame meta is Elemental Expression (56%) plus Flicker Strike, a different form. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://www.poe-vault.com/poe2/monk/invoker/thunderstruck-monk-leveling-build",
+        "sourceName": "PoE Vault: Stormwave Monk Leveling Build"
+      },
+      "defense": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-16",
+        "note": "Invoker is C tier in all five overseas tier lists, with 460 of 119,250 ladder characters (0.4%, smallest) on 2026-12-15, so this is a conservative C tier. Leveling follows PoE Vault's Act 1-6 guide (league-start, low-budget, Hollow Palm, no uniques), but Act 1 is weak and the combo must be learned. The endgame meta is Elemental Expression (56%) plus Flicker Strike, a different form. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 2,
+        "source": "https://www.poe-vault.com/poe2/monk/invoker/thunderstruck-monk-leveling-build",
+        "sourceName": "PoE Vault: Stormwave Monk Leveling Build"
+      },
+      "mapping": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-16",
+        "note": "Invoker is C tier in all five overseas tier lists, with 460 of 119,250 ladder characters (0.4%, smallest) on 2026-12-15, so this is a conservative C tier. Leveling follows PoE Vault's Act 1-6 guide (league-start, low-budget, Hollow Palm, no uniques), but Act 1 is weak and the combo must be learned. The endgame meta is Elemental Expression (56%) plus Flicker Strike, a different form. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://www.poe-vault.com/poe2/monk/invoker/thunderstruck-monk-leveling-build",
+        "sourceName": "PoE Vault: Stormwave Monk Leveling Build"
+      },
+      "boss": {
+        "basis": "Strength",
+        "checkedAt": "2026-12-16",
+        "note": "Invoker is C tier in all five overseas tier lists, with 460 of 119,250 ladder characters (0.4%, smallest) on 2026-12-15, so this is a conservative C tier. Leveling follows PoE Vault's Act 1-6 guide (league-start, low-budget, Hollow Palm, no uniques), but Act 1 is weak and the combo must be learned. The endgame meta is Elemental Expression (56%) plus Flicker Strike, a different form. Popularity is not used as proof of strength.",
+        "quote": "C Tier",
+        "score": 3,
+        "source": "https://www.poe-vault.com/poe2/monk/invoker/thunderstruck-monk-leveling-build",
+        "sourceName": "PoE Vault: Stormwave Monk Leveling Build"
+      },
+      "checkedAt": "2026-12-16"
+    },
+    "reviewedFacts": {
+      "checkedAt": "2026-12-16",
+      "difficulty": "Medium-high (weak Act 1; combo must be learned)",
+      "gearDependence": "Hollow Palm leveling needs no uniques; Hinekora's Sight is an optional post-transition slot",
+      "operation": "Medium-high (Killing Palm into Falling Thunder combo and weapon-set swaps)",
+      "source": "https://www.poe-vault.com/poe2/monk/invoker/thunderstruck-monk-leveling-build",
+      "ssfNote": "No uniques needed to level, but the source does not explicitly state SSF viability, so this is not marked SSF-confirmed."
+    },
+    "sources": [
+      {
+        "checkedAt": "2026-12-16",
+        "name": "PoE Vault: Stormwave Monk Leveling Build (updated 2026-12-13)",
+        "type": "Overseas live guide",
+        "url": "https://www.poe-vault.com/poe2/monk/invoker/thunderstruck-monk-leveling-build"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "name": "MetaRoad: PoE2 1.0 League Starter Tier List (2026-12-15 data)",
+        "type": "Ladder aggregation",
+        "url": "https://metaroad.gg/poe2/meta/poe2-1-0-league-starter-tier-list"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "name": "Mobalytics: EASY ICE Monk Leveling [1.0] (ice alternative)",
+        "type": "Overseas live guide",
+        "url": "https://mobalytics.gg/poe-2/builds/spud-the-king-hollow-palm-technique-ice-monk-levelling"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "name": "PoE2DB: Invoker",
+        "type": "Game data",
+        "url": "https://poe2db.tw/jp/Invoker"
+      },
+      {
+        "checkedAt": "2026-12-16",
+        "name": "PoE2DB日本語版: ヒネコラの視界",
+        "type": "ゲームデータ",
+        "url": "https://poe2db.tw/jp/Hinekoras_Sight"
+      }
+    ],
+    "changeHistory": [
+      {
+        "date": "2026-12-16",
+        "summary": "Added. Organised from overseas live guides and ladder data, noting the weak Act 1 and the endgame-meta transition."
+      }
+    ]
+  },
+  "related": [
+    {
+      "id": "monk-whirling-assault",
+      "name": "Whirling Assault Martial Artist",
+      "classSlug": "monk",
+      "slug": "whirling-assault"
+    },
+    {
+      "id": "monk-falling-thunder",
+      "name": "Falling Thunder Martial Artist",
+      "classSlug": "monk",
+      "slug": "falling-thunder"
+    },
+    {
+      "id": "monk-hollow-focus-storm-wave",
+      "name": "Hollow Focus Storm Wave Martial Artist",
+      "classSlug": "monk",
+      "slug": "hollow-focus-storm-wave"
+    }
+  ]
+}

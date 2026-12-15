@@ -99,6 +99,7 @@
 | パーマフロストボルト・ウィッチハンター | /builds/mercenary/permafrost-witchhunter/ | https://poe2-build-navi-jp.github.io/builds/mercenary/permafrost-witchhunter/?utm_source=note&utm_medium=referral&utm_campaign=mercenary-permafrost-witchhunter | https://poe2-build-navi-jp.github.io/builds/mercenary/permafrost-witchhunter/?utm_source=x&utm_medium=social&utm_campaign=mercenary-permafrost-witchhunter |
 | 輝く嘆き・リチュアリスト | /builds/huntress/radiant-grief-ritualist/ | https://poe2-build-navi-jp.github.io/builds/huntress/radiant-grief-ritualist/?utm_source=note&utm_medium=referral&utm_campaign=huntress-radiant-grief-ritualist | https://poe2-build-navi-jp.github.io/builds/huntress/radiant-grief-ritualist/?utm_source=x&utm_medium=social&utm_campaign=huntress-radiant-grief-ritualist |
 | 植物アビサルリッチ（リッチ派生） | /builds/witch/plant-abyssal-lich/ | https://poe2-build-navi-jp.github.io/builds/witch/plant-abyssal-lich/?utm_source=note&utm_medium=referral&utm_campaign=witch-plant-abyssal-lich | https://poe2-build-navi-jp.github.io/builds/witch/plant-abyssal-lich/?utm_source=x&utm_medium=social&utm_campaign=witch-plant-abyssal-lich |
+| ストームウェーブ・インヴォーカー | /builds/monk/storm-wave-invoker/ | https://poe2-build-navi-jp.github.io/builds/monk/storm-wave-invoker/?utm_source=note&utm_medium=referral&utm_campaign=monk-storm-wave-invoker | https://poe2-build-navi-jp.github.io/builds/monk/storm-wave-invoker/?utm_source=x&utm_medium=social&utm_campaign=monk-storm-wave-invoker |
 
 CTA例：
 
