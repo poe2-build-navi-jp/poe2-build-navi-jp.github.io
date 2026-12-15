@@ -2646,5 +2646,361 @@
     "mainSkill": "ブラッディドブレード＋チャージドスラッシュ",
     "path": "/builds/duelist/charged-slash-knight/",
     "contentRevision": "5a8f129a3a213a56"
+  },
+  {
+    "id": "warrior-slam-titan",
+    "name": "スラム・タイタン",
+    "class": "Warrior",
+    "className": "ウォリアー",
+    "ascendancy": "Titan",
+    "ascendancyName": "タイタン",
+    "skills": [
+      "Sunder",
+      "Earthshatter"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "ローリングスラム（Rolling Slam）1打目→ボーンシャッター（Boneshatter）。ボスはアースクエイク（Earthquake）",
+        "supports": "ボーンシャッターにImpact Shockwave。インファーナルクライ（Infernal Cry）はLv6から。マナが厳しい場合はEfficiency Iを入れる案が実走ガイドにあります。常時効果はHerald of Ash。",
+        "passivePriority": "Lv1〜15の目安としてBrutal、Smash、Sturdy Metal、Relentless、Devastation方向（近接ダメージ・スタン・アーマー）。",
+        "gearPriority": "両手メイスの物理ダメージが最優先。その他はライフ・アーマー・耐性、ブーツは移動速度。",
+        "caution": "ローリングスラムの1打目直後にボーンシャッターを入れる連携が型です。マナが尽きたらマナコストのないMace Strikeでつなぎます。",
+        "transitionCondition": "Lv11到達。1打目→ボーンシャッターの連携が安定していること。"
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "ローリングスラム（Rolling Slam）＋ボーンシャッター（Boneshatter）、Lv16からアースクエイク（Earthquake）が集団処理の主力",
+        "supports": "アースクエイクにもマナが厳しければEfficiency I。インファーナルクライはジェムレベルを低く保つとマナコストを抑えられます。",
+        "passivePriority": "Lv16〜40の目安としてSingular Purpose、Shockwaves、Aftershocks、Crushing Verdict、Behemoth、Impact Force方向（両手ダメージと余震）。",
+        "gearPriority": "両手メイスの物理ダメージ増加・固定物理ダメージ・近接スキルレベル。指輪は最大マナ・マナ回復も候補。",
+        "caution": "ボスはアースクエイクを敷いて更新し、ヘビースタン可能になったらボーンシャッターを入れる回しです。",
+        "transitionCondition": "Lv21到達。アースクエイクで集団処理できていること。"
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "アースクエイク（Earthquake）＋リープスラム（Leap Slam、Lv22〜）＋ボーンシャッター（Boneshatter）",
+        "supports": "リープスラムにCraterを付けるとボス戦で亀裂を敷き、ローリングスラムで起爆できます（実走ガイド）。",
+        "passivePriority": "1回目の試練後はアセンダンシー取得開始。本ページはRaidDexの順（大地を破壊するもの（Earthbreaker）→先祖による強化（Ancestral Empowerment）→Colossal Capacity＋巨大な姿（Hulking Form））を採用します。振り直し不要な順として提示されているためです。",
+        "gearPriority": "Lv21から手袋か指輪にマナリーチを1つ付けるとマナが安定します。メイスの物理ダメージは継続して最優先。",
+        "caution": "アセンダンシー取得順はガイドで食い違います。Mobalyticsは巨大な姿と大地を破壊するものを核とし、先祖による強化はマップ入り後に振り替えるとします。本ページはRaidDexの順に統一し、食い違いはここに明記します。",
+        "transitionCondition": "Lv31到達。試練を済ませ、マナリーチを確保していること。"
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "アースクエイク（Earthquake）＋リープスラム（Leap Slam）＋ボーンシャッター（Boneshatter）。サンダー（Sunder）はLv31から使用可能だが主力切替はLv41",
+        "supports": "スタンピード（Stampede）はAct3以降へ切り替える実走ガイド（Mobalytics）もあります。本ページはRaidDexのLv41切替に統一し、スタンピードにはRapid Attacks IIではなくHeavy Swingを付ける1.0対応を採用します（攻撃速度はスタンピードに影響しなくなりました）。",
+        "passivePriority": "2回目の試練で先祖による強化（Ancestral Empowerment）。パッシブは余震確率と両手ダメージを伸ばします。",
+        "gearPriority": "両手メイスの物理ダメージと近接スキルレベル。ライフ・アーマー・耐性を並行して伸ばします。",
+        "caution": "実走報告では、スラム系クラスター2つを取るLv35〜40前にサンダーへ乗り換えると感触が悪いと指摘されています。別系統としてシールドウォール（Shield Wall）でLv40前後まで進めてから乗り換える実走例もありますが、本ページはスラム継続の経路を正とします。",
+        "transitionCondition": "Lv41到達。スラム系クラスターを取得し、主力切替の準備ができていること。"
+      },
+      {
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "サンダー（Sunder）＋スタンピード（Stampede）＋インファーナルクライ（Infernal Cry）。ボスはフォージハンマー（Forge Hammer、Lv43〜）をインファーナルクライで起爆し、ハンマーオブゴッド（Hammer of the Gods、Lv52〜）",
+        "supports": "Lv45からサンダーとスタンピードにEfficiency II。フォージハンマーにはRageforged IIとElemental Penetrationを使う1.0対応が実走ガイドにあります。常時効果にOverwhelming Presence（Lv41〜）を追加。",
+        "passivePriority": "Lv41〜65の目安としてPrism Guard、Clawed Hammer、Groundbreaking、Split the Earth、Skullcrusher、Giants Bellow、Polished Iron方向（余震確率とヘビースタン中の敵へのダメージ）。",
+        "gearPriority": "両手メイスの物理ダメージが最優先。Lv65までに火・冷気・雷耐性75％を目安にします。",
+        "caution": "フォージハンマーは1.0.0b修正後の前提で、ボスへの追加火力として扱います。手順が多いと感じる場合はフォージハンマーを省いてもサンダー主体で進められます。",
+        "transitionCondition": "キャンペーン終了。耐性とメイスが初期マップ水準に達していること。"
+      },
+      {
+        "label": "Mapping開始",
+        "mainSkill": "サンダー（Sunder）で周回。単体はアースシャッター（Earthshatter）を使う実走例、またはフォージハンマー（Forge Hammer）＋ハンマーオブゴッド（Hammer of the Gods）",
+        "supports": "アースシャッターは自分の近くに狙うと柱がボスに集中します（実走報告）。余震確率はツリーと大地を破壊するもの、Aftershock IIで積み上げます。",
+        "passivePriority": "余震確率を優先し、アーマーブレイク系は1.0の再設計を受けて後回しにする実走ガイドの整理を採用します。",
+        "gearPriority": "メイスの物理ダメージと近接スキルレベル。必須ユニークはなくレア装備で進められます。",
+        "caution": "1.0.0b修正前のフォージハンマー動画は火力を過大に見せます。修正後の前提で装備投資を判断してください。",
+        "transitionCondition": "初期マップを安定して回れていること。"
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "サンダー（Sunder）＋スタンピード（Stampede）＋フォージハンマー（Forge Hammer）＋ハンマーオブゴッド（Hammer of the Gods）",
+        "supports": "余震確率はツリー143％＋大地を破壊するものとAftershock IIで70％、合計200％超が可能と実走ガイドにあります。先祖による強化とFist of War IIIの組み合わせも同ガイドの核です。",
+        "passivePriority": "Lv66〜100の目安としてChannelled Heritage、Guided Hand、Made to Last、Tempered Defences、Blood Magic、Goring、Breaking Blows方向。",
+        "gearPriority": "Lv75前後でBlood Magicへ移る場合は、先に手袋か指輪のライフリーチを確保します。ジュエルは近接ダメージ・アーマー・効果範囲。",
+        "caution": "Blood Magic移行後はスキルがライフを消費します。ライフリーチなしで移行しないでください。",
+        "transitionCondition": "赤マップを回れ、Blood Magic移行の条件を満たしていること。"
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "サンダー（Sunder）＋スタンピード（Stampede）＋フォージハンマー（Forge Hammer）＋ハンマーオブゴッド（Hammer of the Gods）",
+        "supports": "リネージサポートZerphi's Infamyをハンマーオブゴッドに入れると、ヘビースタンなしでも発動しやすくする案が実走ガイドにあります。アミュレットの油注ぎはAccelerationが候補です。",
+        "passivePriority": "筋力を積む場合はGiant's Bloodで両手メイス＋盾の形も選択肢です。スタンが気になる場合はUnwavering Stanceが1ポイント圏内とされています。",
+        "gearPriority": "完成形も必須ユニークなしで、メイスのスキルレベルと攻撃速度、ライフ・アーマー・耐性を伸ばし続けます。混沌耐性は後回しになりがちなので、付いたら拾います。",
+        "caution": "完成形の数値目標は実走ガイドで固定されていないため、価格や到達Tierを断定しません。原典の更新を確認しながら進めてください。",
+        "transitionCondition": "完成形の装備目標が原典で確認できたら本ページを更新します。"
+      }
+    ],
+    "mainSkill": "サンダー＋スタンピード",
+    "path": "/builds/warrior/slam-titan/",
+    "contentRevision": "8307be45b6e2a52b"
+  },
+  {
+    "id": "ranger-poison-pathfinder",
+    "name": "毒弓パスファインダー",
+    "class": "Ranger",
+    "className": "レンジャー",
+    "ascendancy": "Pathfinder",
+    "ascendancyName": "パスファインダー",
+    "skills": [
+      "Poisonburst Arrow",
+      "Gas Arrow"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "ライトニングロッド（Lightning Rod）→ライトニングアロー（Lightning Arrow）の雷弓。補助にフロストボム（Frost Bomb）",
+        "supports": "フロストボムで露出を付けます。Herald of Thunder取得後はStormcaller Arrowを追加する実走ガイドの整理です（取得レベルはガイドに明記がないため、入手次第追加します）。",
+        "passivePriority": "キャンペーン中はレンジャー開始地点付近の弓・物理ダメージノータブル（Honed Instincts、Vile Wounds、Primal Sundering方向）。",
+        "gearPriority": "弓の物理ダメージを優先。防具は回避＋ライフ＋耐性、ブーツは移動速度。",
+        "caution": "毒弓への乗り換えは最初の試練後です。序盤から毒に寄せないのが採用した実走ガイドの経路です。",
+        "transitionCondition": "Lv11到達。雷弓で安定して進めていること。"
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "ライトニングアロー（Lightning Arrow）＋ライトニングロッド（Lightning Rod）を継続し、最初の試練後にガスアロー（Gas Arrow）＋Toxic Growthへ乗り換え",
+        "supports": "乗り換え後はガスアローで毒の雲を敷き、Toxic Growthの莢を雲の中で破裂させます。ガスアローにMultishot Iを付けると毒スタックを複数付けられます。",
+        "passivePriority": "最初の試練（Act2）で圧倒する毒物（Overwhelming Toxicity）を取り、パッシブを振り直して毒クラスター（Escalating Toxins、Stacking Toxins、Lasting Toxins、Crippling Toxins、Building Toxins方向）へ移ります。",
+        "gearPriority": "弓は物理・混沌ダメージを優先（表示DPSが低く見えても物理を取る）。防具は回避＋ライフ＋耐性にライフ回復を少し。",
+        "caution": "乗り換え時期はガイドで差があります。Lv14でポイズンバーストアローへ切り替える整理もありますが、本ページはConquestCappedの「最初の試練後に乗り換え」に統一します。",
+        "transitionCondition": "最初の試練を済ませ、毒弓へ乗り換えていること。"
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "ガスアロー（Gas Arrow）＋Toxic Growth",
+        "supports": "ガスアローの雲を維持し、Toxic Growthで莢を破裂させる回しです。マナ対策として良いマナフラスコを用意します。",
+        "passivePriority": "毒クラスターを伸ばします。アセンダンシー2番目はPath Seeker（採用した実走ガイドの順）。取得時期の明記はないため、試練の進行に合わせて取ります。",
+        "gearPriority": "弓の物理ダメージ更新を継続。Tribal Bowは付けられる毒が1つ増えるベースとして挙げられています。",
+        "caution": "ガスアローのマナコストが重い段階です。マナが尽きて攻撃が止まる場合はフラスコと装備を見直します。",
+        "transitionCondition": "Lv31到達。雲→破裂の回しとマナが安定していること。"
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "ガスアロー（Gas Arrow）＋Toxic Growth。ボスはVine ArrowとDespairを加える形が目標",
+        "supports": "ボス手順の目標形は、戦闘前にVine Arrow、ボス出現時にDespair、ガスアローを維持してToxic Growthを連射する形です（実走ガイド）。各スキルの取得レベルはガイドに明記がないため、入手次第追加します。",
+        "passivePriority": "アセンダンシー3番目は容赦ない追跡（Relentless Pursuit、減速無効）。2番目をAcidic Concoctionにするガイドもありますが、本ページはConquestCappedの順に統一します。短剣系統は別ビルドとして扱い、ここでは採用しません。",
+        "gearPriority": "弓の物理ダメージ、防具は回避＋ライフ＋耐性。キル時マナ回復を弓か矢筒に付けられると安定します。",
+        "caution": "毒の持続時間が短くなる圧倒する毒物の代償は、Toxic Growthの回しで補う前提です。雲の外で戦うと火力が落ちます。",
+        "transitionCondition": "Lv41到達。ボス手順の形ができていること。"
+      },
+      {
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "ガスアロー（Gas Arrow）＋Toxic Growth＋Vine Arrow",
+        "supports": "Herald of Plagueは倒した敵の毒を広げる常時効果として後半の周回を支えます。",
+        "passivePriority": "アセンダンシー4番目はRunning Assault（スキル使用中の移動ペナルティ軽減とヘビースタン回避）。パッシブは毒と回避・防御を並行して伸ばします。",
+        "gearPriority": "防具は回避＋ライフ＋耐性から、後半は回避／ES複合へ移行します。弓の物理ダメージは継続して最優先。",
+        "caution": "後半の伸びは強い物理弓とPlaguefingerの有無で変わります。価格は変動するため固定表記しません。",
+        "transitionCondition": "キャンペーン終了。マナ対策と耐性が初期マップ水準に達していること。"
+      },
+      {
+        "label": "Mapping開始",
+        "mainSkill": "周回はポイズンバーストアロー（Poisonburst Arrow）＋Herald of Plague＋Bursting Plague。レア・ボスはガスアロー（Gas Arrow）＋Toxic Growth＋Vine Arrow＋Despair",
+        "supports": "マップではポイズンバーストアローが集団処理の主力に替わり、ガスアローとToxic Growthはボス用に残ります（実走ガイド）。",
+        "passivePriority": "マップでは回避・防御ノータブル（Beastial Skin、Escape Velocity、Enhanced Reflexes方向）を追加します。属性はジェム・装備に必要な分を確保し、残りは筋力でライフを伸ばす整理です。",
+        "gearPriority": "回避／ES複合防具、弓か矢筒のキル時マナ回復、Sapphire Jewelの「キル時マナ2％回復」がマナ対策として挙げられています。",
+        "caution": "キャンペーンと初期マップはSSF可と明記されていますが、その先はPlaguefingerと強い物理弓が大きな助けになるとされています。",
+        "transitionCondition": "初期マップを安定して回れていること。"
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "ポイズンバーストアロー（Poisonburst Arrow）＋Toxic Growth＋ガスアロー（Gas Arrow）＋Vine Arrow",
+        "supports": "Mobalyticsの構成（2026年12月9日更新＝開始前）では、Wind Dancer（武器セット1）とMirage Archer＋Toxic Growth（武器セット2）、Ghost Danceを併用します。開始前更新のため、現行の感触は原典の更新で確認してください。",
+        "passivePriority": "防御が不足する場合はSustainable Practices（回避力の60％が元素ダメージ軽減も付与）や、Path Seeker経由のES寄せも選択肢として挙げられています。",
+        "gearPriority": "ユニーク候補はPlaguefinger、Slivertongue、Voltaxic Rift。Plaguefinger着用時は元素の固定ダメージも毒の素になるため、装備の見方が変わります。",
+        "caution": "Mobalytics版は開始前更新です。ConquestCapped版（12月11日更新）と食い違う点は、後者を正とします。",
+        "transitionCondition": "赤マップを回れていること。"
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "ポイズンバーストアロー（Poisonburst Arrow）＋Herald of Plague＋Herald of Bloodの連鎖（MobalyticsのUltra Endgame形）",
+        "supports": "Poison III＋Bursting Plague＋Bleed IIIでHerald of Bloodの連鎖を起こす仕組みが開始前ガイドにあります。完成形として断定せず、原典の1.0更新後の確認が必要です。",
+        "passivePriority": "完成形のパッシブは開始前ガイドのプランナー依存のため、必須指定はしません。アミュレットの油注ぎSubterfuge Maskと、スピリット確保が前提として挙げられています。",
+        "gearPriority": "エンドゲームジュエル候補はMegalomaniac、Heart of the Well、From Nothing。全スキル使用にはUnset Ringとスピリット付き装備1か所が必要です（開始前ガイド）。",
+        "caution": "Endgame完成形は2026年12月15日時点で開始前ガイドが材料の中心です。価格や到達Tierを断定しません。",
+        "transitionCondition": "完成形が1.0実走材料で確認できたら本ページを更新します。"
+      }
+    ],
+    "mainSkill": "ポイズンバーストアロー＋ガスアロー＋Toxic Growth",
+    "path": "/builds/ranger/poison-pathfinder/",
+    "contentRevision": "d4edabd113607eba"
+  },
+  {
+    "id": "huntress-lightning-spear-amazon",
+    "name": "ライトニングスピア・アマゾン",
+    "class": "Huntress",
+    "className": "ハントレス",
+    "ascendancy": "Amazon",
+    "ascendancyName": "アマゾン",
+    "skills": [
+      "Lightning Spear",
+      "Storm Lance"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "エクスプローシブスピア（Explosive Spear）→Lv6からライトニングスピア（Lightning Spear）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "必須パッシブは、実走ガイドで1.0のツリーが未確定とされているため指定しません。",
+        "gearPriority": "槍の物理ダメージを最優先し、命中力・攻撃への雷ダメージ・攻撃速度を伸ばします。",
+        "caution": "序盤はエクスプローシブスピアで進め、ライトニングスピア取得後はそれを主軸にします。",
+        "transitionCondition": "Lv11到達。ライトニングスピアを主軸にできていること。"
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "ライトニングスピア（Lightning Spear）＋ストームランス（Storm Lance）",
+        "supports": "ストームランスはLv14から使用でき、ボスではエクスプローシブスピアで起爆します。スナイパーズマーク（Sniper's Mark、フレンジーチャージ生成）の追加時期は資料で食い違い、Lv15前後とする整理とLv22からとする整理があります。サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "Act2の1回目の試練で捕食者の本能（Predatory Instinct）を取得します。",
+        "gearPriority": "槍の物理ダメージ・命中力・攻撃への雷ダメージ・攻撃速度。",
+        "caution": "周回はライトニングスピア、ボスはストームランス＋起爆と役割が分かれます。",
+        "transitionCondition": "Lv21到達。ボス用の起爆の型が安定していること。"
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "ライトニングスピア（Lightning Spear）＋ストームランス（Storm Lance）＋スナイパーズマーク（Sniper's Mark）",
+        "supports": "ヘラルドオブサンダー（Herald of Thunder）が主力構成に含まれますが、取得時期は今回の資料では確認できていません。サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "アセンダンシーは止めを刺せ（In for the Kill、Act3）へ進めます。",
+        "gearPriority": "槍の物理ダメージと命中力を伸ばし続けます。",
+        "caution": "スナイパーズマークの追加時期は資料間で食い違うため、使えるようになった時点で加えてください。",
+        "transitionCondition": "Lv31到達。周回とボスの使い分けが安定していること。"
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "ライトニングスピア（Lightning Spear）＋ストームランス（Storm Lance）＋スナイパーズマーク（Sniper's Mark）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "アセンダンシーの残りはクリティカルストライク（Critical Strike）と貫通（Penetrate）ですが、取得順は資料で整理が分かれます（下の注意を参照）。",
+        "gearPriority": "槍の物理ダメージ・命中力・攻撃への雷ダメージ・攻撃速度。",
+        "caution": "クリティカルストライクは命中力がそろうエンドゲーム（Lv65以降）まで後回しにする整理もあります。採用するガイドの順序に統一してください。",
+        "transitionCondition": "Lv41到達。アセンダンシーの取得方針を決めていること。"
+      },
+      {
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "ライトニングスピア（Lightning Spear）＋ストームランス（Storm Lance）＋スナイパーズマーク（Sniper's Mark）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "ツリー未確定のため必須パッシブは指定しません。命中力を伸ばす方向が貫通とクリティカルストライクの両方に効きます。",
+        "gearPriority": "Lv51でSeaglass Spear、後にAkoyan Spearを目安とするガイドがあります。槍の物理ダメージと命中力が軸です。",
+        "caution": "槍のベース更新時期はガイドの目安であり、物理ダメージの高い槍があればそちらを優先してください。",
+        "transitionCondition": "キャンペーン終了。槍の更新目安を把握していること。"
+      },
+      {
+        "label": "Mapping開始",
+        "mainSkill": "ライトニングスピア（Lightning Spear）＋ストームランス（Storm Lance）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "初期マップ向けのパッシブはツリー未確定のため指定しません。",
+        "gearPriority": "槍の物理ダメージ・命中力・攻撃への雷ダメージ・攻撃速度を伸ばします。必須ユニークは今回の資料では確認できていません。",
+        "caution": "開始24時間でLv81・Tier15マップ到達の実走報告がありますが、これは実走者の到達例で、誰でも同じ速度になる保証ではありません。",
+        "transitionCondition": "初期マップを安定して回れていること。"
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "ライトニングスピア（Lightning Spear）＋ストームランス（Storm Lance）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "命中力がそろってきたらクリティカルストライク（Critical Strike）を取る整理があります（Lv65以降が目安）。",
+        "gearPriority": "Akoyan Spearを目安に槍を更新し、命中力をさらに伸ばします。",
+        "caution": "クリティカルストライクは命中率100％超過分がクリティカル率に変わるため、命中力が不足した状態では伸びません。",
+        "transitionCondition": "命中力がそろい、クリティカルストライクの効果が出ていること。"
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "ライトニングスピア（Lightning Spear）＋ストームランス（Storm Lance）（完成形はツリー未確定）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "完成形のパッシブは実走ガイドで「1.0のツリーは未確定で、ガイド更新待ち」とされているため指定しません。",
+        "gearPriority": "完成形の装備目標は確認できていないため、槍の物理ダメージと命中力の更新を続けます。",
+        "caution": "ツリー未確定の注記があるガイドをもとにしているため、完成形は原典の更新後に本ページを更新します。",
+        "transitionCondition": "ツリーが原典で確定したら本ページを更新します。"
+      }
+    ],
+    "mainSkill": "ライトニングスピア＋ストームランス",
+    "path": "/builds/huntress/lightning-spear-amazon/",
+    "contentRevision": "16c2912a1289f973"
+  },
+  {
+    "id": "druid-ancestral-totem-shaman",
+    "name": "祖先戦士トーテム・シャーマン",
+    "class": "Druid",
+    "className": "ドルイド",
+    "ascendancy": "Shaman",
+    "ascendancyName": "シャーマン",
+    "skills": [
+      "Ancestral Warrior Totem",
+      "Thunderstorm"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "エンタングル（Entangle）＋コンテージョン（Contagion）、単体はボーンストーム（Bonestorm）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "必須パッシブは今回確認した資料の範囲では特定できていないため指定しません。植物スキルで育てる段階です。",
+        "gearPriority": "杖のスペルレベル／物理スペルレベル／スペルダメージ、マナとマナ回復を優先します。",
+        "caution": "この段階は最終形のトーテムではなく、植物スキルでの育成です。",
+        "transitionCondition": "Lv11到達。植物スキルで安定して進めていること。"
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "エンタングル（Entangle）＋コンテージョン（Contagion）、単体はボーンストーム（Bonestorm）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "アセンダンシーはLv22〜26（Act2）で聖なる流れ（Sacred Flow）を取得する順序です。",
+        "gearPriority": "杖のスペルレベル／物理スペルレベル／スペルダメージ、マナ回復。",
+        "caution": "Lv52の乗り換えに向け、ゴールドを貯め始めると後が楽になります（振り直しに約30,000ゴールド）。",
+        "transitionCondition": "Lv21到達。試練の準備ができていること。"
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "エンタングル（Entangle）＋コンテージョン（Contagion）、単体はボーンストーム（Bonestorm）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "Lv22〜26（Act2）で聖なる流れ（Sacred Flow）を取得します。空のチャームスロットごとにスピリット+40のため、恩恵にはチャームスロットを空にする必要があります。",
+        "gearPriority": "杖のスペルレベルとマナ回復を伸ばします。",
+        "caution": "聖なる流れの恩恵を受けるにはチャームスロットを空にする必要がある点に注意してください。",
+        "transitionCondition": "Lv31到達。聖なる流れを取得していること。"
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "エンタングル（Entangle）＋コンテージョン（Contagion）、Act3中盤からスペルトーテム（Spell Totem）",
+        "supports": "Act3中盤からスペルトーテムが加わります。サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "Act3終盤で反応的成長（Reactive Growth）を取得します。受ける元素ダメージが下がり、受けた属性に適応します。",
+        "gearPriority": "杖のスペルレベル／物理スペルレベル／スペルダメージ。乗り換え用装備の準備も始めます。",
+        "caution": "スペルトーテムの追加時期はAct3中盤とされており、正確なレベルは資料で特定できていません。",
+        "transitionCondition": "Lv41到達。反応的成長を取得し、乗り換え準備が進んでいること。"
+      },
+      {
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "植物スキル→Lv52でAncestral Warrior Totemへ乗り換え",
+        "supports": "乗り換えにはLv13ジェムでAncestral Warrior Totemとサンダー（Sunder）を作成します。トーテムがサンダーを撃つ形です。サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "Lv52（Act4ボスTavakai直前）でパッシブを振り直して乗り換えます。振り直し費用は約30,000ゴールドです。",
+        "gearPriority": "乗り換え条件：物理ダメージの高い片手メイス、グローブとアミュレットの「近接スキルレベル+」、Purity付きセプター（スピリット用）。",
+        "caution": "条件が揃わないまま乗り換えると弱くなるため、チェックリストを満たしてから乗り換えてください。",
+        "transitionCondition": "キャンペーン終了。Lv52で乗り換えを済ませていること。"
+      },
+      {
+        "label": "Mapping開始",
+        "mainSkill": "Ancestral Warrior Totem＋サンダーストーム（Thunderstorm）＋リープスラム（Leap Slam）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "アセンダンシーはLv70前後で進化の化身（Avatar of Evolution）へ進める順序です。",
+        "gearPriority": "メイスの物理ダメージを最優先し、グローブ・アミュレットの近接スキルレベルを伸ばします。",
+        "caution": "12月12日にLv62・トーテム5体運用の実走報告があります。トーテム数は装備とパッシブで変わるため、5体が必須条件ではありません。",
+        "transitionCondition": "初期マップを安定して回れていること。"
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Ancestral Warrior Totem＋サンダーストーム（Thunderstorm）＋リープスラム（Leap Slam）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "Lv70前後で進化の化身（Avatar of Evolution）、Lv90前後でマジの知恵（Wisdom of the Maji）を取得する順序です。",
+        "gearPriority": "メイスの物理ダメージと近接スキルレベルをさらに伸ばします。",
+        "caution": "育成ガイドの構成でLv90前後まで進められるとされています。ここまでが裏付け範囲です。",
+        "transitionCondition": "Lv90前後まで到達していること。"
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "Ancestral Warrior Totem＋サンダーストーム（Thunderstorm）（最終形は更新待ち）",
+        "supports": "サポート構成は今回確認した資料の範囲では特定できていないため、指定しません。原典ガイドの更新を確認してください。",
+        "passivePriority": "エンドゲーム完全ガイドはまだ0.5版で更新待ちのため、最終形のパッシブは指定しません。",
+        "gearPriority": "最終形の装備目標は確認できていないため、メイスの物理ダメージと近接スキルレベルの更新を続けます。",
+        "caution": "エンドゲーム最終形は更新待ちで、育成〜Lv90前後までが裏付け範囲です。原典の更新後に本ページを更新します。",
+        "transitionCondition": "最終形が原典で確認できたら本ページを更新します。"
+      }
+    ],
+    "mainSkill": "Ancestral Warrior Totem＋サンダーストーム",
+    "path": "/builds/druid/ancestral-totem-shaman/",
+    "contentRevision": "545bdb87928ffd8a"
   }
 ]

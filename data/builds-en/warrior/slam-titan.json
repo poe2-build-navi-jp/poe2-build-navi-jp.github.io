@@ -1,0 +1,300 @@
+{
+  "build": {
+    "ascendancy": "Titan",
+    "audience": "Players who want heavy melee hits and durability from campaign to maps, starting without mandatory uniques.",
+    "beginnerRating": 4,
+    "bossRating": 4,
+    "budget": "No fixed price",
+    "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "Added from overseas live guides and ladder aggregates; where guides disagree on order, the adopted source is named."
+      }
+    ],
+    "className": "Warrior",
+    "classSlug": "warrior",
+    "damageRating": 4,
+    "defenseRating": 4,
+    "difficulty": "Medium (two-button combo, mana management, main-skill switch at Lv41)",
+    "gearPriorities": [
+      "Two-handed mace: increased physical damage, flat physical, melee skill levels, attack speed",
+      "Armour: life, armour, resistances (75% fire/cold/lightning by Lv65)",
+      "Boots: movement speed, life, resistances",
+      "Gloves/ring: one mana leech roll from Lv21, life, resistances; life leech after Blood Magic",
+      "Jewels: melee damage, armour, area of effect"
+    ],
+    "id": "warrior-slam-titan",
+    "leagueStarter": true,
+    "levelingStages": [
+      {
+        "caution": "The combo is Boneshatter right after the first Rolling Slam hit. Use mana-free Mace Strike when mana runs out.",
+        "gearPriority": "Two-handed mace physical damage first; life, armour, resistances; movement speed boots.",
+        "label": "Lv1-10",
+        "mainSkill": "Rolling Slam first hit into Boneshatter; Earthquake for bosses",
+        "nowActions": [
+          "Learn the combo",
+          "Upgrade the mace",
+          "Prepare mana sustain"
+        ],
+        "passivePriority": "Lv1-15 guide: Brutal, Smash, Sturdy Metal, Relentless, Devastation.",
+        "replaceGear": "Replace the weakest mace first.",
+        "supports": "Impact Shockwave on Boneshatter. Infernal Cry from Lv6. Efficiency I if mana is tight. Herald of Ash as permanent effect.",
+        "transitionCondition": "Reach Lv11 with the combo stable."
+      },
+      {
+        "caution": "Bosses: keep Earthquake up, Boneshatter when primed for heavy stun.",
+        "gearPriority": "Mace physical damage, flat physical, melee levels. Rings can add mana and mana regeneration.",
+        "label": "Lv11-20",
+        "mainSkill": "Rolling Slam + Boneshatter; Earthquake clears packs from Lv16",
+        "nowActions": [
+          "Switch to Earthquake at Lv16",
+          "Upgrade the mace",
+          "Fix resistances"
+        ],
+        "passivePriority": "Lv16-40 guide: Singular Purpose, Shockwaves, Aftershocks, Crushing Verdict, Behemoth, Impact Force.",
+        "replaceGear": "Replace weak mace and armour without life/resistances.",
+        "supports": "Efficiency I on Earthquake if needed. Keep Infernal Cry at low gem level to save mana.",
+        "transitionCondition": "Reach Lv21 clearing packs with Earthquake."
+      },
+      {
+        "caution": "Ascendancy order differs by guide: Mobalytics centers Hulking Form and Earthbreaker and specs Ancestral Empowerment in maps. This page follows RaidDex and notes the difference.",
+        "gearPriority": "One mana leech roll on gloves or ring from Lv21. Mace physical damage stays first.",
+        "label": "Lv21-30",
+        "mainSkill": "Earthquake + Leap Slam (Lv22+) + Boneshatter",
+        "nowActions": [
+          "Clear the trial",
+          "Get mana leech",
+          "Upgrade the mace"
+        ],
+        "passivePriority": "First trial: Earthbreaker. This page adopts the RaidDex order Earthbreaker, Ancestral Empowerment, Colossal Capacity + Hulking Form, presented as needing no respec.",
+        "replaceGear": "Fix gear without mana leech; replace weak mace.",
+        "supports": "Leap Slam with Crater lays fissures on bosses; trigger them with Rolling Slam.",
+        "transitionCondition": "Reach Lv31 with the trial done and mana leech secured."
+      },
+      {
+        "caution": "Live reports warn Sunder feels bad before two slam clusters around Lv35-40. A Shield Wall route to about Lv40 also exists; this page keeps the slam route.",
+        "gearPriority": "Mace physical damage and melee levels; life, armour, resistances in parallel.",
+        "label": "Lv31-40",
+        "mainSkill": "Earthquake + Leap Slam + Boneshatter; Sunder usable at Lv31 but main switch at Lv41",
+        "nowActions": [
+          "Wait for the Lv41 switch",
+          "Clear the second trial",
+          "Upgrade the mace"
+        ],
+        "passivePriority": "Second trial: Ancestral Empowerment. Push Aftershock chance and two-handed damage.",
+        "replaceGear": "Replace low-physical maces.",
+        "supports": "Mobalytics switches to Stampede from Act 3; this page follows the RaidDex Lv41 switch. Stampede takes Heavy Swing, not Rapid Attacks II, in 1.0.",
+        "transitionCondition": "Reach Lv41 with slam clusters taken."
+      },
+      {
+        "caution": "Forge Hammer is post-1.0.0b extra boss damage. Dropping it and staying on Sunder is fine if the sequence is too much.",
+        "gearPriority": "Mace physical damage first; aim for 75% elemental resistances by Lv65.",
+        "label": "Lv41-Campaign End",
+        "mainSkill": "Sunder + Stampede + Infernal Cry; Forge Hammer (Lv43+) detonated by Infernal Cry and Hammer of the Gods (Lv52+) on bosses",
+        "nowActions": [
+          "Switch main skill at Lv41",
+          "Aim for 75% resistances",
+          "Finish the campaign"
+        ],
+        "passivePriority": "Lv41-65 guide: Prism Guard, Clawed Hammer, Groundbreaking, Split the Earth, Skullcrusher, Giants Bellow, Polished Iron.",
+        "replaceGear": "Replace low-resistance armour and weak maces.",
+        "supports": "Efficiency II on Sunder and Stampede from Lv45. Forge Hammer takes Rageforged II and Elemental Penetration in 1.0. Add Overwhelming Presence from Lv41.",
+        "transitionCondition": "Finish the campaign at early-map gear level."
+      },
+      {
+        "caution": "Pre-1.0.0b Forge Hammer videos overstate its damage. Judge investment on post-fix numbers.",
+        "gearPriority": "Mace physical damage and melee levels. No mandatory uniques; rares work.",
+        "label": "Mapping Start",
+        "mainSkill": "Sunder clear; Earthshatter single target in one live form, or Forge Hammer + Hammer of the Gods",
+        "nowActions": [
+          "Run early maps",
+          "Stack Aftershock chance",
+          "Push the mace"
+        ],
+        "passivePriority": "Prioritize Aftershock chance; armour-break bonuses are deprioritized after the 1.0 redesign.",
+        "replaceGear": "Replace low life/resistance armour.",
+        "supports": "Aim Earthshatter close so spikes concentrate on the boss. Stack Aftershock chance from tree, Earthbreaker and Aftershock II.",
+        "transitionCondition": "Clear early maps stably."
+      },
+      {
+        "caution": "After Blood Magic skills cost life; do not switch without life leech.",
+        "gearPriority": "Before Blood Magic around Lv75, secure life leech on gloves or ring. Jewels: melee damage, armour, area.",
+        "label": "Early Endgame",
+        "mainSkill": "Sunder + Stampede + Forge Hammer + Hammer of the Gods",
+        "nowActions": [
+          "Secure life leech",
+          "Push Aftershock chance",
+          "Keep resistances capped"
+        ],
+        "passivePriority": "Lv66-100 guide: Channelled Heritage, Guided Hand, Made to Last, Tempered Defences, Blood Magic, Goring, Breaking Blows.",
+        "replaceGear": "Swap mana leech for life leech when moving to Blood Magic.",
+        "supports": "Aftershock chance can pass 200%: 143% from tree plus 70% from Earthbreaker and Aftershock II. Ancestral Empowerment with Fist of War III is a core pairing.",
+        "transitionCondition": "Clear red maps with Blood Magic conditions met."
+      },
+      {
+        "caution": "No fixed complete-form targets are confirmed in live guides; prices and clear tiers are not stated.",
+        "gearPriority": "Still no mandatory uniques; push mace skill levels and attack speed, life, armour, resistances. Take chaos resistance when it appears.",
+        "label": "Endgame Complete",
+        "mainSkill": "Sunder + Stampede + Forge Hammer + Hammer of the Gods",
+        "nowActions": [
+          "Push the mace",
+          "Follow source updates",
+          "Avoid over-investing"
+        ],
+        "passivePriority": "With stacked Strength, Giant's Blood allows two-handed mace plus shield. Unwavering Stance is one point away if stuns hurt.",
+        "replaceGear": "Replace the lowest-value gear first.",
+        "supports": "Zerphi's Infamy in Hammer of the Gods eases its Glory requirement. Acceleration is the amulet anoint candidate.",
+        "transitionCondition": "Update this page once complete-form targets are confirmed."
+      }
+    ],
+    "mainSkill": "Sunder + Stampede",
+    "mappingRating": 4,
+    "name": "Slam Titan",
+    "ratingEvidence": {
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": true,
+          "moderateOperation": true,
+          "noDodgeRequirement": false,
+          "ssfConfirmed": true
+        },
+        "note": "Lv1 main skill, two-button play and SSF fit are confirmed; melee positioning is not counted as safe play. Ascendancy order differs by guide; this page follows RaidDex.",
+        "score": 4,
+        "verifiedChecks": {
+          "earlyMainSkill": {
+            "basis": "Confirmed in 1.0 live guides (see Japanese page for details).",
+            "source": "https://raiddex.com/en/path-of-exile-2/builds/slam-titan"
+          },
+          "moderateOperation": {
+            "basis": "Confirmed in 1.0 live guides (see Japanese page for details).",
+            "source": "https://raiddex.com/en/path-of-exile-2/builds/slam-titan"
+          },
+          "ssfConfirmed": {
+            "basis": "Confirmed in 1.0 live guides (see Japanese page for details).",
+            "source": "https://mobalytics.gg/poe-2/builds/slam-warrior-leveling-build"
+          }
+        }
+      },
+      "boss": {
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "Day-one Arbiter of Divinity kill reported; rated conservatively after 1.0.0b.",
+        "quote": "S Tier",
+        "score": 4,
+        "source": "https://poe2.mgn.gg/warrior-builds-for-1-0",
+        "sourceName": "poe2.mgn.gg: Warrior Builds for 1.0"
+      },
+      "checkedAt": "2026-12-15",
+      "damage": {
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "S tier, ladder mainstream and day-two Tier 15 reach; not top-rated after the 1.0.0b fix.",
+        "quote": "S Tier",
+        "score": 4,
+        "source": "https://poe2-build-navi-jp.github.io/ascendancies/",
+        "sourceName": "PoE2ビルドナビ: アセンダンシー一覧"
+      },
+      "defense": {
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "Armour and life foundation across live guides; melee exposure keeps it below top.",
+        "quote": "S Tier",
+        "score": 4,
+        "source": "https://raiddex.com/en/path-of-exile-2/builds/slam-titan",
+        "sourceName": "RaidDex: Slam Titan"
+      },
+      "mapping": {
+        "basis": "長所",
+        "checkedAt": "2026-12-15",
+        "note": "Fast clear and 60% Sunder adoption on the ladder.",
+        "quote": "Sunder 60%",
+        "score": 4,
+        "source": "https://poe2.mgn.gg/most-popular-builds-for-each-ascendancy-as-of-dec-14-2026",
+        "sourceName": "poe2.mgn.gg: ラダー集計"
+      }
+    },
+    "reviewedFacts": {
+      "checkedAt": "2026-12-15",
+      "difficulty": "Medium (two-button combo and mana management; main-skill switch at Lv41, switching early feels bad)",
+      "gearDependence": "No required uniques. Physical damage on a two-handed mace is the foundation",
+      "operation": "Medium (packs: charge, detonate, main skill; bosses: place, detonate, big skill)",
+      "source": "https://raiddex.com/en/path-of-exile-2/builds/slam-titan",
+      "ssfNote": "The run guide states the campaign is doable self-found. Without trade, a strong mace takes longer to find"
+    },
+    "seoDescription": "PoE2 1.0 Warrior slam Titan. Rolling Slam to Sunder switch timing, ascendancy order and two-handed mace gear priorities from overseas live guides and ladder aggregates, written for post-1.0.0b.",
+    "seoTitle": "PoE2 Warrior Slam Build | Titan Leveling & Two-Handed Mace Gear",
+    "slug": "slam-titan",
+    "sources": [
+      {
+        "checkedAt": "2026-12-15",
+        "name": "Mobalytics: Slam Titan (Leveling & Endgame) (updated 2026-12-14)",
+        "type": "Overseas live guide",
+        "url": "https://mobalytics.gg/poe-2/builds/slam-warrior-leveling-build"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "RaidDex: Slam Titan Build (updated 2026-12-14)",
+        "type": "Overseas live guide",
+        "url": "https://raiddex.com/en/path-of-exile-2/builds/slam-titan"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "poe2.mgn.gg: Warrior Builds for 1.0 (Carnarius live report)",
+        "type": "Live report",
+        "url": "https://poe2.mgn.gg/warrior-builds-for-1-0"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "poe2.mgn.gg: Most popular builds for each ascendancy as of Dec 14, 2026 (ladder aggregate)",
+        "type": "Ladder aggregate",
+        "url": "https://poe2.mgn.gg/most-popular-builds-for-each-ascendancy-as-of-dec-14-2026"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "GGG: 1.0.0b patch notes (Forge Hammer fix)",
+        "type": "Official patch notes",
+        "url": "https://pathofexile2.com/community/post/8957"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "PoE2DB (Japanese): Titan",
+        "type": "Game data",
+        "url": "https://poe2db.tw/jp/Titan"
+      },
+      {
+        "checkedAt": "2026-12-15",
+        "name": "PoE2 Build Navi: Ascendancy list (S tier)",
+        "type": "Tier aggregate",
+        "url": "https://poe2-build-navi-jp.github.io/ascendancies/"
+      }
+    ],
+    "ssf": true,
+    "status": "verified",
+    "strengths": [
+      "In the 2026-12-14 aggregate (124,156 characters), Titan had 3,113 characters (2.5%); mainstream skills were Sunder 60%, Forge Hammer 51% and Earthshatter 22%. Existing ascendancy rating is S.",
+      "A live report reached Tier 15 maps on day two (Dec 13). The campaign works on self-found gear with no mandatory uniques.",
+      "Armour and life foundation gives high durability, and area slams clear whole packs."
+    ],
+    "updatedAt": "2026-12-15",
+    "version": "1.0",
+    "weaknesses": [
+      "Melee play puts you inside packs, and mana costs are heavy without sustain.",
+      "Forge Hammer fissure aftershocks were fixed in 1.0.0b (Dec 14, 2026); pre-fix videos overstate it, and the 51% ladder share predates the fix.",
+      "Swapping to Sunder before slam clusters around Lv35-40 feels bad per live reports; respect the switch timing."
+    ]
+  },
+  "related": [
+    {
+      "id": "warrior-shield-wall-warbringer",
+      "name": "Shield Wall Warbringer",
+      "classSlug": "warrior",
+      "slug": "shield-wall-warbringer"
+    },
+    {
+      "id": "warrior-shield-wall-smith",
+      "name": "Shield Wall Smith",
+      "classSlug": "warrior",
+      "slug": "shield-wall-smith"
+    }
+  ]
+}

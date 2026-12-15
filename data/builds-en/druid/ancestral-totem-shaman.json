@@ -1,0 +1,283 @@
+{
+  "build": {
+    "id": "druid-ancestral-totem-shaman",
+    "slug": "ancestral-totem-shaman",
+    "classSlug": "druid",
+    "name": "Ancestral Warrior Totem Shaman",
+    "seoTitle": "PoE2 Druid Totem Build | Shaman Leveling and Lv52 Switch",
+    "seoDescription": "PoE2 1.0 Druid Shaman Ancestral Warrior Totem build: plant-skill leveling to the Lv52 totem switch, gear conditions and priorities from overseas live guides and ladder aggregates. The endgame final form is awaiting updates; backing covers leveling to around Lv90.",
+    "className": "Druid",
+    "ascendancy": "Shaman",
+    "version": "1.0",
+    "updatedAt": "2026-12-15",
+    "status": "verified",
+    "mainSkill": "Ancestral Warrior Totem + Thunderstorm",
+    "beginnerRating": 2,
+    "damageRating": 3,
+    "defenseRating": 3,
+    "mappingRating": 3,
+    "bossRating": 3,
+    "difficulty": "Medium (Lv52 switch conditions and respec gold preparation)",
+    "budget": "No fixed price (about 30,000 gold to respec)",
+    "leagueStarter": true,
+    "ssf": false,
+    "strengths": [
+      "Dec 14, 2026 aggregate (124,156 characters): Shaman 1,712 (1.4%), Sunder 43% matching the totem mainstream. Ascendancy tier consensus is A.",
+      "Leveling is concrete: Act 1-4 steps, Lv52 switch conditions and a gear checklist in the live guide, plus a Dec 12 report at Lv62 running 5 totems.",
+      "Totems handle attacking, with Reactive Growth reducing elemental damage taken."
+    ],
+    "weaknesses": [
+      "The complete endgame guide is still the 0.5 version awaiting updates; backing covers leveling to around Lv90 and the final form is not asserted.",
+      "The Lv52 switch needs about 30,000 gold for respec plus condition gear prepared in advance.",
+      "Bear-form variants hold about 25%, so totems are not the only mainstream. SSF fit is unconfirmed."
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1-10",
+        "mainSkill": "Entangle + Contagion, Bonestorm for single target",
+        "supports": "Support setups are not specified in the sources checked here; follow the source guide updates.",
+        "passivePriority": "No mandatory passives specified from checked sources; this is the plant-skill leveling phase.",
+        "gearPriority": "Wand spell level / physical spell level / spell damage, mana and mana recovery.",
+        "replaceGear": "Replace wands without spell levels.",
+        "caution": "This phase levels with plant skills, not the final totem form.",
+        "transitionCondition": "Reach Lv11 leveling stably with plant skills.",
+        "nowActions": [
+          "Level with plant skills",
+          "Upgrade wand",
+          "Secure mana"
+        ]
+      },
+      {
+        "label": "Lv11-20",
+        "mainSkill": "Entangle + Contagion, Bonestorm for single target",
+        "supports": "Support setups are not specified in the sources checked here; follow the source guide updates.",
+        "passivePriority": "Ascendancy order starts with Sacred Flow at Lv22-26 (Act 2).",
+        "gearPriority": "Wand spell levels and mana recovery.",
+        "replaceGear": "Review gear if mana is short.",
+        "caution": "Saving gold now helps later: the respec costs about 30,000 gold.",
+        "transitionCondition": "Reach Lv21 ready for the trial.",
+        "nowActions": [
+          "Upgrade wand",
+          "Save gold",
+          "Prepare for trial"
+        ]
+      },
+      {
+        "label": "Lv21-30",
+        "mainSkill": "Entangle + Contagion, Bonestorm for single target",
+        "supports": "Support setups are not specified in the sources checked here; follow the source guide updates.",
+        "passivePriority": "Sacred Flow at Lv22-26 (Act 2): +40 Spirit per empty charm slot, so charm slots must stay empty for the benefit.",
+        "gearPriority": "Push wand spell levels and mana recovery.",
+        "replaceGear": "Check equipped charms are not cutting Spirit.",
+        "caution": "Sacred Flow requires empty charm slots.",
+        "transitionCondition": "Reach Lv31 with Sacred Flow taken.",
+        "nowActions": [
+          "Clear the trial",
+          "Keep charm slots empty",
+          "Save gold"
+        ]
+      },
+      {
+        "label": "Lv31-40",
+        "mainSkill": "Entangle + Contagion, Spell Totem from mid Act 3",
+        "supports": "Spell Totem joins from mid Act 3. Support setups are not specified in the sources checked here; follow the source guide updates.",
+        "passivePriority": "Reactive Growth late in Act 3: reduced elemental damage taken, adapting to the highest element received.",
+        "gearPriority": "Wand spell/physical spell levels and spell damage; start preparing switch gear.",
+        "replaceGear": "Check switch-condition gear progress.",
+        "caution": "Spell Totem timing is given as mid Act 3; exact level is not specified in sources.",
+        "transitionCondition": "Reach Lv41 with Reactive Growth and switch prep underway.",
+        "nowActions": [
+          "Add Spell Totem",
+          "Collect switch gear",
+          "Save gold"
+        ]
+      },
+      {
+        "label": "Lv41-Campaign End",
+        "mainSkill": "Plant skills, then switch to Ancestral Warrior Totem at Lv52",
+        "supports": "Create Ancestral Warrior Totem and Sunder with Lv13 gems; the totem casts Sunder. Support setups are not specified in the sources checked here; follow the source guide updates.",
+        "passivePriority": "Respec at Lv52 (just before Act 4 boss Tavakai); respec costs about 30,000 gold.",
+        "gearPriority": "Switch conditions: high physical-damage one-hand mace, melee skill levels on gloves and amulet, Purity sceptre for Spirit.",
+        "replaceGear": "Fill unmet condition slots first.",
+        "caution": "Switching before conditions are met weakens the build; complete the checklist first.",
+        "transitionCondition": "Finish the campaign with the Lv52 switch done.",
+        "nowActions": [
+          "Complete condition gear",
+          "Prepare about 30,000 gold",
+          "Switch at Lv52"
+        ]
+      },
+      {
+        "label": "Mapping Start",
+        "mainSkill": "Ancestral Warrior Totem + Thunderstorm + Leap Slam",
+        "supports": "Support setups are not specified in the sources checked here; follow the source guide updates.",
+        "passivePriority": "Ascendancy continues to Avatar of Evolution around Lv70.",
+        "gearPriority": "Mace physical damage first, then melee skill levels on gloves/amulet.",
+        "replaceGear": "Replace low physical-damage maces.",
+        "caution": "A live report ran 5 totems at Lv62 on Dec 12; totem count varies with gear/passives and 5 is not a requirement.",
+        "transitionCondition": "Clear early maps stably.",
+        "nowActions": [
+          "Run early maps",
+          "Push mace",
+          "Learn totem play"
+        ]
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Ancestral Warrior Totem + Thunderstorm + Leap Slam",
+        "supports": "Support setups are not specified in the sources checked here; follow the source guide updates.",
+        "passivePriority": "Avatar of Evolution around Lv70, Wisdom of the Maji around Lv90.",
+        "gearPriority": "Keep pushing mace physical damage and melee skill levels.",
+        "replaceGear": "Replace lowest-value gear first.",
+        "caution": "The leveling setup is reported to carry to around Lv90; that is the backed range.",
+        "transitionCondition": "Reach around Lv90.",
+        "nowActions": [
+          "Push mace",
+          "Advance ascendancy",
+          "Follow source updates"
+        ]
+      },
+      {
+        "label": "Endgame Complete",
+        "mainSkill": "Ancestral Warrior Totem + Thunderstorm (final form awaiting updates)",
+        "supports": "Support setups are not specified in the sources checked here; follow the source guide updates.",
+        "passivePriority": "The complete endgame guide is still the 0.5 version awaiting updates, so no final-form passives are specified.",
+        "gearPriority": "No confirmed final-form gear targets; keep upgrading mace physical damage and melee skill levels.",
+        "replaceGear": "Replace lowest-value gear first.",
+        "caution": "The endgame final form is awaiting updates; the backed range is leveling to around Lv90. This page will be updated after the source.",
+        "transitionCondition": "Update this page when the final form is confirmed.",
+        "nowActions": [
+          "Follow source updates",
+          "Push mace",
+          "Avoid heavy investment"
+        ]
+      }
+    ],
+    "gearPriorities": [
+      "Leveling (to Lv52): wand spell/physical spell levels, spell damage, mana and mana recovery",
+      "Switch conditions: high physical-damage one-hand mace, melee skill levels on gloves/amulet, Purity sceptre for Spirit",
+      "After switch: mace physical damage, melee skill levels, life and resistances"
+    ],
+    "sources": [
+      {
+        "name": "POE Vault: Totems Shaman Leveling Build (POEGuy, Act 1-4 and Lv52 switch conditions)",
+        "url": "https://www.poe-vault.com/poe2/druid/shaman/spell-totems-leveling-guide?ref=arpgcentral.com",
+        "checkedAt": "2026-12-15",
+        "type": "Overseas live guide"
+      },
+      {
+        "name": "ARPG Central: POEGuy Ancestral Warrior Totem Shaman (updated 2026-12-14)",
+        "url": "https://www.arpgcentral.com/poeguy-path-of-exile-2-ancestral-warrior-totem-shaman/",
+        "checkedAt": "2026-12-15",
+        "type": "Overseas live guide"
+      },
+      {
+        "name": "poe2.mgn.gg: Druid builds for 1.0 (Lv62, 5 totems report on Dec 12)",
+        "url": "https://poe2.mgn.gg/druid-builds-for-1-0",
+        "checkedAt": "2026-12-15",
+        "type": "Live report"
+      },
+      {
+        "name": "poe2.mgn.gg: Most popular builds for each ascendancy as of Dec 14, 2026 (ladder aggregate)",
+        "url": "https://poe2.mgn.gg/most-popular-builds-for-each-ascendancy-as-of-dec-14-2026",
+        "checkedAt": "2026-12-15",
+        "type": "Ladder aggregate"
+      },
+      {
+        "name": "PoE2DB Japanese: Shaman",
+        "url": "https://poe2db.tw/jp/Shaman",
+        "checkedAt": "2026-12-15",
+        "type": "Primary source (Japanese names/nodes)"
+      }
+    ],
+    "audience": "Players starting Druid as a totem build who can prepare the Lv52 switch and accept that the final form is awaiting updates.",
+    "ratingEvidence": {
+      "checkedAt": "2026-12-15",
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": false,
+          "moderateOperation": true,
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
+        },
+        "verifiedChecks": {
+          "moderateOperation": {
+            "basis": "Confirmed in 1.0 live guides (see Japanese page for details).",
+            "source": "https://www.poe-vault.com/poe2/druid/shaman/spell-totems-leveling-guide?ref=arpgcentral.com"
+          }
+        },
+        "note": "Operation is moderate, but the totem form starts at the Lv52 switch with respec gold and gear conditions. SSF fit and safe play are unconfirmed.",
+        "score": 2
+      },
+      "damage": {
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "A tier and ladder mainstream (Sunder 43%), but the endgame final form is awaiting updates, so conservative. Bear-form variants also hold about 25%.",
+        "quote": "A Tier",
+        "score": 3,
+        "source": "https://poe2-build-navi-jp.github.io/ascendancies/",
+        "sourceName": "アセンダンシー一覧（Tier合意）"
+      },
+      "defense": {
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "Reactive Growth elemental reduction and indirect totem attacks; final-form durability unconfirmed.",
+        "quote": "A Tier",
+        "score": 3,
+        "source": "https://poe2db.tw/jp/Shaman",
+        "sourceName": "PoE2DB日本語版: シャーマン"
+      },
+      "mapping": {
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "Map setup confirmed, but backing extends only to around Lv90, so conservative.",
+        "quote": "Sunder 43%",
+        "score": 3,
+        "source": "https://poe2.mgn.gg/most-popular-builds-for-each-ascendancy-as-of-dec-14-2026",
+        "sourceName": "poe2.mgn.gg ラダー集計"
+      },
+      "boss": {
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-15",
+        "note": "Bonestorm while leveling, totems after the switch; endgame boss results unconfirmed, so conservative.",
+        "quote": "A Tier",
+        "score": 3,
+        "source": "https://www.arpgcentral.com/poeguy-path-of-exile-2-ancestral-warrior-totem-shaman/",
+        "sourceName": "ARPG Central: Ancestral Warrior Totem Shaman"
+      }
+    },
+    "reviewedFacts": {
+      "difficulty": "Medium (preparation needed for the Lv52 switch)",
+      "operation": "Light to medium (totem placement focused)",
+      "gearDependence": "Depends on meeting the switch gear conditions",
+      "source": "https://www.poe-vault.com/poe2/druid/shaman/spell-totems-leveling-guide?ref=arpgcentral.com",
+      "checkedAt": "2026-12-15"
+    },
+    "changeHistory": [
+      {
+        "date": "2026-12-15",
+        "summary": "Added from overseas live guides and ladder aggregates; ranges awaiting final-form updates are marked."
+      }
+    ]
+  },
+  "related": [
+    {
+      "id": "druid-frostbolt-comet-oracle",
+      "name": "Frostbolt + Comet Oracle",
+      "classSlug": "druid",
+      "slug": "frostbolt-comet-oracle"
+    },
+    {
+      "id": "druid-plant-oracle",
+      "name": "Plant Oracle",
+      "classSlug": "druid",
+      "slug": "plant-oracle"
+    },
+    {
+      "id": "druid-grim-pillars-oracle",
+      "name": "Grim Pillars (Spell Totem) Oracle",
+      "classSlug": "druid",
+      "slug": "grim-pillars-oracle"
+    }
+  ]
+}
