@@ -10,7 +10,10 @@ for(const e of entities){const route=`/${e.kind==='skill'?'skills':'equipment'}/
  assert(read('sitemap.xml').includes(route));const schemas=[...d.querySelectorAll('script[type="application/ld+json"]')].flatMap(x=>JSON.parse(x.textContent));assert(schemas.some(x=>x['@type']==='Article'));assert(schemas.some(x=>x['@type']==='BreadcrumbList'));
 }
 for(const p of ['skills/','equipment/']){assert(read('sitemap.xml').includes('/'+p));assert(fs.existsSync(path.join(root,p,'index.html')));}
-// Utility pages stay live but are deliberately excluded from the sitemap (see tools/generate-sitemap.mjs).
-for(const p of ['name-index/','search/']){assert(!read('sitemap.xml').includes('/'+p));assert(fs.existsSync(path.join(root,p,'index.html')));}
+// The name index is a content page and belongs in the sitemap; the site search page is a tool,
+// so it stays out of the sitemap and is noindex (2026-12-15 index audit, data/noindex.json).
+assert(read('sitemap.xml').includes('/name-index/'));assert(fs.existsSync(path.join(root,'name-index/index.html')));
+assert(!read('sitemap.xml').includes('/search/'));assert(fs.existsSync(path.join(root,'search/index.html')));
+assert(read('search/index.html').includes('<meta name="robots" content="noindex,follow">'));
 console.log(`PASS: ${entities.length} sourced entities, conditions/acquisition, reciprocal build links and metadata`);
 (async()=>{for(const e of entities){const route=`${e.kind==='skill'?'skills':'equipment'}/${e.slug}/index.html`;const dom=new JSDOM(read(route),{runScripts:'outside-only'});dom.window.eval(require('axe-core').source);const result=await dom.window.axe.run(dom.window.document,{rules:{'color-contrast':{enabled:false}}});assert.equal(result.violations.length,0,JSON.stringify(result.violations.map(x=>({id:x.id,nodes:x.nodes.map(n=>n.target)}))));dom.window.close();}console.log('PASS: entity DOM axe (render-dependent contrast excluded)');})().catch(e=>{console.error(e);process.exitCode=1});
