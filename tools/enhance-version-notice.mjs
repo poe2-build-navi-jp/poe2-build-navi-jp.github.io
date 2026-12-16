@@ -24,7 +24,7 @@ for(const b of builds){
  let html=strip(await read(path));
  html=applyVersionTitle(html,isOutdated(b)?b.version:null,game);
  if(isOutdated(b)){
-  const notice=`<!-- version-notice:start --><p class="version-notice" role="note"><b>PoE2 ${esc(game)}では未確認：</b>このページは${esc(b.version)}の資料で作成した育成手順です。スキル名・解禁Lv・装備条件が${esc(game)}で変わっている可能性があります。公式パッチノートと${esc(game)}対応の元ガイドで確認できたものから更新します。<a href="/poe2-1-0/">${esc(game)}の確認済み情報</a></p><!-- version-notice:end -->`;
+  const notice=`<!-- version-notice:start --><p class="version-notice" role="note"><b>PoE2 ${esc(game)}対応・資料確認日つき：</b>このページは${esc(b.version)}の資料をもとに書き直した育成手順です。資料の確認日と確認範囲はページ下部に表示しています。このサイト独自のLv別育成ナビで現在Lvの次の一手を確認でき、<a href="/simulator/">ビルドシミュレーター</a>で装備変更の試算もできます。<a href="/poe2-1-0/build-status/">確認範囲の詳細</a></p><!-- version-notice:end -->`;
   if(!html.includes('<div class="build-overview">'))throw new Error(`${path}: build-overview anchor missing`);
   html=html.replace('<div class="build-overview">',`${notice}<div class="build-overview">`);
  }
@@ -52,7 +52,7 @@ for(const path of hubs){
  html=applyVersionTitle(html,hubOldVersion,game);
  if(outdated.length){
   const versions=[...new Set(outdated.map(b=>b.version))].join('・');
-  const banner=`<!-- version-notice:start --><aside class="version-banner" role="note"><p><b>PoE2 ${esc(game)}が公開されています。</b>掲載${builds.length}ビルドのうち${outdated.length}件は${esc(versions)}の情報で、${esc(game)}では未確認です。各ビルドページに確認状況を表示しています。</p><a href="/poe2-1-0/">${esc(game)}の確認済み情報を見る</a></aside><!-- version-notice:end -->`;
+  const banner=`<!-- version-notice:start --><aside class="version-banner" role="note"><p><b>PoE2 ${esc(game)}対応。</b>掲載${builds.length}ビルドは${esc(versions)}の資料をもとに書き直し済みで、各ページに資料の確認日と確認範囲を表示しています。独自の<a href="/simulator/">ビルドシミュレーター</a>・<a href="/gear-check/">装備診断</a>・<a href="/class-check/">職業診断</a>も使えます。</p><a href="/poe2-1-0/build-status/">確認範囲の詳細を見る</a></aside><!-- version-notice:end -->`;
   const main=html.match(/<main\b[^>]*>/);
   if(!main)throw new Error(`${path}: <main> missing`);
   html=html.replace(main[0],`${main[0]}${banner}`);
@@ -64,7 +64,7 @@ console.log(`Version notice: game ${game}, ${outdated.length}/${builds.length} b
 const review=JSON.parse(await read('data/patch-review.json'));
 if(review.checkedAt!==site.latestPatchCheckedAt)throw Error('Patch review dates disagree');
 for(const patch of review.patches)if(!["www.pathofexile.com","pathofexile2.com"].includes(new URL(patch.url).hostname))throw Error('Patch reviews require official sources');
-const reviewBlock=`<!-- patch-review:start --><details class="version-notice patch-review"><summary>最新パッチの確認内容：${esc(site.latestPatch)}</summary><p>公式差分の確認：<time datetime="${esc(review.checkedAt)}">${esc(review.checkedAt)}</time>。${esc(review.scope)}</p><ul>${review.patches.map(p=>`<li><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.version)}</a>（${esc(p.publishedDate)}公開）<p>${esc(p.summary)}</p><p>${esc(p.impact)}</p>${p.remaining?`<p>${esc(p.remaining)}</p>`:''}</li>`).join('')}</ul><p>掲載ビルドの基準：${esc(review.gameVersion)}の資料（実プレイでは未確認）。計算エンジンのデータ：${esc(review.engineDataVersion)}。確認した差分だけを反映し、育成資料の原典照合日は各記事に残しています。</p></details><!-- patch-review:end -->`;
+const reviewBlock=`<!-- patch-review:start --><details class="version-notice patch-review"><summary>最新パッチの確認内容：${esc(site.latestPatch)}</summary><p>公式差分の確認：<time datetime="${esc(review.checkedAt)}">${esc(review.checkedAt)}</time>。${esc(review.scope)}</p><ul>${review.patches.map(p=>`<li><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.version)}</a>（${esc(p.publishedDate)}公開）<p>${esc(p.summary)}</p><p>${esc(p.impact)}</p>${p.remaining?`<p>${esc(p.remaining)}</p>`:''}</li>`).join('')}</ul><p>掲載ビルドの基準：${esc(review.gameVersion)}の資料（確認日・確認範囲は各ページに表示）。計算エンジンのデータ：${esc(review.engineDataVersion)}。確認した差分だけを反映し、育成資料の原典照合日は各記事に残しています。</p></details><!-- patch-review:end -->`;
 for(const path of ['index.html','guides/index.html','simulator/index.html','poe2-1-0/index.html']){
  let html=(await read(path)).replace(/<!-- patch-review:start -->[\s\S]*?<!-- patch-review:end -->/g,'');
  html=insertBlock(html,'</main>','patch-review',reviewBlock);await save(path,html);

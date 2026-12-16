@@ -114,6 +114,8 @@ home = home
   .replace(/<p id="home-build-routes">[\s\S]*?<\/p>/g, "")
   .replace(/<p class="home-lang-switch">[\s\S]*?<\/p>/g, "")
   .replace(/(<section class="hero hero-focused"[\s\S]*?<p class="lead">[\s\S]*?<\/p>)/, `$1<p id="home-build-routes"><a href="/builds/">全${builds.length}ビルドを職業・条件で比較</a> ／ <a href="/best-builds/">最強ビルドを探すなら：周回・ボス・防御の目的別候補</a> ／ 新クラス：<a href="/classes/shadow/">シャドウ</a>・<a href="/classes/duelist/">デュエリスト</a></p>`);
+home = home.replace(/<p id="home-unique-tools">[\s\S]*?<\/p>/g, "");
+home = home.replace(/(<p id="home-build-routes">[\s\S]*?<\/p>)/, `$1<p id="home-unique-tools">このサイト独自の道具：<a href="/simulator/">ビルドシミュレーター</a>（装備変更の試算）／<a href="/gear-check/">装備診断</a>／<a href="/class-check/">職業診断</a>／<a href="/rating-criteria/">評価基準の公開</a></p>`);
 home = home.replace(/(<p id="home-build-routes">[\s\S]*?<\/p>)/, `$1<p class="home-lang-switch"><a class="button-secondary" href="/en/builds/" hreflang="en" lang="en">🌐 English — Build Guides</a></p>`);
 // enhance-build-ux moves the resume section right after the quick picks, so the hero pattern above
 // no longer matches on a regenerated page; refresh the quick picks on their own.

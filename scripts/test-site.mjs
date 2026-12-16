@@ -446,6 +446,13 @@ for (const build of builds) {
   const enPage = await read(`en/builds/${build.classSlug}/${build.slug}/index.html`);
   assert(enPage.includes('class="version-notice"') === outdated, `${build.id}: English version notice must appear only when build version ${build.version} != game ${site.gameVersion} (run node tools/generate-build-pages-english.mjs)`);
 }
+for (const build of builds) {
+  const ja = await read(`builds/${build.classSlug}/${build.slug}/index.html`);
+  const en = await read(`en/builds/${build.classSlug}/${build.slug}/index.html`);
+  for (const [html, label] of [[ja, build.id], [en, `en ${build.id}`]])
+    for (const lang of ["ja", "en", "x-default"])
+      assert(html.includes(`hreflang="${lang}"`), `${label}: hreflang ${lang} missing`);
+}
 assert(index.includes('class="version-banner"') === builds.some((build) => build.version !== site.gameVersion), "homepage version banner out of sync with site.gameVersion");
 const enIndex = await read("en/builds/index.html");
 assert(enIndex.includes('class="version-banner"') === builds.some((build) => build.version !== site.gameVersion), "English builds list version banner out of sync with site.gameVersion");
