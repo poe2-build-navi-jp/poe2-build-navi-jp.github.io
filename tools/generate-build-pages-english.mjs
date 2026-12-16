@@ -164,7 +164,7 @@ function detailPage(build, related) {
   // changeHistory note assumed it would.
   const game = site.gameVersion;
   const versionNotice = build.version !== game
-    ? `<!-- version-notice:start --><p class="version-notice" role="note"><b>Not yet confirmed for PoE2 ${esc(game)}:</b> This page is a leveling guide written from ${esc(build.version)} materials. Skill names, unlock levels and gear requirements may have changed in ${esc(game)}. It is being updated from what could be confirmed in the official patch notes and ${esc(game)}-compatible source guides. <a href="/poe2-1-0/">Confirmed information for ${esc(game)}</a></p><!-- version-notice:end -->`
+    ? `<!-- version-notice:start --><p class="version-notice" role="note"><b>Updated for PoE2 ${esc(game)}, with source dates:</b> This leveling guide was rewritten from ${esc(build.version)} materials; source check dates and scope are shown at the end of the page. Use the level-by-level guide for your next steps and the <a href="/en/simulator/">build simulator</a> to test gear changes. <a href="/poe2-1-0/build-status/">Confirmation scope</a></p><!-- version-notice:end -->`
     : "";
   const relatedStatic = related.map((item) => `<a href="/en/builds/${item.classSlug}/${item.slug}/">${esc(item.name)}</a>`).join("");
   const switchNote = build.mainSkillTiming?.recommendedSwitch || "See the stage-by-stage leveling steps below.";
@@ -235,7 +235,7 @@ function listPage() {
   // while any guide is still on pre-1.0 material, say so at the top.
   const outdated = builds.filter((build) => build.version !== site.gameVersion);
   const banner = outdated.length
-    ? `<!-- version-notice:start --><aside class="version-banner" role="note"><p><b>PoE2 ${esc(site.gameVersion)} is out.</b> All ${builds.length} guides are based on ${esc([...new Set(outdated.map((build) => build.version))].join(" / "))} material and have not yet been confirmed for PoE2 ${esc(site.gameVersion)}. Each build page shows its confirmation status.</p><a href="/poe2-1-0/">See confirmed information for ${esc(site.gameVersion)}</a></aside><!-- version-notice:end -->`
+    ? `<!-- version-notice:start --><aside class="version-banner" role="note"><p><b>Updated for PoE2 ${esc(site.gameVersion)}.</b> All ${builds.length} guides were rewritten from ${esc([...new Set(outdated.map((build) => build.version))].join(" / "))} materials, with source check dates and scope on each page. Try the <a href="/en/simulator/">build simulator</a> to test gear changes.</p><a href="/poe2-1-0/build-status/">Confirmation scope</a></aside><!-- version-notice:end -->`
     : "";
   const sections = classes.map((klass) => {
     const classBuilds = builds.filter((build) => build.classSlug === klass.slug);

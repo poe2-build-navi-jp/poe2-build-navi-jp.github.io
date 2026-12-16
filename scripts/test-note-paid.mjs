@@ -33,7 +33,7 @@ for(const e of entries){
    assert(trouble[0].includes(`href="${l.href}"`)&&trouble[0].includes(l.linkText),`${e.path}: trouble box matches data (${l.href})`);
   const card=main.indexOf('<section class="trouble-card"');
   assert(card!==-1&&main.indexOf(trouble[0])>card,`${e.path}: trouble box sits after the 困ったとき section`);
-  assert(main.indexOf(blocks[0])<main.indexOf(trouble[0]),`${e.path}: top box comes before the trouble box`);
+  assert(e.placement==='end'?main.indexOf(trouble[0])<main.indexOf(blocks[0]):main.indexOf(blocks[0])<main.indexOf(trouble[0]),`${e.path}: note box order matches placement`);
  }else{
   assert.equal(trouble.length,0,`${e.path}: no trouble note box without data`);
  }
@@ -46,4 +46,4 @@ try{
  for(let i=0;i<2;i++)execFileSync('node',[join(tmp,'tools/enhance-note-links.mjs')],{cwd:tmp,stdio:'ignore'});
  for(const e of entries)assert.equal(await readFile(join(tmp,'.'+e.path,'index.html'),'utf8'),await readFile(join(root,'.'+e.path,'index.html'),'utf8'),`${e.path}: rerun is stable`);
 }finally{await rm(tmp,{recursive:true,force:true});}
-console.log(`PASS: ${entries.length} note boxes come from data, sit right after the hero (or their placement), run before page dates and are stable on rebuild.`);
+console.log(`PASS: ${entries.length} note boxes come from data, sit at their placement (build pages at the end), run before page dates and are stable on rebuild.`);
