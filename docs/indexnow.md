@@ -6,6 +6,8 @@ The root text file named by `KEY_FILE` in `scripts/indexnow-content.mjs` is this
 
 ## Current selection
 
+`docs/indexnow/2026-12-18h-revenue-cta-changes.json` is the plan for the revenue CTA update (CTA measurement, mobile sticky CTA on build pages, purchase guide, diagnosis-matched paid article, revisit box): 67 canonical pages changed from `8f7dd727` to `f88ab921`. Submission happens after the production deployment of the merge commit is verified, reusing the receipts in `~/workspace/poe2-indexnow-state/receipts.json`.
+
 `docs/indexnow/2026-12-16r-storm-wave-invoker-changes.json` is the consolidated plan for the storm-wave-invoker update (40 builds): the unsent 2026-12-15q plan (154 URLs), the 2026-12-16a note-links plan (9 URLs) and the pages changed by the 40-build commit, deduplicated to 158 URLs from `bdfda293` to the content commit (3 changed pages outside the sitemap — `/community/`, `/en/community/`, `/search/` — are excluded). The q and 2026-12-16a plans are superseded by this plan and must not be sent separately. Submission happens after the production deployment of the merge commit is verified, reusing the receipts in `~/workspace/poe2-indexnow-state/receipts.json`.
 `docs/indexnow/2026-12-16a-note-links-9builds-changes.json` is the plan for the note paid-article funnel update for the 9 new builds: 9 canonical build pages changed from `34f7cf06` to `879b25a4`. Submission happens after the production deployment of the merge commit is verified, reusing the receipts in `~/workspace/poe2-indexnow-state/receipts.json`. The earlier 2026-12-15q consolidated plan remains unsent and must not be sent separately from its own instructions.
 
