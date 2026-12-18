@@ -71,7 +71,7 @@
   },
   {
     "module": "",
-    "from": "${templateRoute.source.character} · Lv${templateRoute.source.level} · ${templateRoute.source.verifiedAt.slice(0,10)} checked.${templateRoute.source.level<100?'First in the list: Lv100 below target.Lv100: the completed setup is unverified.':''}The allocation order is not published. Individual jewel effects are not included.",
+    "from": "${templateRoute.source.character} · Lv${templateRoute.source.level} · ${templateRoute.source.verifiedAt.slice(0,10)} checked.${templateRoute.source.level<100?'First in the list: Lv100 below target.Lv100: the completed setup is being compiled from guides.':''}The allocation order is not published. Individual jewel effects are not included.",
     "to": "${templateRoute.source.character} · Lv${templateRoute.source.level} · Checked ${templateRoute.source.verifiedAt.slice(0,10)}. ${templateRoute.source.level<100?'This reference character is below Lv100; its completed Lv100 setup is unverified. ':''}The allocation order is not published. Individual jewel effects are not included."
   },
   {
@@ -91,13 +91,13 @@
   },
   {
     "module": "",
-    "from": "Kill setup Lv is unverified. This input is a hypothetical Lv. The pictured kill’s Lv is not represented by these estimates.",
-    "to": "The character level used for the recorded kill is unverified. This level is a hypothetical calculation input, not evidence of the level in the screenshot."
+    "from": "Kill setup Lv is not in the sources. This input is a hypothetical Lv. The pictured kill’s Lv is not represented by these estimates.",
+    "to": "The character level used for the recorded kill is not in the sources. This level is a hypothetical calculation input, not evidence of the level in the screenshot."
   },
   {
     "module": "",
-    "from": "${!example.level?' (estimate; kill setup Lvunverified)':''} / Equipment${itemCount} points / Normal passives${normalCount} points / ${saved.request.socket_groups.length?'Main gemLv'+saved.request.socket_groups[0].gems[0].level:'No skill or support configured'}",
-    "to": "${!example.level?' (estimate; level at kill unverified)':''} / ${itemCount} equipment pieces / ${normalCount} normal passives / ${saved.request.socket_groups.length?'Main gem Lv'+saved.request.socket_groups[0].gems[0].level:'No skill or support configured'}"
+    "from": "${!example.level?' (estimate; kill setup Lvnot in sources)':''} / Equipment${itemCount} points / Normal passives${normalCount} points / ${saved.request.socket_groups.length?'Main gemLv'+saved.request.socket_groups[0].gems[0].level:'No skill or support configured'}",
+    "to": "${!example.level?' (estimate; level at kill not in sources)':''} / ${itemCount} equipment pieces / ${normalCount} normal passives / ${saved.request.socket_groups.length?'Main gem Lv'+saved.request.socket_groups[0].gems[0].level:'No skill or support configured'}"
   },
   {
     "module": "",
@@ -226,7 +226,7 @@
   },
   {
     "module": "",
-    "from": "Shared A/BViewing comparison",
+    "from": "Shared A/B comparison",
     "to": "Viewing a shared A/B comparison"
   },
   {

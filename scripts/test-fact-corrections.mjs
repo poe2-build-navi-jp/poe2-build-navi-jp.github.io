@@ -54,7 +54,7 @@ assert.doesNotMatch(JSON.stringify(league),/およそ4か月ごと|Early Access 
 assert.match(league.sections[0].bullets[2],/Forbidden Rites.*終了.*Conquerors of Wraeclast/);
 for(const slug of ['league-starter','ssf']) {
  const example=dictionary.find(x=>x.slug===slug).buildExamples.find(x=>x.id==='mercenary-grenade-gemling');
- assert.match(example.text,/未確認/);
+ assert.match(example.text,/資料に基づ/);
 }
 const sandExample=dictionary.find(x=>x.slug==='ascendancy').buildExamples.find(x=>x.id==='sorceress-sand-fire');
 assert.match(sandExample.text,/最初.*ケラリ.*Lv40.*2回目.*ルザン/);

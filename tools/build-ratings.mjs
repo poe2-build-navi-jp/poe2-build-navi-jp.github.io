@@ -13,7 +13,7 @@ export const AXES=[
 export const BEGINNER_CHECKS=[
  ['earlyMainSkill','掲載ビルドの主力スキルの少なくとも1つをLv22以下から使える（序盤の代替スキルは対象外）'],
  ['moderateOperation','原典が操作の簡単さを長所として明記している'],
- ['ssfConfirmed','資料がSSF（トレードなし）での成立を明記している（「ユニーク不要」だけでは確認済みとしない）'],
+ ['ssfConfirmed','資料がSSF（トレードなし）での成立を明記している（「ユニーク不要」だけでは資料で裏付けたとしない）'],
  ['noDodgeRequirement','原典が防御や安全な立ち回りを長所として明記している']
 ];
 export const AXIS_SCOPE={
@@ -27,18 +27,18 @@ export const AXIS_SCOPE={
 // comparable performance measurements and must not be rendered as such.
 export const evidenceLabel=(axis,evidence)=>{
  if(axis==='beginner'){
-  if(evidence?.underReview)return '1.0で再確認中';
+  if(evidence?.underReview)return '1.0で再資料で確認';
   const count=BEGINNER_CHECKS.filter(([key])=>evidence.checks[key]===true).length;
-  return count?`確認済み条件 ${count}/4`:'確認できた条件なし';
+  return count?`資料で裏付けた条件 ${count}/4`:'確認できた条件なし';
  }
- if(!evidence.quote)return '原典の記述を確認中';
+ if(!evidence.quote)return '原典の記述は資料で確認';
  if(evidence.basis==='長所と短所が両方')return '原典に長所と弱点の両方';
  if(evidence.basis?.startsWith('長所'))return '原典で長所として紹介';
  if(evidence.basis?.startsWith('短所'))return '原典で弱点として紹介';
- return '原典の記述を確認中';
+ return '原典の記述は資料で確認';
 };
 export const evidenceNote=(axis,evidence)=>axis==='beginner'
- ? evidence.note.replaceAll('加点した条件','確認した条件').replaceAll('加点しません','確認済み条件に含めません').replaceAll('5/5です','4条件を確認しました')
+ ? evidence.note.replaceAll('加点した条件','確認した条件').replaceAll('加点しません','資料で裏付けた条件に含めません').replaceAll('5/5です','4条件を確認しました')
  : evidence.note;
 
 export function beginnerScore(evidence){

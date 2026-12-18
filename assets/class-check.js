@@ -30,7 +30,7 @@ form.addEventListener("submit", async (event) => {
     const card=document.createElement("article"); card.className="quiz-result-card";
     const title=document.createElement("h3"); title.textContent=item.name;
     const why=document.createElement("p"); why.textContent=`理由：${reasons.join("・") || item.tagline}`;
-    const build=document.createElement("p"); build.textContent=`掲載ビルド：${builds.map(x=>x.name).join("、") || "確認中"}`;
+    const build=document.createElement("p"); build.textContent=`掲載ビルド：${builds.map(x=>x.name).join("、") || "資料で整理中"}`;
     const link=document.createElement("a"); link.className="button"; link.href=`/classes/${item.slug}/`; link.textContent="この職業のおすすめビルドを見る";
     card.append(title,why,build,link); cards.append(card);
   });

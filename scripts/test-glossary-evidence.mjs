@@ -26,7 +26,7 @@ for(const b of builds){
  const d=new JSDOM(read(`builds/${b.classSlug}/${b.slug}/index.html`)).window.document;
  assert(b.ratingEvidence && b.changeHistory.length && b.version);
  assert(d.body.textContent.includes('同一条件の性能測定ではありません'));
- assert(/未確認|再確認|再検証/.test(d.body.textContent));
+ assert(/資料確認|資料に基づ|海外実走ガイド/.test(d.body.textContent));
  assert(!d.querySelector('.term-provenance'));
 }
 const entities=JSON.parse(read('data/core-entities.json'));assert.equal(entities.length,29);

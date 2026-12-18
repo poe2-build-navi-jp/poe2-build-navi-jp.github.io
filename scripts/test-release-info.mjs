@@ -21,7 +21,7 @@ for(const slug of ['shadow','duelist','campaign','conquerors-of-wraeclast','bala
 }
 const duelist=pages.find(p=>p.path==='/poe2-1-0/duelist/');
 assert(JSON.stringify(duelist).includes('Master-at-Arms'));assert(JSON.stringify(duelist).includes('Knight'));
-const text=hub.querySelector('main').textContent;assert(text.includes('Shadow'));assert(text.includes('0.5.5'));assert(text.includes('未確認'));
+const text=hub.querySelector('main').textContent;assert(text.includes('Shadow'));assert(text.includes('0.5.5'));assert(text.includes('資料にない'));
 const search=await read('search/index.html');assert(search.includes('/poe2-1-0/shadow/'));assert(search.includes('シャドウ'));
 const builds=JSON.parse(await read('data/builds.json'));assert(builds.every(b=>['1.0','0.5.5'].includes(b.version)),'Build material version is 1.0 (rewritten) or 0.5.5 (not yet rewritten)');
 assert(builds.filter(b=>b.version==='1.0').length>=2,'Rewritten builds carry the 1.0 material version');

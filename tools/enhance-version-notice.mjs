@@ -2,7 +2,7 @@
 // (`data/site.json` gameVersion). While they match, this removes every notice (no-op).
 // On a major release, set gameVersion (e.g. "1.0") and rerun: each unverified build page
 // gets a notice and hub pages get a banner. Titles that name the old version switch to
-// "…【1.0対応確認中】" (see version-title.mjs); rankings are not touched.
+// "…【1.0対応資料で確認】" (see version-title.mjs); rankings are not touched.
 import {readFile,writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {esc} from './build-facts.mjs';

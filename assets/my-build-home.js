@@ -46,7 +46,7 @@ export function installMyBuildHome(document){
    const values=make('dl',undefined,'my-build-goal-counts');
    for(const [label,value]of [[t('ジェム','Gems'),summary.gems],[t('パッシブ','Passives'),summary.passives],[t('装備','Gear'),summary.equipment]]){const cell=make('div');cell.append(make('dt',label),make('dd',value===null?'—':String(value)));values.append(cell);}
    goalBox.replaceChildren(heading,make('p',t(`現在 Lv${summary.current} → 目標 Lv${summary.target}`,`Current Lv${summary.current} → target Lv${summary.target}`),'my-build-help'),values);
-   if(summary.unverified)goalBox.append(make('p',t('未確認の項目あり。詳しい条件は目標画面で確認できます。','Some entries are unverified. Review the details on the target screen.'),'my-build-help'));
+   if(summary.unverified)goalBox.append(make('p',t('資料にない項目あり。詳しい条件は目標画面で確認できます。','Some entries are unverified. Review the details on the target screen.'),'my-build-help'));
    else if(!summary.gems&&!summary.passives&&!summary.equipment&&summary.current>=summary.target)goalBox.append(make('p',t('設定した目標の項目は一致しています。','The configured target entries match.'),'my-build-match'));
   }catch{if(token===sequence){message(goalBox,t('目標の残りを確認できません。保存内容はそのままで、目標画面から確認できます。','Could not check the target. Your saves are intact; open the target screen to review it.'));retry.hidden=false;}}
  }

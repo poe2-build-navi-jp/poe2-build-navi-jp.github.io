@@ -9,7 +9,7 @@ const clone = value => structuredClone(value);
 const libraryEvent=(type,detail=null)=>window.dispatchEvent(new window.CustomEvent('poe2:'+type,{detail}));
 const [presets,exampleData] = await loadCatalogs();
 let localization={names:{}},equipmentCatalog,routeCatalog,passiveIcons,editorCatalogPromise;
-async function loadCatalogs(){for(;;){try{return await Promise.all(['/data/simulator-presets.json?v=f5b0e100fa','/data/simulator-examples.json?v=f7ef503a6e'].map(async url => {
+async function loadCatalogs(){for(;;){try{return await Promise.all(['/data/simulator-presets.json?v=158a07511b','/data/simulator-examples.json?v=b5d0f040c3'].map(async url => {
  const r=await fetch(url);if(!r.ok)throw Error('ビルド一覧を読み込めません。再試行してください。');return r.json();
 }));}catch(error){$('sim-catalog-error').hidden=false;$('sim-catalog-message').textContent=error.message;await new Promise(resolve=>{$('sim-catalog-retry').onclick=resolve;});$('sim-catalog-error').hidden=true;}}}
 const trackSim=(name,extra={})=>{if(typeof window.gtag==='function')window.gtag('event',name,{page_path:location.pathname,...(selectedPreset?{build_id:selectedPreset.id}:{}),...extra});};
@@ -107,7 +107,7 @@ function showError(error){const message=error.message || String(error);$('sim-er
 function clearError(){$('sim-engine-retry').hidden=true;$('sim-error').hidden=true;$('sim-error').textContent='';$('sim-tree-error').hidden=true;$('sim-tree-error-message').textContent='';}
 function save(options={}) {
  if(!plan)return;
- if(sharedReadOnly){$('sim-save-status').textContent='共有構成を確認中（未保存）';$('sim-tree-save-state').textContent='共有構成を確認中（未保存）';return true;}
+ if(sharedReadOnly){$('sim-save-status').textContent='共有構成を表示中（未保存）';$('sim-tree-save-state').textContent='共有構成を表示中（未保存）';return true;}
  try{localStorage.setItem(`poe2-simulator:v1:${selectedPreset.id}`,JSON.stringify(makeSave(selectedPreset.id,plan.request,plan.questPoints,plan.notes,plan.equipmentDrafts || {},plan.weaponSets || null,plan.origin || null)));$('sim-save-status').textContent='この端末に保存済み';$('sim-tree-save-state').textContent='この端末に保存済み';if(options.track)trackSim('simulator_save',{method:'device'});return true;}
  catch{$('sim-save-status').textContent='端末保存ができません。保存ファイルを使ってください。';$('sim-tree-save-state').textContent=$('sim-save-status').textContent;return false;}
 }
@@ -396,7 +396,7 @@ function updateTemplate(){
  const step=templateRoute?.steps[templateStep];$('sim-tree-svg').classList.toggle('has-template',templateVisible&&!!step);templateNodes=new Set(step?[templateRoute.root,...(step.starts || []),...step.nodes]:[]);templateEdges=new Set();
  for(const edge of treeConnections)if(templateNodes.has(edge.from)&&templateNodes.has(edge.to))templateEdges.add([edge.from,edge.to].sort((a,b)=>a-b).join(':'));
  $('sim-tree-reference').textContent=templateRoute?`NINJA Lv${templateRoute.source.level}`:'NINJA未設定';
- if(templateRoute)$('sim-template-provenance').textContent=`${templateRoute.source.character} · Lv${templateRoute.source.level} · ${templateRoute.source.verifiedAt.slice(0,10)}確認。${templateRoute.source.level<100?'一覧先頭はLv100未満です。Lv100の完成形は未確認です。':''}取得順は公開されていません。ジュエルの個別効果は含みません。`;
+ if(templateRoute)$('sim-template-provenance').textContent=`${templateRoute.source.character} · Lv${templateRoute.source.level} · ${templateRoute.source.verifiedAt.slice(0,10)}確認。${templateRoute.source.level<100?'一覧先頭はLv100未満です。Lv100の完成形は資料で整理中です。':''}取得順は公開されていません。ジュエルの個別効果は含みません。`;
  for(const[id,node]of renderedNodes)node.setAttribute('class',nodeClasses(id));for(const line of renderedEdges.values())line.classList.toggle('template',templateVisible&&templateEdges.has([+line.dataset.from,+line.dataset.to].sort((a,b)=>a-b).join(':')));
  try{localStorage.setItem(`poe2-template:v1:${selectedPreset.id}`,JSON.stringify({step:templateStep,visible:templateVisible}));}catch{}renderTemplateSummary();
 }
@@ -557,7 +557,7 @@ function renderResume(){
 function capturePlan(){const saved=makeSave(selectedPreset.id,plan.request,plan.questPoints,plan.notes,plan.equipmentDrafts||{},plan.weaponSets||null,plan.origin||null);if(catalog?.runtime)saved.calculation={engine:catalog.runtime.release,dataVersion:catalog.runtime.dataVersion,guideRevision:selectedPreset.contentRevision};return saved;}
 function renderOrigin(){
  const example=examples.find(e=>e.id===plan?.origin?.id&&e.preset===selectedPreset?.id),box=$('sim-plan-origin');box.hidden=!example;
- if(example)box.innerHTML=`<b>この構成の出発点：${esc(example.title)}</b><p>${esc(example.kind==='record'?'記事の確認済み装備をもとにした試算です。未確認の設定は空欄、武器セットは計算用の仮配置です。':example.verification?.inputComplete?example.description:'数値比較用の仮装備を含む操作サンプルです。')} 編集内容は自分の設定です。</p><a href="${esc(example.source.href)}">出典・確認範囲を見る</a>`;
+ if(example)box.innerHTML=`<b>この構成の出発点：${esc(example.title)}</b><p>${esc(example.kind==='record'?'記事の掲載装備をもとにした試算です。資料にない設定は空欄、武器セットは計算用の仮配置です。':example.verification?.inputComplete?example.description:'数値比較用の仮装備を含む操作サンプルです。')} 編集内容は自分の設定です。</p><a href="${esc(example.source.href)}">出典・確認範囲を見る</a>`;
 }
 function renderWorkspace(selectedId=$('sim-plan-select').value){
  let error=null;
@@ -596,7 +596,7 @@ function renderExampleOptions(){
 function setExampleConditions(){
  const example=examples.find(e=>e.id===$('sim-example-select').value);if(!example)return;
  $('sim-example-level').value=example.level||plan.request.character.level;$('sim-example-level').readOnly=!!example.level;
- $('sim-example-level-help').textContent=example.level?`見本のLvは${example.level}です。取り込んだ後に編集できます。`:'撃破時のLvは未確認です。この入力は試算用のLvです。画像の撃破Lvを表すものではありません。';
+ $('sim-example-level-help').textContent=example.level?`見本のLvは${example.level}です。取り込んだ後に編集できます。`:'撃破時のLvは資料にありません。この入力は試算用のLvです。画像の撃破Lvを表すものではありません。';
  $('sim-example-weapon-label').hidden=example.kind!=='record';$('sim-example-weapon').value='1';
  examplePreview=null;++workspaceSequence;$('sim-example-apply').hidden=true;$('sim-example-preview-result').hidden=true;
 }
@@ -615,7 +615,7 @@ async function previewExample(){
  examplePreview={saved,example,version,edited};
  const itemCount=example.kind==='record'?example.itemCount:saved.request.items.length;
  const normalCount=saved.request.allocated_nodes.filter(id=>!treeNodes.get(id)?.ascendancy_id).length;
- box.innerHTML=`<h3>${esc(example.title)}</h3><p>${esc(example.description)}</p><p>Lv${saved.request.character.level}${!example.level?'（試算用・撃破Lv未確認）':''} / 装備${itemCount}点 / 通常パッシブ${normalCount}点 / ${saved.request.socket_groups.length?'主力ジェムLv'+saved.request.socket_groups[0].gems[0].level:'スキル・サポート未設定'}</p>${saved.request.socket_groups.length?`<p>${saved.request.socket_groups.flatMap(group=>group.gems.map(gem=>esc(label(catalog.gems.find(g=>g.skill_id===gem.skill_id)?.name||gem.skill_id))+' Lv'+gem.level)).join(' / ')}</p>`:''}<details><summary>計算の対応データと確認範囲</summary><p>計算エンジン ${esc(example.verification.engine)} / データ ${esc(example.verification.data)}で装備の読み込みを確認。試算は通常の敵で開始します。</p></details><ul>${example.omissions.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>${example.sourceItems?`<details><summary>取り込む装備と転記元</summary><ul>${example.sourceItems.map(i=>`<li><b>${esc(label(i.name))}</b><p>${esc(i.sourceText)}</p></li>`).join('')}</ul></details>`:''}<p>試算結果：最大ライフ ${number(statValue(calculated,'Life'),'Life')} / ES ${number(statValue(calculated,'EnergyShield'),'EnergyShield')} / 選択スキルのDPS ${displayStat(calculated,'CombinedDPS',saved.request)!==null?number(displayStat(calculated,'CombinedDPS',saved.request),'CombinedDPS'):'未設定'}</p><a href="${esc(example.source.href)}">${esc(example.source.label)}を確認</a><p>「この内容で試す」を押すと今の構成を退避して切り替えます。切替前に戻すこともできます。</p>`;
+ box.innerHTML=`<h3>${esc(example.title)}</h3><p>${esc(example.description)}</p><p>Lv${saved.request.character.level}${!example.level?'（試算用・撃破Lvは資料にない）':''} / 装備${itemCount}点 / 通常パッシブ${normalCount}点 / ${saved.request.socket_groups.length?'主力ジェムLv'+saved.request.socket_groups[0].gems[0].level:'スキル・サポート未設定'}</p>${saved.request.socket_groups.length?`<p>${saved.request.socket_groups.flatMap(group=>group.gems.map(gem=>esc(label(catalog.gems.find(g=>g.skill_id===gem.skill_id)?.name||gem.skill_id))+' Lv'+gem.level)).join(' / ')}</p>`:''}<details><summary>計算の対応データと確認範囲</summary><p>計算エンジン ${esc(example.verification.engine)} / データ ${esc(example.verification.data)}で装備の読み込みを確認。試算は通常の敵で開始します。</p></details><ul>${example.omissions.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>${example.sourceItems?`<details><summary>取り込む装備と転記元</summary><ul>${example.sourceItems.map(i=>`<li><b>${esc(label(i.name))}</b><p>${esc(i.sourceText)}</p></li>`).join('')}</ul></details>`:''}<p>試算結果：最大ライフ ${number(statValue(calculated,'Life'),'Life')} / ES ${number(statValue(calculated,'EnergyShield'),'EnergyShield')} / 選択スキルのDPS ${displayStat(calculated,'CombinedDPS',saved.request)!==null?number(displayStat(calculated,'CombinedDPS',saved.request),'CombinedDPS'):'未設定'}</p><a href="${esc(example.source.href)}">${esc(example.source.label)}を確認</a><p>「この内容で試す」を押すと今の構成を退避して切り替えます。切替前に戻すこともできます。</p>`;
  $('sim-example-apply').hidden=false;$('sim-example-status').textContent='まだ現在の構成・保存内容は変わっていません。';
 }
 async function applyWorkspaceSave(saved,{restore=false,readOnly=false,history=false}={}){
@@ -781,7 +781,7 @@ function warningsHtml(next,requirements,request=plan.request){
 }
 async function updateBuildWarnings(next,request){
  const token=++auditSequence,version=generation;
- $('sim-build-warnings').textContent='装備条件を確認中…';
+ $('sim-build-warnings').textContent='装備条件を表示中…';
  try{const requirements=await auditRequirements(clone(request));if(token!==auditSequence||version!==generation)return;$('sim-build-warnings').innerHTML=warningsHtml(next,requirements,request);}
  catch{if(token===auditSequence)$('sim-build-warnings').textContent='装備条件を確認できませんでした。ゲーム内表示を確認してください。';}
 }
@@ -1080,7 +1080,7 @@ async function openComparison(data,route,isExample=false){
  data=validateComparison(data);const preset=presets.find(p=>p.id===data.a.preset);
  if(!preset||data.a.request.character.class_name!==preset.class)throw Error('比較するビルドを確認できません。');
  await selectPreset(preset.id,{fromHistory:true,shared:data.a});if(route!==locationSequence||!result||selectedPreset?.id!==preset.id)return;
- incomingComparison=clone(data);renderWorkspace();$('sim-workspace').open=true;$('sim-imported-comparison').hidden=false;$('sim-imported-title').textContent=isExample?'装備交換の計算例を確認中':'共有されたA/B比較を確認中';
+ incomingComparison=clone(data);renderWorkspace();$('sim-workspace').open=true;$('sim-imported-comparison').hidden=false;$('sim-imported-title').textContent=isExample?'装備交換の計算例を表示中':'共有されたA/B比較を表示中';
  $('sim-compare-a').value='shared-a';$('sim-compare-b').value='shared-b';$('sim-compare-enemy').value=data.enemy;
  await compareNamedPlans();
 }

@@ -58,7 +58,7 @@ for (const candidate of comparison.candidates) {
 }
 assert(!best.body.textContent.includes('低資産・SSF'), 'SSF must not be labeled as budget');
 assert.match(best.querySelector('#best-budget').textContent, /取引を使わず/);
-assert.match(best.querySelector('#best-budget').textContent, /必要通貨額は未検証/);
+assert.match(best.querySelector('#best-budget').textContent, /必要通貨額は資料で裏付けが薄い/);
 assert.equal(best.querySelectorAll('.comparison-table tbody tr').length, builds.length);
 assert.equal(best.querySelectorAll('td[data-label="SSFの確認範囲"]').length, builds.length);
 const minionRow = [...best.querySelectorAll('.comparison-table tbody tr')].find(row => row.textContent.includes('スナイパーミニオン'));

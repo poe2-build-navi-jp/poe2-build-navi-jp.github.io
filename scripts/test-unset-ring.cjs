@@ -3,7 +3,7 @@ const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p
 const data=JSON.parse(read('data/core-entities.json')).find(e=>e.slug==='unset-ring');
 assert(data);assert.deepEqual(data.buildIds,[]);assert(data.title.includes('スキル枠'));
 const d=new JSDOM(read('equipment/unset-ring/index.html')).window.document,t=d.body.textContent;
-for(const s of ['レベル44','合計＋2','スピリット','サポート','毎秒最大ライフの5%','3%','未確認','Bursting Decay'])assert(t.includes(s),s);
+for(const s of ['レベル44','合計＋2','スピリット','サポート','毎秒最大ライフの5%','3%','特定の敵','Bursting Decay'])assert(t.includes(s),s);
 assert(!/統合された効率.{0,30}[+＋]3/.test(t));assert(!/基本.{0,10}9枠/.test(t));assert(!t.includes('Req56'));
 assert(d.body.classList.contains('guide-reading'));assert(d.querySelector('link[href*="guide-reading.css"]'));
 assert(d.querySelector('img[width="1920"][height="1080"][alt]'));

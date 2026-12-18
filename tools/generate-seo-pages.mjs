@@ -85,11 +85,11 @@ function buildStatus() {
   const done = listed.filter((build) => build.version === next);
   const waiting = listed.filter((build) => build.version !== next);
   const card = (build) => {
-    const state = build.version === next ? `${next}で確認済み（${build.updatedAt}）` : released ? `${next}では確認中` : `${next}公開後に確認`;
+    const state = build.version === next ? `${next}で資料で裏付けた（${build.updatedAt}）` : released ? `${next}では資料で確認` : `${next}公開後に確認`;
     return `<article><p>${esc(build.className)} / ${esc(build.ascendancy)}</p><h3>${esc(build.name)}</h3><span>作成時の版：${esc(build.version)}／${esc(state)}</span><a href="${buildUrl(build)}">ビルドを見る</a></article>`;
   };
-  const summary = `<p class="build-status-summary"><b>${next}で確認済み：${done.length} / ${listed.length}ビルド</b>${!released && !done.length ? `（${next}は未公開のため、確認済みのビルドはまだありません）` : ""}</p>`;
-  const doneHtml = done.length ? `<h3>${next}で確認済み</h3><div class="seo-build-list">${done.map(card).join("")}</div>` : "";
+  const summary = `<p class="build-status-summary"><b>${next}で資料で裏付けた：${done.length} / ${listed.length}ビルド</b>${!released && !done.length ? `（${next}は未公開のため、資料で裏付けたのビルドはまだありません）` : ""}</p>`;
+  const doneHtml = done.length ? `<h3>${next}で資料で裏付けた</h3><div class="seo-build-list">${done.map(card).join("")}</div>` : "";
   const waitingHtml = waiting.length ? `<h3>確認待ち</h3><div class="seo-build-list">${waiting.map(card).join("")}</div>` : "";
   return `${summary}${doneHtml}${waitingHtml}`;
 }

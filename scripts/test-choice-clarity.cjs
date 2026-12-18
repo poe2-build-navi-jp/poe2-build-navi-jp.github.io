@@ -38,7 +38,7 @@ assert.match(d.querySelector('#comparison-shared').textContent,/対応パッチ.
 assert(d.querySelectorAll('.comparison-difference').length>0);
 const shieldCard=[...d.querySelectorAll('.ux-compare-card')].find(c=>c.textContent.includes(shield.name));
 assert.match(shieldCard.querySelector('.comparison-priority').textContent,/Lv22.*筋力41.*盾/);
-assert(!shieldCard.textContent.includes('正確な解禁条件は未確認'));
+assert(!shieldCard.textContent.includes('正確な解禁条件は資料にない'));
 d.querySelector('.ux-compare-card button').click();assert.equal(d.querySelector('#comparison-shared'),null);
 buttons.filter(b=>b.getAttribute('aria-pressed')==='true').forEach(b=>b.click());assert.equal(d.querySelector('#comparison-shared'),null);
 for(const path of ['builds/index.html','classes/warrior/index.html','beginner-guide/index.html','builds/warrior/shield-wall-smith/index.html']){

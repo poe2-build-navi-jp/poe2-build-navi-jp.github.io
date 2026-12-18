@@ -15,7 +15,7 @@ const slotNames = {
 };
 const statusNames = {
   missing: t('未設定', 'Not configured'), disabled: t('無効', 'Disabled'), upgrade: t('Lv・品質不足', 'Level / quality below target'),
-  matched: t('一致', 'Matches'), choice: t('能力値の選択違い', 'Different attribute choice'), unknown: t('未確認', 'Unverified'), different: t('入力内容が違う', 'Different inputs'),
+  matched: t('一致', 'Matches'), choice: t('能力値の選択違い', 'Different attribute choice'), unknown: t('資料にない', 'Unverified'), different: t('入力内容が違う', 'Different inputs'),
 };
 const attributes = {str: t('筋力', 'Strength'), dex: t('器用さ', 'Dexterity'), int: t('知性', 'Intelligence')};
 let bridge, candidates = [], activePreset = '';
@@ -23,7 +23,7 @@ const scopeName = scope => scope ? t('武器セット', 'Weapon set ') + scope :
 const gemName = id => bridge.goalGem(id)?.name || id;
 const badge = (status, name = statusNames[status]) => `<span class="sim-goal-state ${status === 'matched' ? 'is-match' : ''}">${name}</span>`;
 const visibleRows = rows => $('sim-goal-show-matched').checked ? rows : rows.filter(row => row.status !== 'matched');
-const nothing = rows => `<p class="sim-library-help">${rows.length ? t('入力済みの目標項目は一致しています。', 'The configured target entries match.') : t('目標に入力がないため、この項目は未確認です。', 'The target has no entries for this section, so it is unverified.')}</p>`;
+const nothing = rows => `<p class="sim-library-help">${rows.length ? t('入力済みの目標項目は一致しています。', 'The configured target entries match.') : t('目標に入力がないため、この項目は資料にありません。', 'The target has no entries for this section, so it is unverified.')}</p>`;
 const list = (rows, render) => visibleRows(rows).length ? '<ul class="sim-goal-list">' + visibleRows(rows).map(render).join('') + '</ul>' : nothing(rows);
 
 function renderGems(section) {
@@ -67,12 +67,12 @@ function renderReport(goal, current) {
     !report.character.sameData && t('計算データの版が異なるため、参考の照合です。', 'The calculation data versions differ; treat this as a reference check.'),
   ].filter(Boolean);
   $('sim-goal-name').textContent = goal.name;
-  $('sim-goal-count').textContent = t(`ジェム ${gemGaps} / パッシブ ${passiveGaps} / 装備 ${report.equipment.pending}`, `Gems ${gemGaps} / Passives ${passiveGaps} / Gear ${report.equipment.pending}`) + (unverified ? t(' · 未確認あり', ' · Includes unverified entries') : '');
+  $('sim-goal-count').textContent = t(`ジェム ${gemGaps} / パッシブ ${passiveGaps} / 装備 ${report.equipment.pending}`, `Gems ${gemGaps} / Passives ${passiveGaps} / Gear ${report.equipment.pending}`) + (unverified ? t(' · 資料にない項目あり', ' · Includes unverified entries') : '');
   $('sim-goal-result').innerHTML = `<p>${t('現在', 'Current')} Lv${report.character.current.level} → ${t('目標', 'Target')} Lv${report.character.target.level}</p>${notices.map(notice => `<p class="sim-goal-notice">${notice}</p>`).join('')}<div class="sim-goal-totals"><div><b>${report.gems.missing}</b><span>${t('未設定・無効のジェム', 'Missing / disabled gems')}</span></div><div><b>${report.gems.upgrades}</b><span>${t('Lv・品質不足', 'Below target level / quality')}</span></div><div><b>${passives}</b><span>${t('未取得パッシブ', 'Missing passives')}</span></div><div><b>${report.equipment.pending}</b><span>${t('装備の違い', 'Equipment differences')}</span></div></div>` +
     group('gems', t('ジェムの不足・設定', 'Gems and skill configuration'), gemGaps, renderGems(report.gems), t('ジェムを編集', 'Edit gems')) +
     group('passives', t('パッシブの未取得・選択違い', 'Passive nodes and attribute choices'), report.passives.available ? report.passives.missing + report.passives.choices : '—', renderPassives(report.passives), t('パッシブツリーを開く', 'Open passive tree')) +
     group('equipment', t('目標の装備との違い', 'Differences from target equipment'), report.equipment.pending, renderEquipment(report.equipment), t('装備を編集', 'Edit equipment')) +
-    `<p class="sim-library-help">${t('未確認のジェム', 'Unverified gems')}: ${report.gems.unknown} / ${t('未確認のパッシブ', 'Unverified passive nodes')}: ${report.passives.available ? report.passives.unknown : t('版が異なるため判定できません', 'Cannot check across different tree versions')} / ${t('未確認の装備', 'Unverified equipment slots')}: ${report.equipment.unknown}</p>`;
+    `<p class="sim-library-help">${t('資料にないジェム', 'Unverified gems')}: ${report.gems.unknown} / ${t('資料にないパッシブ', 'Unverified passive nodes')}: ${report.passives.available ? report.passives.unknown : t('版が異なるため判定できません', 'Cannot check across different tree versions')} / ${t('資料にない装備', 'Unverified equipment slots')}: ${report.equipment.unknown}</p>`;
   $('sim-goal-active').hidden = false;
 }
 
