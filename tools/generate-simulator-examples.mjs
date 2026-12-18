@@ -158,7 +158,7 @@ try{
   request.items=[...ordinary,...sets[0].items];
   const weaponSets=weaponSetState(request,{}, {active:1,sets});
   const result=await rpc('calculate',request);if(result.item_errors?.length)throw Error('Unreadable recorded equipment: '+record.id+' '+JSON.stringify(result.item_errors));
-  examples.push({id:record.id,preset:record.preset,title:record.title,kind:'record',level:record.level,source:{href:`/guides/${record.guide}/`,label:record.title,checkedAt:record.sourceCheckedAt},description:'記事で確認できた装備の効果とLvを試算へ取り込みます。未確認の設定は空欄です。',omissions:record.omissions,itemCount:record.items.length,sourceItems:record.items.map(i=>({name:i.name,slot:i.slot,sourceText:i.sourceText})),saved:cleanSave(record.preset,request,weaponSets),verification:{engine:catalog.runtime.release,data:catalog.runtime.dataVersion,checkedAt:records.checkedAt,parsedItems:record.items.length}});
+  examples.push({id:record.id,preset:record.preset,title:record.title,kind:'record',level:record.level,source:{href:`/guides/${record.guide}/`,label:record.title,checkedAt:record.sourceCheckedAt},description:'記事で確認できた装備の効果とLvを試算へ取り込みます。資料にない設定は空欄です。',omissions:record.omissions,itemCount:record.items.length,sourceItems:record.items.map(i=>({name:i.name,slot:i.slot,sourceText:i.sourceText})),saved:cleanSave(record.preset,request,weaponSets),verification:{engine:catalog.runtime.release,data:catalog.runtime.dataVersion,checkedAt:records.checkedAt,parsedItems:record.items.length}});
  }
  const comparisons=[];
  const sample=examples.find(e=>e.id==='sample-mercenary-twister-gemling');

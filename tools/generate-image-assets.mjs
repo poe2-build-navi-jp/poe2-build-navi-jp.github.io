@@ -17,7 +17,7 @@ const short = (value, max = 26) => {
 };
 const svg = (body, label, height = 630) => `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 1200 ${height}" width="1200" height="${height}">
-  <title id="title">${esc(label)}</title><desc id="desc">POE2ビルドナビが既存の確認済みデータから作成した独自図解です。</desc>
+  <title id="title">${esc(label)}</title><desc id="desc">POE2ビルドナビが既存の掲載データから作成した独自図解です。</desc>
   <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#242037"/></linearGradient><filter id="shadow"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-opacity=".24"/></filter></defs>
   <rect width="1200" height="${height}" rx="34" fill="url(#bg)"/><circle cx="1090" cy="105" r="210" fill="#cc9b4b" opacity=".09"/><circle cx="90" cy="${height - 30}" r="180" fill="#6e8fa8" opacity=".11"/>
   ${body}
@@ -71,7 +71,7 @@ await guideVisual("PoE2 初心者おすすめビルド", "遊び方から最初�
 
 await guideVisual("PoE2 初心者向けビルドTier", "強さだけでなく育てやすさと操作条件で比較", discovery.tiers.S.map(({id}, index) => ({label:`S TIER ${index + 1}`,title:byId(id).name,detail:byId(id).audience,color:"#d4a95d"})), "poe2-beginner-build-tier.svg");
 await guideVisual("PoE2 リーグスターター", "序盤の育てやすさから候補を比較", [
-  {label:"弓",title:byId("ranger-ice-shot-deadeye").name,detail:"序盤手順を確認済み",color:"#79b7dd"},
+  {label:"弓",title:byId("ranger-ice-shot-deadeye").name,detail:"序盤手順を資料で裏付けた",color:"#79b7dd"},
   {label:"盾・耐久",title:byId("warrior-shield-wall-smith").name,detail:"Lv22で主力へ",color:"#9fb6c8"},
   {label:"召喚",title:byId("witch-minion-infernalist").name,detail:"攻撃を仲間に任せる",color:"#b28adb"},
   {label:"近接",title:byId("monk-whirling-assault").name,detail:"Lv41で主力へ",color:"#d88f70"}

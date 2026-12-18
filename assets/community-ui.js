@@ -158,7 +158,7 @@ export async function mountCommunity(root, {api, catalog, getSources, publicBase
       $('mine').innerHTML = response.posts.map(post => card(post, true)).join('');
       $('manage-status').textContent = response.posts.length ? t(response.posts.length + '件の投稿を管理できます。', 'Manage ' + response.posts.length + ' posts.')
         : t('この管理コードの投稿はありません。', 'No posts for this management code.');
-      if (response.partial) $('manage-status').textContent = t('現在確認できる投稿は', 'Currently available posts: ') + response.posts.length + t('件です。以前の投稿サーバーに接続できないため、過去の投稿は未確認です。管理コードは残しています。', '. The previous server is unavailable, so earlier posts could not be checked. Your management code is intact.');
+      if (response.partial) $('manage-status').textContent = t('現在確認できる投稿は', 'Currently available posts: ') + response.posts.length + t('件です。以前の投稿サーバーに接続できないため、過去の投稿は資料にありません。管理コードは残しています。', '. The previous server is unavailable, so earlier posts could not be checked. Your management code is intact.');
     } catch (cause) { $('manage-status').textContent = errorText(cause); }
   }
   async function detail(id, updateAddress = true) {

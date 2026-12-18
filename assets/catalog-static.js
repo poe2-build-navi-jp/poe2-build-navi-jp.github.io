@@ -11,7 +11,7 @@ function render(){
  const query=search.value.trim().toLocaleLowerCase('ja');let count=0;
  cards.forEach(card=>{
   const d=card.dataset,n=Number(d.unlock),unlock=value('unlock');
-  const levelMatch=!unlock||(unlock==='未確認'?!d.unlock:!!d.unlock&&(unlock==='Lv1から'?n===1:unlock==='Lv20まで'?n<=20:unlock==='Lv40まで'?n<=40:n>40));
+  const levelMatch=!unlock||(unlock==='資料にない'?!d.unlock:!!d.unlock&&(unlock==='Lv1から'?n===1:unlock==='Lv20まで'?n<=20:unlock==='Lv40まで'?n<=40:n>40));
   card.hidden=!!((select.value&&d.class!==select.value)||(query&&!card.textContent.toLocaleLowerCase('ja').includes(query))||(value('style')&&!d.styles.split(',').includes(value('style')))||(value('beginner')&&d.beginner!=='true')||(value('ssf')&&d.ssf!=='true')||(value('operation')&&d.operation!==value('operation'))||!levelMatch);
   if(!card.hidden)count++;
  });
@@ -43,9 +43,9 @@ function compare(){
    const remove=document.createElement('button');remove.type='button';remove.textContent='比較から外す';remove.addEventListener('click',()=>{selected.delete(card.dataset.buildId);compare();});
    const values=readFacts(card),primary=document.createElement('dl');primary.className='unified-facts comparison-priority';
    priority.forEach(([label,keys])=>{
-    const value=keys.map(k=>values.get(k)||'未確認').join('／');
+    const value=keys.map(k=>values.get(k)||'資料にない').join('／');
     const row=makeRow(label,value);
-    if(allFacts.length>1&&allFacts.some(f=>keys.map(k=>f.get(k)||'未確認').join('／')!==value))row.className='comparison-difference';
+    if(allFacts.length>1&&allFacts.some(f=>keys.map(k=>f.get(k)||'資料にない').join('／')!==value))row.className='comparison-difference';
     primary.append(row);
    });
    const extra=document.createElement('details'),summary=document.createElement('summary'),secondary=document.createElement('dl');

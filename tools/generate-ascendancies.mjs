@@ -59,7 +59,7 @@ for(const a of list){
  const siblings=list.filter(x=>x.classSlug===a.classSlug&&x.slug!==a.slug);
  // Short enough not to be cut in search results; the English name stays in the lead and the 英語名 line.
  const title=`PoE2 ${a.name}｜特徴・主なノード・おすすめビルド（${av(a)}）`;
- const description=`PoE2のアセンダンシー「${a.name}」（${cls.name}）の特徴と主なノード${a.nodes.length}つ、1.0の海外Tier表での評価${a.tierConsensus??'（材料確認中）'}、${own.length?`育成ガイド${own.length}本と`:''}このアセンダンシーを使うビルドをまとめています。`;
+ const description=`PoE2のアセンダンシー「${a.name}」（${cls.name}）の特徴と主なノード${a.nodes.length}つ、1.0の海外Tier表での評価${a.tierConsensus??'（材料資料で確認）'}、${own.length?`育成ガイド${own.length}本と`:''}このアセンダンシーを使うビルドをまとめています。`;
  const schema=[{'@context':'https://schema.org','@type':'Article',headline:title,description,inLanguage:'ja',mainEntityOfPage:url,image:site.baseUrl+image,datePublished:ac(a),dateModified:ac(a),author:{'@type':'Organization',name:site.operatorName,url:site.baseUrl+'/about/'},publisher:{'@type':'Organization',name:site.siteName,url:site.baseUrl+'/'}},crumbs([['ホーム',site.baseUrl+'/'],['アセンダンシー一覧',site.baseUrl+'/ascendancies/'],[a.name,url]])];
  const src=sources(a);
  const cite=n=>`<sup><a href="#source-${n}" aria-label="資料${n}">[${n}]</a></sup>`;

@@ -233,7 +233,7 @@ assert(tierPage.includes("結論だけ知りたい人向け"), "tier purpose con
 assert(starterPage.includes("迷ったらこの候補"), "league starter purpose conclusion missing");
 assert(bestPage.includes("結論：目的別のおすすめ候補") && bestPage.includes("Tier・リーグスターターとの違い"), "best builds purpose comparison missing");
 assert((bestPage.match(/現在Lvから今やることを見る/g) || []).length === 6, "best builds must link six purpose candidates to level navigation");
-assert(bestPage.includes('class="comparison-table"') && bestPage.includes("掲載ビルドの確認済み特徴を比較") && bestPage.includes("高投資時の伸び代"), "best builds evidence-based comparison missing");
+assert(bestPage.includes('class="comparison-table"') && bestPage.includes("掲載ビルドの資料で裏付けた特徴を") && bestPage.includes("高投資時の伸び代"), "best builds evidence-based comparison missing");
 assert((bestPage.match(/<td data-label=/g) || []).length === builds.length * 8, "best builds comparison cells need mobile labels");
 assert((bestPage.match(/class="comparison-cta"/g) || []).length === builds.length, "best builds comparison rows need level CTAs");
 assert(styles.includes(".comparison-table td::before{content:attr(data-label)") && styles.includes(".comparison-table tr{display:block"), "best builds comparison mobile card layout missing");
@@ -409,7 +409,7 @@ for (const build of builds) {
   }
   assert(!page.includes('<!-- review-schema:start -->'), `${build.id}: legacy score must not be exposed as Review structured data`);
   assert(!/<span class="rating-meter"/.test(page), `${build.id}: editorial score meter remains`);
-  assert(page.includes('原典で長所として紹介') || page.includes('原典で弱点として紹介') || page.includes('原典の記述を確認中') || page.includes('原典に長所と弱点の両方'), `${build.id}: qualitative evidence missing`);
+  assert(page.includes('原典で長所として紹介') || page.includes('原典で弱点として紹介') || page.includes('原典の記述を資料で整理中') || page.includes('原典照合') || page.includes('原典に長所と弱点の両方'), `${build.id}: qualitative evidence missing`);
 
 }
 // Resource references must not point into folders omitted from the published Pages artifact.

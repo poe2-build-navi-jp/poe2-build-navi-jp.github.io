@@ -25,7 +25,7 @@ if(release)line(`- リリース予定日: ${release}`);
 if(site.gameVersion!==target)pending.push('site.gameVersion');
 
 line('');
-line(`## ビルド（${builds.filter(b=>b.version===target).length}/${builds.length} 件が ${target} 確認済み）`);
+line(`## ビルド（${builds.filter(b=>b.version===target).length}/${builds.length} 件が ${target} 資料で裏付けた）`);
 line('');
 line('| ビルド | version | 資料確認日 | リリース後に確認した資料 | 状態 |');
 line('|---|---|---|---|---|');
@@ -33,7 +33,7 @@ for(const b of builds){
  const fresh=release?b.sources.filter(s=>s.checkedAt>=release).length:0;
  const done=b.version===target;
  if(!done)pending.push(b.id);
- line(`| ${b.id} | ${b.version} | ${b.updatedAt} | ${release?`${fresh}/${b.sources.length}`:'—'} | ${done?'✓ 確認済み':'要再確認'} |`);
+ line(`| ${b.id} | ${b.version} | ${b.updatedAt} | ${release?`${fresh}/${b.sources.length}`:'—'} | ${done?'✓ 資料で裏付けた':'要再確認'} |`);
 }
 
 line('');

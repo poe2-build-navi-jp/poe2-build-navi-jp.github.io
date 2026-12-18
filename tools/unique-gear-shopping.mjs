@@ -19,7 +19,7 @@ export function uniqueGearShopping(data, site, {esc, refs}){
  const badge=option=>{
   const entries=itemNames(option).map(name=>items[name]);
   const kind=stale||entries.some(item=>item?.pending)?'pending':entries.some(item=>item?.legacy)?'legacy':'reviewed';
-  const label={pending:'再確認待ち',legacy:'旧版との差あり',reviewed:'1.0確認済み'}[kind];
+  const label={pending:'再確認待ち',legacy:'旧版との差あり',reviewed:'1.0資料整理済み'}[kind];
   return `<p class="unique-gear-state" data-state="${kind}">${label}</p>`;
  };
  const card=(option,guide)=>{

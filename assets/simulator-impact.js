@@ -35,7 +35,7 @@ function render() {
         matches.map(plan => {
           const report = noticeParts(notice, plan.saved, index);
           return '<section><h5>' + escape(plan.name) + '</h5>' +
-            (report.unknownScope ? '<p>' + t('更新の詳細な対象IDは未確認です。入力済みの項目を表示します。', 'Exact affected IDs are unavailable. Configured entries are shown for review.') + '</p>' : '') +
+            (report.unknownScope ? '<p>' + t('更新の詳細な対象IDは資料にありません。入力済みの項目を表示します。', 'Exact affected IDs are unavailable. Configured entries are shown for review.') + '</p>' : '') +
             Object.entries(labels).map(([kind, label]) => {
               const rows = report.parts.filter(part => part.kind === kind);
               if (!rows.length) return '';
@@ -43,7 +43,7 @@ function render() {
                 rows.map(part => '<li><span class="sim-impact-badge">' + certainty + '</span> <b' +
                   (kind === 'gem' ? ' data-skill-selected="' + escape(translate(part.name)) + '"' : ' translate="no"') + '>' +
                   escape(translate(part.name)) + '</b><small>' + escape(kind === 'equipment' ? part.id + (part.scope ? ' · ' + t('武器セット', 'Weapon set ') + part.scope : '') : 'ID ' + part.id) +
-                  (part.unverified ? ' · ' + t('詳細未確認', 'Details unverified') : '') + '</small></li>').join('') + '</ul></details>';
+                  (part.unverified ? ' · ' + t('詳細は資料にない', 'Details unverified') : '') + '</small></li>').join('') + '</ul></details>';
             }).join('') +
             (!report.parts.length ? '<p>' + t('保存した入力に、この案内の対象項目は見つかりませんでした。', 'No matching configured entries were found in this save.') + '</p>' : '') + '</section>';
         }).join('') +

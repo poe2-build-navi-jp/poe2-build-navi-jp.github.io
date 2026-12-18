@@ -10,7 +10,7 @@ const STAGES = [
 ];
 
 const byId = (id) => document.getElementById(id);
-const text = (value) => value === null || value === undefined || value === "" ? "確認中" : String(value);
+const text = (value) => value === null || value === undefined || value === "" ? "資料で整理中" : String(value);
 const stageIndexFor = (level) => Math.max(0, STAGES.findIndex((stage) => level >= stage.min && level <= stage.max));
 // Resolve which of the build's own leveling stages applies at the current level.
 // Builds written against the fixed bands match the STAGES label exactly and never
@@ -52,7 +52,7 @@ function fact(label, value) {
   const small = document.createElement("small");
   const bold = document.createElement("b");
   small.textContent = label;
-  bold.textContent = value === null ? "確認中" : value;
+  bold.textContent = value === null ? "資料で整理中" : value;
   wrapper.append(small, bold);
   return wrapper;
 }
@@ -69,8 +69,8 @@ function stageItem(label, value) {
   } else {
     const badge = document.createElement("span");
     badge.className = "pending";
-    badge.textContent = "確認中";
-    paragraph.textContent = "検証できた情報を順次登録します。未確認の内容は掲載しません。";
+    badge.textContent = "資料で整理中";
+    paragraph.textContent = "検証できた情報を順次登録します。資料で整理中の内容は掲載しません。";
     item.append(small, badge, paragraph);
   }
   return item;
@@ -100,10 +100,10 @@ function renderNow(index) {
   const verifiedActions = currentStage?.nowActions;
   const actions = verifiedActions || [
     "現在レベルと育成段階が合っているか確認する",
-    "確認済みのスキル・パッシブ情報が登録されるまで『確認中』を目印にする",
+    "掲載スキル・パッシブ情報を目印にする",
     "装備更新前に必要レベルと、このビルドの対応パッチを確認する"
   ];
-  byId("now-source-label").textContent = verifiedActions ? "掲載資料から整理した優先行動" : "この段階は確認中";
+  byId("now-source-label").textContent = verifiedActions ? "掲載資料から整理した優先行動" : "この段階は資料で整理中";
   const actionElements = [...document.querySelectorAll("[data-now-action]")];
   actionElements.forEach((element, actionIndex) => { element.textContent = actions[actionIndex]; });
   const guidance = byId("now-action-guidance");
@@ -225,7 +225,7 @@ function renderTrouble(type) {
   result.replaceChildren();
   const list = document.createElement("ol"); list.className = "trouble-plan";
   plans[type].forEach(([rank, action]) => { const li=document.createElement("li"); const b=document.createElement("b"); const span=document.createElement("span"); b.textContent=rank; span.textContent=action; li.append(b,span); list.append(li); });
-  const note=document.createElement("p"); note.className="disclaimer"; note.textContent=`${stage.label}の確認済みデータを基準に表示しています。一般項目はその旨を明記しています。`;
+  const note=document.createElement("p"); note.className="disclaimer"; note.textContent=`${stage.label}の掲載データを基準に表示しています。一般項目はその旨を明記しています。`;
   result.append(list,note);
   const gearLink=document.createElement('a');gearLink.className='button';gearLink.href=`/gear-check/?build=${encodeURIComponent(build.id)}&level=${level}&concern=${type==='gear'?'purchase':type}`;gearLink.textContent='予算も指定して装備を確認';result.append(gearLink);
   localStorage.setItem(`poe2:navi:trouble:${build.id}`, type);
@@ -246,7 +246,7 @@ function renderSources() {
   list.replaceChildren();
   if (!build.sources?.length) {
     const item = document.createElement("li");
-    item.textContent = "情報源を確認中です。";
+    item.textContent = "情報源を資料で整理しています。";
     list.append(item);
     return;
   }
@@ -286,7 +286,7 @@ function renderBuild(relatedBuilds) {
   const facts = byId("fact-grid");
   facts.replaceChildren();
   [
-    ["対応パッチ", build.version], ["育成手順の原典照合日", build.updatedAt], ["確認状態", build.status === "verified" ? "主要情報確認済み" : build.status === "partial" ? "不足箇所を各段階に表示" : "対応パッチを再確認中"], ["掲載中の育成段階", `${build.levelingStages?.length || 0}/8`]
+    ["対応パッチ", build.version], ["育成手順の原典照合日", build.updatedAt], ["確認状態", build.status === "verified" ? "主要情報掲載" : build.status === "partial" ? "不足箇所を各段階に表示" : "対応パッチを再表示中"], ["掲載中の育成段階", `${build.levelingStages?.length || 0}/8`]
   ].forEach(([label, value]) => facts.append(fact(label, value)));
   if (build.mainSkillTiming) {
     facts.append(fact("主力スキル使用条件", build.mainSkillTiming.available), fact("主力への切替目安", build.mainSkillTiming.recommendedSwitch));
