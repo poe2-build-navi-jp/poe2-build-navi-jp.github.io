@@ -190,10 +190,9 @@ for (const [, pageUrl] of sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) {
   const loader = `https://www.googletagmanager.com/gtag/js?id=${site.googleAnalyticsMeasurementId}`;
   assert((page.match(new RegExp(loader.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "g")) || []).length === 1, `${pagePath}: Google Analytics loader must appear once`);
   assert((page.match(new RegExp(`gtag\\('config','${site.googleAnalyticsMeasurementId}'\\)`, "g")) || []).length === 1, `${pagePath}: Google Analytics config must appear once`);
-  const tracksEvents = ["simulator/index.html","en/simulator/index.html"].includes(pagePath) || pagePath === "index.html"
-    || /^(best-builds|tier-list|league-starter|leveling|poe2-1-0)\/index\.html$/.test(pagePath)
-    || /^builds\/[^/]+\/[^/]+\/index\.html$/.test(pagePath)
-    || /^(guides|skills|equipment|dictionary)\/(?:[^/]+\/)?index\.html$/.test(pagePath);
+  // Every sitemap (indexable) page carries the analytics events script so the
+  // paid-note CTA measurement covers every page with a note link.
+  const tracksEvents = true;
   assert((page.match(/\/assets\/analytics-events\.js/g) || []).length === (tracksEvents ? 1 : 0), `${pagePath}: analytics event script scope mismatch`);
 }
 const noindexListed = new Set(JSON.parse(await read("data/noindex.json")).paths);
@@ -239,7 +238,8 @@ assert((bestPage.match(/class="comparison-cta"/g) || []).length === builds.lengt
 assert(styles.includes(".comparison-table td::before{content:attr(data-label)") && styles.includes(".comparison-table tr{display:block"), "best builds comparison mobile card layout missing");
 // The 1.0 patch-notes summary (docs/templates/patch-notes-summary.json) is added on its publication day; it does not count here.
 // The 1.0 launch checklist (/poe2-1-0/launch-checklist/) was added on 2026-12-11 and counts here.
-assert(seoPages.filter((page) => page.path !== "/poe2-1-0/patch-notes/").length === 28, "targeted SEO page count must be 28 (plus the 1.0 patch-notes summary once it is published)");
+// The paid-note purchase guide (/note-guide/) was added on 2026-12-18 and counts here.
+assert(seoPages.filter((page) => page.path !== "/poe2-1-0/patch-notes/").length === 29, "targeted SEO page count must be 29 (plus the 1.0 patch-notes summary once it is published)");
 for (const page of seoPages) {
   const localPath = `${page.path.slice(1)}index.html`;
   assert(sitemap.includes(`${baseUrl}${page.path}`), `${page.path}: SEO page missing from sitemap`);
@@ -341,7 +341,7 @@ assert(noteMap.includes("/best-builds/") && noteMap.includes("utm_source=note") 
 assert(noteMap.includes("nbd2ce44d8585") && noteMap.includes("n09f92db3dc1a") && noteMap.includes("nb6f6a2709e4a"), "recent note direct-link mapping missing");
 assert(noteMap.includes("公開済み記事の修正候補") && noteMap.includes("未設定URL") && noteMap.includes("/builds/ranger/ice-shot-deadeye/"), "note placeholder link audit missing");
 const analyticsEvents = await read("assets/analytics-events.js");
-for (const eventName of ["best_build_click", "tier_build_click", "league_build_click", "poe2_1_0_build_click", "level_input", "note_referral"]) {
+for (const eventName of ["best_build_click", "tier_build_click", "league_build_click", "poe2_1_0_build_click", "level_input", "note_referral", "note_cta_click"]) {
   assert(analyticsEvents.includes(eventName), `analytics event missing: ${eventName}`);
 }
 assert(!sitemap.match(/<loc>[^<]+<\/loc>/g).some((url, index, all) => all.indexOf(url) !== index), "sitemap URLs must be unique");
@@ -478,7 +478,7 @@ const sitemapPaths = [...sitemap.matchAll(/<loc>https:\/\/poe2-build-navi-jp\.gi
 for (const path of sitemapPaths) {
   const html = await read(`${path}index.html`);
   assert(!/<nav(?![^>]*aria-label)[^>]*>/.test(html), `/${path}: every <nav> needs an aria-label`);
-  if (/^builds\/[^/]+\/[^/]+\/$/.test(path)) assert(html.includes('<nav class="mobile-sticky-nav" aria-label="ページ内の移動"><a class="mobile-sticky"'), `/${path}: sticky shortcut must sit in a labelled nav`);
+  if (/^builds\/[^/]+\/[^/]+\/$/.test(path)) assert(html.includes('class="note-sticky-cta" role="complementary" aria-label="')&&html.includes('class="note-sticky-now" href="#now"'), `/${path}: sticky CTA must be labelled and keep the current-level shortcut`);
 }
 for (const path of sitemapPaths) {
   const html = await read(`${path}index.html`);

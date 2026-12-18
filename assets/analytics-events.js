@@ -63,3 +63,48 @@ document.addEventListener('click',event=>{
  const level=Number(new URL(a.href).searchParams.get('level'));
  sendEvent('simulator_entry_click',{page_path:pagePath,source_type:pagePath.startsWith('/builds/')?'build':pagePath.startsWith('/guides/')?'guide':'navigation',...(Number.isInteger(level)&&level>=1&&level<=100?{level}:{})});
 });
+
+// Paid-note funnel measurement: one event per outbound note click, split by page
+// type x destination article x placement. The href itself carries UTM parameters
+// (tools/note-cta.mjs) so note-side views can be split the same way.
+const ctaPageType = pagePath === "/"
+  ? "home"
+  : /^\/(en\/)?builds\/[^/]+\/[^/]+\/$/.test(pagePath) ? "build"
+  : pagePath.startsWith("/en/") ? "en"
+  : /^\/(class-check|gear-check)\/$/.test(pagePath) ? "diagnosis"
+  : pagePath === "/note-guide/" ? "purchase_guide"
+  : pagePath.startsWith("/guides/") ? "guide"
+  : pagePath.startsWith("/classes/") ? "class"
+  : pagePath.startsWith("/poe2-1-0/") ? "poe2_1_0"
+  : "other";
+document.addEventListener("click", (event) => {
+  const link = event.target.closest('a[href*="note.com/fresh_okapi3816"]');
+  if (!link) return;
+  const destination = link.dataset.ctaDestination
+    || link.pathname.match(/\/n\/(n[0-9a-f]+)/)?.[1]
+    || "follow";
+  const position = link.dataset.ctaPosition
+    || (link.closest(".site-footer") ? "footer"
+      : link.closest(".note-sticky-cta") ? "sticky"
+      : link.closest(".note-paid") ? "box"
+      : "body");
+  sendEvent("note_cta_click", {
+    page_type: ctaPageType,
+    page_path: pagePath,
+    cta_destination: destination,
+    cta_position: position,
+  });
+});
+
+// Mobile sticky CTA on build pages: the close button hides it for the session.
+const stickyCta = document.querySelector(".note-sticky-cta");
+if (stickyCta) {
+  try {
+    if (sessionStorage.getItem("poe2-note-sticky-closed") === "1") stickyCta.hidden = true;
+  } catch {}
+  stickyCta.querySelector(".note-sticky-close")?.addEventListener("click", () => {
+    stickyCta.hidden = true;
+    try { sessionStorage.setItem("poe2-note-sticky-closed", "1"); } catch {}
+    sendEvent("note_sticky_close", { page_type: ctaPageType, page_path: pagePath });
+  });
+}

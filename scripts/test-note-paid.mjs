@@ -14,7 +14,8 @@ for(const e of entries){
  const blocks=html.match(/<!-- note-paid:start -->[\s\S]*?<!-- note-paid:end -->/g)||[];
  assert.equal(blocks.length,1,`${e.path}: exactly one note box`);
  for(const l of [e,...(e.more||[])])
-  assert(blocks[0].includes(`href="${l.href}"`)&&blocks[0].includes(l.linkText),`${e.path}: note box matches data (${l.href})`);
+  assert(blocks[0].includes(`href="${l.href}?utm_source=poe2-build-navi&amp;utm_medium=referral&amp;utm_campaign=note_cta&amp;utm_content=`)&&blocks[0].includes(l.linkText)&&blocks[0].includes('data-cta-position="box_'),`${e.path}: note box matches data with UTM + CTA attrs (${l.href})`);
+ assert(blocks[0].includes('href="/note-guide/"'),`${e.path}: note box points at the purchase guide`);
  const main=html.match(/<main[\s\S]*<\/main>/)?.[0]||'';
  assert(main.includes(blocks[0]),`${e.path}: note box is inside <main>`);
  if(e.placement==='end'){
@@ -30,7 +31,7 @@ for(const e of entries){
  if(e.trouble?.length){
   assert.equal(trouble.length,1,`${e.path}: exactly one trouble note box`);
   for(const l of e.trouble)
-   assert(trouble[0].includes(`href="${l.href}"`)&&trouble[0].includes(l.linkText),`${e.path}: trouble box matches data (${l.href})`);
+   assert(trouble[0].includes(`href="${l.href}?utm_source=poe2-build-navi`)&&trouble[0].includes(l.linkText)&&trouble[0].includes('data-cta-position="box_trouble"'),`${e.path}: trouble box matches data with UTM (${l.href})`);
   const card=main.indexOf('<section class="trouble-card"');
   assert(card!==-1&&main.indexOf(trouble[0])>card,`${e.path}: trouble box sits after the 困ったとき section`);
   assert(e.placement==='end'?main.indexOf(trouble[0])<main.indexOf(blocks[0]):main.indexOf(blocks[0])<main.indexOf(trouble[0]),`${e.path}: note box order matches placement`);
