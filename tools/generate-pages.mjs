@@ -117,14 +117,14 @@ for (const build of builds) {
 
 function classPage(classData) {
   const classBuilds = publicBuilds.filter((build) => build.classSlug === classData.slug);
-  const title = `PoE2 ${classData.name}おすすめビルド・育成｜${site.gameVersion}対応確認中`;
+  const title = `PoE2 ${classData.name}おすすめビルド・育成｜${site.gameVersion}対応`;
   const description = `PoE2の${classData.name}は「${classData.tagline}」の職業です。特徴と初心者向けのおすすめビルド、序盤Lv1〜30の育成を確認し、現在Lvから今やること3つへ進めます。掲載ビルドは資料をもとに整理したもので、1.0.0の実プレイでは未確認です。`;
   const url = `${baseUrl}/classes/${classData.slug}/`;
   const breadcrumb = JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":`${baseUrl}/`},{"@type":"ListItem","position":2,"name":classData.name,"item":url}]});
   const cards = classBuilds.map((build) => `<article class="class-build-card"><div><span class="verified">${escapeHtml(build.version)}</span><p>${escapeHtml(build.ascendancy)}</p><h2>${escapeHtml(build.name)}</h2><div class="build-tags" aria-label="特徴">${(discovery.buildTags?.[build.id] ?? []).map((tag) => `<span>${escapeHtml(tag)}</span>`).join("")}</div><p><b>主力：</b>${escapeHtml(build.mainSkill)}</p><p><b>こんな人向け：</b>${escapeHtml(build.audience)}</p><p><b>先に知る弱点：</b>${escapeHtml(build.weaknesses?.[0] || "確認中")}</p></div><a class="button" href="/builds/${build.classSlug}/${build.slug}/">このビルドで育てる</a></article>`).join("");
   const latest = classBuilds.map((build) => build.updatedAt).sort().at(-1) || "未登録";
   const patch = site.gameVersion;
-  const patchLabel = `${site.gameVersion}対応確認中`;
+  const patchLabel = `${site.gameVersion}対応`;
   const selectionGuide = classBuilds.length === 1
     ? `<section class="content-action"><h2>現在掲載中のおすすめビルド</h2><p>${escapeHtml(classBuilds[0].name)}は、${escapeHtml(classBuilds[0].audience)}。現在Lvを入力すると今やること3つを確認できます。</p></section>`
     : `<section class="content-action"><h2>${escapeHtml(classData.name)}はどのビルドを選ぶ？</h2><ul>${classBuilds.map((build) => `<li><a href="/builds/${build.classSlug}/${build.slug}/"><b>${escapeHtml(build.name)}</b></a><span>${escapeHtml(build.audience)}</span></li>`).join("")}</ul></section>`;
