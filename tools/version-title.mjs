@@ -13,7 +13,7 @@ export function releaseTitle(title, oldVersion, game) {
     .replace(new RegExp(`｜${v}$`), "")
     .replace(new RegExp(` ?${v} ?`), " ")
     .replace(/ ｜/g, "｜").replace(/｜ /g, "｜").replace(/ {2,}/g, " ").trim();
-  return `${stripped}【${game}対応確認中】`;
+  return `${stripped}【${game}対応】`;
 }
 
 const OG = /<meta property="og:title" content="([^"]*)">/;

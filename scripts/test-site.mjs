@@ -94,8 +94,8 @@ assert((beginnerLanding.match(/class="build-tags"/g) || []).length === 6, "begin
 assert((index.match(/現在Lvから今やることを見る/g) || []).length <= 2, "homepage primary CTA must not be repeated excessively");
 assert(index.indexOf('id="quick-class"') < index.indexOf('id="quick-build"') && index.indexOf('id="quick-build"') < index.indexOf('id="quick-level"'), "homepage flow must be class -> build -> level");
 assert(buildList.includes('id="class-choices"'), "build catalog class-first choices missing");
-assert(buildList.includes("<h1>PoE2職業別ビルド一覧（1.0.0対応確認中）</h1>"), "build catalog search-focused H1 missing");
-assert(buildList.includes("<title>PoE2職業別ビルド一覧（1.0.0対応確認中）｜主力スキル・操作・SSFで比較</title>"), "build catalog count-free title missing");
+assert(buildList.includes("<h1>PoE2職業別ビルド一覧（1.0.0対応）</h1>"), "build catalog search-focused H1 missing");
+assert(buildList.includes("<title>PoE2職業別ビルド一覧（1.0.0対応）｜主力スキル・操作・SSFで比較</title>"), "build catalog count-free title missing");
 assert(!/ビルド\d+(?:選|本)/.test(buildList), "build catalog must not hardcode build count in SEO copy");
 assert(detailJs.includes('byId("gear-check-link")') && detailJs.includes("history.replaceState"), "level changes must update the gear-check link and shareable URL");
 assert(styles.includes("align-items:start") && styles.includes(".level-card{align-self:start"), "build hero must not stretch the level card");
@@ -160,7 +160,7 @@ for (const classData of classes) {
     const page = await read(pagePath);
     assert(page.includes(`<link rel="canonical" href="https://poe2-build-navi-jp.github.io/classes/${classData.slug}/">`), `${pagePath}: canonical mismatch`);
     assert(page.includes("このビルドで育てる"), `${pagePath}: build CTA missing`);
-    assert(page.includes(`<h1>PoE2 ${classData.name}おすすめビルド・育成｜1.0.0対応確認中</h1>`), `${pagePath}: search-focused class H1 missing`);
+    assert(page.includes(`<h1>PoE2 ${classData.name}おすすめビルド・育成｜1.0.0対応</h1>`), `${pagePath}: search-focused class H1 missing`);
     assert(page.includes(`${classData.name}の序盤Lv1〜30の育て方`), `${pagePath}: early leveling guide missing`);
     assert(page.includes("/leveling/"), `${pagePath}: leveling hub link missing`);
     assert(page.includes("パッチ確認"), `${pagePath}: patch-only check status missing`);
@@ -202,10 +202,10 @@ for (const page of ["builds/", "classes/", "leveling/", "gear-check/", "class-ch
   try { await access(resolve(root, page, "index.html")); } catch { failures.push(`missing: ${page}index.html`); }
 }
 for (const page of [
-  ["tier-list/", "PoE2初心者向けビルドTier（1.0.0対応確認中）"],
+  ["tier-list/", "PoE2初心者向けビルドTier（1.0.0対応）"],
   ["league-starter/", "PoE2リーグスターター・序盤おすすめビルド"],
   ["leveling/", "PoE2レベリングガイド｜現在Lvから次にやること"],
-  ["best-builds/", "PoE2 最強ビルド｜1.0.0対応確認中の目的別おすすめ比較"],
+  ["best-builds/", "PoE2 最強ビルド｜1.0.0対応の目的別おすすめ比較"],
   ["poe2-1-0/", "PoE2 1.0はいつ？正式リリース・無料化の確定情報"]
 ]) {
   const html = await read(`${page[0]}index.html`);
@@ -261,23 +261,23 @@ for (const path of ["/guides/passive-tree/", "/guides/resistance/"]) {
 }
 // Release-day titles: old version dropped, "checking" suffix added, fully reversible.
 for (const [before, after] of [
-  ["PoE2 モンクおすすめビルド・育成｜0.5.5", "PoE2 モンクおすすめビルド・育成【1.0対応確認中】"],
-  ["PoE2 0.5.5初心者向けビルドTier｜育てやすさ比較", "PoE2 初心者向けビルドTier｜育てやすさ比較【1.0対応確認中】"],
-  ["PoE2 ビルド｜0.5.5おすすめ・初心者向け日本語育成ナビ", "PoE2 ビルド｜おすすめ・初心者向け日本語育成ナビ【1.0対応確認中】"],
-  ["PoE2 植物オラクル 0.5.5｜Lv1〜Endgame育成", "PoE2 植物オラクル｜Lv1〜Endgame育成【1.0対応確認中】"],
-  ["PoE2おすすめビルド（0.5.5）｜職業別比較・Lv別育成ガイド", "PoE2おすすめビルド｜職業別比較・Lv別育成ガイド【1.0対応確認中】"]
+  ["PoE2 モンクおすすめビルド・育成｜0.5.5", "PoE2 モンクおすすめビルド・育成【1.0対応】"],
+  ["PoE2 0.5.5初心者向けビルドTier｜育てやすさ比較", "PoE2 初心者向けビルドTier｜育てやすさ比較【1.0対応】"],
+  ["PoE2 ビルド｜0.5.5おすすめ・初心者向け日本語育成ナビ", "PoE2 ビルド｜おすすめ・初心者向け日本語育成ナビ【1.0対応】"],
+  ["PoE2 植物オラクル 0.5.5｜Lv1〜Endgame育成", "PoE2 植物オラクル｜Lv1〜Endgame育成【1.0対応】"],
+  ["PoE2おすすめビルド（0.5.5）｜職業別比較・Lv別育成ガイド", "PoE2おすすめビルド｜職業別比較・Lv別育成ガイド【1.0対応】"]
 ]) assert(releaseTitle(before, "0.5.5", "1.0") === after, `release title for "${before}" must be "${after}"`);
 {
   const sample = '<head><title>PoE2 0.5.5 一覧｜ナビ</title><meta property="og:title" content="PoE2 0.5.5 一覧 &quot;A&quot;"></head>';
   const switched = applyVersionTitle(sample, "0.5.5", "1.0");
-  assert(switched.includes("<title>PoE2 一覧｜ナビ【1.0対応確認中】</title>") && !/og:title" content="[^"]*0\.5\.5/.test(switched), "release title must replace title and og:title");
+  assert(switched.includes("<title>PoE2 一覧｜ナビ【1.0対応】</title>") && !/og:title" content="[^"]*0\.5\.5/.test(switched), "release title must replace title and og:title");
   assert(applyVersionTitle(switched, "0.5.5", "1.0") === switched, "release title must be idempotent");
   assert(applyVersionTitle(switched, null, "0.5.5") === sample, "release title must restore the original title and og:title");
 }
 {
   const sample = '<head><title>PoE2 最強ビルド｜0.5.5最新</title><script type="application/ld+json">{"@type":"CollectionPage","name":"PoE2 最強ビルド｜0.5.5最新"}</script></head>';
   const switched = applyVersionTitle(sample, "0.5.5", "1.0");
-  assert(switched.includes('"name":"PoE2 最強ビルド｜最新【1.0対応確認中】"'), "release title must also switch the structured-data name that repeats the title");
+  assert(switched.includes('"name":"PoE2 最強ビルド｜最新【1.0対応】"'), "release title must also switch the structured-data name that repeats the title");
   assert(applyVersionTitle(switched, null, "0.5.5") === sample, "release title must restore the structured-data name");
 }
 for (const path of ["/poe2-1-0/release-date/", "/poe2-1-0/how-to-start/", "/poe2-1-0/system-requirements/", "/poe2-1-0/japanese/", "/poe2-1-0/microtransactions/", "/poe2-1-0/controller/", "/poe2-1-0/pre-registration/", "/poe2-1-0/carry-over/", "/poe2-1-0/build-status/", "/poe2-1-0/duelist/", "/poe2-1-0/exilecon-2026/"]) {
