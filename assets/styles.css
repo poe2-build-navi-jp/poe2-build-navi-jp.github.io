@@ -122,3 +122,32 @@ img,svg{display:block;max-width:100%}
 .rating-checks li .skill-name,.rating-checks li .equipment-name{flex:0 1 auto;min-width:0}
 @media(max-width:960px){.catalog-card>div:first-of-type,.catalog-card>.catalog-fit,.catalog-card>dl,.catalog-card>a.button,.catalog-card>button{grid-column:auto}}
 @media(max-width:680px){.tier-card>*{grid-column:auto}}
+
+/* Paid-note funnel: mobile sticky CTA (build pages only), purchase-guide link in note boxes. */
+.note-sticky-cta{display:none}
+.note-guide-link{margin:12px 0 0;font-size:.92rem}
+.note-guide-link a{color:#f0cf7a;font-weight:800}
+@media(max-width:680px){
+ .note-sticky-cta{position:fixed;left:12px;right:12px;bottom:max(8px,env(safe-area-inset-bottom));z-index:36;display:flex;align-items:stretch;gap:8px;background:#132530;color:#fff;box-shadow:0 8px 28px #0005;border:1px solid #ffffff2a}
+ .note-sticky-cta[hidden]{display:none}
+ .note-sticky-main{flex:1;display:flex;flex-direction:column;justify-content:center;gap:2px;padding:10px 12px;color:#fff;text-decoration:none;font-weight:900;line-height:1.35}
+ .note-sticky-main small{color:#f0cf7a;font-weight:800}
+ .note-sticky-now{display:flex;align-items:center;padding:10px 8px;color:#c7d0d5;font-size:.8rem;font-weight:800;text-decoration:none;white-space:nowrap}
+ .note-sticky-close{flex:0 0 44px;border:0;background:transparent;color:#c7d0d5;font-size:1.25rem;cursor:pointer}
+}
+/* Purchase guide (/note-guide/): symptom flowchart cards + comparison tables. */
+.note-flow{display:grid;gap:12px;margin:18px 0}
+.note-flow-card{display:grid;gap:6px;padding:18px;background:#fff;border:1px solid var(--line);border-left:6px solid var(--orange)}
+.note-flow-card b{font-size:1.05rem}
+.note-flow-card p{margin:0;color:var(--muted)}
+.note-flow-card a{font-weight:900}
+.note-compare{width:100%;border-collapse:collapse;background:#fff;font-size:.92rem}
+.note-compare th,.note-compare td{padding:10px 12px;border:1px solid var(--line);text-align:left;vertical-align:top}
+.note-compare thead th{background:#132530;color:#fff;white-space:nowrap}
+@media(max-width:680px){
+ .note-compare,.note-compare tbody,.note-compare tr,.note-compare th,.note-compare td{display:block;width:100%}
+ .note-compare thead{display:none}
+ .note-compare tr{border:1px solid var(--line);margin-bottom:12px;padding:6px 0}
+ .note-compare th,.note-compare td{border:0;padding:6px 12px}
+ .note-compare td::before{content:attr(data-label)"：";font-weight:800;color:var(--muted)}
+}

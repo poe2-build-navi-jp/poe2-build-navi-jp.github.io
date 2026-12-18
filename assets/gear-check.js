@@ -1,6 +1,7 @@
 const STAGES = [[1,10,"Lv1〜10"],[11,20,"Lv11〜20"],[21,30,"Lv21〜30"],[31,40,"Lv31〜40"],[41,65,"Lv41〜キャンペーン終了"],[66,75,"Mapping開始"],[76,90,"Early Endgame"],[91,100,"Endgame完成"]];
 const byId = (id) => document.getElementById(id);
 let builds = [];
+let noteCatalog = null;
 let committedLevel = 1;
 const concernLabels = {death:"すぐ死ぬ",damage:"火力が低い",mana:"マナ不足",boss:"ボスが倒せない",speed:"周回が遅い",purchase:"何を買えばいいか分からない"};
 const common = {
@@ -65,10 +66,40 @@ function render() {
     list.append(item);
   });
   byId("gear-data-note").textContent = stage ? "このレベル帯は掲載情報源から再構成したビルド固有案内です。" : "このレベル帯のビルド固有情報は未登録のため、一般的な確認手順を表示しています。";
+  renderNoteCta(build, concern);
   if (build) localStorage.setItem("poe2:navi:gear-build", build.id);
   localStorage.setItem("poe2:navi:gear-level", String(level));
 }
 
+// One paid article matched to the diagnosis: dying -> defense check, buying ->
+// economy guide, otherwise the selected build's own complete guide.
+function renderNoteCta(build, concern) {
+  document.getElementById("gear-note-cta")?.remove();
+  if (!noteCatalog) return;
+  const product = concern === "death" ? noteCatalog.products.defense
+    : concern === "purchase" ? noteCatalog.products.economy
+    : (build && noteCatalog.builds[build.id]) || noteCatalog.products.beginner;
+  const sale = product.salePrice ? `${Number(product.saleUntil.split("-")[1])}月${Number(product.saleUntil.split("-")[2])}日までセール¥${product.salePrice.toLocaleString("ja-JP")}（通常¥${product.price.toLocaleString("ja-JP")}）` : `¥${product.price.toLocaleString("ja-JP")}`;
+  const box = document.createElement("aside");
+  box.id = "gear-note-cta"; box.className = "next-box note-paid";
+  const head = document.createElement("b");
+  head.textContent = concern === "death" ? "「すぐ死ぬ」原因を目安表で切り分けるなら"
+    : concern === "purchase" ? "何を買うか・いくらで買うかの判断手順なら"
+    : build ? `${build.name}でActを最後まで進めるなら` : "Actを最後まで進めるなら";
+  const body = document.createElement("p");
+  body.textContent = `有料部分約${product.paidChars.toLocaleString("ja-JP")}字に、判断基準と詰まり対策をまとめています。`;
+  const link = document.createElement("a");
+  link.href = `https://note.com/fresh_okapi3816/n/${product.key}?utm_source=poe2-build-navi&utm_medium=referral&utm_campaign=note_cta&utm_content=diagnosis_gear_${product.key}`;
+  link.target = "_blank"; link.rel = "noopener noreferrer";
+  link.dataset.ctaDestination = product.key; link.dataset.ctaPosition = "diagnosis_gear";
+  link.textContent = `『${product.title}』を読む（${sale}）`;
+  const guide = document.createElement("p"); guide.className = "note-guide-link";
+  guide.innerHTML = '他の症状に合う記事は<a href="/note-guide/">有料note購入ガイド</a>で比べられます。';
+  body.append(link); box.append(head, body, guide);
+  byId("gear-actions").after(box);
+}
+
+fetch("/data/note-catalog.json").then((r) => r.json()).then((data) => { noteCatalog = data; render(); }).catch(() => {});
 fetch("/data/builds.json").then((response) => response.json()).then((data) => {
   builds = data.filter((build) => build.status !== "draft");
   [...new Set(builds.map((build) => build.className))].forEach((name) => byId("gear-class").append(new Option(name, name)));

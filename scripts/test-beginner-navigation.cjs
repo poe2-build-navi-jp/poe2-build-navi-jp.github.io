@@ -88,7 +88,7 @@ assert(status.querySelector(`a[href="${site.latestPatchSource}"]`), 'patch verif
 const scriptPaths = [...beginner.querySelectorAll('script[src]')].map(script => new URL(script.src).pathname);
 assert.equal(scriptPaths.filter(src => src === '/assets/build-ux.js').length, 1, 'beginner click tracking loads once');
 assert(!scriptPaths.includes('/assets/app.js'), 'homepage-only controls must not initialize on beginner page');
-assert(!scriptPaths.includes('/assets/analytics-events.js'), 'the new page does not expand scoped analytics events');
+assert.equal(scriptPaths.filter(src => src === '/assets/analytics-events.js').length, 1, 'analytics events (note CTA measurement) load once');
 
 function htmlFiles(directory = root) {
   return fs.readdirSync(directory, {withFileTypes: true}).flatMap(entry => {

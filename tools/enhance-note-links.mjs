@@ -9,13 +9,16 @@
 import {readFile,writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {insertBlock} from './block-order.mjs';
+import {utmHref,ctaAttrs} from './note-cta.mjs';
 const root=resolve(import.meta.dirname,'..');
 const esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const entries=JSON.parse(await readFile(resolve(root,'data/note-paid.json'),'utf8'));
 const strip=html=>html.replace(/<!-- note-(?:paid|trouble):start -->[\s\S]*?<!-- note-(?:paid|trouble):end -->/g,'');
-const link=l=>`<a href="${esc(l.href)}" target="_blank" rel="noopener noreferrer">${esc(l.linkText)}</a>`;
-export const noteBlock=e=>`<!-- note-paid:start --><aside class="next-box note-paid" aria-label="${esc(e.title)}"><b>${esc(e.title)}</b><p>${esc(e.lead)}${link(e)}${esc(e.tail||'')}${(e.more||[]).map(m=>`${esc(m.text||'')}${link(m)}${esc(m.tail||'')}`).join('')}</p></aside><!-- note-paid:end -->`;
-export const troubleBlock=e=>`<!-- note-trouble:start --><aside class="next-box note-paid" aria-label="困ったときのnote記事">${e.trouble.map(t=>`<p>${esc(t.lead)}${link(t)}${esc(t.tail||'')}</p>`).join('')}</aside><!-- note-trouble:end -->`;
+const link=(l,position)=>`<a href="${esc(utmHref(l.href,position))}" target="_blank" rel="noopener noreferrer" ${ctaAttrs(l.href,position)}>${esc(l.linkText)}</a>`;
+// Every box also points at the purchase guide, the one page that sorts all paid articles by symptom.
+const guideLink='<p class="note-guide-link">どれを買えばいいか迷ったら、症状別に選べる<a href="/note-guide/">有料note購入ガイド</a>で価格と内容を比べてください。</p>';
+export const noteBlock=e=>{const position=e.placement==='end'?'box_end':e.placement==='result'?'box_result':'box_hero';return `<!-- note-paid:start --><aside class="next-box note-paid" aria-label="${esc(e.title)}"><b>${esc(e.title)}</b><p>${esc(e.lead)}${link(e,position)}${esc(e.tail||'')}${(e.more||[]).map(m=>`${esc(m.text||'')}${link(m,position)}${esc(m.tail||'')}`).join('')}</p>${guideLink}</aside><!-- note-paid:end -->`;};
+export const troubleBlock=e=>`<!-- note-trouble:start --><aside class="next-box note-paid" aria-label="困ったときのnote記事">${e.trouble.map(t=>`<p>${esc(t.lead)}${link(t,'box_trouble')}${esc(t.tail||'')}</p>`).join('')}</aside><!-- note-trouble:end -->`;
 // Index just past the first <section>...</section> inside <main> (the hero), or -1.
 const heroEnd=html=>{
  const mainAt=html.indexOf('<main');
@@ -70,5 +73,13 @@ for(const e of entries){
   out=at===-1?insertBlock(html,'</main>','note-paid',noteBlock(e)):html.slice(0,at)+noteBlock(e)+html.slice(at);
  }
  await writeFile(file,out);
+}
+// Diagnosis pages render one result-matched article in JS (assets/class-check.js),
+// so no static box may remain there from an older data entry.
+for(const path of ['class-check/index.html']){
+ const file=resolve(root,path);
+ const html=await readFile(file,'utf8');
+ const out=strip(html);
+ if(out!==html)await writeFile(file,out);
 }
 console.log(`note links: ${entries.length} pages`);

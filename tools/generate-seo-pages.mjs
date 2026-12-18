@@ -1,15 +1,17 @@
 import {evidenceBlock,evidenceStyles} from './guide-evidence.mjs';
+import {utmHref,ctaAttrs,priceLabel,productHref,yen} from './note-cta.mjs';
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 
 const root = resolve(import.meta.dirname, "..");
 const readJson = async (path) => JSON.parse(await readFile(resolve(root, path), "utf8"));
-const [pages, builds, site, classes, terms] = await Promise.all([
+const [pages, builds, site, classes, terms, catalog] = await Promise.all([
   readJson("data/seo-pages.json"),
   readJson("data/builds.json"),
   readJson("data/site.json"),
   readJson("data/classes.json"),
-  readJson("data/dictionary.json")
+  readJson("data/dictionary.json"),
+  readJson("data/note-catalog.json")
 ]);
 const base = site.baseUrl;
 const publisher = "ca-pub-7738997902416481";
@@ -134,6 +136,39 @@ function termLinks(slugs) {
   return `<ul class="term-links">${items.map((term) => `<li><a href="/dictionary/${term.slug}/">${esc(term.term)}</a>：${esc(term.oneLine)}</li>`).join("")}</ul>`;
 }
 
+
+// Purchase guide (/note-guide/): symptom flowchart, main comparison and the per-build
+// list, all rendered from data/note-catalog.json so prices stay in one place.
+const noteLink=(product,position,label)=>`<a href="${esc(utmHref(productHref(product),position))}" target="_blank" rel="noopener noreferrer" ${ctaAttrs(productHref(product),position)}>${esc(label)}</a>`;
+function noteGuide(kind){
+ const {beginner,defense,economy}=catalog.products;
+ if(kind==="flow"){
+  const card=(symptom,desc,product,label)=>`<div class="note-flow-card"><b>${esc(symptom)}</b><p>${esc(desc)}</p>${noteLink(product,"guide_flow",`${label}（${priceLabel(product)}）`)}</div>`;
+  return `<div class="note-flow">${[
+   card("Actの途中で詰まっている・進め方が分からない","クラス選びからAct1〜6の詰まり対策、エンドゲーム入門までを1本にまとめた入口の1冊です。ビルドがまだ決まっていない方もここから。",beginner,"初心者完全ガイドを読む"),
+   card("すぐ死ぬ・ボスで止まる","耐性・ライフ・ESの段階別目安表と、死因の切り分け手順です。火力の前に防御の穴を潰したい方へ。",defense,"防御チェックを読む"),
+   card("ビルドは決まっている","そのビルド専用の完全攻略（各¥980）があります。下のビルド別一覧から自分のビルドを選んでください。必須パッシブと取る順番、部位別の装備オプション、Act別の詰まり対策入りです。",beginner,"ビルドが未定なら初心者完全ガイドへ"),
+   card("通貨で稼ぎたい・装備の値付けが分からない","取引の3方式、値付けの判断、周回とクラフトの手順をまとめたエンドゲーム向けの1冊です。",economy,"エンドゲーム経済完全攻略を読む")
+  ].join("")}</div>`;
+ }
+ if(kind==="compare"){
+  const row=(name,product,who)=>`<tr><th scope="row">${noteLink(product,"guide_compare",name)}</th><td data-label="価格">${esc(priceLabel(product))}</td><td data-label="有料部分">約${product.paidChars.toLocaleString("ja-JP")}字</td><td data-label="対象">${esc(product.acts)}</td><td data-label="こんな人">${esc(who)}</td></tr>`;
+  return `<div class="comparison-scroll"><table class="note-compare"><thead><tr><th scope="col">記事</th><th scope="col">価格</th><th scope="col">有料部分</th><th scope="col">対象Act</th><th scope="col">こんな人</th></tr></thead><tbody>${[
+   row("初心者完全ガイド",beginner,"Actで詰まっている／ビルドが未定"),
+   row("すぐ死ぬ人の防御チェック",defense,"すぐ死ぬ／ボスで止まる"),
+   row("各ビルド完全攻略（27ビルド分）",beginner,"ビルドが決まっている（下の一覧から選択）"),
+   row("エンドゲーム経済完全攻略",economy,"通貨で稼ぎたい／値付けで迷う")
+  ].join("")}</tbody></table></div><p>価格と有料部分の文字数は${esc(catalog.checkedAt)}時点のnote掲載情報です。セール中の記事は終了日を過ぎると通常価格に戻ります。</p>`;
+ }
+ if(kind==="builds"){
+  const rows=builds.filter(b=>catalog.builds[b.id]).map(b=>{const product=catalog.builds[b.id];
+   return `<tr><th scope="row"><a href="/builds/${b.classSlug}/${b.slug}/">${esc(b.name)}</a></th><td data-label="完全攻略">${noteLink(product,"guide_builds",product.title)}</td><td data-label="価格">${esc(priceLabel(product))}</td><td data-label="有料部分">約${product.paidChars.toLocaleString("ja-JP")}字</td><td data-label="対象">${esc(product.acts)}</td></tr>`;}).join("");
+  const rest=builds.filter(b=>!catalog.builds[b.id]);
+  return `<div class="comparison-scroll"><table class="note-compare"><thead><tr><th scope="col">ビルド</th><th scope="col">完全攻略（note）</th><th scope="col">価格</th><th scope="col">有料部分</th><th scope="col">対象Act</th></tr></thead><tbody>${rows}</tbody></table></div><p>専用の完全攻略がない${rest.length}ビルド（${rest.map(b=>`<a href="/builds/${b.classSlug}/${b.slug}/">${esc(b.name)}</a>`).join("、")}）は、${noteLink(beginner,"guide_builds",`初心者完全ガイド（${priceLabel(beginner)}）`)}のAct攻略の進め方を土台に、各ビルドページの育成手順と組み合わせて進めるのが近道です。</p>`;
+ }
+ return "";
+}
+
 function renderSection(section) {
   const paragraphs = (section.paragraphs ?? []).map((paragraph) => `<p>${esc(paragraph)}</p>`).join("");
   const bullets = section.bullets?.length ? `<ul>${section.bullets.map((item) => `<li>${esc(item)}</li>`).join("")}</ul>` : "";
@@ -146,8 +181,9 @@ function renderSection(section) {
   const notesHtml = section.buildNotes ? buildNotes(section.buildNotes) : section.buildGear ? buildGear(section.buildGear) : "";
   const buildTableHtml = section.buildTable ? buildTable(section.buildTable) : "";
   const termHtml = section.termLinks ? `${section.termIntro ? `<p>${esc(section.termIntro)}</p>` : ""}${termLinks(section.termLinks)}` : "";
+  const noteGuideHtml = section.noteGuide ? noteGuide(section.noteGuide) : "";
   const links = section.links?.length ? `<div class="related-links">${section.links.map((item) => `<a href="${item.url}">${esc(item.label)}</a>`).join("")}</div>` : "";
-  return `<section${section.id ? ` id="${esc(section.id)}"` : ""}><h2>${esc(section.heading)}</h2>${paragraphs}${table}${bullets}${matchedNote}${buildsHtml}${buildTableHtml}${notesHtml}${classHtml}${termHtml}${links}</section>`;
+  return `<section${section.id ? ` id="${esc(section.id)}"` : ""}><h2>${esc(section.heading)}</h2>${paragraphs}${table}${bullets}${matchedNote}${buildsHtml}${buildTableHtml}${notesHtml}${classHtml}${termHtml}${noteGuideHtml}${links}</section>`;
 }
 
 for (const page of pages) {

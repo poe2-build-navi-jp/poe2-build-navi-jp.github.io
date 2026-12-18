@@ -16,8 +16,8 @@ const marker = /<!-- Google tag \(gtag\.js\) -->[\s\S]*?<!-- \/Google tag -->/;
 // dns-prefetch is a same-line fallback for browsers that ignore preconnect's crossorigin form.
 const preconnectTag = '<!-- perf-preconnect:start --><link rel="preconnect" href="https://www.googletagmanager.com"><link rel="preconnect" href="https://www.google-analytics.com"><link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin><link rel="dns-prefetch" href="https://www.googletagmanager.com"><link rel="dns-prefetch" href="https://www.google-analytics.com"><link rel="dns-prefetch" href="https://pagead2.googlesyndication.com"><!-- perf-preconnect:end -->';
 const preconnectMarker = /<!-- perf-preconnect:start -->[\s\S]*?<!-- perf-preconnect:end -->/;
-const eventTag = '<script defer src="/assets/analytics-events.js?v=20260923-1"></script>';
-const eventMarker = /<script defer src="\/assets\/analytics-events\.js[^\"]*"><\/script>/g;
+const eventTag = '<script defer src="/assets/analytics-events.js?v=20261218-1"></script>';
+const eventMarker = /<script defer(?:="")? src="\/assets\/analytics-events\.js[^\"]*"><\/script>\n?/g;
 // Every indexable page carries the AdSense account meta and loader, whichever generator wrote it.
 const adsensePublisher = "ca-pub-7738997902416481";
 const adsenseMeta = `<meta name="google-adsense-account" content="${adsensePublisher}">`;
@@ -51,14 +51,14 @@ async function inject(directory = "") {
     if (indexable && !html.includes("pagead/js/adsbygoogle.js")) {
       html = html.replace(adsenseMeta, `${adsenseMeta}${adsenseScript}`);
     }
-    const tracksEvents = ["simulator/index.html","en/simulator/index.html"].includes(path) || path === "index.html"
-      || /^(best-builds|tier-list|league-starter|leveling|poe2-1-0)\/index\.html$/.test(path)
-      || /^builds\/[^/]+\/[^/]+\/index\.html$/.test(path)
-      || /^(guides|skills|equipment|dictionary)\/(?:[^/]+\/)?index\.html$/.test(path);
-    if (tracksEvents && !html.includes("/assets/analytics-events.js")) {
+    // Every indexable page: the note CTA measurement (note_cta_click) must cover
+    // every page that carries a paid-note link, not only the reading pages.
+    const tracksEvents = indexable;
+    // Always re-insert at the canonical block position so regeneration is stable
+    // regardless of which step first added the script.
+    html = html.replace(eventMarker, "");
+    if (tracksEvents) {
       html = insertBlock(html, "</head>", "analytics-events", eventTag);
-    } else if (!tracksEvents) {
-      html = html.replace(eventMarker, "");
     }
     const usesUpdatedLayout = path === "index.html" || /^builds\/[^/]+\/[^/]+\/index\.html$/.test(path);
     if (usesUpdatedLayout) {
