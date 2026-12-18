@@ -11,6 +11,9 @@
  input,select{font-size:16px}
  .build-hero-grid{display:flex;flex-direction:column}
  .level-card{order:-1;width:100%}
+ /* Show the build name before the level card: search visitors must see which build the page is about. */
+ .build-hero-grid>div:first-child{display:contents}
+ .build-hero-grid>div:first-child>:is(#build-class,#build-name){order:-2}
  .fact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .mobile-sticky{bottom:max(8px,env(safe-area-inset-bottom));left:12px;right:12px}
  .site-footer{padding-bottom:calc(88px + env(safe-area-inset-bottom))}
