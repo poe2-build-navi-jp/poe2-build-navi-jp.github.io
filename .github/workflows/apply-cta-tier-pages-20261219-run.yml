@@ -1,0 +1,56 @@
+name: Apply CTA tier pages 20261219
+on:
+  push:
+    branches: [cta-tier-pages-20261219]
+    paths: [".github/workflows/apply-cta-tier-pages-20261219-run.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: cta-tier-pages-20261219
+          fetch-depth: 0
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+      - name: Download and apply verified update
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release download cta-tier-pages-20261219-zip --pattern 'cta-tier-pages-20261219.zip'
+          test "$(find . -maxdepth 1 -name '*.zip' | wc -l)" -eq 1
+          unzip -l cta-tier-pages-20261219.zip
+          rm -rf /tmp/extracted
+          mkdir -p /tmp/extracted
+          unzip -o cta-tier-pages-20261219.zip -d /tmp/extracted
+          echo "Extracted files:"
+          find /tmp/extracted -type f | sort
+          test "$(find /tmp/extracted -type f | wc -l)" -eq 6
+          test ! -e /tmp/extracted/.github
+          rsync -a /tmp/extracted/ ./
+          rm -f cta-tier-pages-20261219.zip
+          rm -f .github/workflows/apply-cta-tier-pages-20261219-run.yml
+      - run: npm ci
+      - run: npm test
+        env:
+          NODE_OPTIONS: --max-old-space-size=4096
+      - name: Commit and push
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git status --short
+          git add -A
+          CHANGED=$(git diff --cached --name-only -- . ':(exclude).github/workflows/apply-cta-tier-pages-20261219-run.yml' | wc -l)
+          echo "Changed files excluding temporary workflow: $CHANGED"
+          git diff --cached --name-only
+          test "$CHANGED" -eq 6
+          git commit -m "導線ボックスをヒーロー直後へ移動（Tier表・初心者ビルドなど5ページ）"
+          git push origin HEAD:cta-tier-pages-20261219
