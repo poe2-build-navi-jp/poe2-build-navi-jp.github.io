@@ -37,7 +37,10 @@ jobs:
           rm -f .github/workflows/apply-cta-top-pages-20261219-run.yml
           rm -rf .github/workflows/apply-cta-top-pages-20261219.yml
       - name: Test
-        run: npm test
+        run: |
+          npm ci --ignore-scripts
+          npm test
+          rm -rf node_modules
       - name: Commit and push
         run: |
           set -euo pipefail
