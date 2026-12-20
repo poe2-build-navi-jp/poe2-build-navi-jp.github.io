@@ -22,7 +22,7 @@ await new Promise(resolve => server.listen(4173, '127.0.0.1', resolve));
 const examples = JSON.parse(await readFile(resolve(root, 'data/simulator-examples.json')));
 const saved = structuredClone(examples.examples.find(example => example.id === 'complete-mercenary-twister-gemling').saved);
 saved.notes = 'PRIVATE NOTES NEVER IN PUBLIC EXPORT';
-saved.calculation = {...saved.calculation, engine: saved.engine, dataVersion: '0.5.5.5', guideRevision: 'earlier-guide'};
+saved.calculation = {...saved.calculation, engine: saved.engine, dataVersion: '0.5.5.5', guideRevision: 'earlier-guide'}; const index = JSON.parse(await readFile(resolve(root, 'data/simulator-index.json'))); saved.request.tree_version = index.treeVersion;
 const preset = saved.preset, auto = 'poe2-simulator:v1:' + preset;
 const named = JSON.stringify({version: 1, plans: [{id: 'qa-review-source', name: 'QA <img src=x onerror=alert(1)>', saved}]});
 const open = async (page, selector) => {
