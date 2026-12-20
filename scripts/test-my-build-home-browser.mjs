@@ -12,7 +12,7 @@ const preset='mercenary-twister-gemling',otherPreset='ranger-ice-shot-deadeye',a
 const target=structuredClone(examples.examples.find(e=>e.id==='complete-'+preset).saved),working=structuredClone(target),other=structuredClone(examples.examples.find(e=>e.id==='complete-'+otherPreset).saved);
 working.request.character.level=85;working.savedAt='2026-11-16T16:00:00Z';working.notes='PRIVATE HOME NOTES';working.request.items=working.request.items.filter(item=>item.slot!=='helmet');working.request.socket_groups[0].gems[0].level=1;
 const remove=target.request.allocated_nodes.filter(id=>index.nodes[id]?.kind==='normal').slice(-2);working.request.allocated_nodes=working.request.allocated_nodes.filter(id=>!remove.includes(id));
-target.savedAt='2026-11-16T14:00:00Z';other.savedAt='2026-11-16T15:00:00Z';other.request.character.level=83;
+target.savedAt='2026-11-16T14:00:00Z';other.savedAt='2026-11-16T15:00:00Z';other.request.character.level=83;target.request.tree_version=working.request.tree_version=index.treeVersion;
 const name='<img src=x onerror=alert(1)>',goal=makeGoal({kind:'example',id:'home-goal',name:'Goal Lv100',saved:target},preset);
 const values={[auto]:JSON.stringify(working),['poe2-simulator:v1:'+otherPreset]:JSON.stringify(other),[namedPlanKey(preset)]:JSON.stringify({version:1,plans:[{id:'home-named',name,saved:target}]}),[goalKey(preset)]:JSON.stringify(goal)};
 const types={'.html':'text/html; charset=utf-8','.js':'text/javascript','.json':'application/json','.css':'text/css','.svg':'image/svg+xml','.webp':'image/webp','.png':'image/png'};
