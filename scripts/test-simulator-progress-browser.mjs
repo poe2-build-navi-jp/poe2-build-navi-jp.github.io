@@ -20,9 +20,9 @@ const server = createServer(async (request, response) => {
 });
 await new Promise(resolve => server.listen(4173, '127.0.0.1', resolve));
 const examples = JSON.parse(await readFile(resolve(root, 'data/simulator-examples.json')));
-const saved = structuredClone(examples.examples.find(example => example.id === 'complete-mercenary-twister-gemling').saved);
+const saved = structuredClone(examples.examples.find(example => example.id === 'complete-1-0-ranger-ice-shot-deadeye').saved);
 saved.notes = 'PRIVATE NOTES NEVER IN PUBLIC EXPORT';
-saved.calculation = {...saved.calculation, engine: saved.engine, dataVersion: '0.5.5.5', guideRevision: 'earlier-guide'};
+saved.calculation = {...saved.calculation, engine: saved.engine, dataVersion: '0.5.5.5', guideRevision: 'earlier-guide'}; const index = JSON.parse(await readFile(resolve(root, 'data/simulator-index.json'))); saved.request.tree_version = index.treeVersion;
 const preset = saved.preset, auto = 'poe2-simulator:v1:' + preset;
 const named = JSON.stringify({version: 1, plans: [{id: 'qa-review-source', name: 'QA <img src=x onerror=alert(1)>', saved}]});
 const open = async (page, selector) => {
@@ -68,7 +68,7 @@ try {
           assert(download.suggestedFilename().endsWith('.build'));
           const exported = JSON.parse(await readFile(await download.path(), 'utf8'));
           assert.equal(exported.name, 'QA build planner');
-          assert.equal(exported.skills[0].id, 'Metadata/Items/Gem/SkillGemTwister');
+          assert.equal(exported.skills[0].id, 'Metadata/Items/Gem/SkillGemIceShot');
           assert.equal(exported.skills[0].support_skills.length, 3);
           assert(exported.passives.length > 20);
           assert(!JSON.stringify(exported).includes(saved.notes));

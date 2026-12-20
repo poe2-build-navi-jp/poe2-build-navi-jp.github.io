@@ -38,6 +38,8 @@ const skills = {
  'shadow-trap-infiltrator':['Shrapnel Trap','Freezing Trap'],
  'duelist-cyclone-bleed-master-at-arms':['Cyclone'],
  'shadow-dagger-assassin':['Blade of Night','Viper Strike'],
+ 'shadow-frozen-shade-assassin':['Blade of Night','Shadow Assault'],
+ 'shadow-pinning-eclipse-assassin':['Blade of Night','Shadow Assault'],
  'duelist-charged-slash-knight':['Charged Slash','Bloodied Blade'],
  'warrior-slam-titan':['Sunder','Earthshatter'],
  'witch-exsanguinate-blood-mage':['Exsanguinate','Bonestorm'],

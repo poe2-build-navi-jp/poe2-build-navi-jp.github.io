@@ -8395,6 +8395,538 @@
     ]
   },
   {
+    "id": "shadow-frozen-shade-assassin",
+    "slug": "frozen-shade-assassin",
+    "classSlug": "shadow",
+    "name": "凍結シェード・アサシン",
+    "seoTitle": "PoE2 凍結シェード アサシン ビルド｜冬の牙・Eclipse育成・装備",
+    "seoDescription": "PoE2 1.0の凍結シェード・アサシン。必須装備の冬の牙（Winter's Bite）で敵を凍結してからShadeと一緒にブレードオブナイトで斬る型の、Lv1〜Endgame育成、使うスキル、パッシブ取得順、部位別装備を海外実走ガイドをもとに整理。",
+    "className": "シャドウ",
+    "ascendancy": "アサシン",
+    "version": "1.0",
+    "updatedAt": "2026-12-20",
+    "status": "verified",
+    "mainSkill": "ブレードオブナイト（Blade of Night）＋Eclipse＋ヘラルドオブアイス（Herald of Ice）",
+    "mainSkillTiming": {
+      "available": "ブレードオブナイト（Blade of Night）はLv6から使用可能。EclipseはLv52解禁",
+      "checkedAt": "2026-12-20",
+      "guide": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-ombre-freeze-eclipse-assassin-saison-1-0",
+      "recommendedSwitch": "冬の牙（Winter's Bite）入手後に凍結シェード型へ切り替え。入手前はダガー毒／インペイル型で進める",
+      "source": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-ombre-freeze-eclipse-assassin-saison-1-0"
+    },
+    "beginnerRating": 2,
+    "damageRating": 4,
+    "defenseRating": 3,
+    "mappingRating": 4,
+    "bossRating": 4,
+    "difficulty": "高（ステルス連携、武器セット切替、必須ユニーク入手）",
+    "budget": "固定価格なし",
+    "leagueStarter": false,
+    "ssf": false,
+    "strengths": [
+      "冬の牙（Winter's Bite）の開幕凍結で敵を止めてから連携を通せるため、ボスの動きに連携を外される詰まりを減らせます。",
+      "Eclipse中は全ての攻撃がステルスからの待ち伏せとして扱われ、Shadeの持続時間が止まるため、凍結が防御と火力維持の両方に働きます。",
+      "ヘラルドオブアイスの爆発で群れ処理が速く、海外実走ガイドではエンドゲーム更新まで構成が示されています。"
+    ],
+    "weaknesses": [
+      "必須装備は冬の牙（Winter's Bite）で代替はありません。入手前はダガー毒／インペイル型で進め、入手後に切り替える前提です。",
+      "操作ボタンと武器セット切替が多く、1ボタンで回したい人には向きません。",
+      "冬の牙は物理ダメージを持たず凍結時間も短いため、主力武器にすると火力が落ちます。"
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "ヴァイパーストライク（Viper Strike）＋エセリアルナイフ（Ethereal Knives）→Lv6からブレードオブナイト（Blade of Night）",
+        "supports": "ヴァイパーストライクにEscalating Poison。エセリアルナイフにBrutality I、Retreat I。ブレードオブナイトにLightning Attunement、Innervate。シュラウド（Shroud）にConceal、スピリットはJagged Edge。",
+        "passivePriority": "Act1はFlow Like Water、Essence of the Storm、衝撃の一撃（Concussive Attack）方向。攻撃速度と移動を先に確保します。",
+        "gearPriority": "ダガー2本が最重要。ベースはCrone Knife（Lv5）→Simple Dagger（Lv10）。物理ダメージ増加と固定ダメージを優先します。冬の牙（Winter's Bite）は必須装備ですが、この段階では主力にせず、入手できたら武器セット2で開幕だけ使います。",
+        "replaceGear": "弱い方のダガーから更新。移動速度のないブーツを交換。",
+        "caution": "シュラウドは群れの隣に着地し、真上に降りないでください。ステルスからブレードオブナイトを入れるのが型です。",
+        "transitionCondition": "Lv11到達。シュラウド→ブレードオブナイトの入りが安定していること。",
+        "nowActions": [
+          "着地位置と連携の入りを覚える",
+          "ダガー2本の更新を続ける",
+          "移動速度付きブーツを探す"
+        ]
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "ブレードオブナイト（Blade of Night）＋シャドウアサルト（Shadow Assault）＋ヴァイパーストライク（Viper Strike）",
+        "supports": "ブレードオブナイトにMomentumを追加。シャドウアサルトはCrescendo I、のちにRage I、Concentrated Area。ジェム優先はブレードオブナイト→シャドウアサルト→エセリアルナイフ→シュラウド。",
+        "passivePriority": "Act2はMystic Stance、Step Like Mist、Mindful Awareness、殺人者の本能（Killer Instinct）、A Debt to Darkness方向。闇の土台を作ります。",
+        "gearPriority": "Lv16でSkinning Knifeへ更新。指輪・手袋の固定物理・冷気ダメージを整え始めます。",
+        "replaceGear": "Lv16未満のダガーを優先して交換。",
+        "caution": "冬の牙がない間はダガー毒／インペイル型の進め方で問題ありません。凍結シェード型への切り替えは冬の牙の入手後です。",
+        "transitionCondition": "Lv21到達。Lv16のダガー更新を済ませていること。",
+        "nowActions": [
+          "Lv16でダガーを更新する",
+          "ジェム優先順を守る",
+          "シャドウアサルトをボスで試す"
+        ]
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "ブレードオブナイト（Blade of Night）＋シャドウアサルト（Shadow Assault）＋シャドウエクストラクション（Shadow Extraction）",
+        "supports": "Lv22からシャドウエクストラクション（Vampirism）で闇に包まれた敵を消費してShadeを生みます。ボスはシュラウド→エセリアルナイフ2回→ブレードオブナイト→シャドウエクストラクション→シャドウアサルト。",
+        "passivePriority": "Act3はEye for Trouble、Dissimulation、Spectral Ward、Deceptive Coin方向。Shadeと防御を厚くします。アセンダンシーはProspero's Blade→First Bloodの順が凍結型の実走構成です。",
+        "gearPriority": "ダガーは物理ダメージ増加と固定冷気・物理ダメージ、クリティカル率を優先。アミュレットはスピリットと近接スキルレベル。",
+        "replaceGear": "固定ダメージの低い指輪・手袋を交換。",
+        "caution": "First Bloodがアセンダンシーのノード名で、Bloodstalkerはそのノードで得るスキル名です。",
+        "transitionCondition": "Lv31到達。Shadeを増やす手順が安定していること。",
+        "nowActions": [
+          "Shadeを上限まで増やす手順を覚える",
+          "試練を済ませる",
+          "アミュレットを更新する"
+        ]
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "ブレードオブナイト（Blade of Night）＋シャドウアサルト（Shadow Assault）＋グリムバーゲン（Grim Bargain）",
+        "supports": "Act3からグリムバーゲンを入れ、クリティカルで闇を回復します。BloodstalkerにRetreat I〜II、Duplicityは防御のボタンとして使います。",
+        "passivePriority": "Dissimulation、Spectral Ward方向を続け、胴の回避からエネルギープロテクションを得る形に合わせます。",
+        "gearPriority": "Lv33でObsidian Daggerへ更新。頭・胴は回避または回避／ESベースに耐性とクリティカル率。",
+        "replaceGear": "Lv33未満のダガーを交換。耐性の低い防具を交換。",
+        "caution": "固定ダメージ装備がそろったらヴァイパーストライクを外し、ブレードオブナイト＋シャドウアサルトへ寄せます。",
+        "transitionCondition": "Lv41到達。Lv33のダガー更新と耐性の整備を済ませていること。",
+        "nowActions": [
+          "Lv33でダガーを更新する",
+          "グリムバーゲンを入れる",
+          "耐性を上限へ寄せる"
+        ]
+      },
+      {
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "ブレードオブナイト（Blade of Night）＋シャドウアサルト（Shadow Assault）＋Eclipse",
+        "supports": "Lv52でEclipse解禁（Glorious Carnage、Efficiency II、Rapid Casting II）。ヘラルドオブアイス（Herald of Ice）にMagnified Area II、Elemental Focus、Elemental Armament II。武器セット2は冬の牙＋ワーリングブレード（Whirling Blades、Rapid Attacks II、Ice Bite II、Deep Freeze）でボス開幕に凍結と串刺しを付けます。",
+        "passivePriority": "Act4以降はDizzying Sweep、Substitution、Perandus Heirloom、Shuriken方向。武器セットパッシブはセット1にFirst ApproachとEssence of the Storm、セット2にLasting Anguish、Sharpened Storm、Kite Runner、Vivisectionを分ける型があります。アセンダンシーはDark Fortuneへ進めます。",
+        "gearPriority": "Lv49 Kris Knifeへ更新。必須装備の冬の牙を武器セット2に置き、主力ダガーは物理・固定冷気・クリティカル率を優先します。トレード価格は変動するため、購入前にその時点の相場を確認してください。",
+        "replaceGear": "Lv49未満の主力ダガーを交換。冬の牙を主力にしている場合は武器セット2へ移す。",
+        "caution": "冬の牙は物理ダメージを持たず凍結時間も短いため、役割は開幕で止めて串刺しを付けることに絞ってください。代替のレアダガーでは凍結シェード型になりません。",
+        "transitionCondition": "キャンペーン終了。冬の牙とEclipseの回しが安定していること。",
+        "nowActions": [
+          "冬の牙を武器セット2に置く",
+          "Eclipseの回しを覚える",
+          "ヘラルドオブアイスのスピリット枠を確保する"
+        ]
+      },
+      {
+        "label": "Mapping開始",
+        "mainSkill": "ブレードオブナイト（Blade of Night）＋シャドウアサルト（Shadow Assault）＋Eclipse＋ヘラルドオブアイス（Herald of Ice）",
+        "supports": "ブレードオブナイトはLightning Attunement、Innervate、MomentumからElemental Armament IIへ伸ばします。シャドウアサルトはCrescendo II、Concentrated Area、Rapid Attacks II。スピリット・補助枠にGhost Dance、Mana Remnants、Wind Dancerを入れます。",
+        "passivePriority": "エンドゲーム方向はHail、Harness the Elements、Bestial Skin、Enhanced Reflexes。アセンダンシーはMarked for Deathまで進め、Assassin's Markを凍結で発動させます。",
+        "gearPriority": "必須ユニークは冬の牙のみです。手袋は固定ダメージとクリティカル率、アミュレットはスピリット・近接スキルレベルでアノイントはLockdown。靴は回避／ESベースで偏向・移動速度・混沌耐性を優先します。",
+        "replaceGear": "耐性とライフの低い防具を交換。移動速度のないブーツを交換。",
+        "caution": "凍結しない場合は開幕ヒットになっているか確認してください。冬の牙の凍結は開幕が条件です。",
+        "transitionCondition": "初期マップを安定して回れていること。",
+        "nowActions": [
+          "耐性を上限、混沌耐性30〜40%を目標にする",
+          "固定ダメージを積む",
+          "Eclipseの維持を確認する"
+        ]
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "ブレードオブナイト（Blade of Night）＋Eclipse＋ヘラルドオブアイス（Herald of Ice）",
+        "supports": "Assassin's MarkにCharged Mark、Innervate、Eternal Mark、Mark of Siphoning II。Ghost DanceにCooldown Recovery II、Direstrike II、Wind DancerにDirestrike I、Magnified Area IIを付ける形があります。",
+        "passivePriority": "HailとHarness the Elementsを軸に、Shadeの上限と最大闇、クリティカルを伸ばします。",
+        "gearPriority": "手袋にRune of Renownを入れると栄光の生成が増え、Eclipseを維持しやすくなります。指輪は固定物理・冷気ダメージを優先し、Polcirkelnはダガー自体で凍結できる段階では固定ダメージ指輪へ替えます。",
+        "replaceGear": "固定ダメージの低い指輪・手袋を交換。",
+        "caution": "冷気に寄せすぎると主力の物理が落ちます。凍結は止めるため、火力は主力ダガーと役割を分けてください。",
+        "transitionCondition": "マップ周回とボスの両方でEclipseを維持できていること。",
+        "nowActions": [
+          "栄光の生成を増やす",
+          "クリティカル率を伸ばす",
+          "耐性とライフを落とさない"
+        ]
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "ブレードオブナイト（Blade of Night）＋Eclipse＋ヘラルドオブアイス（Herald of Ice）",
+        "supports": "エンドゲームのブレードオブナイトはClose Combat II、Embitter、Elemental Armament II、Chaos Attunement、Rakiata's Flowの組み合わせが最新の実走型です。Rakiata's Flowがない間はRapid Attacks IIまたはMagnified Area IIで代用できます。",
+        "passivePriority": "Rakiata's Flowを使う場合はHeavy FrostとThin Iceを外し、使わない場合は両方を残します。",
+        "gearPriority": "Lv79以降はCrescent Dagger（待ち伏せがLunaris強化になり物理が冷気に変換され凍結蓄積が増える）が本命です。Prospero's Bladeのピースは接尾辞に強化攻撃ダメージ、接頭辞にレア・ユニーク敵へのダメージを優先します。冬の牙は必須装備のまま武器セット2に置きます。",
+        "replaceGear": "弱い方の主力ダガーからCrescent Daggerへ移行。",
+        "caution": "Eclipse中は全てのヒットが強化攻撃として扱われるため、強化攻撃だけに効く要素が常時火力になります。",
+        "transitionCondition": "Crescent Daggerと新リンクで凍結と爆発連鎖が回っていること。",
+        "nowActions": [
+          "Crescent Daggerへ移行する",
+          "新リンクへ切り替える",
+          "Shade上限と最大闇を伸ばす"
+        ]
+      }
+    ],
+    "gearPriorities": [
+      "必須装備：冬の牙（Winter's Bite）。代替なし。武器セット2に置き、ボス開幕の凍結と串刺し専用に使う",
+      "主力ダガー2本：物理ダメージ増加 → 固定冷気・物理ダメージ → クリティカル率。エンドゲームはCrescent Dagger",
+      "指輪・手袋：固定物理・冷気ダメージ → クリティカル率 → 耐性",
+      "アミュレット：スピリット → 近接スキルレベル → クリティカル率・ダメージ。アノイントはLockdown",
+      "ブーツ：移動速度 → 偏向 → 混沌耐性",
+      "頭・胴：回避または回避／ESベース → 耐性上限 → クリティカル率"
+    ],
+    "sources": [
+      {
+        "name": "Kami Labs: S-TIER | SHADOW FREEZE ECLIPSE ASSASSIN BUILD (@SiahZ) | SEASON 1.0（2026年12月15日エンドゲーム更新、12月19日改稿）",
+        "url": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-ombre-freeze-eclipse-assassin-saison-1-0",
+        "checkedAt": "2026-12-20",
+        "type": "海外実走ガイド"
+      },
+      {
+        "name": "TellingPointy: SiahZ's Perma Eclipse Shadow Assassin League Starter（2026年12月19日改稿）",
+        "url": "https://tellingpointy.com/technology/1-0-siahzs-perma-eclipse-shadow-assassin-league-starter/",
+        "checkedAt": "2026-12-20",
+        "type": "海外実走ガイド"
+      },
+      {
+        "name": "poe2dictionary: 日本語ユニーク一覧（冬の牙）",
+        "url": "https://poe2dictionary.com/ja/uniques/",
+        "checkedAt": "2026-12-20",
+        "type": "日本語正式名の照合"
+      },
+      {
+        "name": "poe2dictionary: 日本語スキル一覧（ブレードオブナイト、シュラウド、ヘラルドオブアイス等）",
+        "url": "https://poe2dictionary.com/ja/skills/",
+        "checkedAt": "2026-12-20",
+        "type": "日本語正式名の照合"
+      }
+    ],
+    "audience": "ボスの動きに連携を外されるアサシン使い。冬の牙を入手してから凍結で止めて斬る型へ切り替えたい人",
+    "ratingEvidence": {
+      "checkedAt": "2026-12-20",
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": true,
+          "moderateOperation": false,
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
+        },
+        "verifiedChecks": {
+          "earlyMainSkill": {
+            "basis": "主力のブレードオブナイトはLv6から使用（実走ガイド）",
+            "source": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-ombre-freeze-eclipse-assassin-saison-1-0"
+          }
+        },
+        "note": "Lv6主力は確認できました。必須ユニークの冬の牙と武器セット切替があるため、操作の簡単さ、SSF適性、安全な立ち回りは含めません。",
+        "score": 2
+      },
+      "damage": {
+        "basis": "長所",
+        "checkedAt": "2026-12-20",
+        "note": "海外実走ガイドは高評価ですが、アセンダンシー評価Bと食い違うため保守側で評価します。",
+        "quote": "Freeze Eclipse Assassin",
+        "score": 4,
+        "source": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-ombre-freeze-eclipse-assassin-saison-1-0",
+        "sourceName": "Kami Labs: Freeze Eclipse Assassin"
+      },
+      "defense": {
+        "basis": "長所",
+        "checkedAt": "2026-12-20",
+        "note": "凍結で敵を止める防御面は実走構成の核ですが、耐久そのものは回避寄りのため中位に置きます。",
+        "quote": "Freeze Eclipse Assassin",
+        "score": 3,
+        "source": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-ombre-freeze-eclipse-assassin-saison-1-0",
+        "sourceName": "Kami Labs: Freeze Eclipse Assassin"
+      },
+      "mapping": {
+        "basis": "長所",
+        "checkedAt": "2026-12-20",
+        "note": "ヘラルドオブアイスの爆発連鎖による群れ処理を根拠にします。",
+        "quote": "Freeze Eclipse Assassin",
+        "score": 4,
+        "source": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-ombre-freeze-eclipse-assassin-saison-1-0",
+        "sourceName": "Kami Labs: Freeze Eclipse Assassin"
+      },
+      "boss": {
+        "basis": "長所",
+        "checkedAt": "2026-12-20",
+        "note": "冬の牙の開幕凍結と串刺しで連携を通す構成を根拠にします。",
+        "quote": "Freeze Eclipse Assassin",
+        "score": 4,
+        "source": "https://tellingpointy.com/technology/1-0-siahzs-perma-eclipse-shadow-assassin-league-starter/",
+        "sourceName": "TellingPointy: Perma Eclipse Shadow Assassin"
+      }
+    },
+    "changeHistory": [
+      {
+        "date": "2026-12-20",
+        "summary": "新規追加しました。海外実走ガイドをもとに、必須装備の冬の牙、段階別スキル、パッシブ取得順、部位別装備を整理しています。"
+      }
+    ],
+    "reviewedFacts": {
+      "difficulty": "高（必須ユニーク入手と武器セット切替）",
+      "operation": "高（ステルス連携と開幕凍結の手順）",
+      "gearDependence": "必須ユニークは冬の牙（Winter's Bite）のみで代替なし",
+      "ssfNote": "冬の牙の入手時期が読めないためSSF向きではない",
+      "source": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-ombre-freeze-eclipse-assassin-saison-1-0",
+      "checkedAt": "2026-12-20"
+    }
+  },
+  {
+    "id": "shadow-pinning-eclipse-assassin",
+    "slug": "pinning-eclipse-assassin",
+    "classSlug": "shadow",
+    "name": "ピニング・エクリプス・アサシン",
+    "seoTitle": "PoE2 ピニング・エクリプス アサシン ビルド｜プロスペロのコイン・足止め育成・装備",
+    "seoDescription": "PoE2 1.0のピニング・エクリプス・アサシン。必須装備はプロスペロのコイン2枚（接尾辞2効果）で、物理ダメージを足止めに変えて敵を行動できない状態にしてからシェードと一緒に斬る型です。必須ユニーク武器はなく冬の牙も不要。Lv1〜エンドゲーム育成、使うスキル、パッシブ取得順、部位別装備を海外実走ガイドをもとに整理。",
+    "className": "シャドウ",
+    "ascendancy": "アサシン",
+    "version": "1.0",
+    "updatedAt": "2026-12-20",
+    "status": "verified",
+    "mainSkill": "ブレードオブナイト＋シャドウアサルト＋エクリプス",
+    "mainSkillTiming": {
+      "available": "ブレードオブナイトは序盤から使用可能。エクリプスはLv52解禁",
+      "checkedAt": "2026-12-20",
+      "guide": "https://mobalytics.gg/poe-2/profile/mastert/builds/my-build",
+      "recommendedSwitch": "プロスペロのコイン2枚（接尾辞2効果）がそろい、物理ダガーが育った黄マップから赤マップの入口で足止め型へ切り替え。そろうまでは通常のダガー型で進める",
+      "source": "https://mobalytics.gg/poe-2/profile/mastert/builds/my-build"
+    },
+    "beginnerRating": 2,
+    "damageRating": 4,
+    "defenseRating": 3,
+    "mappingRating": 4,
+    "bossRating": 4,
+    "difficulty": "高（コイン2枚の接尾辞集め、ステルス連携、操作ボタン多め）",
+    "budget": "固定価格なし",
+    "leagueStarter": false,
+    "ssf": false,
+    "strengths": [
+      "必須装備はプロスペロのコイン2枚（接尾辞「物理ダメージで足止めを蓄積できる」と「足止めされた敵は行動できない」）で、物理ダメージそのものが敵を止めるため、ボスの動きに連携を外される詰まりを減らせます。",
+      "必須ユニーク武器はなく、冬の牙も不要です。物理ダガーの更新という素直な装備更新が火力と足止めの両方に効きます。",
+      "エクリプス中は全ての攻撃がステルスからの奇襲として扱われ、シェードの持続時間が止まるため、止まった敵をシェードと一緒に斬り続けられます。"
+    ],
+    "weaknesses": [
+      "必須装備はプロスペロのコイン2枚（接尾辞2効果）で、どちらも接尾辞のためコイン1枚では両方取れません。汚染済みで再抽選もできないため、当たり効果は集めるか買うかでそろえる前提です。",
+      "型の完成は黄マップから赤マップの入口で、Act中は通常のダガー型として育てる準備期間になります。すぐに完成形で遊びたい人には向きません。",
+      "物理ダメージが足りない間は足止めが入らず、マナ消費も重い構成です。操作ボタンも多めです。"
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "ヴァイパーストライク＋イセリアルナイフ→ブレードオブナイト",
+        "supports": "シュラウドでステルスへ入り隠蔽を付けます。ヴァイパーストライクにライトニングアチューンメント、アタックスピード増加 I。イセリアルナイフは串刺しを重ね、ライトニングアチューンメントを移して使います。ブレードオブナイトにアタックスピード増加 I、ライトニングアチューンメント。スピリット枠はジャギドエッジです。",
+        "passivePriority": "Act1は攻撃速度と移動を先に確保します。衝撃の一撃がこの時期の目安です。",
+        "gearPriority": "ダガーは数エリアごとに更新し、物理ダメージが一番高いものを持ちます。必須装備のプロスペロのコイン2枚はまだ集める段階ではないため、通常のダガー型として進めます。",
+        "replaceGear": "弱い方のダガーから更新。移動速度のない靴を交換。",
+        "caution": "雑魚はシュラウド→ブレードオブナイト、着地は群れの隣で真上に降りないでください。",
+        "transitionCondition": "Lv11到達。シュラウド→ブレードオブナイトの入りが安定していること。",
+        "nowActions": [
+          "着地位置と連携の入りを覚える",
+          "ダガーの更新を続ける",
+          "移動速度付き靴を探す"
+        ]
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "ブレードオブナイト＋シャドウアサルト（Act1終盤から）",
+        "supports": "シャドウアサルトにクレッシェンド I、効果範囲集中。ここでヴァイパーストライクを卒業します。ジェム優先はブレードオブナイト→シャドウアサルト→イセリアルナイフ→シュラウドです。",
+        "passivePriority": "Act2はダークネスの土台と、殺人者の本能、注意深い気づきへ進みます。",
+        "gearPriority": "ダガーの物理ダメージ更新を続け、指輪・手袋の固定物理ダメージを整え始めます。",
+        "replaceGear": "物理ダメージの低いダガーと固定ダメージの低い指輪・手袋を交換。",
+        "caution": "ボスはシュラウド→イセリアルナイフ2回→シャドウアサルトです。Act2の試練は鍵を取った直後ではなくAct終盤に回してください。",
+        "transitionCondition": "Lv21到達。シャドウアサルトをボスで使えていること。",
+        "nowActions": [
+          "シャドウアサルトへ効果範囲集中を追加する",
+          "試練はAct終盤に回す",
+          "ジェム優先順を守る"
+        ]
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "ブレードオブナイト＋シャドウアサルト＋ブラッドストーカー",
+        "supports": "最初のアセンダンシー「最初の流血」でブラッドストーカーを解禁します。ダメージ用ではなく、2つ目のステルス手段とダークネス回収用です。シャドウエクストラクションで闇に包まれた敵を消費してシェードを生みます。デュプリシティは防御のボタンとして置きます。",
+        "passivePriority": "Act3はシェードと防御を厚くします。霊体の守りは胴の回避からエナジーシールドを得るため、回避胴と相性が良いノータブルです。アセンダンシーは最初の流血→プロスペロの刃の順です。",
+        "gearPriority": "プロスペロの刃を取るとユニークボスからプロスペロのコインが落ち始めます。接尾辞を確認し、当たり2効果のコインは売らずに残してください。次点は会心率、足止め蓄積、全体の回避とエナジーシールド、ダークネス最大値です。",
+        "replaceGear": "固定ダメージの低い指輪・手袋を交換。コインは接尾辞で選別して保管。",
+        "caution": "必須装備はプロスペロのコイン2枚（接尾辞2効果）です。当たり効果の入手時期は読めないため、そろうまでは通常型で進めてください。",
+        "transitionCondition": "Lv31到達。プロスペロの刃を取得し、コインの接尾辞確認を始めていること。",
+        "nowActions": [
+          "プロスペロの刃を取得する",
+          "コインの接尾辞を確認し始める",
+          "シェードを増やす手順を覚える"
+        ]
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "ブレードオブナイト＋シャドウアサルト＋ウィンドダンサー",
+        "supports": "Act3でスピリットが増えたらウィンドダンサーを追加します。回避とエナジーシールド装備がそろうAct4以降に効きます。シュラウドとブラッドストーカーには隠蔽とセカンドウィンド Iをそろえていきます。",
+        "passivePriority": "シェードと防御を続け、回避とエナジーシールドの装備に合わせます。",
+        "gearPriority": "頭はライフ→耐性→筋力→防御ステータスの順、胴は回避とエナジーシールドのレア胴が本命です。ソローシュラウドはシェードの持続時間が無限になる中継ぎとして任意で使えます。",
+        "replaceGear": "耐性とライフの低い防具を交換。",
+        "caution": "コイン集めは続けますが、足止め型への切り替えはまだ先です。物理ダガーが育っていない段階で切り替えると足止めが入らず弱くなります。",
+        "transitionCondition": "Lv41到達。耐性とライフの整備が進んでいること。",
+        "nowActions": [
+          "ウィンドダンサーを追加する",
+          "回避とエナジーシールド装備へ寄せる",
+          "コイン集めを続ける"
+        ]
+      },
+      {
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "ブレードオブナイト＋シャドウアサルト＋エクリプス（Lv52解禁）",
+        "supports": "エクリプスに栄光の殺戮、コスト軽減 II、キャストスピード増加 II、猶予。ブレードオブナイトへ串刺しサポートを追加します。Act5でスピリットが増えたらグリムバーゲンを追加してジャギドエッジと並べ、ウィンドダンサーを外して余った枠にクラリティ Iを入れます。",
+        "passivePriority": "Act4以降は眩暈の薙ぎ払いなど範囲と移動を伸ばし、武器セット側は物理ダメージ、串刺し、会心へ寄せます。アセンダンシーは死神の手まで進めます。",
+        "gearPriority": "終盤のダガーは片方をメイルブレイカー（Lv45）か鎧貫き（Lv75）にして、奇襲ヒットでアーマーを壊す形があります。Act6では足止め用コインを急いで集めます。",
+        "replaceGear": "物理ダメージの低いダガーを交換。足止め用コインの不足分を確認。",
+        "caution": "ボス手順は、シャドウアサルトでシェードを4体用意し、シュラウド→ブレードオブナイトを繰り返してグローリーをため、エクリプスを使ってシャドウアサルトで攻める形です。",
+        "transitionCondition": "キャンペーン終了。エクリプスの回しが安定し、コイン集めの目処が立っていること。",
+        "nowActions": [
+          "エクリプスの回しを覚える",
+          "グリムバーゲンを追加する",
+          "足止め用コインを集め切ることを目標にする"
+        ]
+      },
+      {
+        "label": "Mapping開始",
+        "mainSkill": "ブレードオブナイト＋シャドウアサルト＋エクリプス＋ゴーストダンス",
+        "supports": "ゴーストダンスはマップ以降の防御枠で、ダイアストライク IIを付けて品質を最大まで上げます。ヘラルドオブアッシュは見た目が楽しい枠で、スピリットが足りない場合は最初に外してください。",
+        "passivePriority": "マップ以降は物理ダメージ、足止め蓄積、会心率、攻撃速度、マナ効率を優先します。マナ消費が重いため、マナ効率は火力と同じくらい重要です。",
+        "gearPriority": "マップに入ったら通貨を使って各部位を整え、元素耐性は約60%を最初の目安に回避とエナジーシールド装備へ寄せます。必須装備のプロスペロのコイン2枚（接尾辞2効果）がそろい物理ダガーが育ったら、黄マップから赤マップの入口で足止め型へ切り替えます。アミュレットはスピリット47以上が目安です。",
+        "replaceGear": "耐性とライフの低い防具を交換。移動速度のない靴を交換。",
+        "caution": "足止めが入らない場合は物理ダメージ不足です。ダガー更新と固定物理ダメージを確認してください。トレード価格は変動するため、購入前にその時点の相場を確認してください。",
+        "transitionCondition": "初期マップを安定して回れ、足止め型への切り替え条件が見えていること。",
+        "nowActions": [
+          "元素耐性を約60%まで上げる",
+          "アミュレットのスピリットを確保する",
+          "コイン2枚の接尾辞をそろえる"
+        ]
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "ブレードオブナイト＋シャドウアサルト＋エクリプス",
+        "supports": "ボス手順は、シャドウアサルトでシェードを上限まで用意し、ブレードオブナイトで敵を闇に包み、シュラウドとブラッドストーカーを交互に使ってグローリーをため、エクリプスを使ってブレードオブナイトを連打する形です。操作に慣れたらブラッドストーカーの枠を魂を集める者へ替えます。",
+        "passivePriority": "物理ダメージ、足止め蓄積、会心率、攻撃速度、マナ効率を伸ばします。終盤はどこか1か所にマナリーチを確保してください。",
+        "gearPriority": "ベルトの臆病者の遺産は低ライフ扱いと組み合わせる任意の選択肢で、ゴーストダンスのダイアストライク IIと殺人者の本能が効く構成で使います。必須ではありません。指輪・手袋は固定物理ダメージ、会心率、ライフ、耐性です。",
+        "replaceGear": "固定物理ダメージの低い指輪・手袋を交換。",
+        "caution": "エクリプスが続かない場合はシェードがそろっていません。群れを2つほど処理してから使うと安定します。シェードなしでは火力が出ません。",
+        "transitionCondition": "マップ周回とボスの両方で足止めとエクリプスを維持できていること。",
+        "nowActions": [
+          "足止めの安定を確認する",
+          "マナリーチを確保する",
+          "会心率を伸ばす"
+        ]
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "ブレードオブナイト＋シャドウアサルト＋エクリプス",
+        "supports": "エクリプス中は全ての攻撃がステルスからの奇襲として扱われ、シェードの持続時間が止まります。止まった敵にブレードオブナイトとシャドウアサルトを通し、シェードにも同じ攻撃を繰り返させるのが火力の正体です。",
+        "passivePriority": "物理ダメージと会心を軸に、両ダガー・頭・アミュレット・手袋に会心率をそろえると会心系の効果がまとめて効くようになります。",
+        "gearPriority": "ダガーは物理ダメージ300〜400台を目安に更新します。赤マップでは回避とエナジーシールドの頭・靴・手袋をそろえ、胴はソローシュラウドの中継ぎからレア胴へ替えます。属性耐性は上限まで、混沌耐性は後回しで構いません。",
+        "replaceGear": "弱い方のダガーから更新。胴をレア装備へ移行。",
+        "caution": "足止めが安定すると敵は行動できないまま倒れます。防御は止めることそのものが担うため、火力と物理量を伸ばすことが防御にもなります。",
+        "transitionCondition": "足止めとエクリプスが安定し、赤マップを回れていること。",
+        "nowActions": [
+          "ダガーを物理ダメージ300〜400台へ更新する",
+          "胴をレア装備へ替える",
+          "会心率を各部位にそろえる"
+        ]
+      }
+    ],
+    "gearPriorities": [
+      "必須装備：プロスペロのコイン2枚。接尾辞「物理ダメージで足止めを蓄積できる」と「足止めされた敵は行動できない」がそろわないとこの型にはなりません。必須ユニーク武器はなく、冬の牙も不要です",
+      "ダガー2本：物理ダメージを最優先し、次に会心率と攻撃への固定物理ダメージ。終盤は片方をメイルブレイカー（Lv45）か鎧貫き（Lv75）にして奇襲ヒットでアーマーを壊す",
+      "アミュレット：スピリットを優先（黄マップから赤マップの入口で47以上が目安）。次点は会心率と耐性",
+      "指輪・手袋：固定物理ダメージ → 会心率 → ライフ・耐性。終盤はどこか1か所にマナリーチを確保",
+      "頭・胴・靴：回避とエナジーシールド装備。靴は移動速度を落とさない。ソローシュラウドは任意の中継ぎで、最終的にはレア胴へ替える",
+      "ベルト：臆病者の遺産は低ライフ扱いと組み合わせる任意の選択肢で、必須ではありません"
+    ],
+    "sources": [
+      {
+        "name": "海外実走ガイド：エクリプス・アサシン育成ガイド（2026年12月19日更新）",
+        "url": "https://mobalytics.gg/poe-2/profile/mastert/builds/my-build",
+        "checkedAt": "2026-12-20",
+        "type": "海外実走ガイド"
+      },
+      {
+        "name": "公式1.0.0パッチノート（エクリプス、ブラッドストーカー等の日本語正式名）",
+        "url": "https://pathofexile2.com/community/post/1011",
+        "checkedAt": "2026-12-20",
+        "type": "公式情報"
+      },
+      {
+        "name": "日本語ユニーク一覧（臆病者の遺産、ソローシュラウド等の照合）",
+        "url": "https://poe2dictionary.com/ja/uniques/",
+        "checkedAt": "2026-12-20",
+        "type": "日本語正式名の照合"
+      },
+      {
+        "name": "日本語スキル一覧（ブレードオブナイト、シュラウド等の照合）",
+        "url": "https://poe2dictionary.com/ja/skills/",
+        "checkedAt": "2026-12-20",
+        "type": "日本語正式名の照合"
+      }
+    ],
+    "audience": "冬の牙を持っていないアサシン使い。ボスの動きに連携を外され、物理ダメージで敵を止めてから斬る型へ切り替えたい人",
+    "ratingEvidence": {
+      "checkedAt": "2026-12-20",
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": true,
+          "moderateOperation": false,
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
+        },
+        "verifiedChecks": {
+          "earlyMainSkill": {
+            "basis": "主力のブレードオブナイトは序盤から使用（実走ガイド）",
+            "source": "https://mobalytics.gg/poe-2/profile/mastert/builds/my-build"
+          }
+        },
+        "note": "序盤主力は確認できました。必須装備のコイン2枚の接尾辞集めと操作ボタンの多さがあるため、操作の簡単さ、トレードなし適性、安全な立ち回りは含めません。",
+        "score": 2
+      },
+      "damage": {
+        "basis": "長所",
+        "checkedAt": "2026-12-20",
+        "note": "実走2系統で物理量による完全拘束とエクリプス中のシェード連携が核として示されていますが、アセンダンシー評価Bと食い違うため保守側で評価します。",
+        "quote": "物理ダメージで敵を止めてから斬る構成",
+        "score": 4,
+        "source": "https://mobalytics.gg/poe-2/profile/mastert/builds/my-build",
+        "sourceName": "海外実走ガイド：エクリプス・アサシン育成ガイド"
+      },
+      "defense": {
+        "basis": "長所",
+        "checkedAt": "2026-12-20",
+        "note": "足止めで敵を行動できない状態にすることが防御の核ですが、耐久そのものは回避とエナジーシールド寄りのため中位に置きます。",
+        "quote": "足止めされた敵は行動できない",
+        "score": 3,
+        "source": "https://mobalytics.gg/poe-2/profile/mastert/builds/my-build",
+        "sourceName": "海外実走ガイド：エクリプス・アサシン育成ガイド"
+      },
+      "mapping": {
+        "basis": "長所",
+        "checkedAt": "2026-12-20",
+        "note": "高難度マップ周回の実走報告と、止まった敵をシェードと一緒に斬る群れ処理を根拠にします。",
+        "quote": "止まった敵をシェードと一緒に斬る構成",
+        "score": 4,
+        "source": "https://mobalytics.gg/poe-2/profile/mastert/builds/my-build",
+        "sourceName": "海外実走ガイド：エクリプス・アサシン育成ガイド"
+      },
+      "boss": {
+        "basis": "長所",
+        "checkedAt": "2026-12-20",
+        "note": "足止めでボスを行動できない状態にして連携を通す構成を根拠にします。物理量が足りない間は足止めが入らない点も含めます。",
+        "quote": "物理ダメージで足止めを蓄積できる",
+        "score": 4,
+        "source": "https://mobalytics.gg/poe-2/profile/mastert/builds/my-build",
+        "sourceName": "海外実走ガイド：エクリプス・アサシン育成ガイド"
+      }
+    },
+    "changeHistory": [
+      {
+        "date": "2026-12-20",
+        "summary": "新規追加しました。海外実走ガイドをもとに、必須装備のプロスペロのコイン2枚（接尾辞2効果）、段階別スキル、パッシブ取得順、部位別装備を整理しています。"
+      }
+    ],
+    "reviewedFacts": {
+      "difficulty": "高（コイン2枚の接尾辞集めとステルス連携）",
+      "operation": "高（ステルス連携とシェード維持の手順）",
+      "gearDependence": "必須装備はプロスペロのコイン2枚（接尾辞2効果）のみ。必須ユニーク武器はなく冬の牙も不要",
+      "ssfNote": "コインはボスから集められますが、当たり効果の入手時期が読めないためトレードなしでは計画が立てにくい",
+      "source": "https://mobalytics.gg/poe-2/profile/mastert/builds/my-build",
+      "checkedAt": "2026-12-20"
+    }
+  },
+  {
     "id": "duelist-charged-slash-knight",
     "slug": "charged-slash-knight",
     "classSlug": "duelist",
