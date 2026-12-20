@@ -6,11 +6,30 @@
     <description>PoE2日本語ビルドガイド</description>
     <language>ja</language>
     <copyright>© オカピ研究所</copyright>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
-    <lastBuildDate>Mon, 21 Dec 2026 00:41:48 +0900</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:49:53 +0900</lastBuildDate>
     <ttl>60</ttl>
     <snf:logo>https://poe2-build-navi-jp.github.io/images/snf-logo.png</snf:logo>
     <snf:darkModeLogo>https://poe2-build-navi-jp.github.io/images/snf-logo-dark.png</snf:darkModeLogo>
+    <item>
+      <title>暇人の手でボスを放置で倒す方法｜アイドルハンドとエッセンスドレインの仕組み</title>
+      <link>https://poe2-build-navi-jp.github.io/guides/idle-hands-boss-afk/</link>
+      <guid>https://poe2-build-navi-jp.github.io/guides/idle-hands-boss-afk/</guid>
+      <description>PoE2のユニーク手袋「暇人の手」が付与するアイドルハンドは、定期的に人形を出して武器セットの魔法を唱えます。エッセンスドレインだけを唱えられる状態にすると、死亡中でもボスのHPを削り続けられる場合があります。仕組みと注意点を解説します。</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+      <content:encoded><![CDATA[<figure><img src="https://poe2-build-navi-jp.github.io/images/poe2/og/poe2-guides-idle-hands-boss-afk-og.webp" alt="暇人の手でボスを放置で倒す方法｜アイドルハンドとエッセンスドレインの仕組み"></figure><article><h1><span><img src="https://poe2-build-navi-jp.github.io/images/poe2/equipment/icons/equipment-12.svg#item-13" width="40" height="40" alt="" />暇人の手</span>でボスを放置で倒す方法</h1><p><span><img src="https://poe2-build-navi-jp.github.io/images/poe2/equipment/icons/equipment-12.svg#item-13" width="40" height="40" alt="" />暇人の手</span>の効果、発動条件、向いているボスと向いていない場面、装備やパッシブの前提を整理する。</p><p>結論：ユニーク手袋「<span><img src="https://poe2-build-navi-jp.github.io/images/poe2/equipment/icons/equipment-12.svg#item-13" width="40" height="40" alt="" />暇人の手</span>」を装備してアイドルハンドを有効にし、人形が唱える魔法を<span>エッセンスドレイン</span>に絞ると、プレイヤーが死亡して復活待ちの間も人形が定期的に<span>エッセンスドレイン</span>を撃ち、ボスのHPを少しずつ削れます。</p><p>Act5のボス「教主、ルメリウス」を死んだまま放置して倒した実例が報告されています。ただし全てのボス・全ての構成で再現する保証はなく、修正で変わる可能性があります。</p><section><h2>答え：死んでいても人形が魔法を撃つので、ボスのHPが勝手に減る</h2><p><span><img src="https://poe2-build-navi-jp.github.io/images/poe2/equipment/icons/equipment-12.svg#item-13" width="40" height="40" alt="" />暇人の手</span>はアイドルハンドを付与するユニーク手袋です。有効にすると、一定間隔で自分の人形が現れ、最初の有効な武器セットにある魔法を1つ唱えます。<sup>[1]</sup><sup>[2]</sup></p><p>報告された実例では、唱える魔法が<span>エッセンスドレイン</span>で、プレイヤーが死亡画面のまま復活しなくても人形が定期的に撃ち続け、教主、ルメリウスのHPを削って倒しました。つまり操作で避け続けるのではなく、死亡中も続く自動攻撃に任せる方法です。<sup>[3]</sup></p></section><section><h2>やり方：唱える魔法を<span>エッセンスドレイン</span>に絞る</h2><p>人形が唱えられるのは、ダメージを与える魔法のうち、チャネリングでもバフでもなく、クールダウンがないものです。候補が複数あると狙った魔法だけを撃つとは限らないため、<span>エッセンスドレイン</span>に絞るのが要点です。<sup>[2]</sup></p><ol><li><span><img src="https://poe2-build-navi-jp.github.io/images/poe2/equipment/icons/equipment-12.svg#item-13" width="40" height="40" alt="" />暇人の手</span>を装備する（装備条件はレベル28、器用さ36）</li><li>アイドルハンドを有効にする</li><li>最初の有効な武器セットに、ダメージを与える非チャネリング・非バフでクールダウンのない魔法として<span>エッセンスドレイン</span>だけが残るよう調整する</li><li>ボス戦に入り、死亡したらチェックポイントで復活せず、人形が<span>エッセンスドレイン</span>を撃ってボスのHPが減るかを見る</li><li>HPが減り続けるなら、そのまま待つ。減らない場合は復活して通常どおり戦う</li></ol></section><section><h2>必要なもの：<span><img src="https://poe2-build-navi-jp.github.io/images/poe2/equipment/icons/equipment-12.svg#item-13" width="40" height="40" alt="" />暇人の手</span>と<span>エッセンスドレイン</span>だけが核</h2><p>核になる装備は<span><img src="https://poe2-build-navi-jp.github.io/images/poe2/equipment/icons/equipment-12.svg#item-13" width="40" height="40" alt="" />暇人の手</span>1点で、核になる魔法は<span>エッセンスドレイン</span>です。<span><img src="https://poe2-build-navi-jp.github.io/images/poe2/equipment/icons/equipment-12.svg#item-13" width="40" height="40" alt="" />暇人の手</span>には回避力と最大エナジーシールド、知性の増加なども付きますが、この方法で重要なのはアイドルハンドを付与することです。<sup>[1]</sup></p><p><span>エッセンスドレイン</span>の火力が低いと、倒すまでに長い時間がかかります。待つ時間が長すぎる場合は、魔法のレベルやカオスダメージを上げるか、通常の戦い方に戻す方が早いことがあります。</p></section><section><h2>注意：全ボスで使えるとは限らず、修正される可能性もある</h2><p>実例はAct5の教主、ルメリウスです。他のボスでは、フェーズ移行、無敵時間、部屋の仕掛け、時間制限などで止まる可能性があります。まずHPが実際に減り続けるかを確認し、減らなければ通常の攻略に戻してください。</p><p>死亡中に自動攻撃が続く挙動は、意図された仕様か不具合かは公表されていません。今後の修正で変わる可能性があるため、恒常的な攻略法として装備へ高額な投資をするのは避けるのが安全です。<span><img src="https://poe2-build-navi-jp.github.io/images/poe2/equipment/icons/equipment-12.svg#item-13" width="40" height="40" alt="" />暇人の手</span>の取引価格も相場で変わるため、買う前にその時点の価格を確認してください。</p></section><section><h2>よくある質問</h2><div><p>本当に死んだままでボスを倒せますか？</p><p>教主、ルメリウスでは、死亡中も人形が<span>エッセンスドレイン</span>を撃ち続けて倒した実例が報告されています。全てのボスで再現する保証はありません。<sup>[3]</sup></p></div><div><p><span><img src="https://poe2-build-navi-jp.github.io/images/poe2/equipment/icons/equipment-12.svg#item-13" width="40" height="40" alt="" />暇人の手</span>の装備条件は何ですか？</p><p>レベル28、器用さ36です。アイドルハンドを付与します。<sup>[1]</sup></p></div><div><p>なぜ<span>エッセンスドレイン</span>に絞るのですか？</p><p>人形は条件に合う魔法の中から唱えるため、候補を絞らないと狙った魔法を撃つとは限らないからです。<sup>[2]</sup></p></div></section></article>]]></content:encoded>
+      <category>ゲーム</category>
+      <dc:creator>オカピ研究所</dc:creator>
+      <dc:language>ja</dc:language>
+      <media:thumbnail url="https://poe2-build-navi-jp.github.io/images/poe2/og/poe2-guides-idle-hands-boss-afk-og.webp" />
+<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZTQ4RYVHPC"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-ZTQ4RYVHPC', {'page_path': '/guides/idle-hands-boss-afk/', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
+</script>]]></snf:analytics>
+    </item>
     <item>
       <title>PoE2 1.0は日本時間12月12日公開｜正式リリース・無料化</title>
       <link>https://poe2-build-navi-jp.github.io/poe2-1-0/</link>
@@ -332,25 +351,6 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-ZTQ4RYVHPC', {'page_path': '/guides/gear-upgrade/', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
-</script>]]></snf:analytics>
-    </item>
-    <item>
-      <title>PoE2 暇人の手でボスを放置で倒す方法｜アイドルハンドとエッセンスドレインの仕組み｜攻略ガイド</title>
-      <link>https://poe2-build-navi-jp.github.io/guides/idle-hands-boss-afk/</link>
-      <guid>https://poe2-build-navi-jp.github.io/guides/idle-hands-boss-afk/</guid>
-      <description>PoE2のユニーク手袋「暇人の手」が付与するアイドルハンドは、定期的に人形を出して武器セットの魔法を唱えます。エッセンスドレインだけを唱えられる状態にすると、死亡中でもボスのHPを削り続けられる場合があります。仕組みと注意点を解説します。</description>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
-      <content:encoded><![CDATA[<figure><img src="https://poe2-build-navi-jp.github.io/images/poe2/og/poe2-guides-idle-hands-boss-afk-og.webp" alt="PoE2 暇人の手でボスを放置で倒す方法｜アイドルハンドとエッセンスドレインの仕組み｜攻略ガイド"></figure><article><h1><span><img src="https://poe2-build-navi-jp.github.io/images/poe2/equipment/icons/equipment-12.svg#item-13" width="40" height="40" alt="" />暇人の手</span>でボスを放置で倒す方法｜アイドルハンドと<span>エッセンスドレイン</span>の仕組み</h1><p>結論：ユニーク手袋「<span><img src="https://poe2-build-navi-jp.github.io/images/poe2/equipment/icons/equipment-12.svg#item-13" width="40" height="40" alt="" />暇人の手</span>」を装備してアイドルハンドを有効にし、人形が唱える魔法を<span>エッセンスドレイン</span>に絞ると、プレイヤーが死亡して復活待ちの間も人形が定期的に<span>エッセンスドレイン</span>を撃ち、ボスのHPを少しずつ削れます。</p><p>Act5のボス「教主、ルメリウス」を死んだまま放置して倒した実例が報告されています。ただし全てのボス・全ての構成で再現する保証はなく、修正で変わる可能性があります。</p><section><h2>答え：死んでいても人形が魔法を撃つので、ボスのHPが勝手に減る</h2><p><span><img src="https://poe2-build-navi-jp.github.io/images/poe2/equipment/icons/equipment-12.svg#item-13" width="40" height="40" alt="" />暇人の手</span>はアイドルハンドを付与するユニーク手袋です。有効にすると、一定間隔で自分の人形が現れ、最初の有効な武器セットにある魔法を1つ唱えます。<sup>[1]</sup><sup>[2]</sup></p><p>報告された実例では、唱える魔法が<span>エッセンスドレイン</span>で、プレイヤーが死亡画面のまま復活しなくても人形が定期的に撃ち続け、教主、ルメリウスのHPを削って倒しました。つまり操作で避け続けるのではなく、死亡中も続く自動攻撃に任せる方法です。<sup>[3]</sup></p></section><section><h2>やり方：唱える魔法を<span>エッセンスドレイン</span>に絞る</h2><p>人形が唱えられるのは、ダメージを与える魔法のうち、チャネリングでもバフでもなく、クールダウンがないものです。候補が複数あると狙った魔法だけを撃つとは限らないため、<span>エッセンスドレイン</span>に絞るのが要点です。<sup>[2]</sup></p><ol><li><span><img src="https://poe2-build-navi-jp.github.io/images/poe2/equipment/icons/equipment-12.svg#item-13" width="40" height="40" alt="" />暇人の手</span>を装備する（装備条件はレベル28、器用さ36）</li><li>アイドルハンドを有効にする</li><li>最初の有効な武器セットに、ダメージを与える非チャネリング・非バフでクールダウンのない魔法として<span>エッセンスドレイン</span>だけが残るよう調整する</li><li>ボス戦に入り、死亡したらチェックポイントで復活せず、人形が<span>エッセンスドレイン</span>を撃ってボスのHPが減るかを見る</li><li>HPが減り続けるなら、そのまま待つ。減らない場合は復活して通常どおり戦う</li></ol></section><section><h2>必要なもの：<span><img src="https://poe2-build-navi-jp.github.io/images/poe2/equipment/icons/equipment-12.svg#item-13" width="40" height="40" alt="" />暇人の手</span>と<span>エッセンスドレイン</span>だけが核</h2><p>核になる装備は<span><img src="https://poe2-build-navi-jp.github.io/images/poe2/equipment/icons/equipment-12.svg#item-13" width="40" height="40" alt="" />暇人の手</span>1点で、核になる魔法は<span>エッセンスドレイン</span>です。<span><img src="https://poe2-build-navi-jp.github.io/images/poe2/equipment/icons/equipment-12.svg#item-13" width="40" height="40" alt="" />暇人の手</span>には回避力と最大エナジーシールド、知性の増加なども付きますが、この方法で重要なのはアイドルハンドを付与することです。<sup>[1]</sup></p><p><span>エッセンスドレイン</span>の火力が低いと、倒すまでに長い時間がかかります。待つ時間が長すぎる場合は、魔法のレベルやカオスダメージを上げるか、通常の戦い方に戻す方が早いことがあります。</p></section><section><h2>注意：全ボスで使えるとは限らず、修正される可能性もある</h2><p>実例はAct5の教主、ルメリウスです。他のボスでは、フェーズ移行、無敵時間、部屋の仕掛け、時間制限などで止まる可能性があります。まずHPが実際に減り続けるかを確認し、減らなければ通常の攻略に戻してください。</p><p>死亡中に自動攻撃が続く挙動は、意図された仕様か不具合かは公表されていません。今後の修正で変わる可能性があるため、恒常的な攻略法として装備へ高額な投資をするのは避けるのが安全です。<span><img src="https://poe2-build-navi-jp.github.io/images/poe2/equipment/icons/equipment-12.svg#item-13" width="40" height="40" alt="" />暇人の手</span>の取引価格も相場で変わるため、買う前にその時点の価格を確認してください。</p></section><section><h2>よくある質問</h2><div><p>本当に死んだままでボスを倒せますか？</p><p>教主、ルメリウスでは、死亡中も人形が<span>エッセンスドレイン</span>を撃ち続けて倒した実例が報告されています。全てのボスで再現する保証はありません。<sup>[3]</sup></p></div><div><p><span><img src="https://poe2-build-navi-jp.github.io/images/poe2/equipment/icons/equipment-12.svg#item-13" width="40" height="40" alt="" />暇人の手</span>の装備条件は何ですか？</p><p>レベル28、器用さ36です。アイドルハンドを付与します。<sup>[1]</sup></p></div><div><p>なぜ<span>エッセンスドレイン</span>に絞るのですか？</p><p>人形は条件に合う魔法の中から唱えるため、候補を絞らないと狙った魔法を撃つとは限らないからです。<sup>[2]</sup></p></div></section></article>]]></content:encoded>
-      <category>ゲーム</category>
-      <dc:creator>オカピ研究所</dc:creator>
-      <dc:language>ja</dc:language>
-      <media:thumbnail url="https://poe2-build-navi-jp.github.io/images/poe2/og/poe2-guides-idle-hands-boss-afk-og.webp" />
-<snf:analytics><![CDATA[<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZTQ4RYVHPC"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-ZTQ4RYVHPC', {'page_path': '/guides/idle-hands-boss-afk/', 'page_referrer': 'http://www.smartnews.com/', 'campaign_source': 'SmartNews', 'campaign_medium': 'app'});
 </script>]]></snf:analytics>
     </item>
     <item>
