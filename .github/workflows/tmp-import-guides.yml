@@ -34,7 +34,7 @@ jobs:
       - name: Install build tools
         run: sudo apt-get update && sudo apt-get install -y imagemagick fonts-dejavu-core chromium
       - run: npm ci --ignore-scripts
-      - run: npm run build
+      - run: npx playwright-core install --with-deps chromium && npm run build
       - name: Show diff
         run: |
           git status --porcelain
