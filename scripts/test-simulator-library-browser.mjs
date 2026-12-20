@@ -64,7 +64,7 @@ try{
    await a.locator('#sim-compare-a').selectOption('qa-current');await a.locator('#sim-compare-b').selectOption('qa-upgrade');await a.locator('#sim-compare-enemy').selectOption('boss');
    await a.locator('#sim-compare-plans').click();await a.waitForFunction(()=>!!window.Poe2SimulatorLibrary?.read().comparison);
    await a.locator('#sim-journal-name').fill('QA fixed conditions');await a.locator('#sim-journal-save').click();
-   await a.waitForFunction(()=>document.querySelector('#sim-journal-count').textContent==='1/42');
+   await a.waitForFunction(()=>document.querySelector('#sim-journal-count').textContent==='1/40');
    const saved=await a.evaluate(()=>JSON.parse(localStorage.getItem('poe2-simulator:comparison-journal:v1')).records[0]);
    assert.equal(saved.source.a.request.character.level,80);assert.equal(saved.source.b.request.character.level,80);
    assert.equal(saved.source.enemy,'boss');assert.equal(saved.conditions.differences.length,0);
@@ -83,7 +83,7 @@ try{
    await expanded(b,'sim-sync-panel');await b.locator('#sim-sync-code').fill(code);await b.locator('#sim-sync-join').click();await synced(b);
    assert.equal(await b.evaluate(k=>localStorage.getItem(k),auto),draftBefore,'remote saves cannot replace the active draft');
    assert.equal(await b.evaluate(k=>JSON.parse(localStorage.getItem(k)).plans.length,key),2);
-   assert.equal(await b.locator('#sim-journal-count').textContent(),'1/42');
+   assert.equal(await b.locator('#sim-journal-count').textContent(),'1/40');
    await expanded(b,'sim-workspace');
    await b.locator('#sim-plan-name').fill('QA automatic sync');await b.locator('#sim-plan-create').click();
    await a.waitForFunction(k=>JSON.parse(localStorage.getItem(k)).plans.some(p=>p.name==='QA automatic sync'),key,{timeout:90000});

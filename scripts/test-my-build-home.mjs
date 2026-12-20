@@ -10,7 +10,7 @@ const read=async path=>JSON.parse(await readFile(new URL('../'+path,import.meta.
 const [presets,enPresets,examples,index]=await Promise.all(['data/simulator-presets.json','data/simulator-presets-en.json','data/simulator-examples.json','data/simulator-index.json'].map(read));
 const a=presets.find(p=>p.id==='mercenary-twister-gemling'),b=presets.find(p=>p.id==='ranger-ice-shot-deadeye');
 const target=structuredClone(examples.examples.find(e=>e.id==='complete-'+a.id).saved),working=structuredClone(target),other=structuredClone(examples.examples.find(e=>e.id==='complete-'+b.id).saved);
-working.request.character.level=85;working.savedAt='2026-11-16T16:00:00Z';working.notes='PRIVATE NOTES SHOULD NEVER LEAVE THE DEVICE';
+target.request.tree_version=index.treeVersion;working.request.tree_version=index.treeVersion;working.request.character.level=85;working.savedAt='2026-11-16T16:00:00Z';working.notes='PRIVATE NOTES SHOULD NEVER LEAVE THE DEVICE';
 working.request.items=working.request.items.filter(item=>item.slot!=='helmet');working.request.socket_groups[0].gems[0].level=1;
 const removed=target.request.allocated_nodes.filter(id=>index.nodes[id]?.kind==='normal').slice(-2);assert.equal(removed.length,2);working.request.allocated_nodes=working.request.allocated_nodes.filter(id=>!removed.includes(id));
 other.savedAt='2026-11-16T15:00:00Z';other.request.character.level=83;
