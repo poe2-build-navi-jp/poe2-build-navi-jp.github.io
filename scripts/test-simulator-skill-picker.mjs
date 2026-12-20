@@ -17,7 +17,7 @@ for(const language of ['ja','en']){
  let selected=null;const launch=d.getElementById('launch');launch.focus();
  const catalog=[...gems,...Array.from({length:55},(_,i)=>({skill_id:'extra'+i,name:'Extra '+i,is_support:false}))];
  openSkillPicker({document:d,gems:catalog,label,support:false,selected:'twister',returnFocus:launch,onSelect:id=>{selected=id;}});
- assert.equal(d.querySelectorAll('[data-picker-skill]').length,41);
+ assert.equal(d.querySelectorAll('[data-picker-skill]').length,42);
  assert(d.querySelector('[data-picker-skill="twister"] .skill-icon'));
  d.querySelector('[data-picker-more]').click();assert.equal(d.querySelectorAll('[data-picker-skill]').length,57);
  const input=d.getElementById('sim-skill-search');input.value='ついすたー';input.dispatchEvent(new dom.window.Event('input'));
