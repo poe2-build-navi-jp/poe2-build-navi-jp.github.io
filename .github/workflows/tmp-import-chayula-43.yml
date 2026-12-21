@@ -1,0 +1,50 @@
+name: tmp-import-chayula-43
+on:
+  push:
+    branches: [add-chayula-chaos-sword-43]
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: add-chayula-chaos-sword-43
+          fetch-depth: 0
+      - name: Apply chayula chaos sword zip
+        run: |
+          set -eux
+          test -f chayula-chaos-sword-43.zip
+          unzip -l chayula-chaos-sword-43.zip | tail -5
+          rm -rf /tmp/chayula-import
+          mkdir -p /tmp/chayula-import
+          unzip -q chayula-chaos-sword-43.zip -d /tmp/chayula-import
+          find /tmp/chayula-import -type f | wc -l
+          rsync -a /tmp/chayula-import/ ./
+          rm chayula-chaos-sword-43.zip
+          rm .github/workflows/tmp-import-chayula-43.yml
+          test -f builds/monk/chayula-chaos-sword/index.html
+          test -f en/builds/monk/chayula-chaos-sword/index.html
+          grep -q "チャユラ混沌ソード" builds/monk/chayula-chaos-sword/index.html
+          git status --short
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: sudo apt-get update && sudo apt-get install -y webp
+      - run: npm ci
+      - run: npm run build
+      - name: Show diff stat
+        run: |
+          git add -A
+          git diff --cached --stat
+          git diff --cached --name-only | wc -l
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "add chayula chaos sword as 43rd build"
+          git push origin HEAD:add-chayula-chaos-sword-43
+      - name: Run full test suite
+        run: npm test
