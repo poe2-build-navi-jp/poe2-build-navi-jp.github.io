@@ -48,7 +48,7 @@ export function resumeHref(record,en=false,view=''){
 }
 
 export function checkedPresets(value){
- if(!Array.isArray(value)||value.length>42)throw Error('HOME_CATALOG');
+ if(!Array.isArray(value)||value.length>43)throw Error('HOME_CATALOG');
  const seen=new Set();
  return value.map(preset=>{
   if(!preset||!/^[-a-z0-9]{1,100}$/.test(preset.id)||seen.has(preset.id)||typeof preset.name!=='string'||preset.name.length>160||typeof preset.class!=='string'||typeof preset.className!=='string'||typeof preset.path!=='string'||!/^\/builds\/[-a-z0-9]+\/[-a-z0-9]+\/$/.test(preset.path))throw Error('HOME_CATALOG');
