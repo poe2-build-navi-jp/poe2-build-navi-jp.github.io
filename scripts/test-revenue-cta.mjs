@@ -15,7 +15,7 @@ assert(BUILD_STEPS.indexOf('enhance-revenue-cta')>BUILD_STEPS.indexOf('enhance-n
 assert.equal(Object.keys(catalog.builds).length,30,'30 per-build paid guides');
 assert.equal(catalog.products.beginner.salePrice,500);
 assert.equal(catalog.products.defense.price,500);
-assert.equal(catalog.products.economy.price,1480);
+assert.equal(catalog.products.economy.price,980);
 for(const p of [...Object.values(catalog.products),...Object.values(catalog.builds)]){
  assert(/^n[0-9a-f]+$/.test(p.key)&&p.price>0&&p.paidChars>0,`catalog entry complete: ${p.key}`);
 }
@@ -51,7 +51,7 @@ for(const [page,flow] of [['note-guide/index.html','症状別フローチャー�
   assert(html.includes(`/n/${key}?utm_source=poe2-build-navi`),`${page}: links ${key} with UTM`);
  assert((html.match(/data-cta-position="guide_/g)||[]).length>=30,`${page}: per-build guide links carry CTA attrs`);
  assert(html.includes('hreflang="en"')&&html.includes('hreflang="ja"'),`${page}: hreflang pair`);
- assert(html.includes('¥1,480')&&html.includes('¥500'),`${page}: prices shown`);
+ assert(html.includes('¥980')&&html.includes('¥500'),`${page}: prices shown`);
 }
 const sitemap=await read('sitemap.xml');
 assert(sitemap.includes('/note-guide/</loc>')&&sitemap.includes('/en/note-guide/</loc>'),'both purchase guides in sitemap');
