@@ -17,25 +17,25 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - run: npm ci --ignore-scripts
+      - run: NODE_OPTIONS=--max-old-space-size=8192 npm ci --ignore-scripts
       - name: Build site
         run: sudo apt-get update && sudo apt-get install -y imagemagick fonts-dejavu-core fonts-noto-cjk && npx playwright install --with-deps chromium && PLAYWRIGHT_BROWSERS_PATH=$HOME/.cache/ms-playwright OG_METADATA_ONLY=1 npm run build
       - name: Show generated changes
         run: git status --porcelain
       - name: Test
-        run: npm test
+        run: NODE_OPTIONS=--max-old-space-size=8192 npm test
       - name: Test page dates
-        run: npm run test:dates
+        run: NODE_OPTIONS=--max-old-space-size=8192 npm run test:dates
       - name: Test usability
-        run: npm run test:usability
+        run: NODE_OPTIONS=--max-old-space-size=8192 npm run test:usability
       - name: Install Playwright Chromium
         run: npx playwright install --with-deps chromium
       - name: Test usability browser
-        run: npm run test:usability:browser
+        run: NODE_OPTIONS=--max-old-space-size=8192 npm run test:usability:browser
       - name: Test simulator library browser
-        run: npm run test:simulator:library:browser
+        run: NODE_OPTIONS=--max-old-space-size=8192 npm run test:simulator:library:browser
       - name: Test simulator goal browser
-        run: npm run test:simulator:goal:browser
+        run: NODE_OPTIONS=--max-old-space-size=8192 npm run test:simulator:goal:browser
       - name: Commit generated files
         run: |
           git config user.name "github-actions[bot]"
