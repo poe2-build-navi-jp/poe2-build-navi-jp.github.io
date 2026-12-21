@@ -21,7 +21,7 @@ jobs:
           cache: npm
       - run: npm ci --ignore-scripts
       - name: Build site
-        run: sudo apt-get update && sudo apt-get install -y imagemagick fonts-dejavu-core fonts-noto-cjk && node node_modules/playwright-core/cli.js install --with-deps --only-shell chromium && PLAYWRIGHT_BROWSERS_PATH=$HOME/.cache/ms-playwright OG_METADATA_ONLY=1 npm run build
+        run: sudo apt-get update && sudo apt-get install -y imagemagick fonts-dejavu-core fonts-noto-cjk && node node_modules/playwright-core/cli.js install --with-deps --only-shell chromium webkit && PLAYWRIGHT_BROWSERS_PATH=$HOME/.cache/ms-playwright OG_METADATA_ONLY=1 npm run build
       - name: Show generated changes
         run: git status --porcelain
       - name: Test
@@ -31,7 +31,7 @@ jobs:
       - name: Test usability
         run: npm run test:usability
       - name: Install Playwright Chromium
-        run: node node_modules/playwright-core/cli.js install --with-deps --only-shell chromium
+        run: node node_modules/playwright-core/cli.js install --with-deps --only-shell chromium webkit
       - name: Test usability browser
         run: npm run test:usability:browser
       - name: Test simulator library browser
