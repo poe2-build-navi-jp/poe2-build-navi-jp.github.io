@@ -1,0 +1,49 @@
+name: Price economy build
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: price-economy-980
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Build site
+        run: npm run build
+      - name: Show generated changes
+        run: git status --porcelain
+      - name: Test
+        run: npm test
+      - name: Test page dates
+        run: npm run test:dates
+      - name: Test usability
+        run: npm run test:usability
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Test usability browser
+        run: npm run test:usability:browser
+      - name: Test simulator library browser
+        run: npm run test:simulator:library:browser
+      - name: Test simulator goal browser
+        run: npm run test:simulator:goal:browser
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- . ':!.github/workflows/price-economy-build.yml'
+          if git diff --cached --quiet; then
+            echo "No generated changes"
+            exit 0
+          fi
+          git commit -m "ビルド生成物を更新（経済完全攻略¥980）"
+          git push origin HEAD:price-economy-980
