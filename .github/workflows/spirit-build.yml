@@ -1,5 +1,7 @@
-name: Price economy build
+name: Spirit dictionary build
 
+env:
+  NODE_OPTIONS: --max-old-space-size=12288
 on:
   push: {branches: [spirit-dictionary-20261222]}
 
