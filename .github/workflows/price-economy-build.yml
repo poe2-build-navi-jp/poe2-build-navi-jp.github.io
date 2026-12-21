@@ -1,7 +1,7 @@
 name: Price economy build
 
 on:
-  workflow_dispatch:
+  push: {branches: [price-economy-980]}
 
 permissions:
   contents: write
