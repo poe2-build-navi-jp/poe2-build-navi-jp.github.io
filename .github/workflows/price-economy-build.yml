@@ -40,7 +40,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- . ':!.github/workflows/price-economy-build.yml'
+          git add -A -- . ':!.github/workflows/price-economy-build.yml' ':!images/poe2/og/*.webp' ':!docs/audits/skill-image-coverage.json' && git diff --cached --stat
           if git diff --cached --quiet; then
             echo "No generated changes"
             exit 0
