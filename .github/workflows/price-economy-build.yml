@@ -23,7 +23,7 @@ jobs:
       - name: Show generated changes
         run: git status --porcelain
       - name: Test
-        run: NODE_OPTIONS=--max-old-space-size=8192 npm test
+        run: node scripts/test-note-paid.mjs && node scripts/test-revenue-cta.mjs && NODE_OPTIONS=--max-old-space-size=8192 npm run test:search
       - name: Test page dates
         run: NODE_OPTIONS=--max-old-space-size=8192 npm run test:dates
       - name: Test usability
