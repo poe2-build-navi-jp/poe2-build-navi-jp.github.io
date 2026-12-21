@@ -11,8 +11,8 @@ const catalog=JSON.parse(await read('data/note-catalog.json'));
 assert(BUILD_STEPS.indexOf('enhance-revenue-cta')>BUILD_STEPS.indexOf('enhance-note-links')
   &&BUILD_STEPS.indexOf('enhance-revenue-cta')<BUILD_STEPS.indexOf('generate-sitemap'),'revenue cta runs after note links, before sitemap');
 
-// Catalog: 29 build guides + beginner/defense/economy, sale prices recorded.
-assert.equal(Object.keys(catalog.builds).length,29,'29 per-build paid guides');
+// Catalog: 30 build guides + beginner/defense/economy, sale prices recorded.
+assert.equal(Object.keys(catalog.builds).length,30,'30 per-build paid guides');
 assert.equal(catalog.products.beginner.salePrice,500);
 assert.equal(catalog.products.defense.price,500);
 assert.equal(catalog.products.economy.price,1480);
@@ -35,7 +35,7 @@ for(const b of builds){
   stickyCount++;
  }
 }
-assert.equal(stickyCount,84,'sticky CTA on 42 JA + 42 EN build pages');
+assert.equal(stickyCount,86,'sticky CTA on 43 JA + 43 EN build pages');
 // Not on non-build pages.
 for(const page of ['index.html','guides/index.html','tier-list/index.html','best-builds/index.html','beginner-guide/index.html']){
  const html=await read(page);
