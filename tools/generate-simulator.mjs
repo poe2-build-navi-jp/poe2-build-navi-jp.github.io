@@ -50,7 +50,8 @@ const skills = {
  'ranger-poison-pathfinder':['Poisonburst Arrow','Gas Arrow'],
  'huntress-lightning-spear-amazon':['Lightning Spear','Storm Lance'],
  'druid-ancestral-totem-shaman':['Ancestral Warrior Totem','Thunderstorm'],
- 'monk-storm-wave-invoker':['Storm Wave','Falling Thunder']
+ 'monk-storm-wave-invoker':['Storm Wave','Falling Thunder'],
+ 'monk-chayula-chaos-sword':['Cyclone','Whirling Blades']
 };
 const presets = builds.map((b,i)=>({id:b.id,name:b.name.replace(/^ED・/,'エッセンスドレイン・'),class:classNames[b.classSlug],className:b.className,ascendancy:asc[b.ascendancy],ascendancyName:b.ascendancy,skills:skills[b.id],stages:b.levelingStages.map(({label,mainSkill,supports,passivePriority,gearPriority,caution,transitionCondition})=>({label,mainSkill,supports,passivePriority,gearPriority,caution,transitionCondition})),mainSkill:b.mainSkill.replace(/[（(][^（）()]*[A-Za-z][^（）()]*[)）]/g,''),path:`/builds/${b.classSlug}/${b.slug}/`}));
 if(presets.some(p=>!p.class||!p.ascendancy||!p.skills))throw Error('Missing simulator preset mapping');

@@ -29,10 +29,10 @@ const change=(selector,value)=>{const e=d.querySelector(selector);assert.ok(e,se
 const ready=()=>d.getElementById('sim-stats').getAttribute('aria-busy')==='false'&&!!d.querySelector('.sim-stat');
 try{
  await w.eval(`(async()=>{${code}\n})()`);
- assert.equal(d.querySelectorAll('[data-preset]').length,42);
+ assert.equal(d.querySelectorAll('[data-preset]').length,43);
  click('#menu-button');assert.equal(d.getElementById('menu-button').getAttribute('aria-expanded'),'true');assert.ok(d.getElementById('site-nav').classList.contains('is-open'));
  click('#menu-button');assert.equal(d.getElementById('menu-button').getAttribute('aria-expanded'),'false');
- change('#sim-class-filter','Monk');assert.equal([...d.querySelectorAll('[data-preset]')].filter(e=>!e.hidden).length,8);
+ change('#sim-class-filter','Monk');assert.equal([...d.querySelectorAll('[data-preset]')].filter(e=>!e.hidden).length,9);
  change('#sim-class-filter','');
  click('[data-preset="mercenary-twister-gemling"]');await wait(ready);
  assert.ok(d.getElementById('sim-build-name').textContent.includes('ツイスター'));

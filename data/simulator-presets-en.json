@@ -3713,5 +3713,94 @@
     "mainSkill": "Storm Wave + Falling Thunder, Hollow Palm Technique leveling",
     "path": "/builds/monk/storm-wave-invoker/",
     "contentRevision": "aef909681a1b65bb"
+  },
+  {
+    "id": "monk-chayula-chaos-sword",
+    "name": "Chayula Chaos Sword",
+    "class": "Monk",
+    "className": "Monk",
+    "ascendancy": "Acolyte of Chayula",
+    "ascendancyName": "Acolyte of Chayula",
+    "skills": [
+      "Cyclone",
+      "Whirling Blades"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "Viper Strike + Whirling Blades",
+        "supports": "Viper Strike is the early main skill, cutting enemies down with poison. Whirling Blades gives multi-hit and movement, and becomes the core for stacking Decay later. Use available supports and level Whirling Blades first.",
+        "passivePriority": "In Act 1, take attack speed, movement and life first. Rare dagger upgrades are your damage.",
+        "gearPriority": "Hold a rare dagger with high physical damage and attack speed. Winter's Bite (Lv1 unique dagger that applies freeze and impale) lasts a long time as your partner if you get it. Life and resistances elsewhere.",
+        "caution": "The Decay setup does not work yet. Do not fixate on weapon physical damage; prioritise life and resistances.",
+        "transitionCondition": "Reach Lv11, ready for the first trial."
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "Viper Strike + Whirling Blades + Herald of Chayula",
+        "supports": "Choose Acolyte of Chayula in the first trial and take Herald of the Dreamer to unlock Herald of Chayula and Dreamer's Wrath. Support Herald of Chayula with chaos damage and area supports. Dreamer's Wrath detonates Decay; use it in the middle of a pack. Despair (curse that lowers chaos resistance) is for bosses and tough enemies.",
+        "passivePriority": "First ascendancy point is Herald of the Dreamer. Keep taking attack speed and movement, and start toward the Decay and chaos damage axis.",
+        "gearPriority": "Winter's Bite plus a rare dagger is the pair. Explosions do not depend on weapon damage, so prioritise attack speed and attack skill levels on weapons.",
+        "caution": "Wrong weapon set settings mean Decay never applies. Set the Herald of Chayula buff, the explosion and Dreamer's Wrath all to the weapon set that scales the explosion.",
+        "transitionCondition": "Reach Lv21, with Decay applying and Dreamer's Wrath detonating it."
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "Whirling Blades + Herald of Chayula + Dreamer's Wrath",
+        "supports": "Stack Decay with Whirling Blades multi-hits and detonate with Dreamer's Wrath. Each explosion deals 1 chaos damage per Decay consumed and chains up to 20 times into other Decay-marked enemies. Herald of Chayula level decides how much Decay you apply, so its gem level is top priority.",
+        "passivePriority": "In Act 3, advance the Decay and chaos damage axis. Weapon set 1 for attack speed, weapon set 2 for damage is the core split. Second ascendancy point is Waking Dream, letting you pick up purple flames (gain 7% of damage as extra chaos damage, up to 10 stacks for 70%).",
+        "gearPriority": "Attack skill levels on gear are direct damage. Start sorting spirit and resistances on amulet and rings.",
+        "caution": "Single bosses get no chain explosions. Lower chaos resistance with Despair, stack Decay, then detonate with Dreamer's Wrath. Detonating too early wastes Decay.",
+        "transitionCondition": "Reach Lv31, clearing packs with chain explosions while picking up purple flames."
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "Whirling Blades + Blade Vortex (unlocks around Act 4)",
+        "supports": "When Blade Vortex unlocks, move to stacking Decay with Whirling Blades plus Blade Vortex multi-hits. Support Whirling Blades with Chain III, Ricochet II and Fork style supports to raise hit count.",
+        "passivePriority": "In Act 4, continue the Decay and chaos axis and secure attack speed, area and accuracy. After Waking Dream take Lucid Dreaming and use Choice of Power to make all flames purple. It also gives 50% increased remnant effect and 50% larger pickup range.",
+        "gearPriority": "Keep Winter's Bite plus a rare dagger. A low-damage second dagger helps maintain freeze. Armour prioritises resistance caps, life or energy shield, and evasion.",
+        "caution": "All-purple flames remove the life and mana recovery from red and blue flames. Prepare leech or mana recovery separately.",
+        "transitionCondition": "Reach Lv41, with all flames purple via Lucid Dreaming and stable chain explosions."
+      },
+      {
+        "label": "Level 41 to campaign completion",
+        "mainSkill": "Whirling Blades + Blade Vortex + Ghost Dance",
+        "supports": "Support Herald of Chayula with chaos mastery, area, chaos attunement and deadly herald style supports. Build the defensive base with Ghost Dance and Wind Dancer. With spare spirit, run Blasphemy plus Temporal Chains for a permanent slowing curse.",
+        "passivePriority": "In Acts 5-6, take evasion and energy shield defense nodes, a second curse, and area. The fourth ascendancy point is Archon of Chayula, unlocked after the endgame Breach quest; until then take Chayula's Gift (+10% maximum chaos resistance, doubled chaos resistance, 20% of physical damage taken as chaos).",
+        "gearPriority": "Sort attack skill levels, spirit, resistances and attributes on amulet and rings, including the Strength 79 and Dexterity 57 needed for Makoto, Cursed Blade at Lv65. Makoto is mandatory with no substitute and its price moves a lot, so check the official trade site for the current market before buying.",
+        "caution": "Spirit runs short in this period. Reserving Herald of Chayula, curse aura and defensive buffs together is too much; add spirit on gear or trim reservations.",
+        "transitionCondition": "Finish the campaign, with Lv65, Makoto, Cursed Blade, and Strength 79 / Dexterity 57 in sight."
+      },
+      {
+        "label": "Starting maps",
+        "mainSkill": "Cyclone + Perfect Draw (switch to Makoto, Cursed Blade at Lv65)",
+        "supports": "At Lv65, equip Makoto, Cursed Blade and switch to Cyclone. Cyclone spreads Decay with 330% attack speed multi-hits, and 73% of sword skill physical damage converts to chaos, so the hits themselves become chaos. Supports are attack speed, Burgeon style channeling accumulation, and Close Combat. Perfect Draw comes from Makoto; a perfectly timed release removes all Entropic Wasting.",
+        "passivePriority": "From maps onward, prioritise attack skill levels, chaos damage, attack speed and spirit. Ascendancy order is Herald of the Dreamer, Waking Dream, Lucid Dreaming, then Archon of Chayula (Chayula's Gift before it unlocks).",
+        "gearPriority": "Mandatory gear is Makoto, Cursed Blade (Lv65, Strength 79, Dexterity 57; 300-350% increased physical damage, 13-23% increased attack speed, 73% of sword skill physical damage converted to chaos, grants Lv15 Perfect Draw) with no substitute. It comes from a hidden recipe: bring Hiltless, Arced Blade into a unique map and offer it to the statue. It has restricted drops and cannot be made with an Orb of Chance. There is no fixed price, so check the official trade site for the current market before buying.",
+        "caution": "Entropic Wasting gains 1 stack every second without a perfectly timed skill, and each stack deals 100 chaos damage per second while you are not on low life. Spinning with Cyclone alone keeps stacking it. Release Perfect Draw with perfect timing regularly to clear all stacks; failing puts it on an 8 second cooldown. Practise in safe maps right after switching.",
+        "transitionCondition": "Clear early maps stably, clearing self-damage with perfectly timed Perfect Draw."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Cyclone + Perfect Draw + Archon of Chayula",
+        "supports": "After unlocking Archon of Chayula, build glory from chaos damage and push with the short powered form. Boss order: lower chaos resistance with Despair, stack Decay with Cyclone, maintain purple flames, detonate with Dreamer's Wrath, and release a perfectly timed Perfect Draw before Entropic Wasting grows. On bosses that summon adds, chain add explosions into the boss.",
+        "passivePriority": "Raise chaos damage and attack speed, and combine evasion with energy shield for defense. The keystone that makes Withered also increase chaos hit damage taken prevents dealing damage over time, so it does not combine with the early poison setup; decide after switching to Decay.",
+        "gearPriority": "Prioritise the 75% elemental resistance cap and raise chaos resistance to 85% with Chayula's Gift. After equipping Makoto, high chaos resistance directly reduces self-damage. Belt is life and resistances; for low-life play, a unique belt that counts you as low life is an option, and Entropic Wasting self-damage stops on low life.",
+        "caution": "This is a popular setup, so related gear prices compete. Prices change with time; check the official trade site for the current market before buying.",
+        "transitionCondition": "Maintain detonation and Perfect Draw order in both mapping and boss fights."
+      },
+      {
+        "label": "Completed endgame setup",
+        "mainSkill": "Cyclone + Perfect Draw + Herald of Chayula",
+        "supports": "The finished form adds Archon of Chayula, plus options such as Benevolence (one-handed sword that converts 100% of attack damage to chaos and lets chaos damage contribute to ignite) to put ignite on explosions, or Chaos Inoculation (maximum life 1, immune to chaos damage) with energy shield specialisation. Sap of Nightmares makes leech also based on chaos damage, an option when leaning into the energy shield form.",
+        "passivePriority": "Build around attack skill levels, chaos damage and attack speed, raising energy shield and evasion. Chaos Inoculation requires gear that sends leech to energy shield.",
+        "gearPriority": "Helmet, body, gloves and boots prioritise resistance caps, life or energy shield, and evasion, with movement speed on boots. Amulet and rings are attack skill levels, spirit, resistances and attributes. The finished form costs more and takes more inputs, so first make Makoto plus Cyclone clear maps, then lean into it as gear comes together.",
+        "caution": "If self-damage kills you, raise chaos resistance and practise perfectly timed Perfect Draw. Low-life play is also an option.",
+        "transitionCondition": "After completion, upgrades centre on attack skill levels and energy shield."
+      }
+    ],
+    "mainSkill": "Cyclone + Herald of Chayula (Decay explosions) + Perfect Draw",
+    "path": "/builds/monk/chayula-chaos-sword/",
+    "contentRevision": "11d6e42b893be496"
   }
 ]
