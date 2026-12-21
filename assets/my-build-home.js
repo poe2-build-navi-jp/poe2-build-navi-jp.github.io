@@ -1,5 +1,5 @@
-import {HOME_KEY,SEEN_KEY,readHomeRecords,selectHomeRecord,resumeHref,checkedPresets,readHomeGoal,summarizeHomeGoal,readSeen,homeNotices} from './my-build-home-model.js?v=320de34a7b';
-import {installBuildActions} from './my-build-actions.js?v=816b44298f';
+import {HOME_KEY,SEEN_KEY,readHomeRecords,selectHomeRecord,resumeHref,checkedPresets,readHomeGoal,summarizeHomeGoal,readSeen,homeNotices} from './my-build-home-model.js?v=737a74a633';
+import {installBuildActions} from './my-build-actions.js?v=a828383f87';
 import {installGrowthHistory} from './my-build-growth.js?v=006a5f7fb0';
 
 export function installMyBuildHome(document){
