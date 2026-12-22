@@ -8,6 +8,7 @@ permissions:
 jobs:
   apply:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -19,7 +20,6 @@ jobs:
         shell: bash
         run: |
           set -eu
-          if ! command -v convert >/dev/null || ! command -v cwebp >/dev/null; then sudo apt-get update && sudo apt-get install -y imagemagick webp; fi
           test -f dedup-source.zip
           rm -rf /tmp/dedup && mkdir -p /tmp/dedup
           unzip -o dedup-source.zip -d /tmp/dedup
@@ -33,16 +33,16 @@ jobs:
           grep -q "7 files changed, 42 insertions(+), 21 deletions(-)" /tmp/diffstat.txt
           printf '過去のパッチ確認内容をすべて見る\tSee all previous patch check details\n' >> data/simulator-static-en.tsv
           npm ci
-          npx playwright install --with-deps chromium
-          npm run build
-          npm test
+          sudo apt-get update && sudo apt-get install -y imagemagick webp fonts-dejavu-core fonts-noto-cjk && npx -y playwright@1.56.1 install --with-deps chromium chromium-headless-shell webkit && npm run build
+          git diff --name-only -- 'images/poe2/og/*.webp' | xargs -r git checkout --
+          NODE_OPTIONS=--max-old-space-size=12288 npm test
           echo "--- generated checks ---"
           for p in tier-list league-starter beginner-builds builds; do echo "== $p =="; grep -o unified-facts $p/index.html | wc -l; grep -o quick-choice-facts $p/index.html | wc -l; grep -o source-list $p/index.html | wc -l; done
           for p in index.html guides/index.html simulator/index.html poe2-1-0/index.html; do echo "== $p =="; grep -o patch-notes $p | wc -l || true; grep -o version-notice $p | wc -l || true; done
           rm -f dedup-source.zip .github/workflows/dedup-temp-20261223.yml
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
+          git add -A -- . ':!images/poe2/og/*.webp' ':!docs/audit/**' ':!docs/audits/**'
           git status --short
           git diff --cached --stat
           git commit -m "重複削減v2: 一覧ページのfactsとパッチ確認の繰り返しを短縮 [skip ci]"
