@@ -60,17 +60,17 @@ jobs:
       - name: Install dependencies
         run: npm ci
       - name: Build
-        run: sudo apt-get update && sudo apt-get install -y imagemagick fonts-dejavu-core fonts-noto-cjk && npx -y playwright@1.56.1 install --with-deps chromium webkit && npm run build
+        run: sudo apt-get update && sudo apt-get install -y imagemagick fonts-dejavu-core fonts-noto-cjk && npx -y playwright@1.56.1 install --with-deps chromium chromium-headless-shell webkit && npm run build
       - name: Revert regenerated OG images
         run: git diff --name-only -- 'images/poe2/og/*.webp' | xargs -r git checkout --
       - name: Test
-        run: npm test
+        run: NODE_OPTIONS=--max-old-space-size=12288 npm test
       - name: Commit generated files and remove temporary workflow
         run: |
           rm .github/workflows/sale-funnel-3builds.yml
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
+          git add -A -- . ':!images/poe2/og/*.webp' ':!docs/audit/**' ':!docs/audits/**'
           git status --short
           if git diff --cached --quiet; then
             echo "No changes"
