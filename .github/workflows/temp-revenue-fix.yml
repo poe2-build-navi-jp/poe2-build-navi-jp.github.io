@@ -22,8 +22,6 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y imagemagick fonts-noto-cjk fonts-dejavu-core webp librsvg2-bin
           sudo sed -i 's/rights="none" pattern="WEBP"/rights="read|write" pattern="WEBP"/' /etc/ImageMagick-6/policy.xml || true
-          grep -i webp /etc/ImageMagick-6/policy.xml || true
-          convert -list format | grep -i webp || true
           fc-cache -f
       - name: Apply source zip, build, test and commit
         run: |
@@ -51,6 +49,7 @@ jobs:
           git diff --stat
           git diff --name-only
           if [ -f package-lock.json ]; then npm ci --ignore-scripts; fi
+          npx playwright-core install --with-deps chromium
           npm run build
           npm test
           rm revenue-fix-source.zip .github/workflows/temp-revenue-fix.yml
