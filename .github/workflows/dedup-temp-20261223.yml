@@ -21,6 +21,7 @@ jobs:
         shell: bash
         run: |
           set -eu
+          set +o pipefail
           test -f dedup-source.zip
           rm -rf /tmp/dedup && mkdir -p /tmp/dedup
           unzip -o dedup-source.zip -d /tmp/dedup
