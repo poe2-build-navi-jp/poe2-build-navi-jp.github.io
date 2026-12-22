@@ -39,7 +39,7 @@ jobs:
               '/builds/monk/storm-wave-invoker/': ('（有料note・1月17日までセール¥500・通常¥980）', '素手育成からLv22切替、エンドゲーム主流型への移行時期で迷う場合は、必須パッシブと取る順番、装備オプション、Act別の詰まり対策をまとめた'),
           }
           for page, (suffix, lead) in changes.items():
-              hits = [i for i, l in enumerate(lines) if f'"pagePath": "{page}"' in l]
+              hits = [i for i, l in enumerate(lines) if f'"path": "{page}"' in l]
               assert len(hits) == 1, (page, hits)
               start = hits[0]
               title_i = next(i for i in range(start, start + 30) if '"title":' in lines[i])
