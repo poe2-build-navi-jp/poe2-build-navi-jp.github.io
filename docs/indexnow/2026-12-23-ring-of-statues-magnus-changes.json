@@ -1,9 +1,26 @@
 {
-  "date": "2026-12-23",
-  "summary": "Act5像の輪ギミックと救世主の槌マグヌス攻略の2記事を新規公開",
+  "version": 1,
+  "origin": "https://poe2-build-navi-jp.github.io",
+  "baseCommit": "425b8ca8ffbf6cd107e6234ff0a5cdea3fad9dd7",
+  "headCommit": "93afb97a9fd4cd4c5d4badaa8c7c09fc7fa6d648",
   "urls": [
-    "https://poe2-build-navi-jp.github.io/guides/ring-of-statues/",
-    "https://poe2-build-navi-jp.github.io/guides/magnus-boss/",
-    "https://poe2-build-navi-jp.github.io/guides/"
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/",
+      "change": "updated",
+      "beforeHash": "77c1d845dc420e1065d1ea5e9fd89536b49bfa48a55e05748b493d01e79842af",
+      "afterHash": "7d6a58d89fb309dfc4fbe27294591920390770b8a8cbb7a55ad653b9c3ecd7ec"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/magnus-boss/",
+      "change": "added",
+      "beforeHash": null,
+      "afterHash": "9300f375b446f630db5a50ade4f198ee259cfe7dc5534ac2b8b464c77de9f68e"
+    },
+    {
+      "url": "https://poe2-build-navi-jp.github.io/guides/ring-of-statues/",
+      "change": "added",
+      "beforeHash": null,
+      "afterHash": "c286d6aaf48a2a7115d5a443f0055064763fc6003d2e893ee1607e41a16fbfef"
+    }
   ]
 }
