@@ -1,0 +1,51 @@
+name: temp-revenue-fix
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: revenue-note-guide-fix
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Apply source zip, build, test and commit
+        run: |
+          set -euo pipefail
+          unzip -l revenue-fix-source.zip
+          rm -rf /tmp/src && mkdir -p /tmp/src
+          unzip -o revenue-fix-source.zip -d /tmp/src
+          find /tmp/src -type f | sort
+          count=$(find /tmp/src -type f ! -path '*/__MACOSX/*' ! -name '.DS_Store' | wc -l)
+          echo "file count: $count"
+          test "$count" -eq 5
+          copy() {
+            src=$(find /tmp/src -type f -path "*/$1" | head -1)
+            if [ -z "$src" ]; then src=$(find /tmp/src -type f -name "$(basename "$1")" | head -1); fi
+            test -n "$src"
+            cp "$src" "$1"
+            echo "copied $src -> $1"
+          }
+          copy tools/generate-seo-pages.mjs
+          copy tools/enhance-revenue-cta.mjs
+          copy data/seo-pages.json
+          copy data/note-paid.json
+          copy data/builds.json
+          echo '=== source diff stat ==='
+          git diff --stat
+          git diff --name-only
+          if [ -f package-lock.json ]; then npm ci --ignore-scripts; fi
+          npm run build
+          npm test
+          rm revenue-fix-source.zip .github/workflows/temp-revenue-fix.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git status --short
+          git diff --cached --stat
+          git commit -m '収益導線修正: note購入ガイド比較表と3ビルドの困ったとき導線を反映'
+          git push origin HEAD:revenue-note-guide-fix
