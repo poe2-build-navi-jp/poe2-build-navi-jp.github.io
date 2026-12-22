@@ -1,0 +1,30 @@
+name: dedup-temp-20261223
+on:
+  push:
+    branches: [dedup-list-pages-20261223]
+    paths: [.github/workflows/dedup-temp-20261223.yml]
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: dedup-list-pages-20261223
+          fetch-depth: 0
+      - name: Inspect zip and patch
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f dedup-source.zip
+          rm -rf /tmp/dedup && mkdir -p /tmp/dedup
+          unzip -o dedup-source.zip -d /tmp/dedup
+          find /tmp/dedup -type f | sort
+          for f in $(find /tmp/dedup -type f \( -name '*.md' -o -name '*.txt' \) | sort); do echo "===== $f ====="; cat "$f"; echo; done
+          PATCH=$(find /tmp/dedup -type f \( -name '*.patch' -o -name '*.diff' \) | sort | head -n 1)
+          echo "PATCH=$PATCH"
+          test -n "$PATCH"
+          wc -l "$PATCH"
+          git apply --stat "$PATCH"
+          git apply --check "$PATCH" && echo APPLY_CHECK_OK
