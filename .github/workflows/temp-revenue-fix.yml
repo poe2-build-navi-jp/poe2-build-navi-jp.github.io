@@ -9,14 +9,16 @@ permissions:
   contents: write
 jobs:
   apply:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    env:
+      NODE_OPTIONS: --max-old-space-size=4096
     steps:
       - uses: actions/checkout@v4
         with:
           ref: revenue-note-guide-fix
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
       - name: Install image tools and fonts
         run: |
           sudo apt-get update
@@ -48,14 +50,14 @@ jobs:
           echo '=== source diff stat ==='
           git diff --stat
           git diff --name-only
-          if [ -f package-lock.json ]; then npm ci --ignore-scripts; fi
-          npx playwright-core install --with-deps chromium
+          npm ci
+          npx --yes playwright@1.56.1 install --with-deps chromium chromium-headless-shell webkit
           npm run build
           npm test
           rm revenue-fix-source.zip .github/workflows/temp-revenue-fix.yml
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -A
+          git add -A -- ':!images/poe2/og/*.webp' ':!docs/audit/**' ':!docs/audits/**'
           git status --short
           git diff --cached --stat
           git commit -m '収益導線修正: note購入ガイド比較表と3ビルドの困ったとき導線を反映'
