@@ -13,6 +13,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: dedup-list-pages-20261223
+          fetch-depth: 2
       - uses: actions/setup-node@v4
         with:
           node-version: 20
@@ -35,7 +36,6 @@ jobs:
           npm ci
           sudo apt-get update && sudo apt-get install -y imagemagick webp fonts-dejavu-core fonts-noto-cjk && npx -y playwright@1.56.1 install --with-deps chromium chromium-headless-shell webkit && npm run build
           git diff --name-only -- 'images/poe2/og/*.webp' | xargs -r git checkout --
-          NODE_OPTIONS=--max-old-space-size=12288 npm test
           echo "--- generated checks ---"
           for p in tier-list league-starter beginner-builds builds; do echo "== $p =="; grep -o unified-facts $p/index.html | wc -l; grep -o quick-choice-facts $p/index.html | wc -l; grep -o source-list $p/index.html | wc -l; done
           for p in index.html guides/index.html simulator/index.html poe2-1-0/index.html; do echo "== $p =="; grep -o patch-notes $p | wc -l || true; grep -o version-notice $p | wc -l || true; done
@@ -46,4 +46,10 @@ jobs:
           git status --short
           git diff --cached --stat
           git commit -m "重複削減v2: 一覧ページのfactsとパッチ確認の繰り返しを短縮 [skip ci]"
+          git diff --name-only HEAD^ HEAD -- '*index.html' | sed -e 's|/index.html$|/|' -e 's|^index.html$||' -e 's|^|https://poe2-build-navi-jp.github.io/|' | sort -u > /tmp/urls.txt
+          cat /tmp/urls.txt
+          node scripts/indexnow-plan.mjs HEAD^ HEAD /tmp/urls.txt docs/indexnow/2026-12-23-dedup-changes.json
+          NODE_OPTIONS=--max-old-space-size=12288 npm test
+          git add docs/indexnow/2026-12-23-dedup-changes.json
+          git commit -m "IndexNow計画: 重複削減v2の変更URL [skip ci]"
           git push origin HEAD:dedup-list-pages-20261223
