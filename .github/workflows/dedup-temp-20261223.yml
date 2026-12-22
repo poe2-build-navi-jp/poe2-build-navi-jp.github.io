@@ -23,7 +23,7 @@ jobs:
           test -f dedup-source.zip
           rm -rf /tmp/dedup && mkdir -p /tmp/dedup
           unzip -o dedup-source.zip -d /tmp/dedup
-          PATCH=/tmp/dedup/dedup-list-pages.patch
+          PATCH=/tmp/dedup/dedup.patch
           wc -l "$PATCH"
           git apply --stat "$PATCH" | tee /tmp/stat.txt
           grep -q "7 files changed, 42 insertions(+), 21 deletions(-)" /tmp/stat.txt
