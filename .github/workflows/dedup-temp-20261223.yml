@@ -47,7 +47,10 @@ jobs:
           git status --short
           git diff --cached --stat
           git commit -m "重複削減v2: 一覧ページのfactsとパッチ確認の繰り返しを短縮 [skip ci]"
-          git diff --name-only HEAD^ HEAD -- '*index.html' | sed -e 's|/index.html$|/|' -e 's|^index.html$||' -e 's|^|https://poe2-build-navi-jp.github.io/|' | sort -u > /tmp/urls.txt
+          git diff --name-only HEAD^ HEAD -- '*index.html' | sed -e 's|/index.html$|/|' -e 's|^index.html$||' -e 's|^|https://poe2-build-navi-jp.github.io/|' | sort -u > /tmp/urls-all.txt
+          grep -o '<loc>[^<]*' sitemap.xml | sed 's/<loc>//' | sort -u > /tmp/sitemap.txt
+          grep -F -x -f /tmp/sitemap.txt /tmp/urls-all.txt > /tmp/urls.txt || true
+          wc -l /tmp/urls-all.txt /tmp/sitemap.txt /tmp/urls.txt
           cat /tmp/urls.txt
           node scripts/indexnow-plan.mjs HEAD^ HEAD /tmp/urls.txt docs/indexnow/2026-12-23-dedup-changes.json
           NODE_OPTIONS=--max-old-space-size=12288 npm test
