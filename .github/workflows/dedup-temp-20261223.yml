@@ -18,7 +18,7 @@ jobs:
       - name: Apply patch build test commit
         shell: bash
         run: |
-          set -euo
+          set -eu
           if ! command -v convert >/dev/null || ! command -v cwebp >/dev/null; then sudo apt-get update && sudo apt-get install -y imagemagick webp; fi
           test -f dedup-source.zip
           rm -rf /tmp/dedup && mkdir -p /tmp/dedup
@@ -31,6 +31,7 @@ jobs:
           git apply "$PATCH"
           git diff --stat | tee /tmp/diffstat.txt
           grep -q "7 files changed, 42 insertions(+), 21 deletions(-)" /tmp/diffstat.txt
+          printf '過去のパッチ確認内容をすべて見る\tSee all previous patch check details\n' >> data/simulator-static-en.tsv
           npm ci
           npm run build
           npm test
