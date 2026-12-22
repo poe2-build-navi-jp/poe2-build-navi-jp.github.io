@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
@@ -60,7 +60,7 @@ jobs:
       - name: Install dependencies
         run: npm ci
       - name: Build
-        run: npx playwright install --with-deps chromium && npm run build
+        run: npx playwright install --with-deps chromium webkit && npm run build
       - name: Revert regenerated OG images
         run: git diff --name-only -- 'images/poe2/og/*.webp' | xargs -r git checkout --
       - name: Test
