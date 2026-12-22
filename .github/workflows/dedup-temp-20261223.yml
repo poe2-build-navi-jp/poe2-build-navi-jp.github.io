@@ -31,6 +31,7 @@ jobs:
           git apply "$PATCH"
           git diff --stat | tee /tmp/diffstat.txt
           grep -q "7 files changed, 42 insertions(+), 21 deletions(-)" /tmp/diffstat.txt
+          npm ci
           npm run build
           npm test
           echo "--- generated checks ---"
