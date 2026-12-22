@@ -33,6 +33,7 @@ jobs:
           grep -q "7 files changed, 42 insertions(+), 21 deletions(-)" /tmp/diffstat.txt
           printf '過去のパッチ確認内容をすべて見る\tSee all previous patch check details\n' >> data/simulator-static-en.tsv
           npm ci
+          npx playwright install --with-deps chromium
           npm run build
           npm test
           echo "--- generated checks ---"
