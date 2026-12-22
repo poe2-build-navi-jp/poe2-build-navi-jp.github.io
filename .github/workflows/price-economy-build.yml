@@ -19,7 +19,7 @@ jobs:
           cache: npm
       - run: NODE_OPTIONS=--max-old-space-size=8192 npm ci --ignore-scripts
       - name: Build site
-        run: sudo apt-get update && sudo apt-get install -y imagemagick fonts-dejavu-core fonts-noto-cjk && npx --yes playwright@1.56.1 install chromium chromium-headless-shell webkit && PLAYWRIGHT_BROWSERS_PATH=$HOME/.cache/ms-playwright OG_METADATA_ONLY=1 npm run build
+        run: sudo apt-get update && sudo apt-get install -y imagemagick fonts-dejavu-core fonts-noto-cjk && npx --yes playwright@1.56.1 install --with-deps chromium chromium-headless-shell webkit && PLAYWRIGHT_BROWSERS_PATH=$HOME/.cache/ms-playwright OG_METADATA_ONLY=1 npm run build
       - name: Show generated changes
         run: git status --porcelain
       - name: Test
@@ -29,7 +29,7 @@ jobs:
       - name: Test usability
         run: NODE_OPTIONS=--max-old-space-size=8192 npm run test:usability
       - name: Install Playwright Chromium
-        run: npx --yes playwright@1.56.1 install chromium chromium-headless-shell webkit
+        run: npx --yes playwright@1.56.1 install --with-deps chromium chromium-headless-shell webkit
       - name: Test usability browser
         run: NODE_OPTIONS=--max-old-space-size=8192 npm run test:usability:browser
       - name: Test simulator library browser
