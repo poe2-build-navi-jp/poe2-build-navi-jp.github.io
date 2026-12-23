@@ -15,6 +15,11 @@ const site=JSON.parse(await read('data/site.json'));
 const buildVersion=[...new Set(builds.map(b=>b.version))].join('・')||discovery.patchVersion;
 const gameVersion=site.gameVersion;
 const url=b=>`/builds/${b.classSlug}/${b.slug}/`;
+// Dedup (2026-12-23): listing pages keep only the 3 decision rows; the full fact list and
+// sources live on each build page. Repeating factsHtml on every card made tier-list ~3,485
+// extracted lines and beginner-builds repeat the same builds twice.
+const compactFactsHtml=b=>{const values=new Map(rows(b,discovery));const compact=[['向いている人',b.audience],['弱点',b.weaknesses[0]],['切替時期',values.get('主力への切替目安')]];return `<dl class="quick-choice-facts">${compact.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`;};
+const sourceLinkHtml=b=>`<p class="fact-source"><a href="${url(b)}#source-list">確認資料・詳しい条件はビルドページで見る</a></p>`;
 // Home: every listed build, grouped by how it fights, as crawlable text plus an ItemList. Each build
 // appears once; the group follows its main skill type (Attack with a ranged weapon / melee Attack /
 // Spell / Minion or Companion). JS shows one group at a time (tabs); without JS all groups are shown.
@@ -45,16 +50,15 @@ for(const page of pages){
   if(!b)return article;
   if(page==='beginner-builds/index.html' && /class="purpose-card"/.test(article)){
    const heading=article.match(/<p class="section-kicker">[\s\S]*?<\/h3>/)?.[0] || `<h3>${esc(b.name)}</h3>`;
-   const values=new Map(rows(b,discovery));
-   const compact=[['向いている人',b.audience],['弱点',b.weaknesses[0]],['切替時期',values.get('主力への切替目安')]];
-   return `<article class="purpose-card">${heading}<dl class="quick-choice-facts">${compact.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl><a class="button" href="${url(b)}">このビルドを確認する</a><details class="quick-choice-sources"><summary>確認資料・詳しい条件</summary>${factsHtml(b,discovery)}<p><a href="${url(b)}#source-list">原典一覧を確認する</a></p></details></article>`;
+   return `<article class="purpose-card">${heading}${compactFactsHtml(b)}<a class="button" href="${url(b)}">このビルドを確認する</a><details class="quick-choice-sources"><summary>確認資料・詳しい条件</summary>${sourceLinkHtml(b)}</details></article>`;
   }
   article=article.replace(/<details class="card-facts"><summary>[^<]*<\/summary>([\s\S]*?)<\/details>/g,'$1');
   article=article.replace(/<dl\b[^>]*>[\s\S]*?<\/dl>/g,'').replace(/<p class="fact-source">[\s\S]*?<\/p>/g,'');
   article=article.replace(/<button[^>]*data-compare[^>]*>[\s\S]*?<\/button>/g,'');
   // Tier and starter cards already summarise each build, so the full fact list starts closed there.
   const collapse=page==='tier-list/index.html'||page==='league-starter/index.html';
-  const factBlock=collapse?`<details class="card-facts"><summary>詳しい条件・確認資料を見る</summary>${factsHtml(b,discovery)}</details>`:factsHtml(b,discovery);
+  const compactPage=collapse||page==='beginner-builds/index.html';
+  const factBlock=collapse?`<details class="card-facts"><summary>詳しい条件・確認資料を見る</summary>${compactFactsHtml(b)}${sourceLinkHtml(b)}</details>`:compactPage?`${compactFactsHtml(b)}${sourceLinkHtml(b)}`:factsHtml(b,discovery);
   article=article.replace('</article>',`${factBlock}${page==='builds/index.html'?`<button type="button" data-compare="${esc(b.id)}" aria-pressed="false" hidden>比較に追加</button>`:''}</article>`);
   if(page==='builds/index.html'){
    const f=facts(b,discovery);

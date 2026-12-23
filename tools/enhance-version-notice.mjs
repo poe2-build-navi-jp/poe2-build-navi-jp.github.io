@@ -64,8 +64,14 @@ console.log(`Version notice: game ${game}, ${outdated.length}/${builds.length} b
 const review=JSON.parse(await read('data/patch-review.json'));
 if(review.checkedAt!==site.latestPatchCheckedAt)throw Error('Patch review dates disagree');
 for(const patch of review.patches)if(!["www.pathofexile.com","pathofexile2.com"].includes(new URL(patch.url).hostname))throw Error('Patch reviews require official sources');
-const reviewBlock=`<!-- patch-review:start --><details class="version-notice patch-review"><summary>最新パッチの確認内容：${esc(site.latestPatch)}</summary><p>公式差分の確認：<time datetime="${esc(review.checkedAt)}">${esc(review.checkedAt)}</time>。${esc(review.scope)}</p><ul>${review.patches.map(p=>`<li><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.version)}</a>（${esc(p.publishedDate)}公開）<p>${esc(p.summary)}</p><p>${esc(p.impact)}</p>${p.remaining?`<p>${esc(p.remaining)}</p>`:''}</li>`).join('')}</ul><p>掲載ビルドの基準：${esc(review.gameVersion)}の資料（確認日・確認範囲は各ページに表示）。計算エンジンのデータ：${esc(review.engineDataVersion)}。確認した差分だけを反映し、育成資料の原典照合日は各記事に残しています。</p></details><!-- patch-review:end -->`;
+const patchItem=p=>`<li><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.version)}</a>（${esc(p.publishedDate)}公開）<p>${esc(p.summary)}</p><p>${esc(p.impact)}</p>${p.remaining?`<p>${esc(p.remaining)}</p>`:''}</li>`;
+const reviewHead=`<summary>最新パッチの確認内容：${esc(site.latestPatch)}</summary><p>公式差分の確認：<time datetime="${esc(review.checkedAt)}">${esc(review.checkedAt)}</time>。${esc(review.scope)}</p>`;
+const reviewFoot=`<p>掲載ビルドの基準：${esc(review.gameVersion)}の資料（確認日・確認範囲は各ページに表示）。計算エンジンのデータ：${esc(review.engineDataVersion)}。確認した差分だけを反映し、育成資料の原典照合日は各記事に残しています。</p>`;
+// Dedup (2026-12-23): the full patch history lives only on /poe2-1-0/. Hub pages show the
+// latest patch plus a link, instead of repeating the whole history at the foot of each page.
+const reviewBlock=`<!-- patch-review:start --><details class="version-notice patch-review">${reviewHead}<ul>${review.patches.map(patchItem).join('')}</ul>${reviewFoot}</details><!-- patch-review:end -->`;
+const reviewShortBlock=`<!-- patch-review:start --><details class="version-notice patch-review">${reviewHead}<ul>${review.patches.slice(0,1).map(patchItem).join('')}</ul><p><a href="/poe2-1-0/">過去のパッチ確認内容をすべて見る</a></p>${reviewFoot}</details><!-- patch-review:end -->`;
 for(const path of ['index.html','guides/index.html','simulator/index.html','poe2-1-0/index.html']){
  let html=(await read(path)).replace(/<!-- patch-review:start -->[\s\S]*?<!-- patch-review:end -->/g,'');
- html=insertBlock(html,'</main>','patch-review',reviewBlock);await save(path,html);
+ html=insertBlock(html,'</main>','patch-review',path==='poe2-1-0/index.html'?reviewBlock:reviewShortBlock);await save(path,html);
 }

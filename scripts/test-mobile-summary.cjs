@@ -116,7 +116,8 @@ function openRuntime(entry, hash = '') {
     assert.deepEqual([...card.querySelectorAll('.quick-choice-facts dt')].map(n => n.textContent), ['向いている人', '弱点', '切替時期']);
     assert(!underClosedDetails(card.querySelector('.quick-choice-facts')), 'Decision-critical facts remain visible');
     assert(!underClosedDetails(card.querySelector(':scope > a.button')), 'Each build CTA remains visible');
-    assert(card.querySelector('.unified-facts').closest('details:not([open])'), 'Full sources remain available in native disclosure');
+    assert(!card.querySelector('.unified-facts'), 'dedup: full facts are not repeated on beginner cards');
+    assert(card.querySelector('details:not([open]) a[href$="#source-list"]'), 'Full sources remain reachable via the build page link');
   }
   assert(beginner.querySelector('.site-nav a[href="/guides/"]'), 'Collapsed menu retains the guide hub');
   assert(!underClosedDetails(beginner.querySelector('main a[href="/beginner-guide/"]')), 'Basic guide remains a direct link');
