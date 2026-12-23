@@ -60,7 +60,7 @@ assert(quickSection.compareDocumentPosition(featuredSection) & 4, 'quick choices
 for (const card of quickCards) {
   const details = only(card, 'details');
   assert.equal(details.open, false, 'source details must initially be collapsed');
-  assert.equal(only(card, '.unified-facts').closest('details'), details, 'full quick-choice facts stay in details');
+  assert(!card.querySelector('.unified-facts'), 'dedup: full facts live on the build page');
   assert(card.querySelector('a[href$="#source-list"]'), 'the original build source list must remain reachable');
 }
 for (const [index, card] of featuredCards.entries()) {
@@ -114,14 +114,14 @@ assert(navCount > 0, 'common navigation must be checked');
   const {rows, factsHtml} = await import('../tools/build-facts.mjs');
   for (const card of [...quickCards, ...featuredCards]) {
     const build = builds.find(item => buildUrl(item) === cardDestination(card));
-    const visibleFacts = [...card.querySelectorAll('.unified-facts > div')]
+    const values = new Map(rows(build, discovery));
+    const compactFacts = [...card.querySelectorAll('.quick-choice-facts > div')]
       .map(row => [row.querySelector('dt').textContent, row.querySelector('dd').textContent]);
-    assert.deepEqual(visibleFacts, rows(build, discovery), `${build.id}: moved facts must match their original data`);
-    const expected = new JSDOM(factsHtml(build, discovery)).window.document;
-    const sources = document => [...document.querySelectorAll('.fact-source')].map(source => ({
-      text: source.textContent, links: [...source.querySelectorAll('a')].map(link => link.getAttribute('href'))
-    }));
-    assert.deepEqual(sources(card), sources(expected), `${build.id}: source links and review dates must be retained`);
+    assert.deepEqual(compactFacts,
+      [['向いている人', build.audience], ['弱点', build.weaknesses[0]], ['切替時期', values.get('主力への切替目安')]],
+      `${build.id}: compact facts must match their original data`);
+    assert(!card.querySelector('.unified-facts'), `${build.id}: dedup: full facts are not repeated`);
+    assert(card.querySelector('a[href$="#source-list"]'), `${build.id}: source list stays reachable`);
   }
   const runtime = new JSDOM(read('beginner-builds/index.html'), {url: `${base}/beginner-builds/`, runScripts: 'outside-only'});
   const events = [];

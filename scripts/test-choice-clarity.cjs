@@ -13,7 +13,8 @@ for(const card of quick){
  assert.deepEqual([...card.querySelectorAll('.quick-choice-facts dt')].map(n=>n.textContent),['向いている人','弱点','切替時期']);
  assert.equal(card.querySelector('details').open,false);
  assert.equal(card.querySelectorAll('details').length,1);
- assert.equal(card.querySelector('.unified-facts').closest('details'),card.querySelector('details'));
+ assert(!card.querySelector('.unified-facts'),'dedup: full facts live on the build page, not repeated here');
+ assert(card.querySelector('a[href$="#source-list"]'),'source list stays reachable from the card');
  assert.equal(card.querySelectorAll(':scope > a.button').length,1);
 }
 assert(!read('assets/build-ux.css').includes('.purpose-card .unified-facts>div:nth-child'));

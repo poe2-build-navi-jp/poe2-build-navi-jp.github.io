@@ -43,10 +43,19 @@ console.log('PASS: 43 static cards, unlock/SSF/style filters, zero results recov
   for(const page of ['builds/index.html','tier-list/index.html','league-starter/index.html']){
    const document=new JSDOM(fs.readFileSync(page,'utf8')).window.document;
    if(page!=='builds/index.html'&&!document.querySelector(`a[href="${p}"]`))continue;
-   const card=[...document.querySelectorAll('article:not(.article-page)')].find(article=>article.querySelector(`a[href="${p}"]`)&&article.querySelector('.unified-facts'));
+   const card=[...document.querySelectorAll('article:not(.article-page)')].find(article=>article.querySelector(`a[href="${p}"]`)&&(article.querySelector('.unified-facts')||article.querySelector('.quick-choice-facts')));
    assert(card,`${page}: card missing for ${build.id}`);
-   const visible=[...card.querySelectorAll('.unified-facts div')].map(el=>[el.querySelector('dt').textContent,el.querySelector('dd').textContent]);
-   assert.deepEqual(visible,facts,`${page}: inconsistent facts for ${build.id}`);
+   if(page==='builds/index.html'){
+    const visible=[...card.querySelectorAll('.unified-facts div')].map(el=>[el.querySelector('dt').textContent,el.querySelector('dd').textContent]);
+    assert.deepEqual(visible,facts,`${page}: inconsistent facts for ${build.id}`);
+   }else{
+    // Dedup: Tier/starter cards carry only the 3 decision rows; full facts live on the build page.
+    assert(!card.querySelector('.unified-facts'),`${page}: full facts must not repeat for ${build.id}`);
+    const values=new Map(facts);
+    const compact=[...card.querySelectorAll('.quick-choice-facts > div')].map(el=>[el.querySelector('dt').textContent,el.querySelector('dd').textContent]);
+    assert.deepEqual(compact,[['向いている人',build.audience],['弱点',build.weaknesses[0]],['切替時期',values.get('主力への切替目安')]],`${page}: inconsistent compact facts for ${build.id}`);
+    assert(card.querySelector('a[href$="#source-list"]'),`${page}: source list link missing for ${build.id}`);
+   }
   }
  }
  const ice=data.find(b=>b.id==='ranger-ice-shot-deadeye');
