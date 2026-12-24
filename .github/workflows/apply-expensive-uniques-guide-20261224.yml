@@ -1,0 +1,51 @@
+name: Apply expensive-uniques-guide zip
+
+on:
+  push:
+    branches:
+      - expensive-uniques-guide-20261224
+    paths:
+      - expensive-uniques-guide.zip
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: expensive-uniques-guide-20261224
+      - name: Validate and expand zip
+        run: |
+          python3 - <<'PY'
+          import zipfile
+          from pathlib import Path, PurePosixPath
+          zpath = Path('expensive-uniques-guide.zip')
+          with zipfile.ZipFile(zpath) as z:
+              entries = [i for i in z.infolist() if not i.is_dir()]
+              print('files:', len(entries))
+              for i in entries:
+                  p = PurePosixPath(i.filename)
+                  print(i.filename, i.file_size)
+                  if p.is_absolute() or '..' in p.parts:
+                      raise SystemExit(f'unsafe path: {i.filename}')
+                  if p.parts and p.parts[0] in {'.git', '.github'}:
+                      raise SystemExit(f'protected path: {i.filename}')
+              if len(entries) != 14:
+                  raise SystemExit(f'expected 14 files, got {len(entries)}')
+              z.extractall('.')
+          PY
+      - name: Remove zip and temporary workflow
+        run: |
+          rm expensive-uniques-guide.zip
+          rm .github/workflows/apply-expensive-uniques-guide-20261224.yml
+      - name: Commit expanded files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git status --short
+          git commit -m '高額ユニークガイド反映（expensive-uniques-guide.zip）'
+          git push origin HEAD:expensive-uniques-guide-20261224
