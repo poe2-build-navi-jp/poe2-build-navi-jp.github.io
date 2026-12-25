@@ -35,7 +35,7 @@ for(const b of builds){
   stickyCount++;
  }
 }
-assert.equal(stickyCount,86,'sticky CTA on 43 JA + 43 EN build pages');
+assert.equal(stickyCount,90,'sticky CTA on 45 JA + 45 EN build pages');
 // Not on non-build pages.
 for(const page of ['index.html','guides/index.html','tier-list/index.html','best-builds/index.html','beginner-guide/index.html']){
  const html=await read(page);
@@ -76,4 +76,4 @@ for(const page of ['guides/leagues/index.html','poe2-1-0/index.html','poe2-1-0/l
 // Measurement: GA4 event with page type x destination x position.
 const events=await read('assets/analytics-events.js');
 assert(events.includes('note_cta_click')&&events.includes('cta_destination')&&events.includes('cta_position')&&events.includes('page_type'),'note_cta_click event shape');
-console.log('PASS: revenue CTA measurement, sticky bars (80 build pages), purchase guides, diagnosis match, revisit box.');
+console.log('PASS: revenue CTA measurement, sticky bars (90 build pages), purchase guides, diagnosis match, revisit box.');

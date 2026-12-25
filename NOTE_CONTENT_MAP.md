@@ -103,6 +103,8 @@
 | 植物アビサルリッチ（リッチ派生） | /builds/witch/plant-abyssal-lich/ | https://poe2-build-navi-jp.github.io/builds/witch/plant-abyssal-lich/?utm_source=note&utm_medium=referral&utm_campaign=witch-plant-abyssal-lich | https://poe2-build-navi-jp.github.io/builds/witch/plant-abyssal-lich/?utm_source=x&utm_medium=social&utm_campaign=witch-plant-abyssal-lich |
 | ストームウェーブ・インヴォーカー | /builds/monk/storm-wave-invoker/ | https://poe2-build-navi-jp.github.io/builds/monk/storm-wave-invoker/?utm_source=note&utm_medium=referral&utm_campaign=monk-storm-wave-invoker | https://poe2-build-navi-jp.github.io/builds/monk/storm-wave-invoker/?utm_source=x&utm_medium=social&utm_campaign=monk-storm-wave-invoker |
 | チャユラ混沌ソード | /builds/monk/chayula-chaos-sword/ | https://poe2-build-navi-jp.github.io/builds/monk/chayula-chaos-sword/?utm_source=note&utm_medium=referral&utm_campaign=monk-chayula-chaos-sword | https://poe2-build-navi-jp.github.io/builds/monk/chayula-chaos-sword/?utm_source=x&utm_medium=social&utm_campaign=monk-chayula-chaos-sword |
+| 吸血サンドブラスト・武具マスター | /builds/duelist/sandblast-master-at-arms/ | https://poe2-build-navi-jp.github.io/builds/duelist/sandblast-master-at-arms/?utm_source=note&utm_medium=referral&utm_campaign=duelist-sandblast-master-at-arms | https://poe2-build-navi-jp.github.io/builds/duelist/sandblast-master-at-arms/?utm_source=x&utm_medium=social&utm_campaign=duelist-sandblast-master-at-arms |
+| マナスタック型イナゴリチュアリスト | /builds/huntress/locust-ritualist/ | https://poe2-build-navi-jp.github.io/builds/huntress/locust-ritualist/?utm_source=note&utm_medium=referral&utm_campaign=huntress-locust-ritualist | https://poe2-build-navi-jp.github.io/builds/huntress/locust-ritualist/?utm_source=x&utm_medium=social&utm_campaign=huntress-locust-ritualist |
 
 CTA例：
 

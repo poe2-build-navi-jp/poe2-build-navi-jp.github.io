@@ -1,0 +1,272 @@
+{
+  "build": {
+    "id": "duelist-sandblast-master-at-arms",
+    "slug": "sandblast-master-at-arms",
+    "classSlug": "duelist",
+    "name": "Leech Sandblast Master at Arms",
+    "seoTitle": "PoE2 Duelist Sandblast Build | Master at Arms Leveling & Gear",
+    "seoDescription": "PoE2 1.0 Sandblast Duelist (Master at Arms). Sandblast requires level 52, so level with bleed skills and switch around Act 4 to 100-Glory leeching discs. Bosses use Engage into Eviscerate. Gear priorities including Greentusk, from overseas guides.",
+    "className": "Duelist",
+    "ascendancy": "Master at Arms",
+    "version": "1.0",
+    "updatedAt": "2026-12-25",
+    "status": "verified",
+    "mainSkill": "Sandblast + Eviscerate",
+    "beginnerRating": null,
+    "damageRating": 4,
+    "defenseRating": 3,
+    "mappingRating": 5,
+    "bossRating": 3,
+    "difficulty": "Medium (Lv52 switch, Glory setup, boss split)",
+    "budget": "No fixed price (setup-dependent)",
+    "leagueStarter": false,
+    "ssf": false,
+    "strengths": [
+      "Mapping is comfortable: 100-Glory sand discs clear around you while you walk.",
+      "Blood Price makes sand discs leech in the core setup.",
+      "Sand of the Dunes adds extra discs on heavy stun."
+    ],
+    "weaknesses": [
+      "Sandblast requires level 52; Acts 1-3 use other skills.",
+      "Needs 100 Glory setup and is weak at fight start; bosses need Engage into Eviscerate or another skill.",
+      "High attribute requirements and Greentusk dependence; tier ratings range from S to C."
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1-10",
+        "mainSkill": "Bloodied Blade + Charged Slash",
+        "supports": "Sandblast requires level 52, so level with the bleed route first: Rage I and Rapid Attacks I on Bloodied Blade, Magnified Area I on Engage.",
+        "passivePriority": "Head down from the start for attack damage and sword area; meet attribute requirements.",
+        "gearPriority": "Two one-handed swords, physical damage first; movement speed boots.",
+        "replaceGear": "Replace the weakest slot first: sword physical damage, then life/resistances.",
+        "caution": "You cannot use Sandblast early. Level with other skills until 52.",
+        "transitionCondition": "See the Japanese guide for the exact transition condition.",
+        "nowActions": [
+          "Upgrade sword physical damage",
+          "Keep life and resistances up",
+          "Check the latest source guide"
+        ]
+      },
+      {
+        "label": "Lv11-20",
+        "mainSkill": "Bloodied Blade + Perforate",
+        "supports": "Add Perforate and Rending Dash with Tier 5 gems, following the bleed route.",
+        "passivePriority": "Rage on melee hit and two-handed weapon damage.",
+        "gearPriority": "Keep upgrading sword physical damage; movement speed boots.",
+        "replaceGear": "Replace the weakest slot first: sword physical damage, then life/resistances.",
+        "caution": "No need to buy Sandblast uniques yet; prioritize Act progress.",
+        "transitionCondition": "See the Japanese guide for the exact transition condition.",
+        "nowActions": [
+          "Upgrade sword physical damage",
+          "Keep life and resistances up",
+          "Check the latest source guide"
+        ]
+      },
+      {
+        "label": "Lv21-30",
+        "mainSkill": "Cyclone + Herald of Blood",
+        "supports": "Switch to Cyclone around level 22 if your sword is strong enough.",
+        "passivePriority": "Rage and physical damage through the center.",
+        "gearPriority": "Two-handed sword: physical damage, life, resistances, Strength/Dexterity.",
+        "replaceGear": "Replace the weakest slot first: sword physical damage, then life/resistances.",
+        "caution": "Switch based on weapon strength, not level. Sandblast comes at 52.",
+        "transitionCondition": "See the Japanese guide for the exact transition condition.",
+        "nowActions": [
+          "Upgrade sword physical damage",
+          "Keep life and resistances up",
+          "Check the latest source guide"
+        ]
+      },
+      {
+        "label": "Lv31-40",
+        "mainSkill": "Cyclone + Perforate",
+        "supports": "Keep a single-target skill for bosses; Sandblast builds also split mapping and boss skills.",
+        "passivePriority": "Physical damage, sword attack speed, life; fix weapon-set roles.",
+        "gearPriority": "Sword physical damage, melee skill levels, attack speed; life and resistances.",
+        "replaceGear": "Replace the weakest slot first: sword physical damage, then life/resistances.",
+        "caution": "Fix which weapon set is for clearing and which is for bosses.",
+        "transitionCondition": "See the Japanese guide for the exact transition condition.",
+        "nowActions": [
+          "Upgrade sword physical damage",
+          "Keep life and resistances up",
+          "Check the latest source guide"
+        ]
+      },
+      {
+        "label": "Lv41-Campaign End",
+        "mainSkill": "Cyclone, then Sandblast at Lv52",
+        "supports": "Sandblast is Tier 13, requires level 52 and 100 Glory, radius 3m, 10s duration, discs every 0.15s. Build Glory with two Intimidate warcries and Zerphi's Infamy. Eroding Sand breaks armour on hit.",
+        "passivePriority": "Physical damage, Glory generation and heavy stun; Sand of the Dunes adds discs on heavy stun.",
+        "gearPriority": "Sword physical damage and attribute requirements (reports cite 245 Strength / 98 Dexterity for two-handed swords); movement speed boots.",
+        "replaceGear": "Replace the weakest slot first: sword physical damage, then life/resistances.",
+        "caution": "Do not switch just because you hit 52. Meet Glory setup and attribute requirements first; around Act 4 is the guidepost.",
+        "transitionCondition": "See the Japanese guide for the exact transition condition.",
+        "nowActions": [
+          "Upgrade sword physical damage",
+          "Keep life and resistances up",
+          "Check the latest source guide"
+        ]
+      },
+      {
+        "label": "Mapping Start",
+        "mainSkill": "Sandblast + Engage into Eviscerate",
+        "supports": "Map with Sandblast discs; bosses use Engage into Eviscerate. Blood Price makes sand discs leech, the core of this build.",
+        "passivePriority": "Heavy stun, Glory uptime, physical damage, life.",
+        "gearPriority": "Key uniques: Greentusk, Blood Price, Zerphi's Infamy; some setups use a shield set.",
+        "replaceGear": "Replace the weakest slot first: sword physical damage, then life/resistances.",
+        "caution": "Weak at fight start before Glory is built. Watch early hits.",
+        "transitionCondition": "See the Japanese guide for the exact transition condition.",
+        "nowActions": [
+          "Upgrade sword physical damage",
+          "Keep life and resistances up",
+          "Check the latest source guide"
+        ]
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Sandblast + Eviscerate",
+        "supports": "Some setups maintain discs for up to about 90 seconds; tier ratings range from S to C, so results depend on setup and investment.",
+        "passivePriority": "Improve defense: life, resistances and leech balance.",
+        "gearPriority": "Two Greentusk in some setups, expensive uniques in high-investment versions. Not always cheap.",
+        "replaceGear": "Replace the weakest slot first: sword physical damage, then life/resistances.",
+        "caution": "Sandblast alone may not kill bosses; keep the boss skill.",
+        "transitionCondition": "See the Japanese guide for the exact transition condition.",
+        "nowActions": [
+          "Upgrade sword physical damage",
+          "Keep life and resistances up",
+          "Check the latest source guide"
+        ]
+      },
+      {
+        "label": "Endgame Complete",
+        "mainSkill": "Sandblast + Eviscerate",
+        "supports": "Maintain 100 Glory and leeching discs; finish bosses with the separate skill. Some setups add The Fallen Formation.",
+        "passivePriority": "Glory uptime, heavy stun, physical damage, defense, following the latest source guides.",
+        "gearPriority": "Sword physical damage and attributes; Greentusk, Blood Price and Zerphi's Infamy versus rare gear totals.",
+        "replaceGear": "Replace the weakest slot first: sword physical damage, then life/resistances.",
+        "caution": "A new build with S and C tier ratings. Check source guides and ladder updates as you invest.",
+        "transitionCondition": "See the Japanese guide for the exact transition condition.",
+        "nowActions": [
+          "Upgrade sword physical damage",
+          "Keep life and resistances up",
+          "Check the latest source guide"
+        ]
+      }
+    ],
+    "gearPriorities": [
+      "Sword: physical damage, meet Strength/Dexterity requirements, melee skill levels",
+      "Key uniques: Greentusk, Blood Price, Zerphi's Infamy",
+      "Boots: movement speed, life, resistances",
+      "Armour: life, resistances, attributes"
+    ],
+    "sources": [
+      {
+        "name": "公式パッチノート Content Update 1.0.0（サンドブラストは1.0新スキル）",
+        "url": "https://pathofexile2.com/news/683",
+        "checkedAt": "2026-12-25",
+        "type": "公式パッチノート"
+      },
+      {
+        "name": "poe2fix: Sandblast Master at Arms Build（2026年12月22日更新、1.0.0c Hotfix 5）",
+        "url": "https://www.poe2fix.com/2026/12/poe-2-sandblast-master-at-arms-build.html",
+        "checkedAt": "2026-12-25",
+        "type": "海外ビルドガイド"
+      },
+      {
+        "name": "Phylaris系サンドブラスト・デュエリスト解説（2026年12月20日）",
+        "url": "https://poexile.com/news/2026-12-20-phylaris-sandblast-duelist/",
+        "checkedAt": "2026-12-25",
+        "type": "海外ビルドガイド"
+      },
+      {
+        "name": "Phalanx系 Sandblast Master at Arms（Season 1.0）",
+        "url": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-duelliste-sandblast-master-at-arms-saison-1-0/",
+        "checkedAt": "2026-12-25",
+        "type": "海外ビルドガイド"
+      },
+      {
+        "name": "PaceStat: Sandblast Sandstorm Master at Arms Duelist",
+        "url": "https://www.pacestat.com/poe2/builds/sandblast-sandstorm-master-at-arms-duelist",
+        "checkedAt": "2026-12-25",
+        "type": "海外Tier評価"
+      },
+      {
+        "name": "Gamerch PoE2: サンドブラスト（Tier13・要求Lv52）",
+        "url": "https://gamerch.com/poe2/1042573",
+        "checkedAt": "2026-12-25",
+        "type": "日本語スキルデータ"
+      }
+    ],
+    "audience": "Players fine with bleed leveling until 52, then switching to Sandblast around Act 4, with Glory setup and a separate boss skill",
+    "ratingEvidence": {
+      "checkedAt": "2026-12-25",
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": false,
+          "moderateOperation": false,
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
+        },
+        "note": "主力はLv52習得で、グローリー準備・ボス分業・能力値要求と主要ユニーク依存があるため、初心者向け条件は確認できませんでした。",
+        "score": null,
+        "verifiedChecks": {}
+      },
+      "damage": {
+        "basis": "長所",
+        "checkedAt": "2026-12-25",
+        "note": "ディスク展開の火力は高評価の構成がある一方、ボス単体火力には弱点指摘もあるため4としました。",
+        "quote": "Sandblast Master at Arms",
+        "score": 4,
+        "source": "https://www.poe2fix.com/2026/12/poe-2-sandblast-master-at-arms-build.html",
+        "sourceName": "poe2fix: Sandblast Master at Arms"
+      },
+      "defense": {
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-25",
+        "note": "吸血ディスクで回復できる一方、防御要改善・戦闘開始直後の弱さの指摘があるため保守的に3としました。",
+        "quote": "Sandblast Master at Arms",
+        "score": 3,
+        "source": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-duelliste-sandblast-master-at-arms-saison-1-0/",
+        "sourceName": "Phalanx系 Sandblast Master at Arms"
+      },
+      "mapping": {
+        "basis": "長所",
+        "checkedAt": "2026-12-25",
+        "note": "歩きながらディスクで処理する周回快適性が複数構成で共通するため5としました。",
+        "quote": "Sandblast Master at Arms",
+        "score": 5,
+        "source": "https://www.poe2fix.com/2026/12/poe-2-sandblast-master-at-arms-build.html",
+        "sourceName": "poe2fix: Sandblast Master at Arms"
+      },
+      "boss": {
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-25",
+        "note": "サンドブラスト単体ではボスを倒せないという指摘と、別スキル分業で倒す構成が両方あるため3としました。",
+        "quote": "Sandblast Master at Arms",
+        "score": 3,
+        "source": "https://poexile.com/news/2026-12-20-phylaris-sandblast-duelist/",
+        "sourceName": "Phylaris系サンドブラスト解説"
+      }
+    },
+    "changeHistory": [
+      {
+        "date": "2026-12-25",
+        "summary": "Added as the 44th build. Tier B conservatively (S and C ratings disagree): great mapping, but level 52 unlock, Glory setup, separate boss skill, and attribute/Greentusk dependence."
+      }
+    ]
+  },
+  "related": [
+    {
+      "id": "duelist-cyclone-bleed-master-at-arms",
+      "name": "Bleed Cyclone Master at Arms",
+      "classSlug": "duelist",
+      "slug": "cyclone-bleed-master-at-arms"
+    },
+    {
+      "id": "duelist-charged-slash-knight",
+      "name": "Charged Slash Knight",
+      "classSlug": "duelist",
+      "slug": "charged-slash-knight"
+    }
+  ]
+}

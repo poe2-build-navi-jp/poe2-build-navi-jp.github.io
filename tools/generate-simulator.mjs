@@ -51,7 +51,9 @@ const skills = {
  'huntress-lightning-spear-amazon':['Lightning Spear','Storm Lance'],
  'druid-ancestral-totem-shaman':['Ancestral Warrior Totem','Thunderstorm'],
  'monk-storm-wave-invoker':['Storm Wave','Falling Thunder'],
- 'monk-chayula-chaos-sword':['Cyclone','Whirling Blades']
+ 'monk-chayula-chaos-sword':['Cyclone','Whirling Blades'],
+ 'duelist-sandblast-master-at-arms':['Sandblast','Eviscerate'],
+ 'huntress-locust-ritualist':['Herald of Ice','Leap Slam']
 };
 const presets = builds.map((b,i)=>({id:b.id,name:b.name.replace(/^ED・/,'エッセンスドレイン・'),class:classNames[b.classSlug],className:b.className,ascendancy:asc[b.ascendancy],ascendancyName:b.ascendancy,skills:skills[b.id],stages:b.levelingStages.map(({label,mainSkill,supports,passivePriority,gearPriority,caution,transitionCondition})=>({label,mainSkill,supports,passivePriority,gearPriority,caution,transitionCondition})),mainSkill:b.mainSkill.replace(/[（(][^（）()]*[A-Za-z][^（）()]*[)）]/g,''),path:`/builds/${b.classSlug}/${b.slug}/`}));
 if(presets.some(p=>!p.class||!p.ascendancy||!p.skills))throw Error('Missing simulator preset mapping');
