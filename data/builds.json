@@ -12073,5 +12073,507 @@
       "source": "https://poe2db.tw/us/Makoto",
       "checkedAt": "2026-12-21"
     }
+  },
+  {
+    "id": "duelist-sandblast-master-at-arms",
+    "slug": "sandblast-master-at-arms",
+    "classSlug": "duelist",
+    "name": "吸血サンドブラスト・武具マスター",
+    "seoTitle": "PoE2 デュエリスト サンドブラスト ビルド｜武具マスター育成・装備",
+    "seoDescription": "PoE2 1.0の新スキル、サンドブラストを使うデュエリスト武具マスター。要求Lv52のため序盤は出血型で育て、Act4前後でグローリー100＋吸血ディスクへ移行。ボスはエンゲイジ→イヴィセレートの分業、グリーンタスク等の装備優先度を海外実走ガイドをもとに整理。",
+    "className": "デュエリスト",
+    "ascendancy": "武具マスター",
+    "version": "1.0",
+    "updatedAt": "2026-12-25",
+    "status": "verified",
+    "mainSkill": "サンドブラスト（Sandblast）＋イヴィセレート（Eviscerate）",
+    "beginnerRating": null,
+    "damageRating": 4,
+    "defenseRating": 3,
+    "mappingRating": 5,
+    "bossRating": 3,
+    "difficulty": "中（Lv52移行・グローリー準備・ボス分業）",
+    "budget": "固定価格なし（構成次第で高投資）",
+    "leagueStarter": false,
+    "ssf": false,
+    "strengths": [
+      "マップはグローリー100で展開する砂のディスクが周囲を処理し、歩きながら進める快適さが複数の海外実走で評価されています。",
+      "血の対価（Blood Price）でサンドディスクが吸血になる構成があり、周回中の回復を攻撃に寄せられます。",
+      "砂丘の砂（Sand of the Dunes）で重スタンごとに追加ディスクが出るなど、展開を厚くする伸びしろがあります。"
+    ],
+    "weaknesses": [
+      "サンドブラストは要求Lv52のため、Act1〜3は別スキルで育てる2段階育成です。「序盤から歩くだけ」ではありません。",
+      "グローリー100の準備が要り、戦闘開始直後は弱いという評価があります。ボスはサンドブラスト単体では倒しきれない構成があり、エンゲイジ→イヴィセレート等の別スキルが要ります。",
+      "両手剣の能力値要求（筋力245・器用さ98級）が大きく、グリーンタスク2本や高額ユニーク版は安価ではありません。Tier評価もSとCに割れています。"
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "ブラッディドブレード（Bloodied Blade）＋チャージスラッシュ（Charged Slash）",
+        "supports": "サンドブラストは要求Lv52のため序盤では使えません。出血サイクロン型と同じく、ブラッディドブレードにレイジ I（Rage I）とラピッドアタック I（Rapid Attacks I）、エンゲイジ（Engage）にマグニファイドエリア I（Magnified Area I）を付ける育成が土台です。",
+        "passivePriority": "開始地点から下側へ進み、攻撃ダメージと剣の範囲を優先。能力値は装備の要求値に合わせます。",
+        "gearPriority": "片手剣2本。物理ダメージを最優先し、ブーツは移動速度。",
+        "replaceGear": "物理ダメージの低い剣と移動速度のないブーツを優先して交換。",
+        "caution": "「序盤からサンドブラストで歩くだけ」という紹介は誤解です。Lv52までは別スキルで育てます。",
+        "transitionCondition": "Lv11到達。構えからの回しが使えていること。",
+        "nowActions": [
+          "物理ダメージの高い剣へ更新し続ける",
+          "移動速度付きブーツを探す",
+          "Lv52移行を前提に剣の更新を止めない"
+        ]
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "ブラッディドブレード（Bloodied Blade）＋パーフォレイト（Perforate）",
+        "supports": "Tier5ジェムでパーフォレイトとレンディングダッシュ（Rending Dash）を追加する出血型の流れを流用します。サンドブラスト用の準備はまだ不要です。",
+        "passivePriority": "左側へ伸ばして近接ヒットでレイジを得るノードと両手武器ダメージを優先します。",
+        "gearPriority": "剣の物理ダメージ更新を続け、ブーツは移動速度。筋力・器用さの要求値も見ておきます。",
+        "replaceGear": "弱い剣を持ち続けず、店とドロップで常に見比べます。",
+        "caution": "この段階でサンドブラスト用ユニークを無理に買い揃える必要はありません。まずActを進める火力と防御を優先してください。",
+        "transitionCondition": "Lv21到達。出血の仕組みが使えていること。",
+        "nowActions": [
+          "剣の更新を止めない",
+          "ライフと耐性を整える",
+          "能力値要求の大きい剣に備える"
+        ]
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "サイクロン（Cyclone）＋ヘラルドオブブラッド（Herald of Blood）",
+        "supports": "Lv22前後でサイクロンへ移れる場合は出血サイクロン型で進めます。武器が弱ければ前の構成のままで構いません。",
+        "passivePriority": "中央を下へ伸ばしてレイジ関連と物理ダメージを厚くします。",
+        "gearPriority": "両手剣へ移行する場合は物理ダメージ、ライフ、耐性、筋力・器用さを優先。",
+        "replaceGear": "火力が落ちたら前の構成に戻して剣を拾い直します。",
+        "caution": "移行条件はレベルではなく剣の強さです。サンドブラスト移行はLv52まで先です。",
+        "transitionCondition": "Lv31到達。雑魚処理が安定していること。",
+        "nowActions": [
+          "武器の強さを見てサイクロンへ移行する",
+          "剣の物理ダメージを伸ばす",
+          "耐性を整える"
+        ]
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "サイクロン（Cyclone）＋パーフォレイト（Perforate）",
+        "supports": "ボス用にパーフォレイト等の単体スキルを残します。サンドブラスト移行後もボスは別スキルが要る構成があるため、この分業の感覚がそのまま活きます。",
+        "passivePriority": "物理ダメージ、剣の攻撃速度、ライフを優先。武器セットの役割を固定します。",
+        "gearPriority": "剣は物理ダメージ、近接スキルレベル、攻撃速度の順。防具はライフと耐性。",
+        "replaceGear": "耐性・ライフの不足する防具を交換。",
+        "caution": "武器セットが増えると今どのセットか分からなくなります。主力とボス用を固定してください。",
+        "transitionCondition": "Lv41到達。ボス用の回しが使えていること。",
+        "nowActions": [
+          "ボス用の回しを身につける",
+          "武器セットの役割を固定する",
+          "剣を伸ばす"
+        ]
+      },
+      {
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "サイクロン（Cyclone）→ Lv52でサンドブラスト（Sandblast）へ移行",
+        "supports": "サンドブラストはTier13・要求Lv52、グローリー100で発動し、半径3m・持続10秒・0.15秒間隔で砂のディスクを展開します。移行後はインティミデート（Intimidate）のウォークライ2種とゼルフィの悪名（Zerphi's Infamy）でグローリーを100まで貯める構成が海外実走で使われています。侵蝕する砂（Eroding Sand）はヒットごとにアーマーを破壊します。",
+        "passivePriority": "物理ダメージと剣まわりを優先しつつ、グローリー獲得と重スタン（ヘビースタン）まわりを確認します。砂丘の砂（Sand of the Dunes）で重スタンごとに追加ディスクが出る構成があります。",
+        "gearPriority": "剣の物理ダメージと能力値要求（両手剣では筋力245・器用さ98級の要求が報告されています）を満たすことが先決。ブーツは移動速度。",
+        "replaceGear": "能力値不足で装備できない剣、移動速度のないブーツを交換。",
+        "caution": "装備が揃う前に移行すると弱くなると警告するガイドがあります。Lv52到達だけで即移行せず、グローリー準備と剣の要求値を満たしてから切り替えてください。",
+        "transitionCondition": "Lv52到達＋グローリー100の準備と剣の能力値要求を満たすこと。Act4前後が移行目安です。",
+        "nowActions": [
+          "Lv52でサンドブラストを取得する",
+          "グローリー100の貯め方を固める",
+          "剣の能力値要求を満たす"
+        ]
+      },
+      {
+        "label": "Mapping開始",
+        "mainSkill": "サンドブラスト（Sandblast）＋エンゲイジ（Engage）→イヴィセレート（Eviscerate）",
+        "supports": "マップはサンドブラストのディスク展開で歩きながら処理し、ボスはエンゲイジからイヴィセレートへつなぐ分業が複数の海外構成で共通しています。血の対価（Blood Price）でサンドディスクが吸血になる構成が「吸血サンドブラスト」の核です。",
+        "passivePriority": "重スタンとグローリー維持、物理ダメージ、ライフを優先。原典ガイドの最新取得順も確認してください。",
+        "gearPriority": "グリーンタスク（Greentusk）、血の対価（Blood Price）、ゼルフィの悪名（Zerphi's Infamy）が主要ユニーク候補。盾セットを併用する構成もあります。",
+        "replaceGear": "火力が伸びない場合は剣とグローリー準備、死ぬ場合はライフ・耐性を先に見直します。",
+        "caution": "戦闘開始直後はグローリーが貯まっておらず弱い、という評価があります。入ってすぐの被弾に注意してください。",
+        "transitionCondition": "序盤マップを回せて、ボス分業が安定していること。",
+        "nowActions": [
+          "グローリー準備の手順を固定する",
+          "ボスはエンゲイジ→イヴィセレートで分業する",
+          "主要ユニークの優先順を決める"
+        ]
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "サンドブラスト（Sandblast）＋イヴィセレート（Eviscerate）",
+        "supports": "最大約90秒級までディスクを維持する構成や、遠征・高密度マップ対応を主張する構成がありますが、評価はS TierからC Tierまで割れています。完成形の数値は構成次第です。",
+        "passivePriority": "防御の改善が課題とされる構成があるため、ライフ・耐性・吸血のバランスを見直します。",
+        "gearPriority": "グリーンタスク2本を最重要とする構成と、高額ユニークを使う高投資版があります。「安価」は構成次第で、2本構成や高額版は安くありません。",
+        "replaceGear": "ユニークの名前ではなく、能力値要求を満たしたうえで合計値で判断します。",
+        "caution": "サンドブラスト単体ではボスを倒しきれないという弱点指摘があります。ボス用スキルを外さないでください。",
+        "transitionCondition": "マップ周回とボス分業が安定し、防御が固まっていること。",
+        "nowActions": [
+          "グリーンタスクの本数と予算を決める",
+          "防御を見直す",
+          "原典ガイドの更新を確認する"
+        ]
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "サンドブラスト（Sandblast）＋イヴィセレート（Eviscerate）",
+        "supports": "グローリー100を維持して吸血ディスクを展開し続け、ボスは別スキルで仕留めるのが完成形です。The Fallen Formation等の追加ユニークを使う構成もあります（日本語正式名は原典で確認してください）。",
+        "passivePriority": "グローリー維持、重スタン、物理ダメージ、防御の順で原典の最新構成に合わせます。",
+        "gearPriority": "剣は物理ダメージと能力値要求、主要ユニークはグリーンタスク・血の対価・ゼルフィの悪名を軸に、レア装備の合計値と比較します。",
+        "replaceGear": "剣の物理ダメージが高いものが出たら最優先で更新します。",
+        "caution": "Tier評価がSとCに割れる新しいビルドです。強さは構成と投資で大きく変わるため、原典とラダーの更新を確認しながら伸ばしてください。",
+        "transitionCondition": "ここから先は原典とラダーの更新を確認しながら装備を伸ばす段階です。",
+        "nowActions": [
+          "吸血ディスクの維持を安定させる",
+          "ボス分業を固める",
+          "原典とラダーの更新を確認する"
+        ]
+      }
+    ],
+    "gearPriorities": [
+      "剣：物理ダメージ → 能力値要求（筋力・器用さ）を満たすこと → 近接スキルレベル",
+      "主要ユニーク：グリーンタスク（Greentusk）・血の対価（Blood Price）・ゼルフィの悪名（Zerphi's Infamy）",
+      "ブーツ：移動速度 → ライフ → 耐性",
+      "防具：ライフ → 耐性 → 能力値（要求値対策）"
+    ],
+    "sources": [
+      {
+        "name": "公式パッチノート Content Update 1.0.0（サンドブラストは1.0新スキル）",
+        "url": "https://pathofexile2.com/news/683",
+        "checkedAt": "2026-12-25",
+        "type": "公式パッチノート"
+      },
+      {
+        "name": "poe2fix: Sandblast Master at Arms Build（2026年12月22日更新、1.0.0c Hotfix 5）",
+        "url": "https://www.poe2fix.com/2026/12/poe-2-sandblast-master-at-arms-build.html",
+        "checkedAt": "2026-12-25",
+        "type": "海外ビルドガイド"
+      },
+      {
+        "name": "Phylaris系サンドブラスト・デュエリスト解説（2026年12月20日）",
+        "url": "https://poexile.com/news/2026-12-20-phylaris-sandblast-duelist/",
+        "checkedAt": "2026-12-25",
+        "type": "海外ビルドガイド"
+      },
+      {
+        "name": "Phalanx系 Sandblast Master at Arms（Season 1.0）",
+        "url": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-duelliste-sandblast-master-at-arms-saison-1-0/",
+        "checkedAt": "2026-12-25",
+        "type": "海外ビルドガイド"
+      },
+      {
+        "name": "PaceStat: Sandblast Sandstorm Master at Arms Duelist",
+        "url": "https://www.pacestat.com/poe2/builds/sandblast-sandstorm-master-at-arms-duelist",
+        "checkedAt": "2026-12-25",
+        "type": "海外Tier評価"
+      },
+      {
+        "name": "Gamerch PoE2: サンドブラスト（Tier13・要求Lv52）",
+        "url": "https://gamerch.com/poe2/1042573",
+        "checkedAt": "2026-12-25",
+        "type": "日本語スキルデータ"
+      }
+    ],
+    "audience": "Lv52まで出血型で育て、Act4前後でサンドブラストへ移行する段取りを受け入れられる人。グローリー準備とボス分業を楽しめる人",
+    "ratingEvidence": {
+      "checkedAt": "2026-12-25",
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": false,
+          "moderateOperation": false,
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
+        },
+        "note": "主力はLv52習得で、グローリー準備・ボス分業・能力値要求と主要ユニーク依存があるため、初心者向け条件は確認できませんでした。",
+        "score": null,
+        "verifiedChecks": {}
+      },
+      "damage": {
+        "basis": "長所",
+        "checkedAt": "2026-12-25",
+        "note": "ディスク展開の火力は高評価の構成がある一方、ボス単体火力には弱点指摘もあるため4としました。",
+        "quote": "Sandblast Master at Arms",
+        "score": 4,
+        "source": "https://www.poe2fix.com/2026/12/poe-2-sandblast-master-at-arms-build.html",
+        "sourceName": "poe2fix: Sandblast Master at Arms"
+      },
+      "defense": {
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-25",
+        "note": "吸血ディスクで回復できる一方、防御要改善・戦闘開始直後の弱さの指摘があるため保守的に3としました。",
+        "quote": "Sandblast Master at Arms",
+        "score": 3,
+        "source": "https://kami-labs.fr/en/path-of-exile-2/builds-path-of-exile-2/build-duelliste-sandblast-master-at-arms-saison-1-0/",
+        "sourceName": "Phalanx系 Sandblast Master at Arms"
+      },
+      "mapping": {
+        "basis": "長所",
+        "checkedAt": "2026-12-25",
+        "note": "歩きながらディスクで処理する周回快適性が複数構成で共通するため5としました。",
+        "quote": "Sandblast Master at Arms",
+        "score": 5,
+        "source": "https://www.poe2fix.com/2026/12/poe-2-sandblast-master-at-arms-build.html",
+        "sourceName": "poe2fix: Sandblast Master at Arms"
+      },
+      "boss": {
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-25",
+        "note": "サンドブラスト単体ではボスを倒せないという指摘と、別スキル分業で倒す構成が両方あるため3としました。",
+        "quote": "Sandblast Master at Arms",
+        "score": 3,
+        "source": "https://poexile.com/news/2026-12-20-phylaris-sandblast-duelist/",
+        "sourceName": "Phylaris系サンドブラスト解説"
+      }
+    },
+    "changeHistory": [
+      {
+        "date": "2026-12-25",
+        "summary": "44ビルド目として新規掲載。サンドブラストは要求Lv52のため序盤は出血型で育てAct4前後で移行する2段階育成とし、TierはS評価とC評価が割れるため保守的にBとしました（理由：マップ快適だがLv52習得・グローリー準備・ボス別スキル・能力値／グリーンタスク依存）。有料・無料noteは公開予定で、公開後に相互リンクを追加します。"
+      }
+    ]
+  },
+  {
+    "id": "huntress-locust-ritualist",
+    "slug": "locust-ritualist",
+    "classSlug": "huntress",
+    "name": "マナスタック型イナゴリチュアリスト",
+    "seoTitle": "PoE2 ハントレス イナゴリチュアリスト ビルド｜王への献身解放・装備",
+    "seoDescription": "PoE2 1.0.1のハントレス、走るだけで爆発するイナゴリチュアリスト。隠しパッシブ王への献身の解放手順、クイーンズプロセッションとシャドウイリュージョンの仕組み、グルームフォームとナイトスケール必須、自傷対策アーマー約2,100、指輪3枠と目の王冠のマナスタック型を海外実走ガイドをもとに整理。エンドゲーム専用です。",
+    "className": "ハントレス",
+    "ascendancy": "リチュアリスト",
+    "version": "1.0.1",
+    "updatedAt": "2026-12-26",
+    "status": "verified",
+    "mainSkill": "クイーンズプロセッション＋シャドウイリュージョン（グルームフォーム）",
+    "beginnerRating": null,
+    "damageRating": 4,
+    "defenseRating": 3,
+    "mappingRating": 5,
+    "bossRating": 4,
+    "difficulty": "高（エンドゲーム解放・自傷対策・止まると脆い）",
+    "budget": "初期ユニーク約1div級の報告あり、完成版は高額化",
+    "leagueStarter": false,
+    "ssf": false,
+    "strengths": [
+      "スプリントでイナゴ化するクイーンズプロセッション（半径3.5m・0.3秒間隔）が自傷ヒットし、グルームフォームのシャドウイリュージョンがクールダウンなし爆発を連発します。攻撃ボタンを押さず走るだけでマップが溶ける周回性能です。",
+      "指輪3枠（吊るされた指＋神秘との調和で25%強化）と目の王冠で、マナ・スペル系の積み上げをアタック火力へ変換するマナスタック型が組めます。",
+      "クールダウン解消でヒット間隔を短縮でき、遅くて重い武器でも損をしません。ボスも周囲を回りながら爆発を当て続けられます。"
+    ],
+    "weaknesses": [
+      "エンドゲーム専用です。王への献身はリチュアルクエスト完遂→ボダック討伐→神秘の儀式→女王のリチュアル8%→霧の女王討伐→リチュアルサクリファイスで解放します。Act育成は別ビルドです。",
+      "1.0.1で自傷約2倍・ヘビースタン蓄積300%増。ナイトスケールのサイレンズスケール＋アーマー約2,100が自傷0の目安で、対策なしでは転び続けます。",
+      "スプリント中は安全でも、壁・ドアで止まると脆く、HC非推奨の声があります。"
+    ],
+    "levelingStages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "一般的なハントレス育成（槍・弓）",
+        "supports": "イナゴは使えません。王への献身はエンドゲームのリチュアルで解放する隠しパッシブです。手持ちの槍・弓スキルで進めます。",
+        "passivePriority": "ライフと移動速度の土台。アセンダンシーはリチュアリスト前提で囁きの要求へ。",
+        "gearPriority": "武器の物理ダメージと移動速度付きブーツ。",
+        "replaceGear": "火力の低い武器と移動速度のないブーツ。",
+        "caution": "「序盤から走るだけで爆発」は誤解です。Act育成は別ビルドです。",
+        "transitionCondition": "Lv11到達。",
+        "nowActions": [
+          "武器を更新し続ける",
+          "移動速度付きブーツを探す",
+          "イナゴ装備を先買いしない"
+        ]
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "一般的なハントレス育成（槍・弓）",
+        "supports": "育成スキルを継続。耐性を上限へ寄せます。",
+        "passivePriority": "ライフ・耐性・アーマーの土台。",
+        "gearPriority": "ライフと耐性の防具、武器更新。",
+        "replaceGear": "耐性の穴がある部位。",
+        "caution": "解放までは通貨を残してください。",
+        "transitionCondition": "Lv21到達。",
+        "nowActions": [
+          "耐性を上限へ",
+          "通貨を残す",
+          "リチュアリストの囁きの要求を取る"
+        ]
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "一般的なハントレス育成（槍・弓）",
+        "supports": "育成スキルを継続。",
+        "passivePriority": "クールダウン解消とマナの土台を少しずつ。",
+        "gearPriority": "最大マナと能力値の指輪候補を拾っておく。",
+        "replaceGear": "弱い部位から交換。",
+        "caution": "指輪3枠の完成は乗り換え後です。",
+        "transitionCondition": "Lv31到達。",
+        "nowActions": [
+          "マナ装備を拾う",
+          "耐性上限を維持",
+          "Actを進める"
+        ]
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "一般的なハントレス育成（槍・弓）",
+        "supports": "育成スキルを継続。",
+        "passivePriority": "アーマーとライフを厚く。",
+        "gearPriority": "アーマー約2,100へ届く防具候補を比較。",
+        "replaceGear": "アーマーの低い防具。",
+        "caution": "自傷対策の目安を先に意識します。",
+        "transitionCondition": "Lv41到達。",
+        "nowActions": [
+          "アーマー候補を比較",
+          "ライフを伸ばす",
+          "通貨を残す"
+        ]
+      },
+      {
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "一般的なハントレス育成（槍・弓）",
+        "supports": "キャンペーンを終え、マップ序盤へ。",
+        "passivePriority": "吊るされた指と神秘との調和で指輪3枠を完成させる準備。",
+        "gearPriority": "必須2点（グルームフォーム、ナイトスケール）の価格を確認。",
+        "replaceGear": "育成装備の弱い部位。",
+        "caution": "解放前に必須装備へ全額使わないでください。",
+        "transitionCondition": "キャンペーン終了。",
+        "nowActions": [
+          "必須2点の価格確認",
+          "リスペック用ゴールドを残す",
+          "マップへ進む"
+        ]
+      },
+      {
+        "label": "Mapping開始",
+        "mainSkill": "育成ビルドのままリチュアル周回",
+        "supports": "リチュアルクエスト完遂→ボダック討伐→アトラス神秘の儀式（女王のリチュアル8%）→霧の女王討伐→遺体にリチュアルサクリファイス、の順で王への献身を解放します。",
+        "passivePriority": "囁きの要求→王への献身（合計4pt）を最優先。",
+        "gearPriority": "リチュアルタブレット入りのマップを回す。",
+        "replaceGear": "周回速度の低い部位。",
+        "caution": "女王のリチュアルは8%。9回で半分、28回で9割が期待値です。",
+        "transitionCondition": "王への献身を解放。",
+        "nowActions": [
+          "ボダックを倒す",
+          "神秘の儀式を取る",
+          "女王のリチュアルを回す"
+        ]
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "クイーンズプロセッション＋シャドウイリュージョン",
+        "supports": "クイーンズプロセッションにクールダウン解消と範囲拡大。シャドウイリュージョンに範囲拡大と冷気・属性追加。ヘラルドオブアイス補助。",
+        "passivePriority": "クールダウン解消、マナと能力値、ライフ・耐性・アーマー、移動速度。",
+        "gearPriority": "グルームフォーム、ナイトスケール（サイレンズスケール＋アーマー約2,100）、目の王冠、指輪3枠に最大マナ・能力値。",
+        "replaceGear": "自傷が0にならない部位から直す。",
+        "caution": "壁・ドアで止まると脆いです。進路を先に見てください。",
+        "transitionCondition": "転ばずに走り続けられる。",
+        "nowActions": [
+          "自傷0を確認",
+          "耐性上限",
+          "移動速度を伸ばす"
+        ]
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "クイーンズプロセッション＋シャドウイリュージョン（マナスタック型）",
+        "supports": "クールダウン解消を積みヒット間隔を0.3秒から短縮。憤怒関連は目の王冠経由でアタックにも効きます。",
+        "passivePriority": "マナ、能力値、クールダウン解消、移動速度。",
+        "gearPriority": "指輪3枠の質、遅くて重い武器（物理ダメージと全アタックスキルレベル+）、移動速度とスプリント速度の靴。",
+        "replaceGear": "火力の伸びが悪い部位。",
+        "caution": "ボスは止まって殴らず、円を描いて走りながら爆発を当てます。",
+        "transitionCondition": "周回とボスが安定。",
+        "nowActions": [
+          "指輪3枠を詰める",
+          "武器を重くする",
+          "進路取りを徹底"
+        ]
+      }
+    ],
+    "gearPriorities": [
+      "必須：グルームフォーム（Gloomform、シャドウイリュージョン付与）とナイトスケール（サイレンズスケール付与）",
+      "兜：目の王冠（スペルダメージ増減をアタックへ適用、火耐性-10%を他で埋める）",
+      "指輪3枠：最大マナ → 能力値 → ライフ → 耐性（神秘との調和で25%強化）",
+      "武器：遅くて重い武器の物理ダメージ → 全てのアタックスキルレベル+（近接レベルは効かない）",
+      "靴：移動速度とスプリント速度",
+      "防具：アーマー約2,100 → ライフ → 耐性上限"
+    ],
+    "sources": [
+      {
+        "name": "公式1.0.1パッチノート",
+        "url": "https://pathofexile2.com/community/post/24303",
+        "checkedAt": "2026-12-26",
+        "type": "公式パッチノート"
+      },
+      {
+        "name": "Mobalytics: Gloomswarm Ritualist（Dreamcore）",
+        "url": "https://mobalytics.gg/poe-2/builds/gloomswarm-ritualist",
+        "checkedAt": "2026-12-26",
+        "type": "海外実走ガイド"
+      },
+      {
+        "name": "ExilesBase: Gloomswarm Ritualist",
+        "url": "https://exilesbase.com/poe2/build/gloomswarm-ritualist-D3BZd0ekAz",
+        "checkedAt": "2026-12-26",
+        "type": "海外ビルドガイド"
+      },
+      {
+        "name": "poe2fix: Gloomswarm Ritualist Build",
+        "url": "https://www.poe2fix.com/2026/12/poe-2-gloomswarm-ritualist-build.html",
+        "checkedAt": "2026-12-26",
+        "type": "海外ビルドガイド"
+      }
+    ],
+    "audience": "エンドゲームで高速周回したい人。解放手順と自傷対策を押さえて、走るだけで爆発する爽快感を楽しめる人。Act序盤から完成形で遊びたい人には向きません",
+    "ratingEvidence": {
+      "checkedAt": "2026-12-26",
+      "beginner": {
+        "checks": {
+          "earlyMainSkill": false,
+          "moderateOperation": false,
+          "ssfConfirmed": false,
+          "noDodgeRequirement": false
+        },
+        "note": "王への献身の解放がエンドゲーム前提で、自傷対策と止まらない進路取りが要るため、初心者向け条件は確認できませんでした。",
+        "score": null,
+        "verifiedChecks": {}
+      },
+      "damage": {
+        "basis": "長所",
+        "checkedAt": "2026-12-26",
+        "note": "爆発連鎖の火力は海外実走で高評価。完成版の装備依存があるため4としました。",
+        "quote": "Gloomswarm Ritualist",
+        "score": 4,
+        "source": "https://mobalytics.gg/poe-2/builds/gloomswarm-ritualist",
+        "sourceName": "Mobalytics: Gloomswarm Ritualist"
+      },
+      "defense": {
+        "basis": "長所と短所が両方",
+        "checkedAt": "2026-12-26",
+        "note": "スプリント中は安全でも止まると脆く、自傷対策が前提のため3としました。",
+        "quote": "Gloomswarm Ritualist",
+        "score": 3,
+        "source": "https://www.poe2fix.com/2026/12/poe-2-gloomswarm-ritualist-build.html",
+        "sourceName": "poe2fix: Gloomswarm Ritualist"
+      },
+      "mapping": {
+        "basis": "長所",
+        "checkedAt": "2026-12-26",
+        "note": "走るだけで群れが爆発する周回性能が核のため5としました。",
+        "quote": "Gloomswarm Ritualist",
+        "score": 5,
+        "source": "https://mobalytics.gg/poe-2/builds/gloomswarm-ritualist",
+        "sourceName": "Mobalytics: Gloomswarm Ritualist"
+      },
+      "boss": {
+        "basis": "長所",
+        "checkedAt": "2026-12-26",
+        "note": "周囲を回りながら爆発を当て続けられ単体火力も高い一方、止まると脆いため4としました。",
+        "quote": "Gloomswarm Ritualist",
+        "score": 4,
+        "source": "https://exilesbase.com/poe2/build/gloomswarm-ritualist-D3BZd0ekAz",
+        "sourceName": "ExilesBase: Gloomswarm Ritualist"
+      }
+    },
+    "changeHistory": [
+      {
+        "date": "2026-12-26",
+        "summary": "45ビルド目として新規掲載（サンドブラスト44本目と合わせて反映予定）。エンドゲーム専用で王への献身の解放が前提、Tierは周回性能の高さと解放難度・止まった時の脆さからAとしました。有料・無料noteは公開済み確認後に相互リンクを追加します（現時点は公開予定表記）。"
+      }
+    ]
   }
 ]

@@ -29,7 +29,7 @@ await updateOnce(
   "poe2-1-0/index.html",
   'id="one-build-impact"',
   '<section><h2>正式版前にできること</h2>',
-  `<section id="one-build-impact"><h2>現在のビルドへの影響</h2><p>掲載43ビルドはすべて1.0の資料をもとに書き直し済みです。ただし掲載ビルドは海外実走ガイドとラダー集計をもとに整理しています（海外実走ガイドとラダー集計をもとに整理した43ビルド）。</p></section>`
+  `<section id="one-build-impact"><h2>現在のビルドへの影響</h2><p>掲載45ビルドはすべて1.0の資料をもとに書き直し済みです。ただし掲載ビルドは海外実走ガイドとラダー集計をもとに整理しています（海外実走ガイドとラダー集計をもとに整理した45ビルド）。</p></section>`
 );
 
 console.log("Enhanced gear example and 1.0 update hub.");
