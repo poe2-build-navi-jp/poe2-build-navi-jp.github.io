@@ -3980,5 +3980,94 @@
     "mainSkill": "クイーンズプロセッション＋シャドウイリュージョン（グルームフォーム）",
     "path": "/builds/huntress/locust-ritualist/",
     "contentRevision": "855a43874d14f34a"
+  },
+  {
+    "id": "ranger-spiral-volley-deadeye",
+    "name": "毒スパイラルボレー・デッドアイ",
+    "class": "Ranger",
+    "className": "レンジャー",
+    "ascendancy": "Deadeye",
+    "ascendancyName": "デッドアイ",
+    "skills": [
+      "Spiral Volley",
+      "Engage"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "アイスショット育成（序盤スキル）",
+        "supports": "毒スパイラルボレーはAct序盤の主力にしません。アイスショット・デッドアイの育成で進めます。",
+        "passivePriority": "投射物ダメージ、移動速度、ライフの土台。",
+        "gearPriority": "物理・追加ダメージの弓、移動速度ブーツ。",
+        "caution": "装備とチャージ管理がそろう前の毒型は立ち上がりが遅いです。",
+        "transitionCondition": "Lv11到達。"
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "アイスショット育成",
+        "supports": "Lv14前後からアイスショットへ。凍結で敵を止めながら進めます。",
+        "passivePriority": "風集め（移動と攻速の土台）へ。毒・混沌は乗り換え後に寄せます。",
+        "gearPriority": "弓の更新、耐性、ライフ。",
+        "caution": "Act攻略はアイスショットの方が楽です。無理に毒へ寄せないでください。",
+        "transitionCondition": "Lv21到達。"
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "アイスショット育成",
+        "supports": "育成スキルを継続。",
+        "passivePriority": "ポイントブランク（近距離投射物ダメージ）方向。",
+        "gearPriority": "弓・矢筒の追加ダメージ、耐性上限。",
+        "caution": "乗り換え装備へ通貨を使い切らないでください。",
+        "transitionCondition": "Lv31到達。"
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "アイスショット育成",
+        "supports": "育成スキルを継続。",
+        "passivePriority": "熱望（フレンジーチャージ維持）の準備。",
+        "gearPriority": "エナジーシールドと耐性の防具候補を比較。",
+        "caution": "完成形の雷耐性40%をそのまま真似しないでください。",
+        "transitionCondition": "Lv41到達。"
+      },
+      {
+        "label": "Lv41〜キャンペーン終了",
+        "mainSkill": "アイスショット育成",
+        "supports": "キャンペーンを終え、マップ序盤へ。",
+        "passivePriority": "風の守り（防御）まで。毒・混沌、投射物連鎖、フレンジーチャージ最大数へ寄せる準備。",
+        "gearPriority": "疫病の指（約1カオス、2026-12-27確認）の価格確認。耐性装備。",
+        "caution": "疫病の指と耐性がそろう前に乗り換えないでください。",
+        "transitionCondition": "キャンペーン終了。"
+      },
+      {
+        "label": "Mapping開始",
+        "mainSkill": "アイスショット→毒スパイラルボレー乗り換え準備",
+        "supports": "疫病の指を着け、スパイラルボレー＋致死毒 II＋タカティの怒りを試します。エンゲージでチャージと憤怒を稼ぎます。",
+        "passivePriority": "毒の威力・持続・同時に効く毒の数、投射物ダメージと連鎖。",
+        "gearPriority": "疫病の指最優先。胴はESと耐性の高いレア胴で可。",
+        "caution": "火力が出ない時はフレンジーチャージ維持とディスペアの命中を確認。",
+        "transitionCondition": "毒の重ねとチャージ維持が安定。"
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "スパイラルボレー（毒）",
+        "supports": "スパイラルボレーに致死毒 II、タカティの怒り、チャージブースト、スウィフトアフリクション II、レイジフォージド II。ディスペア＋衰弱の存在感で混沌耐性を下げ、ヘラルドオブプレイグで毒を伝播。",
+        "passivePriority": "フレンジーチャージ最大数と持続、ES・回避・耐性上限、移動速度。",
+        "gearPriority": "物理ダメージの高い弓、ES・耐性レア一式。井戸の心臓は後回しでエメラルドジュエル代用可。",
+        "caution": "スピリット235の全部入りはスピリット装備前提。安価版は衰弱の存在感とヘラルドオブプレイグを優先。",
+        "transitionCondition": "周回とボスが安定。"
+      },
+      {
+        "label": "Endgame完成",
+        "mainSkill": "スパイラルボレー Lv26（毒・29投射物・24連鎖）",
+        "supports": "完成形は29投射物・24連鎖・半径6m、継続36M DPS級（poe.ninja上位Lv96、2026-12-27確認）。エンゲージ／パリィでチャージと憤怒、エスケープショットで離脱。",
+        "passivePriority": "毒・混沌、投射物連鎖、フレンジーチャージ、ES、移動速度145%級。",
+        "gearPriority": "敵対者を屈服せし者（約3.3〜5.1div）、疫病の指、緑の牙（近接補助側・必須ではない）、井戸の心臓、虚空より来たる、信仰のプリズム。価格は2026-12-27確認で変動します。",
+        "caution": "完成形でも雷耐性40%・冷気68%と穴があります。真似する時は先に埋めてください。",
+        "transitionCondition": "完成形の回しが安定。"
+      }
+    ],
+    "mainSkill": "スパイラルボレー（毒・連鎖）＋エンゲージ（チャージ稼ぎ）",
+    "path": "/builds/ranger/spiral-volley-deadeye/",
+    "contentRevision": "fb2e7295834f174e"
   }
 ]

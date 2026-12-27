@@ -3980,5 +3980,94 @@
     "mainSkill": "Queen's Procession + Shadow Illusion (Gloomform)",
     "path": "/builds/huntress/locust-ritualist/",
     "contentRevision": "855a43874d14f34a"
+  },
+  {
+    "id": "ranger-spiral-volley-deadeye",
+    "name": "Poison Spiral Volley Deadeye",
+    "class": "Ranger",
+    "className": "Ranger",
+    "ascendancy": "Deadeye",
+    "ascendancyName": "Deadeye",
+    "skills": [
+      "Spiral Volley",
+      "Engage"
+    ],
+    "stages": [
+      {
+        "label": "Lv1〜10",
+        "mainSkill": "Ice Shot leveling (early skill)",
+        "supports": "Do not use Poison Spiral Volley as the early Act main skill. Level as Ice Shot Deadeye.",
+        "passivePriority": "Projectile damage, movement speed and life foundations.",
+        "gearPriority": "A bow with physical and added damage; movement speed boots.",
+        "caution": "Poison ramps slowly before gear and charge management are ready.",
+        "transitionCondition": "Reach level 11."
+      },
+      {
+        "label": "Lv11〜20",
+        "mainSkill": "Ice Shot leveling",
+        "supports": "Switch to Ice Shot around level 14 and freeze enemies as you go.",
+        "passivePriority": "Toward Gathering Winds (movement and attack speed). Add poison and chaos after switching.",
+        "gearPriority": "Bow upgrades, resistances and life.",
+        "caution": "Ice Shot is easier for the campaign. Do not force poison early.",
+        "transitionCondition": "Reach level 21."
+      },
+      {
+        "label": "Lv21〜30",
+        "mainSkill": "Ice Shot leveling",
+        "supports": "Continue the leveling skill.",
+        "passivePriority": "Toward Point Blank (close-range projectile damage).",
+        "gearPriority": "Added damage on bow and quiver; capped resistances.",
+        "caution": "Do not spend all currency on switch gear.",
+        "transitionCondition": "Reach level 31."
+      },
+      {
+        "label": "Lv31〜40",
+        "mainSkill": "Ice Shot leveling",
+        "supports": "Continue the leveling skill.",
+        "passivePriority": "Prepare Avidity (Frenzy Charge sustain).",
+        "gearPriority": "Compare energy shield and resistance armour.",
+        "caution": "Do not copy the finished form's 40% lightning resistance.",
+        "transitionCondition": "Reach level 41."
+      },
+      {
+        "label": "Lv41-Campaign End",
+        "mainSkill": "Ice Shot leveling",
+        "supports": "Finish the campaign and enter early maps.",
+        "passivePriority": "Up to Wind Ward (defense); prepare poison, chaos, projectile chains and maximum Frenzy Charges.",
+        "gearPriority": "Check Plaguefinger price (about 1 chaos, checked 2026-12-27); resistance gear.",
+        "caution": "Do not switch before Plaguefinger and resistances are ready.",
+        "transitionCondition": "Campaign finished."
+      },
+      {
+        "label": "Mapping Start",
+        "mainSkill": "Ice Shot to Poison Spiral Volley switch preparation",
+        "supports": "Equip Plaguefinger and test Spiral Volley with Deadly Poison II and Tacati's Ire. Use Engage for charges and rage.",
+        "passivePriority": "Poison magnitude, duration and number of poisons; projectile damage and chains.",
+        "gearPriority": "Plaguefinger first; a high-ES resistance rare chest works.",
+        "caution": "If damage is low, check Frenzy Charge sustain and Despair hits.",
+        "transitionCondition": "Poison stacking and charge sustain are stable."
+      },
+      {
+        "label": "Early Endgame",
+        "mainSkill": "Spiral Volley (poison)",
+        "supports": "Spiral Volley with Deadly Poison II, Tacati's Ire, Heightened Charges, Swift Affliction II and Rageforged II. Despair and Withering Presence lower chaos resistance; Herald of Plague spreads poison.",
+        "passivePriority": "Maximum Frenzy Charges and duration, ES, evasion, capped resistances, movement speed.",
+        "gearPriority": "High physical bow and ES/resistance rares. Heart of the Well can wait; an emerald jewel substitutes.",
+        "caution": "The full 235 Spirit setup needs Spirit gear. The cheap version prioritizes Withering Presence and Herald of Plague.",
+        "transitionCondition": "Mapping and bosses are stable."
+      },
+      {
+        "label": "Endgame Complete",
+        "mainSkill": "Spiral Volley level 26 (poison, 29 projectiles, 24 chains)",
+        "supports": "Finished form: 29 projectiles, 24 chains, 6m radius, about 36M sustained DPS (top poe.ninja level 96, checked 2026-12-27). Engage and Parry for charges and rage; Escape Shot to disengage.",
+        "passivePriority": "Poison and chaos, projectile chains, Frenzy Charges, ES, about 145% movement speed.",
+        "gearPriority": "Morior Invictus (about 3.3-5.1 divine), Plaguefinger, Greentusk (melee side, not required), Heart of the Well, From Nothing, Prism of Belief. Prices checked 2026-12-27 and move.",
+        "caution": "Even the finished form has holes: 40% lightning and 68% cold resistance. Cap them first.",
+        "transitionCondition": "The finished rotation is stable."
+      }
+    ],
+    "mainSkill": "Spiral Volley (poison chains) + Engage (charge generation)",
+    "path": "/builds/ranger/spiral-volley-deadeye/",
+    "contentRevision": "fb2e7295834f174e"
   }
 ]
