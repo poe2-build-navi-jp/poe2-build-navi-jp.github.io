@@ -1,0 +1,49 @@
+name: unpack-poison-deadeye
+on:
+  push:
+    branches: [feat/poison-deadeye-navi-20261230]
+    paths: [poe2-poison-deadeye-navi-20261230.zip]
+permissions:
+  contents: write
+jobs:
+  unpack:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feat/poison-deadeye-navi-20261230
+          fetch-depth: 0
+      - name: Validate and unpack zip
+        run: |
+          python3 - <<'PY'
+          import pathlib, sys, zipfile
+          zpath = 'poe2-poison-deadeye-navi-20261230.zip'
+          with zipfile.ZipFile(zpath) as z:
+              names = [n for n in z.namelist() if not n.endswith('/')]
+              print(len(names), 'files')
+              for n in names:
+                  print(n)
+              if len(names) != 13:
+                  sys.exit('expected exactly 13 files')
+              parts = [pathlib.PurePosixPath(n).parts for n in names]
+              for n, p in zip(names, parts):
+                  if pathlib.PurePosixPath(n).is_absolute() or '..' in p or p[0] in {'.github', '.git'} or n == zpath:
+                      sys.exit('unsafe path: ' + n)
+              strip = len(parts[0]) > 1 and all(p[0] == parts[0][0] for p in parts) and not pathlib.Path(parts[0][0]).exists()
+              if strip:
+                  print('stripping common top folder:', parts[0][0])
+              for n, p in zip(names, parts):
+                  dest = pathlib.Path(*p[1:]) if strip else pathlib.Path(*p)
+                  dest.parent.mkdir(parents=True, exist_ok=True)
+                  dest.write_bytes(z.read(n))
+                  print('wrote', dest)
+          PY
+          rm poe2-poison-deadeye-navi-20261230.zip .github/workflows/unpack-poison-deadeye.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git status --short
+          if git diff --cached --quiet; then echo 'No changes after unpack'; exit 1; fi
+          git commit -m 'Apply poe2-poison-deadeye-navi-20261230.zip (13 files)'
+          git push origin HEAD:feat/poison-deadeye-navi-20261230
