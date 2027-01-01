@@ -60,7 +60,7 @@ const enCompare=`<div class="comparison-scroll"><table class="note-compare"><the
  enRow('Beginner Complete Guide',beginner,'Stuck in the Acts / build not decided'),
  enRow('Defense Check for players who keep dying',defense,'Dying often / stuck on a boss'),
  `<tr><th scope="row"><a href="#build-list">Per-build complete guides (${Object.keys(catalog.builds).length} builds)</a></th><td data-label="Price">¥980 each (sale items shown in the list below)</td><td data-label="Paid section">about ${Math.min(...Object.values(catalog.builds).map(product=>product.paidChars)).toLocaleString('en-US')}–${Math.max(...Object.values(catalog.builds).map(product=>product.paidChars)).toLocaleString('en-US')} characters</td><td data-label="Covers">Act 1-6 + endgame introduction</td><td data-label="For">Build decided (choose below)</td></tr>`,
- `<tr><th scope="row"><a href="https://note.com/fresh_okapi3816/membership" target="_blank" rel="noopener noreferrer">Membership (poe2 plan)</a></th><td data-label="Price">¥500/month</td><td data-label="Paid section">All 32 paid PoE2 articles</td><td data-label="Covers">Act guides to endgame</td><td data-label="For">Read everything / keep receiving updates</td></tr>`,
+ `<tr><th scope="row"><a href="https://note.com/fresh_okapi3816/membership" target="_blank" rel="noopener noreferrer">Membership (poe2 plan)</a></th><td data-label="Price">¥500/month</td><td data-label="Paid section">All paid PoE2 articles in the plan</td><td data-label="Covers">Act guides to endgame</td><td data-label="For">Read everything / keep receiving updates</td></tr>`,
  enRow('Endgame Economy Complete Guide',economy,'Earning currency / pricing gear')
 ].join('')}</tbody></table></div><p>Prices and paid-section lengths are the note listing figures as of ${esc(catalog.checkedAt)}. Sale prices return to the regular price after the sale end date. The articles are written in Japanese.</p>`;
 const enBuildRows=builds.filter(b=>catalog.builds[b.id]).map(b=>{const product=catalog.builds[b.id];
@@ -103,4 +103,24 @@ for(const path of ['guides/leagues','poe2-1-0','poe2-1-0/launch-checklist']){
  html=insertBlock(html,'</main>','revenue-update',updateBox);
  await writeFile(file,html);updates++;
 }
-console.log(`revenue cta: sticky bars on ${sticky} build pages, EN purchase guide, revisit box on ${updates} pages`);
+// --- 4. Membership box on home / beginner pages (JA only) -------------------
+// poe2 plan: ¥500/month, paid PoE2 articles readable while subscribed. The
+// article count is deliberately not stated (it changes as guides are added).
+const membershipHref=`${NOTE_BASE}/membership`;
+const membershipBox=(position)=>`<!-- membership-cta:start --><aside class="next-box membership-cta" aria-label="noteメンバーシップ（poe2プラン）の案内"><b>有料記事をまとめて読むなら、メンバーシップ（poe2プラン）月額¥500</b><p>Act攻略からエンドゲームまでの有料記事が、加入中は読み放題です。ビルドを比べながら読みたい人、更新を受け取り続けたい人はこちらが向いています。1本だけ読みたい人は、各記事の単品購入（¥980など）で十分です。どちらが得かは<a href="/note-guide/">有料note購入ガイド</a>で比べられます。</p><p><a href="${esc(utmHref(membershipHref,position))}" target="_blank" rel="noopener noreferrer" data-cta-destination="membership" data-cta-position="${position}">メンバーシップ（poe2プラン・月額¥500）を見る</a></p></aside><!-- membership-cta:end -->`;
+let membership=0;
+for(const [path,position] of [['index.html','home_membership'],['beginner-guide/index.html','beginner_guide_membership'],['beginner-builds/index.html','beginner_builds_membership']]){
+ const file=resolve(root,path);
+ let html=await readFile(file,'utf8');
+ html=html.replace(/<!-- membership-cta:start -->[\s\S]*?<!-- membership-cta:end -->/g,'');
+ const box=membershipBox(position);
+ const noteEnd=html.indexOf('<!-- note-paid:end -->');
+ if(noteEnd!==-1){
+  const at=noteEnd+'<!-- note-paid:end -->'.length;
+  html=`${html.slice(0,at)}${box}${html.slice(at)}`;
+ }else{
+  html=insertBlock(html,'</main>','membership-cta',box);
+ }
+ await writeFile(file,html);membership++;
+}
+console.log(`revenue cta: sticky bars on ${sticky} build pages, EN purchase guide, revisit box on ${updates} pages, membership box on ${membership} pages`);

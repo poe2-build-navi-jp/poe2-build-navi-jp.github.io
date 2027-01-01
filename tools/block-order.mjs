@@ -36,6 +36,8 @@ export const MAIN_END_BLOCKS = [
   ["one-link", marker("one-link")],
   // enhance-revenue-cta: revisit box (next update date / Twitch Drops deadline).
   ["revenue-update", marker("revenue-update")],
+  // enhance-revenue-cta: membership box fallback position (normally after the note box).
+  ["membership-cta", marker("membership-cta")],
   // enhance-note-links: the note article box. It normally sits right after the page hero, near the
   // top of <main>; only on pages without a hero does it fall back to the end, after the 1.0 box.
   // Count it as an end block only in that fallback position, or every other end block would be

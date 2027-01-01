@@ -156,7 +156,7 @@ function noteGuide(kind){
   const perBuild=Object.values(catalog.builds);
   const chars=perBuild.map(product=>product.paidChars);
   const buildRow=`<tr><th scope="row"><a href="#build-list">各ビルド完全攻略（${perBuild.length}ビルド分）</a></th><td data-label="価格">各¥980（セール対象は下の一覧で個別表示）</td><td data-label="有料部分">約${Math.min(...chars).toLocaleString("ja-JP")}〜${Math.max(...chars).toLocaleString("ja-JP")}字</td><td data-label="対象">Act1〜6＋エンドゲーム入門</td><td data-label="こんな人">ビルドが決まっている（下の一覧から選択）</td></tr>`;
-  const membershipRow=`<tr><th scope="row"><a href="https://note.com/fresh_okapi3816/membership" target="_blank" rel="noopener noreferrer">メンバーシップ（poe2プラン）</a></th><td data-label="価格">月額¥500</td><td data-label="有料部分">poe2有料記事32件が読み放題</td><td data-label="対象">Act攻略〜エンドゲーム</td><td data-label="こんな人">全部読んで比べたい／更新を受け取り続けたい</td></tr>`;
+  const membershipRow=`<tr><th scope="row"><a href="https://note.com/fresh_okapi3816/membership" target="_blank" rel="noopener noreferrer">メンバーシップ（poe2プラン）</a></th><td data-label="価格">月額¥500</td><td data-label="有料部分">poe2有料記事が読み放題</td><td data-label="対象">Act攻略〜エンドゲーム</td><td data-label="こんな人">全部読んで比べたい／更新を受け取り続けたい</td></tr>`;
   return `<div class="comparison-scroll"><table class="note-compare"><thead><tr><th scope="col">記事</th><th scope="col">価格</th><th scope="col">有料部分</th><th scope="col">対象Act</th><th scope="col">こんな人</th></tr></thead><tbody>${[
    row("初心者完全ガイド",beginner,"Actで詰まっている／ビルドが未定"),
    row("すぐ死ぬ人の防御チェック",defense,"すぐ死ぬ／ボスで止まる"),
