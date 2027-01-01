@@ -1,0 +1,48 @@
+name: unpack-membership-20270101
+on:
+  push:
+    branches: [docs/membership-link-home-beginner-20270101]
+    paths: ['.github/workflows/unpack-membership-20270101.yml']
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Unpack diff zip and commit
+        run: |
+          set -euo pipefail
+          test -f navi-diff.zip
+          count=$(python3 -c "import zipfile; z=zipfile.ZipFile('navi-diff.zip'); print(len([n for n in z.namelist() if not n.endswith('/')]))")
+          echo "zip files: $count"
+          python3 -c "import zipfile; z=zipfile.ZipFile('navi-diff.zip'); print('\n'.join(z.namelist()))"
+          test "$count" = "12"
+          python3 - <<'PY'
+          import zipfile, pathlib
+          z = zipfile.ZipFile('navi-diff.zip')
+          for n in z.namelist():
+              p = pathlib.PurePosixPath(n)
+              assert not p.is_absolute() and '..' not in p.parts, n
+          z.extractall('.')
+          PY
+          rm navi-diff.zip .github/workflows/unpack-membership-20270101.yml
+          git status --porcelain
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --stat
+          git commit -m "docs: トップと初心者向けページにnoteメンバーシップ導線を追加"
+          git push origin HEAD:docs/membership-link-home-beginner-20270101
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+      - name: Build and test
+        run: |
+          set -euo pipefail
+          npm ci
+          npm run build
+          npm test
