@@ -1,0 +1,50 @@
+name: fix-editorial-credit-20270101
+on:
+  push:
+    branches: [fix/en-note-guide-editorial-credit-20270101]
+    paths: ['.github/workflows/fix-editorial-credit-20270101.yml']
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Add editorial credit to en note guide
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import pathlib
+          credit = '<p class="editorial-credit">Edited by <a href="/about/" rel="author">POE2 Build Navi editorial team</a> \u00b7 <a href="/editorial-policy/">Editorial policy</a></p>'
+          # generated page
+          p = pathlib.Path('en/note-guide/index.html')
+          s = p.read_text()
+          if 'class="editorial-credit"' not in s:
+              assert '</h1>' in s
+              s = s.replace('</h1>', '</h1>' + credit, 1)
+              p.write_text(s)
+          # generator template (enHtml) so regeneration keeps it
+          p = pathlib.Path('tools/enhance-revenue-cta.mjs')
+          s = p.read_text()
+          i = s.index('const enHtml=')
+          j = s.index('</h1>', i) + len('</h1>')
+          if 'editorial-credit' not in s[i:j+200]:
+              s = s[:j] + credit + s[j:]
+              p.write_text(s)
+          print('patched')
+          PY
+          node --check tools/enhance-revenue-cta.mjs
+          node scripts/test-search-eligibility.mjs
+          git diff --stat
+      - name: Commit fix and remove temporary workflow
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm .github/workflows/fix-editorial-credit-20270101.yml
+          git add en/note-guide/index.html tools/enhance-revenue-cta.mjs
+          git commit -m "fix: en/note-guideに編集者表記を追加"
+          git push origin HEAD:fix/en-note-guide-editorial-credit-20270101
