@@ -30,7 +30,7 @@
     "weaknesses": [
       "Damage depends heavily on the staff skill levels; skipping shop and drop checks creates a damage valley.",
       "While using Zenith, keeping mana high directly drives damage, so mana regeneration gear and flask use matter.",
-      "In 1.0 Spark hits the same target every 1 second (was 0.66) and gains +3 additional projectiles (was +4). Cast on Critical remains but was weakened and automatic Comet triggering does not work, so this build does not use it.",
+      "In 1.0 Spark hits the same target every 1 second (was 0.66) and gains +3 additional projectiles (was +4). Cast on Critical remains but was weakened and automatic Comet triggering through Cast on Critical does not work. To use Comet, switch to the Cast on Elemental Ailment setup below once its conditions are met.",
       "Boss fights use a multi-button sequence of curse, exposure and placed skills."
     ],
     "levelingStages": [
@@ -141,13 +141,13 @@
       },
       {
         "label": "Endgame complete",
-        "mainSkill": "The finished form is the direct Spark variant: Orb of Storms plus Spark for farming, layered support skills then spam for bosses.",
-        "supports": "Upgrade each skill quality and supports in priority order. Spark stays the main skill to the end.",
-        "passivePriority": "Once gear energy shield is high enough, moving to Chaos Inoculation is an option. Move only after the armour numbers are in place; there is no rush.",
-        "gearPriority": "Staff skill levels, critical damage, spell damage, Spirit, energy shield. Kalandra's Touch and Mageblood are high-investment end goals.",
+        "mainSkill": "The finished form is the direct Spark variant: Orb of Storms plus Spark for farming, layered support skills then spam for bosses. For automatic Comet, put Comet in Cast on Elemental Ailment and generate energy from Freeze, Shock and Ignite. This is separate from Cast on Critical and is not Spellslinger.",
+        "supports": "Upgrade each skill quality and supports in priority order. Spark stays the main skill to the end. On the Comet transition, socket Boundless Energy II in Cast on Elemental Ailment, not Comet, and level/add quality to the meta gem. Do not prevent ailments on Spark or Orb of Storms, which generate them.",
+        "passivePriority": "Once gear energy shield is high enough, moving to Chaos Inoculation is an option. Move only after the armour numbers are in place; there is no rush. For Comet, take Shaper of Storms before equipping Call of the Brotherhood; reversing the order stops Shock after cold conversion. The finished ascendancy is Strike Twice, Shaper of Storms, Storm's Recollection and Refracted Infusion.",
+        "gearPriority": "Staff skill levels, critical damage, spell damage, Spirit, energy shield. Kalandra's Touch and Mageblood are high-investment end goals. Comet requires Call of the Brotherhood to convert lightning to cold, plus extra fire damage (weapon modifier, Desert Rune, etc.) to Ignite. Aim for 165 Spirit for Comet plus Mana Remnants, 195 with Siphon Elements; the campaign gives 100, so make up the rest mainly on body armour and amulet. Prefer levels of all spell skills on the staff.",
         "replaceGear": "Before expensive uniques, complete the staff, mana sustain, and the life/resistance/energy-shield totals.",
-        "caution": "Another author's high-budget mana-stacking setup differs in gear, passives and ascendancy. Adding mana alone does not convert into it, so do not half-mix the two.",
-        "transitionCondition": "The chosen form (energy shield or mana) runs its main skill, defense and mana sustain as intended.",
+        "caution": "Another author's high-budget mana-stacking setup differs in gear, passives and ascendancy. Adding mana alone does not convert into it, so do not half-mix the two. The five Comet conditions are Call of the Brotherhood, taking Shaper of Storms first, extra fire damage, 165-195 Spirit, and stable mana. Do not switch before they are met. Freeze grants ten times the energy of Shock, so losing Freeze sharply cuts trigger frequency.",
+        "transitionCondition": "The chosen form (energy shield or mana) runs its main skill, defense and mana sustain as intended. For the Comet form, all five conditions above are met and mana recovery sustains repeated casts.",
         "nowActions": [
           "Decide on one form",
           "Upgrade the staff and jewels",
